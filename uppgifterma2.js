@@ -106418,5 +106418,1451 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "radie"
     ],
     "antalSvar": 2
+  },
+  {
+    "id": "4.2262",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tolv solrosplantor fick olika mycket gödsel. Punktdiagrammet visar mängden gödsel \\(x\\) gram och plantans höjd \\(y\\) cm efter en månad.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" width=\"420\" height=\"290\" role=\"img\" aria-label=\"Punktdiagram med tolv punkter som stiger åt höger och ligger nära en rät linje\" style=\"max-width:100%;height:auto\"><title>Punktdiagram med tolv punkter som stiger åt höger och ligger nära en rät linje</title><rect width=\"420\" height=\"290\" fill=\"#fff\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"82.9\" y1=\"250.0\" x2=\"82.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"113.9\" y1=\"250.0\" x2=\"113.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.8\" y1=\"250.0\" x2=\"144.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"175.8\" y1=\"250.0\" x2=\"175.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"206.7\" y1=\"250.0\" x2=\"206.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"237.7\" y1=\"250.0\" x2=\"237.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.6\" y1=\"250.0\" x2=\"268.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"299.5\" y1=\"250.0\" x2=\"299.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"330.5\" y1=\"250.0\" x2=\"330.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"361.4\" y1=\"250.0\" x2=\"361.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"380.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"218.6\" x2=\"380.0\" y2=\"218.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"187.3\" x2=\"380.0\" y2=\"187.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"155.9\" x2=\"380.0\" y2=\"155.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"124.6\" x2=\"380.0\" y2=\"124.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"93.2\" x2=\"380.0\" y2=\"93.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"61.9\" x2=\"380.0\" y2=\"61.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"30.5\" x2=\"380.0\" y2=\"30.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"381.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"390.0,250.0 381.0,254.1 381.0,245.9\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"52.0,8.0 56.0,17.0 48.0,17.0\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"246.0\" x2=\"52.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"82.9\" y1=\"246.0\" x2=\"82.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"82.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"113.9\" y1=\"246.0\" x2=\"113.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"113.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"144.8\" y1=\"246.0\" x2=\"144.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"144.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"175.8\" y1=\"246.0\" x2=\"175.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"206.7\" y1=\"246.0\" x2=\"206.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"237.7\" y1=\"246.0\" x2=\"237.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"237.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"268.6\" y1=\"246.0\" x2=\"268.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"268.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"299.5\" y1=\"246.0\" x2=\"299.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"299.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"330.5\" y1=\"246.0\" x2=\"330.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"330.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><line x1=\"361.4\" y1=\"246.0\" x2=\"361.4\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"361.4\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"48.0\" y1=\"250.0\" x2=\"56.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"48.0\" y1=\"218.6\" x2=\"56.0\" y2=\"218.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"223.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"48.0\" y1=\"187.3\" x2=\"56.0\" y2=\"187.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"191.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"48.0\" y1=\"155.9\" x2=\"56.0\" y2=\"155.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"160.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"48.0\" y1=\"124.6\" x2=\"56.0\" y2=\"124.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"129.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"48.0\" y1=\"93.2\" x2=\"56.0\" y2=\"93.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"97.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"48.0\" y1=\"61.9\" x2=\"56.0\" y2=\"61.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"66.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"48.0\" y1=\"30.5\" x2=\"56.0\" y2=\"30.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"35.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">35</text><text x=\"388.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">g</text><text x=\"61.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">cm</text><circle cx=\"308.8\" cy=\"73.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"222.2\" cy=\"123.3\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"98.4\" cy=\"199.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"333.6\" cy=\"43.7\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"246.9\" cy=\"125.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"185.1\" cy=\"155.3\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"349.1\" cy=\"69.4\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"299.5\" cy=\"93.9\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"113.9\" cy=\"211.1\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"79.8\" cy=\"205.5\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"169.6\" cy=\"184.8\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"120.1\" cy=\"171.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/></svg></span><p>Vilket värde på korrelationskoefficienten \\(r\\) passar bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Nära 1: starkt positivt samband. Nära −1: starkt negativt samband. Nära 0: inget linjärt samband.</p></li><li><p class=\"facit-rubrik\">Punkterna stiger och ligger nära en rät linje: \\(r\\) nära \\(1\\)</p><p>Sambandet är starkt och positivt. Av alternativen passar r = 0,97.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> r = 0,97 passar bäst.</p></div>",
+    "familj": "Uppskatta r från diagram",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(r=0{,}97\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(r=-0{,}97\\)",
+        "ratt": false,
+        "kommentar": "Punkterna stiger åt höger. Då är r positivt."
+      },
+      {
+        "txt": "\\(r=0{,}25\\)",
+        "ratt": false,
+        "kommentar": "Punkterna ligger nära en linje. Ett r nära 0 skulle betyda stor spridning utan mönster."
+      },
+      {
+        "txt": "\\(r=0{,}97\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(r=9{,}7\\)",
+        "ratt": false,
+        "kommentar": "r ligger alltid mellan −1 och 1."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Stiger eller faller punkterna? Hur nära en rät linje ligger de?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2263",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Fjorton elever har skrivit ett glosprov. Punktdiagrammet visar vilken dag i månaden \\(x\\) eleven fyller år och elevens resultat \\(y\\) poäng.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" width=\"420\" height=\"290\" role=\"img\" aria-label=\"Punktdiagram med fjorton punkter utspridda över hela diagrammet utan mönster\" style=\"max-width:100%;height:auto\"><title>Punktdiagram med fjorton punkter utspridda över hela diagrammet utan mönster</title><rect width=\"420\" height=\"290\" fill=\"#fff\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"103.2\" y1=\"250.0\" x2=\"103.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"154.5\" y1=\"250.0\" x2=\"154.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"205.8\" y1=\"250.0\" x2=\"205.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"257.0\" y1=\"250.0\" x2=\"257.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"308.2\" y1=\"250.0\" x2=\"308.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"359.5\" y1=\"250.0\" x2=\"359.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"380.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"213.8\" x2=\"380.0\" y2=\"213.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"177.5\" x2=\"380.0\" y2=\"177.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"141.2\" x2=\"380.0\" y2=\"141.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"105.0\" x2=\"380.0\" y2=\"105.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"68.8\" x2=\"380.0\" y2=\"68.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"32.5\" x2=\"380.0\" y2=\"32.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"381.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"390.0,250.0 381.0,254.1 381.0,245.9\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"52.0,8.0 56.0,17.0 48.0,17.0\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"246.0\" x2=\"52.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"103.2\" y1=\"246.0\" x2=\"103.2\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"103.2\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"154.5\" y1=\"246.0\" x2=\"154.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"154.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"205.8\" y1=\"246.0\" x2=\"205.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"205.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"257.0\" y1=\"246.0\" x2=\"257.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"257.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"308.2\" y1=\"246.0\" x2=\"308.2\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"308.2\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"359.5\" y1=\"246.0\" x2=\"359.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"359.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"48.0\" y1=\"250.0\" x2=\"56.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"48.0\" y1=\"213.8\" x2=\"56.0\" y2=\"213.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"218.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"48.0\" y1=\"177.5\" x2=\"56.0\" y2=\"177.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"182.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"48.0\" y1=\"141.2\" x2=\"56.0\" y2=\"141.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"145.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"48.0\" y1=\"105.0\" x2=\"56.0\" y2=\"105.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"109.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"48.0\" y1=\"68.8\" x2=\"56.0\" y2=\"68.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"73.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"48.0\" y1=\"32.5\" x2=\"56.0\" y2=\"32.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"37.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><text x=\"388.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">dag</text><text x=\"61.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">poäng</text><circle cx=\"82.8\" cy=\"170.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"103.2\" cy=\"83.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"123.8\" cy=\"76.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"154.5\" cy=\"141.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"175.0\" cy=\"90.5\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"195.5\" cy=\"54.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"205.8\" cy=\"68.8\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"236.5\" cy=\"163.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"257.0\" cy=\"119.5\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"267.2\" cy=\"105.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"298.0\" cy=\"148.5\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"318.5\" cy=\"126.8\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"328.8\" cy=\"39.8\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"349.2\" cy=\"134.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/></svg></span><p>Vilket värde på korrelationskoefficienten \\(r\\) passar bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Nära 1: starkt positivt samband. Nära −1: starkt negativt samband. Nära 0: inget linjärt samband.</p></li><li><p class=\"facit-rubrik\">Punkterna saknar mönster: \\(r\\) nära \\(0\\)</p><p>Punkterna stiger inte och faller inte. Födelsedagen säger inget om provresultatet, så r ≈ 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> r ≈ 0 passar bäst.</p></div>",
+    "familj": "Uppskatta r från diagram",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(r\\approx0\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(r\\approx0{,}9\\)",
+        "ratt": false,
+        "kommentar": "Då skulle punkterna ligga nära en stigande linje. Här är de utspridda."
+      },
+      {
+        "txt": "\\(r\\approx0\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(r\\approx-0{,}9\\)",
+        "ratt": false,
+        "kommentar": "Då skulle punkterna ligga nära en fallande linje. Här finns ingen riktning."
+      },
+      {
+        "txt": "\\(r\\approx0{,}5\\)",
+        "ratt": false,
+        "kommentar": "Ett r på 0,5 kräver en tydlig, men svag, stigande tendens. Den finns inte här."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Finns det någon riktning i punkterna?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2264",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Punktdiagrammet visar hur många timmar \\(x\\) tolv elever spelade datorspel en viss vecka och hur många sidor \\(y\\) de läste i en bok samma vecka.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" width=\"420\" height=\"290\" role=\"img\" aria-label=\"Punktdiagram med tolv punkter som faller åt höger och ligger nära en rät linje\" style=\"max-width:100%;height:auto\"><title>Punktdiagram med tolv punkter som faller åt höger och ligger nära en rät linje</title><rect width=\"420\" height=\"290\" fill=\"#fff\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"82.9\" y1=\"250.0\" x2=\"82.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"113.9\" y1=\"250.0\" x2=\"113.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.8\" y1=\"250.0\" x2=\"144.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"175.8\" y1=\"250.0\" x2=\"175.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"206.7\" y1=\"250.0\" x2=\"206.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"237.7\" y1=\"250.0\" x2=\"237.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.6\" y1=\"250.0\" x2=\"268.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"299.5\" y1=\"250.0\" x2=\"299.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"330.5\" y1=\"250.0\" x2=\"330.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"361.4\" y1=\"250.0\" x2=\"361.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"380.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"222.4\" x2=\"380.0\" y2=\"222.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"194.8\" x2=\"380.0\" y2=\"194.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"167.1\" x2=\"380.0\" y2=\"167.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"139.5\" x2=\"380.0\" y2=\"139.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"111.9\" x2=\"380.0\" y2=\"111.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"84.3\" x2=\"380.0\" y2=\"84.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"56.7\" x2=\"380.0\" y2=\"56.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"29.0\" x2=\"380.0\" y2=\"29.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"381.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"390.0,250.0 381.0,254.1 381.0,245.9\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"52.0,8.0 56.0,17.0 48.0,17.0\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"246.0\" x2=\"52.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"82.9\" y1=\"246.0\" x2=\"82.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"82.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"113.9\" y1=\"246.0\" x2=\"113.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"113.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"144.8\" y1=\"246.0\" x2=\"144.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"144.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"175.8\" y1=\"246.0\" x2=\"175.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"206.7\" y1=\"246.0\" x2=\"206.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"237.7\" y1=\"246.0\" x2=\"237.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"237.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"268.6\" y1=\"246.0\" x2=\"268.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"268.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"299.5\" y1=\"246.0\" x2=\"299.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"299.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"330.5\" y1=\"246.0\" x2=\"330.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"330.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><line x1=\"361.4\" y1=\"246.0\" x2=\"361.4\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"361.4\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"48.0\" y1=\"250.0\" x2=\"56.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"48.0\" y1=\"222.4\" x2=\"56.0\" y2=\"222.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"226.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"48.0\" y1=\"194.8\" x2=\"56.0\" y2=\"194.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"199.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"48.0\" y1=\"167.1\" x2=\"56.0\" y2=\"167.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"171.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"48.0\" y1=\"139.5\" x2=\"56.0\" y2=\"139.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"144.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"48.0\" y1=\"111.9\" x2=\"56.0\" y2=\"111.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"116.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"48.0\" y1=\"84.3\" x2=\"56.0\" y2=\"84.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"88.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"48.0\" y1=\"56.7\" x2=\"56.0\" y2=\"56.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"61.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">35</text><line x1=\"48.0\" y1=\"29.0\" x2=\"56.0\" y2=\"29.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"33.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"388.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">h</text><text x=\"61.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">sidor</text><circle cx=\"324.3\" cy=\"189.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"79.8\" cy=\"40.1\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"225.3\" cy=\"128.5\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"86.0\" cy=\"51.1\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"342.9\" cy=\"216.9\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"308.8\" cy=\"123.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"358.3\" cy=\"200.3\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"324.3\" cy=\"172.7\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"253.1\" cy=\"145.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"188.2\" cy=\"89.8\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"197.4\" cy=\"117.4\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"277.9\" cy=\"150.6\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/></svg></span><p>Vilket påstående beskriver sambandet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Nära 1: starkt positivt samband. Nära −1: starkt negativt samband. Nära 0: inget linjärt samband.</p></li><li><p class=\"facit-rubrik\">Punkterna faller och ligger nära en linje: \\(r\\) nära \\(-1\\)</p><p>De som spelade mer läste oftast färre sidor. Sambandet är starkt och negativt, r ≈ −0,95.</p></li><li><p class=\"facit-rubrik\">Samband är inte orsak</p><p>Diagrammet visar inte att spelandet orsakar att eleverna läser mindre. Det kan finnas andra förklaringar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sambandet är starkt och negativt.</p></div>",
+    "familj": "Uppskatta r från diagram",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ett starkt negativt samband",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Ett starkt positivt samband",
+        "ratt": false,
+        "kommentar": "Punkterna faller åt höger. Då är sambandet negativt."
+      },
+      {
+        "txt": "Ett starkt negativt samband",
+        "ratt": true
+      },
+      {
+        "txt": "Ett svagt negativt samband",
+        "ratt": false,
+        "kommentar": "Punkterna ligger nära en fallande linje. Då är sambandet starkt."
+      },
+      {
+        "txt": "Inget samband",
+        "ratt": false,
+        "kommentar": "Det finns en tydlig fallande riktning i punkterna."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Faller eller stiger punkterna? Hur nära en linje ligger de?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2265",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett kilo äpplen kostar 25 kr. Sara räknar ut priset \\(y\\) kr för vikterna \\(x\\) = 0,5 kg, 1 kg, 2 kg och 3 kg och ritar punkterna i ett diagram.</p><p>Vilket värde har korrelationskoefficienten \\(r\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset är \\(y=25x\\)</p><table class=\"data\" style=\"width:100%;max-width:320px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (kg)</th><th scope=\"col\" style=\"text-align:center\">0,5</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(y\\) (kr)</td><td style=\"text-align:center;white-space:nowrap\">12,5</td><td style=\"text-align:center;white-space:nowrap\">25</td><td style=\"text-align:center;white-space:nowrap\">50</td><td style=\"text-align:center;white-space:nowrap\">75</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Alla punkter ligger exakt på en stigande rät linje. Då är r = 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Korrelationskoefficienten är r = 1.</p></div>",
+    "familj": "Tolka och jämföra korrelationskoefficienter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur ligger punkterna när priset är 25 kr för varje kilo?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2266",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Fyra undersökningar gav korrelationskoefficienterna \\(r=0{,}64\\), \\(r=-0{,}08\\), \\(r=-0{,}77\\) och \\(r=0{,}35\\).</p><p>Vilket värde visar det svagaste linjära sambandet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ju närmare \\(0\\) värdet ligger, desto svagare samband</p><p>Tecknet visar bara om sambandet är positivt eller negativt.</p></li><li><p class=\"facit-rubrik\">Jämför avstånden till 0</p><p>−0,08 ligger 0,08 från 0, och det är minst av de fyra värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> r = −0,08 visar det svagaste sambandet.</p></div>",
+    "familj": "Tolka och jämföra korrelationskoefficienter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(r=-0{,}08\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(r=-0{,}77\\)",
+        "ratt": false,
+        "kommentar": "Minustecknet visar riktningen, inte att sambandet är svagt. −0,77 ligger långt från 0."
+      },
+      {
+        "txt": "\\(r=-0{,}08\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(r=0{,}35\\)",
+        "ratt": false,
+        "kommentar": "0,35 ligger längre från 0 än −0,08."
+      },
+      {
+        "txt": "\\(r=0{,}64\\)",
+        "ratt": false,
+        "kommentar": "0,64 ligger längre från 0 än −0,08."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket värde ligger närmast 0?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2267",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För vilket av paren kan man vänta sig en positiv korrelation?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation, \\(r\\gt 0\\): båda storheterna ökar tillsammans</p><p>Om den ena ökar när den andra minskar är korrelationen negativ.</p></li><li><p class=\"facit-rubrik\">Pröva paren</p><p>Ju fler biljetter som säljs, desto större blir intäkten. I de andra paren minskar den ena storheten när den andra ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Biljetterna och intäkten har en positiv korrelation.</p></div>",
+    "familj": "Tolka och jämföra korrelationskoefficienter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Antalet sålda biljetter och intäkten från biljetterna",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Utomhustemperaturen och elen som går åt för att värma ett hus",
+        "ratt": false,
+        "kommentar": "När det är varmare ute går det åt mindre el. Det ger en negativ korrelation."
+      },
+      {
+        "txt": "Antalet sålda biljetter och intäkten från biljetterna",
+        "ratt": true
+      },
+      {
+        "txt": "Hur långt en bil har kört sedan tankningen och bensinen kvar i tanken",
+        "ratt": false,
+        "kommentar": "Ju längre bilen kör, desto mindre bensin finns kvar. Det är en negativ korrelation."
+      },
+      {
+        "txt": "Hur länge ett stearinljus har brunnit och ljusets längd",
+        "ratt": false,
+        "kommentar": "Ljuset blir kortare ju längre det brinner. Det är en negativ korrelation."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ökar båda storheterna tillsammans?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2268",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Diagrammen A och B visar två olika undersökningar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 215\" width=\"460\" height=\"215\" role=\"img\" aria-label=\"Två punktdiagram. A: punkter som stiger svagt med stor spridning. B: punkter som faller och ligger nära en rät linje.\" style=\"max-width:100%;height:auto\"><title>Två punktdiagram. A: punkter som stiger svagt med stor spridning. B: punkter som faller och ligger nära en rät linje.</title><rect width=\"460\" height=\"215\" fill=\"#fff\"/><line x1=\"28.0\" y1=\"189.0\" x2=\"28.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"62.3\" y1=\"189.0\" x2=\"62.3\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"96.6\" y1=\"189.0\" x2=\"96.6\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"130.9\" y1=\"189.0\" x2=\"130.9\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"165.1\" y1=\"189.0\" x2=\"165.1\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"199.4\" y1=\"189.0\" x2=\"199.4\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"189.0\" x2=\"208.0\" y2=\"189.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"152.1\" x2=\"208.0\" y2=\"152.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"115.2\" x2=\"208.0\" y2=\"115.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"78.3\" x2=\"208.0\" y2=\"78.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"41.4\" x2=\"208.0\" y2=\"41.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"189.0\" x2=\"209.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"218.0,189.0 209.0,193.1 209.0,184.9\" fill=\"#203746\"/><line x1=\"28.0\" y1=\"189.0\" x2=\"28.0\" y2=\"33.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"28.0,24.0 32.0,33.0 23.9,33.0\" fill=\"#203746\"/><line x1=\"28.0\" y1=\"185.0\" x2=\"28.0\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"62.3\" y1=\"185.0\" x2=\"62.3\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"96.6\" y1=\"185.0\" x2=\"96.6\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"130.9\" y1=\"185.0\" x2=\"130.9\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"165.1\" y1=\"185.0\" x2=\"165.1\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"199.4\" y1=\"185.0\" x2=\"199.4\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"189.0\" x2=\"32.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"152.1\" x2=\"32.0\" y2=\"152.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"115.2\" x2=\"32.0\" y2=\"115.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"78.3\" x2=\"32.0\" y2=\"78.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"41.4\" x2=\"32.0\" y2=\"41.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"216.0\" y=\"180.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"37.0\" y=\"32.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><circle cx=\"62.3\" cy=\"115.9\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"53.7\" cy=\"127.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"161.7\" cy=\"87.1\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"76.0\" cy=\"155.8\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"110.3\" cy=\"115.9\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"160.0\" cy=\"128.5\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"160.0\" cy=\"139.5\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"74.3\" cy=\"93.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"187.4\" cy=\"46.5\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"84.6\" cy=\"77.5\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"81.1\" cy=\"105.6\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"46.9\" cy=\"100.4\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"122.3\" cy=\"140.3\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"36.6\" cy=\"157.3\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><text x=\"118.0\" y=\"17.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">A</text><line x1=\"258.0\" y1=\"189.0\" x2=\"258.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"290.7\" y1=\"189.0\" x2=\"290.7\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"323.5\" y1=\"189.0\" x2=\"323.5\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"356.2\" y1=\"189.0\" x2=\"356.2\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"388.9\" y1=\"189.0\" x2=\"388.9\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"421.6\" y1=\"189.0\" x2=\"421.6\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"258.0\" y1=\"189.0\" x2=\"438.0\" y2=\"189.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"258.0\" y1=\"164.0\" x2=\"438.0\" y2=\"164.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"258.0\" y1=\"139.0\" x2=\"438.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"258.0\" y1=\"114.0\" x2=\"438.0\" y2=\"114.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"258.0\" y1=\"89.0\" x2=\"438.0\" y2=\"89.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"258.0\" y1=\"64.0\" x2=\"438.0\" y2=\"64.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"258.0\" y1=\"39.0\" x2=\"438.0\" y2=\"39.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"258.0\" y1=\"189.0\" x2=\"439.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"448.0,189.0 439.0,193.1 439.0,184.9\" fill=\"#203746\"/><line x1=\"258.0\" y1=\"189.0\" x2=\"258.0\" y2=\"33.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"258.0,24.0 262.1,33.0 253.9,33.0\" fill=\"#203746\"/><line x1=\"258.0\" y1=\"185.0\" x2=\"258.0\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"290.7\" y1=\"185.0\" x2=\"290.7\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"323.5\" y1=\"185.0\" x2=\"323.5\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"356.2\" y1=\"185.0\" x2=\"356.2\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"388.9\" y1=\"185.0\" x2=\"388.9\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"421.6\" y1=\"185.0\" x2=\"421.6\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"254.0\" y1=\"189.0\" x2=\"262.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"254.0\" y1=\"164.0\" x2=\"262.0\" y2=\"164.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"254.0\" y1=\"139.0\" x2=\"262.0\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"254.0\" y1=\"114.0\" x2=\"262.0\" y2=\"114.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"254.0\" y1=\"89.0\" x2=\"262.0\" y2=\"89.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"254.0\" y1=\"64.0\" x2=\"262.0\" y2=\"64.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"254.0\" y1=\"39.0\" x2=\"262.0\" y2=\"39.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"446.0\" y=\"180.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"267.0\" y=\"32.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><circle cx=\"274.4\" cy=\"49.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"290.7\" cy=\"59.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"307.1\" cy=\"79.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"323.5\" cy=\"84.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"339.8\" cy=\"104.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"356.2\" cy=\"109.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"372.5\" cy=\"129.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"388.9\" cy=\"134.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"405.3\" cy=\"154.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"421.6\" cy=\"164.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><text x=\"348.0\" y=\"17.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">B</text></svg></span><p>I vilket diagram är det linjära sambandet starkast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Styrkan avgörs av hur nära −1 eller 1 värdet ligger. Tecknet visar bara riktningen.</p></li><li><p class=\"facit-rubrik\">Jämför hur nära en linje punkterna ligger</p><p>I B ligger punkterna nästan på en fallande linje, så r ligger nära −1. I A är spridningen stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sambandet är starkast i diagram B.</p></div>",
+    "familj": "Uppskatta r från diagram",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Diagram B",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Diagram A",
+        "ratt": false,
+        "kommentar": "A stiger, men punkterna är spridda. Ett starkt samband kräver att punkterna ligger nära en linje, oavsett riktning."
+      },
+      {
+        "txt": "Diagram B",
+        "ratt": true
+      },
+      {
+        "txt": "Lika starka i båda",
+        "ratt": false,
+        "kommentar": "Punkterna i B ligger mycket närmare en linje än punkterna i A."
+      },
+      {
+        "txt": "Det går inte att avgöra, eftersom B har ett negativt samband",
+        "ratt": false,
+        "kommentar": "Ett negativt samband kan också vara starkt. Tecknet visar bara riktningen."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Spelar det någon roll för styrkan om punkterna stiger eller faller?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2269",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Elias har mätt längden och vikten hos 30 hundar. Korrelationskoefficienten mellan längd och vikt är \\(r=0{,}87\\).</p><p>Vad betyder det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Nära 1: starkt positivt samband. Nära −1: starkt negativt samband. Nära 0: inget linjärt samband.</p></li><li><p class=\"facit-rubrik\">\\(r=0{,}87\\) är positivt och ligger nära \\(1\\)</p><p>Vikten ökar oftast när längden ökar, men det finns undantag eftersom r inte är exakt 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Långa hundar väger oftast mer än korta hundar.</p></div>",
+    "familj": "Tolka och jämföra korrelationskoefficienter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Långa hundar väger oftast mer än korta hundar.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Alla långa hundar väger mer än alla korta hundar.",
+        "ratt": false,
+        "kommentar": "r = 0,87 är inte 1. Några punkter avviker, så det finns undantag."
+      },
+      {
+        "txt": "87 % av hundarna är tunga.",
+        "ratt": false,
+        "kommentar": "r är ingen andel. Det beskriver hur nära en rät linje punkterna ligger."
+      },
+      {
+        "txt": "Långa hundar väger oftast mer än korta hundar.",
+        "ratt": true
+      },
+      {
+        "txt": "Längre hundar väger mindre.",
+        "ratt": false,
+        "kommentar": "r är positivt, så vikten ökar oftast med längden."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Är r positivt eller negativt? Är det exakt 1?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2270",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Punktdiagrammet visar hur många år \\(x\\) fjorton personer har spelat gitarr och hur många låtar \\(y\\) de kan spela utantill.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" width=\"420\" height=\"290\" role=\"img\" aria-label=\"Punktdiagram med fjorton punkter som stiger åt höger men är ganska utspridda\" style=\"max-width:100%;height:auto\"><title>Punktdiagram med fjorton punkter som stiger åt höger men är ganska utspridda</title><rect width=\"420\" height=\"290\" fill=\"#fff\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"82.9\" y1=\"250.0\" x2=\"82.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"113.9\" y1=\"250.0\" x2=\"113.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.8\" y1=\"250.0\" x2=\"144.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"175.8\" y1=\"250.0\" x2=\"175.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"206.7\" y1=\"250.0\" x2=\"206.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"237.7\" y1=\"250.0\" x2=\"237.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.6\" y1=\"250.0\" x2=\"268.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"299.5\" y1=\"250.0\" x2=\"299.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"330.5\" y1=\"250.0\" x2=\"330.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"361.4\" y1=\"250.0\" x2=\"361.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"380.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"205.4\" x2=\"380.0\" y2=\"205.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"160.8\" x2=\"380.0\" y2=\"160.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"116.2\" x2=\"380.0\" y2=\"116.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"71.5\" x2=\"380.0\" y2=\"71.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"26.9\" x2=\"380.0\" y2=\"26.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"381.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"390.0,250.0 381.0,254.1 381.0,245.9\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"52.0,8.0 56.0,17.0 48.0,17.0\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"246.0\" x2=\"52.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"82.9\" y1=\"246.0\" x2=\"82.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"82.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"113.9\" y1=\"246.0\" x2=\"113.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"113.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"144.8\" y1=\"246.0\" x2=\"144.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"144.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"175.8\" y1=\"246.0\" x2=\"175.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"206.7\" y1=\"246.0\" x2=\"206.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"237.7\" y1=\"246.0\" x2=\"237.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"237.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"268.6\" y1=\"246.0\" x2=\"268.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"268.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"299.5\" y1=\"246.0\" x2=\"299.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"299.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"330.5\" y1=\"246.0\" x2=\"330.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"330.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><line x1=\"361.4\" y1=\"246.0\" x2=\"361.4\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"361.4\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"48.0\" y1=\"250.0\" x2=\"56.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"48.0\" y1=\"205.4\" x2=\"56.0\" y2=\"205.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"209.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"48.0\" y1=\"160.8\" x2=\"56.0\" y2=\"160.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"165.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"48.0\" y1=\"116.2\" x2=\"56.0\" y2=\"116.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"120.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"48.0\" y1=\"71.5\" x2=\"56.0\" y2=\"71.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"76.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"48.0\" y1=\"26.9\" x2=\"56.0\" y2=\"26.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"31.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><text x=\"388.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">år</text><text x=\"61.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">låtar</text><circle cx=\"197.4\" cy=\"89.4\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"86.0\" cy=\"116.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"178.9\" cy=\"178.6\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"123.2\" cy=\"134.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"222.2\" cy=\"62.6\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"324.3\" cy=\"125.1\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"296.5\" cy=\"44.8\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"342.9\" cy=\"62.6\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"349.1\" cy=\"89.4\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"262.4\" cy=\"107.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"55.1\" cy=\"178.6\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"216.0\" cy=\"116.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"58.2\" cy=\"160.8\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"110.8\" cy=\"196.5\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/></svg></span><p>Vilket värde på korrelationskoefficienten \\(r\\) passar bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Nära 1: starkt positivt samband. Nära −1: starkt negativt samband. Nära 0: inget linjärt samband.</p></li><li><p class=\"facit-rubrik\">Punkterna stiger men är spridda: \\(r\\) mellan \\(0\\) och \\(1\\)</p><p>Det finns ett tydligt positivt samband med en hel del spridning. r = 0,7 passar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> r = 0,7 passar bäst.</p></div>",
+    "familj": "Uppskatta r från diagram",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(r=0{,}7\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(r=-0{,}7\\)",
+        "ratt": false,
+        "kommentar": "Punkterna stiger åt höger, så r är positivt."
+      },
+      {
+        "txt": "\\(r=0{,}7\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(r=0{,}1\\)",
+        "ratt": false,
+        "kommentar": "Punkterna följer tydligt en stigande riktning. Ett r nära 0 skulle betyda att riktningen saknas."
+      },
+      {
+        "txt": "\\(r=1{,}7\\)",
+        "ratt": false,
+        "kommentar": "r kan aldrig vara större än 1."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Stiger punkterna? Ligger de nära en linje eller är de spridda?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2271",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Punktdiagrammet visar utomhustemperaturen \\(x\\) °C och antalet besökare \\(y\\) i en simhall inomhus under tolv dagar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" width=\"420\" height=\"290\" role=\"img\" aria-label=\"Punktdiagram med tolv punkter som faller svagt åt höger med stor spridning\" style=\"max-width:100%;height:auto\"><title>Punktdiagram med tolv punkter som faller svagt åt höger med stor spridning</title><rect width=\"420\" height=\"290\" fill=\"#fff\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"104.9\" y1=\"250.0\" x2=\"104.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"157.8\" y1=\"250.0\" x2=\"157.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"210.7\" y1=\"250.0\" x2=\"210.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"263.6\" y1=\"250.0\" x2=\"263.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"316.5\" y1=\"250.0\" x2=\"316.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"369.4\" y1=\"250.0\" x2=\"369.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"380.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"216.9\" x2=\"380.0\" y2=\"216.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"183.7\" x2=\"380.0\" y2=\"183.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"150.6\" x2=\"380.0\" y2=\"150.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"117.4\" x2=\"380.0\" y2=\"117.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"84.3\" x2=\"380.0\" y2=\"84.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"51.1\" x2=\"380.0\" y2=\"51.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"18.0\" x2=\"380.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"381.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"390.0,250.0 381.0,254.1 381.0,245.9\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"52.0,8.0 56.0,17.0 48.0,17.0\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"246.0\" x2=\"52.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"104.9\" y1=\"246.0\" x2=\"104.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"104.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"157.8\" y1=\"246.0\" x2=\"157.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"157.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"210.7\" y1=\"246.0\" x2=\"210.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"210.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"263.6\" y1=\"246.0\" x2=\"263.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"263.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"316.5\" y1=\"246.0\" x2=\"316.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"316.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"369.4\" y1=\"246.0\" x2=\"369.4\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"369.4\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"48.0\" y1=\"250.0\" x2=\"56.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"48.0\" y1=\"216.9\" x2=\"56.0\" y2=\"216.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"221.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50</text><line x1=\"48.0\" y1=\"183.7\" x2=\"56.0\" y2=\"183.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"188.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><line x1=\"48.0\" y1=\"150.6\" x2=\"56.0\" y2=\"150.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"155.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">150</text><line x1=\"48.0\" y1=\"117.4\" x2=\"56.0\" y2=\"117.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"121.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">200</text><line x1=\"48.0\" y1=\"84.3\" x2=\"56.0\" y2=\"84.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"88.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">250</text><line x1=\"48.0\" y1=\"51.1\" x2=\"56.0\" y2=\"51.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"55.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">300</text><line x1=\"48.0\" y1=\"18.0\" x2=\"56.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">350</text><text x=\"388.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">°C</text><text x=\"61.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">besökare</text><circle cx=\"274.2\" cy=\"86.9\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"136.6\" cy=\"95.6\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"358.8\" cy=\"96.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"62.6\" cy=\"93.6\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"189.5\" cy=\"66.4\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"337.7\" cy=\"128.7\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"126.1\" cy=\"33.9\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"147.2\" cy=\"59.1\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"284.8\" cy=\"123.4\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"136.6\" cy=\"69.7\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"136.6\" cy=\"92.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"83.7\" cy=\"92.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/></svg></span><p>Vilket påstående beskriver sambandet bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Nära 1: starkt positivt samband. Nära −1: starkt negativt samband. Nära 0: inget linjärt samband.</p></li><li><p class=\"facit-rubrik\">Punkterna faller svagt med stor spridning: \\(r\\) mellan \\(-1\\) och \\(0\\)</p><p>Varma dagar kommer det oftast färre besökare, men spridningen är stor. Sambandet är svagt och negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sambandet är svagt och negativt, r ≈ −0,5.</p></div>",
+    "familj": "Uppskatta r från diagram",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ett svagt negativt samband, \\(r\\approx-0{,}5\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Ett starkt negativt samband, \\(r\\approx-0{,}95\\)",
+        "ratt": false,
+        "kommentar": "Punkterna är ganska spridda kring en fallande linje. Ett starkt samband kräver att de ligger nära linjen."
+      },
+      {
+        "txt": "Ett svagt positivt samband, \\(r\\approx0{,}5\\)",
+        "ratt": false,
+        "kommentar": "Punkterna faller åt höger. Då är r negativt."
+      },
+      {
+        "txt": "Ett svagt negativt samband, \\(r\\approx-0{,}5\\)",
+        "ratt": true
+      },
+      {
+        "txt": "Inget samband alls, \\(r=0\\)",
+        "ratt": false,
+        "kommentar": "Det finns en svag fallande tendens, så r är inte 0."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Åt vilket håll lutar punkterna? Ligger de nära en linje?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2272",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett kafé har prövat olika priser på kanelbullar. I tabellen visas priset \\(x\\) kr och hur många bullar \\(y\\) som såldes per dag.</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (kr)</th><th scope=\"col\" style=\"text-align:center\">15</th><th scope=\"col\" style=\"text-align:center\">18</th><th scope=\"col\" style=\"text-align:center\">20</th><th scope=\"col\" style=\"text-align:center\">22</th><th scope=\"col\" style=\"text-align:center\">25</th><th scope=\"col\" style=\"text-align:center\">28</th><th scope=\"col\" style=\"text-align:center\">30</th><th scope=\"col\" style=\"text-align:center\">35</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(y\\) (st)</td><td style=\"text-align:center;white-space:nowrap\">210</td><td style=\"text-align:center;white-space:nowrap\">190</td><td style=\"text-align:center;white-space:nowrap\">185</td><td style=\"text-align:center;white-space:nowrap\">160</td><td style=\"text-align:center;white-space:nowrap\">150</td><td style=\"text-align:center;white-space:nowrap\">120</td><td style=\"text-align:center;white-space:nowrap\">115</td><td style=\"text-align:center;white-space:nowrap\">90</td></tr></tbody></table><p>Bestäm korrelationskoefficienten \\(r\\) för sambandet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för priset och de sålda bullarna</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv priset och de sålda bullarna i kolumnerna A och B</p><p>Skriv priserna i kolumn A: 15; 18; 20; 22; 25; 28; 30; 35. Skriv antalet bullar i kolumn B på samma rader: 210; 190; 185; 160; 150; 120; 115; 90.</p><p>Dra sedan med musen från A1 till B8 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-bulle-data.png\" alt=\"Kalkylbladet med priserna i kolumn A och antalet bullar i kolumn B. A1–B8 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Linjär som regressionsmodell</p><p>Välj <strong>Linjär</strong> i listan Regressionsmodell (1). GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = -6.2163x + 302.4688.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-bulle-regression.png\" alt=\"Analysfönstret för priset och de sålda bullarna med modellen Linjär. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-kk-bulle-ekvation.png\" alt=\"Listan Regressionsmodell med Linjär och ekvationen y = -6.2163x + 302.4688 inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Läs av korrelationskoefficienten \\(r\\)</p><p>Klicka på knappen Σx (3 i bilden ovan). Då visas en tabell med statistik, och korrelationskoefficienten står på raden r.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-bulle-r.png\" alt=\"Statistiktabellen för priset och de sålda bullarna med raden r inringad.\" loading=\"lazy\" style=\"width:100%;max-width:300px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">\\(r\\approx-0{,}9923\\) ligger nära \\(-1\\)</p><p>Sambandet är starkt och negativt: när priset höjs säljs färre bullar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Korrelationskoefficienten är r ≈ −0,9923.</p></div>",
+    "familj": "Korrelation i mätdata med digitala verktyg",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.992,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Gör en linjär regression i GeoGebra och visa statistiken med Σx.</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2273",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Diagrammen A, B och C visar tre olika datamaterial.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 630 215\" width=\"630\" height=\"215\" role=\"img\" aria-label=\"Tre punktdiagram. A: punkter utan mönster. B: punkter som faller med ganska stor spridning. C: punkter som faller och ligger nära en rät linje.\" style=\"max-width:100%;height:auto\"><title>Tre punktdiagram. A: punkter utan mönster. B: punkter som faller med ganska stor spridning. C: punkter som faller och ligger nära en rät linje.</title><rect width=\"630\" height=\"215\" fill=\"#fff\"/><line x1=\"28.0\" y1=\"189.0\" x2=\"28.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"59.0\" y1=\"189.0\" x2=\"59.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"89.9\" y1=\"189.0\" x2=\"89.9\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.9\" y1=\"189.0\" x2=\"120.9\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.9\" y1=\"189.0\" x2=\"151.9\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"182.8\" y1=\"189.0\" x2=\"182.8\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"189.0\" x2=\"188.0\" y2=\"189.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"159.0\" x2=\"188.0\" y2=\"159.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"129.0\" x2=\"188.0\" y2=\"129.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"99.0\" x2=\"188.0\" y2=\"99.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"69.0\" x2=\"188.0\" y2=\"69.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"39.0\" x2=\"188.0\" y2=\"39.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"189.0\" x2=\"189.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"198.0,189.0 189.0,193.1 189.0,184.9\" fill=\"#203746\"/><line x1=\"28.0\" y1=\"189.0\" x2=\"28.0\" y2=\"33.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"28.0,24.0 32.0,33.0 23.9,33.0\" fill=\"#203746\"/><line x1=\"28.0\" y1=\"185.0\" x2=\"28.0\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"59.0\" y1=\"185.0\" x2=\"59.0\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"89.9\" y1=\"185.0\" x2=\"89.9\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.9\" y1=\"185.0\" x2=\"120.9\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"151.9\" y1=\"185.0\" x2=\"151.9\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"182.8\" y1=\"185.0\" x2=\"182.8\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"189.0\" x2=\"32.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"159.0\" x2=\"32.0\" y2=\"159.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"129.0\" x2=\"32.0\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"99.0\" x2=\"32.0\" y2=\"99.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"69.0\" x2=\"32.0\" y2=\"69.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"39.0\" x2=\"32.0\" y2=\"39.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"180.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"37.0\" y=\"32.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><circle cx=\"43.5\" cy=\"134.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"53.8\" cy=\"74.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"64.1\" cy=\"69.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"79.6\" cy=\"114.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"89.9\" cy=\"79.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"100.3\" cy=\"54.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"105.4\" cy=\"64.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"120.9\" cy=\"129.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"131.2\" cy=\"99.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"136.4\" cy=\"89.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"151.9\" cy=\"119.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"162.2\" cy=\"104.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"167.4\" cy=\"44.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"177.7\" cy=\"109.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><text x=\"108.0\" y=\"17.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">A</text><line x1=\"238.0\" y1=\"189.0\" x2=\"238.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.5\" y1=\"189.0\" x2=\"268.5\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"299.0\" y1=\"189.0\" x2=\"299.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"329.4\" y1=\"189.0\" x2=\"329.4\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"359.9\" y1=\"189.0\" x2=\"359.9\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"390.4\" y1=\"189.0\" x2=\"390.4\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"238.0\" y1=\"189.0\" x2=\"398.0\" y2=\"189.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"238.0\" y1=\"161.6\" x2=\"398.0\" y2=\"161.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"238.0\" y1=\"134.3\" x2=\"398.0\" y2=\"134.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"238.0\" y1=\"106.9\" x2=\"398.0\" y2=\"106.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"238.0\" y1=\"79.6\" x2=\"398.0\" y2=\"79.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"238.0\" y1=\"52.2\" x2=\"398.0\" y2=\"52.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"238.0\" y1=\"189.0\" x2=\"399.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"408.0,189.0 399.0,193.1 399.0,184.9\" fill=\"#203746\"/><line x1=\"238.0\" y1=\"189.0\" x2=\"238.0\" y2=\"33.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"238.0,24.0 242.1,33.0 233.9,33.0\" fill=\"#203746\"/><line x1=\"238.0\" y1=\"185.0\" x2=\"238.0\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"268.5\" y1=\"185.0\" x2=\"268.5\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"299.0\" y1=\"185.0\" x2=\"299.0\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"329.4\" y1=\"185.0\" x2=\"329.4\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"359.9\" y1=\"185.0\" x2=\"359.9\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"390.4\" y1=\"185.0\" x2=\"390.4\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"234.0\" y1=\"189.0\" x2=\"242.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"234.0\" y1=\"161.6\" x2=\"242.0\" y2=\"161.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"234.0\" y1=\"134.3\" x2=\"242.0\" y2=\"134.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"234.0\" y1=\"106.9\" x2=\"242.0\" y2=\"106.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"234.0\" y1=\"79.6\" x2=\"242.0\" y2=\"79.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"234.0\" y1=\"52.2\" x2=\"242.0\" y2=\"52.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"406.0\" y=\"180.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"247.0\" y=\"32.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><circle cx=\"334.0\" cy=\"99.2\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"309.6\" cy=\"104.7\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"379.7\" cy=\"89.6\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"349.2\" cy=\"88.2\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"385.8\" cy=\"153.4\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"347.7\" cy=\"101.5\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"257.8\" cy=\"96.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"294.4\" cy=\"70.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"350.8\" cy=\"112.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"323.3\" cy=\"88.2\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"283.7\" cy=\"50.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"324.9\" cy=\"81.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"347.7\" cy=\"99.6\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"305.0\" cy=\"45.4\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><text x=\"318.0\" y=\"17.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">B</text><line x1=\"448.0\" y1=\"189.0\" x2=\"448.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"477.6\" y1=\"189.0\" x2=\"477.6\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"507.3\" y1=\"189.0\" x2=\"507.3\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"536.9\" y1=\"189.0\" x2=\"536.9\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"566.5\" y1=\"189.0\" x2=\"566.5\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"596.1\" y1=\"189.0\" x2=\"596.1\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"448.0\" y1=\"189.0\" x2=\"608.0\" y2=\"189.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"448.0\" y1=\"159.9\" x2=\"608.0\" y2=\"159.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"448.0\" y1=\"130.9\" x2=\"608.0\" y2=\"130.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"448.0\" y1=\"101.8\" x2=\"608.0\" y2=\"101.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"448.0\" y1=\"72.8\" x2=\"608.0\" y2=\"72.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"448.0\" y1=\"43.7\" x2=\"608.0\" y2=\"43.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"448.0\" y1=\"189.0\" x2=\"609.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"618.0,189.0 609.0,193.1 609.0,184.9\" fill=\"#203746\"/><line x1=\"448.0\" y1=\"189.0\" x2=\"448.0\" y2=\"33.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"448.0,24.0 452.1,33.0 443.9,33.0\" fill=\"#203746\"/><line x1=\"448.0\" y1=\"185.0\" x2=\"448.0\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"477.6\" y1=\"185.0\" x2=\"477.6\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"507.3\" y1=\"185.0\" x2=\"507.3\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"536.9\" y1=\"185.0\" x2=\"536.9\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"566.5\" y1=\"185.0\" x2=\"566.5\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"596.1\" y1=\"185.0\" x2=\"596.1\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"444.0\" y1=\"189.0\" x2=\"452.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"444.0\" y1=\"159.9\" x2=\"452.0\" y2=\"159.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"444.0\" y1=\"130.9\" x2=\"452.0\" y2=\"130.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"444.0\" y1=\"101.8\" x2=\"452.0\" y2=\"101.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"444.0\" y1=\"72.8\" x2=\"452.0\" y2=\"72.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"444.0\" y1=\"43.7\" x2=\"452.0\" y2=\"43.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"616.0\" y=\"180.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"457.0\" y=\"32.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><circle cx=\"477.6\" cy=\"43.7\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"495.4\" cy=\"63.1\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"507.3\" cy=\"67.9\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"519.1\" cy=\"92.1\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"536.9\" cy=\"101.8\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"554.7\" cy=\"130.9\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"566.5\" cy=\"135.7\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"596.1\" cy=\"159.9\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><text x=\"528.0\" y=\"17.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">C</text></svg></span><p>Vilket diagram passar till \\(r\\approx-0{,}6\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Nära 1: starkt positivt samband. Nära −1: starkt negativt samband. Nära 0: inget linjärt samband.</p></li><li><p class=\"facit-rubrik\">\\(r\\approx-0{,}6\\): fallande punkter med märkbar spridning</p><p>A saknar mönster (r ≈ 0). C ligger nästan på en linje (r nära −1). B faller med spridning och passar r ≈ −0,6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diagram B passar till r ≈ −0,6.</p></div>",
+    "familj": "Uppskatta r från diagram",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Diagram B",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Diagram A",
+        "ratt": false,
+        "kommentar": "Punkterna i A har inget mönster. Där är r nära 0."
+      },
+      {
+        "txt": "Diagram B",
+        "ratt": true
+      },
+      {
+        "txt": "Diagram C",
+        "ratt": false,
+        "kommentar": "Punkterna i C ligger mycket nära en fallande linje. Där är r nära −1."
+      },
+      {
+        "txt": "Inget av diagrammen",
+        "ratt": false,
+        "kommentar": "B faller åt höger med en hel del spridning. Det passar r ≈ −0,6."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ska punkterna stiga eller falla? Ska de ligga nära en linje?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2274",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För eleverna i en klass är korrelationskoefficienten mellan längd \\(x\\) och skostorlek \\(y\\) lika med \\(r=0{,}8\\). Josef ritar diagrammet igen med skostorleken på x-axeln och längden på y-axeln.</p><p>Vilket värde får \\(r\\) nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(r\\) mäter hur nära en rät linje punkterna ligger</p><p>När axlarna byter plats speglas punkterna i linjen y = x. De ligger lika nära en rät linje som förut.</p></li><li><p class=\"facit-rubrik\">Riktningen är densamma</p><p>Längre elever har fortfarande oftast större skor, så sambandet är fortfarande positivt. r = 0,8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> r är fortfarande 0,8.</p></div>",
+    "familj": "Tolka och jämföra korrelationskoefficienter",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ändras hur nära en linje punkterna ligger när axlarna byter plats?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2275",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vid bränder i en stad är korrelationskoefficienten mellan antalet brandmän som kommer till branden och kostnaden för skadorna \\(r=0{,}8\\).</p><p>Vilken förklaring är rimligast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(r\\) visar ett samband, inte en orsak</p><p>r = 0,8 betyder att skadorna oftast är dyra när många brandmän kommer. Det säger inte vad som orsakar vad.</p></li><li><p class=\"facit-rubrik\">Leta efter något som påverkar båda</p><p>En stor brand gör stora skador. Den kräver också många brandmän. Brandens storlek förklarar sambandet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stora bränder ger stora skador och kräver fler brandmän.</p></div>",
+    "familj": "Tolka och jämföra korrelationskoefficienter",
+    "formaga": [
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Stora bränder ger stora skador och kräver fler brandmän.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Brandmännen orsakar skadorna.",
+        "ratt": false,
+        "kommentar": "En korrelation visar inte orsak. Brandens storlek påverkar båda."
+      },
+      {
+        "txt": "Färre brandmän skulle ge mindre skador.",
+        "ratt": false,
+        "kommentar": "Det skulle betyda att brandmännen orsakar skadorna. Det visar inte korrelationen."
+      },
+      {
+        "txt": "Stora bränder ger stora skador och kräver fler brandmän.",
+        "ratt": true
+      },
+      {
+        "txt": "Det är en slump, eftersom r = 0,8 är ett svagt samband.",
+        "ratt": false,
+        "kommentar": "r = 0,8 ligger nära 1. Det är ett ganska starkt samband."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Finns det något som påverkar både antalet brandmän och skadorna?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2276",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Lina har antecknat hur många personer \\(x\\) som kom på åtta kalas och hur många liter dricka \\(y\\) som gick åt.</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (personer)</th><th scope=\"col\" style=\"text-align:center\">9</th><th scope=\"col\" style=\"text-align:center\">12</th><th scope=\"col\" style=\"text-align:center\">15</th><th scope=\"col\" style=\"text-align:center\">18</th><th scope=\"col\" style=\"text-align:center\">22</th><th scope=\"col\" style=\"text-align:center\">25</th><th scope=\"col\" style=\"text-align:center\">27</th><th scope=\"col\" style=\"text-align:center\">30</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(y\\) (liter)</td><td style=\"text-align:center;white-space:nowrap\">18</td><td style=\"text-align:center;white-space:nowrap\">20</td><td style=\"text-align:center;white-space:nowrap\">22</td><td style=\"text-align:center;white-space:nowrap\">26</td><td style=\"text-align:center;white-space:nowrap\">25</td><td style=\"text-align:center;white-space:nowrap\">31</td><td style=\"text-align:center;white-space:nowrap\">35</td><td style=\"text-align:center;white-space:nowrap\">38</td></tr></tbody></table><p>Bestäm korrelationskoefficienten \\(r\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för gästerna och drickan</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv gästerna och drickan i kolumnerna A och B</p><p>Skriv antalet personer i kolumn A: 9; 12; 15; 18; 22; 25; 27; 30. Skriv antalet liter i kolumn B på samma rader: 18; 20; 22; 26; 25; 31; 35; 38.</p><p>Dra sedan med musen från A1 till B8 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-kalas-data.png\" alt=\"Kalkylbladet med antalet personer i kolumn A och antalet liter i kolumn B. A1–B8 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Linjär som regressionsmodell</p><p>Välj <strong>Linjär</strong> i listan Regressionsmodell (1). GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = 0.9291x + 8.5249.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-kalas-regression.png\" alt=\"Analysfönstret för gästerna och drickan med modellen Linjär. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-kk-kalas-ekvation.png\" alt=\"Listan Regressionsmodell med Linjär och ekvationen y = 0.9291x + 8.5249 inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Läs av korrelationskoefficienten \\(r\\)</p><p>Klicka på knappen Σx (3 i bilden ovan). Då visas en tabell med statistik, och korrelationskoefficienten står på raden r.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-kalas-r.png\" alt=\"Statistiktabellen för gästerna och drickan med raden r inringad.\" loading=\"lazy\" style=\"width:100%;max-width:300px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">\\(r\\approx0{,}9677\\) ligger nära \\(1\\)</p><p>Sambandet är starkt och positivt: fler gäster hänger ihop med mer dricka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Korrelationskoefficienten är r ≈ 0,9677.</p></div>",
+    "familj": "Korrelation i mätdata med digitala verktyg",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.968,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Gör en linjär regression i GeoGebra och visa statistiken med Σx.</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2277",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I tabellen visas längden \\(x\\) cm för åtta pappor och längden \\(y\\) cm för deras vuxna söner.</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (cm)</th><th scope=\"col\" style=\"text-align:center\">160</th><th scope=\"col\" style=\"text-align:center\">165</th><th scope=\"col\" style=\"text-align:center\">170</th><th scope=\"col\" style=\"text-align:center\">172</th><th scope=\"col\" style=\"text-align:center\">175</th><th scope=\"col\" style=\"text-align:center\">180</th><th scope=\"col\" style=\"text-align:center\">185</th><th scope=\"col\" style=\"text-align:center\">190</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(y\\) (cm)</td><td style=\"text-align:center;white-space:nowrap\">163</td><td style=\"text-align:center;white-space:nowrap\">170</td><td style=\"text-align:center;white-space:nowrap\">168</td><td style=\"text-align:center;white-space:nowrap\">178</td><td style=\"text-align:center;white-space:nowrap\">172</td><td style=\"text-align:center;white-space:nowrap\">181</td><td style=\"text-align:center;white-space:nowrap\">179</td><td style=\"text-align:center;white-space:nowrap\">188</td></tr></tbody></table><p>Hur starkt är sambandet? Bestäm korrelationskoefficienten \\(r\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för pappornas och sönernas längder</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv pappornas och sönernas längder i kolumnerna A och B</p><p>Skriv pappornas längder i kolumn A: 160; 165; 170; 172; 175; 180; 185; 190. Skriv sönernas längder i kolumn B på samma rader: 163; 170; 168; 178; 172; 181; 179; 188.</p><p>Dra sedan med musen från A1 till B8 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-langd-data.png\" alt=\"Kalkylbladet med pappornas längder i kolumn A och sönernas längder i kolumn B. A1–B8 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Linjär som regressionsmodell</p><p>Välj <strong>Linjär</strong> i listan Regressionsmodell (1). GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = 0.7355x + 46.4425.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-langd-regression.png\" alt=\"Analysfönstret för pappornas och sönernas längder med modellen Linjär. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-kk-langd-ekvation.png\" alt=\"Listan Regressionsmodell med Linjär och ekvationen y = 0.7355x + 46.4425 inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Läs av korrelationskoefficienten \\(r\\)</p><p>Klicka på knappen Σx (3 i bilden ovan). Då visas en tabell med statistik, och korrelationskoefficienten står på raden r.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-langd-r.png\" alt=\"Statistiktabellen för pappornas och sönernas längder med raden r inringad.\" loading=\"lazy\" style=\"width:100%;max-width:300px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">\\(r\\approx0{,}9155\\) ligger nära \\(1\\)</p><p>Sambandet är starkt och positivt: långa pappor har oftast långa söner, men det finns undantag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Korrelationskoefficienten är r ≈ 0,9155.</p></div>",
+    "familj": "Korrelation i mätdata med digitala verktyg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.915,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Gör en linjär regression i GeoGebra och visa statistiken med Σx.</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2278",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För tio elever är korrelationskoefficienten mellan antalet timmar \\(x\\) som de övade inför ett körprov och antalet fel \\(y\\) på provet \\(r=-0{,}9\\).</p><p>Elin säger: ”Sambandet är svagt eftersom \\(r\\) är negativt.” Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Styrkan avgörs av hur nära \\(-1\\) eller \\(1\\) värdet ligger</p><p>−0,9 ligger nära −1, så sambandet är starkt.</p></li><li><p class=\"facit-rubrik\">Tecknet visar riktningen: \\(r\\lt 0\\)</p><p>När x ökar minskar y oftast. Den som övade mer gjorde oftast färre fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elin har fel: sambandet är starkt och negativt.</p></div>",
+    "familj": "Tolka och jämföra korrelationskoefficienter",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Elin har fel. Sambandet är starkt, och antalet fel minskar oftast när övningstiden ökar.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Elin har rätt. Ett negativt r betyder alltid ett svagt samband.",
+        "ratt": false,
+        "kommentar": "Styrkan avgörs av hur nära −1 eller 1 r ligger. −0,9 ligger nära −1."
+      },
+      {
+        "txt": "Elin har fel. Sambandet är starkt, och fler övningstimmar ger fler fel.",
+        "ratt": false,
+        "kommentar": "Negativt r betyder att y minskar när x ökar: färre fel."
+      },
+      {
+        "txt": "Elin har fel. Sambandet är starkt, och antalet fel minskar oftast när övningstiden ökar.",
+        "ratt": true
+      },
+      {
+        "txt": "Det går inte att avgöra utan att se diagrammet.",
+        "ratt": false,
+        "kommentar": "r = −0,9 räcker för att se att sambandet är starkt och negativt."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad visar tecknet, och vad visar avståndet till −1 eller 1?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2279",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Diagrammen A och B visar samma sju mätpunkter, men med olika skala på y-axeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 215\" width=\"500\" height=\"215\" role=\"img\" aria-label=\"Två punktdiagram med samma sju punkter. I A går y-axeln till 30 och punkterna stiger brant. I B går y-axeln till 120 och punkterna ser nästan platta ut.\" style=\"max-width:100%;height:auto\"><title>Två punktdiagram med samma sju punkter. I A går y-axeln till 30 och punkterna stiger brant. I B går y-axeln till 120 och punkterna ser nästan platta ut.</title><rect width=\"500\" height=\"215\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"175.0\" x2=\"46.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"69.9\" y1=\"175.0\" x2=\"69.9\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"93.9\" y1=\"175.0\" x2=\"93.9\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"117.8\" y1=\"175.0\" x2=\"117.8\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"141.8\" y1=\"175.0\" x2=\"141.8\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"165.7\" y1=\"175.0\" x2=\"165.7\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"189.7\" y1=\"175.0\" x2=\"189.7\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"213.6\" y1=\"175.0\" x2=\"213.6\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"175.0\" x2=\"228.0\" y2=\"175.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"151.5\" x2=\"228.0\" y2=\"151.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"128.0\" x2=\"228.0\" y2=\"128.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"104.5\" x2=\"228.0\" y2=\"104.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"81.0\" x2=\"228.0\" y2=\"81.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"57.5\" x2=\"228.0\" y2=\"57.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"34.0\" x2=\"228.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"175.0\" x2=\"229.0\" y2=\"175.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"238.0,175.0 229.0,179.1 229.0,170.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"175.0\" x2=\"46.0\" y2=\"33.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,24.0 50.0,33.0 42.0,33.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"171.0\" x2=\"46.0\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"69.9\" y1=\"171.0\" x2=\"69.9\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"69.9\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"93.9\" y1=\"171.0\" x2=\"93.9\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"93.9\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"117.8\" y1=\"171.0\" x2=\"117.8\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"117.8\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"141.8\" y1=\"171.0\" x2=\"141.8\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"141.8\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"165.7\" y1=\"171.0\" x2=\"165.7\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"165.7\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"189.7\" y1=\"171.0\" x2=\"189.7\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"189.7\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"213.6\" y1=\"171.0\" x2=\"213.6\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"213.6\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"42.0\" y1=\"175.0\" x2=\"50.0\" y2=\"175.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"151.5\" x2=\"50.0\" y2=\"151.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"156.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"42.0\" y1=\"128.0\" x2=\"50.0\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"132.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"42.0\" y1=\"104.5\" x2=\"50.0\" y2=\"104.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"109.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"42.0\" y1=\"81.0\" x2=\"50.0\" y2=\"81.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"85.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"57.5\" x2=\"50.0\" y2=\"57.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"62.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"42.0\" y1=\"34.0\" x2=\"50.0\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"38.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><text x=\"236.0\" y=\"166.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"32.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><circle cx=\"69.9\" cy=\"128.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"93.9\" cy=\"109.2\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"117.8\" cy=\"113.9\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"141.8\" cy=\"90.4\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"165.7\" cy=\"76.3\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"189.7\" cy=\"81.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"213.6\" cy=\"57.5\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><text x=\"137.0\" y=\"17.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">A</text><line x1=\"296.0\" y1=\"175.0\" x2=\"296.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"319.9\" y1=\"175.0\" x2=\"319.9\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"343.9\" y1=\"175.0\" x2=\"343.9\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"367.8\" y1=\"175.0\" x2=\"367.8\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"391.8\" y1=\"175.0\" x2=\"391.8\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"415.7\" y1=\"175.0\" x2=\"415.7\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"439.7\" y1=\"175.0\" x2=\"439.7\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"463.6\" y1=\"175.0\" x2=\"463.6\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"296.0\" y1=\"175.0\" x2=\"478.0\" y2=\"175.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"296.0\" y1=\"151.5\" x2=\"478.0\" y2=\"151.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"296.0\" y1=\"128.0\" x2=\"478.0\" y2=\"128.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"296.0\" y1=\"104.5\" x2=\"478.0\" y2=\"104.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"296.0\" y1=\"81.0\" x2=\"478.0\" y2=\"81.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"296.0\" y1=\"57.5\" x2=\"478.0\" y2=\"57.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"296.0\" y1=\"34.0\" x2=\"478.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"296.0\" y1=\"175.0\" x2=\"479.0\" y2=\"175.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"488.0,175.0 479.0,179.1 479.0,170.9\" fill=\"#203746\"/><line x1=\"296.0\" y1=\"175.0\" x2=\"296.0\" y2=\"33.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"296.0,24.0 300.1,33.0 291.9,33.0\" fill=\"#203746\"/><line x1=\"296.0\" y1=\"171.0\" x2=\"296.0\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"319.9\" y1=\"171.0\" x2=\"319.9\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"319.9\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"343.9\" y1=\"171.0\" x2=\"343.9\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"343.9\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"367.8\" y1=\"171.0\" x2=\"367.8\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"367.8\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"391.8\" y1=\"171.0\" x2=\"391.8\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"391.8\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"415.7\" y1=\"171.0\" x2=\"415.7\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"415.7\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"439.7\" y1=\"171.0\" x2=\"439.7\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"439.7\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"463.6\" y1=\"171.0\" x2=\"463.6\" y2=\"179.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"463.6\" y=\"193.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"292.0\" y1=\"175.0\" x2=\"300.0\" y2=\"175.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"292.0\" y1=\"151.5\" x2=\"300.0\" y2=\"151.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"288.0\" y=\"156.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"292.0\" y1=\"128.0\" x2=\"300.0\" y2=\"128.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"288.0\" y=\"132.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"292.0\" y1=\"104.5\" x2=\"300.0\" y2=\"104.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"288.0\" y=\"109.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><line x1=\"292.0\" y1=\"81.0\" x2=\"300.0\" y2=\"81.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"288.0\" y=\"85.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><line x1=\"292.0\" y1=\"57.5\" x2=\"300.0\" y2=\"57.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"288.0\" y=\"62.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><line x1=\"292.0\" y1=\"34.0\" x2=\"300.0\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"288.0\" y=\"38.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">120</text><text x=\"486.0\" y=\"166.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"305.0\" y=\"32.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><circle cx=\"319.9\" cy=\"163.2\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"343.9\" cy=\"158.6\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"367.8\" cy=\"159.7\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"391.8\" cy=\"153.8\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"415.7\" cy=\"150.3\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"439.7\" cy=\"151.5\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"463.6\" cy=\"145.6\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><text x=\"387.0\" y=\"17.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">B</text></svg></span><p>Vilket påstående om korrelationskoefficienten \\(r\\) stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(r\\) räknas från mätvärdena</p><p>Diagrammen visar samma tal. Skalan ändrar bara hur bilden ser ut.</p></li><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Punkterna ligger lika nära en stigande linje i båda diagrammen, så r är detsamma, nära 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> r är lika stort i båda diagrammen.</p></div>",
+    "familj": "Uppskatta r från diagram",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "r är lika stort i båda diagrammen.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "r är större i A, eftersom punkterna stiger brantare där.",
+        "ratt": false,
+        "kommentar": "Skalan ändrar bara bilden. Punkterna är desamma, så r är detsamma."
+      },
+      {
+        "txt": "r är större i B, eftersom punkterna ligger tätare där.",
+        "ratt": false,
+        "kommentar": "Punkterna ser tätare ut bara för att y-axeln har en större skala."
+      },
+      {
+        "txt": "r är lika stort i båda diagrammen.",
+        "ratt": true
+      },
+      {
+        "txt": "r är nära 0 i B, eftersom punkterna nästan inte lutar där.",
+        "ratt": false,
+        "kommentar": "r beror inte på lutningen, bara på hur nära en linje punkterna ligger."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Är det några andra tal i B än i A?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2280",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För sambandet mellan \\(x\\) och \\(y\\) är korrelationskoefficienten \\(r=0{,}92\\). Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Nära 1: starkt positivt samband. Nära −1: starkt negativt samband. Nära 0: inget linjärt samband.</p></li><li><p class=\"facit-rubrik\">\\(r\\) är inte lutningen \\(k\\)</p><p>r = 0,92 säger att punkterna ligger nära en stigande linje. Linjen kan vara brant eller flack, r säger inget om hur mycket y ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkterna ligger nära en stigande rät linje.</p></div>",
+    "familj": "Tolka och jämföra korrelationskoefficienter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Punkterna ligger nära en stigande rät linje.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(y\\) ökar med 0,92 när \\(x\\) ökar med 1.",
+        "ratt": false,
+        "kommentar": "Det beskriver lutningen k i en modell y = kx + m, inte r."
+      },
+      {
+        "txt": "Punkterna ligger exakt på en rät linje.",
+        "ratt": false,
+        "kommentar": "Då skulle r vara 1. Med r = 0,92 finns det en viss spridning."
+      },
+      {
+        "txt": "Punkterna ligger nära en stigande rät linje.",
+        "ratt": true
+      },
+      {
+        "txt": "92 % av punkterna ligger på en rät linje.",
+        "ratt": false,
+        "kommentar": "r är ingen andel av punkterna."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad mäter r? Är det samma sak som lutningen?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2281",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Tre undersökningar gav korrelationskoefficienterna \\(r=0{,}45\\), \\(r=-0{,}82\\) och \\(r=0{,}79\\).</p><p>Vilken ordning går från starkast till svagast linjärt samband?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ju närmare \\(-1\\) eller \\(1\\), desto starkare samband</p><p>Jämför avstånden till 0: 0,82, 0,79 och 0,45.</p></li><li><p class=\"facit-rubrik\">Ordna efter avståndet till 0</p><p>−0,82 visar det starkaste sambandet, sedan 0,79 och sist 0,45.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ordningen är −0,82, 0,79, 0,45.</p></div>",
+    "familj": "Tolka och jämföra korrelationskoefficienter",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(-0{,}82,\\ 0{,}79,\\ 0{,}45\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(0{,}79,\\ 0{,}45,\\ -0{,}82\\)",
+        "ratt": false,
+        "kommentar": "Negativa värden kan också visa starka samband. −0,82 ligger längst från 0."
+      },
+      {
+        "txt": "\\(-0{,}82,\\ 0{,}79,\\ 0{,}45\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(0{,}45,\\ 0{,}79,\\ -0{,}82\\)",
+        "ratt": false,
+        "kommentar": "Det är ordningen från svagast till starkast."
+      },
+      {
+        "txt": "\\(0{,}79,\\ -0{,}82,\\ 0{,}45\\)",
+        "ratt": false,
+        "kommentar": "−0,82 ligger 0,82 från 0, längre än 0,79. Det visar det starkaste sambandet."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tecknet visar riktningen. Vilket värde ligger längst från 0?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2282",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Sju elever har angett hur många böcker \\(x\\) de läste under sommarlovet. I tabellen visas också deras poäng \\(y\\) på ett läsprov i augusti.</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (böcker)</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th><th scope=\"col\" style=\"text-align:center\">6</th><th scope=\"col\" style=\"text-align:center\">7</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(y\\) (poäng)</td><td style=\"text-align:center;white-space:nowrap\">12</td><td style=\"text-align:center;white-space:nowrap\">20</td><td style=\"text-align:center;white-space:nowrap\">11</td><td style=\"text-align:center;white-space:nowrap\">22</td><td style=\"text-align:center;white-space:nowrap\">15</td><td style=\"text-align:center;white-space:nowrap\">24</td><td style=\"text-align:center;white-space:nowrap\">17</td></tr></tbody></table><p>Bestäm korrelationskoefficienten \\(r\\) och beskriv sambandet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för böckerna och poängen</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv böckerna och poängen i kolumnerna A och B</p><p>Skriv antalet böcker i kolumn A: 1; 2; 3; 4; 5; 6; 7. Skriv poängen i kolumn B på samma rader: 12; 20; 11; 22; 15; 24; 17.</p><p>Dra sedan med musen från A1 till B7 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-bocker-data.png\" alt=\"Kalkylbladet med antalet böcker i kolumn A och poängen i kolumn B. A1–B7 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Linjär som regressionsmodell</p><p>Välj <strong>Linjär</strong> i listan Regressionsmodell (1). GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = 0.9643x + 13.4286.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-bocker-regression.png\" alt=\"Analysfönstret för böckerna och poängen med modellen Linjär. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-kk-bocker-ekvation.png\" alt=\"Listan Regressionsmodell med Linjär och ekvationen y = 0.9643x + 13.4286 inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Läs av korrelationskoefficienten \\(r\\)</p><p>Klicka på knappen Σx (3 i bilden ovan). Då visas en tabell med statistik, och korrelationskoefficienten står på raden r.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-bocker-r.png\" alt=\"Statistiktabellen för böckerna och poängen med raden r inringad.\" loading=\"lazy\" style=\"width:100%;max-width:300px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">\\(r\\approx0{,}4202\\) ligger närmare \\(0\\) än \\(1\\)</p><p>Sambandet är svagt och positivt. De som läste fler böcker fick oftast lite fler poäng, men spridningen är stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> r ≈ 0,4202. Sambandet är svagt och positivt.</p></div>",
+    "familj": "Korrelation i mätdata med digitala verktyg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.42,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Gör en linjär regression i GeoGebra och visa statistiken med Σx.</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2283",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Punktdiagrammet visar höjden \\(y\\) m för en boll \\(x\\) s efter att den kastades uppåt. Korrelationskoefficienten är \\(r\\approx-0{,}31\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" width=\"420\" height=\"290\" role=\"img\" aria-label=\"Punktdiagram med tio punkter som först stiger och sedan faller i en båge\" style=\"max-width:100%;height:auto\"><title>Punktdiagram med tio punkter som först stiger och sedan faller i en båge</title><rect width=\"420\" height=\"290\" fill=\"#fff\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"85.6\" y1=\"250.0\" x2=\"85.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"119.3\" y1=\"250.0\" x2=\"119.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"152.9\" y1=\"250.0\" x2=\"152.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"186.6\" y1=\"250.0\" x2=\"186.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"220.2\" y1=\"250.0\" x2=\"220.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"253.8\" y1=\"250.0\" x2=\"253.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"287.5\" y1=\"250.0\" x2=\"287.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"321.1\" y1=\"250.0\" x2=\"321.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"354.8\" y1=\"250.0\" x2=\"354.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"380.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"207.0\" x2=\"380.0\" y2=\"207.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"164.1\" x2=\"380.0\" y2=\"164.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"121.1\" x2=\"380.0\" y2=\"121.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"78.1\" x2=\"380.0\" y2=\"78.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"35.2\" x2=\"380.0\" y2=\"35.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"381.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"390.0,250.0 381.0,254.1 381.0,245.9\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"52.0,8.0 56.0,17.0 48.0,17.0\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"246.0\" x2=\"52.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"85.6\" y1=\"246.0\" x2=\"85.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"85.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,2</text><line x1=\"119.3\" y1=\"246.0\" x2=\"119.3\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"119.3\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,4</text><line x1=\"152.9\" y1=\"246.0\" x2=\"152.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"152.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,6</text><line x1=\"186.6\" y1=\"246.0\" x2=\"186.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"186.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,8</text><line x1=\"220.2\" y1=\"246.0\" x2=\"220.2\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"220.2\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"253.8\" y1=\"246.0\" x2=\"253.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"253.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1,2</text><line x1=\"287.5\" y1=\"246.0\" x2=\"287.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"287.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1,4</text><line x1=\"321.1\" y1=\"246.0\" x2=\"321.1\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"321.1\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1,6</text><line x1=\"354.8\" y1=\"246.0\" x2=\"354.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"354.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1,8</text><line x1=\"48.0\" y1=\"250.0\" x2=\"56.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"48.0\" y1=\"207.0\" x2=\"56.0\" y2=\"207.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"211.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"48.0\" y1=\"164.1\" x2=\"56.0\" y2=\"164.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"168.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"48.0\" y1=\"121.1\" x2=\"56.0\" y2=\"121.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"125.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"48.0\" y1=\"78.1\" x2=\"56.0\" y2=\"78.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"82.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"48.0\" y1=\"35.2\" x2=\"56.0\" y2=\"35.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"39.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"388.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">s</text><text x=\"61.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">m</text><circle cx=\"52.0\" cy=\"185.6\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"85.6\" cy=\"125.4\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"119.3\" cy=\"82.4\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"152.9\" cy=\"56.7\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"186.6\" cy=\"43.8\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"220.2\" cy=\"52.4\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"253.8\" cy=\"78.1\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"287.5\" cy=\"116.8\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"321.1\" cy=\"172.7\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"354.8\" cy=\"250.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/></svg></span><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(r\\) mäter bara linjära samband</p><p>r nära 0 betyder att punkterna inte ligger nära en rät linje. Det kan ändå finnas ett annat samband.</p></li><li><p class=\"facit-rubrik\">Titta på diagrammet</p><p>Bollen stiger och faller. Höjden beror tydligt på tiden, men punkterna bildar en båge, inte en rät linje.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ett tydligt samband som inte är linjärt.</p></div>",
+    "familj": "Uppskatta r från diagram",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Det finns ett tydligt samband, men det är inte linjärt.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Det finns inget samband mellan tiden och höjden.",
+        "ratt": false,
+        "kommentar": "Höjden beror tydligt på tiden. r mäter bara hur nära en rät linje punkterna ligger."
+      },
+      {
+        "txt": "Det finns ett tydligt samband, men det är inte linjärt.",
+        "ratt": true
+      },
+      {
+        "txt": "Sambandet är starkt och linjärt.",
+        "ratt": false,
+        "kommentar": "Punkterna bildar en båge, inte en rät linje."
+      },
+      {
+        "txt": "Mätningen måste vara fel, eftersom r är nära 0.",
+        "ratt": false,
+        "kommentar": "Mätningen kan mycket väl stämma. Ett böjt samband kan ge r nära 0."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Beror höjden på tiden? Ligger punkterna på en rät linje?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2284",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Lisa hänger vikter i en fjäder och mäter fjäderns längd. I tabellen visas vikten \\(x\\) hg och längden \\(y\\) mm. Hon har läst av ett av värdena fel.</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (hg)</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th><th scope=\"col\" style=\"text-align:center\">6</th><th scope=\"col\" style=\"text-align:center\">7</th><th scope=\"col\" style=\"text-align:center\">8</th><th scope=\"col\" style=\"text-align:center\">9</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(y\\) (mm)</td><td style=\"text-align:center;white-space:nowrap\">45</td><td style=\"text-align:center;white-space:nowrap\">50</td><td style=\"text-align:center;white-space:nowrap\">58</td><td style=\"text-align:center;white-space:nowrap\">20</td><td style=\"text-align:center;white-space:nowrap\">66</td><td style=\"text-align:center;white-space:nowrap\">71</td><td style=\"text-align:center;white-space:nowrap\">77</td><td style=\"text-align:center;white-space:nowrap\">84</td></tr></tbody></table><p>Bestäm \\(r\\) för alla mätvärden. Bestäm sedan \\(r\\) när det felaktiga värdet är borttaget.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för vikterna och längderna</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv vikterna och längderna i kolumnerna A och B</p><p>Skriv vikterna i kolumn A: 2; 3; 4; 5; 6; 7; 8; 9. Skriv längderna i kolumn B på samma rader: 45; 50; 58; 20; 66; 71; 77; 84.</p><p>Dra sedan med musen från A1 till B8 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-fjader-data.png\" alt=\"Kalkylbladet med vikterna i kolumn A och längderna i kolumn B. A1–B8 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Linjär som regressionsmodell</p><p>Välj <strong>Linjär</strong> i listan Regressionsmodell (1). GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = 5.869x + 26.5952.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-fjader-regression.png\" alt=\"Analysfönstret för vikterna och längderna med modellen Linjär. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-kk-fjader-ekvation.png\" alt=\"Listan Regressionsmodell med Linjär och ekvationen y = 5.869x + 26.5952 inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Läs av korrelationskoefficienten \\(r\\)</p><p>Klicka på knappen Σx (3 i bilden ovan). Då visas en tabell med statistik, och korrelationskoefficienten står på raden r.</p><span class=\"fig\"><img src=\"bilder/geogebra-kk-fjader-r.png\" alt=\"Statistiktabellen för vikterna och längderna med raden r inringad.\" loading=\"lazy\" style=\"width:100%;max-width:300px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Alla värden: \\(r\\approx0{,}7014\\)</p><p>Längden 20 mm vid 5 hg är kortare än vid 2 hg. Den punkten avviker mycket från de andra.</p></li><li><p class=\"facit-rubrik\">Ta bort det felaktiga värdet</p><p>Ta bort raden med 5 och 20 i kalkylbladet och gör analysen igen.</p><div class=\"facit-matte\">\\[r\\approx0{,}9968\\]</div></li><li><p class=\"facit-rubrik\">Jämför: \\(r\\) ligger mycket närmare \\(1\\)</p><p>En enda felaktig punkt kan göra att r blir betydligt mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med alla värden är r ≈ 0,7014, och utan det felaktiga är r ≈ 0,9968.</p></div>",
+    "familj": "Korrelation i mätdata med digitala verktyg",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0.701,
+      0.997
+    ],
+    "tolerans": [
+      0.005,
+      0.005
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken längd passar inte med de andra? Gör analysen med och utan den.</p>",
+    "tillagd": "ma2 korrelation 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "r med alla värden",
+      "r utan det felaktiga värdet"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "4.2285",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Punktdiagrammet visar antalet bakterier \\(y\\) tusen i en odling \\(x\\) timmar efter starten. Joel räknar ut \\(r\\approx0{,}93\\) och säger att en linjär modell passar bra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" width=\"420\" height=\"290\" role=\"img\" aria-label=\"Punktdiagram med elva punkter som först stiger långsamt och sedan allt brantare\" style=\"max-width:100%;height:auto\"><title>Punktdiagram med elva punkter som först stiger långsamt och sedan allt brantare</title><rect width=\"420\" height=\"290\" fill=\"#fff\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"82.9\" y1=\"250.0\" x2=\"82.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"113.9\" y1=\"250.0\" x2=\"113.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.8\" y1=\"250.0\" x2=\"144.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"175.8\" y1=\"250.0\" x2=\"175.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"206.7\" y1=\"250.0\" x2=\"206.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"237.7\" y1=\"250.0\" x2=\"237.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"268.6\" y1=\"250.0\" x2=\"268.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"299.5\" y1=\"250.0\" x2=\"299.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"330.5\" y1=\"250.0\" x2=\"330.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"361.4\" y1=\"250.0\" x2=\"361.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"380.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"224.2\" x2=\"380.0\" y2=\"224.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"198.4\" x2=\"380.0\" y2=\"198.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"172.7\" x2=\"380.0\" y2=\"172.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"146.9\" x2=\"380.0\" y2=\"146.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"121.1\" x2=\"380.0\" y2=\"121.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"95.3\" x2=\"380.0\" y2=\"95.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"69.6\" x2=\"380.0\" y2=\"69.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"43.8\" x2=\"380.0\" y2=\"43.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"18.0\" x2=\"380.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"381.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"390.0,250.0 381.0,254.1 381.0,245.9\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"52.0,8.0 56.0,17.0 48.0,17.0\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"246.0\" x2=\"52.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"82.9\" y1=\"246.0\" x2=\"82.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"82.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"113.9\" y1=\"246.0\" x2=\"113.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"113.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"144.8\" y1=\"246.0\" x2=\"144.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"144.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"175.8\" y1=\"246.0\" x2=\"175.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"206.7\" y1=\"246.0\" x2=\"206.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"206.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"237.7\" y1=\"246.0\" x2=\"237.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"237.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"268.6\" y1=\"246.0\" x2=\"268.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"268.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"299.5\" y1=\"246.0\" x2=\"299.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"299.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"330.5\" y1=\"246.0\" x2=\"330.5\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"330.5\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><line x1=\"361.4\" y1=\"246.0\" x2=\"361.4\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"361.4\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"48.0\" y1=\"250.0\" x2=\"56.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"48.0\" y1=\"224.2\" x2=\"56.0\" y2=\"224.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"228.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"48.0\" y1=\"198.4\" x2=\"56.0\" y2=\"198.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"202.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"48.0\" y1=\"172.7\" x2=\"56.0\" y2=\"172.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"177.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"48.0\" y1=\"146.9\" x2=\"56.0\" y2=\"146.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"151.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"48.0\" y1=\"121.1\" x2=\"56.0\" y2=\"121.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"125.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"48.0\" y1=\"95.3\" x2=\"56.0\" y2=\"95.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"99.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"48.0\" y1=\"69.6\" x2=\"56.0\" y2=\"69.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"74.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">35</text><line x1=\"48.0\" y1=\"43.8\" x2=\"56.0\" y2=\"43.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"48.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"48.0\" y1=\"18.0\" x2=\"56.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">45</text><text x=\"388.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">h</text><text x=\"61.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">tusental</text><circle cx=\"52.0\" cy=\"239.7\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"82.9\" cy=\"236.1\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"113.9\" cy=\"231.4\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"144.8\" cy=\"224.7\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"175.8\" cy=\"216.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"206.7\" cy=\"203.6\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"237.7\" cy=\"187.6\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"268.6\" cy=\"166.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"299.5\" cy=\"136.1\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"330.5\" cy=\"96.4\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"361.4\" cy=\"42.7\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/></svg></span><p>Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(r\\) mäter bara hur nära en rät linje punkterna ligger</p><p>Ett högt r kan komma från en kurva som stiger hela tiden.</p></li><li><p class=\"facit-rubrik\">Titta på mönstret</p><p>Punkterna ligger över en rät linje i början och slutet och under den i mitten. De följer en kurva som blir allt brantare, så en exponentiell modell passar bättre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Joel har fel: punkterna böjer uppåt, så en linjär modell passar dåligt.</p></div>",
+    "familj": "Uppskatta r från diagram",
+    "formaga": [
+      "resonemang",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Joel har fel. Punkterna böjer uppåt, så en linjär modell passar dåligt trots att r är stort.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Joel har rätt, eftersom r ligger nära 1.",
+        "ratt": false,
+        "kommentar": "Ett högt r betyder inte att sambandet är linjärt. Punkterna bildar en kurva."
+      },
+      {
+        "txt": "Joel har fel, eftersom r måste vara exakt 1 för att en linjär modell ska passa.",
+        "ratt": false,
+        "kommentar": "En linjär modell kan passa bra när punkterna är spridda runt en linje, även om r är mindre än 1."
+      },
+      {
+        "txt": "Joel har fel. Punkterna böjer uppåt, så en linjär modell passar dåligt trots att r är stort.",
+        "ratt": true
+      },
+      {
+        "txt": "Joel har fel, eftersom sambandet är negativt.",
+        "ratt": false,
+        "kommentar": "Punkterna stiger, så sambandet är positivt."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ligger punkterna runt en rät linje, eller bildar de en kurva?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2286",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>I båda diagrammen är korrelationskoefficienten \\(r\\approx0{,}82\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 215\" width=\"500\" height=\"215\" role=\"img\" aria-label=\"Två punktdiagram. A: punkter spridda runt en stigande rät linje. B: punkter som stiger, planar ut och vänder neråt i en båge.\" style=\"max-width:100%;height:auto\"><title>Två punktdiagram. A: punkter spridda runt en stigande rät linje. B: punkter som stiger, planar ut och vänder neråt i en båge.</title><rect width=\"500\" height=\"215\" fill=\"#fff\"/><line x1=\"44.7\" y1=\"189.0\" x2=\"44.7\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"78.0\" y1=\"189.0\" x2=\"78.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"111.3\" y1=\"189.0\" x2=\"111.3\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.7\" y1=\"189.0\" x2=\"144.7\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"178.0\" y1=\"189.0\" x2=\"178.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"211.3\" y1=\"189.0\" x2=\"211.3\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"189.0\" x2=\"228.0\" y2=\"189.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"163.2\" x2=\"228.0\" y2=\"163.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"137.3\" x2=\"228.0\" y2=\"137.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"111.5\" x2=\"228.0\" y2=\"111.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"85.7\" x2=\"228.0\" y2=\"85.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"59.8\" x2=\"228.0\" y2=\"59.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"34.0\" x2=\"228.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"28.0\" y1=\"189.0\" x2=\"229.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"238.0,189.0 229.0,193.1 229.0,184.9\" fill=\"#203746\"/><line x1=\"28.0\" y1=\"189.0\" x2=\"28.0\" y2=\"33.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"28.0,24.0 32.0,33.0 23.9,33.0\" fill=\"#203746\"/><line x1=\"44.7\" y1=\"185.0\" x2=\"44.7\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.0\" y1=\"185.0\" x2=\"78.0\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"111.3\" y1=\"185.0\" x2=\"111.3\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"144.7\" y1=\"185.0\" x2=\"144.7\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"178.0\" y1=\"185.0\" x2=\"178.0\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"211.3\" y1=\"185.0\" x2=\"211.3\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"189.0\" x2=\"32.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"163.2\" x2=\"32.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"137.3\" x2=\"32.0\" y2=\"137.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"111.5\" x2=\"32.0\" y2=\"111.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"85.7\" x2=\"32.0\" y2=\"85.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"59.8\" x2=\"32.0\" y2=\"59.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"24.0\" y1=\"34.0\" x2=\"32.0\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"236.0\" y=\"180.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"37.0\" y=\"32.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><circle cx=\"44.7\" cy=\"133.5\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"61.3\" cy=\"115.4\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"78.0\" cy=\"96.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"94.7\" cy=\"127.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"111.3\" cy=\"99.9\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"128.0\" cy=\"75.3\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"144.7\" cy=\"85.7\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"161.3\" cy=\"81.8\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"178.0\" cy=\"49.5\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"194.7\" cy=\"90.8\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"211.3\" cy=\"61.1\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><text x=\"128.0\" y=\"17.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">A</text><line x1=\"294.7\" y1=\"189.0\" x2=\"294.7\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"328.0\" y1=\"189.0\" x2=\"328.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"361.3\" y1=\"189.0\" x2=\"361.3\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"394.7\" y1=\"189.0\" x2=\"394.7\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"428.0\" y1=\"189.0\" x2=\"428.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"461.3\" y1=\"189.0\" x2=\"461.3\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"278.0\" y1=\"189.0\" x2=\"478.0\" y2=\"189.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"278.0\" y1=\"163.2\" x2=\"478.0\" y2=\"163.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"278.0\" y1=\"137.3\" x2=\"478.0\" y2=\"137.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"278.0\" y1=\"111.5\" x2=\"478.0\" y2=\"111.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"278.0\" y1=\"85.7\" x2=\"478.0\" y2=\"85.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"278.0\" y1=\"59.8\" x2=\"478.0\" y2=\"59.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"278.0\" y1=\"34.0\" x2=\"478.0\" y2=\"34.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"278.0\" y1=\"189.0\" x2=\"479.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"488.0,189.0 479.0,193.1 479.0,184.9\" fill=\"#203746\"/><line x1=\"278.0\" y1=\"189.0\" x2=\"278.0\" y2=\"33.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"278.0,24.0 282.1,33.0 273.9,33.0\" fill=\"#203746\"/><line x1=\"294.7\" y1=\"185.0\" x2=\"294.7\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"328.0\" y1=\"185.0\" x2=\"328.0\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"361.3\" y1=\"185.0\" x2=\"361.3\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"394.7\" y1=\"185.0\" x2=\"394.7\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"428.0\" y1=\"185.0\" x2=\"428.0\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"461.3\" y1=\"185.0\" x2=\"461.3\" y2=\"193.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"274.0\" y1=\"189.0\" x2=\"282.0\" y2=\"189.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"274.0\" y1=\"163.2\" x2=\"282.0\" y2=\"163.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"274.0\" y1=\"137.3\" x2=\"282.0\" y2=\"137.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"274.0\" y1=\"111.5\" x2=\"282.0\" y2=\"111.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"274.0\" y1=\"85.7\" x2=\"282.0\" y2=\"85.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"274.0\" y1=\"59.8\" x2=\"282.0\" y2=\"59.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"274.0\" y1=\"34.0\" x2=\"282.0\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"486.0\" y=\"180.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"287.0\" y=\"32.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><circle cx=\"294.7\" cy=\"149.0\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"311.3\" cy=\"128.3\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"328.0\" cy=\"110.2\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"344.7\" cy=\"94.7\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"361.3\" cy=\"84.4\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"378.0\" cy=\"75.3\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"394.7\" cy=\"71.5\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"411.3\" cy=\"68.9\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"428.0\" cy=\"71.5\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"444.7\" cy=\"76.6\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"461.3\" cy=\"84.4\" r=\"4.5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><text x=\"378.0\" y=\"17.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">B</text></svg></span><p>I vilket diagram passar en linjär modell bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma \\(r\\) kan komma från olika mönster</p><p>r säger hur nära en rät linje punkterna ligger, men inte om de följer en kurva.</p></li><li><p class=\"facit-rubrik\">Jämför mönstren</p><p>I A är punkterna spridda åt båda hållen runt en stigande linje. I B bildar de en båge som planar ut och vänder neråt. En linjär modell passar bäst i A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En linjär modell passar bäst i diagram A.</p></div>",
+    "familj": "Uppskatta r från diagram",
+    "formaga": [
+      "resonemang",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Diagram A",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Diagram B",
+        "ratt": false,
+        "kommentar": "Punkterna i B bildar en båge som vänder neråt. En rät linje följer inte bågen."
+      },
+      {
+        "txt": "Diagram A",
+        "ratt": true
+      },
+      {
+        "txt": "Lika bra i båda, eftersom r är lika stort",
+        "ratt": false,
+        "kommentar": "Samma r kan komma från helt olika mönster. Titta alltid på diagrammet."
+      },
+      {
+        "txt": "I inget av dem, eftersom r är mindre än 0,9",
+        "ratt": false,
+        "kommentar": "Punkterna i A är spridda runt en rät linje utan något böjt mönster. Där passar en linjär modell."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ligger punkterna slumpvis runt en linje, eller följer de en kurva?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2287",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Bland alla elever i årskurs 1–9 på en skola är korrelationen mellan ålder och längd stark, \\(r=0{,}9\\). Bland bara eleverna i årskurs 9 är \\(r=0{,}1\\).</p><p>Vilken förklaring är rimligast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(r\\) beskriver sambandet i just de data man har</p><p>Om x varierar mycket lite kan resten av skillnaderna i y dominera.</p></li><li><p class=\"facit-rubrik\">Jämför åldrarna</p><p>I årskurs 1–9 skiljer åldrarna åtta år, och längden ökar tydligt med åldern. I årskurs 9 skiljer åldrarna högst ett år, så skillnaderna i längd beror mest på annat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I årskurs 9 varierar åldern så lite att sambandet blir svagt.</p></div>",
+    "familj": "Tolka och jämföra korrelationskoefficienter",
+    "formaga": [
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "I årskurs 9 är alla nästan lika gamla, så längden beror mest på annat än åldern.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Mätningen i årskurs 9 måste vara fel.",
+        "ratt": false,
+        "kommentar": "Båda värdena kan stämma. När åldrarna varierar lite blir sambandet med åldern svagt."
+      },
+      {
+        "txt": "Elever i årskurs 9 har slutat växa.",
+        "ratt": false,
+        "kommentar": "Många växer fortfarande i årskurs 9. Förklaringen är att åldern varierar mycket lite inom en årskurs."
+      },
+      {
+        "txt": "I årskurs 9 är alla nästan lika gamla, så längden beror mest på annat än åldern.",
+        "ratt": true
+      },
+      {
+        "txt": "Längden orsakar inte åldern, så r blir mindre.",
+        "ratt": false,
+        "kommentar": "Orsak och verkan förklarar inte skillnaden. Det är att åldrarna ligger så nära varandra."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket skiljer åldrarna i årskurs 9?</p>",
+    "tillagd": "ma2 korrelation 2026-12-10"
+  },
+  {
+    "id": "4.2288",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En kiosk antecknar dagens högsta temperatur \\(x\\) °C och hur många glassar och portioner soppa som säljs.</p><table class=\"data\" style=\"width:100%;max-width:440px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (°C)</th><th scope=\"col\" style=\"text-align:center\">14</th><th scope=\"col\" style=\"text-align:center\">17</th><th scope=\"col\" style=\"text-align:center\">20</th><th scope=\"col\" style=\"text-align:center\">22</th><th scope=\"col\" style=\"text-align:center\">25</th><th scope=\"col\" style=\"text-align:center\">27</th><th scope=\"col\" style=\"text-align:center\">30</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Glass (st)</td><td style=\"text-align:center;white-space:nowrap\">120</td><td style=\"text-align:center;white-space:nowrap\">150</td><td style=\"text-align:center;white-space:nowrap\">190</td><td style=\"text-align:center;white-space:nowrap\">210</td><td style=\"text-align:center;white-space:nowrap\">260</td><td style=\"text-align:center;white-space:nowrap\">280</td><td style=\"text-align:center;white-space:nowrap\">330</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">Soppa (portioner)</td><td style=\"text-align:center;white-space:nowrap\">95</td><td style=\"text-align:center;white-space:nowrap\">90</td><td style=\"text-align:center;white-space:nowrap\">70</td><td style=\"text-align:center;white-space:nowrap\">82</td><td style=\"text-align:center;white-space:nowrap\">60</td><td style=\"text-align:center;white-space:nowrap\">64</td><td style=\"text-align:center;white-space:nowrap\">50</td></tr></tbody></table><p>Bestäm \\(r\\) för sambandet mellan temperaturen och glassen och för sambandet mellan temperaturen och soppan. Vilken vara har starkast linjärt samband med temperaturen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör en linjär regression i GeoGebra och visa statistiken</p><p>Skriv x-värdena i kolumn A och y-värdena i kolumn B i kalkylbladet. Dra över cellerna, välj <strong>Tvåvariabels regressionsanalys</strong> och modellen <strong>Linjär</strong>. Klicka på Σx. Korrelationskoefficienten står på raden r.</p></li><li><p class=\"facit-rubrik\">Glass: \\(r\\approx0{,}9971\\)</p><p>Temperaturerna i kolumn A och glassarna i kolumn B.</p></li><li><p class=\"facit-rubrik\">Soppa: \\(r\\approx-0{,}9342\\)</p><p>Byt kolumn B mot soppan och gör analysen igen.</p></li><li><p class=\"facit-rubrik\">Jämför hur nära \\(-1\\) eller \\(1\\) värdena ligger</p><p>Avståndet från 0,9971 till 1 är mindre än avståndet från −0,9342 till −1. Glassen har det starkaste sambandet. Det är positivt, medan soppan säljer sämre när det är varmt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Glass: r ≈ 0,9971. Soppa: r ≈ −0,9342. Glassen har det starkaste sambandet.</p></div>",
+    "familj": "Korrelation i mätdata med digitala verktyg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0.997,
+      -0.934
+    ],
+    "tolerans": [
+      0.005,
+      0.005
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Gör två analyser med samma x-värden. Jämför hur nära ±1 r-värdena ligger.</p>",
+    "tillagd": "ma2 korrelation 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "r för glass",
+      "r för soppa"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "4.2289",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Tio elever har angett hur många timmar \\(x\\) i veckan de är på sociala medier och hur många timmar \\(y\\) i veckan de gör läxor. Grupp A går i årskurs 1 och grupp B i årskurs 3.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\"></th><th scope=\"col\" style=\"text-align:center\">\\(x\\) (h)</th><th scope=\"col\" style=\"text-align:center\">\\(y\\) (h)</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">A</td><td style=\"text-align:center;white-space:nowrap\">1, 2, 3, 4, 5</td><td style=\"text-align:center;white-space:nowrap\">8, 6, 5, 3, 2</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">B</td><td style=\"text-align:center;white-space:nowrap\">6, 7, 8, 9, 10</td><td style=\"text-align:center;white-space:nowrap\">14, 12, 11, 9, 8</td></tr></tbody></table><p>Bestäm \\(r\\) för grupp A och \\(r\\) för alla tio elever tillsammans. Förklara skillnaden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör en linjär regression i GeoGebra och visa statistiken</p><p>Skriv x-värdena i kolumn A och y-värdena i kolumn B i kalkylbladet. Dra över cellerna, välj <strong>Tvåvariabels regressionsanalys</strong> och modellen <strong>Linjär</strong>. Klicka på Σx. Korrelationskoefficienten står på raden r.</p></li><li><p class=\"facit-rubrik\">Grupp A: \\(r\\approx-0{,}9934\\)</p><p>Inom gruppen gör de som är mer på sociala medier färre läxor. Grupp B ger samma värde.</p></li><li><p class=\"facit-rubrik\">Alla tio: \\(r\\approx0{,}4255\\)</p><p>Skriv alla tio elevernas värden i samma två kolumner.</p></li><li><p class=\"facit-rubrik\">Varför byter \\(r\\) tecken?</p><p>Eleverna i årskurs 3 är både mer på sociala medier och gör mer läxor än eleverna i årskurs 1. Tillsammans bildar grupperna ett stigande mönster, fast sambandet är negativt inom varje grupp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grupp A: r ≈ −0,9934. Alla tio: r ≈ 0,4255. Inom grupperna är sambandet negativt, men årskurs 3 har mer av båda.</p></div>",
+    "familj": "Korrelation i mätdata med digitala verktyg",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -0.993,
+      0.425
+    ],
+    "tolerans": [
+      0.005,
+      0.005
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Gör en analys för grupp A och en för alla tio. Jämför grupperna med varandra.</p>",
+    "tillagd": "ma2 korrelation 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "r för grupp A",
+      "r för alla tio"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "4.2290",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Punkterna \\((1,\\ 4)\\), \\((3,\\ a)\\), \\((b,\\ 16)\\) och \\((7,\\ 22)\\) har korrelationskoefficienten \\(r=1\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(r=1\\): alla punkter ligger på en stigande rät linje</p><p>Linjen går genom (1, 4) och (7, 22).</p></li><li><p class=\"facit-rubrik\">Lutningen \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{22-4}{7-1}=\\frac{18}{6}=3\\]</div></li><li><p class=\"facit-rubrik\">Linjens ekvation \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4=3\\cdot1+m\\\\&m=1\\\\&y=3x+1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) och \\(y=16\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&a=3\\cdot3+1=10\\\\&16=3b+1\\ \\Rightarrow\\ b=5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a = 10 och b = 5.</p></div>",
+    "familj": "Tolka och jämföra korrelationskoefficienter",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      10,
+      5
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>r = 1 betyder att alla punkter ligger på samma linje. Bestäm linjen med de två kända punkterna.</p>",
+    "tillagd": "ma2 korrelation 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "4.2291",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>I tabellen visas temperaturen \\(y\\) °C i ett växthus \\(x\\) timmar efter kl. 8 en dag.</p><table class=\"data\" style=\"width:100%;max-width:460px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (h)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th><th scope=\"col\" style=\"text-align:center\">6</th><th scope=\"col\" style=\"text-align:center\">7</th><th scope=\"col\" style=\"text-align:center\">8</th><th scope=\"col\" style=\"text-align:center\">9</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(y\\) (°C)</td><td style=\"text-align:center;white-space:nowrap\">20</td><td style=\"text-align:center;white-space:nowrap\">22,1</td><td style=\"text-align:center;white-space:nowrap\">23,6</td><td style=\"text-align:center;white-space:nowrap\">26</td><td style=\"text-align:center;white-space:nowrap\">27,4</td><td style=\"text-align:center;white-space:nowrap\">29,5</td><td style=\"text-align:center;white-space:nowrap\">28,6</td><td style=\"text-align:center;white-space:nowrap\">26,1</td><td style=\"text-align:center;white-space:nowrap\">24</td><td style=\"text-align:center;white-space:nowrap\">22,5</td></tr></tbody></table><p>Bestäm \\(r\\) för alla tio mätningarna och \\(r\\) för mätningarna kl. 8–13. Förklara skillnaden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör en linjär regression i GeoGebra och visa statistiken</p><p>Skriv x-värdena i kolumn A och y-värdena i kolumn B i kalkylbladet. Dra över cellerna, välj <strong>Tvåvariabels regressionsanalys</strong> och modellen <strong>Linjär</strong>. Klicka på Σx. Korrelationskoefficienten står på raden r.</p></li><li><p class=\"facit-rubrik\">Alla tio mätningarna: \\(r\\approx0{,}3500\\)</p><p>Temperaturen stiger fram till kl. 13 och sjunker sedan.</p></li><li><p class=\"facit-rubrik\">Kl. 8–13 (\\(x=0\\) till \\(x=5\\)): \\(r\\approx0{,}9984\\)</p><p>Ta bort de fyra sista raderna och gör analysen igen.</p></li><li><p class=\"facit-rubrik\">Förklara skillnaden</p><p>Under förmiddagen stiger temperaturen nästan linjärt, så r ligger nära 1. Över hela dagen bildar punkterna en båge, och då ger en rät linje en dålig beskrivning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla tio: r ≈ 0,3500. Kl. 8–13: r ≈ 0,9984. Under förmiddagen är ökningen nästan linjär.</p></div>",
+    "familj": "Korrelation i mätdata med digitala verktyg",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0.35,
+      0.998
+    ],
+    "tolerans": [
+      0.005,
+      0.005
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Gör en analys med alla tio mätningarna och en med de sex första.</p>",
+    "tillagd": "ma2 korrelation 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "r för alla tio",
+      "r för kl. 8–13"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "4.2292",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Punkterna \\((1,\\ 3)\\), \\((2,\\ 5)\\), \\((3,\\ 7)\\) och \\((4,\\ 9)\\) ligger på en rät linje. En femte punkt \\((5,\\ p)\\) läggs till.</p><p>Bestäm \\(p\\) så att \\(r=1\\). Bestäm också \\(p\\) så att \\(r=0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(r=1\\): punkten ska ligga på linjen \\(y=2x+1\\)</p><p>Linjen ökar med 2 för varje steg i x och går genom (1, 3).</p><div class=\"facit-matte\">\\[p=2\\cdot5+1=11\\]</div></li><li><p class=\"facit-rubrik\">\\(r=0\\): pröva olika \\(p\\) i GeoGebra</p><p>Skriv punkterna i kalkylbladet, med p i cell B5. Gör en tvåvariabels regressionsanalys, klicka på Σx och ändra värdet i B5. Analysen uppdateras direkt.</p><table class=\"data\" style=\"width:100%;max-width:220px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(p\\)</th><th scope=\"col\" style=\"text-align:center\">\\(r\\)</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">0</td><td style=\"text-align:center;white-space:nowrap\">−0,0905</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">1</td><td style=\"text-align:center;white-space:nowrap\">0</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">2</td><td style=\"text-align:center;white-space:nowrap\">0,1104</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">\\(r=0\\) när \\(p=1\\)</p><p>Med p = 1 drar den sista punkten ner så mycket att punkterna inte längre lutar åt något håll. Regressionslinjen blir y = 5, utan lutning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> r = 1 när p = 11 och r = 0 när p = 1.</p></div>",
+    "familj": "Korrelation i mätdata med digitala verktyg",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      11,
+      1
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>För r = 1: vilken linje? För r = 0: pröva olika p i GeoGebra.</p>",
+    "tillagd": "ma2 korrelation 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "p för r = 1",
+      "p för r = 0"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "4.2293",
+    "kap": 4,
+    "omr": "korrelation_koefficient",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Ida mäter höjden \\(y\\) cm på en gurkplanta en gång i veckan under åtta veckor. Hon tror att en av mätningarna är fel.</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (vecka)</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th><th scope=\"col\" style=\"text-align:center\">6</th><th scope=\"col\" style=\"text-align:center\">7</th><th scope=\"col\" style=\"text-align:center\">8</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(y\\) (cm)</td><td style=\"text-align:center;white-space:nowrap\">5</td><td style=\"text-align:center;white-space:nowrap\">7</td><td style=\"text-align:center;white-space:nowrap\">10</td><td style=\"text-align:center;white-space:nowrap\">11</td><td style=\"text-align:center;white-space:nowrap\">15</td><td style=\"text-align:center;white-space:nowrap\">12</td><td style=\"text-align:center;white-space:nowrap\">19</td><td style=\"text-align:center;white-space:nowrap\">21</td></tr></tbody></table><p>Vilken mätning ska tas bort för att \\(r\\) ska bli så nära 1 som möjligt? Bestäm också \\(r\\) utan den mätningen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla mätningar: \\(r\\approx0{,}9554\\)</p><p>Gör en linjär regression i GeoGebra och klicka på Σx.</p></li><li><p class=\"facit-rubrik\">Ta bort en mätning i taget och läs av \\(r\\)</p><table class=\"data\" style=\"width:100%;max-width:460px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">Borttagen vecka</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th><th scope=\"col\" style=\"text-align:center\">6</th><th scope=\"col\" style=\"text-align:center\">7</th><th scope=\"col\" style=\"text-align:center\">8</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(r\\)</td><td style=\"text-align:center;white-space:nowrap\">0,9359</td><td style=\"text-align:center;white-space:nowrap\">0,9467</td><td style=\"text-align:center;white-space:nowrap\">0,9556</td><td style=\"text-align:center;white-space:nowrap\">0,9554</td><td style=\"text-align:center;white-space:nowrap\">0,9596</td><td style=\"text-align:center;white-space:nowrap\">0,9960</td><td style=\"text-align:center;white-space:nowrap\">0,9473</td><td style=\"text-align:center;white-space:nowrap\">0,9325</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Störst \\(r\\) utan vecka 6: \\(r\\approx0{,}9960\\)</p><p>Vecka 6 är lägre än vecka 5, fast plantan borde ha vuxit. Utan den ligger punkterna nästan på en rät linje.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mätningen vecka 6 ska tas bort. Då blir r ≈ 0,9960.</p></div>",
+    "familj": "Korrelation i mätdata med digitala verktyg",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      6,
+      0.996
+    ],
+    "tolerans": [
+      0,
+      0.005
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vilken höjd passar inte med de andra? Pröva att ta bort den i GeoGebra.</p>",
+    "tillagd": "ma2 korrelation 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "vecka",
+      "r"
+    ],
+    "antalSvar": 2
   }
 ];

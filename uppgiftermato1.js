@@ -187975,5 +187975,1017 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Ställ upp tangentens lutning i x = a som ett gränsvärde. Vilket a ger samma lutning som sekanten?</p>",
     "tillagd": "ma3 tangent_sekant 2 2026-12-10"
+  },
+  {
+    "id": "1.1560",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(\\displaystyle\\lim_{x\\to-2}\\,(3x^2-x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}(3x^2-x)=3\\cdot(-2)^2-(-2)=12+2=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to-2}(3x^2-x)=14\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 14,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Det är ett polynom. Vad händer om du sätter in x = −2? Tänk på tecknen.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1561",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(\\displaystyle\\lim_{x\\to2}\\frac{3x-1}{x+2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren är inte noll när \\(x=2\\), så sätt in direkt: \\(\\lim\\limits_{x\\to a}\\dfrac{p(x)}{q(x)}=\\dfrac{p(a)}{q(a)}\\)</p><div class=\"facit-matte\">\\[\\frac{3\\cdot2-1}{2+2}=\\frac54=1{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to2}\\frac{3x-1}{x+2}=1{,}25\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Blir nämnaren noll om du sätter in x = 2? Om inte, kan du sätta in direkt.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1562",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar grafen till funktionen \\(f\\). Den ofyllda ringen hör inte till grafen, men den fyllda punkten gör det.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 260\" width=\"340\" height=\"260\" role=\"img\" aria-label=\"En rät linje genom (0, 1) och (2, 2). I x = 1 finns ett hål i (1; 1,5), och den fyllda punkten (1, 3) hör till grafen\" style=\"max-width:100%;height:auto\"><title>En rät linje genom (0, 1) och (2, 2). I x = 1 finns ett hål i (1; 1,5), och den fyllda punkten (1, 3) hör till grafen</title><rect width=\"340\" height=\"260\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"85.4\" y1=\"220.0\" x2=\"85.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"124.9\" y1=\"220.0\" x2=\"124.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.3\" y1=\"220.0\" x2=\"164.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"203.7\" y1=\"220.0\" x2=\"203.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.1\" y1=\"220.0\" x2=\"243.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"282.6\" y1=\"220.0\" x2=\"282.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"220.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"220.0\" x2=\"322.0\" y2=\"220.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.6\" x2=\"322.0\" y2=\"179.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.2\" x2=\"322.0\" y2=\"139.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"98.8\" x2=\"322.0\" y2=\"98.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.4\" x2=\"322.0\" y2=\"58.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"179.6\" x2=\"323.0\" y2=\"179.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,179.6 323.0,183.7 323.0,175.6\" fill=\"#203746\"/><line x1=\"164.3\" y1=\"220.0\" x2=\"164.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"164.3,8.0 168.3,17.0 160.2,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"175.6\" x2=\"46.0\" y2=\"183.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"85.4\" y1=\"175.6\" x2=\"85.4\" y2=\"183.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"124.9\" y1=\"175.6\" x2=\"124.9\" y2=\"183.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"164.3\" y1=\"175.6\" x2=\"164.3\" y2=\"183.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"203.7\" y1=\"175.6\" x2=\"203.7\" y2=\"183.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.1\" y1=\"175.6\" x2=\"243.1\" y2=\"183.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"282.6\" y1=\"175.6\" x2=\"282.6\" y2=\"183.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"322.0\" y1=\"175.6\" x2=\"322.0\" y2=\"183.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"220.0\" x2=\"168.3\" y2=\"220.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"179.6\" x2=\"168.3\" y2=\"179.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"139.2\" x2=\"168.3\" y2=\"139.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"98.8\" x2=\"168.3\" y2=\"98.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"58.4\" x2=\"168.3\" y2=\"58.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"18.0\" x2=\"168.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"139.3\" y=\"212.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"146.8\" y=\"90.8\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"146.8\" y=\"50.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"146.8\" y=\"10.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"89.4,177.6 90.3,177.1 91.3,176.6 92.3,176.1 93.2,175.6 94.2,175.1 95.2,174.6 96.2,174.1 97.1,173.6 98.1,173.1 99.1,172.6 100.0,172.1 101.0,171.6 102.0,171.1 102.9,170.6 103.9,170.1 104.9,169.6 105.8,169.1 106.8,168.6 107.8,168.1 108.8,167.6 109.7,167.2 110.7,166.7 111.7,166.2 112.6,165.7 113.6,165.2 114.6,164.7 115.5,164.2 116.5,163.7 117.5,163.2 118.5,162.7 119.4,162.2 120.4,161.7 121.4,161.2 122.3,160.7 123.3,160.2 124.3,159.7 125.2,159.2 126.2,158.7 127.2,158.2 128.1,157.7 129.1,157.2 130.1,156.7 131.1,156.2 132.0,155.7 133.0,155.2 134.0,154.7 134.9,154.2 135.9,153.7 136.9,153.2 137.8,152.8 138.8,152.3 139.8,151.8 140.7,151.3 141.7,150.8 142.7,150.3 143.7,149.8 144.6,149.3 145.6,148.8 146.6,148.3 147.5,147.8 148.5,147.3 149.5,146.8 150.4,146.3 151.4,145.8 152.4,145.3 153.3,144.8 154.3,144.3 155.3,143.8 156.3,143.3 157.2,142.8 158.2,142.3 159.2,141.8 160.1,141.3 161.1,140.8 162.1,140.3 163.0,139.8 164.0,139.3 165.0,138.8 165.9,138.3 166.9,137.9 167.9,137.4 168.9,136.9 169.8,136.4 170.8,135.9 171.8,135.4 172.7,134.9 173.7,134.4 174.7,133.9 175.6,133.4 176.6,132.9 177.6,132.4 178.5,131.9 179.5,131.4 180.5,130.9 181.5,130.4 182.4,129.9 183.4,129.4 184.4,128.9 185.3,128.4 186.3,127.9 187.3,127.4 188.2,126.9 189.2,126.4 190.2,125.9 191.1,125.4 192.1,124.9 193.1,124.4 194.1,123.9 195.0,123.5 196.0,123.0 197.0,122.5 197.9,122.0 198.9,121.5 199.9,121.0 200.8,120.5 201.8,120.0 202.8,119.5 203.7,119.0 204.7,118.5 205.7,118.0 206.7,117.5 207.6,117.0 208.6,116.5 209.6,116.0 210.5,115.5 211.5,115.0 212.5,114.5 213.4,114.0 214.4,113.5 215.4,113.0 216.3,112.5 217.3,112.0 218.3,111.5 219.3,111.0 220.2,110.5 221.2,110.0 222.2,109.5 223.1,109.1 224.1,108.6 225.1,108.1 226.0,107.6 227.0,107.1 228.0,106.6 228.9,106.1 229.9,105.6 230.9,105.1 231.9,104.6 232.8,104.1 233.8,103.6 234.8,103.1 235.7,102.6 236.7,102.1 237.7,101.6 238.6,101.1 239.6,100.6 240.6,100.1 241.5,99.6 242.5,99.1 243.5,98.6 244.5,98.1 245.4,97.6 246.4,97.1 247.4,96.6 248.3,96.1 249.3,95.6 250.3,95.1 251.2,94.7 252.2,94.2 253.2,93.7 254.2,93.2 255.1,92.7 256.1,92.2 257.1,91.7 258.0,91.2 259.0,90.7 260.0,90.2 260.9,89.7 261.9,89.2 262.9,88.7 263.8,88.2 264.8,87.7 265.8,87.2 266.8,86.7 267.7,86.2 268.7,85.7 269.7,85.2 270.6,84.7 271.6,84.2 272.6,83.7 273.5,83.2 274.5,82.7 275.5,82.2 276.4,81.7 277.4,81.2 278.4,80.7 279.4,80.2 280.3,79.8 281.3,79.3 282.3,78.8 283.2,78.3 284.2,77.8 285.2,77.3 286.1,76.8 287.1,76.3 288.1,75.8 289.0,75.3 290.0,74.8 291.0,74.3 292.0,73.8 292.9,73.3 293.9,72.8 294.9,72.3 295.8,71.8 296.8,71.3 297.8,70.8 298.7,70.3 299.7,69.8 300.7,69.3 301.6,68.8 302.6,68.3 303.6,67.8 304.6,67.3 305.5,66.8 306.5,66.3 307.5,65.8 308.4,65.4 309.4,64.9 310.4,64.4 311.3,63.9 312.3,63.4 313.3,62.9 314.2,62.4 315.2,61.9 316.2,61.4 317.2,60.9 318.1,60.4 319.1,59.9 320.1,59.4 321.0,58.9 322.0,58.4\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"203.7\" cy=\"58.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"61.8\" y=\"42.2\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text><rect x=\"36.0\" y=\"185.6\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"75.4\" y=\"185.6\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"114.9\" y=\"185.6\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"197.7\" y=\"185.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"237.1\" y=\"185.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"276.6\" y=\"185.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"316.0\" y=\"185.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"46.0\" y=\"197.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"85.4\" y=\"197.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"124.9\" y=\"197.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"203.7\" y=\"197.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"243.1\" y=\"197.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"282.6\" y=\"197.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"322.0\" y=\"197.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"156.3\" y=\"224.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"156.3\" y=\"103.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"156.3\" y=\"62.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"156.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"330.0\" y=\"170.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"173.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text><circle cx=\"203.7\" cy=\"119.0\" r=\"5\" fill=\"#ffffff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/></svg></span><p>Bestäm \\(\\displaystyle\\lim_{x\\to1}f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\lim\\limits_{x\\to1}f(x)\\) är det \\(y\\)-värde grafen närmar sig när \\(x\\to1\\)</p><p>Från båda hållen är linjen på väg mot ringen. Linjen går genom \\((0,\\,1)\\) och \\((2,\\,2)\\), så ringen ligger mitt emellan, i \\(y=1{,}5\\).</p></li><li><p class=\"facit-rubrik\">Den fyllda punkten påverkar inte gränsvärdet</p><p>Den visar bara att \\(f(1)=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to1}f(x)=1{,}5\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Följ linjen mot x = 1 från båda hållen. Var hamnar du, i ringen eller i den fyllda punkten?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1563",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tabellen visar värden på funktionen \\(f\\) för några \\(x\\) nära 3.</p><table class=\"data\" style=\"width:100%;max-width:460px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">2,9</th><th scope=\"col\" style=\"text-align:center\">2,99</th><th scope=\"col\" style=\"text-align:center\">2,999</th><th scope=\"col\" style=\"text-align:center\">3,001</th><th scope=\"col\" style=\"text-align:center\">3,01</th><th scope=\"col\" style=\"text-align:center\">3,1</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">0,5263</td><td style=\"text-align:center;white-space:nowrap\">0,5025</td><td style=\"text-align:center;white-space:nowrap\">0,5003</td><td style=\"text-align:center;white-space:nowrap\">0,4998</td><td style=\"text-align:center;white-space:nowrap\">0,4975</td><td style=\"text-align:center;white-space:nowrap\">0,4762</td></tr></tbody></table><p>Bestäm med hjälp av tabellen \\(\\displaystyle\\lim_{x\\to3}f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet \\(\\lim\\limits_{x\\to3}f(x)\\) är det värde \\(f(x)\\) närmar sig när \\(x\\) kommer allt närmare 3</p><p>Från vänster: 0,5263 → 0,5025 → 0,5003. Från höger: 0,4762 → 0,4975 → 0,4998.</p></li><li><p class=\"facit-rubrik\">Båda hållen närmar sig samma tal</p><div class=\"facit-matte\">\\[\\lim_{x\\to3}f(x)=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to3}f(x)=0{,}5\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Titta på värdena närmast 3 från båda hållen. Vilket tal ligger de på var sin sida om?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1564",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to\\infty}\\left(\\frac{4}{x^2}-12\\right)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal delat med ett allt större tal går mot noll: \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\frac{4}{x^2}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Bara konstanten blir kvar</p><div class=\"facit-matte\">\\[\\lim_{x\\to\\infty}\\left(\\frac{4}{x^2}-12\\right)=0-12=-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to\\infty}\\left(\\frac{4}{x^2}-12\\right)=-12\\)</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med 4/x² när x blir mycket stort?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1565",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En frys slås på. Temperaturen inne i frysen är \\(T(t)=-18+38e^{-0{,}2t}\\) °C, där \\(t\\) är tiden i timmar.</p><p>Beräkna \\(\\displaystyle\\lim_{t\\to\\infty}T(t)\\) och förklara vad det betyder.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^{-kt}\\to0\\) när \\(t\\to\\infty\\), om \\(k\\gt 0\\)</p><div class=\"facit-matte\">\\[38e^{-0{,}2t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}T(t)=-18+0=-18\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Efter lång tid närmar sig temperaturen i frysen −18 °C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{t\\to\\infty}T(t)=-18\\) °C</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -18,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med e upphöjt till ett stort negativt tal?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1566",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vad betyder det att \\(\\displaystyle\\lim_{x\\to3}f(x)=7\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet \\(\\lim\\limits_{x\\to a}f(x)=L\\) beskriver vad \\(f(x)\\) närmar sig</p><p>När \\(x\\) kommer allt närmare 3 kommer \\(f(x)\\) allt närmare 7.</p></li><li><p class=\"facit-rubrik\">Funktionsvärdet i punkten behöver inte vara 7</p><p>\\(f(3)\\) kan vara något annat eller saknas helt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)\\) närmar sig 7 när \\(x\\) närmar sig 3.</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f(x)\\) närmar sig 7 när \\(x\\) närmar sig 3",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f(3)\\) är alltid lika med 7",
+        "ratt": false,
+        "kommentar": "Gränsvärdet säger vad f(x) närmar sig. f(3) kan vara något annat eller saknas."
+      },
+      {
+        "txt": "\\(f(x)\\) närmar sig 7 när \\(x\\) närmar sig 3",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f(7)=3\\)",
+        "ratt": false,
+        "kommentar": "Talen har bytt plats. Det är x som går mot 3 och f(x) som går mot 7."
+      },
+      {
+        "txt": "\\(x\\) närmar sig 7 när \\(f(x)\\) närmar sig 3",
+        "ratt": false,
+        "kommentar": "Det är x som går mot 3, och funktionsvärdena som går mot 7."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Läs uttrycket: x går mot … och f(x) går mot …</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1567",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to0}\\frac{x^2+13x}{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) och förkorta: \\(\\dfrac{x(x+13)}{x}=x+13\\) för \\(x\\ne0\\)</p><div class=\"facit-matte\">\\[\\frac{x^2+13x}{x}=x+13\\]</div></li><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to0}(x+13)=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to0}\\frac{x^2+13x}{x}=13\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 13,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Båda termerna i täljaren innehåller x. Bryt ut x.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1568",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\) för \\(x\\lt3\\) och \\(f(x)=x+21\\) för \\(x\\ge3\\).</p><p>Bestäm högergränsvärdet \\(\\displaystyle\\lim_{x\\to3^+}f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högergränsvärdet \\(\\lim\\limits_{x\\to3^+}\\) använder uttrycket för \\(x\\gt 3\\)</p><p>Till höger om 3 gäller \\(f(x)=x+21\\).</p></li><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to3^+}(x+21)=3+21=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to3^+}f(x)=24\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 24,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Från höger betyder x-värden som är lite större än 3. Vilket uttryck gäller där?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1569",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to3}\\,(x^3-3x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to3}(x^3-3x)=27-9=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to3}(x^3-3x)=18\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 18,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 3. Vad är 3³?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1570",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett tryckeri har fasta kostnader och en kostnad per bok. Medelkostnaden per bok är \\(K(x)=48+\\dfrac{600}{x}\\) kronor, där \\(x\\) är antalet tryckta böcker.</p><p>Bestäm \\(\\displaystyle\\lim_{x\\to\\infty}K(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal delat med ett allt större tal går mot noll: \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\frac{600}{x}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet</p><div class=\"facit-matte\">\\[\\lim_{x\\to\\infty}K(x)=48+0=48\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>När tryckeriet trycker väldigt många böcker närmar sig medelkostnaden 48 kr per bok.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to\\infty}K(x)=48\\) kr</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 48,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>De fasta kostnaderna delas på fler och fler böcker. Vad händer med 600/x?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1571",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tabellen visar värden på \\(f(x)=\\dfrac{30x-1}{x+2}\\) för några stora \\(x\\).</p><table class=\"data\" style=\"width:100%;max-width:460px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">10</th><th scope=\"col\" style=\"text-align:center\">100</th><th scope=\"col\" style=\"text-align:center\">1 000</th><th scope=\"col\" style=\"text-align:center\">10 000</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">24,917</td><td style=\"text-align:center;white-space:nowrap\">29,402</td><td style=\"text-align:center;white-space:nowrap\">29,939</td><td style=\"text-align:center;white-space:nowrap\">29,994</td></tr></tbody></table><p>Vilket värde närmar sig \\(f(x)\\) när \\(x\\) växer obegränsat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tabellen: värdena närmar sig 30 underifrån</p><p>24,917 → 29,402 → 29,939 → 29,994</p></li><li><p class=\"facit-rubrik\">Dividera med högsta potensen av \\(x\\): \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\frac{30x-1}{x+2}=\\frac{30-\\frac1x}{1+\\frac2x}\\to\\frac{30-0}{1+0}=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to\\infty}f(x)=30\\)</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 30,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket heltal kommer värdena allt närmare? Kontrollera med uttrycket.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1572",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to-5}\\frac{x^2-25}{x+5}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a-b)(a+b)=a^2-b^2\\) i täljaren</p><div class=\"facit-matte\">\\[x^2-25=(x-5)(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och förkorta: \\(\\dfrac{(x-a)\\,g(x)}{x-a}=g(x)\\) för \\(x\\ne a\\)</p><div class=\"facit-matte\">\\[\\frac{(x-5)(x+5)}{x+5}=x-5\\]</div></li><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-5}(x-5)=-5-5=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to-5}\\frac{x^2-25}{x+5}=-10\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Insättning ger 0/0. Skriv täljaren som en produkt med konjugatregeln.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1573",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to-8}\\frac{x^2+2x-48}{x+8}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren är noll när \\(x=-8\\), så \\((x+8)\\) är en faktor: \\(x^2+2x-48=(x+8)(x-6)\\)</p><p>Kontroll: \\((x+8)(x-6)=x^2-6x+8x-48=x^2+2x-48\\)</p></li><li><p class=\"facit-rubrik\">Faktorisera och förkorta: \\(\\dfrac{(x-a)\\,g(x)}{x-a}=g(x)\\) för \\(x\\ne a\\)</p><div class=\"facit-matte\">\\[\\frac{(x+8)(x-6)}{x+8}=x-6\\]</div></li><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-8}(x-6)=-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to-8}\\frac{x^2+2x-48}{x+8}=-14\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -14,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Täljaren blir noll när x = −8. Vilka två tal har produkten −48 och summan 2?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1574",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to0}\\frac{(x-10)^2-100}{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a-b)^2=a^2-2ab+b^2\\)</p><div class=\"facit-matte\">\\[(x-10)^2-100=x^2-20x+100-100=x^2-20x\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) och förkorta</p><div class=\"facit-matte\">\\[\\frac{x^2-20x}{x}=x-20\\]</div></li><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to0}(x-20)=-20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to0}\\frac{(x-10)^2-100}{x}=-20\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -20,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Utveckla kvadraten först. Vad blir kvar i täljaren?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1575",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to121}\\frac{x-121}{\\sqrt{x}-11}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a-b)(a+b)=a^2-b^2\\) med \\(a=\\sqrt x\\) och \\(b=11\\)</p><div class=\"facit-matte\">\\[x-121=(\\sqrt x-11)(\\sqrt x+11)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och förkorta: \\(\\dfrac{(x-a)\\,g(x)}{x-a}=g(x)\\) för \\(x\\ne a\\)</p><div class=\"facit-matte\">\\[\\frac{(\\sqrt x-11)(\\sqrt x+11)}{\\sqrt x-11}=\\sqrt x+11\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\lim_{x\\to121}(\\sqrt x+11)=11+11=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to121}\\frac{x-121}{\\sqrt{x}-11}=22\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 22,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv x − 121 som (√x)² − 11² och använd konjugatregeln.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1576",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{3x-2x^2}{5x^2+1}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera med högsta potensen av \\(x\\): \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\), här \\(x^2\\)</p><div class=\"facit-matte\">\\[\\frac{3x-2x^2}{5x^2+1}=\\frac{\\frac3x-2}{5+\\frac1{x^2}}\\]</div></li><li><p class=\"facit-rubrik\">Låt x växa</p><div class=\"facit-matte\">\\[\\frac{0-2}{5+0}=-\\frac25=-0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{3x-2x^2}{5x^2+1}=-0{,}4\\)</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dividera täljare och nämnare med x². Vilka termer går mot noll?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1577",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En region börjar vaccinera mot en ny sjukdom. Andelen vaccinerade efter \\(t\\) veckor beskrivs med \\(P(t)=\\dfrac{95t}{t+8}\\) procent.</p><p>Vilken andel närmar sig modellen efter lång tid?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera med högsta potensen av \\(x\\): \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\frac{95t}{t+8}=\\frac{95}{1+\\frac8t}\\]</div></li><li><p class=\"facit-rubrik\">Låt t växa</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}\\frac{95}{1+\\frac8t}=\\frac{95}{1+0}=95\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Enligt modellen blir aldrig fler än 95 % vaccinerade, men andelen kommer allt närmare 95 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andelen närmar sig 95 %.</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 95,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dividera täljare och nämnare med t. Vad händer med 8/t?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1578",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(k\\) så att gränsvärdet \\(\\displaystyle\\lim_{x\\to2}\\frac{x^2+kx-3}{x-2}\\) blir ändligt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren går mot 0, så täljaren måste vara 0 för \\(x=2\\): \\((x-2)\\) är då en faktor</p><div class=\"facit-matte\">\\[\\begin{aligned}&2^2+2k-3=0\\\\&1+2k=0\\\\&k=-0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{x^2-0{,}5x-3}{x-2}=\\frac{(x-2)(x+1{,}5)}{x-2}=x+1{,}5\\to3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}5\\)</p></div>",
+    "familj": "Gränsvärden med parameter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad måste täljaren vara när x = 2 för att uttrycket ska gå att förkorta?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1579",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax+2\\) för \\(x\\lt4\\) och \\(f(x)=3x+12\\) för \\(x\\ge4\\).</p><p>Bestäm \\(a\\) så att \\(\\displaystyle\\lim_{x\\to4}f(x)\\) finns.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet finns när \\(\\lim\\limits_{x\\to4^-}f(x)=\\lim\\limits_{x\\to4^+}f(x)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\lim_{x\\to4^-}f(x)=4a+2\\\\&\\lim_{x\\to4^+}f(x)=3\\cdot4+12=24\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt dem lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&4a+2=24\\\\&a=5{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5{,}5\\)</p></div>",
+    "familj": "Gränsvärden med parameter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vänster- och högergränsvärdet måste vara lika. Vad blir de när x går mot 4?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1580",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Funktionen \\(f(x)=\\dfrac{3^x-1}{x}\\) är inte definierad för \\(x=0\\). Tabellen visar några värden nära 0.</p><table class=\"data\" style=\"width:100%;max-width:460px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">−0,01</th><th scope=\"col\" style=\"text-align:center\">−0,001</th><th scope=\"col\" style=\"text-align:center\">0,001</th><th scope=\"col\" style=\"text-align:center\">0,01</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(f(x)\\)</td><td style=\"text-align:center;white-space:nowrap\">1,0926</td><td style=\"text-align:center;white-space:nowrap\">1,0980</td><td style=\"text-align:center;white-space:nowrap\">1,0992</td><td style=\"text-align:center;white-space:nowrap\">1,1047</td></tr></tbody></table><p>Bestäm \\(\\displaystyle\\lim_{x\\to0}f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet \\(\\lim\\limits_{x\\to0}f(x)\\) ligger mellan värdena från vänster och från höger</p><p>Från vänster: 1,0926 → 1,0980. Från höger: 1,1047 → 1,0992.</p></li><li><p class=\"facit-rubrik\">Gränsvärdet ligger mellan 1,0980 och 1,0992</p><div class=\"facit-matte\">\\[\\lim_{x\\to0}f(x)\\approx1{,}099\\approx1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to0}f(x)\\approx1{,}10\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.1,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Värdena närmast 0 från vänster och från höger ringar in gränsvärdet. Vilket tal ligger mitt emellan dem?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1581",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En patient tar en tablett varje dag. Mängden läkemedel i kroppen strax efter dos nummer \\(n\\) är \\(L(n)=60\\left(1-0{,}75^n\\right)\\) mg.</p><p>Vilken mängd närmar sig läkemedlet i kroppen efter många doser?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(0{,}75^n\\to0\\) när \\(n\\to\\infty\\), eftersom \\(0\\lt0{,}75\\lt1\\)</p><p>Talet blir mindre för varje gång det multipliceras med 0,75.</p></li><li><p class=\"facit-rubrik\">Gränsvärdet</p><div class=\"facit-matte\">\\[\\lim_{n\\to\\infty}60\\left(1-0{,}75^n\\right)=60(1-0)=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mängden närmar sig 60 mg.</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 60,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "mg",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med 0,75ⁿ när n blir stort? Pröva n = 10 och n = 50.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1582",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to3}\\frac{x^3-27}{x^2-9}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda är noll för \\(x=3\\), så \\((x-3)\\) är en faktor i båda</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^3-27=(x-3)(x^2+3x+9)\\\\&x^2-9=(x-3)(x+3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och förkorta: \\(\\dfrac{(x-a)\\,g(x)}{x-a}=g(x)\\) för \\(x\\ne a\\)</p><div class=\"facit-matte\">\\[\\frac{(x-3)(x^2+3x+9)}{(x-3)(x+3)}=\\frac{x^2+3x+9}{x+3}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{9+9+9}{3+3}=\\frac{27}{6}=4{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to3}\\frac{x^3-27}{x^2-9}=4{,}5\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Både täljare och nämnare är noll när x = 3. Kontrollera att (x − 3)(x² + 3x + 9) blir x³ − 27.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1583",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to0}\\frac{\\frac{1}{x+2}-\\frac12}{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör liknämnigt i täljaren: \\(\\dfrac ab-\\dfrac cd=\\dfrac{ad-bc}{bd}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{x+2}-\\frac12=\\frac{2-(x+2)}{2(x+2)}=\\frac{-x}{2(x+2)}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med \\(x\\) och förkorta</p><div class=\"facit-matte\">\\[\\frac{-x}{2(x+2)}\\cdot\\frac1x=\\frac{-1}{2(x+2)}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\lim_{x\\to0}\\frac{-1}{2(x+2)}=\\frac{-1}{4}=-0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to0}\\frac{\\frac{1}{x+2}-\\frac12}{x}=-0{,}25\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -0.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv de två bråken i täljaren på gemensamt bråkstreck först.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1584",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Antalet användare av en app beskrivs med \\(N(t)=\\dfrac{40\\,000}{1+b\\,e^{-0{,}3t}}\\), där \\(t\\) är tiden i månader och \\(b\\) är en konstant.</p><p>Från början har appen 1 000 användare. Bestäm \\(b\\) och förklara vad talet 40 000 betyder.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet: sätt in \\(t=0\\), där \\(e^0=1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&N(0)=\\frac{40\\,000}{1+b}=1\\,000\\\\&1+b=40\\\\&b=39\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(e^{-kt}\\to0\\) när \\(t\\to\\infty\\), om \\(k\\gt 0\\): den övre gränsen</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}N(t)=\\frac{40\\,000}{1+0}=40\\,000\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Antalet användare växer mot 40 000 men kommer aldrig över det enligt modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=39\\). Antalet användare närmar sig 40 000.</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 39,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad blir e⁰? Sätt in t = 0 och lös ut b.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1585",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{16x^2+1}}{5x-2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x^2\\) under roten: \\(\\sqrt{x^2\\cdot c}=x\\sqrt c\\) för \\(x\\gt 0\\)</p><div class=\"facit-matte\">\\[\\sqrt{16x^2+1}=x\\sqrt{16+\\frac1{x^2}}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med högsta potensen av \\(x\\): \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\frac{x\\sqrt{16+\\frac1{x^2}}}{x\\left(5-\\frac2x\\right)}=\\frac{\\sqrt{16+\\frac1{x^2}}}{5-\\frac2x}\\to\\frac{\\sqrt{16}}{5}=\\frac45=0{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{\\sqrt{16x^2+1}}{5x-2}=0{,}8\\)</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Roten ur 16x² är 4x. Vilka termer betyder mest när x är stort?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1586",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{h\\to0}\\frac{\\sqrt{25+h}-5}{h}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a-b)(a+b)=a^2-b^2\\): förläng med \\(\\sqrt{25+h}+5\\)</p><div class=\"facit-matte\">\\[\\frac{(\\sqrt{25+h}-5)(\\sqrt{25+h}+5)}{h(\\sqrt{25+h}+5)}=\\frac{25+h-25}{h(\\sqrt{25+h}+5)}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(h\\)</p><div class=\"facit-matte\">\\[\\frac{h}{h(\\sqrt{25+h}+5)}=\\frac{1}{\\sqrt{25+h}+5}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\frac{1}{5+5}=\\frac1{10}=0{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{h\\to0}\\frac{\\sqrt{25+h}-5}{h}=0{,}1\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Förläng med √(25 + h) + 5 så att roten försvinner i täljaren.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1587",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För konstanterna \\(a\\) och \\(b\\) gäller att \\(\\displaystyle\\lim_{x\\to-1}\\frac{2x^2+ax+b}{x+1}=-7\\).</p><p>Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren går mot 0, så täljaren måste ha faktorn \\((x+1)\\): \\(2x^2+ax+b=(x+1)(2x+c)\\)</p><div class=\"facit-matte\">\\[(x+1)(2x+c)=2x^2+(c+2)x+c\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och förkorta: \\(\\dfrac{(x-a)\\,g(x)}{x-a}=g(x)\\) för \\(x\\ne a\\)</p><div class=\"facit-matte\">\\[\\frac{(x+1)(2x+c)}{x+1}=2x+c\\to-2+c\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet är −7</p><div class=\"facit-matte\">\\[\\begin{aligned}&-2+c=-7\\\\&c=-5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför koefficienterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&a=c+2=-3\\\\&b=c=-5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{2x^2-3x-5}{x+1}=\\frac{(x+1)(2x-5)}{x+1}=2x-5\\to-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-3\\) och \\(b=-5\\)</p></div>",
+    "familj": "Gränsvärden med parameter",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      -5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Täljaren måste kunna skrivas (x + 1)(2x + c). Vad blir gränsvärdet då, uttryckt i c?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1588",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+13x}-x\\right)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a-b)(a+b)=a^2-b^2\\): förläng med \\(\\sqrt{x^2+13x}+x\\)</p><div class=\"facit-matte\">\\[\\frac{(\\sqrt{x^2+13x}-x)(\\sqrt{x^2+13x}+x)}{\\sqrt{x^2+13x}+x}=\\frac{x^2+13x-x^2}{\\sqrt{x^2+13x}+x}=\\frac{13x}{\\sqrt{x^2+13x}+x}\\]</div></li><li><p class=\"facit-rubrik\">Dividera med högsta potensen av \\(x\\): \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\frac{13x}{x\\sqrt{1+\\frac{13}x}+x}=\\frac{13}{\\sqrt{1+\\frac{13}x}+1}\\]</div></li><li><p class=\"facit-rubrik\">Låt x växa</p><div class=\"facit-matte\">\\[\\frac{13}{\\sqrt{1+0}+1}=\\frac{13}{2}=6{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to\\infty}\\left(\\sqrt{x^2+13x}-x\\right)=6{,}5\\)</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Både roten och x växer obegränsat. Förläng med √(x² + 13x) + x så att x² tar ut varandra.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
+  },
+  {
+    "id": "1.1589",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En bageriägare räknar med medelkostnaden \\(K(x)=\\dfrac{a+40x}{x}\\) kronor per tårta, där \\(x\\) är antalet tårtor och \\(a\\) de fasta kostnaderna.</p><p>När bageriet bakar 80 tårtor är medelkostnaden 70 kr. Bestäm \\(a\\) och det värde som medelkostnaden närmar sig när bageriet bakar mycket många tårtor.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelkostnaden när 80 tårtor bakas</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{a+40\\cdot80}{80}=70\\\\&a+3\\,200=5\\,600\\\\&a=2\\,400\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ett tal delat med ett allt större tal går mot noll: \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[K(x)=\\frac{2\\,400}{x}+40\\to40\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>De fasta kostnaderna är 2 400 kr. Med många tårtor närmar sig medelkostnaden 40 kr, kostnaden per tårta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\,400\\) kr och \\(\\displaystyle\\lim_{x\\to\\infty}K(x)=40\\) kr</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2400,
+      40
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 80 och K = 70 och lös ut a. Dela sedan upp bråket i två termer.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "medelkostnaden närmar sig"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ]
+  },
+  {
+    "id": "1.1590",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Bestäm konstanterna \\(a\\) och \\(b\\) så att \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{ax^2+bx+1}{2x+3}=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera med högsta potensen av \\(x\\): \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\), här \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{ax^2+bx+1}{2x+3}=\\frac{ax+b+\\frac1x}{2+\\frac3x}\\]</div></li><li><p class=\"facit-rubrik\">Om \\(a\\ne0\\) växer \\(ax\\) obegränsat</p><p>Då blir gränsvärdet oändligt och inte 3. Det måste därför gälla att \\(a=0\\).</p></li><li><p class=\"facit-rubrik\">Med \\(a=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{b+\\frac1x}{2+\\frac3x}\\to\\frac b2\\\\&\\frac b2=3\\\\&b=6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=0\\) och \\(b=6\\)</p></div>",
+    "familj": "Gränsvärden med parameter",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med kvoten om täljaren har x² men nämnaren bara x? Vilket värde måste a då ha?</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1591",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to4}\\frac{x^2-16}{\\sqrt{x}-2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a-b)(a+b)=a^2-b^2\\) två gånger</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-16=(x-4)(x+4)\\\\&x-4=(\\sqrt x-2)(\\sqrt x+2)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och förkorta: \\(\\dfrac{(x-a)\\,g(x)}{x-a}=g(x)\\) för \\(x\\ne a\\)</p><div class=\"facit-matte\">\\[\\frac{(\\sqrt x-2)(\\sqrt x+2)(x+4)}{\\sqrt x-2}=(\\sqrt x+2)(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\lim_{x\\to4}(\\sqrt x+2)(x+4)=(2+2)(4+4)=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to4}\\frac{x^2-16}{\\sqrt{x}-2}=32\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 32,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Faktorisera x² − 16 med konjugatregeln. Skriv sedan x − 4 som en produkt med √x − 2.</p>",
+    "tillagd": "ma3 gransvarde 2 2026-12-10"
   }
 ];

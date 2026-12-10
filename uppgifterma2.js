@@ -86931,5 +86931,1070 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "ledtrad": "<p>Graferna har samma y-värde där de skär varandra. Ställ upp en ekvation med D.</p>",
     "tillagd": "ma2 exponentialgraf 2026-12-10"
+  },
+  {
+    "id": "3.2178",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Två linjer skär varandra i punkten \\(O\\). Bestäm vinkeln \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" role=\"img\" aria-label=\"Två linjer som skär varandra i O. Den ena vinkeln är 38 grader och vinkeln x ligger bredvid den.\" style=\"max-width:100%;height:auto\"><title>Två linjer som skär varandra i O. Den ena vinkeln är 38 grader och vinkeln x ligger bredvid den.</title><rect width=\"380\" height=\"240\" fill=\"#fff\"/><line x1=\"35.0\" y1=\"120.0\" x2=\"345.0\" y2=\"120.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"95.4\" y1=\"193.9\" x2=\"284.6\" y2=\"46.1\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><path d=\"M 216.8 99.1 A 34 34 0 0 0 156.0 120.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"173.1\" y=\"75.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><path d=\"M 236.0 120.0 A 46 46 0 0 0 226.2 91.7\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"250.5\" y=\"104.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">38°</text><text x=\"200.0\" y=\"142.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">O</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidovinklar: \\(u+v=180^\\circ\\)</p><p>Vinkeln \\(x\\) och vinkeln \\(38^\\circ\\) ligger bredvid varandra på samma linje.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-38^\\circ=142^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=142^\\circ\\)</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 142,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vinklarna \\(x\\) och \\(38^\\circ\\) bildar tillsammans en rak vinkel. Hur stor är en rak vinkel?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2179",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>De två linjerna är parallella och skärs av en transversal. Bestäm vinkeln \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" role=\"img\" aria-label=\"Två parallella linjer skärs av en transversal. Vid den nedre linjen är vinkeln 64 grader, och vid den övre linjen är vinkeln x i samma läge.\" style=\"max-width:100%;height:auto\"><title>Två parallella linjer skärs av en transversal. Vid den nedre linjen är vinkeln 64 grader, och vid den övre linjen är vinkeln x i samma läge.</title><rect width=\"380\" height=\"240\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"80.0\" x2=\"350.0\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"350.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"138.7\" y1=\"223.9\" x2=\"238.2\" y2=\"20.0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><path d=\"M 195.0 170.0 A 30 30 0 0 0 178.2 143.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"205.7\" y=\"149.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">64°</text><path d=\"M 238.9 80.0 A 30 30 0 0 0 222.0 53.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"247.9\" y=\"60.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likbelägna vinklar vid parallella linjer är lika stora: \\(u=v\\)</p><p>Vinkeln \\(x\\) ligger i samma läge vid den övre linjen som vinkeln \\(64^\\circ\\) vid den nedre.</p></li><li><p class=\"facit-rubrik\">Därför är vinklarna lika stora</p><div class=\"facit-matte\">\\[x=64^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=64^\\circ\\)</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 64,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Jämför lägena: ligger vinklarna på samma sida om transversalen och på samma sida om sin linje?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2180",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En vinkel är \\(135^\\circ\\). Vad kallas en sådan vinkel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trubbig vinkel: \\(90^\\circ\\lt v\\lt180^\\circ\\)</p><p>Vinkeln \\(135^\\circ\\) är större än en rät vinkel men mindre än en rak vinkel.</p></li><li><p class=\"facit-rubrik\">Jämför med de andra vinkeltyperna</p><p>Spetsig: \\(v\\lt90^\\circ\\). Rät: \\(v=90^\\circ\\). Rak: \\(v=180^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trubbig vinkel</p></div>",
+    "familj": "Geometriska grundbegrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Trubbig vinkel",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Spetsig vinkel",
+        "ratt": false,
+        "kommentar": "En spetsig vinkel är mindre än \\(90^\\circ\\)."
+      },
+      {
+        "txt": "Rät vinkel",
+        "ratt": false,
+        "kommentar": "En rät vinkel är exakt \\(90^\\circ\\)."
+      },
+      {
+        "txt": "Trubbig vinkel",
+        "ratt": true
+      },
+      {
+        "txt": "Rak vinkel",
+        "ratt": false,
+        "kommentar": "En rak vinkel är \\(180^\\circ\\), som en rät linje."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Jämför \\(135^\\circ\\) med en rät vinkel och en rak vinkel.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2181",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm komplementvinkeln till \\(27^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementvinklar: \\(u+v=90^\\circ\\)</p><p>Komplementvinkeln är den vinkel som tillsammans med \\(27^\\circ\\) blir en rät vinkel.</p></li><li><p class=\"facit-rubrik\">Räkna</p><div class=\"facit-matte\">\\[v=90^\\circ-27^\\circ=63^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Komplementvinkeln är \\(63^\\circ\\).</p></div>",
+    "familj": "Geometriska grundbegrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 63,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Komplementvinklar bildar tillsammans en rät vinkel.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2182",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm supplementvinkeln till \\(49^\\circ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Supplementvinklar: \\(u+v=180^\\circ\\)</p><p>Supplementvinkeln är den vinkel som tillsammans med \\(49^\\circ\\) blir en rak vinkel.</p></li><li><p class=\"facit-rubrik\">Räkna</p><div class=\"facit-matte\">\\[v=180^\\circ-49^\\circ=131^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Supplementvinkeln är \\(131^\\circ\\).</p></div>",
+    "familj": "Geometriska grundbegrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 131,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Supplementvinklar bildar tillsammans en rak vinkel.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2183",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Triangeln \\(ABC\\) har en rät vinkel vid \\(C\\). Bestäm vinkeln \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"380\" height=\"230\" role=\"img\" aria-label=\"En rätvinklig triangel ABC med den räta vinkeln vid C. Vinkeln vid B är 37 grader och vinkeln x är vid A.\" style=\"max-width:100%;height:auto\"><title>En rätvinklig triangel ABC med den räta vinkeln vid C. Vinkeln vid B är 37 grader och vinkeln x är vid A.</title><rect width=\"380\" height=\"230\" fill=\"#fff\"/><polygon points=\"80.0,24.1 320.0,205.0 80.0,205.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polyline points=\"92.0,205.0 92.0,193.0 80.0,193.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.5\"/><path d=\"M 283.3 177.3 A 46 46 0 0 0 274.0 205.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"257.4\" y=\"189.1\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">37°</text><path d=\"M 80.0 58.1 A 34 34 0 0 0 107.2 44.6\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"102.3\" y=\"73.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"66.0\" y=\"28.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"332.0\" y=\"211.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"68.0\" y=\"219.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[x+90^\\circ+37^\\circ=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-127^\\circ=53^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=53^\\circ\\)</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 53,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur stor är den räta vinkeln? Vad blir vinkelsumman i en triangel?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2184",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar en fyrhörning där alla fyra sidor är lika långa. Ingen av vinklarna är rät.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\" role=\"img\" aria-label=\"En fyrhörning med fyra lika långa sidor och utan räta vinklar. Varje sida har ett litet tvärstreck.\" style=\"max-width:100%;height:auto\"><title>En fyrhörning med fyra lika långa sidor och utan räta vinklar. Varje sida har ett litet tvärstreck.</title><rect width=\"380\" height=\"210\" fill=\"#fff\"/><polygon points=\"70.0,175.0 230.0,175.0 328.5,48.9 168.5,48.9\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"150.0\" y1=\"182.0\" x2=\"150.0\" y2=\"168.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"284.8\" y1=\"116.3\" x2=\"273.7\" y2=\"107.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"248.5\" y1=\"41.9\" x2=\"248.5\" y2=\"55.9\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"113.7\" y1=\"107.6\" x2=\"124.8\" y2=\"116.3\" stroke=\"#203746\" stroke-width=\"1.6\"/></svg></span><p>Vad kallas fyrhörningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Romb: fyra lika långa sidor, \\(AB=BC=CD=DA\\)</p><p>Fyrhörningen har fyra lika långa sidor.</p></li><li><p class=\"facit-rubrik\">Uteslut kvadraten</p><p>En kvadrat har också fyra lika långa sidor, men den har fyra räta vinklar. Här finns ingen rät vinkel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fyrhörningen är en romb.</p></div>",
+    "familj": "Geometriska grundbegrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Romb",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Kvadrat",
+        "ratt": false,
+        "kommentar": "En kvadrat har fyra räta vinklar. Den här fyrhörningen har inga räta vinklar."
+      },
+      {
+        "txt": "Rektangel",
+        "ratt": false,
+        "kommentar": "En rektangel har fyra räta vinklar, och sidorna behöver inte vara lika långa."
+      },
+      {
+        "txt": "Romb",
+        "ratt": true
+      },
+      {
+        "txt": "Parallelltrapets",
+        "ratt": false,
+        "kommentar": "En parallelltrapets har bara ett par parallella sidor. Sidorna behöver inte vara lika långa."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken fyrhörning har fyra lika långa sidor men behöver inte ha räta vinklar?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2185",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Figuren visar en cirkel med medelpunkten \\(O\\). Linjen \\(t\\) rör cirkeln i en punkt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" width=\"360\" height=\"230\" role=\"img\" aria-label=\"En cirkel med medelpunkten O, sträckorna OA, BC och DE och linjen t som rör cirkeln överst.\" style=\"max-width:100%;height:auto\"><title>En cirkel med medelpunkten O, sträckorna OA, BC och DE och linjen t som rör cirkeln överst.</title><rect width=\"360\" height=\"230\" fill=\"#fff\"/><circle cx=\"175\" cy=\"125\" r=\"88\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"175.0\" y1=\"125.0\" x2=\"98.8\" y2=\"81.0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"116.1\" y1=\"190.4\" x2=\"240.4\" y2=\"183.9\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"257.7\" y1=\"94.9\" x2=\"92.3\" y2=\"155.1\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"85.0\" y1=\"37.0\" x2=\"265.0\" y2=\"37.0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><circle cx=\"175.0\" cy=\"125.0\" r=\"3\" fill=\"#203746\"/><circle cx=\"98.8\" cy=\"81.0\" r=\"3\" fill=\"#203746\"/><circle cx=\"116.1\" cy=\"190.4\" r=\"3\" fill=\"#203746\"/><circle cx=\"240.4\" cy=\"183.9\" r=\"3\" fill=\"#203746\"/><circle cx=\"257.7\" cy=\"94.9\" r=\"3\" fill=\"#203746\"/><circle cx=\"92.3\" cy=\"155.1\" r=\"3\" fill=\"#203746\"/><text x=\"179.0\" y=\"143.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">O</text><text x=\"86.8\" y=\"79.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"106.1\" y=\"204.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"250.4\" y=\"197.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><text x=\"269.7\" y=\"92.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text><text x=\"79.3\" y=\"163.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">E</text><text x=\"278.0\" y=\"42.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">t</text></svg></span><p>Vilken av sträckorna är en korda men inte en diameter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korda: en sträcka mellan två punkter på cirkeln. Diameter: en korda genom medelpunkten, \\(d=2r\\)</p><p>\\(BC\\) och \\(DE\\) går mellan två punkter på cirkeln.</p></li><li><p class=\"facit-rubrik\">Vilken går inte genom \\(O\\)?</p><p>\\(DE\\) går genom medelpunkten och är en diameter. \\(BC\\) går inte genom \\(O\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(BC\\) är en korda men inte en diameter.</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(BC\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(OA\\)",
+        "ratt": false,
+        "kommentar": "\\(OA\\) går från medelpunkten till cirkeln. Den är en radie."
+      },
+      {
+        "txt": "\\(DE\\)",
+        "ratt": false,
+        "kommentar": "\\(DE\\) är en korda, men den går genom medelpunkten och är en diameter."
+      },
+      {
+        "txt": "\\(BC\\)",
+        "ratt": true
+      },
+      {
+        "txt": "Linjen \\(t\\)",
+        "ratt": false,
+        "kommentar": "\\(t\\) rör cirkeln i en enda punkt. Den är en tangent, inte en sträcka mellan två punkter på cirkeln."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En korda har båda ändpunkterna på cirkeln. Vilken av dem går inte genom medelpunkten?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2186",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>\\(ABCD\\) är en rektangel. Diagonalen \\(AC\\) bildar vinkeln \\(34^\\circ\\) med sidan \\(AB\\). Bestäm vinkeln \\(x\\) mellan diagonalen och sidan \\(AD\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"380\" height=\"230\" role=\"img\" aria-label=\"Rektangeln ABCD med diagonalen AC. Vid A är vinkeln mot AB 34 grader och vinkeln x mot AD.\" style=\"max-width:100%;height:auto\"><title>Rektangeln ABCD med diagonalen AC. Vid A är vinkeln mot AB 34 grader och vinkeln x mot AD.</title><rect width=\"380\" height=\"230\" fill=\"#fff\"/><polygon points=\"70.0,205.0 310.0,205.0 310.0,43.0 70.0,43.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"70.0\" y1=\"205.0\" x2=\"310.0\" y2=\"43.0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><polyline points=\"310.0,193.0 298.0,193.0 298.0,205.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.5\"/><polyline points=\"298.0,43.0 298.0,55.0 310.0,55.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.5\"/><polyline points=\"70.0,55.0 82.0,55.0 82.0,43.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"1.5\"/><path d=\"M 124.0 205.0 A 54 54 0 0 0 114.8 174.8\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"142.7\" y=\"187.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">34°</text><path d=\"M 98.2 186.0 A 34 34 0 0 0 70.0 171.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"93.5\" y=\"165.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"58.0\" y=\"219.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"322.0\" y=\"219.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"322.0\" y=\"41.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><text x=\"58.0\" y=\"41.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln vid \\(A\\) i en rektangel är rät: \\(34^\\circ+x=90^\\circ\\)</p><p>Diagonalen delar den räta vinkeln vid A i två delar.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=90^\\circ-34^\\circ=56^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=56^\\circ\\)</p></div>",
+    "familj": "Geometriska grundbegrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 56,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur stor är vinkeln vid A i en rektangel? Diagonalen delar den i två delar.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2187",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Två räta linjer korsar varandra i \\(O\\). Hur stor är vinkeln \\(x\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" role=\"img\" aria-label=\"Två linjer som skär varandra i O. Vinkeln mellan dem uppåt är 74 grader och vinkeln x ligger mitt emot, nedåt.\" style=\"max-width:100%;height:auto\"><title>Två linjer som skär varandra i O. Vinkeln mellan dem uppåt är 74 grader och vinkeln x ligger mitt emot, nedåt.</title><rect width=\"380\" height=\"240\" fill=\"#fff\"/><line x1=\"117.8\" y1=\"215.8\" x2=\"262.2\" y2=\"24.2\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"262.2\" y1=\"215.8\" x2=\"117.8\" y2=\"24.2\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><path d=\"M 169.5 147.2 A 34 34 0 0 0 210.5 147.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"190.0\" y=\"177.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><path d=\"M 217.7 83.3 A 46 46 0 0 0 162.3 83.3\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"190.0\" y=\"61.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">74°</text><text x=\"170.0\" y=\"125.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">O</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vertikalvinklar är lika stora: \\(u=v\\)</p><p>Vinkeln \\(x\\) ligger mitt emot vinkeln \\(74^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Därför är vinklarna lika stora</p><div class=\"facit-matte\">\\[x=74^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=74^\\circ\\)</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 74,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vinkeln x och den givna vinkeln har bara spetsen gemensam. Vad kallas sådana vinklar?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2188",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Två av vinklarna i en triangel är \\(25^\\circ\\) och \\(40^\\circ\\). Är triangeln spetsvinklig, rätvinklig eller trubbvinklig?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[C=180^\\circ-25^\\circ-40^\\circ=115^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Trubbvinklig triangel: en vinkel är större än \\(90^\\circ\\)</p><p>Den tredje vinkeln \\(115^\\circ\\) är trubbig, så triangeln är trubbvinklig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Triangeln är trubbvinklig.</p></div>",
+    "familj": "Geometriska grundbegrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Trubbvinklig",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Spetsvinklig",
+        "ratt": false,
+        "kommentar": "Båda de givna vinklarna är spetsiga, men den tredje vinkeln är \\(115^\\circ\\)."
+      },
+      {
+        "txt": "Rätvinklig",
+        "ratt": false,
+        "kommentar": "Då måste en vinkel vara \\(90^\\circ\\). Den tredje vinkeln är \\(115^\\circ\\)."
+      },
+      {
+        "txt": "Trubbvinklig",
+        "ratt": true
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut den tredje vinkeln först. Är någon vinkel större än 90°?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2189",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vinkeln \\(118^\\circ\\) delas av en bisektris (streckad). Bestäm vinkeln \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"380\" height=\"230\" role=\"img\" aria-label=\"En vinkel på 118 grader med en streckad bisektris. Vinkeln x ligger mellan bisektrisen och vinkelns ena ben.\" style=\"max-width:100%;height:auto\"><title>En vinkel på 118 grader med en streckad bisektris. Vinkeln x ligger mellan bisektrisen och vinkelns ena ben.</title><rect width=\"380\" height=\"230\" fill=\"#fff\"/><line x1=\"130.0\" y1=\"200.0\" x2=\"355.0\" y2=\"200.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"200.0\" x2=\"52.5\" y2=\"54.3\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"200.0\" x2=\"230.4\" y2=\"32.9\" stroke=\"#0b6fa4\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><path d=\"M 160.0 200.0 A 30 30 0 0 0 115.9 173.5\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"174.5\" y=\"187.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">118°</text><path d=\"M 161.9 146.9 A 62 62 0 0 0 100.9 145.3\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"132.0\" y=\"127.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En bisektris delar vinkeln i två lika stora delar: \\(x=\\dfrac{v}{2}\\)</p><div class=\"facit-matte\">\\[x=\\frac{118^\\circ}{2}\\]</div></li><li><p class=\"facit-rubrik\">Räkna</p><div class=\"facit-matte\">\\[x=59^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=59^\\circ\\)</p></div>",
+    "familj": "Geometriska grundbegrepp",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 59,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad gör en bisektris med en vinkel?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2190",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Linjerna är parallella. Bestäm vinkeln \\(x\\) mellan transversalen och den övre linjen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" role=\"img\" aria-label=\"Två parallella linjer skärs av en transversal. Vid den nedre linjen är vinkeln 71 grader och vid den övre linjen ligger vinkeln x på samma sida, mellan linjerna.\" style=\"max-width:100%;height:auto\"><title>Två parallella linjer skärs av en transversal. Vid den nedre linjen är vinkeln 71 grader och vid den övre linjen ligger vinkeln x på samma sida, mellan linjerna.</title><rect width=\"380\" height=\"240\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"80.0\" x2=\"350.0\" y2=\"80.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"350.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"145.5\" y1=\"226.7\" x2=\"216.6\" y2=\"20.0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><path d=\"M 195.0 170.0 A 30 30 0 0 0 174.8 141.6\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"204.1\" y=\"147.1\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">71°</text><path d=\"M 186.2 108.4 A 30 30 0 0 0 226.0 80.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"222.7\" y=\"122.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likbelägna vinklar vid parallella linjer är lika stora: \\(u=v\\)</p><p>Vinkeln vid den övre linjen i samma läge som \\(71^\\circ\\) är också \\(71^\\circ\\). Den ligger ovanför linjen, bredvid \\(x\\).</p></li><li><p class=\"facit-rubrik\">Sidovinklar: \\(u+v=180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-71^\\circ=109^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=109^\\circ\\)</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 109,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hitta först vinkeln vid den övre linjen som ligger i samma läge som 71°. Hur hänger den ihop med x?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2191",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vinklarna i figuren är sidovinklar. Bestäm \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\" role=\"img\" aria-label=\"Två sidovinklar vid en rät linje: (2x + 16) grader till höger och (4x − 4) grader till vänster.\" style=\"max-width:100%;height:auto\"><title>Två sidovinklar vid en rät linje: (2x + 16) grader till höger och (4x − 4) grader till vänster.</title><rect width=\"380\" height=\"210\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"350.0\" y2=\"170.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"190.0\" y1=\"170.0\" x2=\"236.4\" y2=\"27.3\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><path d=\"M 234.0 170.0 A 44 44 0 0 0 203.6 128.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"251.5\" y=\"130.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(2x + 16)°</text><path d=\"M 200.5 137.7 A 34 34 0 0 0 156.0 170.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"150.0\" y=\"120.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(4x − 4)°</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidovinklar: \\(u+v=180^\\circ\\)</p><div class=\"facit-matte\">\\[(2x+16)+(4x-4)=180\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x+12=180\\\\&6x=168\\\\&x=28\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[2\\cdot28+16=72^\\circ,\\quad 4\\cdot28-4=108^\\circ,\\quad 72^\\circ+108^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=28\\)</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 28,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sidovinklar bildar tillsammans en rak vinkel. Ställ upp en ekvation.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2192",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en likbent triangel är toppvinkeln dubbelt så stor som en av basvinklarna. Hur stor är en basvinkel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basvinklarna i en likbent triangel är lika stora. Kalla en basvinkel \\(v\\)</p><p>Toppvinkeln är \\(2v\\).</p></li><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&v+v+2v=180^\\circ\\\\&4v=180^\\circ\\\\&v=45^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En basvinkel är \\(45^\\circ\\).</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 45,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla en basvinkel v. Hur stora är de tre vinklarna uttryckta i v?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2193",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Hur stor är varje vinkel i en regelbunden åttahörning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en månghörning med \\(n\\) hörn: \\((n-2)\\cdot180^\\circ\\)</p><div class=\"facit-matte\">\\[(8-2)\\cdot180^\\circ=1080^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Alla åtta vinklar är lika stora i en regelbunden åttahörning</p><div class=\"facit-matte\">\\[\\frac{1080^\\circ}{8}=135^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje vinkel är \\(135^\\circ\\).</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 135,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först vinkelsumman. I en regelbunden månghörning är alla vinklar lika stora.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2194",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm vinkelsumman i en tiohörning.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en månghörning med \\(n\\) hörn: \\((n-2)\\cdot180^\\circ\\)</p><p>En tiohörning har \\(n=10\\).</p></li><li><p class=\"facit-rubrik\">Räkna</p><div class=\"facit-matte\">\\[(10-2)\\cdot180^\\circ=8\\cdot180^\\circ=1440^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkelsumman är \\(1440^\\circ\\).</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1440,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Från ett hörn kan tiohörningen delas i trianglar. Hur många?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2195",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>\\(ABCD\\) är en parallellogram. Vinkeln vid \\(A\\) är \\(63^\\circ\\). Bestäm vinkeln \\(x\\) vid \\(B\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\" role=\"img\" aria-label=\"Parallellogrammen ABCD med vinkeln 63 grader vid A och vinkeln x vid B.\" style=\"max-width:100%;height:auto\"><title>Parallellogrammen ABCD med vinkeln 63 grader vid A och vinkeln x vid B.</title><rect width=\"380\" height=\"210\" fill=\"#fff\"/><polygon points=\"60.0,185.0 250.0,185.0 313.6,60.3 123.6,60.3\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 94.0 185.0 A 34 34 0 0 0 75.4 154.7\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"106.0\" y=\"161.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">63°</text><path d=\"M 263.6 158.3 A 30 30 0 0 0 220.0 185.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"226.0\" y=\"150.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"50.0\" y=\"201.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"260.0\" y=\"201.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"325.6\" y=\"58.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><text x=\"111.6\" y=\"58.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(AD\\parallel BC\\) och \\(AB\\) är en transversal: vinklarna vid \\(A\\) och \\(B\\) mellan de parallella sidorna är supplementvinklar, \\(u+v=180^\\circ\\)</p><div class=\"facit-matte\">\\[63^\\circ+x=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=117^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=117^\\circ\\)</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 117,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Två intilliggande vinklar i en parallellogram ligger mellan två parallella sidor. Vad blir deras summa?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2196",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En vinkels supplementvinkel är \\(40^\\circ\\) större än vinkeln. Bestäm vinkeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Supplementvinklar: \\(u+v=180^\\circ\\). Kalla vinkeln \\(v\\)</p><div class=\"facit-matte\">\\[v+(v+40^\\circ)=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(v\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2v=140^\\circ\\\\&v=70^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[70^\\circ+110^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är \\(70^\\circ\\).</p></div>",
+    "familj": "Geometriska grundbegrepp",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 70,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla vinkeln v. Hur skriver du supplementvinkeln med v?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2197",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vinklarna i en triangel är \\(x\\), \\(2x\\) och \\(3x\\). Bestäm \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[x+2x+3x=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x=180^\\circ\\\\&x=30^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[30^\\circ+60^\\circ+90^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=30^\\circ\\)</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 30,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Summan av vinklarna är känd. Lägg ihop uttrycken och ställ upp en ekvation.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2198",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>De två linjerna är parallella. En bruten linje går från den övre linjen till den nedre. Bestäm vinkeln \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 260\" width=\"380\" height=\"260\" role=\"img\" aria-label=\"Två parallella linjer och en bruten linje mellan dem. Vid den övre linjen är vinkeln 32 grader, vid den nedre 46 grader, och vinkeln x är i brytpunkten.\" style=\"max-width:100%;height:auto\"><title>Två parallella linjer och en bruten linje mellan dem. Vid den övre linjen är vinkeln 32 grader, vid den nedre 46 grader, och vinkeln x är i brytpunkten.</title><rect width=\"380\" height=\"260\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"60.0\" x2=\"350.0\" y2=\"60.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"200.0\" x2=\"350.0\" y2=\"200.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"128.0\" y1=\"60.0\" x2=\"240.0\" y2=\"130.0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"240.0\" y1=\"130.0\" x2=\"172.4\" y2=\"200.0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><path d=\"M 172.1 87.6 A 52 52 0 0 0 180.0 60.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"197.2\" y=\"84.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">32°</text><path d=\"M 216.4 200.0 A 44 44 0 0 0 203.0 168.3\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"231.3\" y=\"180.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">46°</text><path d=\"M 214.6 114.1 A 30 30 0 0 0 219.2 151.6\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"194.3\" y=\"140.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hjälplinje genom brytpunkten, parallell med de två linjerna. Alternatvinklar vid parallella linjer är lika stora: \\(u=v\\)</p><p>Hjälplinjen delar \\(x\\) i två delar. Den övre delen är alternatvinkel till \\(32^\\circ\\) och den nedre till \\(46^\\circ\\).</p></li><li><p class=\"facit-rubrik\">Lägg ihop delarna</p><div class=\"facit-matte\">\\[x=32^\\circ+46^\\circ=78^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=78^\\circ\\)</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 78,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dra en linje genom brytpunkten som är parallell med de andra två. Vilka vinklar blir då lika stora?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2199",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vilket påstående om fyrhörningar är sant?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Romb: fyra lika långa sidor. Kvadrat: fyra lika långa sidor och fyra räta vinklar \\(90^\\circ\\)</p><p>En kvadrat uppfyller kravet för en romb.</p></li><li><p class=\"facit-rubrik\">Pröva de andra</p><p>En romb behöver inte ha räta vinklar, en parallelltrapets har bara ett par parallella sidor och en rektangel behöver inte ha lika långa sidor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En kvadrat är alltid en romb.</p></div>",
+    "familj": "Geometriska grundbegrepp",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "En kvadrat är alltid en romb.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "En romb är alltid en kvadrat.",
+        "ratt": false,
+        "kommentar": "En romb behöver inte ha räta vinklar, så den är inte alltid en kvadrat."
+      },
+      {
+        "txt": "En parallelltrapets har två par parallella sidor.",
+        "ratt": false,
+        "kommentar": "En parallelltrapets har exakt ett par parallella sidor."
+      },
+      {
+        "txt": "En kvadrat är alltid en romb.",
+        "ratt": true
+      },
+      {
+        "txt": "En rektangel har alltid fyra lika långa sidor.",
+        "ratt": false,
+        "kommentar": "En rektangel har fyra räta vinklar, men bara motstående sidor behöver vara lika långa."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv upp vad som krävs för varje fyrhörning. Uppfyller den ena alltid kraven för den andra?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2200",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>I en regelbunden månghörning är varje vinkel \\(156^\\circ\\). Hur många hörn har månghörningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en månghörning med \\(n\\) hörn: \\((n-2)\\cdot180^\\circ\\). Alla \\(n\\) vinklar är lika stora</p><div class=\"facit-matte\">\\[(n-2)\\cdot180=156n\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&180n-360=156n\\\\&24n=360\\\\&n=15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{13\\cdot180^\\circ}{15}=156^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månghörningen har 15 hörn.</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv vinkelsumman på två sätt: med formeln och som antalet hörn gånger 156°.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2201",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Linjen genom \\(C\\) är parallell med \\(AB\\). Bestäm vinkeln \\(x\\) med hjälp av alternatvinklar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" role=\"img\" aria-label=\"Triangeln ABC med vinkeln 52 grader vid A och 61 grader vid B. Genom C går en linje parallell med AB. Vinkeln x är vid C.\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC med vinkeln 52 grader vid A och 61 grader vid B. Genom C går en linje parallell med AB. Vinkeln x är vid C.</title><rect width=\"380\" height=\"240\" fill=\"#fff\"/><polygon points=\"80.0,215.0 290.0,215.0 202.8,57.8\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"57.8\" x2=\"340.0\" y2=\"57.8\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><path d=\"M 120.0 215.0 A 40 40 0 0 0 104.6 183.5\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"133.9\" y=\"193.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">52°</text><path d=\"M 270.6 180.0 A 40 40 0 0 0 250.0 215.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"238.3\" y=\"189.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">61°</text><path d=\"M 184.4 81.4 A 30 30 0 0 0 217.4 84.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"199.2\" y=\"108.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"70.0\" y=\"231.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"300.0\" y=\"231.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"202.8\" y=\"45.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alternatvinklar vid parallella linjer är lika stora: \\(u=v\\)</p><p>Vid \\(C\\) är vinkeln mellan linjen och \\(CA\\) lika med \\(52^\\circ\\), och vinkeln mellan linjen och \\(CB\\) lika med \\(61^\\circ\\).</p></li><li><p class=\"facit-rubrik\">De tre vinklarna vid \\(C\\) bildar en rak vinkel: \\(52^\\circ+x+61^\\circ=180^\\circ\\)</p><div class=\"facit-matte\">\\[x=180^\\circ-113^\\circ=67^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=67^\\circ\\)</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 67,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Leta efter alternatvinklar till vinklarna vid A och B uppe vid C. Vad blir summan av vinklarna längs linjen?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2202",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Summan av en vinkels komplementvinkel och supplementvinkel är \\(200^\\circ\\). Bestäm vinkeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementvinklar: \\(u+v=90^\\circ\\) och supplementvinklar: \\(u+v=180^\\circ\\)</p><p>Med vinkeln \\(v\\) är komplementvinkeln \\(90^\\circ-v\\) och supplementvinkeln \\(180^\\circ-v\\).</p></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&(90-v)+(180-v)=200\\\\&270-2v=200\\\\&v=35\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[55^\\circ+145^\\circ=200^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln är \\(35^\\circ\\).</p></div>",
+    "familj": "Geometriska grundbegrepp",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 35,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla vinkeln v och skriv både komplementvinkeln och supplementvinkeln med v.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2203",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Vinklarna i en fyrhörning förhåller sig som \\(2:3:4:6\\). Bestäm den största vinkeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en fyrhörning: \\((4-2)\\cdot180^\\circ=360^\\circ\\)</p><p>Kalla vinklarna \\(2k\\), \\(3k\\), \\(4k\\) och \\(6k\\).</p></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2k+3k+4k+6k=360^\\circ\\\\&15k=360^\\circ\\\\&k=24^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Den största vinkeln</p><div class=\"facit-matte\">\\[6k=6\\cdot24^\\circ=144^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största vinkeln är \\(144^\\circ\\).</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 144,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla vinklarna 2k, 3k, 4k och 6k. Vad är vinkelsumman i en fyrhörning?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2204",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>De två linjerna är parallella. Vinkeln vid \\(B\\) är \\(80^\\circ\\). Sträckan \\(AC\\) delar vinkeln vid \\(A\\) mellan \\(AB\\) och den övre linjen mitt itu. Bestäm vinkeln \\(x\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" role=\"img\" aria-label=\"Två parallella linjer. Transversalen AB bildar 80 grader med den nedre linjen vid B. Sträckan AC delar vinkeln vid A mitt itu och når den nedre linjen i C, där vinkeln x finns.\" style=\"max-width:100%;height:auto\"><title>Två parallella linjer. Transversalen AB bildar 80 grader med den nedre linjen vid B. Sträckan AC delar vinkeln vid A mitt itu och når den nedre linjen i C, där vinkeln x finns.</title><rect width=\"380\" height=\"240\" fill=\"#fff\"/><line x1=\"30.0\" y1=\"70.0\" x2=\"350.0\" y2=\"70.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"30.0\" y1=\"190.0\" x2=\"350.0\" y2=\"190.0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"123.1\" y1=\"229.4\" x2=\"156.0\" y2=\"42.3\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"151.2\" y1=\"70.0\" x2=\"251.9\" y2=\"190.0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><path d=\"M 164.0 190.0 A 34 34 0 0 0 135.9 156.5\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"169.8\" y=\"161.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80°</text><path d=\"M 146.6 95.6 A 26 26 0 0 0 167.9 89.9\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><path d=\"M 170.4 93.0 A 30 30 0 0 0 181.2 70.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><path d=\"M 230.0 164.0 A 34 34 0 0 0 217.9 190.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"206.5\" y=\"173.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"135.2\" y=\"64.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"118.0\" y=\"208.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"259.9\" y=\"210.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinklarna vid \\(A\\) och \\(B\\) mellan linjerna på samma sida om transversalen: \\(u+v=180^\\circ\\)</p><div class=\"facit-matte\">\\[\\angle A=180^\\circ-80^\\circ=100^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(AC\\) delar vinkeln mitt itu</p><div class=\"facit-matte\">\\[\\frac{100^\\circ}{2}=50^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Alternatvinklar vid parallella linjer är lika stora: \\(u=v\\)</p><p>Vinkeln \\(x\\) vid \\(C\\) är alternatvinkel till vinkeln \\(50^\\circ\\) mellan \\(AC\\) och den övre linjen, så \\(x=50^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=50^\\circ\\)</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 50,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först hela vinkeln vid A mellan AB och den övre linjen. Leta sedan efter alternatvinklar.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2205",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Vinklarna i triangeln \\(ABC\\) är \\((2x+8)^\\circ\\), \\((3x-4)^\\circ\\) och \\((5x-4)^\\circ\\). Bestäm den största vinkeln.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 230\" width=\"380\" height=\"230\" role=\"img\" aria-label=\"Triangeln ABC med vinklarna (2x + 8) grader vid A, (3x − 4) grader vid B och (5x − 4) grader vid C.\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC med vinklarna (2x + 8) grader vid A, (3x − 4) grader vid B och (5x − 4) grader vid C.</title><rect width=\"380\" height=\"230\" fill=\"#fff\"/><polygon points=\"50.0,205.0 330.0,205.0 204.7,55.6\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M 84.0 205.0 A 34 34 0 0 0 74.5 181.4\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"128.0\" y=\"184.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(2x + 8)°</text><path d=\"M 308.1 179.0 A 34 34 0 0 0 296.0 205.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"252.9\" y=\"182.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(3x − 4)°</text><path d=\"M 186.0 73.7 A 26 26 0 0 0 221.4 75.6\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"201.7\" y=\"116.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(5x − 4)°</text><text x=\"40.0\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"340.0\" y=\"221.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"204.7\" y=\"45.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[(2x+8)+(3x-4)+(5x-4)=180\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&10x=180\\\\&x=18\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm vinklarna</p><div class=\"facit-matte\">\\[2\\cdot18+8=44^\\circ,\\quad 3\\cdot18-4=50^\\circ,\\quad 5\\cdot18-4=86^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[44^\\circ+50^\\circ+86^\\circ=180^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största vinkeln är \\(86^\\circ\\).</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 86,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp vinkelsumman som en ekvation. Glöm inte att sätta in x för att få vinklarna.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2206",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två vinklar i en parallellogram skiljer sig med \\(46^\\circ\\). Bestäm den största vinkeln i parallellogrammen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en parallellogram är två intilliggande vinklar supplementvinklar, \\(u+v=180^\\circ\\), och motstående vinklar är lika stora</p><p>Två vinklar som skiljer sig måste vara intilliggande. Kalla den minsta \\(v\\).</p></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&v+(v+46^\\circ)=180^\\circ\\\\&2v=134^\\circ\\\\&v=67^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Den största vinkeln</p><div class=\"facit-matte\">\\[67^\\circ+46^\\circ=113^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största vinkeln är \\(113^\\circ\\).</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "resonemang",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 113,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vilka vinklar i en parallellogram är lika stora, och vilka har summan 180°?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2207",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Vinkelsumman i en månghörning är \\(3240^\\circ\\). Hur många hörn har den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en månghörning med \\(n\\) hörn: \\((n-2)\\cdot180^\\circ\\)</p><div class=\"facit-matte\">\\[(n-2)\\cdot180^\\circ=3240^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(n\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&n-2=\\frac{3240}{180}=18\\\\&n=20\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Månghörningen har 20 hörn.</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Använd formeln för vinkelsumman och lös ut n.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2208",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>I triangeln \\(ABC\\) är \\(AB=AC\\). Punkten \\(D\\) ligger på \\(AC\\) så att \\(AD=BD=BC\\). Bestäm vinkeln \\(A\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 245\" width=\"380\" height=\"245\" role=\"img\" aria-label=\"Den likbenta triangeln ABC med AB = AC. Punkten D ligger på AC och sträckorna AD, BD och BC är lika långa.\" style=\"max-width:100%;height:auto\"><title>Den likbenta triangeln ABC med AB = AC. Punkten D ligger på AC och sträckorna AD, BD och BC är lika långa.</title><rect width=\"380\" height=\"245\" fill=\"#fff\"/><polygon points=\"190.0,28.0 128.2,218.2 251.8,218.2\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"128.2\" y1=\"218.2\" x2=\"228.2\" y2=\"145.6\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><line x1=\"202.4\" y1=\"88.9\" x2=\"215.8\" y2=\"84.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"182.3\" y1=\"187.5\" x2=\"174.1\" y2=\"176.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"190.0\" y1=\"225.2\" x2=\"190.0\" y2=\"211.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"153.2\" y1=\"118.6\" x2=\"166.5\" y2=\"122.9\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"151.7\" y1=\"123.3\" x2=\"165.0\" y2=\"127.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><text x=\"190.0\" y=\"20.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"116.2\" y=\"228.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"263.8\" y=\"228.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><text x=\"242.2\" y=\"147.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">D</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla vinkeln \\(A\\) för \\(v\\). Triangeln \\(ABD\\) är likbent eftersom \\(AD=BD\\). Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\angle ABD=v\\\\&\\angle ADB=180^\\circ-2v\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sidovinklar: \\(u+v=180^\\circ\\)</p><div class=\"facit-matte\">\\[\\angle BDC=180^\\circ-(180^\\circ-2v)=2v\\]</div></li><li><p class=\"facit-rubrik\">Triangeln \\(BCD\\) är likbent eftersom \\(BD=BC\\)</p><div class=\"facit-matte\">\\[\\angle C=\\angle BDC=2v\\]</div></li><li><p class=\"facit-rubrik\">Triangeln \\(ABC\\) är likbent eftersom \\(AB=AC\\)</p><div class=\"facit-matte\">\\[\\angle B=\\angle C=2v\\]</div></li><li><p class=\"facit-rubrik\">Vinkelsumman i triangeln ABC</p><div class=\"facit-matte\">\\[\\begin{aligned}&v+2v+2v=180^\\circ\\\\&v=36^\\circ\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln \\(A\\) är \\(36^\\circ\\).</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 36,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Kalla vinkeln A för v. Använd de likbenta trianglarna en i taget och uttryck vinklarna med v.</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
+  },
+  {
+    "id": "3.2209",
+    "kap": 3,
+    "omr": "geometriska_begrepp_definitioner",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>I triangeln \\(ABC\\) skär bisektriserna (streckade) till vinklarna \\(B\\) och \\(C\\) varandra i punkten \\(I\\). Vinkeln \\(BIC\\) är \\(130^\\circ\\). Bestäm vinkeln \\(A\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 240\" width=\"380\" height=\"240\" role=\"img\" aria-label=\"Triangeln ABC där de streckade bisektriserna från B och C möts i I. Vinkeln BIC är 130 grader.\" style=\"max-width:100%;height:auto\"><title>Triangeln ABC där de streckade bisektriserna från B och C möts i I. Vinkeln BIC är 130 grader.</title><rect width=\"380\" height=\"240\" fill=\"#fff\"/><polygon points=\"146.4,51.7 55.0,210.0 335.0,210.0\" fill=\"none\" stroke=\"#203746\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"55.0\" y1=\"210.0\" x2=\"163.3\" y2=\"147.5\" stroke=\"#0b6fa4\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><line x1=\"335.0\" y1=\"210.0\" x2=\"163.3\" y2=\"147.5\" stroke=\"#0b6fa4\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/><path d=\"M 95.0 210.0 A 40 40 0 0 0 89.6 190.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><path d=\"M 94.8 187.0 A 46 46 0 0 0 78.0 170.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><path d=\"M 298.2 179.1 A 48 48 0 0 0 289.9 193.6\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><path d=\"M 284.3 191.5 A 54 54 0 0 0 281.0 210.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><path d=\"M 142.5 159.5 A 24 24 0 0 0 185.8 155.7\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"1.8\"/><text x=\"166.8\" y=\"192.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">130°</text><text x=\"146.4\" y=\"41.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"45.0\" y=\"226.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"345.0\" y=\"226.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><text x=\"163.3\" y=\"135.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">I</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla vinklarna \\(B=2b\\) och \\(C=2c\\). Bisektriserna delar dem i \\(b\\) och \\(c\\). Vinkelsumman i en triangel: \\(A+B+C=180^\\circ\\) för triangeln \\(BIC\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&b+c+130^\\circ=180^\\circ\\\\&b+c=50^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vinklarna \\(B\\) och \\(C\\) tillsammans</p><div class=\"facit-matte\">\\[2b+2c=100^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkelsumman i triangeln ABC</p><div class=\"facit-matte\">\\[A=180^\\circ-100^\\circ=80^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln \\(A\\) är \\(80^\\circ\\).</p></div>",
+    "familj": "Vinkelregler och cirklar",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 80,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Använd vinkelsumman i triangeln BIC först. Hur hänger de halva vinklarna ihop med B och C?</p>",
+    "tillagd": "ma2 geometriska begrepp 2026-12-10"
   }
 ];

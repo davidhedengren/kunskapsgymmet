@@ -185930,5 +185930,1067 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Var på kurvan är lutningen 8? Den punkten måste också ligga på linjen.</p>",
     "tillagd": "ma3 deriveringsregler 2026-12-10"
+  },
+  {
+    "id": "2.1730",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivera \\(f(x)=7x^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(f(x)=x^n\\ \\Rightarrow\\ f'(x)=nx^{n-1}\\), med en konstant faktor</p><div class=\"facit-matte\">\\[f'(x)=7\\cdot3x^2=21x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=21x^2\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "21x^2",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Konstanten 7 står kvar. Vad blir derivatan av x³?</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1731",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(f'(x)\\) då \\(f(x)=x^2-9x+4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=2x-9+0=2x-9\\]</div></li><li><p class=\"facit-rubrik\">Derivatan av en konstant är noll: \\(f(x)=c\\ \\Rightarrow\\ f'(x)=0\\)</p><p>Konstanten 4 försvinner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x-9\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2x-9",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera varje term för sig. Vad händer med konstanten?</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1732",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivera \\(f(x)=4x^5-x^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=4\\cdot5x^4-3x^2=20x^4-3x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=20x^4-3x^2\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "20x^4-3x^2",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera varje koefficient med exponenten och minska exponenten med 1.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1733",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(g'(x)\\) då \\(g(x)=6x^2-5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[g'(x)=6\\cdot2x-0=12x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=12x\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "12x",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Det spelar ingen roll att funktionen heter g. Derivera som vanligt.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1734",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivera \\(f(x)=\\dfrac{x^3}{6}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv om som en konstant gånger en potens</p><div class=\"facit-matte\">\\[f(x)=\\frac16x^3\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(f(x)=x^n\\ \\Rightarrow\\ f'(x)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac16\\cdot3x^2=\\frac12x^2=0{,}5x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=0{,}5x^2\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "0.5x^2",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Se 1/6 som en konstant faktor. Vad blir 3/6?</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1735",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En boll kastas rakt upp. Efter \\(t\\) sekunder är höjden \\(h(t)=20t-5t^2\\) meter. Bestäm \\(h'(t)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\), med variabeln \\(t\\)</p><div class=\"facit-matte\">\\[h'(t)=20-5\\cdot2t=20-10t\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>\\(h'(t)\\) är bollens hastighet uppåt i m/s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(t)=20-10t\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "20-10t",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera på samma sätt som när variabeln heter x.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1736",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(f'(x)\\) då \\(f(x)=1-x^4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=0-4x^3=-4x^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=-4x^3\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "-4x^3",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Konstanten 1 försvinner. Minustecknet framför x⁴ står kvar.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1737",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(f'(7)\\) då \\(f(x)=x^2+x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=2x+1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=7\\)</p><div class=\"facit-matte\">\\[f'(7)=2\\cdot7+1=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(7)=15\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera först. Sätt sedan in x = 7 i derivatan.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1738",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(f'(-1)\\) då \\(f(x)=2x^4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(f(x)=x^n\\ \\Rightarrow\\ f'(x)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=2\\cdot4x^3=8x^3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=-1\\)</p><div class=\"facit-matte\">\\[f'(-1)=8\\cdot(-1)^3=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(-1)=-8\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera först. Vad blir (−1)³?</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1739",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken av funktionerna har derivatan \\(f'(x)=2x\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><p>\\(f(x)=x^2+5\\) ger \\(f'(x)=2x+0=2x\\).</p></li><li><p class=\"facit-rubrik\">Derivatan av en konstant är noll: \\(f(x)=c\\ \\Rightarrow\\ f'(x)=0\\)</p><p>Konstanten 5 påverkar inte derivatan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=x^2+5\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f(x)=x^2+5\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f(x)=2x^2\\)",
+        "ratt": false,
+        "kommentar": "Derivatan blir \\(4x\\), inte \\(2x\\)."
+      },
+      {
+        "txt": "\\(f(x)=x^2+2x\\)",
+        "ratt": false,
+        "kommentar": "Derivatan blir \\(2x+2\\). Termen \\(2x\\) ger 2."
+      },
+      {
+        "txt": "\\(f(x)=x^2+5\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f(x)=2\\)",
+        "ratt": false,
+        "kommentar": "En konstant har derivatan 0."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera varje alternativ och jämför med 2x.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1740",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(f'(-3)\\) då \\(f(x)=4x^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(f(x)=x^n\\ \\Rightarrow\\ f'(x)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=4\\cdot2x=8x\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=-3\\)</p><div class=\"facit-matte\">\\[f'(-3)=8\\cdot(-3)=-24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(-3)=-24\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -24,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera först och sätt sedan in x = −3.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1741",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Derivera \\(f(x)=2x+x^2+x^3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=2+2x+3x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=3x^2+2x+2\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "3x^2+2x+2",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Derivera varje term för sig. Ordningen på termerna spelar ingen roll.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1742",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(f'(x)\\) då \\(f(x)=\\sqrt{x}+x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som en potens: \\(\\sqrt x=x^{1/2}\\)</p><div class=\"facit-matte\">\\[f(x)=x^{1/2}+x\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(f(x)=x^n\\ \\Rightarrow\\ f'(x)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac12x^{-1/2}+1=\\frac{1}{2\\sqrt x}+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\dfrac{1}{2\\sqrt x}+1\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "1/(2*sqrt(x))+1",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv √x som en potens. Derivatan av x är 1.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1743",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivera \\(f(x)=\\dfrac{2}{x^2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråket som en potens: \\(\\dfrac{1}{x^n}=x^{-n}\\)</p><div class=\"facit-matte\">\\[f(x)=2x^{-2}\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(f(x)=x^n\\ \\Rightarrow\\ f'(x)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=2\\cdot(-2)x^{-3}=-4x^{-3}=-\\frac{4}{x^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=-\\dfrac{4}{x^3}\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "-4/x^3",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv bråket som en potens med negativ exponent.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1744",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivera \\(f(x)=x(4-x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in</p><div class=\"facit-matte\">\\[f(x)=4x-x^2\\]</div></li><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=4-2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=4-2x\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4-2x",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera först in x i parentesen.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1745",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(f'(x)\\) då \\(f(x)=(x+4)(x-1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ihop parenteserna</p><div class=\"facit-matte\">\\[f(x)=x^2-x+4x-4=x^2+3x-4\\]</div></li><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=2x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=2x+3\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "2x+3",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ihop parenteserna så att du får ett polynom.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1746",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Derivera \\[f(x)=\\frac{6x^3+x^2}{x},\\qquad x\\ne0.\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term i täljaren med \\(x\\)</p><div class=\"facit-matte\">\\[f(x)=6x^2+x\\]</div></li><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=12x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=12x+1\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "12x+1",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Förenkla bråket först genom att dela varje term med x.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1747",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(f'(4)\\) då \\(f(x)=10\\sqrt{x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som en potens: \\(\\sqrt x=x^{1/2}\\)</p><div class=\"facit-matte\">\\[f(x)=10x^{1/2}\\quad\\Rightarrow\\quad f'(x)=5x^{-1/2}=\\frac{5}{\\sqrt x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[f'(4)=\\frac{5}{\\sqrt4}=\\frac52=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(4)=2{,}5\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv roten som en potens och derivera. Sätt sedan in x = 4.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1748",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(f'(0{,}5)\\) då \\(f(x)=\\dfrac{1}{x^2}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråket som en potens: \\(\\dfrac{1}{x^n}=x^{-n}\\)</p><div class=\"facit-matte\">\\[f(x)=x^{-2}\\quad\\Rightarrow\\quad f'(x)=-2x^{-3}=-\\frac{2}{x^3}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0{,}5\\)</p><div class=\"facit-matte\">\\[f'(0{,}5)=-\\frac{2}{0{,}125}=-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(0{,}5)=-16\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -16,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera x^(−2). Vad blir 0,5³?</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1749",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Kostnaden för att tillverka \\(x\\) stolar är \\(K(x)=0{,}02x^2+3x+400\\) kr. Beräkna \\(K'(350)\\) och tolka svaret.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[K'(x)=0{,}04x+3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=350\\)</p><div class=\"facit-matte\">\\[K'(350)=0{,}04\\cdot350+3=14+3=17\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>När 350 stolar tillverkas ökar kostnaden med 17 kr för varje extra stol.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K'(350)=17\\), så nästa stol kostar 17 kr att tillverka.</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 17,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera K(x). Vad betyder derivatan i det här sammanhanget?</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1750",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Alex deriverar \\(f(x)=6\\sqrt{x}\\) och får \\(f'(x)=3\\sqrt{x}\\). Vilket är rätt svar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som en potens: \\(\\sqrt x=x^{1/2}\\)</p><div class=\"facit-matte\">\\[f(x)=6x^{1/2}\\]</div></li><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(f(x)=x^n\\ \\Rightarrow\\ f'(x)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=6\\cdot\\frac12x^{-1/2}=3x^{-1/2}=\\frac{3}{\\sqrt x}\\]</div></li><li><p class=\"facit-rubrik\">Alex fel</p><p>Exponenten \\(\\frac12\\) ska minska med 1 och bli \\(-\\frac12\\). Alex behöll exponenten \\(\\frac12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\dfrac{3}{\\sqrt x}\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(f'(x)=\\dfrac{3}{\\sqrt x}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(f'(x)=3\\sqrt{x}\\)",
+        "ratt": false,
+        "kommentar": "Det är Alex svar. Exponenten ska minska från 1/2 till −1/2."
+      },
+      {
+        "txt": "\\(f'(x)=\\dfrac{6}{\\sqrt x}\\)",
+        "ratt": false,
+        "kommentar": "Exponenten 1/2 ska multipliceras med 6, så det blir 3 i täljaren."
+      },
+      {
+        "txt": "\\(f'(x)=\\dfrac{3}{\\sqrt x}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(f'(x)=\\dfrac{3}{x}\\)",
+        "ratt": false,
+        "kommentar": "\\(x^{-1/2}\\) är \\(\\frac{1}{\\sqrt x}\\), inte \\(\\frac1x\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vad blir 1/2 − 1? En negativ exponent ger ett bråk.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1751",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En partikel har efter \\(t\\) sekunder rört sig \\(s(t)=2t^3\\) meter. Hur stor är hastigheten efter 2 sekunder?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(f(x)=x^n\\ \\Rightarrow\\ f'(x)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[s'(t)=2\\cdot3t^2=6t^2\\]</div></li><li><p class=\"facit-rubrik\">Hastigheten är \\(s'(t)\\). Sätt in \\(t=2\\)</p><div class=\"facit-matte\">\\[s'(2)=6\\cdot2^2=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är 24 m/s.</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 24,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hastigheten är derivatan av sträckan.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1752",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Derivera \\(f(x)=(x^2+1)^2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((a+b)^2=a^2+2ab+b^2\\)</p><div class=\"facit-matte\">\\[f(x)=x^4+2x^2+1\\]</div></li><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=4x^3+4x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=4x^3+4x\\)</p></div>",
+    "familj": "Derivera polynom",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "4x^3+4x",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Utveckla kvadraten först. Kedjeregeln behövs inte.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1753",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>För vilka \\(x\\) är \\(f'(x)=f(x)\\) om \\(f(x)=x^2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(f(x)=x^n\\ \\Rightarrow\\ f'(x)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=2x\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen</p><div class=\"facit-matte\">\\[2x=x^2\\quad\\Rightarrow\\quad x^2-2x=0\\quad\\Rightarrow\\quad x(x-2)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(A\\cdot B=0\\) om \\(A=0\\) eller \\(B=0\\)</p><div class=\"facit-matte\">\\[x=0\\quad\\text{eller}\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) eller \\(x=2\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      2
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera och sätt derivatan lika med funktionen. Dela inte med x.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1754",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>För vilka \\(x\\) är \\(f'(x)=-9\\) om \\(f(x)=x^3-6x^2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2-12x\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ekvationen och dela med 3</p><div class=\"facit-matte\">\\[3x^2-12x=-9\\quad\\Rightarrow\\quad x^2-4x+3=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=2\\pm\\sqrt{4-3}=2\\pm1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=3\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera och sätt derivatan lika med −9. Du får en andragradsekvation.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1755",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>För funktionen \\(f(x)=a\\sqrt{x}\\) gäller att \\(f'(4)=5\\). Bestäm konstanten \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv roten som en potens: \\(\\sqrt x=x^{1/2}\\)</p><div class=\"facit-matte\">\\[f(x)=ax^{1/2}\\quad\\Rightarrow\\quad f'(x)=\\frac a2x^{-1/2}=\\frac{a}{2\\sqrt x}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(f'(4)=5\\)</p><div class=\"facit-matte\">\\[\\frac{a}{2\\cdot2}=5\\quad\\Rightarrow\\quad a=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=20\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 20,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera med a som en konstant. Sätt sedan in x = 4.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1756",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Bestäm ekvationen för tangenten till kurvan \\(y=x^3-2x\\) i punkten där \\(x=1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är derivatans värde: \\(k=f'(a)\\)</p><div class=\"facit-matte\">\\[y'=3x^2-2\\quad\\Rightarrow\\quad k=3\\cdot1^2-2=1\\]</div></li><li><p class=\"facit-rubrik\">Tangeringspunkten: sätt in \\(x=1\\) i kurvans ekvation</p><div class=\"facit-matte\">\\[y=1-2=-1\\]</div><p>Punkten är \\((1,\\ -1)\\).</p></li><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[-1=1\\cdot1+m\\quad\\Rightarrow\\quad m=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenten är \\(y=x-2\\).</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=x-2",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tangentens lutning är derivatans värde. Vilken punkt på kurvan går tangenten genom?</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1757",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f(x)=x^3+ax^2+bx\\) gäller att \\(f'(1)=0\\) och \\(f'(-1)=8\\). Bestäm konstanterna \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=3x^2+2ax+b\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem</p><div class=\"facit-matte\">\\[f'(1)=3+2a+b=0,\\qquad f'(-1)=3-2a+b=8\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den andra ekvationen från den första</p><div class=\"facit-matte\">\\[4a=-8\\quad\\Rightarrow\\quad a=-2,\\qquad b=-3-2a=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[f'(x)=3x^2-4x+1,\\qquad f'(1)=0,\\qquad f'(-1)=3+4+1=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-2\\) och \\(b=1\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Derivera. Varje villkor ger en ekvation med a och b.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1758",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>I vilka punkter på kurvan \\(y=x^3\\) är tangenten parallell med linjen \\(y=27x\\)? Ange punkternas \\(x\\)-koordinater.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient: \\(k_1=k_2\\)</p><p>Tangenten ska ha lutningen 27.</p></li><li><p class=\"facit-rubrik\">Tangentens lutning är derivatans värde: \\(k=f'(a)\\)</p><div class=\"facit-matte\">\\[y'=3x^2=27\\quad\\Rightarrow\\quad x^2=9\\quad\\Rightarrow\\quad x=\\pm3\\]</div></li><li><p class=\"facit-rubrik\">Punkterna</p><p>\\((-3,\\ -27)\\) och \\((3,\\ 27)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) eller \\(x=3\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      3
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vilken lutning har linjen? Var har kurvan samma lutning?</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1759",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För funktionen \\(f(x)=x^n\\), där \\(n\\) är ett positivt heltal, gäller att \\(f'(1)=6\\). Bestäm \\(f'(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deriveringsregeln för potenser: \\(f(x)=x^n\\ \\Rightarrow\\ f'(x)=nx^{n-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=nx^{n-1}\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(f'(1)=6\\)</p><div class=\"facit-matte\">\\[n\\cdot1^{n-1}=n=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) med \\(n=6\\)</p><div class=\"facit-matte\">\\[f'(2)=6\\cdot2^5=6\\cdot32=192\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(2)=192\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 192,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Vad blir 1 upphöjt till något? Det ger n direkt.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1760",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Från punkten \\((1,\\ -3)\\) dras tangenter till kurvan \\(y=x^2\\). Bestäm tangenternas riktningskoefficienter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är derivatans värde: \\(k=f'(a)\\). Tangenten i punkten \\((a,\\ a^2)\\)</p><div class=\"facit-matte\">\\[k=2a,\\qquad y=2a\\cdot x+m\\]</div></li><li><p class=\"facit-rubrik\">Tangeringspunkten ligger på tangenten</p><div class=\"facit-matte\">\\[a^2=2a\\cdot a+m\\quad\\Rightarrow\\quad m=-a^2\\]</div><div class=\"facit-matte\">\\[y=2ax-a^2\\]</div></li><li><p class=\"facit-rubrik\">Tangenten går genom \\((1,\\ -3)\\)</p><div class=\"facit-matte\">\\[-3=2a-a^2\\quad\\Rightarrow\\quad a^2-2a-3=0\\quad\\Rightarrow\\quad a=1\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Riktningskoefficienterna</p><p>\\(a=3\\) ger \\(k=6\\) och tangenten \\(y=6x-9\\). \\(a=-1\\) ger \\(k=-2\\) och tangenten \\(y=-2x-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\) eller \\(k=6\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      6
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "k",
+      "k"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv tangenten i en punkt (a, a²) med a som okänd. Tangenten ska gå genom (1, −3).</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
+  },
+  {
+    "id": "2.1761",
+    "kap": 2,
+    "omr": "deriveringsregler",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>En andragradsfunktion \\(f(x)=ax^2+bx+c\\) har \\(f(0)=3\\), \\(f'(0)=-4\\) och \\(f'(2)=0\\). Bestäm \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivera term för term: \\(f(x)=ax^n+bx^m\\ \\Rightarrow\\ f'(x)=anx^{n-1}+bmx^{m-1}\\)</p><div class=\"facit-matte\">\\[f'(x)=2ax+b\\]</div></li><li><p class=\"facit-rubrik\">Använd villkoren</p><div class=\"facit-matte\">\\[f(0)=c=3,\\qquad f'(0)=b=-4,\\qquad f'(2)=4a+b=0\\quad\\Rightarrow\\quad a=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[f(x)=x^2-4x+3,\\qquad f'(x)=2x-4,\\qquad f'(2)=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=x^2-4x+3\\)</p></div>",
+    "familj": "Beräkna derivatans värde",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "x^2-4x+3",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 0 i både f(x) och f′(x). Det ger c och b direkt.</p>",
+    "tillagd": "ma3 deriveringsregler 2 2026-12-10"
   }
 ];

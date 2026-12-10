@@ -92589,5 +92589,1026 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "ledtrad": "<p>När har en andragradsekvation bara en lösning? Vilken kvadrat har konstanttermen 36?</p>",
     "tillagd": "ma2 faktorisering 2 2026-12-10"
+  },
+  {
+    "id": "1.1497",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm ekvationen för den räta linjen genom \\((1,\\ 1)\\) och \\((3,\\ 7)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{7-1}{3-1}=\\frac62=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((1,\\ 1)\\) i \\(y=kx+m\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[1=3\\cdot1+m\\quad\\Rightarrow\\quad m=-2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med den andra punkten</p><div class=\"facit-matte\">\\[3\\cdot3-2=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x-2\\)</p></div>",
+    "familj": "Linjär funktion från två punkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=3x-2",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Räkna först ut k med de två punkterna. Sätt sedan in en av punkterna för att få m.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1498",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En rät linje går genom \\((0,\\ 6)\\) och \\((2,\\ 0)\\). Bestäm linjens ekvation.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation \\(y=kx+m\\), där \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln</p><p>Punkten \\((0,\\ 6)\\) ligger på \\(y\\)-axeln, så \\(m=6\\).</p></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{0-6}{2-0}=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-3x+6\\)</p></div>",
+    "familj": "Linjär funktion från två punkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=-3x+6",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En av punkterna ligger på y-axeln. Vad säger den om m?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1499",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En rät linje har riktningskoefficienten \\(-4\\) och går genom punkten \\((2,\\ 1)\\). Bestäm linjens ekvation.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=-4x+m\\]</div></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((2,\\ 1)\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[1=-4\\cdot2+m\\quad\\Rightarrow\\quad m=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-4x+9\\)</p></div>",
+    "familj": "Linjär funktion från villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=-4x+9",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in k = −4 och punktens koordinater i y = kx + m.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1500",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En linjär funktion har \\(f(0)=7\\) och \\(f(2)=13\\). Bestäm \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation \\(y=kx+m\\), där \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln</p><p>\\(f(0)=7\\) ger \\(m=7\\).</p></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{13-7}{2-0}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=3x+7\\)</p></div>",
+    "familj": "Linjär funktion från villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "f(x)=3x+7",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>f(0) är värdet där grafen skär y-axeln.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1501",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En rät linje går genom två punkter med heltalskoordinater.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"En rät linje genom (0, −3) och (2, 1)\" style=\"max-width:100%;height:auto\"><title>En rät linje genom (0, −3) och (2, 1)</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"250.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"250.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"250.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"250.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"250.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"250.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"250.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"250.0\" x2=\"362.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"226.8\" x2=\"362.0\" y2=\"226.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"203.6\" x2=\"362.0\" y2=\"203.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"180.4\" x2=\"362.0\" y2=\"180.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"157.2\" x2=\"362.0\" y2=\"157.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"134.0\" x2=\"362.0\" y2=\"134.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"110.8\" x2=\"362.0\" y2=\"110.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"87.6\" x2=\"362.0\" y2=\"87.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"64.4\" x2=\"362.0\" y2=\"64.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"41.2\" x2=\"362.0\" y2=\"41.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"134.0\" x2=\"363.0\" y2=\"134.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,134.0 363.0,138.1 363.0,129.9\" fill=\"#203746\"/><line x1=\"151.3\" y1=\"250.0\" x2=\"151.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"151.3,8.0 155.4,17.0 147.3,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"130.0\" x2=\"46.0\" y2=\"138.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"98.7\" y1=\"130.0\" x2=\"98.7\" y2=\"138.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"151.3\" y1=\"130.0\" x2=\"151.3\" y2=\"138.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"130.0\" x2=\"204.0\" y2=\"138.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"256.7\" y1=\"130.0\" x2=\"256.7\" y2=\"138.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"309.3\" y1=\"130.0\" x2=\"309.3\" y2=\"138.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"362.0\" y1=\"130.0\" x2=\"362.0\" y2=\"138.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"250.0\" x2=\"155.3\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"226.8\" x2=\"155.3\" y2=\"226.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"203.6\" x2=\"155.3\" y2=\"203.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"180.4\" x2=\"155.3\" y2=\"180.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"157.2\" x2=\"155.3\" y2=\"157.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"134.0\" x2=\"155.3\" y2=\"134.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"110.8\" x2=\"155.3\" y2=\"110.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"87.6\" x2=\"155.3\" y2=\"87.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"64.4\" x2=\"155.3\" y2=\"64.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"41.2\" x2=\"155.3\" y2=\"41.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.3\" y1=\"18.0\" x2=\"155.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"126.3\" y=\"242.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"157.3\" y=\"218.8\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"126.3\" y=\"172.4\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"126.3\" y=\"149.2\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"133.8\" y=\"102.8\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"133.8\" y=\"79.6\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"133.8\" y=\"56.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"133.8\" y=\"33.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"133.8\" y=\"10.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"98.7,250.0 99.8,249.0 100.9,248.1 102.0,247.1 103.1,246.1 104.2,245.2 105.2,244.2 106.3,243.2 107.4,242.3 108.5,241.3 109.6,240.3 110.7,239.4 111.8,238.4 112.9,237.4 114.0,236.5 115.1,235.5 116.2,234.5 117.3,233.6 118.4,232.6 119.5,231.6 120.6,230.7 121.7,229.7 122.8,228.7 123.9,227.8 125.0,226.8 126.1,225.8 127.2,224.9 128.3,223.9 129.4,222.9 130.5,222.0 131.6,221.0 132.7,220.0 133.8,219.1 134.9,218.1 136.0,217.1 137.1,216.2 138.2,215.2 139.3,214.2 140.4,213.3 141.5,212.3 142.6,211.3 143.7,210.4 144.8,209.4 145.8,208.4 146.9,207.5 148.0,206.5 149.1,205.5 150.2,204.6 151.3,203.6 152.4,202.6 153.5,201.7 154.6,200.7 155.7,199.7 156.8,198.8 157.9,197.8 159.0,196.8 160.1,195.9 161.2,194.9 162.3,193.9 163.4,193.0 164.5,192.0 165.6,191.0 166.7,190.1 167.8,189.1 168.9,188.1 170.0,187.2 171.1,186.2 172.2,185.2 173.3,184.3 174.4,183.3 175.5,182.3 176.6,181.4 177.7,180.4 178.8,179.4 179.9,178.5 181.0,177.5 182.1,176.5 183.2,175.6 184.2,174.6 185.3,173.6 186.4,172.7 187.5,171.7 188.6,170.7 189.7,169.8 190.8,168.8 191.9,167.8 193.0,166.9 194.1,165.9 195.2,164.9 196.3,164.0 197.4,163.0 198.5,162.0 199.6,161.1 200.7,160.1 201.8,159.1 202.9,158.2 204.0,157.2 205.1,156.2 206.2,155.3 207.3,154.3 208.4,153.3 209.5,152.4 210.6,151.4 211.7,150.4 212.8,149.5 213.9,148.5 215.0,147.5 216.1,146.6 217.2,145.6 218.3,144.6 219.4,143.7 220.5,142.7 221.6,141.7 222.7,140.8 223.8,139.8 224.8,138.8 225.9,137.9 227.0,136.9 228.1,135.9 229.2,135.0 230.3,134.0 231.4,133.0 232.5,132.1 233.6,131.1 234.7,130.1 235.8,129.2 236.9,128.2 238.0,127.2 239.1,126.3 240.2,125.3 241.3,124.3 242.4,123.4 243.5,122.4 244.6,121.4 245.7,120.5 246.8,119.5 247.9,118.5 249.0,117.6 250.1,116.6 251.2,115.6 252.3,114.7 253.4,113.7 254.5,112.7 255.6,111.8 256.7,110.8 257.8,109.8 258.9,108.9 260.0,107.9 261.1,106.9 262.2,106.0 263.2,105.0 264.3,104.0 265.4,103.1 266.5,102.1 267.6,101.1 268.7,100.2 269.8,99.2 270.9,98.2 272.0,97.3 273.1,96.3 274.2,95.3 275.3,94.4 276.4,93.4 277.5,92.4 278.6,91.5 279.7,90.5 280.8,89.5 281.9,88.6 283.0,87.6 284.1,86.6 285.2,85.7 286.3,84.7 287.4,83.7 288.5,82.8 289.6,81.8 290.7,80.8 291.8,79.9 292.9,78.9 294.0,77.9 295.1,77.0 296.2,76.0 297.3,75.0 298.4,74.1 299.5,73.1 300.6,72.1 301.7,71.2 302.8,70.2 303.8,69.2 304.9,68.3 306.0,67.3 307.1,66.3 308.2,65.4 309.3,64.4 310.4,63.4 311.5,62.5 312.6,61.5 313.7,60.5 314.8,59.6 315.9,58.6 317.0,57.6 318.1,56.7 319.2,55.7 320.3,54.7 321.4,53.8 322.5,52.8 323.6,51.8 324.7,50.9 325.8,49.9 326.9,48.9 328.0,48.0 329.1,47.0 330.2,46.0 331.3,45.1 332.4,44.1 333.5,43.1 334.6,42.2 335.7,41.2 336.8,40.2 337.9,39.3 339.0,38.3 340.1,37.3 341.2,36.4 342.2,35.4 343.3,34.4 344.4,33.5 345.5,32.5 346.6,31.5 347.7,30.6 348.8,29.6 349.9,28.6 351.0,27.7 352.1,26.7 353.2,25.7 354.3,24.8 355.4,23.8 356.5,22.8 357.6,21.9 358.7,20.9 359.8,19.9 360.9,19.0 362.0,18.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"151.3\" cy=\"203.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"256.7\" cy=\"110.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><rect x=\"36.0\" y=\"140.0\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"88.7\" y=\"140.0\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"198.0\" y=\"113.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"250.7\" y=\"140.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"303.3\" y=\"140.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"356.0\" y=\"140.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"46.0\" y=\"152.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"98.7\" y=\"152.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"204.0\" y=\"125.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"256.7\" y=\"152.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"309.3\" y=\"152.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"362.0\" y=\"152.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"143.3\" y=\"254.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><text x=\"159.3\" y=\"231.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"143.3\" y=\"184.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"143.3\" y=\"161.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"143.3\" y=\"115.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"143.3\" y=\"92.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"143.3\" y=\"68.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"143.3\" y=\"45.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"143.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"370.0\" y=\"125.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"160.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm ekvationen för linjen i figuren.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation \\(y=kx+m\\), där \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln</p><p>Linjen skär \\(y\\)-axeln i \\((0,\\ -3)\\), så \\(m=-3\\).</p></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\), med punkterna \\((0,\\ -3)\\) och \\((2,\\ 1)\\)</p><div class=\"facit-matte\">\\[k=\\frac{1-(-3)}{2-0}=\\frac42=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-3\\)</p></div>",
+    "familj": "Linjär funktion från två punkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=2x-3",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Läs av var linjen skär y-axeln. Hur mycket ökar y när x ökar med 1?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1502",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett gym kostar 200 kr i medlemsavgift och 40 kr per träningspass. Skriv en funktion för kostnaden \\(K(x)\\) kr för \\(x\\) pass.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjär modell: \\(y=kx+m\\), där \\(k\\) är ändringen per enhet och \\(m\\) är startvärdet</p><p>Kostnaden ökar med 40 kr per pass, så \\(k=40\\). Den fasta avgiften är 200 kr, så \\(m=200\\).</p></li><li><p class=\"facit-rubrik\">Skriv funktionen</p><div class=\"facit-matte\">\\[K(x)=40x+200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K(x)=40x+200\\)</p></div>",
+    "familj": "Linjära modeller ur två mätningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "K(x)=40x+200",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket belopp ökar för varje pass, och vilket belopp betalar man alltid?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1503",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En pool fylls med vatten lika fort hela tiden. Efter 2 timmar är vattendjupet 28 cm och efter 5 timmar 64 cm. Hur många cm stiger vattnet per timme?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{64-28}{5-2}=\\frac{36}{3}=12\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Vattnet stiger 12 cm per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattnet stiger 12 cm per timme.</p></div>",
+    "familj": "Linjära modeller ur två mätningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket stiger vattnet på de 3 timmarna mellan mätningarna?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1504",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En rät linje går genom \\((-2,\\ 9)\\) och \\((2,\\ -3)\\). Bestäm riktningskoefficienten \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{-3-9}{2-(-2)}=\\frac{-12}{4}=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-3\\)</p></div>",
+    "familj": "Linjär funktion från två punkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dela ändringen i y med ändringen i x. Var noga med tecknen.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1505",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm ekvationen för den linje som är parallell med \\(y=-x+4\\) och går genom origo.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient: \\(k_1=k_2\\)</p><p>Linjen \\(y=-x+4\\) har \\(k=-1\\), så den nya linjen har också \\(k=-1\\).</p></li><li><p class=\"facit-rubrik\">Räta linjens ekvation \\(y=kx+m\\), där \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln</p><p>Linjen går genom origo, så \\(m=0\\).</p><div class=\"facit-matte\">\\[y=-x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-x\\)</p></div>",
+    "familj": "Linjär funktion från villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=-x",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad har parallella linjer gemensamt? Vad är m för en linje genom origo?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1506",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken linje går genom både \\((0,\\ 4)\\) och \\((2,\\ 0)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation \\(y=kx+m\\), där \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln</p><p>Punkten \\((0,\\ 4)\\) ger \\(m=4\\).</p></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{0-4}{2-0}=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x+4\\)</p></div>",
+    "familj": "Linjär funktion från två punkter",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(y=-2x+4\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(y=2x+4\\)",
+        "ratt": false,
+        "kommentar": "Den linjen är växande. Med \\(x=2\\) blir \\(y=8\\), inte 0."
+      },
+      {
+        "txt": "\\(y=-0{,}5x+4\\)",
+        "ratt": false,
+        "kommentar": "Med \\(x=2\\) blir \\(y=3\\). Riktningskoefficienten är \\(\\frac{\\Delta y}{\\Delta x}\\), inte \\(\\frac{\\Delta x}{\\Delta y}\\)."
+      },
+      {
+        "txt": "\\(y=-2x+4\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=4x-2\\)",
+        "ratt": false,
+        "kommentar": "Här har \\(k\\) och \\(m\\) bytt plats. Med \\(x=0\\) blir \\(y=-2\\), inte 4."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket m ger punkten på y-axeln? Är linjen växande eller avtagande?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1507",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Tabellen visar ett linjärt samband.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(y\\)</td><td style=\"text-align:center;white-space:nowrap\">5</td><td style=\"text-align:center;white-space:nowrap\">8</td><td style=\"text-align:center;white-space:nowrap\">11</td><td style=\"text-align:center;white-space:nowrap\">14</td></tr></tbody></table><p>Bestäm sambandets formel.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation \\(y=kx+m\\), där \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln</p><p>När \\(x=0\\) är \\(y=5\\), så \\(m=5\\).</p></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><p>\\(y\\) ökar med 3 när \\(x\\) ökar med 1.</p><div class=\"facit-matte\">\\[k=\\frac{8-5}{1-0}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+5\\)</p></div>",
+    "familj": "Linjära modeller ur två mätningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=3x+5",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket y-värde hör till x = 0? Hur mycket ökar y för varje steg?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1508",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett släp kostar 150 kr att hyra i en dag och 250 kr i två dagar. Priset ökar lika mycket för varje dag. Vad kostar det att hyra släpet i tre dagar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{250-150}{2-1}=100\\]</div><p>Priset ökar med 100 kr per dag.</p></li><li><p class=\"facit-rubrik\">Lägg till en dag</p><div class=\"facit-matte\">\\[250+100=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre dagar kostar 350 kr.</p></div>",
+    "familj": "Linjära modeller ur två mätningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 350,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket dyrare blir det för varje extra dag?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1509",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm ekvationen för linjen genom \\((-2,\\ 2)\\) och \\((4,\\ 5)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{5-2}{4-(-2)}=\\frac36=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((4,\\ 5)\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[5=0{,}5\\cdot4+m\\quad\\Rightarrow\\quad m=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\((-2,\\ 2)\\)</p><div class=\"facit-matte\">\\[0{,}5\\cdot(-2)+3=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=0{,}5x+3\\)</p></div>",
+    "familj": "Linjär funktion från två punkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=0.5x+3",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut k. Sätt sedan in den punkt som ger enklast räkning.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1510",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rät linje går genom \\((2,\\ -1)\\) och \\((5,\\ -7)\\). Bestäm linjens ekvation.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{-7-(-1)}{5-2}=\\frac{-6}{3}=-2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((2,\\ -1)\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[-1=-2\\cdot2+m\\quad\\Rightarrow\\quad m=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\((5,\\ -7)\\)</p><div class=\"facit-matte\">\\[-2\\cdot5+3=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x+3\\)</p></div>",
+    "familj": "Linjär funktion från två punkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=-2x+3",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var noga med minustecknen när du räknar Δy.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1511",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En linjär funktion har \\(f(-2)=-1\\) och \\(f(2)=5\\). Bestäm \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><p>Punkterna är \\((-2,\\ -1)\\) och \\((2,\\ 5)\\).</p><div class=\"facit-matte\">\\[k=\\frac{5-(-1)}{2-(-2)}=\\frac64=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((2,\\ 5)\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[5=1{,}5\\cdot2+m\\quad\\Rightarrow\\quad m=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=1{,}5x+2\\)</p></div>",
+    "familj": "Linjär funktion från villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "f(x)=1.5x+2",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>f(−2) = −1 betyder att punkten (−2, −1) ligger på grafen.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1512",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm ekvationen för den linje som är vinkelrät mot \\(y=3x+1\\) och går genom \\((3,\\ 2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelräta linjer: \\(k_1\\cdot k_2=-1\\)</p><div class=\"facit-matte\">\\[3\\cdot k=-1\\quad\\Rightarrow\\quad k=-\\frac13\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((3,\\ 2)\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[2=-\\frac13\\cdot3+m\\quad\\Rightarrow\\quad m=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-\\dfrac13x+3\\)</p></div>",
+    "familj": "Linjär funktion från villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=-1/3*x+3",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Produkten av riktningskoefficienterna för två vinkelräta linjer är −1.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1513",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En tank töms lika fort hela tiden. Grafen visar volymen \\(V\\) liter vatten i tanken \\(t\\) minuter efter att tömningen började.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"En avtagande rät linje från (0, 120) till (8, 0)\" style=\"max-width:100%;height:auto\"><title>En avtagande rät linje från (0, 120) till (8, 0)</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"250.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"81.1\" y1=\"250.0\" x2=\"81.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"116.2\" y1=\"250.0\" x2=\"116.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"250.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"186.4\" y1=\"250.0\" x2=\"186.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"221.6\" y1=\"250.0\" x2=\"221.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"250.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"291.8\" y1=\"250.0\" x2=\"291.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"326.9\" y1=\"250.0\" x2=\"326.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"250.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"250.0\" x2=\"362.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"216.9\" x2=\"362.0\" y2=\"216.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"183.7\" x2=\"362.0\" y2=\"183.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"150.6\" x2=\"362.0\" y2=\"150.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"117.4\" x2=\"362.0\" y2=\"117.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"84.3\" x2=\"362.0\" y2=\"84.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"51.1\" x2=\"362.0\" y2=\"51.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"250.0\" x2=\"363.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,250.0 363.0,254.1 363.0,245.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"250.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"246.0\" x2=\"46.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"81.1\" y1=\"246.0\" x2=\"81.1\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.2\" y1=\"246.0\" x2=\"116.2\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"151.3\" y1=\"246.0\" x2=\"151.3\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"186.4\" y1=\"246.0\" x2=\"186.4\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"221.6\" y1=\"246.0\" x2=\"221.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"256.7\" y1=\"246.0\" x2=\"256.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"291.8\" y1=\"246.0\" x2=\"291.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"326.9\" y1=\"246.0\" x2=\"326.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"362.0\" y1=\"246.0\" x2=\"362.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"250.0\" x2=\"50.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"216.9\" x2=\"50.0\" y2=\"216.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"183.7\" x2=\"50.0\" y2=\"183.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"150.6\" x2=\"50.0\" y2=\"150.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"117.4\" x2=\"50.0\" y2=\"117.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"84.3\" x2=\"50.0\" y2=\"84.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"51.1\" x2=\"50.0\" y2=\"51.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"46.0,51.1 47.2,52.0 48.3,52.8 49.5,53.6 50.7,54.5 51.9,55.3 53.0,56.1 54.2,56.9 55.4,57.8 56.5,58.6 57.7,59.4 58.9,60.3 60.0,61.1 61.2,61.9 62.4,62.7 63.6,63.6 64.7,64.4 65.9,65.2 67.1,66.1 68.2,66.9 69.4,67.7 70.6,68.5 71.7,69.4 72.9,70.2 74.1,71.0 75.3,71.9 76.4,72.7 77.6,73.5 78.8,74.3 79.9,75.2 81.1,76.0 82.3,76.8 83.5,77.7 84.6,78.5 85.8,79.3 87.0,80.1 88.1,81.0 89.3,81.8 90.5,82.6 91.6,83.5 92.8,84.3 94.0,85.1 95.2,85.9 96.3,86.8 97.5,87.6 98.7,88.4 99.8,89.3 101.0,90.1 102.2,90.9 103.3,91.7 104.5,92.6 105.7,93.4 106.9,94.2 108.0,95.1 109.2,95.9 110.4,96.7 111.5,97.5 112.7,98.4 113.9,99.2 115.1,100.0 116.2,100.9 117.4,101.7 118.6,102.5 119.7,103.3 120.9,104.2 122.1,105.0 123.2,105.8 124.4,106.7 125.6,107.5 126.8,108.3 127.9,109.1 129.1,110.0 130.3,110.8 131.4,111.6 132.6,112.5 133.8,113.3 134.9,114.1 136.1,114.9 137.3,115.8 138.5,116.6 139.6,117.4 140.8,118.3 142.0,119.1 143.1,119.9 144.3,120.7 145.5,121.6 146.7,122.4 147.8,123.2 149.0,124.1 150.2,124.9 151.3,125.7 152.5,126.5 153.7,127.4 154.8,128.2 156.0,129.0 157.2,129.9 158.4,130.7 159.5,131.5 160.7,132.3 161.9,133.2 163.0,134.0 164.2,134.8 165.4,135.7 166.5,136.5 167.7,137.3 168.9,138.1 170.1,139.0 171.2,139.8 172.4,140.6 173.6,141.5 174.7,142.3 175.9,143.1 177.1,143.9 178.3,144.8 179.4,145.6 180.6,146.4 181.8,147.3 182.9,148.1 184.1,148.9 185.3,149.7 186.4,150.6 187.6,151.4 188.8,152.2 190.0,153.1 191.1,153.9 192.3,154.7 193.5,155.5 194.6,156.4 195.8,157.2 197.0,158.0 198.1,158.9 199.3,159.7 200.5,160.5 201.7,161.3 202.8,162.2 204.0,163.0 205.2,163.8 206.3,164.7 207.5,165.5 208.7,166.3 209.9,167.1 211.0,168.0 212.2,168.8 213.4,169.6 214.5,170.5 215.7,171.3 216.9,172.1 218.0,172.9 219.2,173.8 220.4,174.6 221.6,175.4 222.7,176.3 223.9,177.1 225.1,177.9 226.2,178.7 227.4,179.6 228.6,180.4 229.7,181.2 230.9,182.1 232.1,182.9 233.3,183.7 234.4,184.5 235.6,185.4 236.8,186.2 237.9,187.0 239.1,187.9 240.3,188.7 241.5,189.5 242.6,190.3 243.8,191.2 245.0,192.0 246.1,192.8 247.3,193.7 248.5,194.5 249.6,195.3 250.8,196.1 252.0,197.0 253.2,197.8 254.3,198.6 255.5,199.5 256.7,200.3 257.8,201.1 259.0,201.9 260.2,202.8 261.3,203.6 262.5,204.4 263.7,205.3 264.9,206.1 266.0,206.9 267.2,207.7 268.4,208.6 269.5,209.4 270.7,210.2 271.9,211.1 273.1,211.9 274.2,212.7 275.4,213.5 276.6,214.4 277.7,215.2 278.9,216.0 280.1,216.9 281.2,217.7 282.4,218.5 283.6,219.3 284.8,220.2 285.9,221.0 287.1,221.8 288.3,222.7 289.4,223.5 290.6,224.3 291.8,225.1 292.9,226.0 294.1,226.8 295.3,227.6 296.5,228.5 297.6,229.3 298.8,230.1 300.0,230.9 301.1,231.8 302.3,232.6 303.5,233.4 304.7,234.3 305.8,235.1 307.0,235.9 308.2,236.7 309.3,237.6 310.5,238.4 311.7,239.2 312.8,240.1 314.0,240.9 315.2,241.7 316.4,242.5 317.5,243.4 318.7,244.2 319.9,245.0 321.0,245.9 322.2,246.7 323.4,247.5 324.5,248.3 325.7,249.2 326.9,250.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"46.0\" cy=\"51.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><circle cx=\"326.9\" cy=\"250.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"81.1\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"116.2\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"151.3\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"186.4\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"221.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"256.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"291.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"326.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"362.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><text x=\"38.0\" y=\"221.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"38.0\" y=\"188.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"38.0\" y=\"155.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><text x=\"38.0\" y=\"121.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><text x=\"38.0\" y=\"88.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><text x=\"38.0\" y=\"55.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">120</text><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">140</text><text x=\"370.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">t (min)</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">V (liter)</text></svg></span><p>Bestäm en formel för \\(V(t)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation \\(y=kx+m\\), där \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln</p><p>Vid \\(t=0\\) är volymen 120 liter, så \\(m=120\\).</p></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><p>Tanken är tom efter 8 minuter.</p><div class=\"facit-matte\">\\[k=\\frac{0-120}{8-0}=-15\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Tanken töms med 15 liter per minut.</p><div class=\"facit-matte\">\\[V(t)=-15t+120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=-15t+120\\)</p></div>",
+    "familj": "Linjära modeller ur två mätningar",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "V(t)=-15t+120",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Läs av startvolymen och när tanken är tom.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1514",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En fjäder är 25 cm lång när en vikt på 3 kg hänger i den och 33 cm lång med 7 kg. Längden ökar linjärt med vikten. Hur lång är fjädern utan vikt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{33-25}{7-3}=2\\]</div><p>Fjädern blir 2 cm längre för varje kg.</p></li><li><p class=\"facit-rubrik\">Sätt in \\((3,\\ 25)\\) i \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[25=2\\cdot3+m\\quad\\Rightarrow\\quad m=19\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>\\(m\\) är längden när vikten är 0 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fjädern är 19 cm lång utan vikt.</p></div>",
+    "familj": "Linjära modeller ur två mätningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 19,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket längre blir fjädern per kg? Räkna sedan bakåt till 0 kg.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1515",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett flygplan stiger lika fort hela tiden. 2 minuter efter att mätningen startade är höjden 1 500 m, och efter 6 minuter är den 3 900 m. Vilken höjd hade planet när mätningen startade?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{3900-1500}{6-2}=600\\]</div><p>Planet stiger 600 m per minut.</p></li><li><p class=\"facit-rubrik\">Räkna bakåt 2 minuter från \\(t=2\\)</p><div class=\"facit-matte\">\\[1500-2\\cdot600=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Höjden var 300 m.</p></div>",
+    "familj": "Linjära modeller ur två mätningar",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 300,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur många meter stiger planet per minut? Gå sedan tillbaka till tiden 0.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1516",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rät linje skär \\(x\\)-axeln där \\(x=6\\) och \\(y\\)-axeln där \\(y=-3\\). Bestäm linjens ekvation.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation \\(y=kx+m\\), där \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln</p><p>Linjen skär \\(y\\)-axeln i \\((0,\\ -3)\\), så \\(m=-3\\).</p></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\), med \\((0,\\ -3)\\) och \\((6,\\ 0)\\)</p><div class=\"facit-matte\">\\[k=\\frac{0-(-3)}{6-0}=\\frac36=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=0{,}5x-3\\)</p></div>",
+    "familj": "Linjär funktion från två punkter",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=0.5x-3",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv skärningarna med axlarna som två punkter.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1517",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Linjen \\(y=kx+5\\) går genom punkten \\((4,\\ -3)\\). Bestäm \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punkten i \\(y=kx+m\\) med \\(m=5\\)</p><div class=\"facit-matte\">\\[-3=k\\cdot4+5\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\)</p><div class=\"facit-matte\">\\[4k=-8\\quad\\Rightarrow\\quad k=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\)</p></div>",
+    "familj": "Linjär funktion från villkor",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 4 och y = −3 i ekvationen.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1518",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett abonnemang kostar 99 kr per månad plus 0,50 kr per sms. Vilken funktion beskriver månadskostnaden \\(K(x)\\) kr när man skickar \\(x\\) sms?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjär modell: \\(y=kx+m\\), där \\(k\\) är ändringen per enhet och \\(m\\) är startvärdet</p><p>Kostnaden ökar med 0,50 kr per sms, så \\(k=0{,}5\\). Den fasta avgiften är 99 kr, så \\(m=99\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K(x)=0{,}5x+99\\)</p></div>",
+    "familj": "Linjära modeller ur två mätningar",
+    "formaga": [
+      "modellering",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(K(x)=0{,}5x+99\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(K(x)=99x+0{,}5\\)",
+        "ratt": false,
+        "kommentar": "Här har talen bytt plats. Då skulle varje sms kosta 99 kr."
+      },
+      {
+        "txt": "\\(K(x)=99{,}5x\\)",
+        "ratt": false,
+        "kommentar": "Den fasta avgiften betalas en gång i månaden, inte för varje sms."
+      },
+      {
+        "txt": "\\(K(x)=0{,}5x+99\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(K(x)=0{,}5x-99\\)",
+        "ratt": false,
+        "kommentar": "Den fasta avgiften ska läggas till, inte dras bort."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal hör ihop med x, och vilket betalar man även utan sms?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1519",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En linjär funktion \\(f(x)=kx+m\\) uppfyller \\(f(1)+f(3)=2\\) och \\(f(5)=10\\). Bestäm \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv villkoren med \\(f(x)=kx+m\\)</p><div class=\"facit-matte\">\\[(k+m)+(3k+m)=2\\quad\\Rightarrow\\quad 4k+2m=2\\quad\\Rightarrow\\quad 2k+m=1\\]</div><div class=\"facit-matte\">\\[5k+m=10\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den första ekvationen från den andra</p><div class=\"facit-matte\">\\[3k=9\\quad\\Rightarrow\\quad k=3\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(m\\)</p><div class=\"facit-matte\">\\[2\\cdot3+m=1\\quad\\Rightarrow\\quad m=-5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[f(1)+f(3)=-2+4=2,\\qquad f(5)=15-5=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=3x-5\\)</p></div>",
+    "familj": "Linjär funktion från villkor",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "f(x)=3x-5",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv f(1), f(3) och f(5) med k och m. Då får du ett ekvationssystem.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1520",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En bil startar med full tank. Efter 100 km finns 38 liter bensin kvar och efter 250 km 26 liter. Förbrukningen är lika stor hela tiden. Hur långt kan bilen köra på en full tank?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{26-38}{250-100}=\\frac{-12}{150}=-0{,}08\\]</div><p>Bilen gör av med 0,08 liter per km.</p></li><li><p class=\"facit-rubrik\">Linjär modell: \\(y=kx+m\\), där \\(k\\) är ändringen per enhet och \\(m\\) är startvärdet. Bestäm \\(m\\) med \\((100,\\ 38)\\)</p><div class=\"facit-matte\">\\[38=-0{,}08\\cdot100+m\\quad\\Rightarrow\\quad m=46\\]</div><p>En full tank rymmer 46 liter.</p></li><li><p class=\"facit-rubrik\">Tanken är tom när \\(y=0\\)</p><div class=\"facit-matte\">\\[-0{,}08x+46=0\\quad\\Rightarrow\\quad x=\\frac{46}{0{,}08}=575\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilen kan köra 575 km.</p></div>",
+    "familj": "Linjära modeller ur två mätningar",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 575,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut förbrukningen per km och hur mycket som fanns i tanken från början.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1521",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Punkterna \\((-1,\\ 2)\\), \\((3,\\ 10)\\) och \\((5,\\ t)\\) ligger på samma räta linje. Bestäm \\(t\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{10-2}{3-(-1)}=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((3,\\ 10)\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[10=2\\cdot3+m\\quad\\Rightarrow\\quad m=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><div class=\"facit-matte\">\\[t=2\\cdot5+4=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=14\\)</p></div>",
+    "familj": "Linjär funktion från två punkter",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 14,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm linjen genom de två kända punkterna.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1522",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Bestäm ekvationen för den linje som går genom \\((4,\\ 1)\\) och är vinkelrät mot linjen genom \\((0,\\ 0)\\) och \\((2,\\ 4)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\) för den givna linjen</p><div class=\"facit-matte\">\\[k_1=\\frac{4-0}{2-0}=2\\]</div></li><li><p class=\"facit-rubrik\">Vinkelräta linjer: \\(k_1\\cdot k_2=-1\\)</p><div class=\"facit-matte\">\\[2\\cdot k=-1\\quad\\Rightarrow\\quad k=-0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((4,\\ 1)\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[1=-0{,}5\\cdot4+m\\quad\\Rightarrow\\quad m=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-0{,}5x+3\\)</p></div>",
+    "familj": "Linjär funktion från villkor",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=-0.5x+3",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna först ut k för linjen genom origo. Vilket k har en linje som är vinkelrät mot den?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1523",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Taxi A kostar 50 kr plus 15 kr per km. Taxi B kostar 95 kr plus 12 kr per km. För vilken sträcka kostar resorna lika mycket?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjär modell: \\(y=kx+m\\), där \\(k\\) är ändringen per enhet och \\(m\\) är startvärdet</p><div class=\"facit-matte\">\\[A(x)=15x+50,\\qquad B(x)=12x+95\\]</div></li><li><p class=\"facit-rubrik\">I skärningspunkten har linjerna samma \\(y\\)-värde: \\(k_1x+m_1=k_2x+m_2\\)</p><div class=\"facit-matte\">\\[15x+50=12x+95\\quad\\Rightarrow\\quad 3x=45\\quad\\Rightarrow\\quad x=15\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[A(15)=275,\\qquad B(15)=275\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Resorna kostar lika mycket för 15 km.</p></div>",
+    "familj": "Linjära modeller ur två mätningar",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv en funktion för varje taxi och sätt dem lika.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1524",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Linjen \\(y=kx+6\\) bildar tillsammans med de positiva koordinataxlarna en triangel med arean 12 areaenheter. Bestäm \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation \\(y=kx+m\\), där \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln</p><p>Linjen skär \\(y\\)-axeln i \\((0,\\ 6)\\). Triangelns höjd är 6.</p></li><li><p class=\"facit-rubrik\">Linjen skär \\(x\\)-axeln där \\(y=0\\)</p><div class=\"facit-matte\">\\[kx+6=0\\quad\\Rightarrow\\quad x=-\\frac6k\\]</div><p>Skärningen ska ligga på den positiva \\(x\\)-axeln, så \\(k\\lt 0\\).</p></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\dfrac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{2}\\cdot\\left(-\\frac6k\\right)\\cdot6=12\\quad\\Rightarrow\\quad -\\frac{18}{k}=12\\quad\\Rightarrow\\quad k=-1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(y=-1{,}5x+6\\) skär \\(x\\)-axeln i \\(x=4\\), och arean är \\(\\frac{4\\cdot6}{2}=12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-1{,}5\\)</p></div>",
+    "familj": "Linjär funktion från villkor",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Var skär linjen x-axeln? Uttryck triangelns bas med k.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1525",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Ljus A är 26 cm långt och brinner ner 2 cm per timme. Ljus B tänds samtidigt. Efter 1 timme är det 27 cm och efter 3 timmar 21 cm. Efter hur lång tid är ljusen lika långa?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\) för ljus B</p><div class=\"facit-matte\">\\[k=\\frac{21-27}{3-1}=-3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((1,\\ 27)\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[27=-3\\cdot1+m\\quad\\Rightarrow\\quad m=30\\]</div><div class=\"facit-matte\">\\[A(t)=-2t+26,\\qquad B(t)=-3t+30\\]</div></li><li><p class=\"facit-rubrik\">I skärningspunkten har linjerna samma \\(y\\)-värde: \\(k_1x+m_1=k_2x+m_2\\)</p><div class=\"facit-matte\">\\[-2t+26=-3t+30\\quad\\Rightarrow\\quad t=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[A(4)=18,\\qquad B(4)=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljusen är lika långa efter 4 timmar.</p></div>",
+    "familj": "Linjära modeller ur två mätningar",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm en formel för ljus B. När har ljusen samma längd?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1526",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Linjen genom punkterna \\((2,\\ a)\\) och \\((a,\\ 8)\\) har riktningskoefficienten 3. Bestäm \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\frac{8-a}{a-2}=3\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\)</p><div class=\"facit-matte\">\\[8-a=3(a-2)\\quad\\Rightarrow\\quad 8-a=3a-6\\quad\\Rightarrow\\quad 4a=14\\quad\\Rightarrow\\quad a=3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{8-3{,}5}{3{,}5-2}=\\frac{4{,}5}{1{,}5}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3{,}5\\)</p></div>",
+    "familj": "Linjär funktion från två punkter",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp k med båda punkterna och sätt uttrycket lika med 3.</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1527",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>En linjär funktion \\(f(x)=kx+m\\) uppfyller \\(f(2x)=2f(x)+5\\) för alla \\(x\\) och \\(f(1)=1\\). Bestäm \\(f(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda leden med \\(f(x)=kx+m\\)</p><div class=\"facit-matte\">\\[f(2x)=2kx+m,\\qquad 2f(x)+5=2kx+2m+5\\]</div></li><li><p class=\"facit-rubrik\">Leden är lika för alla \\(x\\), så konstanttermerna är lika</p><div class=\"facit-matte\">\\[m=2m+5\\quad\\Rightarrow\\quad m=-5\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(f(1)=1\\)</p><div class=\"facit-matte\">\\[k-5=1\\quad\\Rightarrow\\quad k=6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[f(2x)=12x-5,\\qquad 2f(x)+5=12x-10+5=12x-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=6x-5\\)</p></div>",
+    "familj": "Linjär funktion från villkor",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "f(x)=6x-5",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv f(2x) och 2f(x) + 5 med k och m. Vad måste gälla för att de ska vara lika för alla x?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
+  },
+  {
+    "id": "1.1528",
+    "kap": 1,
+    "omr": "bestamma_linjara_funktioner",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Linjerna \\(y=2x+1\\) och \\(y=-x+7\\) bildar tillsammans med \\(y\\)-axeln en triangel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 290\" width=\"380\" height=\"290\" role=\"img\" aria-label=\"Triangeln mellan linjerna y = 2x + 1, y = −x + 7 och y-axeln\" style=\"max-width:100%;height:auto\"><title>Triangeln mellan linjerna y = 2x + 1, y = −x + 7 och y-axeln</title><rect width=\"380\" height=\"290\" fill=\"#fff\"/><line x1=\"83.2\" y1=\"250.0\" x2=\"83.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"129.6\" y1=\"250.0\" x2=\"129.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"176.1\" y1=\"250.0\" x2=\"176.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"222.6\" y1=\"250.0\" x2=\"222.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"269.1\" y1=\"250.0\" x2=\"269.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"315.5\" y1=\"250.0\" x2=\"315.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"250.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"231.1\" x2=\"362.0\" y2=\"231.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"207.4\" x2=\"362.0\" y2=\"207.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"183.7\" x2=\"362.0\" y2=\"183.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"160.0\" x2=\"362.0\" y2=\"160.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"136.4\" x2=\"362.0\" y2=\"136.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"112.7\" x2=\"362.0\" y2=\"112.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"89.0\" x2=\"362.0\" y2=\"89.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"65.3\" x2=\"362.0\" y2=\"65.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"41.7\" x2=\"362.0\" y2=\"41.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"231.1\" x2=\"363.0\" y2=\"231.1\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,231.1 363.0,235.1 363.0,227.0\" fill=\"#203746\"/><line x1=\"83.2\" y1=\"250.0\" x2=\"83.2\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"83.2,8.0 87.2,17.0 79.1,17.0\" fill=\"#203746\"/><line x1=\"83.2\" y1=\"227.1\" x2=\"83.2\" y2=\"235.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"129.6\" y1=\"227.1\" x2=\"129.6\" y2=\"235.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"176.1\" y1=\"227.1\" x2=\"176.1\" y2=\"235.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"222.6\" y1=\"227.1\" x2=\"222.6\" y2=\"235.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"269.1\" y1=\"227.1\" x2=\"269.1\" y2=\"235.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"315.5\" y1=\"227.1\" x2=\"315.5\" y2=\"235.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"362.0\" y1=\"227.1\" x2=\"362.0\" y2=\"235.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.2\" y1=\"231.1\" x2=\"87.2\" y2=\"231.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.2\" y1=\"207.4\" x2=\"87.2\" y2=\"207.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.2\" y1=\"183.7\" x2=\"87.2\" y2=\"183.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.2\" y1=\"160.0\" x2=\"87.2\" y2=\"160.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.2\" y1=\"136.4\" x2=\"87.2\" y2=\"136.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.2\" y1=\"112.7\" x2=\"87.2\" y2=\"112.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.2\" y1=\"89.0\" x2=\"87.2\" y2=\"89.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.2\" y1=\"65.3\" x2=\"87.2\" y2=\"65.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.2\" y1=\"41.7\" x2=\"87.2\" y2=\"41.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"65.7\" y=\"175.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"65.7\" y=\"152.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"65.7\" y=\"128.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"65.7\" y=\"104.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"65.7\" y=\"81.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"65.7\" y=\"33.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polygon points=\"83.2,207.4 83.2,65.3 176.1,112.7\" fill=\"#b25c17\" fill-opacity=\"0.18\" stroke=\"none\"/><polyline points=\"59.9,231.1 60.7,230.3 61.5,229.5 62.3,228.7 63.0,227.9 63.8,227.1 64.6,226.3 65.4,225.5 66.1,224.7 66.9,224.0 67.7,223.2 68.5,222.4 69.2,221.6 70.0,220.8 70.8,220.0 71.6,219.2 72.3,218.4 73.1,217.6 73.9,216.9 74.7,216.1 75.4,215.3 76.2,214.5 77.0,213.7 77.8,212.9 78.5,212.1 79.3,211.3 80.1,210.5 80.9,209.8 81.6,209.0 82.4,208.2 83.2,207.4 84.0,206.6 84.7,205.8 85.5,205.0 86.3,204.2 87.0,203.4 87.8,202.7 88.6,201.9 89.4,201.1 90.1,200.3 90.9,199.5 91.7,198.7 92.5,197.9 93.2,197.1 94.0,196.3 94.8,195.6 95.6,194.8 96.3,194.0 97.1,193.2 97.9,192.4 98.7,191.6 99.4,190.8 100.2,190.0 101.0,189.2 101.8,188.4 102.5,187.7 103.3,186.9 104.1,186.1 104.9,185.3 105.6,184.5 106.4,183.7 107.2,182.9 108.0,182.1 108.7,181.3 109.5,180.6 110.3,179.8 111.1,179.0 111.8,178.2 112.6,177.4 113.4,176.6 114.2,175.8 114.9,175.0 115.7,174.2 116.5,173.5 117.3,172.7 118.0,171.9 118.8,171.1 119.6,170.3 120.4,169.5 121.1,168.7 121.9,167.9 122.7,167.1 123.5,166.4 124.2,165.6 125.0,164.8 125.8,164.0 126.5,163.2 127.3,162.4 128.1,161.6 128.9,160.8 129.6,160.0 130.4,159.3 131.2,158.5 132.0,157.7 132.7,156.9 133.5,156.1 134.3,155.3 135.1,154.5 135.8,153.7 136.6,152.9 137.4,152.1 138.2,151.4 138.9,150.6 139.7,149.8 140.5,149.0 141.3,148.2 142.0,147.4 142.8,146.6 143.6,145.8 144.4,145.0 145.1,144.3 145.9,143.5 146.7,142.7 147.5,141.9 148.2,141.1 149.0,140.3 149.8,139.5 150.6,138.7 151.3,137.9 152.1,137.2 152.9,136.4 153.7,135.6 154.4,134.8 155.2,134.0 156.0,133.2 156.8,132.4 157.5,131.6 158.3,130.8 159.1,130.1 159.9,129.3 160.6,128.5 161.4,127.7 162.2,126.9 163.0,126.1 163.7,125.3 164.5,124.5 165.3,123.7 166.0,123.0 166.8,122.2 167.6,121.4 168.4,120.6 169.1,119.8 169.9,119.0 170.7,118.2 171.5,117.4 172.2,116.6 173.0,115.9 173.8,115.1 174.6,114.3 175.3,113.5 176.1,112.7 176.9,111.9 177.7,111.1 178.4,110.3 179.2,109.5 180.0,108.7 180.8,108.0 181.5,107.2 182.3,106.4 183.1,105.6 183.9,104.8 184.6,104.0 185.4,103.2 186.2,102.4 187.0,101.6 187.7,100.9 188.5,100.1 189.3,99.3 190.1,98.5 190.8,97.7 191.6,96.9 192.4,96.1 193.2,95.3 193.9,94.5 194.7,93.8 195.5,93.0 196.3,92.2 197.0,91.4 197.8,90.6 198.6,89.8 199.4,89.0 200.1,88.2 200.9,87.4 201.7,86.7 202.5,85.9 203.2,85.1 204.0,84.3 204.8,83.5 205.5,82.7 206.3,81.9 207.1,81.1 207.9,80.3 208.6,79.6 209.4,78.8 210.2,78.0 211.0,77.2 211.7,76.4 212.5,75.6 213.3,74.8 214.1,74.0 214.8,73.2 215.6,72.4 216.4,71.7 217.2,70.9 217.9,70.1 218.7,69.3 219.5,68.5 220.3,67.7 221.0,66.9 221.8,66.1 222.6,65.3 223.4,64.6 224.1,63.8 224.9,63.0 225.7,62.2 226.5,61.4 227.2,60.6 228.0,59.8 228.8,59.0 229.6,58.2 230.3,57.5 231.1,56.7 231.9,55.9 232.7,55.1 233.4,54.3 234.2,53.5 235.0,52.7 235.8,51.9 236.5,51.1 237.3,50.4 238.1,49.6 238.9,48.8 239.6,48.0 240.4,47.2 241.2,46.4 242.0,45.6 242.7,44.8 243.5,44.0 244.3,43.3 245.0,42.5 245.8,41.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"59.9,53.5 61.1,54.1 62.3,54.7 63.4,55.3 64.6,55.9 65.8,56.5 66.9,57.1 68.1,57.7 69.2,58.2 70.4,58.8 71.6,59.4 72.7,60.0 73.9,60.6 75.0,61.2 76.2,61.8 77.4,62.4 78.5,63.0 79.7,63.6 80.9,64.2 82.0,64.8 83.2,65.3 84.3,65.9 85.5,66.5 86.7,67.1 87.8,67.7 89.0,68.3 90.1,68.9 91.3,69.5 92.5,70.1 93.6,70.7 94.8,71.3 96.0,71.9 97.1,72.4 98.3,73.0 99.4,73.6 100.6,74.2 101.8,74.8 102.9,75.4 104.1,76.0 105.2,76.6 106.4,77.2 107.6,77.8 108.7,78.4 109.9,79.0 111.1,79.6 112.2,80.1 113.4,80.7 114.5,81.3 115.7,81.9 116.9,82.5 118.0,83.1 119.2,83.7 120.4,84.3 121.5,84.9 122.7,85.5 123.8,86.1 125.0,86.7 126.2,87.2 127.3,87.8 128.5,88.4 129.6,89.0 130.8,89.6 132.0,90.2 133.1,90.8 134.3,91.4 135.5,92.0 136.6,92.6 137.8,93.2 138.9,93.8 140.1,94.3 141.3,94.9 142.4,95.5 143.6,96.1 144.8,96.7 145.9,97.3 147.1,97.9 148.2,98.5 149.4,99.1 150.6,99.7 151.7,100.3 152.9,100.9 154.0,101.4 155.2,102.0 156.4,102.6 157.5,103.2 158.7,103.8 159.9,104.4 161.0,105.0 162.2,105.6 163.3,106.2 164.5,106.8 165.7,107.4 166.8,108.0 168.0,108.6 169.1,109.1 170.3,109.7 171.5,110.3 172.6,110.9 173.8,111.5 175.0,112.1 176.1,112.7 177.3,113.3 178.4,113.9 179.6,114.5 180.8,115.1 181.9,115.7 183.1,116.2 184.2,116.8 185.4,117.4 186.6,118.0 187.7,118.6 188.9,119.2 190.1,119.8 191.2,120.4 192.4,121.0 193.5,121.6 194.7,122.2 195.9,122.8 197.0,123.3 198.2,123.9 199.4,124.5 200.5,125.1 201.7,125.7 202.8,126.3 204.0,126.9 205.2,127.5 206.3,128.1 207.5,128.7 208.6,129.3 209.8,129.9 211.0,130.4 212.1,131.0 213.3,131.6 214.5,132.2 215.6,132.8 216.8,133.4 217.9,134.0 219.1,134.6 220.3,135.2 221.4,135.8 222.6,136.4 223.8,137.0 224.9,137.6 226.1,138.1 227.2,138.7 228.4,139.3 229.6,139.9 230.7,140.5 231.9,141.1 233.0,141.7 234.2,142.3 235.4,142.9 236.5,143.5 237.7,144.1 238.9,144.7 240.0,145.2 241.2,145.8 242.3,146.4 243.5,147.0 244.7,147.6 245.8,148.2 247.0,148.8 248.1,149.4 249.3,150.0 250.5,150.6 251.6,151.2 252.8,151.8 254.0,152.3 255.1,152.9 256.3,153.5 257.4,154.1 258.6,154.7 259.8,155.3 260.9,155.9 262.1,156.5 263.2,157.1 264.4,157.7 265.6,158.3 266.7,158.9 267.9,159.4 269.1,160.0 270.2,160.6 271.4,161.2 272.5,161.8 273.7,162.4 274.9,163.0 276.0,163.6 277.2,164.2 278.4,164.8 279.5,165.4 280.7,166.0 281.8,166.6 283.0,167.1 284.2,167.7 285.3,168.3 286.5,168.9 287.6,169.5 288.8,170.1 290.0,170.7 291.1,171.3 292.3,171.9 293.5,172.5 294.6,173.1 295.8,173.7 296.9,174.2 298.1,174.8 299.3,175.4 300.4,176.0 301.6,176.6 302.7,177.2 303.9,177.8 305.1,178.4 306.2,179.0 307.4,179.6 308.6,180.2 309.7,180.8 310.9,181.3 312.0,181.9 313.2,182.5 314.4,183.1 315.5,183.7 316.7,184.3 317.9,184.9 319.0,185.5 320.2,186.1 321.3,186.7 322.5,187.3 323.7,187.9 324.8,188.4 326.0,189.0 327.1,189.6 328.3,190.2 329.5,190.8 330.6,191.4 331.8,192.0 333.0,192.6 334.1,193.2 335.3,193.8 336.4,194.4 337.6,195.0 338.8,195.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"287.6\" y=\"32.2\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 2x + 1</text><text x=\"315.5\" y=\"148.2\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = −x + 7</text><rect x=\"123.6\" y=\"237.1\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"170.1\" y=\"237.1\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"216.6\" y=\"237.1\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"263.1\" y=\"237.1\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"309.5\" y=\"237.1\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"356.0\" y=\"237.1\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"129.6\" y=\"249.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"176.1\" y=\"249.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"222.6\" y=\"249.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"269.1\" y=\"249.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"315.5\" y=\"249.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"362.0\" y=\"249.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"75.2\" y=\"188.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"75.2\" y=\"164.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"75.2\" y=\"140.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"75.2\" y=\"117.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"75.2\" y=\"93.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"75.2\" y=\"46.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"370.0\" y=\"222.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"92.2\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>En rät linje genom det hörn där de två linjerna skär varandra delar triangeln i två delar med lika stor area. Bestäm ekvationen för den linjen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I skärningspunkten har linjerna samma \\(y\\)-värde: \\(k_1x+m_1=k_2x+m_2\\)</p><div class=\"facit-matte\">\\[2x+1=-x+7\\quad\\Rightarrow\\quad x=2,\\ y=5\\]</div><p>Hörnen är \\((0,\\ 1)\\), \\((0,\\ 7)\\) och \\((2,\\ 5)\\).</p></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\dfrac{b\\cdot h}{2}\\)</p><p>Med sidan på \\(y\\)-axeln som bas är höjden avståndet 2 från \\(y\\)-axeln till hörnet \\((2,\\ 5)\\). Två trianglar med samma höjd har lika stor area om baserna är lika långa. Linjen ska därför gå genom mittpunkten på sidan mellan \\((0,\\ 1)\\) och \\((0,\\ 7)\\).</p></li><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{0+0}{2},\\ \\frac{1+7}{2}\\right)=(0,\\ 4)\\]</div></li><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}=\\dfrac{y_2-y_1}{x_2-x_1}\\), genom \\((0,\\ 4)\\) och \\((2,\\ 5)\\)</p><div class=\"facit-matte\">\\[k=\\frac{5-4}{2-0}=0{,}5\\]</div><div class=\"facit-matte\">\\[y=0{,}5x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=0{,}5x+4\\)</p></div>",
+    "familj": "Linjär funktion från villkor",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "uttryck",
+    "rättSvar": "y=0.5x+4",
+    "tolerans": 0,
+    "svarFormat": "uttryck",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm hörnen. Var på sidan längs y-axeln ska linjen träffa för att de två delarna ska få samma area?</p>",
+    "tillagd": "ma2 bestämma linjära funktioner 2026-12-10"
   }
 ];

@@ -100036,5 +100036,1238 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "kr",
       "%"
     ]
+  },
+  {
+    "id": "2.1934",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Mira häller upp glas med saft från en dunk. I tabellen visas hur många deciliter saft som finns kvar efter \\(x\\) glas.</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (glas)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Saft kvar (dl)</td><td style=\"text-align:center;white-space:nowrap\">18</td><td style=\"text-align:center;white-space:nowrap\">15</td><td style=\"text-align:center;white-space:nowrap\">12</td><td style=\"text-align:center;white-space:nowrap\">9</td></tr></tbody></table><p>Vilken modelltyp passar exakt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ändringen i varje steg</p><div class=\"facit-matte\">\\[\\begin{aligned}&15-18=-3\\\\&12-15=-3\\\\&9-12=-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Linjär modell \\(y=kx+m\\): \\(y\\) ändras lika mycket i varje steg</p><p>Saften minskar med 3 dl för varje glas, så modellen är linjär: \\(y=-3x+18\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En linjär modell passar exakt.</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Linjär modell",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Exponentialmodell",
+        "ratt": false,
+        "kommentar": "Då skulle saften minska med samma andel. Men 15/18 och 9/12 är olika, medan minskningen alltid är 3 dl."
+      },
+      {
+        "txt": "Linjär modell",
+        "ratt": true
+      },
+      {
+        "txt": "Andragradsmodell",
+        "ratt": false,
+        "kommentar": "Ändringen är redan lika stor i varje steg. Då behövs ingen andragradsterm."
+      },
+      {
+        "txt": "Potensmodell",
+        "ratt": false,
+        "kommentar": "En potensmodell \\(y=Cx^a\\) ger \\(y=0\\) när \\(x=0\\). Här finns 18 dl från början."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Minskar saften med lika mycket eller med lika stor andel för varje glas?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1935",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett läkemedel bryts ned i kroppen. I tabellen visas mängden läkemedel i blodet \\(x\\) timmar efter en dos.</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (h)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Mängd (mg)</td><td style=\"text-align:center;white-space:nowrap\">400</td><td style=\"text-align:center;white-space:nowrap\">200</td><td style=\"text-align:center;white-space:nowrap\">100</td><td style=\"text-align:center;white-space:nowrap\">50</td></tr></tbody></table><p>Vilken modelltyp passar exakt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför värdena med division</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{200}{400}=0{,}5\\\\&\\frac{100}{200}=0{,}5\\\\&\\frac{50}{100}=0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Exponentialmodell \\(y=C\\cdot a^x\\): \\(y\\) multipliceras med samma faktor \\(a\\) i varje steg</p><p>Mängden halveras varje timme: \\(y=400\\cdot0{,}5^x\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En exponentialmodell passar exakt.</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Exponentialmodell",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Linjär modell",
+        "ratt": false,
+        "kommentar": "Minskningen är 200, 100 och 50 mg och inte lika stor i varje steg."
+      },
+      {
+        "txt": "Exponentialmodell",
+        "ratt": true
+      },
+      {
+        "txt": "Andragradsmodell",
+        "ratt": false,
+        "kommentar": "Värdena halveras i varje steg. Det är typiskt för en exponentialmodell, inte för en parabel."
+      },
+      {
+        "txt": "Potensmodell",
+        "ratt": false,
+        "kommentar": "En potensmodell \\(y=Cx^a\\) kan inte ge 400 mg när \\(x=0\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Dividera varje värde med värdet före. Vad ser du?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1936",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Kostnaden \\(y\\) kr för att ladda en elbil i \\(x\\) minuter vid en snabbladdare beskrivs av modellen \\(y=2{,}8x+15\\).</p><p>Beräkna kostnaden för 10 minuters laddning enligt modellen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=10\\) i \\(y=2{,}8x+15\\)</p><div class=\"facit-matte\">\\[y=2{,}8\\cdot10+15=28+15=43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 minuters laddning kostar 43 kr.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 43,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Byt x mot 10 i modellen.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1937",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Antalet invånare i en ort \\(x\\) år efter 2020 beskrivs av modellen \\(y=1\\,500\\cdot1{,}04^x\\).</p><p>Med hur många procent ökar antalet invånare per år enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är \\(a=1{,}04\\)</p><p>Antalet multipliceras med 1,04 varje år.</p></li><li><p class=\"facit-rubrik\">\\(1{,}04=1+0{,}04\\)</p><p>Varje år tillkommer 0,04 = 4 % av förra årets antal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet invånare ökar med 4 % per år.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Talet som upphöjs till x är förändringsfaktorn.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1938",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Snödjupet \\(y\\) cm \\(x\\) dagar efter den 1 mars beskrivs av modellen \\(y=-0{,}6x+22\\).</p><p>Hur många centimeter minskar snödjupet per dag enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten \\(k=-0{,}6\\) är ändringen per dag</p><p>Minustecknet betyder att snödjupet minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Snödjupet minskar med 0,6 cm per dag.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal står framför x? Vad betyder tecknet?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1939",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>När GeoGebra anpassar en modell till mätpunkter visas förklaringsgraden \\(R^2\\).</p><p>Vilket värde på förklaringsgraden betyder att alla punkter ligger exakt på modellens graf?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förklaringsgraden ligger mellan \\(0\\) och \\(1\\)</p><p>Ju närmare 1, desto bättre följer modellen punkterna.</p></li><li><p class=\"facit-rubrik\">\\(R^2=1\\) betyder perfekt anpassning</p><p>Alla punkter ligger då på grafen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(R^2=1\\)</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(R^2=1\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(R^2=0\\)",
+        "ratt": false,
+        "kommentar": "Då förklarar modellen ingenting av hur punkterna varierar."
+      },
+      {
+        "txt": "\\(R^2=0{,}5\\)",
+        "ratt": false,
+        "kommentar": "Då ligger punkterna en bra bit från grafen."
+      },
+      {
+        "txt": "\\(R^2=1\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(R^2=100\\)",
+        "ratt": false,
+        "kommentar": "Förklaringsgraden kan inte vara större än 1."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Förklaringsgraden är ett tal mellan 0 och 1.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1940",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I punktdiagrammet visas hur många grader varmare än rummet en kopp kaffe är \\(x\\) minuter efter att den hällts upp.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" width=\"420\" height=\"290\" role=\"img\" aria-label=\"Punktdiagram: kaffets temperatur över rummets 70, 51, 38, 28, 20 och 15 grader efter 0 till 25 minuter\" style=\"max-width:100%;height:auto\"><title>Punktdiagram: kaffets temperatur över rummets 70, 51, 38, 28, 20 och 15 grader efter 0 till 25 minuter</title><rect width=\"420\" height=\"290\" fill=\"#fff\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"110.6\" y1=\"250.0\" x2=\"110.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"169.1\" y1=\"250.0\" x2=\"169.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"227.7\" y1=\"250.0\" x2=\"227.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"286.3\" y1=\"250.0\" x2=\"286.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"344.9\" y1=\"250.0\" x2=\"344.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"380.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"223.0\" x2=\"380.0\" y2=\"223.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"196.0\" x2=\"380.0\" y2=\"196.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"169.1\" x2=\"380.0\" y2=\"169.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"142.1\" x2=\"380.0\" y2=\"142.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"115.1\" x2=\"380.0\" y2=\"115.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"88.1\" x2=\"380.0\" y2=\"88.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"61.2\" x2=\"380.0\" y2=\"61.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"34.2\" x2=\"380.0\" y2=\"34.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"381.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"390.0,250.0 381.0,254.1 381.0,245.9\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"52.0,8.0 56.0,17.0 48.0,17.0\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"246.0\" x2=\"52.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"110.6\" y1=\"246.0\" x2=\"110.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"110.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"169.1\" y1=\"246.0\" x2=\"169.1\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"169.1\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"227.7\" y1=\"246.0\" x2=\"227.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"227.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"286.3\" y1=\"246.0\" x2=\"286.3\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"286.3\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"344.9\" y1=\"246.0\" x2=\"344.9\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"344.9\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"48.0\" y1=\"250.0\" x2=\"56.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"48.0\" y1=\"223.0\" x2=\"56.0\" y2=\"223.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"227.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"48.0\" y1=\"196.0\" x2=\"56.0\" y2=\"196.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"200.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"48.0\" y1=\"169.1\" x2=\"56.0\" y2=\"169.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"173.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"48.0\" y1=\"142.1\" x2=\"56.0\" y2=\"142.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"146.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"48.0\" y1=\"115.1\" x2=\"56.0\" y2=\"115.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"119.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50</text><line x1=\"48.0\" y1=\"88.1\" x2=\"56.0\" y2=\"88.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"92.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><line x1=\"48.0\" y1=\"61.2\" x2=\"56.0\" y2=\"61.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"65.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">70</text><line x1=\"48.0\" y1=\"34.2\" x2=\"56.0\" y2=\"34.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"38.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><text x=\"388.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">min</text><text x=\"61.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">°C</text><circle cx=\"52.0\" cy=\"61.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"110.6\" cy=\"111.3\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"169.1\" cy=\"148.3\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"227.7\" cy=\"175.3\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"286.3\" cy=\"195.2\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"344.9\" cy=\"209.8\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/></svg></span><p>Vilken modelltyp passar bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkterna faller först snabbt och sedan allt långsammare</p><p>Kurvan planar ut mot noll utan att bli negativ.</p></li><li><p class=\"facit-rubrik\">Exponentialmodell \\(y=C\\cdot a^x\\): \\(y\\) multipliceras med samma faktor \\(a\\) i varje steg</p><div class=\"facit-matte\">\\[\\frac{51{,}4}{70}\\approx0{,}73,\\qquad\\frac{37{,}7}{51{,}4}\\approx0{,}73\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En exponentialmodell passar bäst.</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Exponentialmodell",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Linjär modell",
+        "ratt": false,
+        "kommentar": "Punkterna ligger inte på en rät linje: minskningen blir mindre och mindre."
+      },
+      {
+        "txt": "Exponentialmodell",
+        "ratt": true
+      },
+      {
+        "txt": "Andragradsmodell",
+        "ratt": false,
+        "kommentar": "En parabel vänder och börjar öka igen. Kaffet blir inte varmare."
+      },
+      {
+        "txt": "Potensmodell",
+        "ratt": false,
+        "kommentar": "En potensmodell \\(y=Cx^a\\) ger \\(y=0\\) eller ett oändligt värde vid \\(x=0\\). Här är värdet 70."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Minskar temperaturen lika mycket i varje steg, eller allt långsammare?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1941",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En kiosk provar olika priser på en glass. I punktdiagrammet visas vinsten i kronor per dag för olika priser.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 290\" width=\"420\" height=\"290\" role=\"img\" aria-label=\"Punktdiagram: kioskens vinst per dag vid glasspriset 10 till 35 kr. Vinsten ökar först och minskar sedan\" style=\"max-width:100%;height:auto\"><title>Punktdiagram: kioskens vinst per dag vid glasspriset 10 till 35 kr. Vinsten ökar först och minskar sedan</title><rect width=\"420\" height=\"290\" fill=\"#fff\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"90.1\" y1=\"250.0\" x2=\"90.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"128.3\" y1=\"250.0\" x2=\"128.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"166.4\" y1=\"250.0\" x2=\"166.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.6\" y1=\"250.0\" x2=\"204.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"242.7\" y1=\"250.0\" x2=\"242.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"280.8\" y1=\"250.0\" x2=\"280.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"319.0\" y1=\"250.0\" x2=\"319.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"357.1\" y1=\"250.0\" x2=\"357.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"380.0\" y2=\"250.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"223.0\" x2=\"380.0\" y2=\"223.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"196.0\" x2=\"380.0\" y2=\"196.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"169.1\" x2=\"380.0\" y2=\"169.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"142.1\" x2=\"380.0\" y2=\"142.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"115.1\" x2=\"380.0\" y2=\"115.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"88.1\" x2=\"380.0\" y2=\"88.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"61.2\" x2=\"380.0\" y2=\"61.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"34.2\" x2=\"380.0\" y2=\"34.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"381.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"390.0,250.0 381.0,254.1 381.0,245.9\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"250.0\" x2=\"52.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"52.0,8.0 56.0,17.0 48.0,17.0\" fill=\"#203746\"/><line x1=\"52.0\" y1=\"246.0\" x2=\"52.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"90.1\" y1=\"246.0\" x2=\"90.1\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"90.1\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"128.3\" y1=\"246.0\" x2=\"128.3\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"128.3\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"166.4\" y1=\"246.0\" x2=\"166.4\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"166.4\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"204.6\" y1=\"246.0\" x2=\"204.6\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.6\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"242.7\" y1=\"246.0\" x2=\"242.7\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"242.7\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"280.8\" y1=\"246.0\" x2=\"280.8\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"280.8\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"319.0\" y1=\"246.0\" x2=\"319.0\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"319.0\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">35</text><line x1=\"357.1\" y1=\"246.0\" x2=\"357.1\" y2=\"254.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"357.1\" y=\"268.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"48.0\" y1=\"250.0\" x2=\"56.0\" y2=\"250.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"48.0\" y1=\"223.0\" x2=\"56.0\" y2=\"223.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"227.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><line x1=\"48.0\" y1=\"196.0\" x2=\"56.0\" y2=\"196.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"200.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">200</text><line x1=\"48.0\" y1=\"169.1\" x2=\"56.0\" y2=\"169.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"173.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">300</text><line x1=\"48.0\" y1=\"142.1\" x2=\"56.0\" y2=\"142.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"146.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">400</text><line x1=\"48.0\" y1=\"115.1\" x2=\"56.0\" y2=\"115.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"119.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">500</text><line x1=\"48.0\" y1=\"88.1\" x2=\"56.0\" y2=\"88.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"92.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">600</text><line x1=\"48.0\" y1=\"61.2\" x2=\"56.0\" y2=\"61.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"65.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">700</text><line x1=\"48.0\" y1=\"34.2\" x2=\"56.0\" y2=\"34.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"44.0\" y=\"38.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">800</text><text x=\"388.0\" y=\"241.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">kr</text><text x=\"61.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">vinst</text><circle cx=\"128.3\" cy=\"168.5\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"166.4\" cy=\"110.5\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"204.6\" cy=\"76.5\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"242.7\" cy=\"73.0\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"280.8\" cy=\"92.7\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/><circle cx=\"319.0\" cy=\"142.6\" r=\"5\" fill=\"#0b6fa4\" stroke=\"#fff\" stroke-width=\"1.2\"/></svg></span><p>Vilken modelltyp passar bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkterna stiger, når ett högsta värde och sjunker igen</p><p>Punkterna bildar en båge.</p></li><li><p class=\"facit-rubrik\">Andragradsmodell \\(y=ax^2+bx+c\\) med \\(a\\lt 0\\)</p><p>Grafen till en sådan modell är en parabel som vänder nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En andragradsmodell passar bäst.</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Andragradsmodell",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Linjär modell",
+        "ratt": false,
+        "kommentar": "En linje kan inte både stiga och sjunka."
+      },
+      {
+        "txt": "Exponentialmodell",
+        "ratt": false,
+        "kommentar": "En exponentialmodell antingen ökar hela tiden eller minskar hela tiden."
+      },
+      {
+        "txt": "Andragradsmodell",
+        "ratt": true
+      },
+      {
+        "txt": "Potensmodell",
+        "ratt": false,
+        "kommentar": "En potensmodell \\(y=Cx^a\\) med \\(C\\gt 0\\) har inget högsta värde i mitten."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur ser formen ut? Fortsätter vinsten att öka?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1942",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Antalet häger vid en sjö \\(x\\) år efter 2024 beskrivs av modellen \\(y=200\\cdot0{,}9^x\\).</p><p>Beräkna antalet häger 2026 enligt modellen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2026 är \\(x=2\\). Sätt in i \\(y=200\\cdot0{,}9^x\\)</p><div class=\"facit-matte\">\\[y=200\\cdot0{,}9^2=200\\cdot0{,}81=162\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen ger 162 häger 2026.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 162,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket värde har x år 2026?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1943",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Höjden \\(y\\) cm hos en solros \\(x\\) veckor efter sådden beskrivs av modellen \\(y=4{,}5x+3\\).</p><p>Vad betyder talet 4,5 i modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten \\(k=4{,}5\\)</p><p>När \\(x\\) ökar med 1 ökar \\(y\\) med 4,5. Varje vecka blir solrosen 4,5 cm högre.</p></li><li><p class=\"facit-rubrik\">Talet \\(m=3\\) är startvärdet</p><p>Solrosen var 3 cm när mätningarna började.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Solrosen växer 4,5 cm per vecka.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Solrosen växer 4,5 cm per vecka.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Solrosen var 4,5 cm när mätningarna började.",
+        "ratt": false,
+        "kommentar": "Startvärdet är talet 3, som står ensamt."
+      },
+      {
+        "txt": "Solrosen växer 4,5 cm per vecka.",
+        "ratt": true
+      },
+      {
+        "txt": "Solrosen växer 4,5 % per vecka.",
+        "ratt": false,
+        "kommentar": "En ökning i procent hör till en exponentialmodell. Här ökar höjden med lika många centimeter varje vecka."
+      },
+      {
+        "txt": "Solrosen blir 4,5 gånger högre varje vecka.",
+        "ratt": false,
+        "kommentar": "Då skulle 4,5 vara en förändringsfaktor i en exponentialmodell."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med y när x ökar med 1?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1944",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En kub har sidan \\(x\\) cm. Volymen \\(y\\) cm³ ska beskrivas som en funktion av \\(x\\).</p><p>Vilken modelltyp beskriver sambandet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=x\\cdot x\\cdot x=x^3\\)</p><p>Sambandet är \\(y=x^3\\).</p></li><li><p class=\"facit-rubrik\">Potensmodell \\(y=C\\cdot x^a\\) med \\(C=1\\) och \\(a=3\\)</p><p>Variabeln står i basen och exponenten är fast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sambandet är en potensmodell, \\(y=x^3\\).</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Potensmodell",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Linjär modell",
+        "ratt": false,
+        "kommentar": "Dubbelt så lång sida ger åtta gånger så stor volym, inte dubbelt så stor."
+      },
+      {
+        "txt": "Exponentialmodell",
+        "ratt": false,
+        "kommentar": "I en exponentialmodell står x i exponenten, som i \\(2^x\\). Här står x i basen."
+      },
+      {
+        "txt": "Potensmodell",
+        "ratt": true
+      },
+      {
+        "txt": "Andragradsmodell",
+        "ratt": false,
+        "kommentar": "Volymen innehåller \\(x^3\\), inte \\(x^2\\)."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv volymen som en formel. Står x i basen eller i exponenten?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1945",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Linnea hänger vikter i en fjäder. Modellen \\(y=3x+5\\) beskriver fjäderns längd \\(y\\) cm när vikten är \\(x\\) hg. Med vikten 4 hg mätte hon längden 19 cm.</p><p>Hur mycket längre var den uppmätta längden än modellens värde?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellens värde: sätt in \\(x=4\\) i \\(y=3x+5\\)</p><div class=\"facit-matte\">\\[y=3\\cdot4+5=17\\ \\text{cm}\\]</div></li><li><p class=\"facit-rubrik\">Skillnad: mätvärde \\(-\\) modellvärde</p><div class=\"facit-matte\">\\[19-17=2\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den uppmätta längden var 2 cm längre än modellens värde.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Räkna först ut vad modellen ger för 4 hg.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1946",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Emil värmer vatten i en kastrull och mäter temperaturen varje minut.</p><table class=\"data\" style=\"width:100%;max-width:440px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">Tid (min)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Temperatur (°C)</td><td style=\"text-align:center;white-space:nowrap\">18,2</td><td style=\"text-align:center;white-space:nowrap\">24,9</td><td style=\"text-align:center;white-space:nowrap\">31,1</td><td style=\"text-align:center;white-space:nowrap\">38</td><td style=\"text-align:center;white-space:nowrap\">44,6</td><td style=\"text-align:center;white-space:nowrap\">50,8</td></tr></tbody></table><p>Gör en linjär regression. Med hur många grader ökar temperaturen per minut enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för Emils mätvärden</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv Emils mätvärden i kolumnerna A och B</p><p>Skriv tiden i kolumn A: 0; 1; 2; 3; 4; 5. Skriv temperaturen i kolumn B på samma rader: 18,2; 24,9; 31,1; 38; 44,6; 50,8. Decimaltal kan skrivas med komma eller punkt; GeoGebra visar dem med punkt.</p><p>Dra sedan med musen från A1 till B6 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-vatten-data.png\" alt=\"Kalkylbladet med tiden i kolumn A och temperaturen i kolumn B. A1–B6 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Linjär och läs av \\(k\\) i \\(y=kx+m\\)</p><p>Välj <strong>Linjär</strong> i listan Regressionsmodell (1). GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = 6.5429x + 18.2429.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-vatten-regression.png\" alt=\"Analysfönstret för Emils mätvärden med modellen Linjär. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-reg-vatten-ekvation.png\" alt=\"Listan Regressionsmodell med Linjär och ekvationen y = 6.5429x + 18.2429 inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Riktningskoefficienten \\(k\\) är ökningen per minut</p><div class=\"facit-matte\">\\[k\\approx6{,}54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen ökar med 6,54 °C per minut enligt modellen.</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.543,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ökningen per minut är riktningskoefficienten k.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1947",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En kastrull med varm soppa svalnar. I tabellen visas hur många grader varmare än rummet soppan är.</p><table class=\"data\" style=\"width:100%;max-width:440px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">Tid (min)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Grader över rummet</td><td style=\"text-align:center;white-space:nowrap\">120</td><td style=\"text-align:center;white-space:nowrap\">97</td><td style=\"text-align:center;white-space:nowrap\">79</td><td style=\"text-align:center;white-space:nowrap\">63</td><td style=\"text-align:center;white-space:nowrap\">52</td><td style=\"text-align:center;white-space:nowrap\">41</td></tr></tbody></table><p>Gör en exponentiell regression. Med hur många procent minskar temperaturskillnaden per minut enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för soppans temperaturer</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv soppans temperaturer i kolumnerna A och B</p><p>Skriv tiden i kolumn A: 0; 1; 2; 3; 4; 5. Skriv temperaturskillnaden i kolumn B på samma rader: 120; 97; 79; 63; 52; 41.</p><p>Dra sedan med musen från A1 till B6 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-soppa-data.png\" alt=\"Kalkylbladet med tiden i kolumn A och temperaturskillnaden i kolumn B. A1–B6 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Exponentiell och läs av förändringsfaktorn \\(a\\)</p><p>Välj <strong>Exponentiell C•a^x</strong> i listan Regressionsmodell (1). GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = 120.2903 · 0.8079^x.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-soppa-regression.png\" alt=\"Analysfönstret för soppans temperaturer med modellen Exponentiell C•a^x. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-reg-soppa-ekvation.png\" alt=\"Listan Regressionsmodell med Exponentiell C•a^x och ekvationen y = 120.2903 · 0.8079^x inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Förändringsfaktorn \\(a\\approx0{,}808\\) ger minskningen \\(1-a\\)</p><div class=\"facit-matte\">\\[1-0{,}808=0{,}192=19{,}2\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturskillnaden minskar med 19,2 % per minut enligt modellen.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 19.2,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En förändringsfaktor under 1 betyder minskning. Hur mycket under 1 är den?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1948",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett klot rullar nedför en lång ramp. I tabellen visas hur långt klotet har rullat efter \\(x\\) sekunder.</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (s)</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Sträcka (cm)</td><td style=\"text-align:center;white-space:nowrap\">3,1</td><td style=\"text-align:center;white-space:nowrap\">12,2</td><td style=\"text-align:center;white-space:nowrap\">27,5</td><td style=\"text-align:center;white-space:nowrap\">48,6</td><td style=\"text-align:center;white-space:nowrap\">75,9</td></tr></tbody></table><p>Gör en potensregression \\(y=C\\cdot x^a\\). Bestäm exponenten \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för klotets sträckor</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv klotets sträckor i kolumnerna A och B</p><p>Skriv tiden i kolumn A: 1; 2; 3; 4; 5. Skriv sträckan i kolumn B på samma rader: 3,1; 12,2; 27,5; 48,6; 75,9. Decimaltal kan skrivas med komma eller punkt; GeoGebra visar dem med punkt.</p><p>Dra sedan med musen från A1 till B5 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-klot-data.png\" alt=\"Kalkylbladet med tiden i kolumn A och sträckan i kolumn B. A1–B5 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Potensfunktion och läs av exponenten \\(a\\)</p><p>Välj <strong>Potensfunktion a•x^b</strong> i listan Regressionsmodell (1). GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = 3.0923x^1.9876. GeoGebra skriver potensmodellen som a•x^b. Det är samma modell som \\(y=C\\cdot x^a\\): GeoGebras a är \\(C\\) och GeoGebras b är exponenten \\(a\\).</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-klot-regression.png\" alt=\"Analysfönstret för klotets sträckor med modellen Potensfunktion a•x^b. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-reg-klot-ekvation.png\" alt=\"Listan Regressionsmodell med Potensfunktion a•x^b och ekvationen y = 3.0923x^1.9876 inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Potensmodell \\(y=C\\cdot x^a\\) med \\(a\\approx1{,}99\\)</p><p>Exponenten ligger nära 2. Sträckan växer nästan som kvadraten på tiden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponenten är \\(a\\approx1{,}99\\).</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.99,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Exponenten är talet som x upphöjs till i GeoGebras ekvation.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1949",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En glasskiosk har noterat hur många glassar som säljs en eftermiddag vid olika temperaturer.</p><table class=\"data\" style=\"width:100%;max-width:440px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">Temperatur (°C)</th><th scope=\"col\" style=\"text-align:center\">15</th><th scope=\"col\" style=\"text-align:center\">18</th><th scope=\"col\" style=\"text-align:center\">21</th><th scope=\"col\" style=\"text-align:center\">24</th><th scope=\"col\" style=\"text-align:center\">27</th><th scope=\"col\" style=\"text-align:center\">30</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Sålda glassar</td><td style=\"text-align:center;white-space:nowrap\">42</td><td style=\"text-align:center;white-space:nowrap\">55</td><td style=\"text-align:center;white-space:nowrap\">61</td><td style=\"text-align:center;white-space:nowrap\">74</td><td style=\"text-align:center;white-space:nowrap\">83</td><td style=\"text-align:center;white-space:nowrap\">95</td></tr></tbody></table><p>Gör en linjär regression. Hur många glassar säljs vid 33 °C enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för glasskioskens värden</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv glasskioskens värden i kolumnerna A och B</p><p>Skriv temperaturen i kolumn A: 15; 18; 21; 24; 27; 30. Skriv antalet glassar i kolumn B på samma rader: 42; 55; 61; 74; 83; 95.</p><p>Dra sedan med musen från A1 till B6 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-glass-data.png\" alt=\"Kalkylbladet med temperaturen i kolumn A och antalet glassar i kolumn B. A1–B6 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Linjär och läs av \\(y=kx+m\\)</p><p>Välj <strong>Linjär</strong> i listan Regressionsmodell (1). GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = 3.4476x − 9.2381.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-glass-regression.png\" alt=\"Analysfönstret för glasskioskens värden med modellen Linjär. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-reg-glass-ekvation.png\" alt=\"Listan Regressionsmodell med Linjär och ekvationen y = 3.4476x − 9.2381 inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Sätt in \\(x=33\\) i \\(y=3{,}4476x-9{,}2381\\)</p><div class=\"facit-matte\">\\[y=3{,}4476\\cdot33-9{,}2381\\approx104{,}5\\]</div></li><li><p class=\"facit-rubrik\">Antalet glassar avrundas till ett heltal</p><p>Värdet 104,5 ligger mitt emellan 104 och 105 glassar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen ger 104,5, det vill säga cirka 105 glassar vid 33 °C.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 104.53,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm modellen och sätt in x = 33.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1950",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en turnering möter alla lag varandra en gång. I tabellen visas hur många matcher som spelas när \\(x\\) lag är med.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (lag)</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th><th scope=\"col\" style=\"text-align:center\">6</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Matcher</td><td style=\"text-align:center;white-space:nowrap\">1</td><td style=\"text-align:center;white-space:nowrap\">3</td><td style=\"text-align:center;white-space:nowrap\">6</td><td style=\"text-align:center;white-space:nowrap\">10</td><td style=\"text-align:center;white-space:nowrap\">15</td></tr></tbody></table><p>Vilken modelltyp passar exakt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första differenserna ökar</p><div class=\"facit-matte\">\\[\\begin{aligned}&3-1=2\\\\&6-3=3\\\\&10-6=4\\\\&15-10=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Andra differenserna är lika: \\(1\\) varje gång</p><p>Då passar en andragradsmodell exakt.</p></li><li><p class=\"facit-rubrik\">Modellen: \\(y=\\dfrac{x(x-1)}{2}=0{,}5x^2-0{,}5x\\)</p><div class=\"facit-matte\">\\[x=6:\\ \\frac{6\\cdot5}{2}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En andragradsmodell passar exakt.</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "begrepp",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Andragradsmodell",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Linjär modell",
+        "ratt": false,
+        "kommentar": "Ökningen är 2, 3, 4 och 5. Den är inte lika stor i varje steg."
+      },
+      {
+        "txt": "Exponentialmodell",
+        "ratt": false,
+        "kommentar": "Kvoterna 3, 2, 1,67 och 1,5 är inte lika."
+      },
+      {
+        "txt": "Andragradsmodell",
+        "ratt": true
+      },
+      {
+        "txt": "Potensmodell",
+        "ratt": false,
+        "kommentar": "Ingen potens \\(Cx^a\\) ger exakt 1, 3, 6, 10 och 15."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna differenserna mellan värdena, och sedan differenserna mellan dem.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1951",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett sparkonto ger samma ränta varje år. I tabellen visas saldot vid varje årsskifte.</p><table class=\"data\" style=\"width:100%;max-width:380px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">År</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Saldo (kr)</td><td style=\"text-align:center;white-space:nowrap\">400</td><td style=\"text-align:center;white-space:nowrap\">440</td><td style=\"text-align:center;white-space:nowrap\">484</td><td style=\"text-align:center;white-space:nowrap\">532,40</td></tr></tbody></table><p>Med hur många procent ökar saldot per år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn: dividera med värdet året innan</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{440}{400}=1{,}1\\\\&\\frac{484}{440}=1{,}1\\\\&\\frac{532{,}40}{484}=1{,}1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Exponentialmodell \\(y=C\\cdot a^x\\): \\(y\\) multipliceras med samma faktor \\(a\\) i varje steg</p><p>Saldot multipliceras med 1,1 varje år. 1,1 = 1 + 0,10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Saldot ökar med 10 % per år.</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dividera ett års saldo med saldot året innan.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1952",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vattnet i en regntunna används till trädgården. Volymen \\(y\\) liter efter \\(x\\) dagar beskrivs av modellen \\(y=-4{,}5x+171\\).</p><p>Efter hur många dagar är tunnan tom enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tom tunna betyder \\(y=0\\)</p><div class=\"facit-matte\">\\[-4{,}5x+171=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=\\frac{171}{4{,}5}=38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tunnan är tom efter 38 dagar.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 38,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilket värde har y när tunnan är tom?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1953",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Värdet \\(y\\) kr på en bil \\(x\\) år efter köpet beskrivs av modellen \\(y=280\\,000\\cdot0{,}86^x\\).</p><p>Vad är bilen värd efter 3 år enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(y=280\\,000\\cdot0{,}86^x\\)</p><div class=\"facit-matte\">\\[y=280\\,000\\cdot0{,}86^3\\approx178\\,096\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilen är värd 178 096 kr efter 3 år.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 178095.68,
+    "tolerans": 1,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Förändringsfaktorn 0,86 används en gång för varje år.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1954",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En butik har sålt allt fler elcyklar. I tabellen visas antalet sålda elcyklar per år.</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">År</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Sålda elcyklar</td><td style=\"text-align:center;white-space:nowrap\">15</td><td style=\"text-align:center;white-space:nowrap\">21</td><td style=\"text-align:center;white-space:nowrap\">30</td><td style=\"text-align:center;white-space:nowrap\">42</td><td style=\"text-align:center;white-space:nowrap\">61</td><td style=\"text-align:center;white-space:nowrap\">85</td></tr></tbody></table><p>Gör en linjär och en exponentiell regression. Vilken modell följer värdena bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Regressionerna i GeoGebra</p><p>Tvåvariabels regressionsanalys med de två modellerna ger:</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Linjär: }y=13{,}77x+7{,}90,\\quad R^2\\approx0{,}942\\\\&\\text{Exponentiell: }y=14{,}91\\cdot1{,}417^x,\\quad R^2\\approx0{,}9997\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför förklaringsgraden \\(R^2\\)</p><p>Exponentialmodellen har \\(R^2\\) närmast 1.</p></li><li><p class=\"facit-rubrik\">Kontroll med kvoterna</p><div class=\"facit-matte\">\\[\\frac{21}{15}=1{,}4,\\quad\\frac{30}{21}\\approx1{,}43,\\quad\\frac{85}{61}\\approx1{,}39\\]</div><p>Ökningen är nästan lika stor i procent varje år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentialmodellen följer värdena bäst.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "alternativ",
+    "rättSvar": "Exponentialmodellen",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Den linjära modellen",
+        "ratt": false,
+        "kommentar": "Ökningen blir större för varje år, så punkterna böjer uppåt bort från linjen. \\(R^2\\approx0{,}94\\)."
+      },
+      {
+        "txt": "Exponentialmodellen",
+        "ratt": true
+      },
+      {
+        "txt": "Modellerna är lika bra",
+        "ratt": false,
+        "kommentar": "Förklaringsgraderna är 0,94 och 0,9997. Exponentialmodellen följer punkterna klart bättre."
+      },
+      {
+        "txt": "Det går inte att avgöra",
+        "ratt": false,
+        "kommentar": "Förklaringsgraden och kvoterna mellan värdena visar vilken modell som passar bäst."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Jämför förklaringsgraden R² för modellerna.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1955",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Modellen \\(y=6{,}5x-37\\) beskriver vikten \\(y\\) kg hos en tonåring som funktion av åldern \\(x\\) år. Modellen bygger på mätningar mellan 13 och 17 års ålder.</p><p>För vilken ålder är det rimligt att använda modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen gäller där mätningarna gjordes: \\(13\\le x\\le17\\)</p><p>Utanför intervallet vet vi inte hur vikten ändras.</p></li><li><p class=\"facit-rubrik\">Kontroll: \\(x=2\\) och \\(x=40\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6{,}5\\cdot2-37=-24\\ \\text{kg}\\\\&6{,}5\\cdot40-37=223\\ \\text{kg}\\end{aligned}\\]</div><p>Båda värdena är orimliga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen är rimlig för 15 år.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "resonemang",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "15 år",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "2 år",
+        "ratt": false,
+        "kommentar": "Modellen ger −24 kg. Den gäller bara för åldrarna i mätningarna."
+      },
+      {
+        "txt": "15 år",
+        "ratt": true
+      },
+      {
+        "txt": "40 år",
+        "ratt": false,
+        "kommentar": "Modellen ger 223 kg. En vuxen fortsätter inte att öka 6,5 kg per år."
+      },
+      {
+        "txt": "80 år",
+        "ratt": false,
+        "kommentar": "Långt utanför mätningarna. Modellen ger 483 kg."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilka åldrar bygger modellen på?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1956",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En ny app laddas ned allt oftare. I tabellen visas antalet användare i tusental \\(x\\) månader efter lanseringen.</p><table class=\"data\" style=\"width:100%;max-width:440px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (månader)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Användare (tusental)</td><td style=\"text-align:center;white-space:nowrap\">2,1</td><td style=\"text-align:center;white-space:nowrap\">3</td><td style=\"text-align:center;white-space:nowrap\">4,4</td><td style=\"text-align:center;white-space:nowrap\">6,2</td><td style=\"text-align:center;white-space:nowrap\">9,1</td><td style=\"text-align:center;white-space:nowrap\">13</td></tr></tbody></table><p>Gör en exponentiell regression. Efter hur många månader har appen 50 000 användare enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för appens användare</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv appens användare i kolumnerna A och B</p><p>Skriv månaderna i kolumn A: 0; 1; 2; 3; 4; 5. Skriv antalet användare i kolumn B på samma rader: 2,1; 3; 4,4; 6,2; 9,1; 13. Decimaltal kan skrivas med komma eller punkt; GeoGebra visar dem med punkt.</p><p>Dra sedan med musen från A1 till B6 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-app-data.png\" alt=\"Kalkylbladet med månaderna i kolumn A och antalet användare i kolumn B. A1–B6 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Exponentiell och läs av \\(y=C\\cdot a^x\\)</p><p>Välj <strong>Exponentiell C•a^x</strong> i listan Regressionsmodell (1). GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = 2.0959 · 1.441^x.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-app-regression.png\" alt=\"Analysfönstret för appens användare med modellen Exponentiell C•a^x. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-reg-app-ekvation.png\" alt=\"Listan Regressionsmodell med Exponentiell C•a^x och ekvationen y = 2.0959 · 1.441^x inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">50 000 användare är \\(y=50\\) (tusental)</p><div class=\"facit-matte\">\\[2{,}0959\\cdot1{,}441^x=50\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen grafiskt i GeoGebra</p><p>Skriv <strong>f(x)=2.0959*1.441^x</strong> och <strong>y=50</strong> i inmatningsfältet och använd verktyget Skärning. Skärningspunkten är \\((8{,}68;\\ 50)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Appen har 50 000 användare efter 8,68 månader enligt modellen.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.68,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Användarna räknas i tusental. Vilket y-värde motsvarar 50 000?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1957",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Två modeller beskriver samma mätserie för \\(0\\le x\\le5\\): \\(L(x)=12+3x\\) och \\(E(x)=11\\cdot1{,}2^x\\). Inom mätningarna skiljer de sig lite.</p><p>Hur stor är skillnaden mellan modellernas värden när \\(x=15\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=15\\) i båda modellerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&L(15)=12+3\\cdot15=57\\\\&E(15)=11\\cdot1{,}2^{15}\\approx169{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnad: \\(E(15)-L(15)\\)</p><div class=\"facit-matte\">\\[169{,}5-57=112{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Utanför mätningarna kan modeller som liknar varandra ge helt olika prognoser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden är 112,5.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 112.48,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut båda modellernas värden för x = 15.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1958",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En potensmodell \\(y=C\\cdot x^a\\) går genom punkterna \\((1,\\ 5)\\) och \\((2,\\ 40)\\).</p><p>Bestäm \\(C\\) och \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((1,\\ 5)\\): \\(1^a=1\\)</p><div class=\"facit-matte\">\\[C\\cdot1^a=5\\quad\\Rightarrow\\quad C=5\\]</div></li><li><p class=\"facit-rubrik\">Punkten \\((2,\\ 40)\\) med \\(C=5\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5\\cdot2^a=40\\\\&2^a=8=2^3\\\\&a=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[5\\cdot2^3=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=5\\) och \\(a=3\\), det vill säga \\(y=5x^3\\).</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Börja med punkten där x = 1. Vad blir 1 upphöjt till något tal?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "C",
+      "a"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1959",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En kiosk har provat olika priser på en glass. I tabellen visas vinsten per dag.</p><table class=\"data\" style=\"width:100%;max-width:440px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">Pris (kr)</th><th scope=\"col\" style=\"text-align:center\">10</th><th scope=\"col\" style=\"text-align:center\">15</th><th scope=\"col\" style=\"text-align:center\">20</th><th scope=\"col\" style=\"text-align:center\">25</th><th scope=\"col\" style=\"text-align:center\">30</th><th scope=\"col\" style=\"text-align:center\">35</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Vinst (kr)</td><td style=\"text-align:center;white-space:nowrap\">302</td><td style=\"text-align:center;white-space:nowrap\">517</td><td style=\"text-align:center;white-space:nowrap\">643</td><td style=\"text-align:center;white-space:nowrap\">656</td><td style=\"text-align:center;white-space:nowrap\">583</td><td style=\"text-align:center;white-space:nowrap\">398</td></tr></tbody></table><p>Anpassa en andragradsmodell. Vilket pris ger störst vinst enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för kioskens priser och vinster</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv kioskens priser och vinster i kolumnerna A och B</p><p>Skriv priset i kolumn A: 10; 15; 20; 25; 30; 35. Skriv vinsten i kolumn B på samma rader: 302; 517; 643; 656; 583; 398.</p><p>Dra sedan med musen från A1 till B6 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-kiosk-data.png\" alt=\"Kalkylbladet med priset i kolumn A och vinsten i kolumn B. A1–B6 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Polynom av grad 2 och läs av \\(y=ax^2+bx+c\\)</p><p>Välj <strong>Polynom</strong> i listan Regressionsmodell (1) och grad 2 i listan bredvid. GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = −1.9971x² + 93.82x − 437.7714.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-kiosk-regression.png\" alt=\"Analysfönstret för kioskens priser och vinster med modellen Polynom. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-reg-kiosk-ekvation.png\" alt=\"Listan Regressionsmodell med Polynom och ekvationen y = −1.9971x² + 93.82x − 437.7714 inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Symmetrilinjen \\(x=-\\dfrac{b}{2a}\\) går genom maximipunkten</p><div class=\"facit-matte\">\\[x=-\\frac{93{,}82}{2\\cdot(-1{,}9971)}\\approx23{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset 23,49 kr ger störst vinst enligt modellen. I kassan blir det 23,50 kr.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 23.49,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Den största vinsten finns där parabeln vänder.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1960",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Antalet rådjur i ett skogsområde beskrivs av modellen \\(y=250\\cdot1{,}15^x\\), där \\(x\\) är antalet år efter 2025.</p><p>Hur många år tar det innan antalet rådjur har fördubblats enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördubbling: \\(y=2\\cdot250=500\\)</p><div class=\"facit-matte\">\\[250\\cdot1{,}15^x=500\\quad\\Rightarrow\\quad1{,}15^x=2\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(1{,}15^x=2\\) med logaritmer eller grafiskt</p><div class=\"facit-matte\">\\[x=\\frac{\\lg2}{\\lg1{,}15}\\approx4{,}96\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet påverkar inte fördubblingstiden</p><p>Samma förändringsfaktor ger fördubbling på 4,96 år oavsett startvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet har fördubblats efter 4,96 år, knappt 5 år.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.96,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal ska 1,15 upphöjt till x bli för att antalet ska bli dubbelt så stort?</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1961",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Antalet bakterier i en odling räknas varje timme. I tabellen visas antalet i tusental.</p><table class=\"data\" style=\"width:100%;max-width:440px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">\\(x\\) (h)</th><th scope=\"col\" style=\"text-align:center\">0</th><th scope=\"col\" style=\"text-align:center\">1</th><th scope=\"col\" style=\"text-align:center\">2</th><th scope=\"col\" style=\"text-align:center\">3</th><th scope=\"col\" style=\"text-align:center\">4</th><th scope=\"col\" style=\"text-align:center\">5</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Bakterier (tusental)</td><td style=\"text-align:center;white-space:nowrap\">3,2</td><td style=\"text-align:center;white-space:nowrap\">4,4</td><td style=\"text-align:center;white-space:nowrap\">6,5</td><td style=\"text-align:center;white-space:nowrap\">9,4</td><td style=\"text-align:center;white-space:nowrap\">13,6</td><td style=\"text-align:center;white-space:nowrap\">19,5</td></tr></tbody></table><p>Gör en linjär och en exponentiell regression. Välj den modell som har högst förklaringsgrad. Hur många tusen bakterier förutsäger den modellen efter 8 timmar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två regressioner i GeoGebra</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Linjär: }y=3{,}2 x+1{,}433,\\quad R^2\\approx0{,}936\\\\&\\text{Exponentiell: }y=3{,}135\\cdot1{,}4412^x,\\quad R^2\\approx0{,}9999\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Exponentialmodellen har \\(R^2\\) närmast 1</p><p>Den väljs för prognosen.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=8\\)</p><div class=\"facit-matte\">\\[y=3{,}135\\cdot1{,}4412^8\\approx58{,}3\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>8 timmar ligger tre timmar efter mätningarna. Prognosen bygger på att tillväxten fortsätter på samma sätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentialmodellen förutsäger 58,3 tusen bakterier efter 8 timmar.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 58.3,
+    "tolerans": 0.5,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Jämför R² för båda modellerna. Använd sedan den bästa modellen.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1962",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En exponentialmodell \\(y=C\\cdot a^x\\) ger \\(y=72\\) när \\(x=2\\) och \\(y=243\\) när \\(x=5\\).</p><p>Bestäm \\(C\\) och \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera värdena: \\(C\\) tar ut sig</p><div class=\"facit-matte\">\\[\\frac{C\\cdot a^5}{C\\cdot a^2}=\\frac{243}{72}\\quad\\Rightarrow\\quad a^3=3{,}375\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(a^3=3{,}375\\)</p><div class=\"facit-matte\">\\[a=\\sqrt[3]{3{,}375}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a=1{,}5\\) i \\(C\\cdot a^2=72\\)</p><div class=\"facit-matte\">\\[C=\\frac{72}{1{,}5^2}=\\frac{72}{2{,}25}=32\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[32\\cdot1{,}5^5=32\\cdot7{,}59375=243\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=32\\) och \\(a=1{,}5\\).</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      32,
+      1.5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Dividera det ena uttrycket med det andra, så försvinner C.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "C",
+      "a"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1963",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Två modeller för antalet medlemmar i en förening \\(x\\) år efter starten är \\(L(x)=40+6x\\) och \\(E(x)=40\\cdot1{,}1^x\\). Båda ger 40 medlemmar vid starten.</p><p>Efter hur många år ger modellerna samma antal medlemmar igen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt modellerna lika: \\(40\\cdot1{,}1^x=40+6x\\)</p><p>Ekvationen går inte att lösa med de vanliga metoderna. Lös den grafiskt.</p></li><li><p class=\"facit-rubrik\">Lös ekvationen grafiskt</p><p>Rita \\(L(x)\\) och \\(E(x)\\) i GeoGebra och använd verktyget Skärning. Graferna skär varandra i \\(x=0\\) och i \\(x\\approx8{,}89\\).</p></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Först ger den linjära modellen fler medlemmar. Efter 8,89 år går exponentialmodellen förbi.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellerna ger samma antal igen efter 8,89 år.</p></div>",
+    "familj": "Jämföra modeller och modellkvalitet",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.89,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Sätt modellerna lika och lös ekvationen grafiskt. En lösning är x = 0.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10"
+  },
+  {
+    "id": "2.1964",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>I tabellen visas medelavståndet \\(x\\) till solen (i astronomiska enheter, AU) och omloppstiden \\(y\\) (i år) för fem planeter.</p><table class=\"data\" style=\"width:100%;max-width:460px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">Planet</th><th scope=\"col\" style=\"text-align:center\">Merkurius</th><th scope=\"col\" style=\"text-align:center\">Venus</th><th scope=\"col\" style=\"text-align:center\">Jorden</th><th scope=\"col\" style=\"text-align:center\">Mars</th><th scope=\"col\" style=\"text-align:center\">Jupiter</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">\\(x\\) (AU)</td><td style=\"text-align:center;white-space:nowrap\">0,387</td><td style=\"text-align:center;white-space:nowrap\">0,723</td><td style=\"text-align:center;white-space:nowrap\">1</td><td style=\"text-align:center;white-space:nowrap\">1,524</td><td style=\"text-align:center;white-space:nowrap\">5,203</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">\\(y\\) (år)</td><td style=\"text-align:center;white-space:nowrap\">0,241</td><td style=\"text-align:center;white-space:nowrap\">0,615</td><td style=\"text-align:center;white-space:nowrap\">1</td><td style=\"text-align:center;white-space:nowrap\">1,881</td><td style=\"text-align:center;white-space:nowrap\">11,86</td></tr></tbody></table><p>a) Gör en potensregression \\(y=C\\cdot x^a\\). Bestäm \\(a\\).</p><p>b) Saturnus medelavstånd till solen är 9,537 AU. Bestäm Saturnus omloppstid enligt modellen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna ett kalkylblad i GeoGebra för planeternas avstånd och omloppstider</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Kalkylblad</strong>.</p><span class=\"fig\"><img src=\"bilder/geogebra-kalkylblad-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Kalkylblad.\" loading=\"lazy\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Skriv planeternas avstånd och omloppstider i kolumnerna A och B</p><p>Skriv avstånden i kolumn A: 0,387; 0,723; 1; 1,524; 5,203. Skriv omloppstiderna i kolumn B på samma rader: 0,241; 0,615; 1; 1,881; 11,86. Decimaltal kan skrivas med komma eller punkt; GeoGebra visar dem med punkt. Kalkylbladet visar bara två decimaler, men GeoGebra räknar med alla decimaler du skrev.</p><p>Dra sedan med musen från A1 till B5 så att båda kolumnerna blir blå.</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-kepler-data.png\" alt=\"Kalkylbladet med avstånden i kolumn A och omloppstiderna i kolumn B. A1–B5 är blå och stapeldiagramknappen är inringad.\" loading=\"lazy\" style=\"width:100%;max-width:380px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Tvåvariabels regressionsanalys</p><p>Klicka på stapeldiagramknappen, den andra knappen i verktygsraden (1), och välj <strong>Tvåvariabels regressionsanalys</strong> (2).</p><span class=\"fig\"><img src=\"bilder/geogebra-tvavariabel-meny.png\" alt=\"Menyn under stapeldiagramknappen med Tvåvariabels regressionsanalys inringad.\" loading=\"lazy\" style=\"width:100%;max-width:470px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Välj Potensfunktion och läs av \\(y=C\\cdot x^a\\)</p><p>Välj <strong>Potensfunktion a•x^b</strong> i listan Regressionsmodell (1). GeoGebra ritar modellen bland punkterna och visar ekvationen (2): y = 1.0002x^1.4994. GeoGebra skriver potensmodellen som a•x^b. Det är samma modell som \\(y=C\\cdot x^a\\): GeoGebras a är \\(C\\) och GeoGebras b är exponenten \\(a\\).</p><span class=\"fig\"><img src=\"bilder/geogebra-reg-kepler-regression.png\" alt=\"Analysfönstret för planeternas avstånd och omloppstider med modellen Potensfunktion a•x^b. Regressionsmodellen och ekvationen är inringade.\" loading=\"lazy\" style=\"width:100%;max-width:690px;height:auto\"/></span><span class=\"fig\"><img src=\"bilder/geogebra-reg-kepler-ekvation.png\" alt=\"Listan Regressionsmodell med Potensfunktion a•x^b och ekvationen y = 1.0002x^1.4994 inringade.\" loading=\"lazy\" style=\"width:100%;max-width:640px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">a) Exponenten \\(a\\approx1{,}50\\)</p><p>Omloppstiden växer som avståndet upphöjt till 1,5. Det är Keplers tredje lag.</p></li><li><p class=\"facit-rubrik\">b) Sätt in \\(x=9{,}537\\)</p><div class=\"facit-matte\">\\[y=1{,}0002\\cdot9{,}537^{1{,}4994}\\approx29{,}4\\ \\text{år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(a\\approx1{,}50\\). b) Saturnus omloppstid är 29,4 år.</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1.5,
+      29.4
+    ],
+    "tolerans": [
+      0.01,
+      0.1
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Avstånd och tid står i tabellen. Använd modellen för Saturnus avstånd.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "omloppstid"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      null,
+      "år"
+    ]
+  },
+  {
+    "id": "2.1965",
+    "kap": 2,
+    "omr": "regressionsanalys_olika_modeller",
+    "kurs": [
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>En boll kastas snett uppåt. Bollens höjd är 1,8 m när den lämnar handen, 3,0 m när den har kommit 2 m bort och 2,2 m när den har kommit 4 m bort. Höjden \\(y\\) m beskrivs av en andragradsmodell \\(y=ax^2+bx+c\\), där \\(x\\) m är avståndet längs marken.</p><p>Bestäm bollens största höjd och hur långt bort bollen landar på marken.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punkterna \\((0;\\ 1{,}8)\\), \\((2;\\ 3{,}0)\\) och \\((4;\\ 2{,}2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&c=1{,}8\\\\&4a+2b+1{,}8=3{,}0\\\\&16a+4b+1{,}8=2{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationssystemet</p><div class=\"facit-matte\">\\[\\begin{aligned}&4a+2b=1{,}2\\quad\\Rightarrow\\quad b=0{,}6-2a\\\\&16a+4(0{,}6-2a)=0{,}4\\\\&8a=-2\\quad\\Rightarrow\\quad a=-0{,}25,\\ b=1{,}1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Största höjden på symmetrilinjen \\(x=-\\dfrac{b}{2a}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=-\\frac{1{,}1}{2\\cdot(-0{,}25)}=2{,}2\\\\&y=-0{,}25\\cdot2{,}2^2+1{,}1\\cdot2{,}2+1{,}8=3{,}01\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Landning: \\(-0{,}25x^2+1{,}1x+1{,}8=0\\). Normalform \\(x^2-4{,}4x-7{,}2=0\\)</p><p>pq-formeln: \\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=2{,}2\\pm\\sqrt{2{,}2^2+7{,}2}=2{,}2\\pm\\sqrt{12{,}04}\\]</div></li><li><p class=\"facit-rubrik\">Bara den positiva roten gäller</p><div class=\"facit-matte\">\\[x=2{,}2+3{,}47\\approx5{,}67\\]</div><p>Den negativa roten ligger bakom kastaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den största höjden är 3,01 m, och bollen landar 5,67 m bort.</p></div>",
+    "familj": "Välja regressionsmodell",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3.01,
+      5.67
+    ],
+    "tolerans": [
+      0.01,
+      0.01
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Punkten där x = 0 ger c direkt. Sätt sedan in de två andra punkterna.</p>",
+    "tillagd": "ma2 regression modeller 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "största höjd",
+      "landningsavstånd"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "m",
+      "m"
+    ]
   }
 ];

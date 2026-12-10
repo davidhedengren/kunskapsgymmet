@@ -192387,5 +192387,1057 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Tangenten går genom både origo och punkten (a, 7). Vilken lutning har linjen mellan dem?</p>",
     "tillagd": "ma3 begreppet derivata 2 2026-12-10"
+  },
+  {
+    "id": "2.1826",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För en funktion \\(f\\) gäller att \\(f(1{,}9)=5{,}22\\) och \\(f(2{,}1)=5{,}58\\). Uppskatta \\(f^{\\prime}(2)\\) med en symmetrisk differenskvot.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrisk differenskvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\), här \\(a=2\\) och \\(h=0{,}1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(2)\\approx\\frac{f(2{,}1)-f(1{,}9)}{2\\cdot0{,}1}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{5{,}58-5{,}22}{0{,}2}=\\frac{0{,}36}{0{,}2}=1{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)\\approx1{,}8\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Punkterna ligger 0,1 på var sida om x = 2. Hur långt är det mellan dem?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1827",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För en funktion \\(f\\) gäller att \\(f(4)=16\\) och \\(f(4{,}1)=16{,}81\\). Uppskatta \\(f^{\\prime}(4)\\) med en framåtkvot.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Framåtkvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a)}{h}\\), här \\(h=0{,}1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(4)\\approx\\frac{16{,}81-16}{0{,}1}=\\frac{0{,}81}{0{,}1}=8{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(4)\\approx8{,}1\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket ändras f när x ökar med 0,1? Dela med 0,1.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1828",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En leksaksbil rullar längs ett golv. Tabellen visar hur långt bilen har rullat vid tre tidpunkter.</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\">t (s)</th><th scope=\"col\" style=\"text-align:center\">4,9</th><th scope=\"col\" style=\"text-align:center\">5,0</th><th scope=\"col\" style=\"text-align:center\">5,1</th></tr></thead><tbody><tr><td>s (m)</td><td style=\"text-align:center\">24,304</td><td style=\"text-align:center\">25,000</td><td style=\"text-align:center\">25,704</td></tr></tbody></table><p>Uppskatta bilens hastighet när \\(t=5\\) s.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrisk differenskvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\), här \\(h=0{,}1\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(5)\\approx\\frac{s(5{,}1)-s(4{,}9)}{0{,}2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{25{,}704-24{,}304}{0{,}2}=\\frac{1{,}4}{0{,}2}=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är cirka 7 m/s.</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Använd värdena på var sida om t = 5.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1829",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>För en funktion \\(f\\) gäller att \\(f(3)=10\\) och \\(f(2{,}9)=9{,}41\\). Uppskatta \\(f^{\\prime}(3)\\) med en bakåtkvot.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bakåtkvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a)-f(a-h)}{h}\\), här \\(h=0{,}1\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(3)\\approx\\frac{10-9{,}41}{0{,}1}=\\frac{0{,}59}{0{,}1}=5{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(3)\\approx5{,}9\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5.9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Hur mycket ändras f från x = 2,9 till x = 3?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1830",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Uppskatta \\(f^{\\prime}(6)\\) för \\(f(x)=x^2\\) med en symmetrisk differenskvot där \\(h=0{,}01\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrisk differenskvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\), här \\(h=0{,}01\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(6{,}01)=36{,}1201\\\\&f(5{,}99)=35{,}8801\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{36{,}1201-35{,}8801}{0{,}02}=\\frac{0{,}24}{0{,}02}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(6)\\approx12\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut f(6,01) och f(5,99) med räknaren.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1831",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Temperaturen i en kopp är \\(T(t)\\) °C, där \\(t\\) är tiden i minuter. Räknaren ger \\(T^{\\prime}(15)\\approx-1{,}2\\). Hur snabbt sjunker temperaturen när \\(t=15\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan i en punkt med digitalt verktyg: \\(f^{\\prime}(a)\\)</p><p>Derivatan är −1,2 °C per minut. Minustecknet betyder att temperaturen sjunker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen sjunker med 1,2 °C per minut.</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C/min",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad betyder minustecknet? Vilken enhet har derivatan?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1832",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Ett digitalt verktyg har ritat grafen till \\(f\\) och tangenten i punkten \\(P\\), där \\(x=3\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 300\" width=\"340\" height=\"300\" role=\"img\" aria-label=\"Blå kurva y = f(x) och orange tangent ritad med digitalt verktyg i P = (3, 5). Tangenten går genom (1, 4) och (5, 6).\" style=\"max-width:100%;height:auto\"><title>Blå kurva y = f(x) och orange tangent ritad med digitalt verktyg i P = (3, 5). Tangenten går genom (1, 4) och (5, 6).</title><rect width=\"340\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"80.5\" y1=\"260.0\" x2=\"80.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"115.0\" y1=\"260.0\" x2=\"115.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"149.5\" y1=\"260.0\" x2=\"149.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"184.0\" y1=\"260.0\" x2=\"184.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"218.5\" y1=\"260.0\" x2=\"218.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"253.0\" y1=\"260.0\" x2=\"253.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"287.5\" y1=\"260.0\" x2=\"287.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"260.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"322.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"229.8\" x2=\"322.0\" y2=\"229.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.5\" x2=\"322.0\" y2=\"199.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"169.2\" x2=\"322.0\" y2=\"169.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"322.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"108.8\" x2=\"322.0\" y2=\"108.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"78.5\" x2=\"322.0\" y2=\"78.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"48.2\" x2=\"322.0\" y2=\"48.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"229.8\" x2=\"323.0\" y2=\"229.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,229.8 323.0,233.8 323.0,225.7\" fill=\"#203746\"/><line x1=\"80.5\" y1=\"260.0\" x2=\"80.5\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"80.5,8.0 84.5,17.0 76.5,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"225.8\" x2=\"46.0\" y2=\"233.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"80.5\" y1=\"225.8\" x2=\"80.5\" y2=\"233.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"115.0\" y1=\"225.8\" x2=\"115.0\" y2=\"233.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"149.5\" y1=\"225.8\" x2=\"149.5\" y2=\"233.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"184.0\" y1=\"225.8\" x2=\"184.0\" y2=\"233.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"218.5\" y1=\"225.8\" x2=\"218.5\" y2=\"233.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"253.0\" y1=\"225.8\" x2=\"253.0\" y2=\"233.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"287.5\" y1=\"225.8\" x2=\"287.5\" y2=\"233.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"322.0\" y1=\"225.8\" x2=\"322.0\" y2=\"233.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"76.5\" y1=\"260.0\" x2=\"84.5\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"76.5\" y1=\"229.8\" x2=\"84.5\" y2=\"229.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"76.5\" y1=\"199.5\" x2=\"84.5\" y2=\"199.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"76.5\" y1=\"169.2\" x2=\"84.5\" y2=\"169.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"76.5\" y1=\"139.0\" x2=\"84.5\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"76.5\" y1=\"108.8\" x2=\"84.5\" y2=\"108.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"76.5\" y1=\"78.5\" x2=\"84.5\" y2=\"78.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"76.5\" y1=\"48.2\" x2=\"84.5\" y2=\"48.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"76.5\" y1=\"18.0\" x2=\"84.5\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"55.5\" y=\"252.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"86.5\" y=\"191.5\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"63.0\" y=\"161.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"86.5\" y=\"131.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"63.0\" y=\"100.8\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"63.0\" y=\"70.5\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"63.0\" y=\"40.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"63.0\" y=\"10.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"63.2,224.1 64.3,222.0 65.4,219.9 66.5,217.8 67.6,215.7 68.6,213.6 69.7,211.6 70.8,209.6 71.9,207.5 73.0,205.5 74.0,203.5 75.1,201.6 76.2,199.6 77.3,197.7 78.3,195.7 79.4,193.8 80.5,191.9 81.6,190.1 82.7,188.2 83.7,186.3 84.8,184.5 85.9,182.7 87.0,180.9 88.0,179.1 89.1,177.3 90.2,175.5 91.3,173.8 92.4,172.0 93.4,170.3 94.5,168.6 95.6,166.9 96.7,165.2 97.8,163.6 98.8,161.9 99.9,160.3 101.0,158.7 102.1,157.1 103.1,155.5 104.2,153.9 105.3,152.4 106.4,150.8 107.5,149.3 108.5,147.8 109.6,146.3 110.7,144.8 111.8,143.3 112.8,141.9 113.9,140.4 115.0,139.0 116.1,137.6 117.2,136.2 118.2,134.8 119.3,133.4 120.4,132.1 121.5,130.8 122.5,129.4 123.6,128.1 124.7,126.8 125.8,125.6 126.9,124.3 127.9,123.0 129.0,121.8 130.1,120.6 131.2,119.4 132.2,118.2 133.3,117.0 134.4,115.9 135.5,114.7 136.6,113.6 137.6,112.5 138.7,111.4 139.8,110.3 140.9,109.2 142.0,108.2 143.0,107.1 144.1,106.1 145.2,105.1 146.3,104.1 147.3,103.1 148.4,102.1 149.5,101.2 150.6,100.2 151.7,99.3 152.7,98.4 153.8,97.5 154.9,96.6 156.0,95.8 157.0,94.9 158.1,94.1 159.2,93.3 160.3,92.5 161.4,91.7 162.4,90.9 163.5,90.1 164.6,89.4 165.7,88.7 166.8,88.0 167.8,87.3 168.9,86.6 170.0,85.9 171.1,85.2 172.1,84.6 173.2,84.0 174.3,83.4 175.4,82.8 176.5,82.2 177.5,81.6 178.6,81.0 179.7,80.5 180.8,80.0 181.8,79.5 182.9,79.0 184.0,78.5 185.1,78.0 186.2,77.6 187.2,77.1 188.3,76.7 189.4,76.3 190.5,75.9 191.5,75.6 192.6,75.2 193.7,74.8 194.8,74.5 195.9,74.2 196.9,73.9 198.0,73.6 199.1,73.3 200.2,73.1 201.2,72.8 202.3,72.6 203.4,72.4 204.5,72.2 205.6,72.0 206.6,71.8 207.7,71.7 208.8,71.5 209.9,71.4 211.0,71.3 212.0,71.2 213.1,71.1 214.2,71.1 215.3,71.0 216.3,71.0 217.4,70.9 218.5,70.9 219.6,70.9 220.7,71.0 221.7,71.0 222.8,71.1 223.9,71.1 225.0,71.2 226.0,71.3 227.1,71.4 228.2,71.5 229.3,71.7 230.4,71.8 231.4,72.0 232.5,72.2 233.6,72.4 234.7,72.6 235.8,72.8 236.8,73.1 237.9,73.3 239.0,73.6 240.1,73.9 241.1,74.2 242.2,74.5 243.3,74.8 244.4,75.2 245.5,75.6 246.5,75.9 247.6,76.3 248.7,76.7 249.8,77.1 250.8,77.6 251.9,78.0 253.0,78.5 254.1,79.0 255.2,79.5 256.2,80.0 257.3,80.5 258.4,81.0 259.5,81.6 260.5,82.2 261.6,82.8 262.7,83.4 263.8,84.0 264.9,84.6 265.9,85.2 267.0,85.9 268.1,86.6 269.2,87.3 270.2,88.0 271.3,88.7 272.4,89.4 273.5,90.1 274.6,90.9 275.6,91.7 276.7,92.5 277.8,93.3 278.9,94.1 280.0,94.9 281.0,95.8 282.1,96.6 283.2,97.5 284.3,98.4 285.3,99.3 286.4,100.2 287.5,101.2 288.6,102.1 289.7,103.1 290.7,104.1 291.8,105.1 292.9,106.1 294.0,107.1 295.0,108.2 296.1,109.2 297.2,110.3 298.3,111.4 299.4,112.5 300.4,113.6 301.5,114.7 302.6,115.9 303.7,117.0 304.8,118.2 305.8,119.4 306.9,120.6 308.0,121.8 309.1,123.0 310.1,124.3 311.2,125.6 312.3,126.8 313.4,128.1 314.5,129.4 315.5,130.8 316.6,132.1 317.7,133.4 318.8,134.8 319.8,136.2 320.9,137.6 322.0,139.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"63.2,131.4 64.3,131.0 65.4,130.5 66.5,130.0 67.6,129.5 68.6,129.1 69.7,128.6 70.8,128.1 71.9,127.7 73.0,127.2 74.0,126.7 75.1,126.2 76.2,125.8 77.3,125.3 78.3,124.8 79.4,124.3 80.5,123.9 81.6,123.4 82.7,122.9 83.7,122.5 84.8,122.0 85.9,121.5 87.0,121.0 88.0,120.6 89.1,120.1 90.2,119.6 91.3,119.1 92.4,118.7 93.4,118.2 94.5,117.7 95.6,117.3 96.7,116.8 97.8,116.3 98.8,115.8 99.9,115.4 101.0,114.9 102.1,114.4 103.1,113.9 104.2,113.5 105.3,113.0 106.4,112.5 107.5,112.1 108.5,111.6 109.6,111.1 110.7,110.6 111.8,110.2 112.8,109.7 113.9,109.2 115.0,108.8 116.1,108.3 117.2,107.8 118.2,107.3 119.3,106.9 120.4,106.4 121.5,105.9 122.5,105.4 123.6,105.0 124.7,104.5 125.8,104.0 126.9,103.6 127.9,103.1 129.0,102.6 130.1,102.1 131.2,101.7 132.2,101.2 133.3,100.7 134.4,100.2 135.5,99.8 136.6,99.3 137.6,98.8 138.7,98.4 139.8,97.9 140.9,97.4 142.0,96.9 143.0,96.5 144.1,96.0 145.2,95.5 146.3,95.0 147.3,94.6 148.4,94.1 149.5,93.6 150.6,93.2 151.7,92.7 152.7,92.2 153.8,91.7 154.9,91.3 156.0,90.8 157.0,90.3 158.1,89.8 159.2,89.4 160.3,88.9 161.4,88.4 162.4,88.0 163.5,87.5 164.6,87.0 165.7,86.5 166.8,86.1 167.8,85.6 168.9,85.1 170.0,84.6 171.1,84.2 172.1,83.7 173.2,83.2 174.3,82.8 175.4,82.3 176.5,81.8 177.5,81.3 178.6,80.9 179.7,80.4 180.8,79.9 181.8,79.4 182.9,79.0 184.0,78.5 185.1,78.0 186.2,77.6 187.2,77.1 188.3,76.6 189.4,76.1 190.5,75.7 191.5,75.2 192.6,74.7 193.7,74.2 194.8,73.8 195.9,73.3 196.9,72.8 198.0,72.4 199.1,71.9 200.2,71.4 201.2,70.9 202.3,70.5 203.4,70.0 204.5,69.5 205.6,69.0 206.6,68.6 207.7,68.1 208.8,67.6 209.9,67.2 211.0,66.7 212.0,66.2 213.1,65.7 214.2,65.3 215.3,64.8 216.3,64.3 217.4,63.8 218.5,63.4 219.6,62.9 220.7,62.4 221.7,62.0 222.8,61.5 223.9,61.0 225.0,60.5 226.0,60.1 227.1,59.6 228.2,59.1 229.3,58.6 230.4,58.2 231.4,57.7 232.5,57.2 233.6,56.8 234.7,56.3 235.8,55.8 236.8,55.3 237.9,54.9 239.0,54.4 240.1,53.9 241.1,53.4 242.2,53.0 243.3,52.5 244.4,52.0 245.5,51.6 246.5,51.1 247.6,50.6 248.7,50.1 249.8,49.7 250.8,49.2 251.9,48.7 253.0,48.2 254.1,47.8 255.2,47.3 256.2,46.8 257.3,46.4 258.4,45.9 259.5,45.4 260.5,44.9 261.6,44.5 262.7,44.0 263.8,43.5 264.9,43.1 265.9,42.6 267.0,42.1 268.1,41.6 269.2,41.2 270.2,40.7 271.3,40.2 272.4,39.7 273.5,39.3 274.6,38.8 275.6,38.3 276.7,37.9 277.8,37.4 278.9,36.9 280.0,36.4 281.0,36.0 282.1,35.5 283.2,35.0 284.3,34.5 285.3,34.1 286.4,33.6 287.5,33.1 288.6,32.7 289.7,32.2 290.7,31.7 291.8,31.2 292.9,30.8 294.0,30.3 295.0,29.8 296.1,29.3 297.2,28.9 298.3,28.4 299.4,27.9 300.4,27.5 301.5,27.0 302.6,26.5 303.7,26.0 304.8,25.6 305.8,25.1 306.9,24.6 308.0,24.1 309.1,23.7 310.1,23.2 311.2,22.7 312.3,22.3 313.4,21.8 314.5,21.3 315.5,20.8 316.6,20.4 317.7,19.9 318.8,19.4 319.8,18.9 320.9,18.5 322.0,18.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"184.0\" cy=\"78.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"192.0\" y=\"96.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><rect x=\"36.0\" y=\"235.8\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"109.0\" y=\"235.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"143.5\" y=\"235.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"178.0\" y=\"235.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"212.5\" y=\"235.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"247.0\" y=\"235.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"281.5\" y=\"235.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"316.0\" y=\"235.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"46.0\" y=\"247.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"115.0\" y=\"247.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"149.5\" y=\"247.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"184.0\" y=\"247.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"218.5\" y=\"247.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"253.0\" y=\"247.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"287.5\" y=\"247.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"322.0\" y=\"247.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"72.5\" y=\"264.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"88.5\" y=\"204.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"72.5\" y=\"173.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"88.5\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"72.5\" y=\"113.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"72.5\" y=\"83.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"72.5\" y=\"52.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"72.5\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"330.0\" y=\"220.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"89.5\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm \\(f^{\\prime}(3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Läs av två punkter på tangenten, till exempel \\((1,\\,4)\\) och \\((5,\\,6)\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut lutningen</p><div class=\"facit-matte\">\\[k=\\frac{6-4}{5-1}=\\frac24=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(3)=0{,}5\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Läs av två punkter där den orange linjen går genom rutkryss.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1833",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>GeoGebra visar att tangenten till grafen till \\(f\\) i punkten där \\(x=2\\) har ekvationen \\(y=-3x+8\\). Bestäm \\(f^{\\prime}(2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Tangentens lutning är talet framför \\(x\\), här \\(k=-3\\).</p></li><li><p class=\"facit-rubrik\">Derivatan</p><div class=\"facit-matte\">\\[f^{\\prime}(2)=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)=-3\\)</p></div>",
+    "familj": "Analysera funktioner med digitalt verktyg",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilket tal i tangentens ekvation är lutningen?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1834",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En bils läge mäts med GPS. Läget är \\(s(7{,}9)=118{,}3\\) m och \\(s(8{,}1)=123{,}5\\) m. Uppskatta bilens hastighet när \\(t=8\\) s.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrisk differenskvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\), här \\(h=0{,}1\\)</p><div class=\"facit-matte\">\\[s^{\\prime}(8)\\approx\\frac{123{,}5-118{,}3}{0{,}2}=\\frac{5{,}2}{0{,}2}=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är cirka 26 m/s.</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 26,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m/s",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Tidpunkterna ligger 0,1 s på var sida om t = 8.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1835",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vattennivån i en sjö är \\(h(t)\\) cm över en fast punkt efter \\(t\\) timmar. Det gäller att \\(h(11)=84{,}6\\) och \\(h(13)=81{,}4\\). Uppskatta \\(h^{\\prime}(12)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrisk differenskvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\), här \\(a=12\\) och \\(h=1\\)</p><div class=\"facit-matte\">\\[h^{\\prime}(12)\\approx\\frac{81{,}4-84{,}6}{2}=\\frac{-3{,}2}{2}=-1{,}6\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Nivån sjunker med cirka 1,6 cm per timme vid t = 12.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h^{\\prime}(12)\\approx-1{,}6\\) cm/h</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -1.6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Värdena ligger en timme på var sida om t = 12.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1836",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(f^{\\prime}(4)\\) för \\(f(x)=\\sqrt x\\) med räknare eller digitalt verktyg.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan i en punkt med digitalt verktyg: \\(f^{\\prime}(a)\\)</p><p>Räknarens derivatafunktion eller GeoGebra ger värdet direkt, till exempel med kommandot f′(4).</p></li><li><p class=\"facit-rubrik\">Kontroll med symmetrisk differenskvot</p><div class=\"facit-matte\">\\[\\frac{\\sqrt{4{,}01}-\\sqrt{3{,}99}}{0{,}02}\\approx0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(4)=0{,}25\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Räknaren har en funktion för derivatan i en punkt. Du kan också räkna en symmetrisk differenskvot.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1837",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Varför kan man inte sätta \\(h=0\\) direkt i differenskvoten \\(\\dfrac{f(a+h)-f(a)}{h}\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Framåtkvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a)}{h}\\)</p><p>Med \\(h=0\\) blir nämnaren 0, och man kan inte dela med 0.</p></li><li><p class=\"facit-rubrik\">Därför väljer man ett litet h</p><p>Ju mindre h är, desto närmare derivatan kommer kvoten, men h får inte vara 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Då blir nämnaren 0.</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Då blir nämnaren 0",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Då blir kvoten för stor",
+        "ratt": false,
+        "kommentar": "Kvoten går inte att räkna ut alls, eftersom man inte kan dela med 0."
+      },
+      {
+        "txt": "Då blir nämnaren 0",
+        "ratt": true
+      },
+      {
+        "txt": "Då blir svaret alltid 0",
+        "ratt": false,
+        "kommentar": "Täljaren blir 0, men nämnaren också. 0/0 är inte definierat."
+      },
+      {
+        "txt": "Det går bra, man får derivatan direkt",
+        "ratt": false,
+        "kommentar": "Division med 0 är inte definierad."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med nämnaren?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1838",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Bestäm \\(f^{\\prime}(3)\\) för \\(f(x)=2^x\\) med räknare eller digitalt verktyg.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan i en punkt med digitalt verktyg: \\(f^{\\prime}(a)\\)</p><div class=\"facit-matte\">\\[f^{\\prime}(3)\\approx5{,}545\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med symmetrisk differenskvot</p><div class=\"facit-matte\">\\[\\frac{2^{3{,}001}-2^{2{,}999}}{0{,}002}\\approx5{,}545\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(3)\\approx5{,}55\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5.545177444479562,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Använd räknarens derivatafunktion, eller räkna en symmetrisk differenskvot med litet h.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1839",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För \\(f(x)=x^3\\) är \\(f^{\\prime}(1)=3\\). Hur mycket skiljer sig framåtkvoten med \\(h=0{,}1\\) från det värdet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Framåtkvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a)}{h}\\), här \\(h=0{,}1\\)</p><div class=\"facit-matte\">\\[\\frac{1{,}1^3-1^3}{0{,}1}=\\frac{1{,}331-1}{0{,}1}=3{,}31\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[3{,}31-3=0{,}31\\]</div></li><li><p class=\"facit-rubrik\">Jämför med symmetrisk kvot</p><div class=\"facit-matte\">\\[\\frac{1{,}1^3-0{,}9^3}{0{,}2}=\\frac{1{,}331-0{,}729}{0{,}2}=3{,}01\\]</div><p>Den symmetriska kvoten ligger mycket närmare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Framåtkvoten blir 3,31, som är 0,31 för mycket.</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.31,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut framåtkvoten och jämför med 3.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1840",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För \\(f(x)=1{,}5^x\\) är \\(f(2)=2{,}25\\), och räknaren ger \\(f^{\\prime}(2)\\approx0{,}912\\). Var skär tangenten i punkten där \\(x=2\\) \\(y\\)-axeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\), här \\(k\\approx0{,}912\\)</p><p>Tangenten är \\(y=0{,}912x+m\\) och går genom \\((2;\\;2{,}25)\\).</p></li><li><p class=\"facit-rubrik\">Bestäm \\(m\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2{,}25=0{,}912\\cdot2+m\\\\&m\\approx2{,}25-1{,}824=0{,}426\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenten skär \\(y\\)-axeln där \\(y\\approx0{,}43\\).</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.42540701351326016,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv tangenten som y = kx + m och sätt in punkten (2; 2,25).</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1841",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Rita grafen till \\(f(x)=x^3-6x+1\\). Grafen har en punkt med \\(x\\gt0\\) där tangenten är parallell med \\(x\\)-axeln. Bestäm \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangenten är parallell med \\(x\\)-axeln där \\(f^{\\prime}(x)=0\\)</p><p>Det är grafens lokala minimipunkt till höger om y-axeln.</p></li><li><p class=\"facit-rubrik\">Med digitalt verktyg</p><p>Kommandot Extrempunkt eller Min i GeoGebra ger punkten \\((1{,}414;\\;-4{,}66)\\).</p><div class=\"facit-matte\">\\[x\\approx1{,}41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx1{,}41\\)</p></div>",
+    "familj": "Analysera funktioner med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.4142135623730951,
+    "tolerans": 0.005,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var på grafen lutar tangenten varken uppåt eller nedåt?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1842",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Koncentrationen av ett läkemedel i blodet är \\(c(t)=40\\cdot0{,}85^t\\) mg/l, där \\(t\\) är tiden i timmar. Bestäm \\(c^{\\prime}(3)\\) med räknare eller digitalt verktyg och tolka svaret.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan i en punkt med digitalt verktyg: \\(f^{\\prime}(a)\\)</p><div class=\"facit-matte\">\\[c^{\\prime}(3)\\approx-3{,}99\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Efter 3 timmar minskar koncentrationen med cirka 4,0 mg/l per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(c^{\\prime}(3)\\approx-3{,}99\\) mg/l per timme</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": -3.99227750236264,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera med räknaren. Vad betyder tecknet?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1843",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett digitalt verktyg har ritat grafen till \\(f\\) och tangenten i punkten \\(P\\), där \\(x=-1\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 340\" width=\"340\" height=\"340\" role=\"img\" aria-label=\"Blå kurva y = f(x) och orange tangent ritad med digitalt verktyg i P = (−1, 3). Tangenten går genom (1, −2).\" style=\"max-width:100%;height:auto\"><title>Blå kurva y = f(x) och orange tangent ritad med digitalt verktyg i P = (−1, 3). Tangenten går genom (1, −2).</title><rect width=\"340\" height=\"340\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"300.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"85.4\" y1=\"300.0\" x2=\"85.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"124.9\" y1=\"300.0\" x2=\"124.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.3\" y1=\"300.0\" x2=\"164.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"203.7\" y1=\"300.0\" x2=\"203.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.1\" y1=\"300.0\" x2=\"243.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"282.6\" y1=\"300.0\" x2=\"282.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.0\" y1=\"300.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"300.0\" x2=\"322.0\" y2=\"300.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"276.5\" x2=\"322.0\" y2=\"276.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"253.0\" x2=\"322.0\" y2=\"253.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"229.5\" x2=\"322.0\" y2=\"229.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.0\" x2=\"322.0\" y2=\"206.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"182.5\" x2=\"322.0\" y2=\"182.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"159.0\" x2=\"322.0\" y2=\"159.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"135.5\" x2=\"322.0\" y2=\"135.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"112.0\" x2=\"322.0\" y2=\"112.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"88.5\" x2=\"322.0\" y2=\"88.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"65.0\" x2=\"322.0\" y2=\"65.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"41.5\" x2=\"322.0\" y2=\"41.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"322.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"206.0\" x2=\"323.0\" y2=\"206.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"332.0,206.0 323.0,210.1 323.0,201.9\" fill=\"#203746\"/><line x1=\"164.3\" y1=\"300.0\" x2=\"164.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"164.3,8.0 168.3,17.0 160.2,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"202.0\" x2=\"46.0\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"85.4\" y1=\"202.0\" x2=\"85.4\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"124.9\" y1=\"202.0\" x2=\"124.9\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"164.3\" y1=\"202.0\" x2=\"164.3\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"203.7\" y1=\"202.0\" x2=\"203.7\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.1\" y1=\"202.0\" x2=\"243.1\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"282.6\" y1=\"202.0\" x2=\"282.6\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"322.0\" y1=\"202.0\" x2=\"322.0\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"300.0\" x2=\"168.3\" y2=\"300.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"276.5\" x2=\"168.3\" y2=\"276.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"253.0\" x2=\"168.3\" y2=\"253.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"229.5\" x2=\"168.3\" y2=\"229.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"206.0\" x2=\"168.3\" y2=\"206.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"182.5\" x2=\"168.3\" y2=\"182.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"159.0\" x2=\"168.3\" y2=\"159.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"135.5\" x2=\"168.3\" y2=\"135.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"112.0\" x2=\"168.3\" y2=\"112.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"88.5\" x2=\"168.3\" y2=\"88.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"65.0\" x2=\"168.3\" y2=\"65.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"41.5\" x2=\"168.3\" y2=\"41.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.3\" y1=\"18.0\" x2=\"168.3\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"139.3\" y=\"292.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"139.3\" y=\"268.5\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"139.3\" y=\"245.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"139.3\" y=\"221.5\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"170.3\" y=\"174.5\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"170.3\" y=\"151.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"146.8\" y=\"127.5\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"146.8\" y=\"104.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"146.8\" y=\"80.5\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"146.8\" y=\"57.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"146.8\" y=\"33.5\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"146.8\" y=\"10.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"58.6,20.3 59.8,22.6 60.9,24.8 62.1,27.1 63.2,29.4 64.4,31.6 65.6,33.8 66.7,36.1 67.8,38.3 69.0,40.5 70.1,42.7 71.3,44.9 72.5,47.0 73.6,49.2 74.8,51.4 75.9,53.5 77.1,55.6 78.2,57.8 79.3,59.9 80.5,62.0 81.7,64.1 82.8,66.1 83.9,68.2 85.1,70.3 86.2,72.3 87.4,74.4 88.5,76.4 89.7,78.4 90.8,80.5 92.0,82.5 93.2,84.5 94.3,86.4 95.5,88.4 96.6,90.4 97.8,92.3 98.9,94.3 100.0,96.2 101.2,98.1 102.3,100.0 103.5,102.0 104.7,103.8 105.8,105.7 107.0,107.6 108.1,109.5 109.2,111.3 110.4,113.2 111.6,115.0 112.7,116.8 113.9,118.6 115.0,120.4 116.1,122.2 117.3,124.0 118.5,125.8 119.6,127.6 120.8,129.3 121.9,131.1 123.0,132.8 124.2,134.5 125.4,136.2 126.5,137.9 127.7,139.6 128.8,141.3 129.9,143.0 131.1,144.7 132.2,146.3 133.4,148.0 134.6,149.6 135.7,151.2 136.8,152.8 138.0,154.4 139.1,156.0 140.3,157.6 141.4,159.2 142.6,160.7 143.8,162.3 144.9,163.8 146.1,165.4 147.2,166.9 148.3,168.4 149.5,169.9 150.7,171.4 151.8,172.9 152.9,174.4 154.1,175.8 155.2,177.3 156.4,178.7 157.6,180.2 158.7,181.6 159.9,183.0 161.0,184.4 162.2,185.8 163.3,187.2 164.4,188.6 165.6,189.9 166.8,191.3 167.9,192.6 169.1,194.0 170.2,195.3 171.3,196.6 172.5,197.9 173.6,199.2 174.8,200.5 175.9,201.8 177.1,203.0 178.2,204.3 179.4,205.5 180.5,206.8 181.7,208.0 182.8,209.2 184.0,210.4 185.2,211.6 186.3,212.8 187.4,214.0 188.6,215.1 189.8,216.3 190.9,217.4 192.1,218.6 193.2,219.7 194.3,220.8 195.5,221.9 196.6,223.0 197.8,224.1 199.0,225.2 200.1,226.2 201.2,227.3 202.4,228.3 203.5,229.4 204.7,230.4 205.8,231.4 207.0,232.4 208.2,233.4 209.3,234.4 210.4,235.4 211.6,236.3 212.8,237.3 213.9,238.2 215.0,239.1 216.2,240.1 217.3,241.0 218.5,241.9 219.7,242.8 220.8,243.7 222.0,244.5 223.1,245.4 224.2,246.3 225.4,247.1 226.6,247.9 227.7,248.8 228.8,249.6 230.0,250.4 231.2,251.2 232.3,252.0 233.4,252.7 234.6,253.5 235.8,254.3 236.9,255.0 238.1,255.7 239.2,256.5 240.3,257.2 241.5,257.9 242.7,258.6 243.8,259.3 244.9,259.9 246.1,260.6 247.3,261.3 248.4,261.9 249.5,262.5 250.7,263.2 251.8,263.8 253.0,264.4 254.2,265.0 255.3,265.6 256.5,266.1 257.6,266.7 258.8,267.3 259.9,267.8 261.1,268.3 262.2,268.9 263.4,269.4 264.5,269.9 265.6,270.4 266.8,270.9 267.9,271.3 269.1,271.8 270.2,272.3 271.4,272.7 272.6,273.1 273.7,273.6 274.9,274.0 276.0,274.4 277.1,274.8 278.3,275.2 279.4,275.5 280.6,275.9 281.8,276.3 282.9,276.6 284.0,276.9 285.2,277.3 286.4,277.6 287.5,277.9 288.6,278.2 289.8,278.5 291.0,278.7 292.1,279.0 293.2,279.3 294.4,279.5 295.6,279.7 296.7,280.0 297.9,280.2 299.0,280.4 300.1,280.6 301.3,280.8 302.4,280.9 303.6,281.1 304.8,281.3 305.9,281.4 307.1,281.5 308.2,281.7 309.3,281.8 310.5,281.9 311.7,282.0 312.8,282.1 313.9,282.1 315.1,282.2 316.2,282.3 317.4,282.3 318.5,282.3 319.7,282.4 320.9,282.4 322.0,282.4\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"77.5,65.0 78.2,65.9 78.8,66.9 79.4,67.8 80.0,68.7 80.7,69.7 81.3,70.6 81.9,71.5 82.5,72.4 83.2,73.4 83.8,74.3 84.4,75.2 85.0,76.2 85.7,77.1 86.3,78.0 86.9,79.0 87.5,79.9 88.2,80.8 88.8,81.7 89.4,82.7 90.0,83.6 90.7,84.5 91.3,85.5 91.9,86.4 92.5,87.3 93.1,88.3 93.8,89.2 94.4,90.1 95.0,91.0 95.6,92.0 96.3,92.9 96.9,93.8 97.5,94.8 98.1,95.7 98.8,96.6 99.4,97.6 100.0,98.5 100.6,99.4 101.3,100.3 101.9,101.3 102.5,102.2 103.1,103.1 103.8,104.1 104.4,105.0 105.0,105.9 105.6,106.9 106.3,107.8 106.9,108.7 107.5,109.6 108.1,110.6 108.8,111.5 109.4,112.4 110.0,113.4 110.6,114.3 111.3,115.2 111.9,116.2 112.5,117.1 113.1,118.0 113.8,119.0 114.4,119.9 115.0,120.8 115.6,121.7 116.2,122.7 116.9,123.6 117.5,124.5 118.1,125.5 118.7,126.4 119.4,127.3 120.0,128.3 120.6,129.2 121.2,130.1 121.9,131.0 122.5,132.0 123.1,132.9 123.7,133.8 124.4,134.8 125.0,135.7 125.6,136.6 126.2,137.6 126.9,138.5 127.5,139.4 128.1,140.3 128.7,141.3 129.4,142.2 130.0,143.1 130.6,144.1 131.2,145.0 131.9,145.9 132.5,146.9 133.1,147.8 133.7,148.7 134.4,149.6 135.0,150.6 135.6,151.5 136.2,152.4 136.8,153.4 137.5,154.3 138.1,155.2 138.7,156.2 139.3,157.1 140.0,158.0 140.6,159.0 141.2,159.9 141.8,160.8 142.5,161.7 143.1,162.7 143.7,163.6 144.3,164.5 145.0,165.5 145.6,166.4 146.2,167.3 146.8,168.3 147.5,169.2 148.1,170.1 148.7,171.0 149.3,172.0 150.0,172.9 150.6,173.8 151.2,174.8 151.8,175.7 152.5,176.6 153.1,177.6 153.7,178.5 154.3,179.4 155.0,180.3 155.6,181.3 156.2,182.2 156.8,183.1 157.5,184.1 158.1,185.0 158.7,185.9 159.3,186.9 159.9,187.8 160.6,188.7 161.2,189.6 161.8,190.6 162.4,191.5 163.1,192.4 163.7,193.4 164.3,194.3 164.9,195.2 165.6,196.2 166.2,197.1 166.8,198.0 167.4,199.0 168.1,199.9 168.7,200.8 169.3,201.7 169.9,202.7 170.6,203.6 171.2,204.5 171.8,205.5 172.4,206.4 173.1,207.3 173.7,208.3 174.3,209.2 174.9,210.1 175.6,211.0 176.2,212.0 176.8,212.9 177.4,213.8 178.1,214.8 178.7,215.7 179.3,216.6 179.9,217.6 180.5,218.5 181.2,219.4 181.8,220.3 182.4,221.3 183.0,222.2 183.7,223.1 184.3,224.1 184.9,225.0 185.5,225.9 186.2,226.9 186.8,227.8 187.4,228.7 188.0,229.6 188.7,230.6 189.3,231.5 189.9,232.4 190.5,233.4 191.2,234.3 191.8,235.2 192.4,236.2 193.0,237.1 193.7,238.0 194.3,238.9 194.9,239.9 195.5,240.8 196.2,241.7 196.8,242.7 197.4,243.6 198.0,244.5 198.7,245.5 199.3,246.4 199.9,247.3 200.5,248.3 201.2,249.2 201.8,250.1 202.4,251.0 203.0,252.0 203.6,252.9 204.3,253.8 204.9,254.8 205.5,255.7 206.1,256.6 206.8,257.6 207.4,258.5 208.0,259.4 208.6,260.3 209.3,261.3 209.9,262.2 210.5,263.1 211.1,264.1 211.8,265.0 212.4,265.9 213.0,266.9 213.6,267.8 214.3,268.7 214.9,269.6 215.5,270.6 216.1,271.5 216.8,272.4 217.4,273.4 218.0,274.3 218.6,275.2 219.3,276.2 219.9,277.1 220.5,278.0 221.1,278.9 221.8,279.9 222.4,280.8 223.0,281.7 223.6,282.7 224.2,283.6 224.9,284.5 225.5,285.5 226.1,286.4 226.7,287.3 227.4,288.2\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"124.9\" cy=\"135.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"134.9\" y=\"129.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><rect x=\"36.0\" y=\"212.0\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"75.4\" y=\"212.0\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"114.9\" y=\"212.0\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"197.7\" y=\"185.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"237.1\" y=\"212.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"276.6\" y=\"212.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"316.0\" y=\"212.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"46.0\" y=\"224.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"85.4\" y=\"224.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"124.9\" y=\"224.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"203.7\" y=\"197.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"243.1\" y=\"224.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"282.6\" y=\"224.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"322.0\" y=\"224.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"156.3\" y=\"304.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"156.3\" y=\"281.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"156.3\" y=\"257.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"156.3\" y=\"234.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"172.3\" y=\"187.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"172.3\" y=\"163.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"156.3\" y=\"140.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"156.3\" y=\"116.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"156.3\" y=\"93.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"156.3\" y=\"69.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"156.3\" y=\"46.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"156.3\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"330.0\" y=\"197.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"173.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm \\(f^{\\prime}(-1)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><p>Läs av två punkter på tangenten, till exempel \\(P=(-1,\\,3)\\) och \\((1,\\,-2)\\).</p></li><li><p class=\"facit-rubrik\">Räkna ut lutningen</p><div class=\"facit-matte\">\\[k=\\frac{-2-3}{1-(-1)}=\\frac{-5}{2}=-2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(-1)=-2{,}5\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Tangenten går genom P och ett rutkryss längre ned till höger.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1844",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Tabellen visar hur långt en löpare har sprungit vid tre tidpunkter.</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\">t (s)</th><th scope=\"col\" style=\"text-align:center\">1,9</th><th scope=\"col\" style=\"text-align:center\">2,0</th><th scope=\"col\" style=\"text-align:center\">2,1</th></tr></thead><tbody><tr><td>s (m)</td><td style=\"text-align:center\">7,22</td><td style=\"text-align:center\">8,00</td><td style=\"text-align:center\">8,86</td></tr></tbody></table><p>Uppskatta \\(s^{\\prime}(2)\\) både med en framåtkvot och med en bakåtkvot, där \\(h=0{,}1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Framåtkvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a)}{h}\\)</p><div class=\"facit-matte\">\\[\\frac{8{,}86-8{,}00}{0{,}1}=8{,}6\\]</div></li><li><p class=\"facit-rubrik\">Bakåtkvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a)-f(a-h)}{h}\\)</p><div class=\"facit-matte\">\\[\\frac{8{,}00-7{,}22}{0{,}1}=7{,}8\\]</div></li><li><p class=\"facit-rubrik\">Den symmetriska kvoten är medelvärdet</p><div class=\"facit-matte\">\\[\\frac{8{,}86-7{,}22}{0{,}2}=8{,}2=\\frac{8{,}6+7{,}8}{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Framåtkvoten ger 8,6 m/s och bakåtkvoten 7,8 m/s.</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      8.6,
+      7.8
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Framåtkvoten använder t = 2,1 och bakåtkvoten t = 1,9.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "framåtkvot",
+      "bakåtkvot"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1845",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Rita grafen till \\(f(x)=x^4-4x+3\\). Bestäm funktionens minsta värde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta värdet finns där \\(f^{\\prime}(x)=0\\) och grafen vänder</p><p>Grafen har en enda minimipunkt.</p></li><li><p class=\"facit-rubrik\">Med digitalt verktyg</p><p>Kommandot Extrempunkt ger \\((1,\\,0)\\).</p><div class=\"facit-matte\">\\[f(1)=1-4+3=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta värdet är 0.</p></div>",
+    "familj": "Analysera funktioner med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Var vänder grafen? Läs av y-värdet där.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1846",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Kostnaden för att tillverka \\(x\\) cyklar är \\(K(x)=5\\,000+30x+0{,}02x^2\\) kronor. Bestäm \\(K^{\\prime}(400)\\) med digitalt verktyg och tolka svaret.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan i en punkt med digitalt verktyg: \\(f^{\\prime}(a)\\)</p><div class=\"facit-matte\">\\[K^{\\prime}(400)=46\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>När 400 cyklar tillverkas ökar kostnaden med cirka 46 kr för varje extra cykel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K^{\\prime}(400)=46\\) kr per cykel</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 46,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Derivera i punkten x = 400 med verktyget. Vilken enhet får svaret?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1847",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Antalet invånare i en stad är \\(P(t)=2\\,000\\cdot e^{0{,}03t}\\), där \\(t\\) är tiden i år. Bestäm \\(P^{\\prime}(10)\\) med räknare eller digitalt verktyg.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan i en punkt med digitalt verktyg: \\(f^{\\prime}(a)\\)</p><div class=\"facit-matte\">\\[P^{\\prime}(10)\\approx81{,}0\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Efter 10 år ökar antalet invånare med cirka 81 per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P^{\\prime}(10)\\approx81\\) invånare per år</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 80.99152819340816,
+    "tolerans": 0.1,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Använd räknarens derivatafunktion i t = 10.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1848",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>För \\(f(x)=x^3\\) blir den symmetriska differenskvoten i \\(x=2\\) lika med \\(12+h^2\\). Det exakta värdet är \\(f^{\\prime}(2)=12\\). Hur stort är \\(h\\) när felet är 0,01?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrisk differenskvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\)</p><div class=\"facit-matte\">\\[\\frac{(2+h)^3-(2-h)^3}{2h}=\\frac{24h+2h^3}{2h}=12+h^2\\]</div></li><li><p class=\"facit-rubrik\">Felet är h²</p><div class=\"facit-matte\">\\[\\begin{aligned}&h^2=0{,}01\\\\&h=0{,}1\\quad(h\\gt0)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{2{,}1^3-1{,}9^3}{0{,}2}=\\frac{9{,}261-6{,}859}{0{,}2}=12{,}01\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=0{,}1\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.1,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Felet är skillnaden mellan 12 + h² och 12.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1849",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ett medel verkar i kroppen enligt \\(f(x)=x\\cdot0{,}8^x\\), där \\(x\\) är tiden i timmar. Rita grafen och bestäm när verkan är störst.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Störst verkan där \\(f^{\\prime}(x)=0\\) och grafen vänder</p><p>Grafen stiger först och sjunker sedan.</p></li><li><p class=\"facit-rubrik\">Med digitalt verktyg</p><p>Kommandot Extrempunkt ger maximipunkten \\((4{,}48;\\;1{,}65)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Verkan är störst efter cirka 4,5 timmar.</p></div>",
+    "familj": "Analysera funktioner med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.481420117724551,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Rita grafen för x ≥ 0 och sök den högsta punkten.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1850",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Bestäm var tangenten till \\(f(x)=e^{0{,}25x}\\) i punkten där \\(x=2\\) skär \\(x\\)-axeln. Använd räknare eller digitalt verktyg.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan i en punkt med digitalt verktyg: \\(f^{\\prime}(a)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2)=e^{0{,}5}\\approx1{,}649\\\\&f^{\\prime}(2)\\approx0{,}412\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[y=1{,}649+0{,}412(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Tangenten skär \\(x\\)-axeln där \\(y=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}412(x-2)=-1{,}649\\\\&x-2\\approx-4{,}0\\\\&x\\approx-2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangenten skär \\(x\\)-axeln i \\(x=-2\\).</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": -2,
+    "tolerans": 0.02,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm f(2) och f′(2) och skriv tangentens ekvation. Sätt sedan y = 0.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1851",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Rita grafen till \\(f(x)=x^3-2x\\). I vilka punkter har tangenten lutningen 4? Ange \\(x\\)-värdena.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan är tangentens lutning: \\(f^{\\prime}(a)=k=\\dfrac{\\Delta y}{\\Delta x}\\), här \\(k=4\\)</p><p>Sök de \\(x\\) där \\(f^{\\prime}(x)=4\\).</p></li><li><p class=\"facit-rubrik\">Med digitalt verktyg</p><p>Rita derivatan och linjen \\(y=4\\) och läs av skärningarna, eller lös \\(f^{\\prime}(x)=4\\) med verktyget.</p><div class=\"facit-matte\">\\[x\\approx\\pm1{,}41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx-1{,}41\\) och \\(x\\approx1{,}41\\)</p></div>",
+    "familj": "Analysera funktioner med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1.4142135623730951,
+      1.4142135623730951
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      0.005,
+      0.005
+    ],
+    "svarsstruktur": "mängd",
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "antalSvar": 2,
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Rita grafen till derivatan och linjen y = 4. Var skär de varandra?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1852",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Tabellen visar volymen vatten i en tank som töms.</p><table class=\"data\" style=\"width:100%;max-width:360px\"><thead><tr><th scope=\"col\">t (min)</th><th scope=\"col\" style=\"text-align:center\">9</th><th scope=\"col\" style=\"text-align:center\">10</th><th scope=\"col\" style=\"text-align:center\">11</th></tr></thead><tbody><tr><td>V (liter)</td><td style=\"text-align:center\">412</td><td style=\"text-align:center\">400</td><td style=\"text-align:center\">384</td></tr></tbody></table><p>Uppskatta \\(V^{\\prime}(10)\\) och använd den för att uppskatta volymen när \\(t=10{,}5\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrisk differenskvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\), här \\(h=1\\)</p><div class=\"facit-matte\">\\[V^{\\prime}(10)\\approx\\frac{384-412}{2}=-14\\]</div></li><li><p class=\"facit-rubrik\">Uppskattning med derivatan: \\(V(a+h)\\approx V(a)+V^{\\prime}(a)\\cdot h\\)</p><div class=\"facit-matte\">\\[V(10{,}5)\\approx400+(-14)\\cdot0{,}5=393\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(10{,}5)\\approx393\\) liter</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 393,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "l",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Använd värdena vid t = 9 och t = 11. Hur mycket minskar volymen på en halv minut?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1853",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>För \\(f(x)=ax^2+bx\\) ger den symmetriska differenskvoten exakt \\(f^{\\prime}(x)=2ax+b\\) för alla \\(h\\). Med \\(h=0{,}5\\) blir kvoten 7 i \\(x=1\\) och 15 i \\(x=3\\). Bestäm \\(a\\) och \\(b\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrisk differenskvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\)</p><div class=\"facit-matte\">\\[\\frac{a(x+h)^2+b(x+h)-a(x-h)^2-b(x-h)}{2h}=\\frac{4axh+2bh}{2h}=2ax+b\\]</div></li><li><p class=\"facit-rubrik\">Två villkor</p><div class=\"facit-matte\">\\[\\begin{aligned}&2a+b=7\\\\&6a+b=15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationssystemet</p><div class=\"facit-matte\">\\[\\begin{aligned}&4a=8,\\quad a=2\\\\&b=7-4=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2\\) och \\(b=3\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Kvoten är 2ax + b. Sätt in x = 1 och x = 3.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1854",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Rita grafen till \\(f(x)=x^3-5x^2+3x+4\\) för \\(0\\le x\\le5\\). Bestäm funktionens största och minsta värde i intervallet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största och minsta värde finns där \\(f^{\\prime}(x)=0\\) eller i intervallets ändpunkter</p><p>Läs av extrempunkterna och räkna ut värdena i ändpunkterna.</p></li><li><p class=\"facit-rubrik\">Extrempunkter med digitalt verktyg</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{max: }(0{,}33;\\;4{,}48)\\\\&\\text{min: }(3,\\,-5)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ändpunkter</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(0)=4\\\\&f(5)=125-125+15+4=19\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Största värdet är 19 (i x = 5) och minsta värdet är −5 (i x = 3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Största värdet är 19 och minsta värdet är −5.</p></div>",
+    "familj": "Analysera funktioner med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      19,
+      -5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Glöm inte ändpunkterna x = 0 och x = 5.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "största värde",
+      "minsta värde"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "2.1855",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Funktionen \\(f(x)=x^x\\) kan du inte derivera med reglerna i kursen. Uppskatta \\(f^{\\prime}(2)\\) med en symmetrisk differenskvot med \\(h=0{,}001\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrisk differenskvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\), här \\(h=0{,}001\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2{,}001)=2{,}001^{2{,}001}\\approx4{,}006777\\\\&f(1{,}999)=1{,}999^{1{,}999}\\approx3{,}993232\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\frac{4{,}006777-3{,}993232}{0{,}002}\\approx6{,}77\\]</div></li><li><p class=\"facit-rubrik\">Numerisk derivering fungerar för alla funktioner</p><p>Metoden kräver bara att man kan räkna ut funktionsvärden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f^{\\prime}(2)\\approx6{,}77\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.772588722503414,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut f(2,001) och f(1,999) med räknaren och behåll alla siffror i mellanleden.</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1856",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>För \\(f(x)=x^3\\) beräknar Ella \\(f^{\\prime}(3)\\) med en symmetrisk differenskvot och får 27,04. Det exakta värdet är 27. Visa att kvoten alltid är \\(27+h^2\\) och bestäm vilket \\(h\\) Ella använde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrisk differenskvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\)</p><div class=\"facit-matte\">\\[\\frac{(3+h)^3-(3-h)^3}{2h}\\]</div></li><li><p class=\"facit-rubrik\">Kuben av en summa: \\((a+b)^3=a^3+3a^2b+3ab^2+b^3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(3+h)^3=27+27h+9h^2+h^3\\\\&(3-h)^3=27-27h+9h^2-h^3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förenkla</p><div class=\"facit-matte\">\\[\\frac{54h+2h^3}{2h}=27+h^2\\]</div></li><li><p class=\"facit-rubrik\">Bestäm h</p><div class=\"facit-matte\">\\[\\begin{aligned}&27+h^2=27{,}04\\\\&h^2=0{,}04\\\\&h=0{,}2\\quad(h\\gt0)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=0{,}2\\)</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "resonemang",
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Utveckla (3 + h)³ och (3 − h)³. Vilka termer tar ut varandra?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10"
+  },
+  {
+    "id": "2.1857",
+    "kap": 2,
+    "omr": "numerisk_derivering",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>För ett tredjegradspolynom \\(f(x)=ax^3+bx^2+cx+d\\) är den symmetriska differenskvoten i en punkt lika med \\(f^{\\prime}(x)+ah^2\\). I en viss punkt blir kvoten 14 med \\(h=1\\) och 23 med \\(h=2\\). Bestäm det exakta värdet av derivatan i punkten och konstanten \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Symmetrisk differenskvot: \\(f^{\\prime}(a)\\approx\\dfrac{f(a+h)-f(a-h)}{2h}\\) för ett tredjegradspolynom: \\(f^{\\prime}(x)+ah^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h=1:\\ f^{\\prime}(x)+a=14\\\\&h=2:\\ f^{\\prime}(x)+4a=23\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera ekvationerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&3a=9\\\\&a=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Derivatan</p><div class=\"facit-matte\">\\[f^{\\prime}(x)=14-3=11\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Felet i den symmetriska kvoten växer som h². Med två olika h kan man räkna bort felet och få det exakta värdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Derivatan är 11 och \\(a=3\\).</p></div>",
+    "familj": "Numerisk derivering och tangenter med digitalt verktyg",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      11,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv en ekvation för varje h. Vad är skillnaden mellan ekvationerna?</p>",
+    "tillagd": "ma3 numerisk derivering 2 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "derivatan",
+      "a"
+    ],
+    "antalSvar": 2
   }
 ];

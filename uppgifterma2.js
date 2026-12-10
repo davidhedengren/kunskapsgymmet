@@ -107864,5 +107864,1125 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "r"
     ],
     "antalSvar": 2
+  },
+  {
+    "id": "4.2294",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vikten hos äpplena i en skörd är normalfördelad med medelvärdet 150 g och standardavvikelsen 20 g.</p><p>Hur stor andel av äpplena väger mellan 130 g och 180 g?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för äpplenas vikt</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 150 och σ = 20</p><p>Klicka i rutan Parameter μ (1), skriv 150 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 20.</p></li><li><p class=\"facit-rubrik\">Välj Intervall och skriv gränserna 130 och 180</p><p>Klicka på knappen <strong>Intervall</strong> (3), den andra av de fyra knapparna under Intervall. Skriv 130 i den vänstra rutan och 180 i den högra (4). Tryck Enter efter varje tal.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(130\\le X\\le 180)\\)</p><p>Efter likhetstecknet (5) står 0.7745. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-apple.png\" alt=\"Sannolikhetskalkylatorn med μ = 150 och σ = 20 och knappen Intervall. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränserna 130 och 180 och 5 svaret 0.7745.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Andelen i procent: \\(0{,}7745=77{,}45\\ \\%\\)</p><p>Andelen är större än hälften, eftersom intervallet innehåller medelvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 77,5 % av äpplena väger mellan 130 g och 180 g.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 77.45,
+    "tolerans": 0.06,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken knapp passar när andelen ligger mellan två gränser?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2295",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Tiden det tar att ladda en mobil från 0 % till 100 % är normalfördelad med medelvärdet 95 min och standardavvikelsen 12 min.</p><p>Hur stor andel av laddningarna tar mer än 110 min?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för laddtiderna</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 95 och σ = 12</p><p>Klicka i rutan Parameter μ (1), skriv 95 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 12.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv gränsen 110</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 110 i rutan före ≤ X (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\ge 110)\\)</p><p>Efter likhetstecknet (5) står 0.1056. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-laddtid.png\" alt=\"Sannolikhetskalkylatorn med μ = 95 och σ = 12 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 110 och 5 svaret 0.1056.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Andelen i procent: \\(0{,}1056=10{,}56\\ \\%\\)</p><p>110 min ligger drygt en standardavvikelse över medelvärdet, så andelen är liten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10,6 % av laddningarna tar mer än 110 min.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10.56,
+    "tolerans": 0.06,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Mer än 110 min: ligger andelen till höger eller till vänster om 110?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2296",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>På en stor gård finns 1 200 kor. Mängden mjölk som en ko ger per dag är normalfördelad med medelvärdet 28 liter och standardavvikelsen 4 liter.</p><p>Hur många av korna kan förväntas ge mindre än 22 liter per dag?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för mjölkmängden</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 28 och σ = 4</p><p>Klicka i rutan Parameter μ (1), skriv 28 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 4.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv gränsen 22</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 22 i rutan efter X ≤ (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\le 22)\\)</p><p>Efter likhetstecknet (5) står 0.0668. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-kor.png\" alt=\"Sannolikhetskalkylatorn med μ = 28 och σ = 4 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 22 och 5 svaret 0.0668.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Antalet: andelen gånger \\(1\\,200\\)</p><div class=\"facit-matte\">\\[0{,}0668\\cdot1\\,200\\approx80{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 80 kor kan förväntas ge mindre än 22 liter per dag.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 80.2,
+    "tolerans": 1,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kor",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna först ut andelen. Hur många är det av 1 200?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2297",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I en skoltävling i längdhopp är resultaten normalfördelade med medelvärdet 4,2 m och standardavvikelsen 0,4 m. De 10 % som hoppar längst får en medalj.</p><p>Hur långt måste man minst hoppa för att få en medalj?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för hopplängderna</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 4,2 och σ = 0,4</p><p>Klicka i rutan Parameter μ (1), skriv 4.2 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 0.4. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv andelen 0,1</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 0.1 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 4.7126. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-langdhopp.png\" alt=\"Sannolikhetskalkylatorn med μ = 4,2 och σ = 0,4 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,1 och 5 svaret 4.7126.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">De längsta hoppen ligger till höger: \\(P(X\\ge x)=0{,}1\\)</p><div class=\"facit-matte\">\\[x\\approx4{,}71\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man måste hoppa minst cirka 4,71 m.</p></div>",
+    "familj": "Bestämma gränsvärde och percentil",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.71,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>De 10 % längsta hoppen ligger till höger. Vilken knapp passar?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2298",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En butik kör hem matkassar. Leveranstiden är normalfördelad med medelvärdet 38 min och standardavvikelsen 7 min. Butiken vill lova en tid som 90 % av leveranserna klarar.</p><p>Vilken tid ska butiken lova?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för leveranstiderna</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 38 och σ = 7</p><p>Klicka i rutan Parameter μ (1), skriv 38 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 7.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv andelen 0,9</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 0.9 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 46.9709. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-matkasse.png\" alt=\"Sannolikhetskalkylatorn med μ = 38 och σ = 7 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,9 och 5 svaret 46.9709.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">90 % av leveranserna ska ta högst \\(x\\) min: \\(P(X\\le x)=0{,}9\\)</p><div class=\"facit-matte\">\\[x\\approx47\\ \\text{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Butiken ska lova cirka 47 min.</p></div>",
+    "familj": "Bestämma gränsvärde och percentil",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 47.0,
+    "tolerans": 0.2,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "min",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>90 % ska klara tiden, det vill säga ha kortare tid. Ligger de till vänster eller till höger?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2299",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I ett test trycker eleverna på en knapp så fort en lampa tänds. Reaktionstiden är normalfördelad med medelvärdet 250 ms och standardavvikelsen 45 ms.</p><p>Hur stor andel av eleverna har en reaktionstid under 200 ms?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för reaktionstiderna</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 250 och σ = 45</p><p>Klicka i rutan Parameter μ (1), skriv 250 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 45.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv gränsen 200</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 200 i rutan efter X ≤ (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\le 200)\\)</p><p>Efter likhetstecknet (5) står 0.1333. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-reaktion.png\" alt=\"Sannolikhetskalkylatorn med μ = 250 och σ = 45 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 200 och 5 svaret 0.1333.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Andelen i procent: \\(0{,}1333=13{,}33\\ \\%\\)</p><p>Cirka var sjunde elev reagerar så snabbt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13,3 % av eleverna har en reaktionstid under 200 ms.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 13.33,
+    "tolerans": 0.06,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Under 200 ms: andelen ligger till vänster om 200.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2300",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En buss är ofta lite sen. Förseningen är normalfördelad med medelvärdet 3 min och standardavvikelsen 1,5 min.</p><p>Hur stor andel av turerna är mer än 6 min sena?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för förseningarna</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 3 och σ = 1,5</p><p>Klicka i rutan Parameter μ (1), skriv 3 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 1.5. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv gränsen 6</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 6 i rutan före ≤ X (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\ge 6)\\)</p><p>Efter likhetstecknet (5) står 0.0228. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-buss.png\" alt=\"Sannolikhetskalkylatorn med μ = 3 och σ = 1,5 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 6 och 5 svaret 0.0228.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Andelen i procent: \\(0{,}0228=2{,}28\\ \\%\\)</p><p>6 min ligger två standardavvikelser över medelvärdet, så bara ett par procent av turerna är så sena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,3 % av turerna är mer än 6 min sena.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.28,
+    "tolerans": 0.06,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Mer än 6 min sen: andelen ligger till höger om 6.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2301",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Livslängden hos en sorts lampor är normalfördelad med medelvärdet 1 000 h och standardavvikelsen 80 h.</p><p>Hur stor andel av lamporna håller minst 900 h?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för lampornas livslängd</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 1000 och σ = 80</p><p>Klicka i rutan Parameter μ (1), skriv 1000 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 80.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv gränsen 900</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 900 i rutan före ≤ X (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\ge 900)\\)</p><p>Efter likhetstecknet (5) står 0.8944. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-lampa.png\" alt=\"Sannolikhetskalkylatorn med μ = 1000 och σ = 80 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 900 och 5 svaret 0.8944.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Andelen i procent: \\(0{,}8944=89{,}44\\ \\%\\)</p><p>900 h ligger under medelvärdet, så de flesta lamporna håller så länge.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 89,4 % av lamporna håller minst 900 h.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 89.44,
+    "tolerans": 0.06,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Minst 900 h betyder 900 h eller mer.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2302",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Längden hos vuxna män i ett land är normalfördelad med medelvärdet 180 cm och standardavvikelsen 7 cm. En tillverkare av sängar vill att 95 % av männen ska vara kortare än sängen.</p><p>Hur lång ska sängen minst vara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för männens längd</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 180 och σ = 7</p><p>Klicka i rutan Parameter μ (1), skriv 180 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 7.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv andelen 0,95</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 0.95 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 191.5140. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-dorr.png\" alt=\"Sannolikhetskalkylatorn med μ = 180 och σ = 7 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,95 och 5 svaret 191.5140.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">95 % ska vara kortare: \\(P(X\\le x)=0{,}95\\)</p><div class=\"facit-matte\">\\[x\\approx191{,}5\\ \\text{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sängen ska vara minst cirka 191,5 cm lång.</p></div>",
+    "familj": "Bestämma gränsvärde och percentil",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 191.5,
+    "tolerans": 0.2,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>De 95 % kortaste ligger till vänster om gränsen.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2303",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En fabrik fyller godispåsar som ska väga minst 200 g. Vikten är normalfördelad med medelvärdet 205 g och standardavvikelsen 3 g.</p><p>Hur stor andel av påsarna väger för lite?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för påsarnas vikt</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 205 och σ = 3</p><p>Klicka i rutan Parameter μ (1), skriv 205 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 3.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv gränsen 200</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 200 i rutan efter X ≤ (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\le 200)\\)</p><p>Efter likhetstecknet (5) står 0.0478. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-godis.png\" alt=\"Sannolikhetskalkylatorn med μ = 205 och σ = 3 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 200 och 5 svaret 0.0478.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Andelen i procent: \\(0{,}0478=4{,}78\\ \\%\\)</p><p>För lite betyder under 200 g. Cirka var tjugonde påse väger för lite.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,8 % av påsarna väger för lite.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.78,
+    "tolerans": 0.06,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken vikt är för lite? Ligger de påsarna till vänster eller till höger?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2304",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett bryggeri fyller 5 000 flaskor läsk. Mängden i en flaska är normalfördelad med medelvärdet 331 ml och standardavvikelsen 2 ml.</p><p>Hur många av flaskorna kan förväntas innehålla mer än 335 ml?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för flaskornas innehåll</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 331 och σ = 2</p><p>Klicka i rutan Parameter μ (1), skriv 331 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 2.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv gränsen 335</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 335 i rutan före ≤ X (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\ge 335)\\)</p><p>Efter likhetstecknet (5) står 0.0228. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-flaska.png\" alt=\"Sannolikhetskalkylatorn med μ = 331 och σ = 2 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 335 och 5 svaret 0.0228.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Antalet: andelen gånger \\(5\\,000\\)</p><div class=\"facit-matte\">\\[0{,}0228\\cdot5\\,000\\approx114\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 114 flaskor kan förväntas innehålla mer än 335 ml.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 114,
+    "tolerans": 1,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "flaskor",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna först ut andelen. Hur många är det av 5 000?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2305",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vikten hos nyfödda lamm på en gård är normalfördelad med medelvärdet 4,5 kg och standardavvikelsen 0,6 kg.</p><p>Bestäm den 25:e percentilen för vikten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för lammens vikt</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 4,5 och σ = 0,6</p><p>Klicka i rutan Parameter μ (1), skriv 4.5 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 0.6. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv andelen 0,25</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 0.25 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 4.0953. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-lamm.png\" alt=\"Sannolikhetskalkylatorn med μ = 4,5 och σ = 0,6 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,25 och 5 svaret 4.0953.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Den 25:e percentilen har 25 % under sig: \\(P(X\\le x)=0{,}25\\)</p><div class=\"facit-matte\">\\[x\\approx4{,}1\\ \\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den 25:e percentilen är cirka 4,1 kg.</p></div>",
+    "familj": "Bestämma gränsvärde och percentil",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.1,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kg",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Den 25:e percentilen är den vikt som 25 % av lammen väger mindre än.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2306",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Hur länge elever på en skola sover en natt före en skoldag är normalfördelat med medelvärdet 7,6 h och standardavvikelsen 0,8 h.</p><p>Bestäm den 75:e percentilen för sömntiden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för sömntiden</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 7,6 och σ = 0,8</p><p>Klicka i rutan Parameter μ (1), skriv 7.6 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 0.8. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv andelen 0,75</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 0.75 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 8.1396. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-somn.png\" alt=\"Sannolikhetskalkylatorn med μ = 7,6 och σ = 0,8 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,75 och 5 svaret 8.1396.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Den 75:e percentilen har 75 % under sig: \\(P(X\\le x)=0{,}75\\)</p><div class=\"facit-matte\">\\[x\\approx8{,}14\\ \\text{h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den 75:e percentilen är cirka 8,14 h.</p></div>",
+    "familj": "Bestämma gränsvärde och percentil",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.14,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur stor andel av eleverna sover kortare tid än den 75:e percentilen?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2307",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Restiden för ett tåg mellan två städer är normalfördelad med medelvärdet 48 min och standardavvikelsen 3 min.</p><p>Bestäm sannolikheten att en resa tar mellan 45 min och 50 min.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för restiderna</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 48 och σ = 3</p><p>Klicka i rutan Parameter μ (1), skriv 48 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 3.</p></li><li><p class=\"facit-rubrik\">Välj Intervall och skriv gränserna 45 och 50</p><p>Klicka på knappen <strong>Intervall</strong> (3), den andra av de fyra knapparna under Intervall. Skriv 45 i den vänstra rutan och 50 i den högra (4). Tryck Enter efter varje tal.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(45\\le X\\le 50)\\)</p><p>Efter likhetstecknet (5) står 0.5889. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-tag.png\" alt=\"Sannolikhetskalkylatorn med μ = 48 och σ = 3 och knappen Intervall. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränserna 45 och 50 och 5 svaret 0.5889.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Sannolikheten är andelen resor i intervallet: \\(P(45\\le X\\le50)\\)</p><div class=\"facit-matte\">\\[P\\approx0{,}589\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten är cirka 0,589.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.589,
+    "tolerans": 0.002,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sannolikheten är lika stor som andelen av resorna. Vilken knapp passar?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2308",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vikten hos katterna på ett katthem är normalfördelad med medelvärdet 4,8 kg och standardavvikelsen 0,7 kg.</p><p>Bestäm den vikt som 30 % av katterna väger mer än.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för katternas vikt</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 4,8 och σ = 0,7</p><p>Klicka i rutan Parameter μ (1), skriv 4.8 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 0.7. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv andelen 0,3</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 0.3 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 5.1671. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-katt.png\" alt=\"Sannolikhetskalkylatorn med μ = 4,8 och σ = 0,7 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,3 och 5 svaret 5.1671.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">30 % ligger till höger om gränsen: \\(P(X\\ge x)=0{,}3\\)</p><div class=\"facit-matte\">\\[x\\approx5{,}17\\ \\text{kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 % av katterna väger mer än cirka 5,17 kg.</p></div>",
+    "familj": "Bestämma gränsvärde och percentil",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5.17,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kg",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Mer än gränsen: andelen ligger till höger.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2309",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I ett växthus finns 300 tomatplantor. Höjden är normalfördelad med medelvärdet 85 cm och standardavvikelsen 9 cm.</p><p>Hur många av plantorna kan förväntas vara mellan 80 cm och 100 cm höga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för plantornas höjd</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 85 och σ = 9</p><p>Klicka i rutan Parameter μ (1), skriv 85 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 9.</p></li><li><p class=\"facit-rubrik\">Välj Intervall och skriv gränserna 80 och 100</p><p>Klicka på knappen <strong>Intervall</strong> (3), den andra av de fyra knapparna under Intervall. Skriv 80 i den vänstra rutan och 100 i den högra (4). Tryck Enter efter varje tal.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(80\\le X\\le 100)\\)</p><p>Efter likhetstecknet (5) står 0.6630. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-tomat.png\" alt=\"Sannolikhetskalkylatorn med μ = 85 och σ = 9 och knappen Intervall. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränserna 80 och 100 och 5 svaret 0.6630.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Antalet: andelen gånger \\(300\\)</p><div class=\"facit-matte\">\\[0{,}663\\cdot300\\approx198{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 199 plantor kan förväntas vara mellan 80 cm och 100 cm höga.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 198.9,
+    "tolerans": 1,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "plantor",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna först ut andelen. Hur många är det av 300?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2310",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Temperaturen i kylskåpen i en butik är normalfördelad med medelvärdet 4,0 °C och standardavvikelsen 0,7 °C. Ett kylskåp som är varmare än 5,5 °C måste justeras.</p><p>Hur stor andel av kylskåpen måste justeras?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för temperaturerna</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 4 och σ = 0,7</p><p>Klicka i rutan Parameter μ (1), skriv 4 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 0.7. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv gränsen 5,5</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 5.5 i rutan före ≤ X (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\ge 5{,}5)\\)</p><p>Efter likhetstecknet (5) står 0.0161. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-kyl.png\" alt=\"Sannolikhetskalkylatorn med μ = 4 och σ = 0,7 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 5,5 och 5 svaret 0.0161.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Andelen i procent: \\(0{,}0161=1{,}61\\ \\%\\)</p><p>Bara ett fåtal kylskåp är så varma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,6 % av kylskåpen måste justeras.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.61,
+    "tolerans": 0.06,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Varmare än 5,5 °C: andelen ligger till höger om 5,5.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2311",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Hur mycket vatten en person i en stad använder per dag är normalfördelat med medelvärdet 140 liter och standardavvikelsen 25 liter.</p><p>Hur stor andel av personerna använder mellan 100 liter och 150 liter per dag?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för vattenförbrukningen</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 140 och σ = 25</p><p>Klicka i rutan Parameter μ (1), skriv 140 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 25.</p></li><li><p class=\"facit-rubrik\">Välj Intervall och skriv gränserna 100 och 150</p><p>Klicka på knappen <strong>Intervall</strong> (3), den andra av de fyra knapparna under Intervall. Skriv 100 i den vänstra rutan och 150 i den högra (4). Tryck Enter efter varje tal.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(100\\le X\\le 150)\\)</p><p>Efter likhetstecknet (5) står 0.6006. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-vatten.png\" alt=\"Sannolikhetskalkylatorn med μ = 140 och σ = 25 och knappen Intervall. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränserna 100 och 150 och 5 svaret 0.6006.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Andelen i procent: \\(0{,}6006=60{,}06\\ \\%\\)</p><p>Intervallet ligger inte symmetriskt runt medelvärdet, så andelen måste räknas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 60,1 % av personerna använder mellan 100 och 150 liter per dag.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 60.06,
+    "tolerans": 0.06,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken knapp passar när andelen ligger mellan två gränser?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2312",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Två maskiner fyller burkar med kaffe. Burkar som väger mindre än 245 g kasseras. Maskin A fyller med medelvärdet 250 g och standardavvikelsen 3 g. Maskin B fyller med medelvärdet 252 g och standardavvikelsen 5 g. Vikten är normalfördelad.</p><p>Hur stor andel av burkarna kasseras från maskin A och från maskin B?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för maskin A</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 250 och σ = 3</p><p>Klicka i rutan Parameter μ (1), skriv 250 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 3.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv gränsen 245</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 245 i rutan efter X ≤ (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\le 245)\\)</p><p>Efter likhetstecknet (5) står 0.0478. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-maskinA.png\" alt=\"Sannolikhetskalkylatorn med μ = 250 och σ = 3 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 245 och 5 svaret 0.0478.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 252 och σ = 5 för maskin B</p><p>Klicka i rutan Parameter μ (1), skriv 252 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 5.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv gränsen 245</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 245 i rutan efter X ≤ (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\le 245)\\)</p><p>Efter likhetstecknet (5) står 0.0808. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-maskinB.png\" alt=\"Sannolikhetskalkylatorn med μ = 252 och σ = 5 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 245 och 5 svaret 0.0808.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Jämför andelarna</p><div class=\"facit-matte\">\\[A:\\ 4{,}78\\ \\%,\\qquad B:\\ 8{,}08\\ \\%\\]</div><p>Maskin B har högre medelvärde, men den större spridningen gör att fler burkar blir för lätta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från maskin A kasseras cirka 4,8 % och från maskin B cirka 8,1 %.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4.78,
+      8.08
+    ],
+    "tolerans": [
+      0.06,
+      0.06
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut andelen under 245 g för varje maskin. Byt μ och σ mellan körningarna.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "maskin A",
+      "maskin B"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "%",
+      "%"
+    ]
+  },
+  {
+    "id": "4.2313",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Resultaten på ett prov är normalfördelade med medelvärdet 58 poäng och standardavvikelsen 14 poäng. De 15 % som har högst resultat får betyget A, och de 25 % som har lägst resultat får betyget F.</p><p>Bestäm poänggränsen för A och poänggränsen för F.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för gränsen för A</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 58 och σ = 14</p><p>Klicka i rutan Parameter μ (1), skriv 58 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 14.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv andelen 0,15</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 0.15 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 72.5101. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-betygA.png\" alt=\"Sannolikhetskalkylatorn med μ = 58 och σ = 14 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,15 och 5 svaret 72.5101.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Gränsen för A: \\(P(X\\ge x)=0{,}15\\)</p><div class=\"facit-matte\">\\[x\\approx72{,}5\\]</div></li><li><p class=\"facit-rubrik\">Ange μ = 58 och σ = 14 för gränsen för F</p><p>Klicka i rutan Parameter μ (1), skriv 58 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 14.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv andelen 0,25</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 0.25 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 48.5571. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-betygF.png\" alt=\"Sannolikhetskalkylatorn med μ = 58 och σ = 14 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,25 och 5 svaret 48.5571.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Gränsen för F: \\(P(X\\le x)=0{,}25\\)</p><div class=\"facit-matte\">\\[x\\approx48{,}6\\]</div><p>Gränsen för A ligger över medelvärdet och gränsen för F under, som väntat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsen för A är cirka 72,5 poäng och gränsen för F cirka 48,6 poäng.</p></div>",
+    "familj": "Bestämma gränsvärde och percentil",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      72.51,
+      48.56
+    ],
+    "tolerans": [
+      0.1,
+      0.1
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>De bästa ligger till höger och de sämsta till vänster. Det blir två körningar med olika knappar.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "gräns för A",
+      "gräns för F"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "poäng",
+      "poäng"
+    ]
+  },
+  {
+    "id": "4.2314",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ett bageri bakar 2 000 bullar. Vikten är normalfördelad med medelvärdet 60 g och standardavvikelsen 4 g. Bullar som väger mindre än 54 g säljs för 5 kr. De andra säljs för 10 kr.</p><p>Hur mycket kan bageriet förväntas få in om alla bullar säljs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för bullarnas vikt</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 60 och σ = 4</p><p>Klicka i rutan Parameter μ (1), skriv 60 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 4.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv gränsen 54</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 54 i rutan efter X ≤ (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\le 54)\\)</p><p>Efter likhetstecknet (5) står 0.0668. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-bulle.png\" alt=\"Sannolikhetskalkylatorn med μ = 60 och σ = 4 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 54 och 5 svaret 0.0668.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Antalet lätta bullar: \\(0{,}0668\\cdot2\\,000\\)</p><div class=\"facit-matte\">\\[\\approx133{,}6\\ \\text{bullar}\\]</div></li><li><p class=\"facit-rubrik\">Intäkten: antal gånger pris</p><div class=\"facit-matte\">\\[133{,}6\\cdot5+1866{,}4\\cdot10\\approx19\\,332\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bageriet kan förväntas få in cirka 19 332 kr.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 19332,
+    "tolerans": 10,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur många bullar säljs för 5 kr? Resten säljs för 10 kr.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2315",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Batterierna i en sorts elcyklar håller i genomsnitt 3,2 år. Livslängden är normalfördelad med standardavvikelsen 0,6 år. Det är två års garanti, och ett batteri som går sönder inom garantin byts ut. Ett nytt batteri kostar tillverkaren 800 kr.</p><p>Tillverkaren säljer 10 000 elcyklar. Vad kan bytena förväntas kosta?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för batteriernas livslängd</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 3,2 och σ = 0,6</p><p>Klicka i rutan Parameter μ (1), skriv 3.2 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 0.6. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv gränsen 2</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 2 i rutan efter X ≤ (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\le 2)\\)</p><p>Efter likhetstecknet (5) står 0.0228. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-garanti.png\" alt=\"Sannolikhetskalkylatorn med μ = 3,2 och σ = 0,6 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 2 och 5 svaret 0.0228.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Antalet byten: \\(0{,}0228\\cdot10\\,000\\)</p><div class=\"facit-matte\">\\[\\approx228\\ \\text{batterier}\\]</div></li><li><p class=\"facit-rubrik\">Kostnaden: antal gånger \\(800\\) kr</p><div class=\"facit-matte\">\\[228\\cdot800=182\\,400\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bytena kan förväntas kosta cirka 182 400 kr.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 182400,
+    "tolerans": 1000,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur stor andel går sönder inom två år? Hur många är det av 10 000?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2316",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Vikten hos äggen från ett hönseri är normalfördelad med medelvärdet 62 g och standardavvikelsen 4 g. Ägg som väger mer än 65 g kallas stora.</p><p>Lova tar två ägg på måfå. Hur stor är sannolikheten att båda är stora?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för äggens vikt</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 62 och σ = 4</p><p>Klicka i rutan Parameter μ (1), skriv 62 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 4.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv gränsen 65</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 65 i rutan före ≤ X (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\ge 65)\\)</p><p>Efter likhetstecknet (5) står 0.2266. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-agg.png\" alt=\"Sannolikhetskalkylatorn med μ = 62 och σ = 4 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 65 och 5 svaret 0.2266.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Båda stora: multiplicera sannolikheterna, \\(P\\cdot P\\)</p><div class=\"facit-matte\">\\[0{,}2266\\cdot0{,}2266\\approx0{,}0513\\]</div><p>Äggen tas ur en stor mängd, så det andra ägget påverkas inte av det första.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten är cirka 0,051.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.0513,
+    "tolerans": 0.002,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut sannolikheten för ett stort ägg. Hur får man sannolikheten för två?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2317",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En maskin fyller mjölpaket. Ett paket godkänns om det väger mellan 990 g och 1 010 g. Vikten är normalfördelad med standardavvikelsen 5 g. Medelvärdet är 1 002 g, men det kan ställas om till 1 000 g.</p><p>Hur stor andel av paketen kasseras före och efter omställningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för medelvärdet 1 002 g</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 1002 och σ = 5</p><p>Klicka i rutan Parameter μ (1), skriv 1002 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 5.</p></li><li><p class=\"facit-rubrik\">Välj Intervall och skriv gränserna 990 och 1010</p><p>Klicka på knappen <strong>Intervall</strong> (3), den andra av de fyra knapparna under Intervall. Skriv 990 i den vänstra rutan och 1010 i den högra (4). Tryck Enter efter varje tal.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(990\\le X\\le 1010)\\)</p><p>Efter likhetstecknet (5) står 0.9370. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-paket1.png\" alt=\"Sannolikhetskalkylatorn med μ = 1002 och σ = 5 och knappen Intervall. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränserna 990 och 1010 och 5 svaret 0.9370.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Kasseras före: \\(1-P(990\\le X\\le1\\,010)\\)</p><div class=\"facit-matte\">\\[1-0{,}937=0{,}063\\approx6{,}3\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Ange μ = 1000 och σ = 5 för medelvärdet 1 000 g</p><p>Klicka i rutan Parameter μ (1), skriv 1000 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 5.</p></li><li><p class=\"facit-rubrik\">Välj Intervall och skriv gränserna 990 och 1010</p><p>Klicka på knappen <strong>Intervall</strong> (3), den andra av de fyra knapparna under Intervall. Skriv 990 i den vänstra rutan och 1010 i den högra (4). Tryck Enter efter varje tal.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(990\\le X\\le 1010)\\)</p><p>Efter likhetstecknet (5) står 0.9545. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-paket2.png\" alt=\"Sannolikhetskalkylatorn med μ = 1000 och σ = 5 och knappen Intervall. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränserna 990 och 1010 och 5 svaret 0.9545.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Kasseras efter: \\(1-P(990\\le X\\le1\\,010)\\)</p><div class=\"facit-matte\">\\[1-0{,}9545=0{,}0455\\approx4{,}55\\ \\%\\]</div><p>Med medelvärdet mitt i intervallet blir det minst kassation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Före omställningen kasseras cirka 6,3 % och efter cirka 4,55 %.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      6.3,
+      4.55
+    ],
+    "tolerans": [
+      0.06,
+      0.06
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut andelen som godkänns. Resten kasseras. Gör samma sak med det nya medelvärdet.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "före",
+      "efter"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "%",
+      "%"
+    ]
+  },
+  {
+    "id": "4.2318",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Resultaten på ett test är normalfördelade med medelvärdet 70 poäng och standardavvikelsen 10 poäng.</p><p>Bestäm kvartilavståndet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvartilavståndet: \\(Q_3-Q_1\\)</p><p>Den nedre kvartilen Q₁ har 25 % under sig och den övre kvartilen Q₃ har 75 % under sig.</p></li><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för den nedre kvartilen</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 70 och σ = 10</p><p>Klicka i rutan Parameter μ (1), skriv 70 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 10.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv andelen 0,25</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 0.25 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 63.2551. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-q1.png\" alt=\"Sannolikhetskalkylatorn med μ = 70 och σ = 10 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,25 och 5 svaret 63.2551.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 70 och σ = 10 för den övre kvartilen</p><p>Klicka i rutan Parameter μ (1), skriv 70 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 10.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv andelen 0,75</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 0.75 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 76.7449. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-q3.png\" alt=\"Sannolikhetskalkylatorn med μ = 70 och σ = 10 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,75 och 5 svaret 76.7449.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Kvartilavståndet \\(Q_3-Q_1\\)</p><div class=\"facit-matte\">\\[76{,}74-63{,}26\\approx13{,}49\\]</div><p>Kvartilerna ligger lika långt från medelvärdet, så det hade räckt att räkna ut den ena och dubbla avståndet till 70.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvartilavståndet är cirka 13,5 poäng.</p></div>",
+    "familj": "Bestämma gränsvärde och percentil",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 13.49,
+    "tolerans": 0.05,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "poäng",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm den nedre och den övre kvartilen. Vilken andel ligger under var och en?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2319",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>På ett prov krävs minst 40 poäng för godkänt. Förra året var resultaten normalfördelade med medelvärdet 52 poäng och standardavvikelsen 10 poäng. I år var medelvärdet 56 poäng och standardavvikelsen 9 poäng.</p><p>Med hur många procentenheter ökade andelen godkända?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för förra året</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 52 och σ = 10</p><p>Klicka i rutan Parameter μ (1), skriv 52 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 10.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv gränsen 40</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 40 i rutan före ≤ X (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\ge 40)\\)</p><p>Efter likhetstecknet (5) står 0.8849. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-ifjol.png\" alt=\"Sannolikhetskalkylatorn med μ = 52 och σ = 10 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 40 och 5 svaret 0.8849.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 56 och σ = 9 för i år</p><p>Klicka i rutan Parameter μ (1), skriv 56 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 9.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv gränsen 40</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 40 i rutan före ≤ X (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\ge 40)\\)</p><p>Efter likhetstecknet (5) står 0.9623. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-iar.png\" alt=\"Sannolikhetskalkylatorn med μ = 56 och σ = 9 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 40 och 5 svaret 0.9623.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ökningen: skillnaden mellan andelarna</p><div class=\"facit-matte\">\\[96{,}23\\ \\%-88{,}49\\ \\%=7{,}74\\ \\text{procentenheter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andelen godkända ökade med cirka 7,7 procentenheter.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.74,
+    "tolerans": 0.1,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "procentenheter",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut andelen godkända båda åren och jämför.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2320",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>4 000 personer skriver ett antagningsprov till en utbildning. Resultaten är normalfördelade med medelvärdet 210 poäng och standardavvikelsen 30 poäng. De 500 bästa kommer in.</p><p>Hur många poäng behöver man för att komma in?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som kommer in: \\(\\dfrac{500}{4\\,000}\\)</p><div class=\"facit-matte\">\\[\\frac{500}{4\\,000}=0{,}125\\]</div></li><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för provresultaten</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 210 och σ = 30</p><p>Klicka i rutan Parameter μ (1), skriv 210 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 30.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv andelen 0,125</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 0.125 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 244.5105. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-antagning.png\" alt=\"Sannolikhetskalkylatorn med μ = 210 och σ = 30 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,125 och 5 svaret 244.5105.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">De bästa ligger till höger: \\(P(X\\ge x)=0{,}125\\)</p><div class=\"facit-matte\">\\[x\\approx244{,}5\\ \\text{poäng}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man behöver cirka 244,5 poäng.</p></div>",
+    "familj": "Bestämma gränsvärde och percentil",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 244.5,
+    "tolerans": 0.2,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "poäng",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur stor andel av de 4 000 kommer in? Den andelen ligger till höger om gränsen.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2321",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En storhet är normalfördelad. Hur stor andel av värdena ligger mer än 1,5 standardavvikelser från medelvärdet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svaret är detsamma för alla \\(\\mu\\) och \\(\\sigma\\)</p><p>Andelen beror bara på hur många standardavvikelser från medelvärdet gränserna ligger. Välj därför μ = 0 och σ = 1. Då ligger gränserna i −1,5 och 1,5.</p></li><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för μ = 0 och σ = 1</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 0 och σ = 1</p><p>Klicka i rutan Parameter μ (1), skriv 0 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 1.</p></li><li><p class=\"facit-rubrik\">Välj Intervall och skriv gränserna −1,5 och 1,5</p><p>Klicka på knappen <strong>Intervall</strong> (3), den andra av de fyra knapparna under Intervall. Skriv -1.5 i den vänstra rutan och 1.5 i den högra (4). Tryck Enter efter varje tal. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(-1{,}5\\le X\\le 1{,}5)\\)</p><p>Efter likhetstecknet (5) står 0.8664. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-z15.png\" alt=\"Sannolikhetskalkylatorn med μ = 0 och σ = 1 och knappen Intervall. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränserna −1,5 och 1,5 och 5 svaret 0.8664.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Utanför intervallet: \\(1-P(-1{,}5\\le X\\le1{,}5)\\)</p><div class=\"facit-matte\">\\[1-0{,}8664=0{,}1336\\approx13{,}36\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13,4 % av värdena ligger mer än 1,5 standardavvikelser från medelvärdet.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 13.36,
+    "tolerans": 0.06,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Pröva med medelvärdet 0 och standardavvikelsen 1. Vilka gränser blir det då?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2322",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Vikten hos hundar av en ras är normalfördelad med medelvärdet 45 kg och standardavvikelsen 8 kg. Lena säger: ”Andelen som väger mellan 40 och 50 kg är lika stor som andelen som väger mellan 50 och 60 kg, eftersom båda intervallen är 10 kg.”</p><p>Bestäm båda andelarna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för intervallet 40–50</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 45 och σ = 8</p><p>Klicka i rutan Parameter μ (1), skriv 45 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 8.</p></li><li><p class=\"facit-rubrik\">Välj Intervall och skriv gränserna 40 och 50</p><p>Klicka på knappen <strong>Intervall</strong> (3), den andra av de fyra knapparna under Intervall. Skriv 40 i den vänstra rutan och 50 i den högra (4). Tryck Enter efter varje tal.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(40\\le X\\le 50)\\)</p><p>Efter likhetstecknet (5) står 0.4680. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-lena1.png\" alt=\"Sannolikhetskalkylatorn med μ = 45 och σ = 8 och knappen Intervall. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränserna 40 och 50 och 5 svaret 0.4680.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 45 och σ = 8 för intervallet 50–60</p><p>Klicka i rutan Parameter μ (1), skriv 45 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 8.</p></li><li><p class=\"facit-rubrik\">Välj Intervall och skriv gränserna 50 och 60</p><p>Klicka på knappen <strong>Intervall</strong> (3), den andra av de fyra knapparna under Intervall. Skriv 50 i den vänstra rutan och 60 i den högra (4). Tryck Enter efter varje tal.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(50\\le X\\le 60)\\)</p><p>Efter likhetstecknet (5) står 0.2356. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-lena2.png\" alt=\"Sannolikhetskalkylatorn med μ = 45 och σ = 8 och knappen Intervall. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränserna 50 och 60 och 5 svaret 0.2356.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Jämför: \\(P(40\\le X\\le50)\\) och \\(P(50\\le X\\le60)\\)</p><div class=\"facit-matte\">\\[46{,}8\\ \\%\\quad\\text{och}\\quad23{,}56\\ \\%\\]</div><p>Lena har fel. Intervallet 40–50 kg ligger runt medelvärdet där kurvan är högst. Där finns fler hundar än längre ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 40 och 50 kg väger cirka 46,8 % och mellan 50 och 60 kg cirka 23,6 %. Lena har fel.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      46.8,
+      23.56
+    ],
+    "tolerans": [
+      0.06,
+      0.06
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut båda andelarna. Var ligger intervallen i förhållande till medelvärdet?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "40–50 kg",
+      "50–60 kg"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "%",
+      "%"
+    ]
+  },
+  {
+    "id": "4.2323",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>På en skola finns 300 flickor och 280 pojkar i årskurs 3. Flickornas längd är normalfördelad med medelvärdet 165 cm och standardavvikelsen 6 cm. Pojkarnas längd är normalfördelad med medelvärdet 178 cm och standardavvikelsen 7 cm.</p><p>Hur många av eleverna i årskurs 3 kan förväntas vara längre än 180 cm?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för flickorna</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 165 och σ = 6</p><p>Klicka i rutan Parameter μ (1), skriv 165 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 6.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv gränsen 180</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 180 i rutan före ≤ X (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\ge 180)\\)</p><p>Efter likhetstecknet (5) står 0.0062. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-flickor.png\" alt=\"Sannolikhetskalkylatorn med μ = 165 och σ = 6 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 180 och 5 svaret 0.0062.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 178 och σ = 7 för pojkarna</p><p>Klicka i rutan Parameter μ (1), skriv 178 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 7.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv gränsen 180</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 180 i rutan före ≤ X (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\ge 180)\\)</p><p>Efter likhetstecknet (5) står 0.3875. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-pojkar.png\" alt=\"Sannolikhetskalkylatorn med μ = 178 och σ = 7 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 180 och 5 svaret 0.3875.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Antalet: andel gånger antal i varje grupp</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}0062\\cdot300+0{,}3875\\cdot280\\\\&\\approx1{,}9+108{,}5\\approx110\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 110 elever kan förväntas vara längre än 180 cm.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 110,
+    "tolerans": 1,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "elever",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut andelen för flickor och pojkar var för sig. Hur många blir det i varje grupp?</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2324",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ali springer 100 m på 12,8 s. Pojkarnas tider är normalfördelade med medelvärdet 14,0 s och standardavvikelsen 0,8 s. Bea springer på 13,9 s. Flickornas tider är normalfördelade med medelvärdet 15,2 s och standardavvikelsen 1,0 s.</p><p>Vem av dem är bäst jämfört med sin egen grupp?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för pojkarnas tider</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 14 och σ = 0,8</p><p>Klicka i rutan Parameter μ (1), skriv 14 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 0.8. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv gränsen 12,8</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 12.8 i rutan efter X ≤ (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\le 12{,}8)\\)</p><p>Efter likhetstecknet (5) står 0.0668. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-ali.png\" alt=\"Sannolikhetskalkylatorn med μ = 14 och σ = 0,8 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 12,8 och 5 svaret 0.0668.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 15,2 och σ = 1 för flickornas tider</p><p>Klicka i rutan Parameter μ (1), skriv 15.2 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 1. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt vänster och skriv gränsen 13,9</p><p>Klicka på knappen <strong>Öppet åt vänster</strong> (3), den första av de fyra knapparna under Intervall. Skriv 13.9 i rutan efter X ≤ (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\le 13{,}9)\\)</p><p>Efter likhetstecknet (5) står 0.0968. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-bea.png\" alt=\"Sannolikhetskalkylatorn med μ = 15,2 och σ = 1 och knappen Öppet åt vänster. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 13,9 och 5 svaret 0.0968.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Jämför andelarna som är snabbare: \\(P(X\\le\\text{tiden})\\)</p><div class=\"facit-matte\">\\[\\text{Ali: }6{,}68\\ \\%,\\qquad\\text{Bea: }9{,}68\\ \\%\\]</div><p>Snabbare betyder kortare tid. Färre pojkar är snabbare än Ali än flickor som är snabbare än Bea.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ali är bäst jämfört med sin grupp.</p></div>",
+    "familj": "Sannolikhet över, under och i intervall",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ali, eftersom en mindre andel av pojkarna springer snabbare än han",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Bea, eftersom hon är 1,3 s snabbare än medelvärdet och Ali bara 1,2 s",
+        "ratt": false,
+        "kommentar": "Grupperna har olika spridning. Jämför andelarna som är snabbare: 6,7 % mot 9,7 %."
+      },
+      {
+        "txt": "Ali, eftersom en mindre andel av pojkarna springer snabbare än han",
+        "ratt": true
+      },
+      {
+        "txt": "De är lika bra, eftersom båda är snabbare än medelvärdet",
+        "ratt": false,
+        "kommentar": "Båda är snabbare än medelvärdet, men olika stor andel i grupperna är ännu snabbare."
+      },
+      {
+        "txt": "Ali, eftersom han har kortare tid än Bea",
+        "ratt": false,
+        "kommentar": "Ali och Bea ska jämföras med sina egna grupper, inte med varandra."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur stor andel i varje grupp springer snabbare? Snabbare betyder kortare tid.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10"
+  },
+  {
+    "id": "4.2325",
+    "kap": 4,
+    "omr": "normalfordelning_digitala_verktyg",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En pizzeria lovar gratis pizza om hemkörningen tar mer än \\(T\\) minuter. Leveranstiden är normalfördelad med medelvärdet 32 min och standardavvikelsen 6 min. \\(T\\) ska vara ett helt antal minuter, och högst 2 % av pizzorna får bli gratis.</p><p>Bestäm det minsta möjliga värdet på \\(T\\). Hur många av 3 000 pizzor kan då förväntas bli gratis?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öppna Sannolikhetskalkylatorn för leveranstiderna</p><p>Gå till geogebra.org/classic. Klicka på menyknappen ☰ uppe till höger, välj <strong>Perspektiv</strong> och sedan <strong>Sannolikhet</strong>. Kontrollera att det står <strong>Normalfördelning</strong> i listan.</p><span class=\"fig\"><img src=\"bilder/geogebra-sannolikhet-perspektiv.png\" alt=\"GeoGebra Classic med menyn öppen. Inringat: 1 menyknappen, 2 Perspektiv, 3 Sannolikhet.\" style=\"width:100%;max-width:340px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Ange μ = 32 och σ = 6</p><p>Klicka i rutan Parameter μ (1), skriv 32 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 6.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv andelen 0,02</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 0.02 i rutan efter likhetstecknet (4) och tryck Enter. Skriv decimaltal med punkt i GeoGebra. Då räknar GeoGebra ut gränsen.</p></li><li><p class=\"facit-rubrik\">Läs av gränsen \\(x\\)</p><p>I gränsrutan (5) står 44.3225. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-pizza.png\" alt=\"Sannolikhetskalkylatorn med μ = 32 och σ = 6 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 sannolikheten 0,02 och 5 svaret 44.3225.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Högst 2 % till höger om \\(T\\): \\(P(X\\ge x)=0{,}02\\)</p><div class=\"facit-matte\">\\[x\\approx44{,}32\\]</div><p>T måste vara minst 44,32 och ett helt antal minuter, så T = 45.</p></li><li><p class=\"facit-rubrik\">Ange μ = 32 och σ = 6 för gränsen 45 min</p><p>Klicka i rutan Parameter μ (1), skriv 32 och tryck Enter. Gör sedan likadant i rutan Parameter σ (2) med 6.</p></li><li><p class=\"facit-rubrik\">Välj Öppet åt höger och skriv gränsen 45</p><p>Klicka på knappen <strong>Öppet åt höger</strong> (3), den sista av de fyra knapparna under Intervall. Skriv 45 i rutan före ≤ X (4) och tryck Enter.</p></li><li><p class=\"facit-rubrik\">Läs av andelen \\(P(X\\ge 45)\\)</p><p>Efter likhetstecknet (5) står 0.0151. GeoGebra skriver decimaltal med punkt.</p><span class=\"fig\"><img src=\"bilder/geogebra-ma2-nf2-pizzaT.png\" alt=\"Sannolikhetskalkylatorn med μ = 32 och σ = 6 och knappen Öppet åt höger. Inringat: 1 μ, 2 σ, 3 knappen, 4 gränsen 45 och 5 svaret 0.0151.\" style=\"width:100%;max-width:520px;height:auto\"/></span></li><li><p class=\"facit-rubrik\">Antalet gratis pizzor: \\(0{,}0151\\cdot3\\,000\\)</p><div class=\"facit-matte\">\\[\\approx45{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> T = 45 min. Cirka 45 av 3 000 pizzor kan förväntas bli gratis.</p></div>",
+    "familj": "Bestämma gränsvärde och percentil",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": true,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      45,
+      45.3
+    ],
+    "tolerans": [
+      0,
+      1
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm gränsen som 2 % ligger över. Vilket är det närmaste hela antalet minuter över gränsen? Räkna ut andelen över det.</p>",
+    "tillagd": "ma2 normalfördelning nivå 2-3 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "T (min)",
+      "antal gratis pizzor"
+    ],
+    "antalSvar": 2
   }
 ];

@@ -105142,5 +105142,1281 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "spel": true,
     "ledtrad": "<p>Gör regressionen. Samma tal betyder att y = x.</p>",
     "tillagd": "ma2 linjär regression 2026-12-10"
+  },
+  {
+    "id": "3.2210",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Punkterna är \\(A=(3,\\ -4)\\) och \\(B=(9,\\ 2)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Koordinatsystem med punkterna A i (3, −4) och B i (9, 2) och sträckan AB\" style=\"max-width:100%;height:auto\"><title>Koordinatsystem med punkterna A i (3, −4) och B i (9, 2) och sträckan AB</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"58.2\" y1=\"260.0\" x2=\"58.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"82.5\" y1=\"260.0\" x2=\"82.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"106.8\" y1=\"260.0\" x2=\"106.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"131.1\" y1=\"260.0\" x2=\"131.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"155.4\" y1=\"260.0\" x2=\"155.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"179.7\" y1=\"260.0\" x2=\"179.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"260.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.3\" y1=\"260.0\" x2=\"228.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"252.6\" y1=\"260.0\" x2=\"252.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"276.9\" y1=\"260.0\" x2=\"276.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"301.2\" y1=\"260.0\" x2=\"301.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"325.5\" y1=\"260.0\" x2=\"325.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"349.8\" y1=\"260.0\" x2=\"349.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"249.0\" x2=\"362.0\" y2=\"249.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"227.0\" x2=\"362.0\" y2=\"227.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"205.0\" x2=\"362.0\" y2=\"205.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"183.0\" x2=\"362.0\" y2=\"183.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"161.0\" x2=\"362.0\" y2=\"161.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"362.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"117.0\" x2=\"362.0\" y2=\"117.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"95.0\" x2=\"362.0\" y2=\"95.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"73.0\" x2=\"362.0\" y2=\"73.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"51.0\" x2=\"362.0\" y2=\"51.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"29.0\" x2=\"362.0\" y2=\"29.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"117.0\" x2=\"363.0\" y2=\"117.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,117.0 363.0,121.0 363.0,113.0\" fill=\"#203746\"/><line x1=\"82.5\" y1=\"260.0\" x2=\"82.5\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"82.5,8.0 86.5,17.0 78.4,17.0\" fill=\"#203746\"/><line x1=\"58.2\" y1=\"113.0\" x2=\"58.2\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"82.5\" y1=\"113.0\" x2=\"82.5\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"106.8\" y1=\"113.0\" x2=\"106.8\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"131.1\" y1=\"113.0\" x2=\"131.1\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"155.4\" y1=\"113.0\" x2=\"155.4\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"179.7\" y1=\"113.0\" x2=\"179.7\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"113.0\" x2=\"204.0\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"228.3\" y1=\"113.0\" x2=\"228.3\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"252.6\" y1=\"113.0\" x2=\"252.6\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"276.9\" y1=\"113.0\" x2=\"276.9\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"301.2\" y1=\"113.0\" x2=\"301.2\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"325.5\" y1=\"113.0\" x2=\"325.5\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"349.8\" y1=\"113.0\" x2=\"349.8\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.5\" y1=\"249.0\" x2=\"86.5\" y2=\"249.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.5\" y1=\"227.0\" x2=\"86.5\" y2=\"227.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.5\" y1=\"205.0\" x2=\"86.5\" y2=\"205.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.5\" y1=\"183.0\" x2=\"86.5\" y2=\"183.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.5\" y1=\"161.0\" x2=\"86.5\" y2=\"161.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.5\" y1=\"139.0\" x2=\"86.5\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.5\" y1=\"117.0\" x2=\"86.5\" y2=\"117.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.5\" y1=\"95.0\" x2=\"86.5\" y2=\"95.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.5\" y1=\"73.0\" x2=\"86.5\" y2=\"73.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.5\" y1=\"51.0\" x2=\"86.5\" y2=\"51.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"78.5\" y1=\"29.0\" x2=\"86.5\" y2=\"29.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"57.5\" y=\"241.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"57.5\" y=\"219.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"57.5\" y=\"197.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"57.5\" y=\"175.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"57.5\" y=\"153.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"57.5\" y=\"131.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"65.0\" y=\"87.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"65.0\" y=\"65.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"65.0\" y=\"43.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"65.0\" y=\"21.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"155.4,205.0 156.0,204.4 156.6,203.9 157.2,203.4 157.8,202.8 158.4,202.2 159.0,201.7 159.6,201.1 160.2,200.6 160.9,200.1 161.5,199.5 162.1,198.9 162.7,198.4 163.3,197.9 163.9,197.3 164.5,196.8 165.1,196.2 165.7,195.6 166.3,195.1 166.9,194.6 167.5,194.0 168.1,193.4 168.8,192.9 169.4,192.3 170.0,191.8 170.6,191.2 171.2,190.7 171.8,190.2 172.4,189.6 173.0,189.1 173.6,188.5 174.2,187.9 174.8,187.4 175.4,186.8 176.0,186.3 176.7,185.8 177.3,185.2 177.9,184.7 178.5,184.1 179.1,183.6 179.7,183.0 180.3,182.5 180.9,181.9 181.5,181.3 182.1,180.8 182.7,180.2 183.3,179.7 183.9,179.2 184.6,178.6 185.2,178.1 185.8,177.5 186.4,176.9 187.0,176.4 187.6,175.8 188.2,175.3 188.8,174.8 189.4,174.2 190.0,173.7 190.6,173.1 191.2,172.6 191.8,172.0 192.5,171.4 193.1,170.9 193.7,170.3 194.3,169.8 194.9,169.2 195.5,168.7 196.1,168.2 196.7,167.6 197.3,167.1 197.9,166.5 198.5,165.9 199.1,165.4 199.7,164.8 200.4,164.3 201.0,163.8 201.6,163.2 202.2,162.7 202.8,162.1 203.4,161.6 204.0,161.0 204.6,160.4 205.2,159.9 205.8,159.3 206.4,158.8 207.0,158.2 207.6,157.7 208.3,157.2 208.9,156.6 209.5,156.0 210.1,155.5 210.7,154.9 211.3,154.4 211.9,153.8 212.5,153.3 213.1,152.8 213.7,152.2 214.3,151.7 214.9,151.1 215.5,150.6 216.2,150.0 216.8,149.4 217.4,148.9 218.0,148.3 218.6,147.8 219.2,147.2 219.8,146.7 220.4,146.2 221.0,145.6 221.6,145.1 222.2,144.5 222.8,143.9 223.4,143.4 224.1,142.8 224.7,142.3 225.3,141.8 225.9,141.2 226.5,140.7 227.1,140.1 227.7,139.6 228.3,139.0 228.9,138.4 229.5,137.9 230.1,137.3 230.7,136.8 231.3,136.2 232.0,135.7 232.6,135.2 233.2,134.6 233.8,134.1 234.4,133.5 235.0,132.9 235.6,132.4 236.2,131.8 236.8,131.3 237.4,130.8 238.0,130.2 238.6,129.7 239.2,129.1 239.9,128.6 240.5,128.0 241.1,127.4 241.7,126.9 242.3,126.3 242.9,125.8 243.5,125.2 244.1,124.7 244.7,124.2 245.3,123.6 245.9,123.1 246.5,122.5 247.1,121.9 247.8,121.4 248.4,120.8 249.0,120.3 249.6,119.8 250.2,119.2 250.8,118.7 251.4,118.1 252.0,117.5 252.6,117.0 253.2,116.5 253.8,115.9 254.4,115.4 255.0,114.8 255.7,114.2 256.3,113.7 256.9,113.2 257.5,112.6 258.1,112.1 258.7,111.5 259.3,110.9 259.9,110.4 260.5,109.8 261.1,109.3 261.7,108.8 262.3,108.2 262.9,107.7 263.6,107.1 264.2,106.6 264.8,106.0 265.4,105.4 266.0,104.9 266.6,104.3 267.2,103.8 267.8,103.2 268.4,102.7 269.0,102.1 269.6,101.6 270.2,101.0 270.8,100.5 271.5,100.0 272.1,99.4 272.7,98.8 273.3,98.3 273.9,97.8 274.5,97.2 275.1,96.7 275.7,96.1 276.3,95.6 276.9,95.0 277.5,94.4 278.1,93.9 278.7,93.4 279.4,92.8 280.0,92.2 280.6,91.7 281.2,91.1 281.8,90.6 282.4,90.1 283.0,89.5 283.6,88.9 284.2,88.4 284.8,87.9 285.4,87.3 286.0,86.8 286.6,86.2 287.3,85.6 287.9,85.1 288.5,84.6 289.1,84.0 289.7,83.4 290.3,82.9 290.9,82.4 291.5,81.8 292.1,81.2 292.7,80.7 293.3,80.1 293.9,79.6 294.5,79.1 295.2,78.5 295.8,77.9 296.4,77.4 297.0,76.9 297.6,76.3 298.2,75.8 298.8,75.2 299.4,74.6 300.0,74.1 300.6,73.6 301.2,73.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"155.4\" cy=\"205.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"163.4\" y=\"219.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"301.2\" cy=\"73.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"293.2\" y=\"65.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><rect x=\"100.8\" y=\"123.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"125.1\" y=\"123.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"149.4\" y=\"123.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"173.7\" y=\"123.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"198.0\" y=\"123.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"222.3\" y=\"96.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"270.9\" y=\"123.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"295.2\" y=\"123.0\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"315.5\" y=\"123.0\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"339.8\" y=\"123.0\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><text x=\"106.8\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"131.1\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"155.4\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"179.7\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"204.0\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"228.3\" y=\"108.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"276.9\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"301.2\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><text x=\"325.5\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"349.8\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">11</text><text x=\"74.5\" y=\"253.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><text x=\"74.5\" y=\"231.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><text x=\"74.5\" y=\"209.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"74.5\" y=\"187.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"74.5\" y=\"165.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"74.5\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"74.5\" y=\"99.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"74.5\" y=\"77.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"74.5\" y=\"55.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"74.5\" y=\"33.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"370.0\" y=\"108.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"91.5\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm mittpunkten på sträckan \\(AB\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><p>Mittpunkten har medelvärdet av x-koordinaterna och medelvärdet av y-koordinaterna.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(A=(3,\\ -4)\\) och \\(B=(9,\\ 2)\\)</p><div class=\"facit-matte\">\\[x=\\frac{3+9}{2}=6,\\qquad y=\\frac{-4+2}{2}=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mittpunkten är \\((6,\\ -1)\\).</p></div>",
+    "familj": "Mittpunktsformeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      6,
+      -1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ta medelvärdet av x-koordinaterna och av y-koordinaterna.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x-koordinat",
+      "y-koordinat"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.2211",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Punkterna är \\(A=(-5,\\ -3)\\) och \\(B=(-5,\\ 6)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Koordinatsystem med punkterna A i (−5, −3) och B i (−5, 6) på en linje parallell med y-axeln\" style=\"max-width:100%;height:auto\"><title>Koordinatsystem med punkterna A i (−5, −3) och B i (−5, 6) på en linje parallell med y-axeln</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"61.8\" y1=\"260.0\" x2=\"61.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"93.4\" y1=\"260.0\" x2=\"93.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"125.0\" y1=\"260.0\" x2=\"125.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"156.6\" y1=\"260.0\" x2=\"156.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"188.2\" y1=\"260.0\" x2=\"188.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"219.8\" y1=\"260.0\" x2=\"219.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"251.4\" y1=\"260.0\" x2=\"251.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"283.0\" y1=\"260.0\" x2=\"283.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"314.6\" y1=\"260.0\" x2=\"314.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"346.2\" y1=\"260.0\" x2=\"346.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"249.9\" x2=\"362.0\" y2=\"249.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"229.8\" x2=\"362.0\" y2=\"229.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"209.6\" x2=\"362.0\" y2=\"209.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"189.4\" x2=\"362.0\" y2=\"189.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"169.2\" x2=\"362.0\" y2=\"169.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"149.1\" x2=\"362.0\" y2=\"149.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"128.9\" x2=\"362.0\" y2=\"128.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"108.8\" x2=\"362.0\" y2=\"108.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"88.6\" x2=\"362.0\" y2=\"88.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"68.4\" x2=\"362.0\" y2=\"68.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"48.2\" x2=\"362.0\" y2=\"48.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"28.1\" x2=\"362.0\" y2=\"28.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"169.2\" x2=\"363.0\" y2=\"169.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,169.2 363.0,173.3 363.0,165.2\" fill=\"#203746\"/><line x1=\"283.0\" y1=\"260.0\" x2=\"283.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"283.0,8.0 287.1,17.0 278.9,17.0\" fill=\"#203746\"/><line x1=\"61.8\" y1=\"165.2\" x2=\"61.8\" y2=\"173.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"93.4\" y1=\"165.2\" x2=\"93.4\" y2=\"173.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"125.0\" y1=\"165.2\" x2=\"125.0\" y2=\"173.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"156.6\" y1=\"165.2\" x2=\"156.6\" y2=\"173.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"188.2\" y1=\"165.2\" x2=\"188.2\" y2=\"173.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"219.8\" y1=\"165.2\" x2=\"219.8\" y2=\"173.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"251.4\" y1=\"165.2\" x2=\"251.4\" y2=\"173.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"283.0\" y1=\"165.2\" x2=\"283.0\" y2=\"173.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"314.6\" y1=\"165.2\" x2=\"314.6\" y2=\"173.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"346.2\" y1=\"165.2\" x2=\"346.2\" y2=\"173.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"249.9\" x2=\"287.0\" y2=\"249.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"229.8\" x2=\"287.0\" y2=\"229.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"209.6\" x2=\"287.0\" y2=\"209.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"189.4\" x2=\"287.0\" y2=\"189.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"169.2\" x2=\"287.0\" y2=\"169.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"149.1\" x2=\"287.0\" y2=\"149.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"128.9\" x2=\"287.0\" y2=\"128.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"108.8\" x2=\"287.0\" y2=\"108.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"88.6\" x2=\"287.0\" y2=\"88.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"68.4\" x2=\"287.0\" y2=\"68.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"48.2\" x2=\"287.0\" y2=\"48.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"279.0\" y1=\"28.1\" x2=\"287.0\" y2=\"28.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"258.0\" y=\"241.9\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"258.0\" y=\"221.8\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"258.0\" y=\"201.6\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"258.0\" y=\"181.4\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"265.5\" y=\"141.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"265.5\" y=\"120.9\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"265.5\" y=\"100.8\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"265.5\" y=\"80.6\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"265.5\" y=\"60.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"265.5\" y=\"40.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"265.5\" y=\"20.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"124.9,229.8 124.9,229.0 124.9,228.2 124.9,227.5 124.9,226.7 124.9,226.0 124.9,225.2 124.9,224.5 124.9,223.7 124.9,222.9 124.9,222.2 124.9,221.4 124.9,220.7 124.9,219.9 124.9,219.2 124.9,218.4 124.9,217.6 124.9,216.9 124.9,216.1 124.9,215.4 124.9,214.6 124.9,213.9 124.9,213.1 124.9,212.4 124.9,211.6 124.9,210.8 124.9,210.1 124.9,209.3 124.9,208.6 124.9,207.8 124.9,207.1 124.9,206.3 124.9,205.6 124.9,204.8 124.9,204.0 124.9,203.3 124.9,202.5 124.9,201.8 124.9,201.0 124.9,200.3 124.9,199.5 124.9,198.7 124.9,198.0 124.9,197.2 124.9,196.5 124.9,195.7 124.9,195.0 124.9,194.2 124.9,193.4 124.9,192.7 124.9,191.9 124.9,191.2 124.9,190.4 124.9,189.7 124.9,188.9 124.9,188.2 124.9,187.4 124.9,186.6 124.9,185.9 124.9,185.1 124.9,184.4 124.9,183.6 124.9,182.9 124.9,182.1 124.9,181.4 124.9,180.6 124.9,179.8 124.9,179.1 124.9,178.3 124.9,177.6 124.9,176.8 124.9,176.1 124.9,175.3 124.9,174.5 124.9,173.8 124.9,173.0 124.9,172.3 124.9,171.5 125.0,170.8 125.0,170.0 125.0,169.2 125.0,168.5 125.0,167.7 125.0,167.0 125.0,166.2 125.0,165.5 125.0,164.7 125.0,164.0 125.0,163.2 125.0,162.4 125.0,161.7 125.0,160.9 125.0,160.2 125.0,159.4 125.0,158.7 125.0,157.9 125.0,157.1 125.0,156.4 125.0,155.6 125.0,154.9 125.0,154.1 125.0,153.4 125.0,152.6 125.0,151.9 125.0,151.1 125.0,150.3 125.0,149.6 125.0,148.8 125.0,148.1 125.0,147.3 125.0,146.6 125.0,145.8 125.0,145.1 125.0,144.3 125.0,143.5 125.0,142.8 125.0,142.0 125.0,141.3 125.0,140.5 125.0,139.8 125.0,139.0 125.0,138.2 125.0,137.5 125.0,136.7 125.0,136.0 125.0,135.2 125.0,134.5 125.0,133.7 125.0,132.9 125.0,132.2 125.0,131.4 125.0,130.7 125.0,129.9 125.0,129.2 125.0,128.4 125.0,127.7 125.0,126.9 125.0,126.1 125.0,125.4 125.0,124.6 125.0,123.9 125.0,123.1 125.0,122.4 125.0,121.6 125.0,120.9 125.0,120.1 125.0,119.3 125.0,118.6 125.0,117.8 125.0,117.1 125.0,116.3 125.0,115.6 125.0,114.8 125.0,114.0 125.0,113.3 125.0,112.5 125.0,111.8 125.0,111.0 125.0,110.3 125.0,109.5 125.0,108.7 125.0,108.0 125.0,107.2 125.1,106.5 125.1,105.7 125.1,105.0 125.1,104.2 125.1,103.5 125.1,102.7 125.1,101.9 125.1,101.2 125.1,100.4 125.1,99.7 125.1,98.9 125.1,98.2 125.1,97.4 125.1,96.6 125.1,95.9 125.1,95.1 125.1,94.4 125.1,93.6 125.1,92.9 125.1,92.1 125.1,91.4 125.1,90.6 125.1,89.8 125.1,89.1 125.1,88.3 125.1,87.6 125.1,86.8 125.1,86.1 125.1,85.3 125.1,84.5 125.1,83.8 125.1,83.0 125.1,82.3 125.1,81.5 125.1,80.8 125.1,80.0 125.1,79.3 125.1,78.5 125.1,77.7 125.1,77.0 125.1,76.2 125.1,75.5 125.1,74.7 125.1,74.0 125.1,73.2 125.1,72.4 125.1,71.7 125.1,70.9 125.1,70.2 125.1,69.4 125.1,68.7 125.1,67.9 125.1,67.2 125.1,66.4 125.1,65.6 125.1,64.9 125.1,64.1 125.1,63.4 125.1,62.6 125.1,61.9 125.1,61.1 125.1,60.4 125.1,59.6 125.1,58.8 125.1,58.1 125.1,57.3 125.1,56.6 125.1,55.8 125.1,55.1 125.1,54.3 125.1,53.5 125.1,52.8 125.1,52.0 125.1,51.3 125.1,50.5 125.1,49.8 125.1,49.0 125.1,48.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"125.0\" cy=\"229.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"133.0\" y=\"234.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"125.0\" cy=\"48.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"133.0\" y=\"53.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><rect x=\"51.8\" y=\"175.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"83.4\" y=\"175.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"146.6\" y=\"175.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"178.2\" y=\"175.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"209.8\" y=\"175.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"308.6\" y=\"175.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"340.2\" y=\"175.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"61.8\" y=\"187.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−7</text><text x=\"93.4\" y=\"187.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><text x=\"156.6\" y=\"187.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"188.2\" y=\"187.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"219.8\" y=\"187.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"314.6\" y=\"187.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"346.2\" y=\"187.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"275.0\" y=\"254.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"275.0\" y=\"234.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"275.0\" y=\"214.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"275.0\" y=\"193.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"275.0\" y=\"153.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"275.0\" y=\"133.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"275.0\" y=\"113.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"275.0\" y=\"93.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"275.0\" y=\"72.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"275.0\" y=\"52.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"275.0\" y=\"32.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"370.0\" y=\"160.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"292.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm avståndet \\(AB\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma \\(x\\)-koordinat: sträckan är parallell med \\(y\\)-axeln</p><p>Då är avståndet skillnaden mellan y-koordinaterna.</p></li><li><p class=\"facit-rubrik\">Avståndet \\(d=|y_2-y_1|\\)</p><div class=\"facit-matte\">\\[d=6-(-3)=9\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><p>Avståndsformeln ger samma sak:</p><div class=\"facit-matte\">\\[d=\\sqrt{0^2+9^2}=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 9 längdenheter.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Punkterna har samma x-koordinat. Räkna rutorna mellan dem.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2212",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm avståndet från origo till punkten \\(P=(-20,\\ 21)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><p>Origo är \\((0,\\ 0)\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\((0,\\ 0)\\) och \\((-20,\\ 21)\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{(-20-0)^2+(21-0)^2}=\\sqrt{400+441}=\\sqrt{841}=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 29 längdenheter.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 29,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Origo är punkten (0, 0). Kvadrera båda koordinaterna.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2213",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Punkterna är \\(A=(2,\\ 7)\\) och \\(B=(10,\\ 3)\\).</p><p>Vilket uttryck ger \\(x\\)-koordinaten för mittpunkten på sträckan \\(AB\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><p>x-koordinaten är medelvärdet av x-koordinaterna.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x_1=2\\) och \\(x_2=10\\)</p><div class=\"facit-matte\">\\[\\frac{2+10}{2}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2+10}{2}\\) ger x-koordinaten, som är 6.</p></div>",
+    "familj": "Mittpunktsformeln",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\dfrac{2+10}{2}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(\\dfrac{10-2}{2}\\)",
+        "ratt": false,
+        "kommentar": "Det är halva avståndet i x-led, 4. Mittpunkten ligger 4 steg från A, vid 2 + 4."
+      },
+      {
+        "txt": "\\(\\dfrac{2+10}{2}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(2+10\\)",
+        "ratt": false,
+        "kommentar": "Summan måste delas med 2 för att ge medelvärdet."
+      },
+      {
+        "txt": "\\(\\dfrac{7+3}{2}\\)",
+        "ratt": false,
+        "kommentar": "Det är medelvärdet av y-koordinaterna, som ger mittpunktens y-koordinat."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Mittpunkten ligger mitt emellan. Hur räknar man ut ett medelvärde?</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2214",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Punkterna är \\(A=(1,\\ 2)\\) och \\(B=(4,\\ 6)\\).</p><p>Vilken beräkning ger avståndet \\(AB\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><p>Kvadrera skillnaderna i x-led och y-led, addera och dra roten ur.</p></li><li><p class=\"facit-rubrik\">Sätt in punkterna</p><div class=\"facit-matte\">\\[\\sqrt{(4-1)^2+(6-2)^2}=\\sqrt{9+16}=\\sqrt{25}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rätt beräkning är \\(\\sqrt{(4-1)^2+(6-2)^2}\\).</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\sqrt{(4-1)^2+(6-2)^2}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\((4-1)+(6-2)\\)",
+        "ratt": false,
+        "kommentar": "Det är vägen längs rutnätet, 3 + 4 = 7. Det raka avståndet är kortare."
+      },
+      {
+        "txt": "\\(\\sqrt{(4-1)+(6-2)}\\)",
+        "ratt": false,
+        "kommentar": "Skillnaderna måste kvadreras innan de adderas."
+      },
+      {
+        "txt": "\\(\\sqrt{(4-1)^2+(6-2)^2}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\sqrt{(4+1)^2+(6+2)^2}\\)",
+        "ratt": false,
+        "kommentar": "Man ska subtrahera koordinaterna, inte addera dem."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Avståndsformeln bygger på Pythagoras sats.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2215",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Två scouter står på en karta i punkterna \\((-6,\\ 3)\\) och \\((4,\\ -5)\\). De ska mötas mitt emellan sig.</p><p>Bestäm koordinaterna för mötesplatsen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><p>Mötesplatsen är mittpunkten på sträckan mellan scouterna.</p></li><li><p class=\"facit-rubrik\">Sätt in \\((-6,\\ 3)\\) och \\((4,\\ -5)\\)</p><div class=\"facit-matte\">\\[x=\\frac{-6+4}{2}=-1,\\qquad y=\\frac{3+(-5)}{2}=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mötesplatsen är \\((-1,\\ -1)\\).</p></div>",
+    "familj": "Mittpunktsformeln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      -1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Mitt emellan = mittpunkten. Ta medelvärdena.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x-koordinat",
+      "y-koordinat"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.2216",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Lisa simmar rakt över en sjö från punkten \\((2,\\ 3)\\) till punkten \\((26,\\ 13)\\). Enheten är meter.</p><p>Hur långt simmar hon?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><p>Sträckan är det raka avståndet mellan punkterna.</p></li><li><p class=\"facit-rubrik\">Sätt in \\((2,\\ 3)\\) och \\((26,\\ 13)\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{(26-2)^2+(13-3)^2}=\\sqrt{24^2+10^2}=\\sqrt{576+100}=\\sqrt{676}=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lisa simmar 26 m.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 26,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Räkna skillnaden i x-led och i y-led först.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2217",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Punkterna är \\(A=(-3,\\ 5)\\) och \\(B=(-3,\\ -9)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Koordinatsystem med punkterna A i (−3, 5) och B i (−3, −9) på en linje parallell med y-axeln\" style=\"max-width:100%;height:auto\"><title>Koordinatsystem med punkterna A i (−3, 5) och B i (−3, −9) på en linje parallell med y-axeln</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"63.6\" y1=\"260.0\" x2=\"63.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"260.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"133.8\" y1=\"260.0\" x2=\"133.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"168.9\" y1=\"260.0\" x2=\"168.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"260.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"239.1\" y1=\"260.0\" x2=\"239.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"274.2\" y1=\"260.0\" x2=\"274.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"260.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"344.4\" y1=\"260.0\" x2=\"344.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"253.3\" x2=\"362.0\" y2=\"253.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"226.4\" x2=\"362.0\" y2=\"226.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.5\" x2=\"362.0\" y2=\"199.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"172.6\" x2=\"362.0\" y2=\"172.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"145.7\" x2=\"362.0\" y2=\"145.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"118.8\" x2=\"362.0\" y2=\"118.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"91.9\" x2=\"362.0\" y2=\"91.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"65.1\" x2=\"362.0\" y2=\"65.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"38.2\" x2=\"362.0\" y2=\"38.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"118.8\" x2=\"363.0\" y2=\"118.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,118.8 363.0,122.9 363.0,114.8\" fill=\"#203746\"/><line x1=\"274.2\" y1=\"260.0\" x2=\"274.2\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"274.2,8.0 278.3,17.0 270.2,17.0\" fill=\"#203746\"/><line x1=\"63.6\" y1=\"114.8\" x2=\"63.6\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"98.7\" y1=\"114.8\" x2=\"98.7\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"133.8\" y1=\"114.8\" x2=\"133.8\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"168.9\" y1=\"114.8\" x2=\"168.9\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"114.8\" x2=\"204.0\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"239.1\" y1=\"114.8\" x2=\"239.1\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"274.2\" y1=\"114.8\" x2=\"274.2\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"309.3\" y1=\"114.8\" x2=\"309.3\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"344.4\" y1=\"114.8\" x2=\"344.4\" y2=\"122.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.2\" y1=\"253.3\" x2=\"278.2\" y2=\"253.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.2\" y1=\"226.4\" x2=\"278.2\" y2=\"226.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.2\" y1=\"199.5\" x2=\"278.2\" y2=\"199.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.2\" y1=\"172.6\" x2=\"278.2\" y2=\"172.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.2\" y1=\"145.7\" x2=\"278.2\" y2=\"145.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.2\" y1=\"118.8\" x2=\"278.2\" y2=\"118.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.2\" y1=\"91.9\" x2=\"278.2\" y2=\"91.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.2\" y1=\"65.1\" x2=\"278.2\" y2=\"65.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"270.2\" y1=\"38.2\" x2=\"278.2\" y2=\"38.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"241.7\" y=\"245.3\" width=\"26.5\" height=\"16\" fill=\"#fff\"/><rect x=\"249.2\" y=\"218.4\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"249.2\" y=\"191.5\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"249.2\" y=\"164.6\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"249.2\" y=\"137.7\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"256.7\" y=\"83.9\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"256.7\" y=\"57.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"256.7\" y=\"30.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"168.7,51.6 168.7,52.4 168.7,53.2 168.7,54.0 168.7,54.7 168.7,55.5 168.7,56.3 168.7,57.1 168.7,57.9 168.7,58.7 168.7,59.5 168.7,60.2 168.7,61.0 168.7,61.8 168.7,62.6 168.8,63.4 168.8,64.2 168.8,64.9 168.8,65.7 168.8,66.5 168.8,67.3 168.8,68.1 168.8,68.9 168.8,69.6 168.8,70.4 168.8,71.2 168.8,72.0 168.8,72.8 168.8,73.6 168.8,74.4 168.8,75.1 168.8,75.9 168.8,76.7 168.8,77.5 168.8,78.3 168.8,79.1 168.8,79.8 168.8,80.6 168.8,81.4 168.8,82.2 168.8,83.0 168.8,83.8 168.8,84.5 168.8,85.3 168.8,86.1 168.8,86.9 168.8,87.7 168.8,88.5 168.8,89.3 168.8,90.0 168.8,90.8 168.8,91.6 168.8,92.4 168.8,93.2 168.8,94.0 168.8,94.7 168.8,95.5 168.8,96.3 168.8,97.1 168.8,97.9 168.8,98.7 168.8,99.5 168.8,100.2 168.8,101.0 168.8,101.8 168.8,102.6 168.8,103.4 168.8,104.2 168.8,104.9 168.8,105.7 168.8,106.5 168.8,107.3 168.8,108.1 168.8,108.9 168.8,109.6 168.8,110.4 168.8,111.2 168.8,112.0 168.8,112.8 168.8,113.6 168.8,114.4 168.8,115.1 168.8,115.9 168.8,116.7 168.8,117.5 168.8,118.3 168.8,119.1 168.8,119.8 168.8,120.6 168.8,121.4 168.8,122.2 168.9,123.0 168.9,123.8 168.9,124.5 168.9,125.3 168.9,126.1 168.9,126.9 168.9,127.7 168.9,128.5 168.9,129.3 168.9,130.0 168.9,130.8 168.9,131.6 168.9,132.4 168.9,133.2 168.9,134.0 168.9,134.7 168.9,135.5 168.9,136.3 168.9,137.1 168.9,137.9 168.9,138.7 168.9,139.4 168.9,140.2 168.9,141.0 168.9,141.8 168.9,142.6 168.9,143.4 168.9,144.2 168.9,144.9 168.9,145.7 168.9,146.5 168.9,147.3 168.9,148.1 168.9,148.9 168.9,149.6 168.9,150.4 168.9,151.2 168.9,152.0 168.9,152.8 168.9,153.6 168.9,154.3 168.9,155.1 168.9,155.9 168.9,156.7 168.9,157.5 168.9,158.3 168.9,159.1 168.9,159.8 168.9,160.6 168.9,161.4 168.9,162.2 168.9,163.0 168.9,163.8 168.9,164.5 168.9,165.3 168.9,166.1 168.9,166.9 168.9,167.7 168.9,168.5 168.9,169.3 168.9,170.0 168.9,170.8 168.9,171.6 168.9,172.4 168.9,173.2 168.9,174.0 168.9,174.7 168.9,175.5 168.9,176.3 168.9,177.1 168.9,177.9 168.9,178.7 168.9,179.4 168.9,180.2 168.9,181.0 168.9,181.8 169.0,182.6 169.0,183.4 169.0,184.2 169.0,184.9 169.0,185.7 169.0,186.5 169.0,187.3 169.0,188.1 169.0,188.9 169.0,189.6 169.0,190.4 169.0,191.2 169.0,192.0 169.0,192.8 169.0,193.6 169.0,194.3 169.0,195.1 169.0,195.9 169.0,196.7 169.0,197.5 169.0,198.3 169.0,199.1 169.0,199.8 169.0,200.6 169.0,201.4 169.0,202.2 169.0,203.0 169.0,203.8 169.0,204.5 169.0,205.3 169.0,206.1 169.0,206.9 169.0,207.7 169.0,208.5 169.0,209.2 169.0,210.0 169.0,210.8 169.0,211.6 169.0,212.4 169.0,213.2 169.0,214.0 169.0,214.7 169.0,215.5 169.0,216.3 169.0,217.1 169.0,217.9 169.0,218.7 169.0,219.4 169.0,220.2 169.0,221.0 169.0,221.8 169.0,222.6 169.0,223.4 169.0,224.1 169.0,224.9 169.0,225.7 169.0,226.5 169.0,227.3 169.0,228.1 169.0,228.9 169.0,229.6 169.0,230.4 169.0,231.2 169.0,232.0 169.0,232.8 169.0,233.6 169.0,234.3 169.0,235.1 169.0,235.9 169.0,236.7 169.0,237.5 169.0,238.3 169.0,239.0 169.0,239.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"168.9\" cy=\"51.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"176.9\" y=\"56.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"168.9\" cy=\"239.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"176.9\" y=\"244.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><rect x=\"53.6\" y=\"124.8\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"88.7\" y=\"124.8\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"123.8\" y=\"124.8\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"194.0\" y=\"124.8\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"303.3\" y=\"124.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"338.4\" y=\"124.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"63.6\" y=\"136.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><text x=\"98.7\" y=\"136.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><text x=\"133.8\" y=\"136.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"204.0\" y=\"136.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"309.3\" y=\"136.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"344.4\" y=\"136.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"266.2\" y=\"257.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−10</text><text x=\"266.2\" y=\"230.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−8</text><text x=\"266.2\" y=\"204.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><text x=\"266.2\" y=\"177.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"266.2\" y=\"150.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"266.2\" y=\"96.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"266.2\" y=\"69.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"266.2\" y=\"42.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"370.0\" y=\"109.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"283.2\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm mittpunkten på sträckan \\(AB\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><p>Båda punkterna har x-koordinaten −3, så mittpunkten har det också.</p></li><li><p class=\"facit-rubrik\">Medelvärdet av \\(y\\)-koordinaterna</p><div class=\"facit-matte\">\\[y=\\frac{5+(-9)}{2}=\\frac{-4}{2}=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mittpunkten är \\((-3,\\ -2)\\).</p></div>",
+    "familj": "Mittpunktsformeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -3,
+      -2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vilken x-koordinat har punkterna? Ta medelvärdet av y-koordinaterna.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x-koordinat",
+      "y-koordinat"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.2218",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Punkterna \\(A\\) och \\(B\\) finns i koordinatsystemet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Koordinatsystem med punkterna A och B och sträckan mellan dem. A ligger i (−2, −1) och B i (4, 3).\" style=\"max-width:100%;height:auto\"><title>Koordinatsystem med punkterna A och B och sträckan mellan dem. A ligger i (−2, −1) och B i (4, 3).</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"60.4\" y1=\"260.0\" x2=\"60.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"89.1\" y1=\"260.0\" x2=\"89.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"117.8\" y1=\"260.0\" x2=\"117.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"146.5\" y1=\"260.0\" x2=\"146.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"175.3\" y1=\"260.0\" x2=\"175.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"260.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"232.7\" y1=\"260.0\" x2=\"232.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"261.5\" y1=\"260.0\" x2=\"261.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"290.2\" y1=\"260.0\" x2=\"290.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"318.9\" y1=\"260.0\" x2=\"318.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"347.6\" y1=\"260.0\" x2=\"347.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"246.6\" x2=\"362.0\" y2=\"246.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"362.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.8\" x2=\"362.0\" y2=\"192.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"165.9\" x2=\"362.0\" y2=\"165.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"362.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"112.1\" x2=\"362.0\" y2=\"112.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"85.2\" x2=\"362.0\" y2=\"85.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"362.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"31.4\" x2=\"362.0\" y2=\"31.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"165.9\" x2=\"363.0\" y2=\"165.9\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,165.9 363.0,169.9 363.0,161.8\" fill=\"#203746\"/><line x1=\"175.3\" y1=\"260.0\" x2=\"175.3\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"175.3,8.0 179.3,17.0 171.2,17.0\" fill=\"#203746\"/><line x1=\"60.4\" y1=\"161.9\" x2=\"60.4\" y2=\"169.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"89.1\" y1=\"161.9\" x2=\"89.1\" y2=\"169.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"117.8\" y1=\"161.9\" x2=\"117.8\" y2=\"169.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"146.5\" y1=\"161.9\" x2=\"146.5\" y2=\"169.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.3\" y1=\"161.9\" x2=\"175.3\" y2=\"169.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"161.9\" x2=\"204.0\" y2=\"169.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"232.7\" y1=\"161.9\" x2=\"232.7\" y2=\"169.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"261.5\" y1=\"161.9\" x2=\"261.5\" y2=\"169.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"290.2\" y1=\"161.9\" x2=\"290.2\" y2=\"169.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"318.9\" y1=\"161.9\" x2=\"318.9\" y2=\"169.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"347.6\" y1=\"161.9\" x2=\"347.6\" y2=\"169.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"171.3\" y1=\"246.6\" x2=\"179.3\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"171.3\" y1=\"219.7\" x2=\"179.3\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"171.3\" y1=\"192.8\" x2=\"179.3\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"171.3\" y1=\"165.9\" x2=\"179.3\" y2=\"165.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"171.3\" y1=\"139.0\" x2=\"179.3\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"171.3\" y1=\"112.1\" x2=\"179.3\" y2=\"112.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"171.3\" y1=\"85.2\" x2=\"179.3\" y2=\"85.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"171.3\" y1=\"58.3\" x2=\"179.3\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"171.3\" y1=\"31.4\" x2=\"179.3\" y2=\"31.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"150.3\" y=\"238.6\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"150.3\" y=\"211.7\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"150.3\" y=\"184.8\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"157.8\" y=\"131.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"157.8\" y=\"104.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"157.8\" y=\"77.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"157.8\" y=\"50.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"157.8\" y=\"23.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"117.8,192.8 118.5,192.3 119.3,191.9 120.0,191.4 120.7,191.0 121.4,190.5 122.1,190.1 122.8,189.6 123.6,189.2 124.3,188.7 125.0,188.3 125.7,187.8 126.4,187.4 127.2,187.0 127.9,186.5 128.6,186.1 129.3,185.6 130.0,185.2 130.7,184.7 131.5,184.3 132.2,183.8 132.9,183.4 133.6,182.9 134.3,182.5 135.1,182.0 135.8,181.6 136.5,181.1 137.2,180.7 137.9,180.2 138.6,179.8 139.4,179.3 140.1,178.9 140.8,178.4 141.5,178.0 142.2,177.5 143.0,177.1 143.7,176.6 144.4,176.2 145.1,175.7 145.8,175.3 146.5,174.9 147.3,174.4 148.0,174.0 148.7,173.5 149.4,173.1 150.1,172.6 150.9,172.2 151.6,171.7 152.3,171.3 153.0,170.8 153.7,170.4 154.4,169.9 155.2,169.5 155.9,169.0 156.6,168.6 157.3,168.1 158.0,167.7 158.8,167.2 159.5,166.8 160.2,166.3 160.9,165.9 161.6,165.4 162.3,165.0 163.1,164.5 163.8,164.1 164.5,163.6 165.2,163.2 165.9,162.8 166.7,162.3 167.4,161.9 168.1,161.4 168.8,161.0 169.5,160.5 170.2,160.1 171.0,159.6 171.7,159.2 172.4,158.7 173.1,158.3 173.8,157.8 174.6,157.4 175.3,156.9 176.0,156.5 176.7,156.0 177.4,155.6 178.1,155.1 178.9,154.7 179.6,154.2 180.3,153.8 181.0,153.3 181.7,152.9 182.5,152.4 183.2,152.0 183.9,151.5 184.6,151.1 185.3,150.7 186.0,150.2 186.8,149.8 187.5,149.3 188.2,148.9 188.9,148.4 189.6,148.0 190.4,147.5 191.1,147.1 191.8,146.6 192.5,146.2 193.2,145.7 193.9,145.3 194.7,144.8 195.4,144.4 196.1,143.9 196.8,143.5 197.5,143.0 198.3,142.6 199.0,142.1 199.7,141.7 200.4,141.2 201.1,140.8 201.8,140.3 202.6,139.9 203.3,139.4 204.0,139.0 204.7,138.6 205.4,138.1 206.2,137.7 206.9,137.2 207.6,136.8 208.3,136.3 209.0,135.9 209.7,135.4 210.5,135.0 211.2,134.5 211.9,134.1 212.6,133.6 213.3,133.2 214.1,132.7 214.8,132.3 215.5,131.8 216.2,131.4 216.9,130.9 217.6,130.5 218.4,130.0 219.1,129.6 219.8,129.1 220.5,128.7 221.2,128.2 222.0,127.8 222.7,127.3 223.4,126.9 224.1,126.5 224.8,126.0 225.5,125.6 226.3,125.1 227.0,124.7 227.7,124.2 228.4,123.8 229.1,123.3 229.9,122.9 230.6,122.4 231.3,122.0 232.0,121.5 232.7,121.1 233.4,120.6 234.2,120.2 234.9,119.7 235.6,119.3 236.3,118.8 237.0,118.4 237.8,117.9 238.5,117.5 239.2,117.0 239.9,116.6 240.6,116.1 241.3,115.7 242.1,115.2 242.8,114.8 243.5,114.4 244.2,113.9 244.9,113.5 245.7,113.0 246.4,112.6 247.1,112.1 247.8,111.7 248.5,111.2 249.2,110.8 250.0,110.3 250.7,109.9 251.4,109.4 252.1,109.0 252.8,108.5 253.6,108.1 254.3,107.6 255.0,107.2 255.7,106.7 256.4,106.3 257.1,105.8 257.9,105.4 258.6,104.9 259.3,104.5 260.0,104.0 260.7,103.6 261.5,103.1 262.2,102.7 262.9,102.3 263.6,101.8 264.3,101.4 265.0,100.9 265.8,100.5 266.5,100.0 267.2,99.6 267.9,99.1 268.6,98.7 269.4,98.2 270.1,97.8 270.8,97.3 271.5,96.9 272.2,96.4 272.9,96.0 273.7,95.5 274.4,95.1 275.1,94.6 275.8,94.2 276.5,93.7 277.3,93.3 278.0,92.8 278.7,92.4 279.4,91.9 280.1,91.5 280.8,91.0 281.6,90.6 282.3,90.2 283.0,89.7 283.7,89.3 284.4,88.8 285.2,88.4 285.9,87.9 286.6,87.5 287.3,87.0 288.0,86.6 288.7,86.1 289.5,85.7 290.2,85.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"117.8\" cy=\"192.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"109.8\" y=\"208.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"290.2\" cy=\"85.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"298.2\" y=\"79.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><rect x=\"50.4\" y=\"171.9\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"79.1\" y=\"171.9\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"107.8\" y=\"144.9\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"198.0\" y=\"171.9\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"226.7\" y=\"171.9\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"255.5\" y=\"171.9\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"284.2\" y=\"171.9\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"312.9\" y=\"171.9\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"341.6\" y=\"171.9\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"60.4\" y=\"183.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"89.1\" y=\"183.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"117.8\" y=\"156.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"204.0\" y=\"183.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"232.7\" y=\"183.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"261.5\" y=\"183.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"290.2\" y=\"183.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"318.9\" y=\"183.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"347.6\" y=\"183.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"167.3\" y=\"251.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"167.3\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"167.3\" y=\"197.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"167.3\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"167.3\" y=\"116.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"167.3\" y=\"89.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"167.3\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"167.3\" y=\"35.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"370.0\" y=\"156.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"184.3\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm avståndet \\(AB\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av koordinaterna</p><p>\\(A=(-2,\\ -1)\\) och \\(B=(4,\\ 3)\\).</p></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{(4-(-2))^2+(3-(-1))^2}=\\sqrt{6^2+4^2}=\\sqrt{52}\\approx7{,}21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är \\(\\sqrt{52}\\approx7{,}21\\) längdenheter.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 7.21,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Läs av punkterna. Hur långt är det i x-led och i y-led?</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2219",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm mittpunkten på sträckan mellan \\(A=(1,\\ 4)\\) och \\(B=(6,\\ -3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[x=\\frac{1+6}{2}=\\frac{7}{2}=3{,}5,\\qquad y=\\frac{4+(-3)}{2}=\\frac{1}{2}=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Mittpunkten behöver inte ligga på ett rutkryss</p><p>Koordinaterna blir decimaltal när summan är udda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mittpunkten har x-koordinaten 3,5 och y-koordinaten 0,5.</p></div>",
+    "familj": "Mittpunktsformeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3.5,
+      0.5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Ta medelvärdena. Det kan bli decimaltal.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x-koordinat",
+      "y-koordinat"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.2220",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm avståndet mellan \\(A=(-7,\\ -2)\\) och \\(B=(5,\\ -2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma \\(y\\)-koordinat: avståndet är \\(|x_2-x_1|\\)</p><div class=\"facit-matte\">\\[d=5-(-7)=12\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{12^2+0^2}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 12 längdenheter.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Punkterna har samma y-koordinat.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2221",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En fotbollsplan ritas i ett koordinatsystem med enheten meter. Två motstående hörn ligger i \\((0,\\ 0)\\) och \\((100,\\ 64)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" width=\"420\" height=\"300\" role=\"img\" aria-label=\"En fotbollsplan som en rektangel med hörnen (0, 0) och (100, 64) och en diagonal\" style=\"max-width:100%;height:auto\"><title>En fotbollsplan som en rektangel med hörnen (0, 0) och (100, 64) och en diagonal</title><rect width=\"420\" height=\"300\" fill=\"#fff\"/><line x1=\"78.9\" y1=\"260.0\" x2=\"78.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"133.6\" y1=\"260.0\" x2=\"133.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"188.4\" y1=\"260.0\" x2=\"188.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.2\" y1=\"260.0\" x2=\"243.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"297.9\" y1=\"260.0\" x2=\"297.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"352.7\" y1=\"260.0\" x2=\"352.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"232.5\" x2=\"402.0\" y2=\"232.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"177.5\" x2=\"402.0\" y2=\"177.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"122.5\" x2=\"402.0\" y2=\"122.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"67.5\" x2=\"402.0\" y2=\"67.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"232.5\" x2=\"403.0\" y2=\"232.5\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"412.0,232.5 403.0,236.6 403.0,228.4\" fill=\"#203746\"/><line x1=\"78.9\" y1=\"260.0\" x2=\"78.9\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"78.9,8.0 82.9,17.0 74.8,17.0\" fill=\"#203746\"/><line x1=\"78.9\" y1=\"228.5\" x2=\"78.9\" y2=\"236.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"133.6\" y1=\"228.5\" x2=\"133.6\" y2=\"236.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"188.4\" y1=\"228.5\" x2=\"188.4\" y2=\"236.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.2\" y1=\"228.5\" x2=\"243.2\" y2=\"236.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"297.9\" y1=\"228.5\" x2=\"297.9\" y2=\"236.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"352.7\" y1=\"228.5\" x2=\"352.7\" y2=\"236.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"74.9\" y1=\"232.5\" x2=\"82.9\" y2=\"232.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"74.9\" y1=\"177.5\" x2=\"82.9\" y2=\"177.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"74.9\" y1=\"122.5\" x2=\"82.9\" y2=\"122.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"74.9\" y1=\"67.5\" x2=\"82.9\" y2=\"67.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"53.9\" y=\"169.5\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"53.9\" y=\"114.5\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"53.9\" y=\"59.5\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><polyline points=\"78.9,232.5 80.0,232.5 81.1,232.5 82.3,232.5 83.4,232.5 84.6,232.5 85.7,232.5 86.8,232.5 88.0,232.5 89.1,232.5 90.3,232.5 91.4,232.5 92.6,232.5 93.7,232.5 94.8,232.5 96.0,232.5 97.1,232.5 98.3,232.5 99.4,232.5 100.5,232.5 101.7,232.5 102.8,232.5 104.0,232.5 105.1,232.5 106.2,232.5 107.4,232.5 108.5,232.5 109.7,232.5 110.8,232.5 112.0,232.5 113.1,232.5 114.2,232.5 115.4,232.5 116.5,232.5 117.7,232.5 118.8,232.5 119.9,232.5 121.1,232.5 122.2,232.5 123.4,232.5 124.5,232.5 125.6,232.5 126.8,232.5 127.9,232.5 129.1,232.5 130.2,232.5 131.3,232.5 132.5,232.5 133.6,232.5 134.8,232.5 135.9,232.5 137.1,232.5 138.2,232.5 139.3,232.5 140.5,232.5 141.6,232.5 142.8,232.5 143.9,232.5 145.0,232.5 146.2,232.5 147.3,232.5 148.5,232.5 149.6,232.5 150.7,232.5 151.9,232.5 153.0,232.5 154.2,232.5 155.3,232.5 156.5,232.5 157.6,232.5 158.7,232.5 159.9,232.5 161.0,232.5 162.2,232.5 163.3,232.5 164.4,232.5 165.6,232.5 166.7,232.5 167.9,232.5 169.0,232.5 170.1,232.5 171.3,232.5 172.4,232.5 173.6,232.5 174.7,232.5 175.8,232.5 177.0,232.5 178.1,232.5 179.3,232.5 180.4,232.5 181.6,232.5 182.7,232.5 183.8,232.5 185.0,232.5 186.1,232.5 187.3,232.5 188.4,232.5 189.5,232.5 190.7,232.5 191.8,232.5 193.0,232.5 194.1,232.5 195.2,232.5 196.4,232.5 197.5,232.5 198.7,232.5 199.8,232.5 201.0,232.5 202.1,232.5 203.2,232.5 204.4,232.5 205.5,232.5 206.7,232.5 207.8,232.5 208.9,232.5 210.1,232.5 211.2,232.5 212.4,232.5 213.5,232.5 214.6,232.5 215.8,232.5 216.9,232.5 218.1,232.5 219.2,232.5 220.3,232.5 221.5,232.5 222.6,232.5 223.8,232.5 224.9,232.5 226.1,232.5 227.2,232.5 228.3,232.5 229.5,232.5 230.6,232.5 231.8,232.5 232.9,232.5 234.0,232.5 235.2,232.5 236.3,232.5 237.5,232.5 238.6,232.5 239.7,232.5 240.9,232.5 242.0,232.5 243.2,232.5 244.3,232.5 245.5,232.5 246.6,232.5 247.7,232.5 248.9,232.5 250.0,232.5 251.2,232.5 252.3,232.5 253.4,232.5 254.6,232.5 255.7,232.5 256.9,232.5 258.0,232.5 259.1,232.5 260.3,232.5 261.4,232.5 262.6,232.5 263.7,232.5 264.8,232.5 266.0,232.5 267.1,232.5 268.3,232.5 269.4,232.5 270.6,232.5 271.7,232.5 272.8,232.5 274.0,232.5 275.1,232.5 276.3,232.5 277.4,232.5 278.5,232.5 279.7,232.5 280.8,232.5 282.0,232.5 283.1,232.5 284.2,232.5 285.4,232.5 286.5,232.5 287.7,232.5 288.8,232.5 290.0,232.5 291.1,232.5 292.2,232.5 293.4,232.5 294.5,232.5 295.7,232.5 296.8,232.5 297.9,232.5 299.1,232.5 300.2,232.5 301.4,232.5 302.5,232.5 303.6,232.5 304.8,232.5 305.9,232.5 307.1,232.5 308.2,232.5 309.3,232.5 310.5,232.5 311.6,232.5 312.8,232.5 313.9,232.5 315.1,232.5 316.2,232.5 317.3,232.5 318.5,232.5 319.6,232.5 320.8,232.5 321.9,232.5 323.0,232.5 324.2,232.5 325.3,232.5 326.5,232.5 327.6,232.5 328.7,232.5 329.9,232.5 331.0,232.5 332.2,232.5 333.3,232.5 334.5,232.5 335.6,232.5 336.7,232.5 337.9,232.5 339.0,232.5 340.2,232.5 341.3,232.5 342.4,232.5 343.6,232.5 344.7,232.5 345.9,232.5 347.0,232.5 348.1,232.5 349.3,232.5 350.4,232.5 351.6,232.5 352.7,232.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"352.7,232.5 352.7,231.8 352.7,231.0 352.7,230.3 352.7,229.6 352.7,228.8 352.7,228.1 352.7,227.4 352.7,226.6 352.7,225.9 352.7,225.2 352.7,224.4 352.7,223.7 352.7,223.0 352.7,222.2 352.7,221.5 352.7,220.8 352.7,220.0 352.7,219.3 352.7,218.6 352.7,217.8 352.7,217.1 352.7,216.4 352.7,215.6 352.7,214.9 352.7,214.2 352.7,213.4 352.7,212.7 352.7,212.0 352.7,211.2 352.7,210.5 352.7,209.8 352.7,209.0 352.7,208.3 352.7,207.6 352.7,206.8 352.7,206.1 352.7,205.4 352.7,204.6 352.7,203.9 352.7,203.2 352.7,202.4 352.7,201.7 352.7,201.0 352.7,200.2 352.7,199.5 352.7,198.8 352.7,198.0 352.7,197.3 352.7,196.6 352.7,195.8 352.7,195.1 352.7,194.4 352.7,193.6 352.7,192.9 352.7,192.2 352.7,191.4 352.7,190.7 352.7,190.0 352.7,189.2 352.7,188.5 352.7,187.8 352.7,187.0 352.7,186.3 352.7,185.6 352.7,184.8 352.7,184.1 352.7,183.4 352.7,182.6 352.7,181.9 352.7,181.2 352.7,180.4 352.7,179.7 352.7,179.0 352.7,178.2 352.7,177.5 352.7,176.8 352.7,176.0 352.7,175.3 352.7,174.6 352.7,173.8 352.7,173.1 352.7,172.4 352.7,171.6 352.7,170.9 352.7,170.2 352.7,169.4 352.7,168.7 352.7,168.0 352.7,167.2 352.7,166.5 352.7,165.8 352.7,165.0 352.7,164.3 352.7,163.6 352.7,162.8 352.7,162.1 352.7,161.4 352.7,160.6 352.7,159.9 352.7,159.2 352.7,158.4 352.7,157.7 352.7,157.0 352.7,156.2 352.7,155.5 352.7,154.8 352.7,154.0 352.7,153.3 352.7,152.6 352.7,151.8 352.7,151.1 352.7,150.4 352.7,149.6 352.7,148.9 352.7,148.2 352.7,147.4 352.7,146.7 352.7,146.0 352.7,145.2 352.7,144.5 352.7,143.8 352.7,143.0 352.7,142.3 352.7,141.6 352.7,140.8 352.7,140.1 352.7,139.4 352.7,138.6 352.7,137.9 352.7,137.2 352.7,136.4 352.7,135.7 352.7,135.0 352.7,134.2 352.7,133.5 352.7,132.8 352.7,132.0 352.7,131.3 352.7,130.6 352.7,129.8 352.7,129.1 352.7,128.4 352.7,127.6 352.7,126.9 352.7,126.2 352.7,125.4 352.7,124.7 352.7,124.0 352.7,123.2 352.7,122.5 352.7,121.8 352.7,121.0 352.7,120.3 352.7,119.6 352.7,118.8 352.7,118.1 352.7,117.4 352.7,116.6 352.7,115.9 352.7,115.2 352.7,114.4 352.7,113.7 352.7,113.0 352.7,112.2 352.7,111.5 352.7,110.8 352.7,110.0 352.7,109.3 352.7,108.6 352.7,107.8 352.7,107.1 352.7,106.4 352.7,105.6 352.7,104.9 352.7,104.2 352.7,103.4 352.7,102.7 352.7,102.0 352.7,101.2 352.7,100.5 352.7,99.8 352.7,99.0 352.7,98.3 352.7,97.6 352.7,96.8 352.7,96.1 352.7,95.4 352.7,94.6 352.7,93.9 352.7,93.2 352.7,92.4 352.7,91.7 352.7,91.0 352.7,90.2 352.7,89.5 352.7,88.8 352.7,88.0 352.7,87.3 352.7,86.6 352.7,85.8 352.7,85.1 352.7,84.4 352.7,83.6 352.7,82.9 352.7,82.2 352.7,81.4 352.7,80.7 352.7,80.0 352.7,79.2 352.7,78.5 352.7,77.8 352.7,77.0 352.7,76.3 352.7,75.6 352.7,74.8 352.7,74.1 352.7,73.4 352.7,72.6 352.7,71.9 352.7,71.2 352.7,70.4 352.7,69.7 352.7,69.0 352.7,68.2 352.7,67.5 352.7,66.8 352.7,66.0 352.7,65.3 352.7,64.6 352.7,63.8 352.7,63.1 352.7,62.4 352.7,61.6 352.7,60.9 352.7,60.2 352.7,59.4 352.7,58.7 352.7,58.0 352.7,57.2 352.7,56.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"78.9,56.5 80.0,56.5 81.1,56.5 82.3,56.5 83.4,56.5 84.6,56.5 85.7,56.5 86.8,56.5 88.0,56.5 89.1,56.5 90.3,56.5 91.4,56.5 92.6,56.5 93.7,56.5 94.8,56.5 96.0,56.5 97.1,56.5 98.3,56.5 99.4,56.5 100.5,56.5 101.7,56.5 102.8,56.5 104.0,56.5 105.1,56.5 106.2,56.5 107.4,56.5 108.5,56.5 109.7,56.5 110.8,56.5 112.0,56.5 113.1,56.5 114.2,56.5 115.4,56.5 116.5,56.5 117.7,56.5 118.8,56.5 119.9,56.5 121.1,56.5 122.2,56.5 123.4,56.5 124.5,56.5 125.6,56.5 126.8,56.5 127.9,56.5 129.1,56.5 130.2,56.5 131.3,56.5 132.5,56.5 133.6,56.5 134.8,56.5 135.9,56.5 137.1,56.5 138.2,56.5 139.3,56.5 140.5,56.5 141.6,56.5 142.8,56.5 143.9,56.5 145.0,56.5 146.2,56.5 147.3,56.5 148.5,56.5 149.6,56.5 150.7,56.5 151.9,56.5 153.0,56.5 154.2,56.5 155.3,56.5 156.5,56.5 157.6,56.5 158.7,56.5 159.9,56.5 161.0,56.5 162.2,56.5 163.3,56.5 164.4,56.5 165.6,56.5 166.7,56.5 167.9,56.5 169.0,56.5 170.1,56.5 171.3,56.5 172.4,56.5 173.6,56.5 174.7,56.5 175.8,56.5 177.0,56.5 178.1,56.5 179.3,56.5 180.4,56.5 181.6,56.5 182.7,56.5 183.8,56.5 185.0,56.5 186.1,56.5 187.3,56.5 188.4,56.5 189.5,56.5 190.7,56.5 191.8,56.5 193.0,56.5 194.1,56.5 195.2,56.5 196.4,56.5 197.5,56.5 198.7,56.5 199.8,56.5 201.0,56.5 202.1,56.5 203.2,56.5 204.4,56.5 205.5,56.5 206.7,56.5 207.8,56.5 208.9,56.5 210.1,56.5 211.2,56.5 212.4,56.5 213.5,56.5 214.6,56.5 215.8,56.5 216.9,56.5 218.1,56.5 219.2,56.5 220.3,56.5 221.5,56.5 222.6,56.5 223.8,56.5 224.9,56.5 226.1,56.5 227.2,56.5 228.3,56.5 229.5,56.5 230.6,56.5 231.8,56.5 232.9,56.5 234.0,56.5 235.2,56.5 236.3,56.5 237.5,56.5 238.6,56.5 239.7,56.5 240.9,56.5 242.0,56.5 243.2,56.5 244.3,56.5 245.5,56.5 246.6,56.5 247.7,56.5 248.9,56.5 250.0,56.5 251.2,56.5 252.3,56.5 253.4,56.5 254.6,56.5 255.7,56.5 256.9,56.5 258.0,56.5 259.1,56.5 260.3,56.5 261.4,56.5 262.6,56.5 263.7,56.5 264.8,56.5 266.0,56.5 267.1,56.5 268.3,56.5 269.4,56.5 270.6,56.5 271.7,56.5 272.8,56.5 274.0,56.5 275.1,56.5 276.3,56.5 277.4,56.5 278.5,56.5 279.7,56.5 280.8,56.5 282.0,56.5 283.1,56.5 284.2,56.5 285.4,56.5 286.5,56.5 287.7,56.5 288.8,56.5 290.0,56.5 291.1,56.5 292.2,56.5 293.4,56.5 294.5,56.5 295.7,56.5 296.8,56.5 297.9,56.5 299.1,56.5 300.2,56.5 301.4,56.5 302.5,56.5 303.6,56.5 304.8,56.5 305.9,56.5 307.1,56.5 308.2,56.5 309.3,56.5 310.5,56.5 311.6,56.5 312.8,56.5 313.9,56.5 315.1,56.5 316.2,56.5 317.3,56.5 318.5,56.5 319.6,56.5 320.8,56.5 321.9,56.5 323.0,56.5 324.2,56.5 325.3,56.5 326.5,56.5 327.6,56.5 328.7,56.5 329.9,56.5 331.0,56.5 332.2,56.5 333.3,56.5 334.5,56.5 335.6,56.5 336.7,56.5 337.9,56.5 339.0,56.5 340.2,56.5 341.3,56.5 342.4,56.5 343.6,56.5 344.7,56.5 345.9,56.5 347.0,56.5 348.1,56.5 349.3,56.5 350.4,56.5 351.6,56.5 352.7,56.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"78.8,56.5 78.8,57.2 78.8,58.0 78.8,58.7 78.8,59.4 78.8,60.2 78.8,60.9 78.8,61.6 78.9,62.4 78.9,63.1 78.9,63.8 78.9,64.6 78.9,65.3 78.9,66.0 78.9,66.8 78.9,67.5 78.9,68.2 78.9,69.0 78.9,69.7 78.9,70.4 78.9,71.2 78.9,71.9 78.9,72.6 78.9,73.4 78.9,74.1 78.9,74.8 78.9,75.6 78.9,76.3 78.9,77.0 78.9,77.8 78.9,78.5 78.9,79.2 78.9,80.0 78.9,80.7 78.9,81.4 78.9,82.2 78.9,82.9 78.9,83.6 78.9,84.4 78.9,85.1 78.9,85.8 78.9,86.6 78.9,87.3 78.9,88.0 78.9,88.8 78.9,89.5 78.9,90.2 78.9,91.0 78.9,91.7 78.9,92.4 78.9,93.2 78.9,93.9 78.9,94.6 78.9,95.4 78.9,96.1 78.9,96.8 78.9,97.6 78.9,98.3 78.9,99.0 78.9,99.8 78.9,100.5 78.9,101.2 78.9,102.0 78.9,102.7 78.9,103.4 78.9,104.2 78.9,104.9 78.9,105.6 78.9,106.4 78.9,107.1 78.9,107.8 78.9,108.6 78.9,109.3 78.9,110.0 78.9,110.8 78.9,111.5 78.9,112.2 78.9,113.0 78.9,113.7 78.9,114.4 78.9,115.2 78.9,115.9 78.9,116.6 78.9,117.4 78.9,118.1 78.9,118.8 78.9,119.6 78.9,120.3 78.9,121.0 78.9,121.8 78.9,122.5 78.9,123.2 78.9,124.0 78.9,124.7 78.9,125.4 78.9,126.2 78.9,126.9 78.9,127.6 78.9,128.4 78.9,129.1 78.9,129.8 78.9,130.6 78.9,131.3 78.9,132.0 78.9,132.8 78.9,133.5 78.9,134.2 78.9,135.0 78.9,135.7 78.9,136.4 78.9,137.2 78.9,137.9 78.9,138.6 78.9,139.4 78.9,140.1 78.9,140.8 78.9,141.6 78.9,142.3 78.9,143.0 78.9,143.8 78.9,144.5 78.9,145.2 78.9,146.0 78.9,146.7 78.9,147.4 78.9,148.2 78.9,148.9 78.9,149.6 78.9,150.4 78.9,151.1 78.9,151.8 78.9,152.6 78.9,153.3 78.9,154.0 78.9,154.8 78.9,155.5 78.9,156.2 78.9,157.0 78.9,157.7 78.9,158.4 78.9,159.2 78.9,159.9 78.9,160.6 78.9,161.4 78.9,162.1 78.9,162.8 78.9,163.6 78.9,164.3 78.9,165.0 78.9,165.8 78.9,166.5 78.9,167.2 78.9,168.0 78.9,168.7 78.9,169.4 78.9,170.2 78.9,170.9 78.9,171.6 78.9,172.4 78.9,173.1 78.9,173.8 78.9,174.6 78.9,175.3 78.9,176.0 78.9,176.8 78.9,177.5 78.9,178.2 78.9,179.0 78.9,179.7 78.9,180.4 78.9,181.2 78.9,181.9 78.9,182.6 78.9,183.4 78.9,184.1 78.9,184.8 78.9,185.6 78.9,186.3 78.9,187.0 78.9,187.8 78.9,188.5 78.9,189.2 78.9,190.0 78.9,190.7 78.9,191.4 78.9,192.2 78.9,192.9 78.9,193.6 78.9,194.4 78.9,195.1 78.9,195.8 78.9,196.6 78.9,197.3 78.9,198.0 78.9,198.8 78.9,199.5 78.9,200.2 78.9,201.0 78.9,201.7 78.9,202.4 78.9,203.2 78.9,203.9 78.9,204.6 78.9,205.4 78.9,206.1 78.9,206.8 78.9,207.6 78.9,208.3 78.9,209.0 78.9,209.8 78.9,210.5 78.9,211.2 78.9,212.0 78.9,212.7 78.9,213.4 78.9,214.2 78.9,214.9 78.9,215.6 78.9,216.4 78.9,217.1 78.9,217.8 78.9,218.6 78.9,219.3 78.9,220.0 78.9,220.8 78.9,221.5 78.9,222.2 78.9,223.0 78.9,223.7 78.9,224.4 78.9,225.2 78.9,225.9 78.9,226.6 78.9,227.4 78.9,228.1 78.9,228.8 78.9,229.6 78.9,230.3 78.9,231.0 78.9,231.8 78.9,232.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"78.9,232.5 80.0,231.8 81.1,231.0 82.3,230.3 83.4,229.6 84.6,228.8 85.7,228.1 86.8,227.4 88.0,226.6 89.1,225.9 90.3,225.2 91.4,224.4 92.6,223.7 93.7,223.0 94.8,222.2 96.0,221.5 97.1,220.8 98.3,220.0 99.4,219.3 100.5,218.6 101.7,217.8 102.8,217.1 104.0,216.4 105.1,215.6 106.2,214.9 107.4,214.2 108.5,213.4 109.7,212.7 110.8,212.0 112.0,211.2 113.1,210.5 114.2,209.8 115.4,209.0 116.5,208.3 117.7,207.6 118.8,206.8 119.9,206.1 121.1,205.4 122.2,204.6 123.4,203.9 124.5,203.2 125.6,202.4 126.8,201.7 127.9,201.0 129.1,200.2 130.2,199.5 131.3,198.8 132.5,198.0 133.6,197.3 134.8,196.6 135.9,195.8 137.1,195.1 138.2,194.4 139.3,193.6 140.5,192.9 141.6,192.2 142.8,191.4 143.9,190.7 145.0,190.0 146.2,189.2 147.3,188.5 148.5,187.8 149.6,187.0 150.7,186.3 151.9,185.6 153.0,184.8 154.2,184.1 155.3,183.4 156.5,182.6 157.6,181.9 158.7,181.2 159.9,180.4 161.0,179.7 162.2,179.0 163.3,178.2 164.4,177.5 165.6,176.8 166.7,176.0 167.9,175.3 169.0,174.6 170.1,173.8 171.3,173.1 172.4,172.4 173.6,171.6 174.7,170.9 175.8,170.2 177.0,169.4 178.1,168.7 179.3,168.0 180.4,167.2 181.6,166.5 182.7,165.8 183.8,165.0 185.0,164.3 186.1,163.6 187.3,162.8 188.4,162.1 189.5,161.4 190.7,160.6 191.8,159.9 193.0,159.2 194.1,158.4 195.2,157.7 196.4,157.0 197.5,156.2 198.7,155.5 199.8,154.8 201.0,154.0 202.1,153.3 203.2,152.6 204.4,151.8 205.5,151.1 206.7,150.4 207.8,149.6 208.9,148.9 210.1,148.2 211.2,147.4 212.4,146.7 213.5,146.0 214.6,145.2 215.8,144.5 216.9,143.8 218.1,143.0 219.2,142.3 220.3,141.6 221.5,140.8 222.6,140.1 223.8,139.4 224.9,138.6 226.1,137.9 227.2,137.2 228.3,136.4 229.5,135.7 230.6,135.0 231.8,134.2 232.9,133.5 234.0,132.8 235.2,132.0 236.3,131.3 237.5,130.6 238.6,129.8 239.7,129.1 240.9,128.4 242.0,127.6 243.2,126.9 244.3,126.2 245.5,125.4 246.6,124.7 247.7,124.0 248.9,123.2 250.0,122.5 251.2,121.8 252.3,121.0 253.4,120.3 254.6,119.6 255.7,118.8 256.9,118.1 258.0,117.4 259.1,116.6 260.3,115.9 261.4,115.2 262.6,114.4 263.7,113.7 264.8,113.0 266.0,112.2 267.1,111.5 268.3,110.8 269.4,110.0 270.6,109.3 271.7,108.6 272.8,107.8 274.0,107.1 275.1,106.4 276.3,105.6 277.4,104.9 278.5,104.2 279.7,103.4 280.8,102.7 282.0,102.0 283.1,101.2 284.2,100.5 285.4,99.8 286.5,99.0 287.7,98.3 288.8,97.6 290.0,96.8 291.1,96.1 292.2,95.4 293.4,94.6 294.5,93.9 295.7,93.2 296.8,92.4 297.9,91.7 299.1,91.0 300.2,90.2 301.4,89.5 302.5,88.8 303.6,88.0 304.8,87.3 305.9,86.6 307.1,85.8 308.2,85.1 309.3,84.4 310.5,83.6 311.6,82.9 312.8,82.2 313.9,81.4 315.1,80.7 316.2,80.0 317.3,79.2 318.5,78.5 319.6,77.8 320.8,77.0 321.9,76.3 323.0,75.6 324.2,74.8 325.3,74.1 326.5,73.4 327.6,72.6 328.7,71.9 329.9,71.2 331.0,70.4 332.2,69.7 333.3,69.0 334.5,68.2 335.6,67.5 336.7,66.8 337.9,66.0 339.0,65.3 340.2,64.6 341.3,63.8 342.4,63.1 343.6,62.4 344.7,61.6 345.9,60.9 347.0,60.2 348.1,59.4 349.3,58.7 350.4,58.0 351.6,57.2 352.7,56.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"78.9\" cy=\"232.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"72.9\" y=\"248.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">O</text><circle cx=\"352.7\" cy=\"56.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"344.7\" y=\"48.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">H</text><rect x=\"123.6\" y=\"238.5\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"178.4\" y=\"238.5\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"233.2\" y=\"238.5\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"287.9\" y=\"238.5\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"338.7\" y=\"238.5\" width=\"28.0\" height=\"16\" fill=\"#fff\"/><text x=\"133.6\" y=\"250.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"188.4\" y=\"250.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"243.2\" y=\"250.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><text x=\"297.9\" y=\"250.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">80</text><text x=\"352.7\" y=\"250.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><text x=\"70.9\" y=\"182.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"70.9\" y=\"127.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"70.9\" y=\"72.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><text x=\"410.0\" y=\"223.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"87.9\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Avsparken sker i planens mittpunkt. Bestäm mittpunktens koordinater.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Planens mittpunkt är mittpunkten på diagonalen</p><p>Diagonalen går från (0, 0) till (100, 64).</p></li><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[x=\\frac{0+100}{2}=50,\\qquad y=\\frac{0+64}{2}=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mittpunkten är \\((50,\\ 32)\\).</p></div>",
+    "familj": "Mittpunktsformeln",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      50,
+      32
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Mitten av en rektangel är mitt på diagonalen.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x-koordinat",
+      "y-koordinat"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.2222",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En triangel har hörnen \\(A=(0,\\ 0)\\), \\(B=(5,\\ 0)\\) och \\(C=(5,\\ 12)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Triangel med hörnen A i (0, 0), B i (5, 0) och C i (5, 12)\" style=\"max-width:100%;height:auto\"><title>Triangel med hörnen A i (0, 0), B i (5, 0) och C i (5, 12)</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"60.4\" y1=\"260.0\" x2=\"60.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"89.1\" y1=\"260.0\" x2=\"89.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"117.8\" y1=\"260.0\" x2=\"117.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"146.5\" y1=\"260.0\" x2=\"146.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"175.3\" y1=\"260.0\" x2=\"175.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"260.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"232.7\" y1=\"260.0\" x2=\"232.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"261.5\" y1=\"260.0\" x2=\"261.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"290.2\" y1=\"260.0\" x2=\"290.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"318.9\" y1=\"260.0\" x2=\"318.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"347.6\" y1=\"260.0\" x2=\"347.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"235.8\" x2=\"362.0\" y2=\"235.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"203.5\" x2=\"362.0\" y2=\"203.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"171.3\" x2=\"362.0\" y2=\"171.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"362.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"106.7\" x2=\"362.0\" y2=\"106.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"74.5\" x2=\"362.0\" y2=\"74.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"42.2\" x2=\"362.0\" y2=\"42.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"235.8\" x2=\"363.0\" y2=\"235.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,235.8 363.0,239.9 363.0,231.8\" fill=\"#203746\"/><line x1=\"117.8\" y1=\"260.0\" x2=\"117.8\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"117.8,8.0 121.9,17.0 113.8,17.0\" fill=\"#203746\"/><line x1=\"60.4\" y1=\"231.8\" x2=\"60.4\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"89.1\" y1=\"231.8\" x2=\"89.1\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"117.8\" y1=\"231.8\" x2=\"117.8\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"146.5\" y1=\"231.8\" x2=\"146.5\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.3\" y1=\"231.8\" x2=\"175.3\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"231.8\" x2=\"204.0\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"232.7\" y1=\"231.8\" x2=\"232.7\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"261.5\" y1=\"231.8\" x2=\"261.5\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"290.2\" y1=\"231.8\" x2=\"290.2\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"318.9\" y1=\"231.8\" x2=\"318.9\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"347.6\" y1=\"231.8\" x2=\"347.6\" y2=\"239.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.8\" y1=\"235.8\" x2=\"121.8\" y2=\"235.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.8\" y1=\"203.5\" x2=\"121.8\" y2=\"203.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.8\" y1=\"171.3\" x2=\"121.8\" y2=\"171.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.8\" y1=\"139.0\" x2=\"121.8\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.8\" y1=\"106.7\" x2=\"121.8\" y2=\"106.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.8\" y1=\"74.5\" x2=\"121.8\" y2=\"74.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.8\" y1=\"42.2\" x2=\"121.8\" y2=\"42.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"100.3\" y=\"195.5\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"100.3\" y=\"163.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"100.3\" y=\"131.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"100.3\" y=\"98.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"92.8\" y=\"66.5\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"92.8\" y=\"34.2\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><polyline points=\"117.8,235.8 118.4,235.8 119.0,235.8 119.6,235.8 120.2,235.8 120.8,235.8 121.4,235.8 122.0,235.8 122.6,235.8 123.2,235.8 123.8,235.8 124.4,235.8 125.0,235.8 125.6,235.8 126.2,235.8 126.8,235.8 127.4,235.8 128.0,235.8 128.6,235.8 129.2,235.8 129.8,235.8 130.4,235.8 131.0,235.8 131.6,235.8 132.2,235.8 132.8,235.8 133.4,235.8 134.0,235.8 134.6,235.8 135.2,235.8 135.8,235.8 136.4,235.8 137.0,235.8 137.6,235.8 138.2,235.8 138.8,235.8 139.4,235.8 140.0,235.8 140.6,235.8 141.2,235.8 141.8,235.8 142.4,235.8 143.0,235.8 143.6,235.8 144.2,235.8 144.8,235.8 145.3,235.8 145.9,235.8 146.5,235.8 147.1,235.8 147.7,235.8 148.3,235.8 148.9,235.8 149.5,235.8 150.1,235.8 150.7,235.8 151.3,235.8 151.9,235.8 152.5,235.8 153.1,235.8 153.7,235.8 154.3,235.8 154.9,235.8 155.5,235.8 156.1,235.8 156.7,235.8 157.3,235.8 157.9,235.8 158.5,235.8 159.1,235.8 159.7,235.8 160.3,235.8 160.9,235.8 161.5,235.8 162.1,235.8 162.7,235.8 163.3,235.8 163.9,235.8 164.5,235.8 165.1,235.8 165.7,235.8 166.3,235.8 166.9,235.8 167.5,235.8 168.1,235.8 168.7,235.8 169.3,235.8 169.9,235.8 170.5,235.8 171.1,235.8 171.7,235.8 172.3,235.8 172.9,235.8 173.5,235.8 174.1,235.8 174.7,235.8 175.3,235.8 175.9,235.8 176.5,235.8 177.1,235.8 177.7,235.8 178.3,235.8 178.9,235.8 179.5,235.8 180.1,235.8 180.7,235.8 181.3,235.8 181.9,235.8 182.5,235.8 183.1,235.8 183.7,235.8 184.2,235.8 184.8,235.8 185.4,235.8 186.0,235.8 186.6,235.8 187.2,235.8 187.8,235.8 188.4,235.8 189.0,235.8 189.6,235.8 190.2,235.8 190.8,235.8 191.4,235.8 192.0,235.8 192.6,235.8 193.2,235.8 193.8,235.8 194.4,235.8 195.0,235.8 195.6,235.8 196.2,235.8 196.8,235.8 197.4,235.8 198.0,235.8 198.6,235.8 199.2,235.8 199.8,235.8 200.4,235.8 201.0,235.8 201.6,235.8 202.2,235.8 202.8,235.8 203.4,235.8 204.0,235.8 204.6,235.8 205.2,235.8 205.8,235.8 206.4,235.8 207.0,235.8 207.6,235.8 208.2,235.8 208.8,235.8 209.4,235.8 210.0,235.8 210.6,235.8 211.2,235.8 211.8,235.8 212.4,235.8 213.0,235.8 213.6,235.8 214.2,235.8 214.8,235.8 215.4,235.8 216.0,235.8 216.6,235.8 217.2,235.8 217.8,235.8 218.4,235.8 219.0,235.8 219.6,235.8 220.2,235.8 220.8,235.8 221.4,235.8 222.0,235.8 222.6,235.8 223.2,235.8 223.8,235.8 224.3,235.8 224.9,235.8 225.5,235.8 226.1,235.8 226.7,235.8 227.3,235.8 227.9,235.8 228.5,235.8 229.1,235.8 229.7,235.8 230.3,235.8 230.9,235.8 231.5,235.8 232.1,235.8 232.7,235.8 233.3,235.8 233.9,235.8 234.5,235.8 235.1,235.8 235.7,235.8 236.3,235.8 236.9,235.8 237.5,235.8 238.1,235.8 238.7,235.8 239.3,235.8 239.9,235.8 240.5,235.8 241.1,235.8 241.7,235.8 242.3,235.8 242.9,235.8 243.5,235.8 244.1,235.8 244.7,235.8 245.3,235.8 245.9,235.8 246.5,235.8 247.1,235.8 247.7,235.8 248.3,235.8 248.9,235.8 249.5,235.8 250.1,235.8 250.7,235.8 251.3,235.8 251.9,235.8 252.5,235.8 253.1,235.8 253.7,235.8 254.3,235.8 254.9,235.8 255.5,235.8 256.1,235.8 256.7,235.8 257.3,235.8 257.9,235.8 258.5,235.8 259.1,235.8 259.7,235.8 260.3,235.8 260.9,235.8 261.5,235.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"261.3,235.8 261.3,235.0 261.3,234.2 261.3,233.4 261.3,232.6 261.3,231.8 261.3,231.0 261.3,230.2 261.3,229.3 261.3,228.5 261.3,227.7 261.3,226.9 261.3,226.1 261.3,225.3 261.3,224.5 261.3,223.7 261.3,222.9 261.3,222.1 261.3,221.3 261.3,220.5 261.3,219.7 261.3,218.9 261.3,218.1 261.4,217.2 261.4,216.4 261.4,215.6 261.4,214.8 261.4,214.0 261.4,213.2 261.4,212.4 261.4,211.6 261.4,210.8 261.4,210.0 261.4,209.2 261.4,208.4 261.4,207.6 261.4,206.8 261.4,206.0 261.4,205.1 261.4,204.3 261.4,203.5 261.4,202.7 261.4,201.9 261.4,201.1 261.4,200.3 261.4,199.5 261.4,198.7 261.4,197.9 261.4,197.1 261.4,196.3 261.4,195.5 261.4,194.7 261.4,193.9 261.4,193.0 261.4,192.2 261.4,191.4 261.4,190.6 261.4,189.8 261.4,189.0 261.4,188.2 261.4,187.4 261.4,186.6 261.4,185.8 261.4,185.0 261.4,184.2 261.4,183.4 261.4,182.6 261.4,181.8 261.4,180.9 261.4,180.1 261.4,179.3 261.4,178.5 261.4,177.7 261.4,176.9 261.4,176.1 261.4,175.3 261.4,174.5 261.4,173.7 261.4,172.9 261.4,172.1 261.4,171.3 261.4,170.5 261.4,169.7 261.4,168.8 261.4,168.0 261.4,167.2 261.4,166.4 261.4,165.6 261.4,164.8 261.4,164.0 261.4,163.2 261.4,162.4 261.4,161.6 261.4,160.8 261.4,160.0 261.4,159.2 261.4,158.4 261.4,157.6 261.4,156.7 261.4,155.9 261.4,155.1 261.4,154.3 261.4,153.5 261.4,152.7 261.4,151.9 261.4,151.1 261.4,150.3 261.4,149.5 261.4,148.7 261.4,147.9 261.4,147.1 261.4,146.3 261.4,145.5 261.4,144.6 261.4,143.8 261.4,143.0 261.5,142.2 261.5,141.4 261.5,140.6 261.5,139.8 261.5,139.0 261.5,138.2 261.5,137.4 261.5,136.6 261.5,135.8 261.5,135.0 261.5,134.2 261.5,133.4 261.5,132.5 261.5,131.7 261.5,130.9 261.5,130.1 261.5,129.3 261.5,128.5 261.5,127.7 261.5,126.9 261.5,126.1 261.5,125.3 261.5,124.5 261.5,123.7 261.5,122.9 261.5,122.1 261.5,121.3 261.5,120.4 261.5,119.6 261.5,118.8 261.5,118.0 261.5,117.2 261.5,116.4 261.5,115.6 261.5,114.8 261.5,114.0 261.5,113.2 261.5,112.4 261.5,111.6 261.5,110.8 261.5,110.0 261.5,109.2 261.5,108.3 261.5,107.5 261.5,106.7 261.5,105.9 261.5,105.1 261.5,104.3 261.5,103.5 261.5,102.7 261.5,101.9 261.5,101.1 261.5,100.3 261.5,99.5 261.5,98.7 261.5,97.9 261.5,97.1 261.5,96.2 261.5,95.4 261.5,94.6 261.5,93.8 261.5,93.0 261.5,92.2 261.5,91.4 261.5,90.6 261.5,89.8 261.5,89.0 261.5,88.2 261.5,87.4 261.5,86.6 261.5,85.8 261.5,85.0 261.5,84.1 261.5,83.3 261.5,82.5 261.5,81.7 261.5,80.9 261.5,80.1 261.5,79.3 261.5,78.5 261.5,77.7 261.5,76.9 261.5,76.1 261.5,75.3 261.5,74.5 261.5,73.7 261.5,72.9 261.5,72.0 261.5,71.2 261.5,70.4 261.5,69.6 261.5,68.8 261.5,68.0 261.6,67.2 261.6,66.4 261.6,65.6 261.6,64.8 261.6,64.0 261.6,63.2 261.6,62.4 261.6,61.6 261.6,60.8 261.6,59.9 261.6,59.1 261.6,58.3 261.6,57.5 261.6,56.7 261.6,55.9 261.6,55.1 261.6,54.3 261.6,53.5 261.6,52.7 261.6,51.9 261.6,51.1 261.6,50.3 261.6,49.5 261.6,48.7 261.6,47.8 261.6,47.0 261.6,46.2 261.6,45.4 261.6,44.6 261.6,43.8 261.6,43.0 261.6,42.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"117.8,235.8 118.4,235.0 119.0,234.2 119.6,233.4 120.2,232.6 120.8,231.8 121.4,231.0 122.0,230.2 122.6,229.3 123.2,228.5 123.8,227.7 124.4,226.9 125.0,226.1 125.6,225.3 126.2,224.5 126.8,223.7 127.4,222.9 128.0,222.1 128.6,221.3 129.2,220.5 129.8,219.7 130.4,218.9 131.0,218.1 131.6,217.2 132.2,216.4 132.8,215.6 133.4,214.8 134.0,214.0 134.6,213.2 135.2,212.4 135.8,211.6 136.4,210.8 137.0,210.0 137.6,209.2 138.2,208.4 138.8,207.6 139.4,206.8 140.0,206.0 140.6,205.1 141.2,204.3 141.8,203.5 142.4,202.7 143.0,201.9 143.6,201.1 144.2,200.3 144.8,199.5 145.3,198.7 145.9,197.9 146.5,197.1 147.1,196.3 147.7,195.5 148.3,194.7 148.9,193.9 149.5,193.0 150.1,192.2 150.7,191.4 151.3,190.6 151.9,189.8 152.5,189.0 153.1,188.2 153.7,187.4 154.3,186.6 154.9,185.8 155.5,185.0 156.1,184.2 156.7,183.4 157.3,182.6 157.9,181.8 158.5,180.9 159.1,180.1 159.7,179.3 160.3,178.5 160.9,177.7 161.5,176.9 162.1,176.1 162.7,175.3 163.3,174.5 163.9,173.7 164.5,172.9 165.1,172.1 165.7,171.3 166.3,170.5 166.9,169.7 167.5,168.8 168.1,168.0 168.7,167.2 169.3,166.4 169.9,165.6 170.5,164.8 171.1,164.0 171.7,163.2 172.3,162.4 172.9,161.6 173.5,160.8 174.1,160.0 174.7,159.2 175.3,158.4 175.9,157.6 176.5,156.7 177.1,155.9 177.7,155.1 178.3,154.3 178.9,153.5 179.5,152.7 180.1,151.9 180.7,151.1 181.3,150.3 181.9,149.5 182.5,148.7 183.1,147.9 183.7,147.1 184.2,146.3 184.8,145.5 185.4,144.6 186.0,143.8 186.6,143.0 187.2,142.2 187.8,141.4 188.4,140.6 189.0,139.8 189.6,139.0 190.2,138.2 190.8,137.4 191.4,136.6 192.0,135.8 192.6,135.0 193.2,134.2 193.8,133.4 194.4,132.5 195.0,131.7 195.6,130.9 196.2,130.1 196.8,129.3 197.4,128.5 198.0,127.7 198.6,126.9 199.2,126.1 199.8,125.3 200.4,124.5 201.0,123.7 201.6,122.9 202.2,122.1 202.8,121.3 203.4,120.4 204.0,119.6 204.6,118.8 205.2,118.0 205.8,117.2 206.4,116.4 207.0,115.6 207.6,114.8 208.2,114.0 208.8,113.2 209.4,112.4 210.0,111.6 210.6,110.8 211.2,110.0 211.8,109.2 212.4,108.3 213.0,107.5 213.6,106.7 214.2,105.9 214.8,105.1 215.4,104.3 216.0,103.5 216.6,102.7 217.2,101.9 217.8,101.1 218.4,100.3 219.0,99.5 219.6,98.7 220.2,97.9 220.8,97.1 221.4,96.2 222.0,95.4 222.6,94.6 223.2,93.8 223.8,93.0 224.3,92.2 224.9,91.4 225.5,90.6 226.1,89.8 226.7,89.0 227.3,88.2 227.9,87.4 228.5,86.6 229.1,85.8 229.7,85.0 230.3,84.1 230.9,83.3 231.5,82.5 232.1,81.7 232.7,80.9 233.3,80.1 233.9,79.3 234.5,78.5 235.1,77.7 235.7,76.9 236.3,76.1 236.9,75.3 237.5,74.5 238.1,73.7 238.7,72.9 239.3,72.0 239.9,71.2 240.5,70.4 241.1,69.6 241.7,68.8 242.3,68.0 242.9,67.2 243.5,66.4 244.1,65.6 244.7,64.8 245.3,64.0 245.9,63.2 246.5,62.4 247.1,61.6 247.7,60.8 248.3,59.9 248.9,59.1 249.5,58.3 250.1,57.5 250.7,56.7 251.3,55.9 251.9,55.1 252.5,54.3 253.1,53.5 253.7,52.7 254.3,51.9 254.9,51.1 255.5,50.3 256.1,49.5 256.7,48.7 257.3,47.8 257.9,47.0 258.5,46.2 259.1,45.4 259.7,44.6 260.3,43.8 260.9,43.0 261.5,42.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"117.8\" cy=\"235.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"109.8\" y=\"227.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"261.5\" cy=\"235.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"269.5\" y=\"227.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"261.5\" cy=\"42.2\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"269.5\" y=\"47.2\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><rect x=\"50.4\" y=\"241.8\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"140.5\" y=\"241.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"169.3\" y=\"241.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"198.0\" y=\"241.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"226.7\" y=\"241.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"255.5\" y=\"241.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"284.2\" y=\"241.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"312.9\" y=\"241.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"341.6\" y=\"241.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"60.4\" y=\"253.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"146.5\" y=\"253.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"175.3\" y=\"253.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"204.0\" y=\"253.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"232.7\" y=\"253.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"261.5\" y=\"253.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"290.2\" y=\"253.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"318.9\" y=\"253.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"347.6\" y=\"253.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"109.8\" y=\"208.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"109.8\" y=\"175.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"109.8\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"109.8\" y=\"111.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"109.8\" y=\"79.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"109.8\" y=\"46.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><text x=\"370.0\" y=\"226.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"126.8\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm triangelns omkrets.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna längs axlarnas riktningar: \\(AB\\) och \\(BC\\)</p><div class=\"facit-matte\">\\[AB=5,\\qquad BC=12\\]</div></li><li><p class=\"facit-rubrik\">Sidan \\(AC\\) med avståndsformeln \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[AC=\\sqrt{5^2+12^2}=\\sqrt{169}=13\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen är summan av sidorna</p><div class=\"facit-matte\">\\[5+12+13=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omkretsen är 30 längdenheter.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 30,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Två sidor kan räknas med rutorna. Den sneda sidan behöver avståndsformeln.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2223",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Vilken av punkterna ligger närmast origo?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till origo: \\(d=\\sqrt{x^2+y^2}\\)</p><p>Det räcker att jämföra \\(x^2+y^2\\), eftersom den största summan ger det största avståndet.</p></li><li><p class=\"facit-rubrik\">Jämför punkterna</p><div class=\"facit-matte\">\\[P:\\ 36+9=45,\\quad Q:\\ 4+49=53,\\quad R:\\ 25+25=50,\\quad S:\\ 49+0=49\\]</div></li><li><p class=\"facit-rubrik\">Minst för \\(P\\)</p><div class=\"facit-matte\">\\[\\sqrt{45}\\approx6{,}71\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P=(6,\\ 3)\\) ligger närmast origo.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(P=(6,\\ 3)\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(S=(-7,\\ 0)\\)",
+        "ratt": false,
+        "kommentar": "S ligger 7 från origo, men P ligger bara √45 ≈ 6,71 bort."
+      },
+      {
+        "txt": "\\(R=(5,\\ -5)\\)",
+        "ratt": false,
+        "kommentar": "Båda koordinaterna är små, men 25 + 25 = 50 är mer än 36 + 9 = 45."
+      },
+      {
+        "txt": "\\(P=(6,\\ 3)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(Q=(-2,\\ 7)\\)",
+        "ratt": false,
+        "kommentar": "Q ligger √53 ≈ 7,28 från origo, längst bort av punkterna."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna x² + y² för varje punkt och jämför.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2224",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Punkten \\(M=(1,\\ 2)\\) är mittpunkt på sträckan \\(AB\\), där \\(A=(-3,\\ 6)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Koordinatsystem med punkten A i (−3, 6) och mittpunkten M i (1, 2)\" style=\"max-width:100%;height:auto\"><title>Koordinatsystem med punkten A i (−3, 6) och mittpunkten M i (1, 2)</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"58.2\" y1=\"260.0\" x2=\"58.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"82.5\" y1=\"260.0\" x2=\"82.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"106.8\" y1=\"260.0\" x2=\"106.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"131.1\" y1=\"260.0\" x2=\"131.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"155.4\" y1=\"260.0\" x2=\"155.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"179.7\" y1=\"260.0\" x2=\"179.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"260.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"228.3\" y1=\"260.0\" x2=\"228.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"252.6\" y1=\"260.0\" x2=\"252.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"276.9\" y1=\"260.0\" x2=\"276.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"301.2\" y1=\"260.0\" x2=\"301.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"325.5\" y1=\"260.0\" x2=\"325.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"349.8\" y1=\"260.0\" x2=\"349.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"250.7\" x2=\"362.0\" y2=\"250.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"232.1\" x2=\"362.0\" y2=\"232.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"213.5\" x2=\"362.0\" y2=\"213.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"194.8\" x2=\"362.0\" y2=\"194.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"176.2\" x2=\"362.0\" y2=\"176.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"157.6\" x2=\"362.0\" y2=\"157.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"362.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"120.4\" x2=\"362.0\" y2=\"120.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"101.8\" x2=\"362.0\" y2=\"101.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"83.2\" x2=\"362.0\" y2=\"83.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"64.5\" x2=\"362.0\" y2=\"64.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"45.9\" x2=\"362.0\" y2=\"45.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"27.3\" x2=\"362.0\" y2=\"27.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"176.2\" x2=\"363.0\" y2=\"176.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,176.2 363.0,180.3 363.0,172.2\" fill=\"#203746\"/><line x1=\"179.7\" y1=\"260.0\" x2=\"179.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"179.7,8.0 183.7,17.0 175.6,17.0\" fill=\"#203746\"/><line x1=\"58.2\" y1=\"172.2\" x2=\"58.2\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"82.5\" y1=\"172.2\" x2=\"82.5\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"106.8\" y1=\"172.2\" x2=\"106.8\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"131.1\" y1=\"172.2\" x2=\"131.1\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"155.4\" y1=\"172.2\" x2=\"155.4\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"179.7\" y1=\"172.2\" x2=\"179.7\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"172.2\" x2=\"204.0\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"228.3\" y1=\"172.2\" x2=\"228.3\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"252.6\" y1=\"172.2\" x2=\"252.6\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"276.9\" y1=\"172.2\" x2=\"276.9\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"301.2\" y1=\"172.2\" x2=\"301.2\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"325.5\" y1=\"172.2\" x2=\"325.5\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"349.8\" y1=\"172.2\" x2=\"349.8\" y2=\"180.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"250.7\" x2=\"183.7\" y2=\"250.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"232.1\" x2=\"183.7\" y2=\"232.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"213.5\" x2=\"183.7\" y2=\"213.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"194.8\" x2=\"183.7\" y2=\"194.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"176.2\" x2=\"183.7\" y2=\"176.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"157.6\" x2=\"183.7\" y2=\"157.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"139.0\" x2=\"183.7\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"120.4\" x2=\"183.7\" y2=\"120.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"101.8\" x2=\"183.7\" y2=\"101.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"83.2\" x2=\"183.7\" y2=\"83.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"64.5\" x2=\"183.7\" y2=\"64.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"45.9\" x2=\"183.7\" y2=\"45.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.7\" y1=\"27.3\" x2=\"183.7\" y2=\"27.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"154.7\" y=\"242.7\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"154.7\" y=\"224.1\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"154.7\" y=\"205.5\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"154.7\" y=\"186.8\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"162.2\" y=\"149.6\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"162.2\" y=\"131.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"185.7\" y=\"93.8\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"162.2\" y=\"75.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"162.2\" y=\"56.5\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"162.2\" y=\"37.9\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"162.2\" y=\"19.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"106.8,64.5 107.2,64.8 107.6,65.2 108.0,65.5 108.4,65.8 108.8,66.1 109.2,66.4 109.6,66.7 110.0,67.0 110.4,67.3 110.8,67.6 111.2,68.0 111.6,68.3 112.0,68.6 112.4,68.9 112.8,69.2 113.3,69.5 113.7,69.8 114.1,70.1 114.5,70.4 114.9,70.7 115.3,71.1 115.7,71.4 116.1,71.7 116.5,72.0 116.9,72.3 117.3,72.6 117.7,72.9 118.1,73.2 118.5,73.5 118.9,73.8 119.3,74.2 119.7,74.5 120.1,74.8 120.5,75.1 120.9,75.4 121.4,75.7 121.8,76.0 122.2,76.3 122.6,76.6 123.0,76.9 123.4,77.3 123.8,77.6 124.2,77.9 124.6,78.2 125.0,78.5 125.4,78.8 125.8,79.1 126.2,79.4 126.6,79.7 127.0,80.1 127.4,80.4 127.8,80.7 128.2,81.0 128.6,81.3 129.1,81.6 129.5,81.9 129.9,82.2 130.3,82.5 130.7,82.8 131.1,83.2 131.5,83.5 131.9,83.8 132.3,84.1 132.7,84.4 133.1,84.7 133.5,85.0 133.9,85.3 134.3,85.6 134.7,85.9 135.1,86.3 135.5,86.6 135.9,86.9 136.3,87.2 136.7,87.5 137.2,87.8 137.6,88.1 138.0,88.4 138.4,88.7 138.8,89.0 139.2,89.4 139.6,89.7 140.0,90.0 140.4,90.3 140.8,90.6 141.2,90.9 141.6,91.2 142.0,91.5 142.4,91.8 142.8,92.2 143.2,92.5 143.6,92.8 144.0,93.1 144.4,93.4 144.9,93.7 145.3,94.0 145.7,94.3 146.1,94.6 146.5,94.9 146.9,95.3 147.3,95.6 147.7,95.9 148.1,96.2 148.5,96.5 148.9,96.8 149.3,97.1 149.7,97.4 150.1,97.7 150.5,98.0 150.9,98.4 151.3,98.7 151.7,99.0 152.1,99.3 152.5,99.6 153.0,99.9 153.4,100.2 153.8,100.5 154.2,100.8 154.6,101.1 155.0,101.5 155.4,101.8 155.8,102.1 156.2,102.4 156.6,102.7 157.0,103.0 157.4,103.3 157.8,103.6 158.2,103.9 158.6,104.3 159.0,104.6 159.4,104.9 159.8,105.2 160.2,105.5 160.7,105.8 161.1,106.1 161.5,106.4 161.9,106.7 162.3,107.0 162.7,107.4 163.1,107.7 163.5,108.0 163.9,108.3 164.3,108.6 164.7,108.9 165.1,109.2 165.5,109.5 165.9,109.8 166.3,110.1 166.7,110.5 167.1,110.8 167.5,111.1 167.9,111.4 168.3,111.7 168.8,112.0 169.2,112.3 169.6,112.6 170.0,112.9 170.4,113.2 170.8,113.6 171.2,113.9 171.6,114.2 172.0,114.5 172.4,114.8 172.8,115.1 173.2,115.4 173.6,115.7 174.0,116.0 174.4,116.4 174.8,116.7 175.2,117.0 175.6,117.3 176.0,117.6 176.5,117.9 176.9,118.2 177.3,118.5 177.7,118.8 178.1,119.1 178.5,119.5 178.9,119.8 179.3,120.1 179.7,120.4 180.1,120.7 180.5,121.0 180.9,121.3 181.3,121.6 181.7,121.9 182.1,122.2 182.5,122.6 182.9,122.9 183.3,123.2 183.7,123.5 184.1,123.8 184.6,124.1 185.0,124.4 185.4,124.7 185.8,125.0 186.2,125.3 186.6,125.7 187.0,126.0 187.4,126.3 187.8,126.6 188.2,126.9 188.6,127.2 189.0,127.5 189.4,127.8 189.8,128.1 190.2,128.5 190.6,128.8 191.0,129.1 191.4,129.4 191.8,129.7 192.3,130.0 192.7,130.3 193.1,130.6 193.5,130.9 193.9,131.2 194.3,131.6 194.7,131.9 195.1,132.2 195.5,132.5 195.9,132.8 196.3,133.1 196.7,133.4 197.1,133.7 197.5,134.0 197.9,134.3 198.3,134.7 198.7,135.0 199.1,135.3 199.5,135.6 199.9,135.9 200.4,136.2 200.8,136.5 201.2,136.8 201.6,137.1 202.0,137.4 202.4,137.8 202.8,138.1 203.2,138.4 203.6,138.7 204.0,139.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"106.8\" cy=\"64.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"114.8\" y=\"69.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"204.0\" cy=\"139.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"212.0\" y=\"144.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">M</text><rect x=\"48.2\" y=\"182.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"72.5\" y=\"182.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"96.8\" y=\"182.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"121.1\" y=\"182.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"198.0\" y=\"182.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"222.3\" y=\"182.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"246.6\" y=\"182.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"270.9\" y=\"182.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"295.2\" y=\"182.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"319.5\" y=\"182.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"343.8\" y=\"182.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"58.2\" y=\"194.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><text x=\"82.5\" y=\"194.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"106.8\" y=\"194.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"131.1\" y=\"194.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"204.0\" y=\"194.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"228.3\" y=\"194.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"252.6\" y=\"194.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"276.9\" y=\"194.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"301.2\" y=\"194.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"325.5\" y=\"194.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"349.8\" y=\"194.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"171.7\" y=\"255.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"171.7\" y=\"236.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"171.7\" y=\"218.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"171.7\" y=\"199.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"171.7\" y=\"162.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"171.7\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"187.7\" y=\"106.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"171.7\" y=\"87.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"171.7\" y=\"69.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"171.7\" y=\"50.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"171.7\" y=\"31.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"370.0\" y=\"167.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"188.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm koordinaterna för \\(B\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Steget från \\(A\\) till \\(M\\)</p><div class=\"facit-matte\">\\[x:\\ -3\\to1\\ (+4),\\qquad y:\\ 6\\to2\\ (-4)\\]</div></li><li><p class=\"facit-rubrik\">Lika stort steg från \\(M\\) till \\(B\\)</p><div class=\"facit-matte\">\\[B=(1+4,\\ 2-4)=(5,\\ -2)\\]</div></li><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><p>Kontroll:</p><div class=\"facit-matte\">\\[\\frac{-3+5}{2}=1,\\qquad \\frac{6+(-2)}{2}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=(5,\\ -2)\\).</p></div>",
+    "familj": "Mittpunktsformeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      -2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Gå lika långt från M som från A till M.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x-koordinat",
+      "y-koordinat"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.2225",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Sträckan mellan \\(A=(-1,\\ -4)\\) och \\(B=(7,\\ 2)\\) är en diameter i en cirkel.</p><p>Bestäm cirkelns medelpunkt och radie.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelpunkten är mittpunkten på diametern med \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[M=\\left(\\frac{-1+7}{2},\\ \\frac{-4+2}{2}\\right)=(3,\\ -1)\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[AB=\\sqrt{8^2+6^2}=\\sqrt{100}=10\\]</div></li><li><p class=\"facit-rubrik\">Radien är halva diametern</p><div class=\"facit-matte\">\\[r=\\frac{10}{2}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelpunkten är \\((3,\\ -1)\\) och radien är 5.</p></div>",
+    "familj": "Mittpunktsformeln",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      3,
+      -1,
+      5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Medelpunkten ligger mitt på diametern.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x-koordinat",
+      "y-koordinat",
+      "radie"
+    ],
+    "antalSvar": 3
+  },
+  {
+    "id": "3.2226",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En triangel har hörnen \\(A=(-2,\\ 0)\\), \\(B=(4,\\ 0)\\) och \\(C=(1,\\ 5)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Triangel med hörnen A i (−2, 0), B i (4, 0) och C i (1, 5)\" style=\"max-width:100%;height:auto\"><title>Triangel med hörnen A i (−2, 0), B i (4, 0) och C i (1, 5)</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"61.8\" y1=\"260.0\" x2=\"61.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"93.4\" y1=\"260.0\" x2=\"93.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"125.0\" y1=\"260.0\" x2=\"125.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"156.6\" y1=\"260.0\" x2=\"156.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"188.2\" y1=\"260.0\" x2=\"188.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"219.8\" y1=\"260.0\" x2=\"219.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"251.4\" y1=\"260.0\" x2=\"251.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"283.0\" y1=\"260.0\" x2=\"283.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"314.6\" y1=\"260.0\" x2=\"314.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"346.2\" y1=\"260.0\" x2=\"346.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"244.9\" x2=\"362.0\" y2=\"244.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"214.6\" x2=\"362.0\" y2=\"214.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"184.4\" x2=\"362.0\" y2=\"184.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"154.1\" x2=\"362.0\" y2=\"154.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"123.9\" x2=\"362.0\" y2=\"123.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"93.6\" x2=\"362.0\" y2=\"93.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"63.4\" x2=\"362.0\" y2=\"63.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"33.1\" x2=\"362.0\" y2=\"33.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"214.6\" x2=\"363.0\" y2=\"214.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,214.6 363.0,218.7 363.0,210.6\" fill=\"#203746\"/><line x1=\"156.6\" y1=\"260.0\" x2=\"156.6\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"156.6,8.0 160.7,17.0 152.5,17.0\" fill=\"#203746\"/><line x1=\"61.8\" y1=\"210.6\" x2=\"61.8\" y2=\"218.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"93.4\" y1=\"210.6\" x2=\"93.4\" y2=\"218.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"125.0\" y1=\"210.6\" x2=\"125.0\" y2=\"218.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"156.6\" y1=\"210.6\" x2=\"156.6\" y2=\"218.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"188.2\" y1=\"210.6\" x2=\"188.2\" y2=\"218.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"219.8\" y1=\"210.6\" x2=\"219.8\" y2=\"218.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"251.4\" y1=\"210.6\" x2=\"251.4\" y2=\"218.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"283.0\" y1=\"210.6\" x2=\"283.0\" y2=\"218.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"314.6\" y1=\"210.6\" x2=\"314.6\" y2=\"218.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"346.2\" y1=\"210.6\" x2=\"346.2\" y2=\"218.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.6\" y1=\"244.9\" x2=\"160.6\" y2=\"244.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.6\" y1=\"214.6\" x2=\"160.6\" y2=\"214.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.6\" y1=\"184.4\" x2=\"160.6\" y2=\"184.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.6\" y1=\"154.1\" x2=\"160.6\" y2=\"154.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.6\" y1=\"123.9\" x2=\"160.6\" y2=\"123.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.6\" y1=\"93.6\" x2=\"160.6\" y2=\"93.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.6\" y1=\"63.4\" x2=\"160.6\" y2=\"63.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"152.6\" y1=\"33.1\" x2=\"160.6\" y2=\"33.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"131.6\" y=\"236.9\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"139.1\" y=\"176.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"139.1\" y=\"146.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"162.6\" y=\"115.9\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"139.1\" y=\"85.6\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"139.1\" y=\"55.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"139.1\" y=\"25.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"93.4,214.6 94.2,214.6 95.0,214.6 95.8,214.6 96.6,214.6 97.3,214.6 98.1,214.6 98.9,214.6 99.7,214.6 100.5,214.6 101.3,214.6 102.1,214.6 102.9,214.6 103.7,214.6 104.5,214.6 105.2,214.6 106.0,214.6 106.8,214.6 107.6,214.6 108.4,214.6 109.2,214.6 110.0,214.6 110.8,214.6 111.6,214.6 112.4,214.6 113.1,214.6 113.9,214.6 114.7,214.6 115.5,214.6 116.3,214.6 117.1,214.6 117.9,214.6 118.7,214.6 119.5,214.6 120.3,214.6 121.0,214.6 121.8,214.6 122.6,214.6 123.4,214.6 124.2,214.6 125.0,214.6 125.8,214.6 126.6,214.6 127.4,214.6 128.2,214.6 128.9,214.6 129.7,214.6 130.5,214.6 131.3,214.6 132.1,214.6 132.9,214.6 133.7,214.6 134.5,214.6 135.3,214.6 136.1,214.6 136.8,214.6 137.6,214.6 138.4,214.6 139.2,214.6 140.0,214.6 140.8,214.6 141.6,214.6 142.4,214.6 143.2,214.6 144.0,214.6 144.8,214.6 145.5,214.6 146.3,214.6 147.1,214.6 147.9,214.6 148.7,214.6 149.5,214.6 150.3,214.6 151.1,214.6 151.9,214.6 152.7,214.6 153.4,214.6 154.2,214.6 155.0,214.6 155.8,214.6 156.6,214.6 157.4,214.6 158.2,214.6 159.0,214.6 159.8,214.6 160.6,214.6 161.3,214.6 162.1,214.6 162.9,214.6 163.7,214.6 164.5,214.6 165.3,214.6 166.1,214.6 166.9,214.6 167.7,214.6 168.4,214.6 169.2,214.6 170.0,214.6 170.8,214.6 171.6,214.6 172.4,214.6 173.2,214.6 174.0,214.6 174.8,214.6 175.6,214.6 176.3,214.6 177.1,214.6 177.9,214.6 178.7,214.6 179.5,214.6 180.3,214.6 181.1,214.6 181.9,214.6 182.7,214.6 183.5,214.6 184.2,214.6 185.0,214.6 185.8,214.6 186.6,214.6 187.4,214.6 188.2,214.6 189.0,214.6 189.8,214.6 190.6,214.6 191.4,214.6 192.2,214.6 192.9,214.6 193.7,214.6 194.5,214.6 195.3,214.6 196.1,214.6 196.9,214.6 197.7,214.6 198.5,214.6 199.3,214.6 200.0,214.6 200.8,214.6 201.6,214.6 202.4,214.6 203.2,214.6 204.0,214.6 204.8,214.6 205.6,214.6 206.4,214.6 207.2,214.6 207.9,214.6 208.7,214.6 209.5,214.6 210.3,214.6 211.1,214.6 211.9,214.6 212.7,214.6 213.5,214.6 214.3,214.6 215.1,214.6 215.8,214.6 216.6,214.6 217.4,214.6 218.2,214.6 219.0,214.6 219.8,214.6 220.6,214.6 221.4,214.6 222.2,214.6 223.0,214.6 223.8,214.6 224.5,214.6 225.3,214.6 226.1,214.6 226.9,214.6 227.7,214.6 228.5,214.6 229.3,214.6 230.1,214.6 230.9,214.6 231.7,214.6 232.4,214.6 233.2,214.6 234.0,214.6 234.8,214.6 235.6,214.6 236.4,214.6 237.2,214.6 238.0,214.6 238.8,214.6 239.6,214.6 240.3,214.6 241.1,214.6 241.9,214.6 242.7,214.6 243.5,214.6 244.3,214.6 245.1,214.6 245.9,214.6 246.7,214.6 247.4,214.6 248.2,214.6 249.0,214.6 249.8,214.6 250.6,214.6 251.4,214.6 252.2,214.6 253.0,214.6 253.8,214.6 254.6,214.6 255.3,214.6 256.1,214.6 256.9,214.6 257.7,214.6 258.5,214.6 259.3,214.6 260.1,214.6 260.9,214.6 261.7,214.6 262.5,214.6 263.2,214.6 264.0,214.6 264.8,214.6 265.6,214.6 266.4,214.6 267.2,214.6 268.0,214.6 268.8,214.6 269.6,214.6 270.4,214.6 271.1,214.6 271.9,214.6 272.7,214.6 273.5,214.6 274.3,214.6 275.1,214.6 275.9,214.6 276.7,214.6 277.5,214.6 278.3,214.6 279.1,214.6 279.8,214.6 280.6,214.6 281.4,214.6 282.2,214.6 283.0,214.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"188.2,63.4 188.6,64.0 189.0,64.6 189.4,65.3 189.8,65.9 190.2,66.5 190.6,67.2 191.0,67.8 191.4,68.4 191.8,69.0 192.2,69.7 192.5,70.3 192.9,70.9 193.3,71.6 193.7,72.2 194.1,72.8 194.5,73.5 194.9,74.1 195.3,74.7 195.7,75.3 196.1,76.0 196.5,76.6 196.9,77.2 197.3,77.9 197.7,78.5 198.1,79.1 198.5,79.8 198.9,80.4 199.3,81.0 199.7,81.7 200.0,82.3 200.4,82.9 200.8,83.5 201.2,84.2 201.6,84.8 202.0,85.4 202.4,86.1 202.8,86.7 203.2,87.3 203.6,88.0 204.0,88.6 204.4,89.2 204.8,89.8 205.2,90.5 205.6,91.1 206.0,91.7 206.4,92.4 206.8,93.0 207.2,93.6 207.6,94.3 207.9,94.9 208.3,95.5 208.7,96.1 209.1,96.8 209.5,97.4 209.9,98.0 210.3,98.7 210.7,99.3 211.1,99.9 211.5,100.6 211.9,101.2 212.3,101.8 212.7,102.4 213.1,103.1 213.5,103.7 213.9,104.3 214.3,105.0 214.7,105.6 215.1,106.2 215.5,106.9 215.8,107.5 216.2,108.1 216.6,108.8 217.0,109.4 217.4,110.0 217.8,110.6 218.2,111.3 218.6,111.9 219.0,112.5 219.4,113.2 219.8,113.8 220.2,114.4 220.6,115.1 221.0,115.7 221.4,116.3 221.8,116.9 222.2,117.6 222.6,118.2 223.0,118.8 223.4,119.5 223.8,120.1 224.1,120.7 224.5,121.4 224.9,122.0 225.3,122.6 225.7,123.2 226.1,123.9 226.5,124.5 226.9,125.1 227.3,125.8 227.7,126.4 228.1,127.0 228.5,127.7 228.9,128.3 229.3,128.9 229.7,129.5 230.1,130.2 230.5,130.8 230.9,131.4 231.3,132.1 231.7,132.7 232.0,133.3 232.4,134.0 232.8,134.6 233.2,135.2 233.6,135.8 234.0,136.5 234.4,137.1 234.8,137.7 235.2,138.4 235.6,139.0 236.0,139.6 236.4,140.3 236.8,140.9 237.2,141.5 237.6,142.2 238.0,142.8 238.4,143.4 238.8,144.0 239.2,144.7 239.6,145.3 239.9,145.9 240.3,146.6 240.7,147.2 241.1,147.8 241.5,148.5 241.9,149.1 242.3,149.7 242.7,150.3 243.1,151.0 243.5,151.6 243.9,152.2 244.3,152.9 244.7,153.5 245.1,154.1 245.5,154.8 245.9,155.4 246.3,156.0 246.7,156.6 247.1,157.3 247.4,157.9 247.8,158.5 248.2,159.2 248.6,159.8 249.0,160.4 249.4,161.1 249.8,161.7 250.2,162.3 250.6,162.9 251.0,163.6 251.4,164.2 251.8,164.8 252.2,165.5 252.6,166.1 253.0,166.7 253.4,167.4 253.8,168.0 254.2,168.6 254.6,169.2 255.0,169.9 255.3,170.5 255.7,171.1 256.1,171.8 256.5,172.4 256.9,173.0 257.3,173.7 257.7,174.3 258.1,174.9 258.5,175.6 258.9,176.2 259.3,176.8 259.7,177.4 260.1,178.1 260.5,178.7 260.9,179.3 261.3,180.0 261.7,180.6 262.1,181.2 262.5,181.9 262.9,182.5 263.2,183.1 263.6,183.7 264.0,184.4 264.4,185.0 264.8,185.6 265.2,186.3 265.6,186.9 266.0,187.5 266.4,188.2 266.8,188.8 267.2,189.4 267.6,190.0 268.0,190.7 268.4,191.3 268.8,191.9 269.2,192.6 269.6,193.2 270.0,193.8 270.4,194.5 270.8,195.1 271.1,195.7 271.5,196.3 271.9,197.0 272.3,197.6 272.7,198.2 273.1,198.9 273.5,199.5 273.9,200.1 274.3,200.8 274.7,201.4 275.1,202.0 275.5,202.7 275.9,203.3 276.3,203.9 276.7,204.5 277.1,205.2 277.5,205.8 277.9,206.4 278.3,207.1 278.7,207.7 279.1,208.3 279.4,209.0 279.8,209.6 280.2,210.2 280.6,210.8 281.0,211.5 281.4,212.1 281.8,212.7 282.2,213.4 282.6,214.0 283.0,214.6\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"93.4,214.6 93.8,214.0 94.2,213.4 94.6,212.7 95.0,212.1 95.4,211.5 95.8,210.8 96.2,210.2 96.6,209.6 97.0,209.0 97.3,208.3 97.7,207.7 98.1,207.1 98.5,206.4 98.9,205.8 99.3,205.2 99.7,204.5 100.1,203.9 100.5,203.3 100.9,202.7 101.3,202.0 101.7,201.4 102.1,200.8 102.5,200.1 102.9,199.5 103.3,198.9 103.7,198.2 104.1,197.6 104.5,197.0 104.9,196.3 105.2,195.7 105.6,195.1 106.0,194.5 106.4,193.8 106.8,193.2 107.2,192.6 107.6,191.9 108.0,191.3 108.4,190.7 108.8,190.0 109.2,189.4 109.6,188.8 110.0,188.2 110.4,187.5 110.8,186.9 111.2,186.3 111.6,185.6 112.0,185.0 112.4,184.4 112.8,183.7 113.1,183.1 113.5,182.5 113.9,181.9 114.3,181.2 114.7,180.6 115.1,180.0 115.5,179.3 115.9,178.7 116.3,178.1 116.7,177.4 117.1,176.8 117.5,176.2 117.9,175.6 118.3,174.9 118.7,174.3 119.1,173.7 119.5,173.0 119.9,172.4 120.3,171.8 120.7,171.1 121.0,170.5 121.4,169.9 121.8,169.2 122.2,168.6 122.6,168.0 123.0,167.4 123.4,166.7 123.8,166.1 124.2,165.5 124.6,164.8 125.0,164.2 125.4,163.6 125.8,162.9 126.2,162.3 126.6,161.7 127.0,161.1 127.4,160.4 127.8,159.8 128.2,159.2 128.6,158.5 128.9,157.9 129.3,157.3 129.7,156.6 130.1,156.0 130.5,155.4 130.9,154.8 131.3,154.1 131.7,153.5 132.1,152.9 132.5,152.2 132.9,151.6 133.3,151.0 133.7,150.3 134.1,149.7 134.5,149.1 134.9,148.5 135.3,147.8 135.7,147.2 136.1,146.6 136.5,145.9 136.8,145.3 137.2,144.7 137.6,144.0 138.0,143.4 138.4,142.8 138.8,142.2 139.2,141.5 139.6,140.9 140.0,140.3 140.4,139.6 140.8,139.0 141.2,138.4 141.6,137.7 142.0,137.1 142.4,136.5 142.8,135.8 143.2,135.2 143.6,134.6 144.0,134.0 144.4,133.3 144.8,132.7 145.1,132.1 145.5,131.4 145.9,130.8 146.3,130.2 146.7,129.5 147.1,128.9 147.5,128.3 147.9,127.7 148.3,127.0 148.7,126.4 149.1,125.8 149.5,125.1 149.9,124.5 150.3,123.9 150.7,123.2 151.1,122.6 151.5,122.0 151.9,121.4 152.3,120.7 152.7,120.1 153.0,119.5 153.4,118.8 153.8,118.2 154.2,117.6 154.6,116.9 155.0,116.3 155.4,115.7 155.8,115.1 156.2,114.4 156.6,113.8 157.0,113.2 157.4,112.5 157.8,111.9 158.2,111.3 158.6,110.6 159.0,110.0 159.4,109.4 159.8,108.8 160.2,108.1 160.6,107.5 160.9,106.9 161.3,106.2 161.7,105.6 162.1,105.0 162.5,104.3 162.9,103.7 163.3,103.1 163.7,102.4 164.1,101.8 164.5,101.2 164.9,100.6 165.3,99.9 165.7,99.3 166.1,98.7 166.5,98.0 166.9,97.4 167.3,96.8 167.7,96.1 168.1,95.5 168.4,94.9 168.8,94.3 169.2,93.6 169.6,93.0 170.0,92.4 170.4,91.7 170.8,91.1 171.2,90.5 171.6,89.8 172.0,89.2 172.4,88.6 172.8,88.0 173.2,87.3 173.6,86.7 174.0,86.1 174.4,85.4 174.8,84.8 175.2,84.2 175.6,83.5 176.0,82.9 176.3,82.3 176.7,81.7 177.1,81.0 177.5,80.4 177.9,79.8 178.3,79.1 178.7,78.5 179.1,77.9 179.5,77.2 179.9,76.6 180.3,76.0 180.7,75.3 181.1,74.7 181.5,74.1 181.9,73.5 182.3,72.8 182.7,72.2 183.1,71.6 183.5,70.9 183.9,70.3 184.2,69.7 184.6,69.0 185.0,68.4 185.4,67.8 185.8,67.2 186.2,66.5 186.6,65.9 187.0,65.3 187.4,64.6 187.8,64.0 188.2,63.4\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"93.4\" cy=\"214.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"85.4\" y=\"206.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"283.0\" cy=\"214.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"291.0\" y=\"206.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"188.2\" cy=\"63.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"196.2\" y=\"59.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><rect x=\"51.8\" y=\"220.6\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"83.4\" y=\"220.6\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"182.2\" y=\"220.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"213.8\" y=\"220.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"245.4\" y=\"220.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"277.0\" y=\"220.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"308.6\" y=\"220.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"340.2\" y=\"220.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"61.8\" y=\"232.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"93.4\" y=\"232.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"188.2\" y=\"232.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"219.8\" y=\"232.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"251.4\" y=\"232.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"283.0\" y=\"232.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"314.6\" y=\"232.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"346.2\" y=\"232.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"148.6\" y=\"249.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"148.6\" y=\"188.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"148.6\" y=\"158.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"164.6\" y=\"128.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"148.6\" y=\"98.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"148.6\" y=\"67.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"148.6\" y=\"37.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"370.0\" y=\"205.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"165.6\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Visa att triangeln är likbent genom att bestämma längderna \\(AC\\) och \\(BC\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[AC=\\sqrt{(1-(-2))^2+(5-0)^2}=\\sqrt{9+25}=\\sqrt{34}\\approx5{,}83\\]</div></li><li><p class=\"facit-rubrik\">Samma formel för \\(BC\\)</p><div class=\"facit-matte\">\\[BC=\\sqrt{(1-4)^2+(5-0)^2}=\\sqrt{9+25}=\\sqrt{34}\\approx5{,}83\\]</div></li><li><p class=\"facit-rubrik\">Två lika långa sidor</p><p>AC = BC, så triangeln är likbent.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(AC=BC=\\sqrt{34}\\approx5{,}83\\), så triangeln är likbent.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5.83,
+      5.83
+    ],
+    "tolerans": [
+      0.01,
+      0.01
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut båda sidorna med avståndsformeln och jämför.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "AC",
+      "BC"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.2227",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>På en karta motsvarar en ruta 50 m i verkligheten. En stig går rakt från rutan \\((2,\\ 1)\\) till rutan \\((10,\\ 7)\\).</p><p>Hur lång är stigen i verkligheten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{(10-2)^2+(7-1)^2}=\\sqrt{64+36}=10\\ \\text{rutor}\\]</div></li><li><p class=\"facit-rubrik\">Skala: \\(1\\) ruta \\(=50\\) m</p><div class=\"facit-matte\">\\[10\\cdot50=500\\ \\text{m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stigen är 500 m lång.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 500,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna först avståndet i rutor och sedan i meter.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2228",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Punkterna är \\(A=(-4,\\ -2)\\), \\(B=(6,\\ 4)\\) och \\(C=(6,\\ 3)\\). \\(M\\) är mittpunkten på sträckan \\(AB\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Koordinatsystem med sträckan AB från (−4, −2) till (6, 4) och punkten C i (6, 3)\" style=\"max-width:100%;height:auto\"><title>Koordinatsystem med sträckan AB från (−4, −2) till (6, 4) och punkten C i (6, 3)</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"57.3\" y1=\"260.0\" x2=\"57.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"79.9\" y1=\"260.0\" x2=\"79.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"102.4\" y1=\"260.0\" x2=\"102.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"125.0\" y1=\"260.0\" x2=\"125.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"147.6\" y1=\"260.0\" x2=\"147.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"170.1\" y1=\"260.0\" x2=\"170.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"192.7\" y1=\"260.0\" x2=\"192.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"215.3\" y1=\"260.0\" x2=\"215.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"237.9\" y1=\"260.0\" x2=\"237.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"260.4\" y1=\"260.0\" x2=\"260.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"283.0\" y1=\"260.0\" x2=\"283.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"305.6\" y1=\"260.0\" x2=\"305.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"328.1\" y1=\"260.0\" x2=\"328.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"350.7\" y1=\"260.0\" x2=\"350.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"247.9\" x2=\"362.0\" y2=\"247.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"223.7\" x2=\"362.0\" y2=\"223.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"199.5\" x2=\"362.0\" y2=\"199.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"175.3\" x2=\"362.0\" y2=\"175.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"151.1\" x2=\"362.0\" y2=\"151.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"126.9\" x2=\"362.0\" y2=\"126.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"102.7\" x2=\"362.0\" y2=\"102.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"78.5\" x2=\"362.0\" y2=\"78.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"54.3\" x2=\"362.0\" y2=\"54.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"30.1\" x2=\"362.0\" y2=\"30.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"175.3\" x2=\"363.0\" y2=\"175.3\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,175.3 363.0,179.4 363.0,171.2\" fill=\"#203746\"/><line x1=\"170.1\" y1=\"260.0\" x2=\"170.1\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"170.1,8.0 174.2,17.0 166.1,17.0\" fill=\"#203746\"/><line x1=\"57.3\" y1=\"171.3\" x2=\"57.3\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"79.9\" y1=\"171.3\" x2=\"79.9\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"102.4\" y1=\"171.3\" x2=\"102.4\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"125.0\" y1=\"171.3\" x2=\"125.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"147.6\" y1=\"171.3\" x2=\"147.6\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"170.1\" y1=\"171.3\" x2=\"170.1\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"192.7\" y1=\"171.3\" x2=\"192.7\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"215.3\" y1=\"171.3\" x2=\"215.3\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"237.9\" y1=\"171.3\" x2=\"237.9\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"260.4\" y1=\"171.3\" x2=\"260.4\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"283.0\" y1=\"171.3\" x2=\"283.0\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"305.6\" y1=\"171.3\" x2=\"305.6\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"328.1\" y1=\"171.3\" x2=\"328.1\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"350.7\" y1=\"171.3\" x2=\"350.7\" y2=\"179.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.1\" y1=\"247.9\" x2=\"174.1\" y2=\"247.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.1\" y1=\"223.7\" x2=\"174.1\" y2=\"223.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.1\" y1=\"199.5\" x2=\"174.1\" y2=\"199.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.1\" y1=\"175.3\" x2=\"174.1\" y2=\"175.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.1\" y1=\"151.1\" x2=\"174.1\" y2=\"151.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.1\" y1=\"126.9\" x2=\"174.1\" y2=\"126.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.1\" y1=\"102.7\" x2=\"174.1\" y2=\"102.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.1\" y1=\"78.5\" x2=\"174.1\" y2=\"78.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.1\" y1=\"54.3\" x2=\"174.1\" y2=\"54.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"166.1\" y1=\"30.1\" x2=\"174.1\" y2=\"30.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"145.1\" y=\"239.9\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"145.1\" y=\"215.7\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"145.1\" y=\"191.5\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"152.6\" y=\"143.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"152.6\" y=\"118.9\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"152.6\" y=\"94.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"152.6\" y=\"70.5\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"152.6\" y=\"46.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"152.6\" y=\"22.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"79.9,223.7 80.8,223.1 81.7,222.5 82.7,221.9 83.6,221.3 84.6,220.7 85.5,220.1 86.4,219.5 87.4,218.9 88.3,218.3 89.3,217.6 90.2,217.0 91.1,216.4 92.1,215.8 93.0,215.2 94.0,214.6 94.9,214.0 95.8,213.4 96.8,212.8 97.7,212.2 98.7,211.6 99.6,211.0 100.5,210.4 101.5,209.8 102.4,209.2 103.4,208.6 104.3,208.0 105.2,207.4 106.2,206.8 107.1,206.2 108.1,205.6 109.0,204.9 110.0,204.3 110.9,203.7 111.8,203.1 112.8,202.5 113.7,201.9 114.7,201.3 115.6,200.7 116.5,200.1 117.5,199.5 118.4,198.9 119.4,198.3 120.3,197.7 121.2,197.1 122.2,196.5 123.1,195.9 124.1,195.3 125.0,194.7 125.9,194.1 126.9,193.4 127.8,192.8 128.8,192.2 129.7,191.6 130.6,191.0 131.6,190.4 132.5,189.8 133.5,189.2 134.4,188.6 135.3,188.0 136.3,187.4 137.2,186.8 138.2,186.2 139.1,185.6 140.0,185.0 141.0,184.4 141.9,183.8 142.9,183.2 143.8,182.6 144.8,182.0 145.7,181.4 146.6,180.7 147.6,180.1 148.5,179.5 149.5,178.9 150.4,178.3 151.3,177.7 152.3,177.1 153.2,176.5 154.2,175.9 155.1,175.3 156.0,174.7 157.0,174.1 157.9,173.5 158.9,172.9 159.8,172.3 160.7,171.7 161.7,171.1 162.6,170.5 163.6,169.9 164.5,169.2 165.4,168.6 166.4,168.0 167.3,167.4 168.3,166.8 169.2,166.2 170.1,165.6 171.1,165.0 172.0,164.4 173.0,163.8 173.9,163.2 174.8,162.6 175.8,162.0 176.7,161.4 177.7,160.8 178.6,160.2 179.5,159.6 180.5,159.0 181.4,158.4 182.4,157.8 183.3,157.1 184.2,156.5 185.2,155.9 186.1,155.3 187.1,154.7 188.0,154.1 189.0,153.5 189.9,152.9 190.8,152.3 191.8,151.7 192.7,151.1 193.7,150.5 194.6,149.9 195.5,149.3 196.5,148.7 197.4,148.1 198.4,147.5 199.3,146.9 200.2,146.3 201.2,145.7 202.1,145.1 203.1,144.4 204.0,143.8 204.9,143.2 205.9,142.6 206.8,142.0 207.8,141.4 208.7,140.8 209.6,140.2 210.6,139.6 211.5,139.0 212.5,138.4 213.4,137.8 214.3,137.2 215.3,136.6 216.2,136.0 217.2,135.4 218.1,134.8 219.0,134.2 220.0,133.6 220.9,132.9 221.9,132.3 222.8,131.7 223.8,131.1 224.7,130.5 225.6,129.9 226.6,129.3 227.5,128.7 228.5,128.1 229.4,127.5 230.3,126.9 231.3,126.3 232.2,125.7 233.2,125.1 234.1,124.5 235.0,123.9 236.0,123.3 236.9,122.7 237.9,122.1 238.8,121.5 239.7,120.8 240.7,120.2 241.6,119.6 242.6,119.0 243.5,118.4 244.4,117.8 245.4,117.2 246.3,116.6 247.3,116.0 248.2,115.4 249.1,114.8 250.1,114.2 251.0,113.6 252.0,113.0 252.9,112.4 253.8,111.8 254.8,111.2 255.7,110.6 256.7,110.0 257.6,109.4 258.5,108.8 259.5,108.1 260.4,107.5 261.4,106.9 262.3,106.3 263.2,105.7 264.2,105.1 265.1,104.5 266.1,103.9 267.0,103.3 268.0,102.7 268.9,102.1 269.8,101.5 270.8,100.9 271.7,100.3 272.7,99.7 273.6,99.1 274.5,98.5 275.5,97.9 276.4,97.3 277.4,96.7 278.3,96.0 279.2,95.4 280.2,94.8 281.1,94.2 282.1,93.6 283.0,93.0 283.9,92.4 284.9,91.8 285.8,91.2 286.8,90.6 287.7,90.0 288.6,89.4 289.6,88.8 290.5,88.2 291.5,87.6 292.4,87.0 293.3,86.4 294.3,85.8 295.2,85.2 296.2,84.6 297.1,83.9 298.0,83.3 299.0,82.7 299.9,82.1 300.9,81.5 301.8,80.9 302.8,80.3 303.7,79.7 304.6,79.1 305.6,78.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"79.9\" cy=\"223.7\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"71.9\" y=\"239.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"305.6\" cy=\"78.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"313.6\" y=\"74.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"305.6\" cy=\"102.7\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"313.6\" y=\"116.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><rect x=\"47.3\" y=\"181.3\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"69.9\" y=\"181.3\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"92.4\" y=\"181.3\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"115.0\" y=\"154.3\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"186.7\" y=\"181.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"209.3\" y=\"181.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"231.9\" y=\"181.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"254.4\" y=\"181.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"277.0\" y=\"181.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"299.6\" y=\"181.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"322.1\" y=\"181.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"344.7\" y=\"181.3\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"57.3\" y=\"193.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><text x=\"79.9\" y=\"193.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"102.4\" y=\"193.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"125.0\" y=\"166.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"192.7\" y=\"193.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"215.3\" y=\"193.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"237.9\" y=\"193.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"260.4\" y=\"193.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"283.0\" y=\"193.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"305.6\" y=\"193.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"328.1\" y=\"193.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"350.7\" y=\"193.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"162.1\" y=\"252.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"162.1\" y=\"228.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"162.1\" y=\"204.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"162.1\" y=\"155.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"162.1\" y=\"131.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"162.1\" y=\"107.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"162.1\" y=\"83.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"162.1\" y=\"58.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"162.1\" y=\"34.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"370.0\" y=\"166.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"179.1\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm avståndet från \\(M\\) till \\(C\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[M=\\left(\\frac{-4+6}{2},\\ \\frac{-2+4}{2}\\right)=(1,\\ 1)\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[MC=\\sqrt{(6-1)^2+(3-1)^2}=\\sqrt{25+4}=\\sqrt{29}\\approx5{,}39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är \\(\\sqrt{29}\\approx5{,}39\\) längdenheter.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 5.39,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först M. Använd sedan avståndsformeln.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2229",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En rektangel har hörnen \\((-1,\\ -2)\\), \\((7,\\ -2)\\), \\((7,\\ 3)\\) och \\((-1,\\ 3)\\).</p><p>Bestäm längden av rektangelns diagonal.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidornas längder</p><div class=\"facit-matte\">\\[7-(-1)=8,\\qquad 3-(-2)=5\\]</div></li><li><p class=\"facit-rubrik\">Diagonalen från \\((-1,\\ -2)\\) till \\((7,\\ 3)\\) med \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{8^2+5^2}=\\sqrt{89}\\approx9{,}43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diagonalen är \\(\\sqrt{89}\\approx9{,}43\\) längdenheter.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 9.43,
+    "tolerans": 0.01,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Diagonalen går mellan två motstående hörn.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2230",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Sträckan \\(AB\\) har mittpunkten \\(M=(2,\\ 0)\\) på \\(x\\)-axeln. Ändpunkten \\(A\\) är \\((-5,\\ 3)\\).</p><p>Bestäm koordinaterna för \\(B\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[\\frac{-5+x_B}{2}=2,\\qquad \\frac{3+y_B}{2}=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x_B\\) och \\(y_B\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-5+x_B=4\\ \\Rightarrow\\ x_B=9\\\\&3+y_B=0\\ \\Rightarrow\\ y_B=-3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=(9,\\ -3)\\).</p></div>",
+    "familj": "Mittpunktsformeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      9,
+      -3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Sätt upp mittpunktsformeln med B okänd.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x-koordinat",
+      "y-koordinat"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.2231",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En cirkel har medelpunkten \\((1,\\ 2)\\) och radien 5.</p><p>Vilken av punkterna ligger på cirkeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En punkt ligger på cirkeln om avståndet till medelpunkten är radien \\(5\\)</p><p>Använd avståndsformeln för varje punkt.</p></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[(4,\\ 6):\\ \\sqrt{3^2+4^2}=\\sqrt{25}=5\\]</div></li><li><p class=\"facit-rubrik\">De andra punkterna</p><div class=\"facit-matte\">\\[(5,\\ 6):\\ \\sqrt{32},\\quad (3,\\ 7):\\ \\sqrt{29},\\quad (6,\\ 3):\\ \\sqrt{26}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,\\ 6)\\) ligger på cirkeln.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\((4,\\ 6)\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\((6,\\ 3)\\)",
+        "ratt": false,
+        "kommentar": "Avståndet är √(25 + 1) = √26 ≈ 5,1, lite för långt."
+      },
+      {
+        "txt": "\\((5,\\ 6)\\)",
+        "ratt": false,
+        "kommentar": "Avståndet är √(16 + 16) = √32 ≈ 5,7."
+      },
+      {
+        "txt": "\\((4,\\ 6)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\((3,\\ 7)\\)",
+        "ratt": false,
+        "kommentar": "Avståndet är √(4 + 25) = √29 ≈ 5,4."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vilken punkt ligger exakt 5 från medelpunkten?</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2232",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Avståndet mellan punkterna \\((1,\\ -2)\\) och \\((7,\\ y)\\) är 10, och \\(y\\lt 0\\).</p><p>Bestäm \\(y\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{(7-1)^2+(y-(-2))^2}=10\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden</p><div class=\"facit-matte\">\\[\\begin{aligned}&36+(y+2)^2=100\\\\&(y+2)^2=64\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(y+2=8\\) eller \\(y+2=-8\\)</p><div class=\"facit-matte\">\\[y=6\\quad\\text{eller}\\quad y=-10\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(y\\lt 0\\)</p><p>Bara y = −10 är negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-10\\).</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp avståndsformeln med y okänd och kvadrera.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2233",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Punkterna \\(A=(1,\\ 1)\\), \\(B=(6,\\ 2)\\) och \\(C=(9,\\ 7)\\) är tre hörn i parallellogrammen \\(ABCD\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Tre hörn A i (1, 1), B i (6, 2) och C i (9, 7) i en parallellogram ABCD. Hörnet D saknas.\" style=\"max-width:100%;height:auto\"><title>Tre hörn A i (1, 1), B i (6, 2) och C i (9, 7) i en parallellogram ABCD. Hörnet D saknas.</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"60.4\" y1=\"260.0\" x2=\"60.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"89.1\" y1=\"260.0\" x2=\"89.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"117.8\" y1=\"260.0\" x2=\"117.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"146.5\" y1=\"260.0\" x2=\"146.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"175.3\" y1=\"260.0\" x2=\"175.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"260.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"232.7\" y1=\"260.0\" x2=\"232.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"261.5\" y1=\"260.0\" x2=\"261.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"290.2\" y1=\"260.0\" x2=\"290.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"318.9\" y1=\"260.0\" x2=\"318.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"347.6\" y1=\"260.0\" x2=\"347.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"246.6\" x2=\"362.0\" y2=\"246.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"362.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.8\" x2=\"362.0\" y2=\"192.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"165.9\" x2=\"362.0\" y2=\"165.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"362.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"112.1\" x2=\"362.0\" y2=\"112.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"85.2\" x2=\"362.0\" y2=\"85.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"362.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"31.4\" x2=\"362.0\" y2=\"31.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"246.6\" x2=\"363.0\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,246.6 363.0,250.6 363.0,242.5\" fill=\"#203746\"/><line x1=\"60.4\" y1=\"260.0\" x2=\"60.4\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"60.4,8.0 64.4,17.0 56.3,17.0\" fill=\"#203746\"/><line x1=\"60.4\" y1=\"242.6\" x2=\"60.4\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"89.1\" y1=\"242.6\" x2=\"89.1\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"117.8\" y1=\"242.6\" x2=\"117.8\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"146.5\" y1=\"242.6\" x2=\"146.5\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.3\" y1=\"242.6\" x2=\"175.3\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"242.6\" x2=\"204.0\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"232.7\" y1=\"242.6\" x2=\"232.7\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"261.5\" y1=\"242.6\" x2=\"261.5\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"290.2\" y1=\"242.6\" x2=\"290.2\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"318.9\" y1=\"242.6\" x2=\"318.9\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"347.6\" y1=\"242.6\" x2=\"347.6\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.4\" y1=\"246.6\" x2=\"64.4\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.4\" y1=\"219.7\" x2=\"64.4\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.4\" y1=\"192.8\" x2=\"64.4\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.4\" y1=\"165.9\" x2=\"64.4\" y2=\"165.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.4\" y1=\"139.0\" x2=\"64.4\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.4\" y1=\"112.1\" x2=\"64.4\" y2=\"112.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.4\" y1=\"85.2\" x2=\"64.4\" y2=\"85.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.4\" y1=\"58.3\" x2=\"64.4\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"56.4\" y1=\"31.4\" x2=\"64.4\" y2=\"31.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"42.9\" y=\"211.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"42.9\" y=\"184.8\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"42.9\" y=\"157.9\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"42.9\" y=\"131.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"42.9\" y=\"104.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"42.9\" y=\"77.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"42.9\" y=\"50.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"42.9\" y=\"23.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"89.1,219.7 89.7,219.6 90.3,219.4 90.9,219.3 91.5,219.2 92.1,219.1 92.7,219.0 93.3,218.9 93.9,218.8 94.5,218.7 95.1,218.5 95.7,218.4 96.3,218.3 96.9,218.2 97.5,218.1 98.1,218.0 98.7,217.9 99.3,217.8 99.9,217.6 100.5,217.5 101.1,217.4 101.7,217.3 102.3,217.2 102.9,217.1 103.5,217.0 104.1,216.9 104.7,216.8 105.2,216.6 105.8,216.5 106.4,216.4 107.0,216.3 107.6,216.2 108.2,216.1 108.8,216.0 109.4,215.9 110.0,215.7 110.6,215.6 111.2,215.5 111.8,215.4 112.4,215.3 113.0,215.2 113.6,215.1 114.2,215.0 114.8,214.8 115.4,214.7 116.0,214.6 116.6,214.5 117.2,214.4 117.8,214.3 118.4,214.2 119.0,214.1 119.6,214.0 120.2,213.8 120.8,213.7 121.4,213.6 122.0,213.5 122.6,213.4 123.2,213.3 123.8,213.2 124.4,213.1 125.0,212.9 125.6,212.8 126.2,212.7 126.8,212.6 127.4,212.5 128.0,212.4 128.6,212.3 129.2,212.2 129.8,212.0 130.4,211.9 131.0,211.8 131.6,211.7 132.2,211.6 132.8,211.5 133.4,211.4 134.0,211.3 134.6,211.2 135.2,211.0 135.8,210.9 136.4,210.8 137.0,210.7 137.6,210.6 138.2,210.5 138.8,210.4 139.4,210.3 140.0,210.1 140.6,210.0 141.2,209.9 141.8,209.8 142.4,209.7 143.0,209.6 143.6,209.5 144.2,209.4 144.8,209.2 145.3,209.1 145.9,209.0 146.5,208.9 147.1,208.8 147.7,208.7 148.3,208.6 148.9,208.5 149.5,208.4 150.1,208.2 150.7,208.1 151.3,208.0 151.9,207.9 152.5,207.8 153.1,207.7 153.7,207.6 154.3,207.5 154.9,207.3 155.5,207.2 156.1,207.1 156.7,207.0 157.3,206.9 157.9,206.8 158.5,206.7 159.1,206.6 159.7,206.4 160.3,206.3 160.9,206.2 161.5,206.1 162.1,206.0 162.7,205.9 163.3,205.8 163.9,205.7 164.5,205.5 165.1,205.4 165.7,205.3 166.3,205.2 166.9,205.1 167.5,205.0 168.1,204.9 168.7,204.8 169.3,204.7 169.9,204.5 170.5,204.4 171.1,204.3 171.7,204.2 172.3,204.1 172.9,204.0 173.5,203.9 174.1,203.8 174.7,203.6 175.3,203.5 175.9,203.4 176.5,203.3 177.1,203.2 177.7,203.1 178.3,203.0 178.9,202.9 179.5,202.7 180.1,202.6 180.7,202.5 181.3,202.4 181.9,202.3 182.5,202.2 183.1,202.1 183.7,202.0 184.2,201.9 184.8,201.7 185.4,201.6 186.0,201.5 186.6,201.4 187.2,201.3 187.8,201.2 188.4,201.1 189.0,201.0 189.6,200.8 190.2,200.7 190.8,200.6 191.4,200.5 192.0,200.4 192.6,200.3 193.2,200.2 193.8,200.1 194.4,199.9 195.0,199.8 195.6,199.7 196.2,199.6 196.8,199.5 197.4,199.4 198.0,199.3 198.6,199.2 199.2,199.1 199.8,198.9 200.4,198.8 201.0,198.7 201.6,198.6 202.2,198.5 202.8,198.4 203.4,198.3 204.0,198.2 204.6,198.0 205.2,197.9 205.8,197.8 206.4,197.7 207.0,197.6 207.6,197.5 208.2,197.4 208.8,197.3 209.4,197.1 210.0,197.0 210.6,196.9 211.2,196.8 211.8,196.7 212.4,196.6 213.0,196.5 213.6,196.4 214.2,196.3 214.8,196.1 215.4,196.0 216.0,195.9 216.6,195.8 217.2,195.7 217.8,195.6 218.4,195.5 219.0,195.4 219.6,195.2 220.2,195.1 220.8,195.0 221.4,194.9 222.0,194.8 222.6,194.7 223.2,194.6 223.8,194.5 224.3,194.3 224.9,194.2 225.5,194.1 226.1,194.0 226.7,193.9 227.3,193.8 227.9,193.7 228.5,193.6 229.1,193.5 229.7,193.3 230.3,193.2 230.9,193.1 231.5,193.0 232.1,192.9 232.7,192.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"232.7,192.8 233.1,192.2 233.4,191.7 233.8,191.1 234.2,190.5 234.5,190.0 234.9,189.4 235.2,188.9 235.6,188.3 236.0,187.7 236.3,187.2 236.7,186.6 237.0,186.1 237.4,185.5 237.8,184.9 238.1,184.4 238.5,183.8 238.8,183.3 239.2,182.7 239.5,182.1 239.9,181.6 240.3,181.0 240.6,180.5 241.0,179.9 241.3,179.3 241.7,178.8 242.1,178.2 242.4,177.7 242.8,177.1 243.1,176.5 243.5,176.0 243.9,175.4 244.2,174.9 244.6,174.3 244.9,173.7 245.3,173.2 245.7,172.6 246.0,172.1 246.4,171.5 246.7,170.9 247.1,170.4 247.5,169.8 247.8,169.2 248.2,168.7 248.5,168.1 248.9,167.6 249.2,167.0 249.6,166.4 250.0,165.9 250.3,165.3 250.7,164.8 251.0,164.2 251.4,163.6 251.8,163.1 252.1,162.5 252.5,162.0 252.8,161.4 253.2,160.8 253.6,160.3 253.9,159.7 254.3,159.2 254.6,158.6 255.0,158.0 255.3,157.5 255.7,156.9 256.1,156.4 256.4,155.8 256.8,155.2 257.1,154.7 257.5,154.1 257.9,153.6 258.2,153.0 258.6,152.4 258.9,151.9 259.3,151.3 259.7,150.8 260.0,150.2 260.4,149.6 260.7,149.1 261.1,148.5 261.5,148.0 261.8,147.4 262.2,146.8 262.5,146.3 262.9,145.7 263.2,145.2 263.6,144.6 264.0,144.0 264.3,143.5 264.7,142.9 265.0,142.4 265.4,141.8 265.8,141.2 266.1,140.7 266.5,140.1 266.8,139.6 267.2,139.0 267.6,138.4 267.9,137.9 268.3,137.3 268.6,136.8 269.0,136.2 269.4,135.6 269.7,135.1 270.1,134.5 270.4,134.0 270.8,133.4 271.1,132.8 271.5,132.3 271.9,131.7 272.2,131.2 272.6,130.6 272.9,130.0 273.3,129.5 273.7,128.9 274.0,128.4 274.4,127.8 274.7,127.2 275.1,126.7 275.5,126.1 275.8,125.6 276.2,125.0 276.5,124.4 276.9,123.9 277.3,123.3 277.6,122.8 278.0,122.2 278.3,121.6 278.7,121.1 279.1,120.5 279.4,120.0 279.8,119.4 280.1,118.8 280.5,118.3 280.8,117.7 281.2,117.2 281.6,116.6 281.9,116.0 282.3,115.5 282.6,114.9 283.0,114.4 283.4,113.8 283.7,113.2 284.1,112.7 284.4,112.1 284.8,111.6 285.2,111.0 285.5,110.4 285.9,109.9 286.2,109.3 286.6,108.8 286.9,108.2 287.3,107.6 287.7,107.1 288.0,106.5 288.4,105.9 288.7,105.4 289.1,104.8 289.5,104.3 289.8,103.7 290.2,103.1 290.5,102.6 290.9,102.0 291.3,101.5 291.6,100.9 292.0,100.3 292.3,99.8 292.7,99.2 293.1,98.7 293.4,98.1 293.8,97.5 294.1,97.0 294.5,96.4 294.9,95.9 295.2,95.3 295.6,94.7 295.9,94.2 296.3,93.6 296.6,93.1 297.0,92.5 297.4,91.9 297.7,91.4 298.1,90.8 298.4,90.3 298.8,89.7 299.2,89.1 299.5,88.6 299.9,88.0 300.2,87.5 300.6,86.9 301.0,86.3 301.3,85.8 301.7,85.2 302.0,84.7 302.4,84.1 302.8,83.5 303.1,83.0 303.5,82.4 303.8,81.9 304.2,81.3 304.5,80.7 304.9,80.2 305.3,79.6 305.6,79.1 306.0,78.5 306.3,77.9 306.7,77.4 307.1,76.8 307.4,76.3 307.8,75.7 308.1,75.1 308.5,74.6 308.9,74.0 309.2,73.5 309.6,72.9 309.9,72.3 310.3,71.8 310.7,71.2 311.0,70.7 311.4,70.1 311.7,69.5 312.1,69.0 312.4,68.4 312.8,67.9 313.2,67.3 313.5,66.7 313.9,66.2 314.2,65.6 314.6,65.1 315.0,64.5 315.3,63.9 315.7,63.4 316.0,62.8 316.4,62.3 316.8,61.7 317.1,61.1 317.5,60.6 317.8,60.0 318.2,59.5 318.6,58.9 318.9,58.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"89.1\" cy=\"219.7\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"81.1\" y=\"235.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"232.7\" cy=\"192.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"240.7\" y=\"206.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"318.9\" cy=\"58.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"326.9\" y=\"54.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><rect x=\"83.1\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"111.8\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"140.5\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"169.3\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"198.0\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"226.7\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"255.5\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"284.2\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"312.9\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"337.6\" y=\"252.6\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><text x=\"89.1\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"117.8\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"146.5\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"175.3\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"204.0\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"232.7\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"261.5\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"290.2\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"318.9\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><text x=\"347.6\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"52.4\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"52.4\" y=\"197.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"52.4\" y=\"170.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"52.4\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"52.4\" y=\"116.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"52.4\" y=\"89.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"52.4\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"52.4\" y=\"35.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"370.0\" y=\"237.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"69.4\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Bestäm koordinaterna för hörnet \\(D\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalerna i en parallellogram delar varandra mitt itu</p><p>AC och BD har samma mittpunkt.</p></li><li><p class=\"facit-rubrik\">Mittpunkten på \\(AC\\) med \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[M=\\left(\\frac{1+9}{2},\\ \\frac{1+7}{2}\\right)=(5,\\ 4)\\]</div></li><li><p class=\"facit-rubrik\">\\(M\\) är också mittpunkt på \\(BD\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{6+x_D}{2}=5\\ \\Rightarrow\\ x_D=4\\\\&\\frac{2+y_D}{2}=4\\ \\Rightarrow\\ y_D=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med sidorna</p><p>Från B till C: +3 i x och +5 i y. Från A till D: +3 i x och +5 i y. AD är parallell med BC.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(D=(4,\\ 6)\\).</p></div>",
+    "familj": "Mittpunktsformeln",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      4,
+      6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Diagonalerna i en parallellogram har samma mittpunkt.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x-koordinat",
+      "y-koordinat"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.2234",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Punkten \\(P\\) ligger på \\(y\\)-axeln och är lika långt från \\(A=(4,\\ 1)\\) som från \\(B=(-2,\\ 5)\\).</p><p>Bestäm \\(P\\):s \\(y\\)-koordinat.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(P=(0,\\ p)\\) och \\(PA=PB\\)</p><p>Kvadrera avstånden, då försvinner rötterna.</p><div class=\"facit-matte\">\\[(4-0)^2+(1-p)^2=(-2-0)^2+(5-p)^2\\]</div></li><li><p class=\"facit-rubrik\">Utveckla kvadraterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&16+1-2p+p^2=4+25-10p+p^2\\\\&17-2p=29-10p\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(p\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&8p=12\\\\&p=1{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[PA^2=16+0{,}25=16{,}25,\\qquad PB^2=4+12{,}25=16{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P\\):s y-koordinat är 1,5.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kalla punkten (0, p) och sätt avstånden lika. Kvadrera båda leden.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2235",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>En triangel har hörnen \\(A=(1,\\ 1)\\), \\(B=(5,\\ 3)\\) och \\(C=(3,\\ 7)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Triangel med hörnen A i (1, 1), B i (5, 3) och C i (3, 7)\" style=\"max-width:100%;height:auto\"><title>Triangel med hörnen A i (1, 1), B i (5, 3) och C i (3, 7)</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"65.8\" y1=\"260.0\" x2=\"65.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"105.2\" y1=\"260.0\" x2=\"105.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"144.8\" y1=\"260.0\" x2=\"144.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"184.2\" y1=\"260.0\" x2=\"184.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"223.8\" y1=\"260.0\" x2=\"223.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"263.2\" y1=\"260.0\" x2=\"263.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"302.8\" y1=\"260.0\" x2=\"302.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"342.2\" y1=\"260.0\" x2=\"342.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"246.6\" x2=\"362.0\" y2=\"246.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"362.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.8\" x2=\"362.0\" y2=\"192.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"165.9\" x2=\"362.0\" y2=\"165.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"362.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"112.1\" x2=\"362.0\" y2=\"112.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"85.2\" x2=\"362.0\" y2=\"85.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"362.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"31.4\" x2=\"362.0\" y2=\"31.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"246.6\" x2=\"363.0\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,246.6 363.0,250.6 363.0,242.5\" fill=\"#203746\"/><line x1=\"65.8\" y1=\"260.0\" x2=\"65.8\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"65.8,8.0 69.8,17.0 61.7,17.0\" fill=\"#203746\"/><line x1=\"65.8\" y1=\"242.6\" x2=\"65.8\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"105.2\" y1=\"242.6\" x2=\"105.2\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"144.8\" y1=\"242.6\" x2=\"144.8\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"184.2\" y1=\"242.6\" x2=\"184.2\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"223.8\" y1=\"242.6\" x2=\"223.8\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"263.2\" y1=\"242.6\" x2=\"263.2\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"302.8\" y1=\"242.6\" x2=\"302.8\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"342.2\" y1=\"242.6\" x2=\"342.2\" y2=\"250.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"61.8\" y1=\"246.6\" x2=\"69.8\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"61.8\" y1=\"219.7\" x2=\"69.8\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"61.8\" y1=\"192.8\" x2=\"69.8\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"61.8\" y1=\"165.9\" x2=\"69.8\" y2=\"165.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"61.8\" y1=\"139.0\" x2=\"69.8\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"61.8\" y1=\"112.1\" x2=\"69.8\" y2=\"112.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"61.8\" y1=\"85.2\" x2=\"69.8\" y2=\"85.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"61.8\" y1=\"58.3\" x2=\"69.8\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"61.8\" y1=\"31.4\" x2=\"69.8\" y2=\"31.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"48.2\" y=\"211.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"48.2\" y=\"184.8\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"48.2\" y=\"157.9\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"48.2\" y=\"131.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"48.2\" y=\"104.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"48.2\" y=\"77.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"48.2\" y=\"50.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"48.2\" y=\"23.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"105.2,219.7 105.9,219.4 106.6,219.2 107.2,219.0 107.9,218.8 108.5,218.5 109.2,218.3 109.9,218.1 110.5,217.9 111.2,217.6 111.8,217.4 112.5,217.2 113.1,217.0 113.8,216.8 114.5,216.5 115.1,216.3 115.8,216.1 116.4,215.9 117.1,215.6 117.8,215.4 118.4,215.2 119.1,215.0 119.7,214.7 120.4,214.5 121.0,214.3 121.7,214.1 122.4,213.8 123.0,213.6 123.7,213.4 124.3,213.2 125.0,212.9 125.7,212.7 126.3,212.5 127.0,212.3 127.6,212.0 128.3,211.8 128.9,211.6 129.6,211.4 130.3,211.2 130.9,210.9 131.6,210.7 132.2,210.5 132.9,210.3 133.6,210.0 134.2,209.8 134.9,209.6 135.5,209.4 136.2,209.1 136.8,208.9 137.5,208.7 138.2,208.5 138.8,208.2 139.5,208.0 140.1,207.8 140.8,207.6 141.5,207.3 142.1,207.1 142.8,206.9 143.4,206.7 144.1,206.4 144.8,206.2 145.4,206.0 146.1,205.8 146.7,205.5 147.4,205.3 148.0,205.1 148.7,204.9 149.4,204.7 150.0,204.4 150.7,204.2 151.3,204.0 152.0,203.8 152.7,203.5 153.3,203.3 154.0,203.1 154.6,202.9 155.3,202.6 155.9,202.4 156.6,202.2 157.3,202.0 157.9,201.7 158.6,201.5 159.2,201.3 159.9,201.1 160.6,200.8 161.2,200.6 161.9,200.4 162.5,200.2 163.2,199.9 163.8,199.7 164.5,199.5 165.2,199.3 165.8,199.1 166.5,198.8 167.1,198.6 167.8,198.4 168.4,198.2 169.1,197.9 169.8,197.7 170.4,197.5 171.1,197.3 171.7,197.0 172.4,196.8 173.1,196.6 173.7,196.4 174.4,196.1 175.0,195.9 175.7,195.7 176.3,195.5 177.0,195.2 177.7,195.0 178.3,194.8 179.0,194.6 179.6,194.3 180.3,194.1 181.0,193.9 181.6,193.7 182.3,193.5 182.9,193.2 183.6,193.0 184.2,192.8 184.9,192.6 185.6,192.3 186.2,192.1 186.9,191.9 187.5,191.7 188.2,191.4 188.9,191.2 189.5,191.0 190.2,190.8 190.8,190.5 191.5,190.3 192.2,190.1 192.8,189.9 193.5,189.6 194.1,189.4 194.8,189.2 195.4,189.0 196.1,188.7 196.8,188.5 197.4,188.3 198.1,188.1 198.7,187.8 199.4,187.6 200.0,187.4 200.7,187.2 201.4,187.0 202.0,186.7 202.7,186.5 203.3,186.3 204.0,186.1 204.7,185.8 205.3,185.6 206.0,185.4 206.6,185.2 207.3,184.9 207.9,184.7 208.6,184.5 209.3,184.3 209.9,184.0 210.6,183.8 211.2,183.6 211.9,183.4 212.6,183.1 213.2,182.9 213.9,182.7 214.5,182.5 215.2,182.2 215.8,182.0 216.5,181.8 217.2,181.6 217.8,181.4 218.5,181.1 219.1,180.9 219.8,180.7 220.5,180.5 221.1,180.2 221.8,180.0 222.4,179.8 223.1,179.6 223.8,179.3 224.4,179.1 225.1,178.9 225.7,178.7 226.4,178.4 227.0,178.2 227.7,178.0 228.4,177.8 229.0,177.5 229.7,177.3 230.3,177.1 231.0,176.9 231.7,176.6 232.3,176.4 233.0,176.2 233.6,176.0 234.3,175.7 234.9,175.5 235.6,175.3 236.3,175.1 236.9,174.9 237.6,174.6 238.2,174.4 238.9,174.2 239.6,174.0 240.2,173.7 240.9,173.5 241.5,173.3 242.2,173.1 242.8,172.8 243.5,172.6 244.2,172.4 244.8,172.2 245.5,171.9 246.1,171.7 246.8,171.5 247.4,171.3 248.1,171.0 248.8,170.8 249.4,170.6 250.1,170.4 250.7,170.1 251.4,169.9 252.1,169.7 252.7,169.5 253.4,169.2 254.0,169.0 254.7,168.8 255.3,168.6 256.0,168.4 256.7,168.1 257.3,167.9 258.0,167.7 258.6,167.5 259.3,167.2 260.0,167.0 260.6,166.8 261.3,166.6 261.9,166.3 262.6,166.1 263.2,165.9\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"184.2,58.3 184.6,58.8 184.9,59.2 185.2,59.7 185.6,60.1 185.9,60.6 186.2,61.0 186.6,61.5 186.9,61.9 187.2,62.4 187.5,62.8 187.9,63.3 188.2,63.7 188.5,64.2 188.9,64.6 189.2,65.1 189.5,65.5 189.8,66.0 190.2,66.4 190.5,66.8 190.8,67.3 191.2,67.7 191.5,68.2 191.8,68.6 192.2,69.1 192.5,69.5 192.8,70.0 193.1,70.4 193.5,70.9 193.8,71.3 194.1,71.8 194.5,72.2 194.8,72.7 195.1,73.1 195.4,73.6 195.8,74.0 196.1,74.5 196.4,74.9 196.8,75.4 197.1,75.8 197.4,76.3 197.7,76.7 198.1,77.2 198.4,77.6 198.7,78.1 199.1,78.5 199.4,78.9 199.7,79.4 200.0,79.8 200.4,80.3 200.7,80.7 201.0,81.2 201.4,81.6 201.7,82.1 202.0,82.5 202.4,83.0 202.7,83.4 203.0,83.9 203.3,84.3 203.7,84.8 204.0,85.2 204.3,85.7 204.7,86.1 205.0,86.6 205.3,87.0 205.6,87.5 206.0,87.9 206.3,88.4 206.6,88.8 207.0,89.3 207.3,89.7 207.6,90.2 207.9,90.6 208.3,91.0 208.6,91.5 208.9,91.9 209.3,92.4 209.6,92.8 209.9,93.3 210.3,93.7 210.6,94.2 210.9,94.6 211.2,95.1 211.6,95.5 211.9,96.0 212.2,96.4 212.6,96.9 212.9,97.3 213.2,97.8 213.5,98.2 213.9,98.7 214.2,99.1 214.5,99.6 214.9,100.0 215.2,100.5 215.5,100.9 215.8,101.4 216.2,101.8 216.5,102.3 216.8,102.7 217.2,103.1 217.5,103.6 217.8,104.0 218.2,104.5 218.5,104.9 218.8,105.4 219.1,105.8 219.5,106.3 219.8,106.7 220.1,107.2 220.5,107.6 220.8,108.1 221.1,108.5 221.4,109.0 221.8,109.4 222.1,109.9 222.4,110.3 222.8,110.8 223.1,111.2 223.4,111.7 223.8,112.1 224.1,112.6 224.4,113.0 224.7,113.5 225.1,113.9 225.4,114.4 225.7,114.8 226.1,115.2 226.4,115.7 226.7,116.1 227.0,116.6 227.4,117.0 227.7,117.5 228.0,117.9 228.4,118.4 228.7,118.8 229.0,119.3 229.3,119.7 229.7,120.2 230.0,120.6 230.3,121.1 230.7,121.5 231.0,122.0 231.3,122.4 231.7,122.9 232.0,123.3 232.3,123.8 232.6,124.2 233.0,124.7 233.3,125.1 233.6,125.6 234.0,126.0 234.3,126.5 234.6,126.9 234.9,127.3 235.3,127.8 235.6,128.2 235.9,128.7 236.3,129.1 236.6,129.6 236.9,130.0 237.2,130.5 237.6,130.9 237.9,131.4 238.2,131.8 238.6,132.3 238.9,132.7 239.2,133.2 239.6,133.6 239.9,134.1 240.2,134.5 240.5,135.0 240.9,135.4 241.2,135.9 241.5,136.3 241.9,136.8 242.2,137.2 242.5,137.7 242.8,138.1 243.2,138.6 243.5,139.0 243.8,139.4 244.2,139.9 244.5,140.3 244.8,140.8 245.1,141.2 245.5,141.7 245.8,142.1 246.1,142.6 246.5,143.0 246.8,143.5 247.1,143.9 247.4,144.4 247.8,144.8 248.1,145.3 248.4,145.7 248.8,146.2 249.1,146.6 249.4,147.1 249.8,147.5 250.1,148.0 250.4,148.4 250.7,148.9 251.1,149.3 251.4,149.8 251.7,150.2 252.1,150.7 252.4,151.1 252.7,151.5 253.0,152.0 253.4,152.4 253.7,152.9 254.0,153.3 254.4,153.8 254.7,154.2 255.0,154.7 255.3,155.1 255.7,155.6 256.0,156.0 256.3,156.5 256.7,156.9 257.0,157.4 257.3,157.8 257.7,158.3 258.0,158.7 258.3,159.2 258.6,159.6 259.0,160.1 259.3,160.5 259.6,161.0 260.0,161.4 260.3,161.9 260.6,162.3 260.9,162.8 261.3,163.2 261.6,163.6 261.9,164.1 262.3,164.5 262.6,165.0 262.9,165.4 263.2,165.9\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"105.2,219.7 105.6,219.0 105.9,218.3 106.2,217.7 106.6,217.0 106.9,216.3 107.2,215.6 107.6,215.0 107.9,214.3 108.2,213.6 108.5,212.9 108.9,212.3 109.2,211.6 109.5,210.9 109.9,210.3 110.2,209.6 110.5,208.9 110.8,208.2 111.2,207.6 111.5,206.9 111.8,206.2 112.2,205.5 112.5,204.9 112.8,204.2 113.1,203.5 113.5,202.9 113.8,202.2 114.1,201.5 114.5,200.8 114.8,200.2 115.1,199.5 115.5,198.8 115.8,198.2 116.1,197.5 116.4,196.8 116.8,196.1 117.1,195.5 117.4,194.8 117.8,194.1 118.1,193.5 118.4,192.8 118.7,192.1 119.1,191.4 119.4,190.8 119.7,190.1 120.1,189.4 120.4,188.7 120.7,188.1 121.0,187.4 121.4,186.7 121.7,186.1 122.0,185.4 122.4,184.7 122.7,184.0 123.0,183.4 123.4,182.7 123.7,182.0 124.0,181.3 124.3,180.7 124.7,180.0 125.0,179.3 125.3,178.7 125.7,178.0 126.0,177.3 126.3,176.6 126.6,176.0 127.0,175.3 127.3,174.6 127.6,174.0 128.0,173.3 128.3,172.6 128.6,171.9 128.9,171.3 129.3,170.6 129.6,169.9 129.9,169.2 130.3,168.6 130.6,167.9 130.9,167.2 131.3,166.6 131.6,165.9 131.9,165.2 132.2,164.5 132.6,163.9 132.9,163.2 133.2,162.5 133.6,161.9 133.9,161.2 134.2,160.5 134.5,159.8 134.9,159.2 135.2,158.5 135.5,157.8 135.9,157.2 136.2,156.5 136.5,155.8 136.8,155.1 137.2,154.5 137.5,153.8 137.8,153.1 138.2,152.4 138.5,151.8 138.8,151.1 139.2,150.4 139.5,149.8 139.8,149.1 140.1,148.4 140.5,147.7 140.8,147.1 141.1,146.4 141.5,145.7 141.8,145.0 142.1,144.4 142.4,143.7 142.8,143.0 143.1,142.4 143.4,141.7 143.8,141.0 144.1,140.3 144.4,139.7 144.8,139.0 145.1,138.3 145.4,137.7 145.7,137.0 146.1,136.3 146.4,135.6 146.7,135.0 147.1,134.3 147.4,133.6 147.7,132.9 148.0,132.3 148.4,131.6 148.7,130.9 149.0,130.3 149.4,129.6 149.7,128.9 150.0,128.2 150.3,127.6 150.7,126.9 151.0,126.2 151.3,125.6 151.7,124.9 152.0,124.2 152.3,123.5 152.7,122.9 153.0,122.2 153.3,121.5 153.6,120.8 154.0,120.2 154.3,119.5 154.6,118.8 155.0,118.2 155.3,117.5 155.6,116.8 155.9,116.1 156.3,115.5 156.6,114.8 156.9,114.1 157.3,113.5 157.6,112.8 157.9,112.1 158.2,111.4 158.6,110.8 158.9,110.1 159.2,109.4 159.6,108.8 159.9,108.1 160.2,107.4 160.6,106.7 160.9,106.1 161.2,105.4 161.5,104.7 161.9,104.0 162.2,103.4 162.5,102.7 162.9,102.0 163.2,101.4 163.5,100.7 163.8,100.0 164.2,99.3 164.5,98.7 164.8,98.0 165.2,97.3 165.5,96.7 165.8,96.0 166.1,95.3 166.5,94.6 166.8,94.0 167.1,93.3 167.5,92.6 167.8,91.9 168.1,91.3 168.4,90.6 168.8,89.9 169.1,89.3 169.4,88.6 169.8,87.9 170.1,87.2 170.4,86.6 170.8,85.9 171.1,85.2 171.4,84.6 171.7,83.9 172.1,83.2 172.4,82.5 172.7,81.9 173.1,81.2 173.4,80.5 173.7,79.8 174.0,79.2 174.4,78.5 174.7,77.8 175.0,77.2 175.4,76.5 175.7,75.8 176.0,75.1 176.3,74.5 176.7,73.8 177.0,73.1 177.3,72.4 177.7,71.8 178.0,71.1 178.3,70.4 178.7,69.8 179.0,69.1 179.3,68.4 179.6,67.7 180.0,67.1 180.3,66.4 180.6,65.7 181.0,65.1 181.3,64.4 181.6,63.7 181.9,63.0 182.3,62.4 182.6,61.7 182.9,61.0 183.3,60.3 183.6,59.7 183.9,59.0 184.2,58.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"105.2\" cy=\"219.7\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"97.2\" y=\"235.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"263.2\" cy=\"165.9\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"271.2\" y=\"179.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"184.2\" cy=\"58.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"192.2\" y=\"54.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><rect x=\"99.2\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"138.8\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"178.2\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"217.8\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"257.2\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"296.8\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"336.2\" y=\"252.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"105.2\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"144.8\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"184.2\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"223.8\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"263.2\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"302.8\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"342.2\" y=\"264.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"57.8\" y=\"224.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"57.8\" y=\"197.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"57.8\" y=\"170.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"57.8\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"57.8\" y=\"116.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"57.8\" y=\"89.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"57.8\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"57.8\" y=\"35.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><text x=\"370.0\" y=\"237.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"74.8\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Triangeln är rätvinklig. Vid vilket hörn är vinkeln rät?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidornas kvadrater med \\(d^2=(x_2-x_1)^2+(y_2-y_1)^2\\)</p><div class=\"facit-matte\">\\[AB^2=4^2+2^2=20,\\quad BC^2=2^2+4^2=20,\\quad AC^2=2^2+6^2=40\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(AB^2+BC^2=AC^2\\)</p><div class=\"facit-matte\">\\[20+20=40\\]</div></li><li><p class=\"facit-rubrik\">Den räta vinkeln ligger mitt emot den längsta sidan</p><p>AC är hypotenusa, så vinkeln vid B är rät.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkeln vid \\(B\\) är rät.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "resonemang",
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Vid \\(B\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Vid \\(A\\)",
+        "ratt": false,
+        "kommentar": "Då skulle BC vara längst, men BC² = 20 och AC² = 40."
+      },
+      {
+        "txt": "Vid \\(B\\)",
+        "ratt": true
+      },
+      {
+        "txt": "Vid \\(C\\)",
+        "ratt": false,
+        "kommentar": "Då skulle AB vara längst, men AB² = 20 är mindre än AC² = 40."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att mäta vinklarna.",
+        "ratt": false,
+        "kommentar": "Sidornas längder räcker: om a² + b² = c² är vinkeln mitt emot c rät."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna ut alla sidors kvadrater. Vilken sida är längst?</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2236",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Punkterna är \\(A=(-4,\\ 8)\\) och \\(B=(12,\\ 0)\\). \\(M\\) är mittpunkten på \\(AB\\), och \\(N\\) är mittpunkten på \\(AM\\).</p><p>Bestäm koordinaterna för \\(N\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunkten \\(M\\) på \\(AB\\) med \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[M=\\left(\\frac{-4+12}{2},\\ \\frac{8+0}{2}\\right)=(4,\\ 4)\\]</div></li><li><p class=\"facit-rubrik\">Mittpunkten \\(N\\) på \\(AM\\)</p><div class=\"facit-matte\">\\[N=\\left(\\frac{-4+4}{2},\\ \\frac{8+4}{2}\\right)=(0,\\ 6)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>N ligger en fjärdedel av vägen från A till B: −4 + 16/4 = 0 och 8 − 8/4 = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N=(0,\\ 6)\\).</p></div>",
+    "familj": "Mittpunktsformeln",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm M först. N ligger mitt emellan A och M.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x-koordinat",
+      "y-koordinat"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.2237",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>I kvadraten \\(ABCD\\) är \\(A=(1,\\ 2)\\) och \\(C=(9,\\ 6)\\) motstående hörn.</p><p>Bestäm kvadratens area.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen \\(AC\\) med \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[AC=\\sqrt{8^2+4^2}=\\sqrt{80}\\]</div></li><li><p class=\"facit-rubrik\">Sidan \\(s\\): diagonalen är hypotenusa, så \\(s^2+s^2=AC^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2s^2=80\\\\&s^2=40\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Arean är \\(s^2\\)</p><div class=\"facit-matte\">\\[A=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kvadratens area är 40 areaenheter.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 40,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Diagonalen och två sidor bildar en rätvinklig triangel.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2238",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Punkten \\(P\\) ligger på linjen \\(y=2x\\) och är lika långt från \\(A=(-1,\\ 3)\\) som från \\(B=(5,\\ -1)\\).</p><p>Bestäm koordinaterna för \\(P\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkter på linjen: \\(P=(t,\\ 2t)\\). Sätt \\(PA^2=PB^2\\)</p><div class=\"facit-matte\">\\[(t+1)^2+(2t-3)^2=(t-5)^2+(2t+1)^2\\]</div></li><li><p class=\"facit-rubrik\">Utveckla båda leden</p><div class=\"facit-matte\">\\[\\begin{aligned}&t^2+2t+1+4t^2-12t+9=t^2-10t+25+4t^2+4t+1\\\\&5t^2-10t+10=5t^2-6t+26\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-4t=16\\\\&t=-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(P=(t,\\ 2t)\\)</p><div class=\"facit-matte\">\\[P=(-4,\\ -8)\\]</div><p>Kontroll: PA² = 9 + 121 = 130 och PB² = 81 + 49 = 130.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P=(-4,\\ -8)\\).</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -4,
+      -8
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Skriv P som (t, 2t) och sätt de kvadrerade avstånden lika.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "x-koordinat",
+      "y-koordinat"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "3.2239",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>En triangel har hörnen \\(A=(-3,\\ -1)\\), \\(B=(5,\\ -1)\\) och \\(C=(1,\\ 5)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Triangel med hörnen A i (−3, −1), B i (5, −1) och C i (1, 5)\" style=\"max-width:100%;height:auto\"><title>Triangel med hörnen A i (−3, −1), B i (5, −1) och C i (1, 5)</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"59.2\" y1=\"260.0\" x2=\"59.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"85.5\" y1=\"260.0\" x2=\"85.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"111.8\" y1=\"260.0\" x2=\"111.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"138.2\" y1=\"260.0\" x2=\"138.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"164.5\" y1=\"260.0\" x2=\"164.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"190.8\" y1=\"260.0\" x2=\"190.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"217.2\" y1=\"260.0\" x2=\"217.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.5\" y1=\"260.0\" x2=\"243.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"269.8\" y1=\"260.0\" x2=\"269.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"296.2\" y1=\"260.0\" x2=\"296.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"322.5\" y1=\"260.0\" x2=\"322.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"348.8\" y1=\"260.0\" x2=\"348.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"246.6\" x2=\"362.0\" y2=\"246.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"219.7\" x2=\"362.0\" y2=\"219.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.8\" x2=\"362.0\" y2=\"192.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"165.9\" x2=\"362.0\" y2=\"165.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"139.0\" x2=\"362.0\" y2=\"139.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"112.1\" x2=\"362.0\" y2=\"112.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"85.2\" x2=\"362.0\" y2=\"85.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"58.3\" x2=\"362.0\" y2=\"58.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"31.4\" x2=\"362.0\" y2=\"31.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.8\" x2=\"363.0\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,192.8 363.0,196.8 363.0,188.7\" fill=\"#203746\"/><line x1=\"164.5\" y1=\"260.0\" x2=\"164.5\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"164.5,8.0 168.6,17.0 160.4,17.0\" fill=\"#203746\"/><line x1=\"59.2\" y1=\"188.8\" x2=\"59.2\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"85.5\" y1=\"188.8\" x2=\"85.5\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"111.8\" y1=\"188.8\" x2=\"111.8\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"138.2\" y1=\"188.8\" x2=\"138.2\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"164.5\" y1=\"188.8\" x2=\"164.5\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"190.8\" y1=\"188.8\" x2=\"190.8\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"217.2\" y1=\"188.8\" x2=\"217.2\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.5\" y1=\"188.8\" x2=\"243.5\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"269.8\" y1=\"188.8\" x2=\"269.8\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"296.2\" y1=\"188.8\" x2=\"296.2\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"322.5\" y1=\"188.8\" x2=\"322.5\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"348.8\" y1=\"188.8\" x2=\"348.8\" y2=\"196.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.5\" y1=\"246.6\" x2=\"168.5\" y2=\"246.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.5\" y1=\"219.7\" x2=\"168.5\" y2=\"219.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.5\" y1=\"192.8\" x2=\"168.5\" y2=\"192.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.5\" y1=\"165.9\" x2=\"168.5\" y2=\"165.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.5\" y1=\"139.0\" x2=\"168.5\" y2=\"139.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.5\" y1=\"112.1\" x2=\"168.5\" y2=\"112.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.5\" y1=\"85.2\" x2=\"168.5\" y2=\"85.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.5\" y1=\"58.3\" x2=\"168.5\" y2=\"58.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"160.5\" y1=\"31.4\" x2=\"168.5\" y2=\"31.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"139.5\" y=\"238.6\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"147.0\" y=\"157.9\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"147.0\" y=\"131.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"170.5\" y=\"104.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"147.0\" y=\"77.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"147.0\" y=\"50.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"147.0\" y=\"23.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"85.5,219.7 86.4,219.7 87.3,219.7 88.1,219.7 89.0,219.7 89.9,219.7 90.8,219.7 91.6,219.7 92.5,219.7 93.4,219.7 94.3,219.7 95.2,219.7 96.0,219.7 96.9,219.7 97.8,219.7 98.7,219.7 99.5,219.7 100.4,219.7 101.3,219.7 102.2,219.7 103.1,219.7 103.9,219.7 104.8,219.7 105.7,219.7 106.6,219.7 107.4,219.7 108.3,219.7 109.2,219.7 110.1,219.7 111.0,219.7 111.8,219.7 112.7,219.7 113.6,219.7 114.5,219.7 115.3,219.7 116.2,219.7 117.1,219.7 118.0,219.7 118.9,219.7 119.7,219.7 120.6,219.7 121.5,219.7 122.4,219.7 123.2,219.7 124.1,219.7 125.0,219.7 125.9,219.7 126.8,219.7 127.6,219.7 128.5,219.7 129.4,219.7 130.3,219.7 131.1,219.7 132.0,219.7 132.9,219.7 133.8,219.7 134.7,219.7 135.5,219.7 136.4,219.7 137.3,219.7 138.2,219.7 139.0,219.7 139.9,219.7 140.8,219.7 141.7,219.7 142.6,219.7 143.4,219.7 144.3,219.7 145.2,219.7 146.1,219.7 146.9,219.7 147.8,219.7 148.7,219.7 149.6,219.7 150.5,219.7 151.3,219.7 152.2,219.7 153.1,219.7 154.0,219.7 154.8,219.7 155.7,219.7 156.6,219.7 157.5,219.7 158.4,219.7 159.2,219.7 160.1,219.7 161.0,219.7 161.9,219.7 162.7,219.7 163.6,219.7 164.5,219.7 165.4,219.7 166.3,219.7 167.1,219.7 168.0,219.7 168.9,219.7 169.8,219.7 170.6,219.7 171.5,219.7 172.4,219.7 173.3,219.7 174.2,219.7 175.0,219.7 175.9,219.7 176.8,219.7 177.7,219.7 178.5,219.7 179.4,219.7 180.3,219.7 181.2,219.7 182.1,219.7 182.9,219.7 183.8,219.7 184.7,219.7 185.6,219.7 186.4,219.7 187.3,219.7 188.2,219.7 189.1,219.7 190.0,219.7 190.8,219.7 191.7,219.7 192.6,219.7 193.5,219.7 194.3,219.7 195.2,219.7 196.1,219.7 197.0,219.7 197.9,219.7 198.7,219.7 199.6,219.7 200.5,219.7 201.4,219.7 202.2,219.7 203.1,219.7 204.0,219.7 204.9,219.7 205.8,219.7 206.6,219.7 207.5,219.7 208.4,219.7 209.3,219.7 210.1,219.7 211.0,219.7 211.9,219.7 212.8,219.7 213.7,219.7 214.5,219.7 215.4,219.7 216.3,219.7 217.2,219.7 218.0,219.7 218.9,219.7 219.8,219.7 220.7,219.7 221.6,219.7 222.4,219.7 223.3,219.7 224.2,219.7 225.1,219.7 225.9,219.7 226.8,219.7 227.7,219.7 228.6,219.7 229.5,219.7 230.3,219.7 231.2,219.7 232.1,219.7 233.0,219.7 233.8,219.7 234.7,219.7 235.6,219.7 236.5,219.7 237.4,219.7 238.2,219.7 239.1,219.7 240.0,219.7 240.9,219.7 241.7,219.7 242.6,219.7 243.5,219.7 244.4,219.7 245.3,219.7 246.1,219.7 247.0,219.7 247.9,219.7 248.8,219.7 249.6,219.7 250.5,219.7 251.4,219.7 252.3,219.7 253.2,219.7 254.0,219.7 254.9,219.7 255.8,219.7 256.7,219.7 257.5,219.7 258.4,219.7 259.3,219.7 260.2,219.7 261.1,219.7 261.9,219.7 262.8,219.7 263.7,219.7 264.6,219.7 265.4,219.7 266.3,219.7 267.2,219.7 268.1,219.7 269.0,219.7 269.8,219.7 270.7,219.7 271.6,219.7 272.5,219.7 273.3,219.7 274.2,219.7 275.1,219.7 276.0,219.7 276.9,219.7 277.7,219.7 278.6,219.7 279.5,219.7 280.4,219.7 281.2,219.7 282.1,219.7 283.0,219.7 283.9,219.7 284.8,219.7 285.6,219.7 286.5,219.7 287.4,219.7 288.3,219.7 289.1,219.7 290.0,219.7 290.9,219.7 291.8,219.7 292.7,219.7 293.5,219.7 294.4,219.7 295.3,219.7 296.2,219.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"190.8,58.3 191.3,59.0 191.7,59.7 192.1,60.3 192.6,61.0 193.0,61.7 193.5,62.4 193.9,63.0 194.3,63.7 194.8,64.4 195.2,65.1 195.7,65.7 196.1,66.4 196.5,67.1 197.0,67.7 197.4,68.4 197.9,69.1 198.3,69.8 198.7,70.4 199.2,71.1 199.6,71.8 200.0,72.5 200.5,73.1 200.9,73.8 201.4,74.5 201.8,75.1 202.2,75.8 202.7,76.5 203.1,77.2 203.6,77.8 204.0,78.5 204.4,79.2 204.9,79.8 205.3,80.5 205.8,81.2 206.2,81.9 206.6,82.5 207.1,83.2 207.5,83.9 208.0,84.5 208.4,85.2 208.8,85.9 209.3,86.6 209.7,87.2 210.1,87.9 210.6,88.6 211.0,89.3 211.5,89.9 211.9,90.6 212.3,91.3 212.8,91.9 213.2,92.6 213.7,93.3 214.1,94.0 214.5,94.6 215.0,95.3 215.4,96.0 215.8,96.7 216.3,97.3 216.7,98.0 217.2,98.7 217.6,99.3 218.0,100.0 218.5,100.7 218.9,101.4 219.4,102.0 219.8,102.7 220.2,103.4 220.7,104.0 221.1,104.7 221.6,105.4 222.0,106.1 222.4,106.7 222.9,107.4 223.3,108.1 223.8,108.8 224.2,109.4 224.6,110.1 225.1,110.8 225.5,111.4 225.9,112.1 226.4,112.8 226.8,113.5 227.3,114.1 227.7,114.8 228.1,115.5 228.6,116.1 229.0,116.8 229.5,117.5 229.9,118.2 230.3,118.8 230.8,119.5 231.2,120.2 231.7,120.8 232.1,121.5 232.5,122.2 233.0,122.9 233.4,123.5 233.8,124.2 234.3,124.9 234.7,125.6 235.2,126.2 235.6,126.9 236.0,127.6 236.5,128.2 236.9,128.9 237.4,129.6 237.8,130.3 238.2,130.9 238.7,131.6 239.1,132.3 239.5,132.9 240.0,133.6 240.4,134.3 240.9,135.0 241.3,135.6 241.7,136.3 242.2,137.0 242.6,137.7 243.1,138.3 243.5,139.0 243.9,139.7 244.4,140.3 244.8,141.0 245.3,141.7 245.7,142.4 246.1,143.0 246.6,143.7 247.0,144.4 247.5,145.0 247.9,145.7 248.3,146.4 248.8,147.1 249.2,147.7 249.6,148.4 250.1,149.1 250.5,149.8 251.0,150.4 251.4,151.1 251.8,151.8 252.3,152.4 252.7,153.1 253.2,153.8 253.6,154.5 254.0,155.1 254.5,155.8 254.9,156.5 255.3,157.2 255.8,157.8 256.2,158.5 256.7,159.2 257.1,159.8 257.5,160.5 258.0,161.2 258.4,161.9 258.9,162.5 259.3,163.2 259.7,163.9 260.2,164.5 260.6,165.2 261.1,165.9 261.5,166.6 261.9,167.2 262.4,167.9 262.8,168.6 263.2,169.2 263.7,169.9 264.1,170.6 264.6,171.3 265.0,171.9 265.4,172.6 265.9,173.3 266.3,174.0 266.8,174.6 267.2,175.3 267.6,176.0 268.1,176.6 268.5,177.3 269.0,178.0 269.4,178.7 269.8,179.3 270.3,180.0 270.7,180.7 271.1,181.3 271.6,182.0 272.0,182.7 272.5,183.4 272.9,184.0 273.3,184.7 273.8,185.4 274.2,186.1 274.7,186.7 275.1,187.4 275.5,188.1 276.0,188.7 276.4,189.4 276.9,190.1 277.3,190.8 277.7,191.4 278.2,192.1 278.6,192.8 279.0,193.4 279.5,194.1 279.9,194.8 280.4,195.5 280.8,196.1 281.2,196.8 281.7,197.5 282.1,198.2 282.6,198.8 283.0,199.5 283.4,200.2 283.9,200.8 284.3,201.5 284.8,202.2 285.2,202.9 285.6,203.5 286.1,204.2 286.5,204.9 287.0,205.6 287.4,206.2 287.8,206.9 288.3,207.6 288.7,208.2 289.1,208.9 289.6,209.6 290.0,210.3 290.5,210.9 290.9,211.6 291.3,212.3 291.8,212.9 292.2,213.6 292.7,214.3 293.1,215.0 293.5,215.6 294.0,216.3 294.4,217.0 294.9,217.7 295.3,218.3 295.7,219.0 296.2,219.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"85.5,219.7 85.9,219.0 86.4,218.3 86.8,217.7 87.3,217.0 87.7,216.3 88.1,215.6 88.6,215.0 89.0,214.3 89.4,213.6 89.9,212.9 90.3,212.3 90.8,211.6 91.2,210.9 91.6,210.3 92.1,209.6 92.5,208.9 93.0,208.2 93.4,207.6 93.8,206.9 94.3,206.2 94.7,205.5 95.2,204.9 95.6,204.2 96.0,203.5 96.5,202.9 96.9,202.2 97.3,201.5 97.8,200.8 98.2,200.2 98.7,199.5 99.1,198.8 99.5,198.2 100.0,197.5 100.4,196.8 100.9,196.1 101.3,195.5 101.7,194.8 102.2,194.1 102.6,193.5 103.1,192.8 103.5,192.1 103.9,191.4 104.4,190.8 104.8,190.1 105.2,189.4 105.7,188.7 106.1,188.1 106.6,187.4 107.0,186.7 107.4,186.1 107.9,185.4 108.3,184.7 108.8,184.0 109.2,183.4 109.6,182.7 110.1,182.0 110.5,181.3 111.0,180.7 111.4,180.0 111.8,179.3 112.3,178.7 112.7,178.0 113.1,177.3 113.6,176.6 114.0,176.0 114.5,175.3 114.9,174.6 115.3,174.0 115.8,173.3 116.2,172.6 116.7,171.9 117.1,171.3 117.5,170.6 118.0,169.9 118.4,169.2 118.9,168.6 119.3,167.9 119.7,167.2 120.2,166.6 120.6,165.9 121.1,165.2 121.5,164.5 121.9,163.9 122.4,163.2 122.8,162.5 123.2,161.9 123.7,161.2 124.1,160.5 124.6,159.8 125.0,159.2 125.4,158.5 125.9,157.8 126.3,157.2 126.8,156.5 127.2,155.8 127.6,155.1 128.1,154.5 128.5,153.8 128.9,153.1 129.4,152.4 129.8,151.8 130.3,151.1 130.7,150.4 131.1,149.8 131.6,149.1 132.0,148.4 132.5,147.7 132.9,147.1 133.3,146.4 133.8,145.7 134.2,145.0 134.7,144.4 135.1,143.7 135.5,143.0 136.0,142.4 136.4,141.7 136.9,141.0 137.3,140.3 137.7,139.7 138.2,139.0 138.6,138.3 139.0,137.7 139.5,137.0 139.9,136.3 140.4,135.6 140.8,135.0 141.2,134.3 141.7,133.6 142.1,132.9 142.6,132.3 143.0,131.6 143.4,130.9 143.9,130.3 144.3,129.6 144.8,128.9 145.2,128.2 145.6,127.6 146.1,126.9 146.5,126.2 146.9,125.6 147.4,124.9 147.8,124.2 148.3,123.5 148.7,122.9 149.1,122.2 149.6,121.5 150.0,120.8 150.5,120.2 150.9,119.5 151.3,118.8 151.8,118.2 152.2,117.5 152.6,116.8 153.1,116.1 153.5,115.5 154.0,114.8 154.4,114.1 154.8,113.5 155.3,112.8 155.7,112.1 156.2,111.4 156.6,110.8 157.0,110.1 157.5,109.4 157.9,108.8 158.4,108.1 158.8,107.4 159.2,106.7 159.7,106.1 160.1,105.4 160.6,104.7 161.0,104.0 161.4,103.4 161.9,102.7 162.3,102.0 162.7,101.4 163.2,100.7 163.6,100.0 164.1,99.3 164.5,98.7 164.9,98.0 165.4,97.3 165.8,96.7 166.3,96.0 166.7,95.3 167.1,94.6 167.6,94.0 168.0,93.3 168.4,92.6 168.9,91.9 169.3,91.3 169.8,90.6 170.2,89.9 170.6,89.3 171.1,88.6 171.5,87.9 172.0,87.2 172.4,86.6 172.8,85.9 173.3,85.2 173.7,84.5 174.2,83.9 174.6,83.2 175.0,82.5 175.5,81.9 175.9,81.2 176.4,80.5 176.8,79.8 177.2,79.2 177.7,78.5 178.1,77.8 178.5,77.2 179.0,76.5 179.4,75.8 179.9,75.1 180.3,74.5 180.7,73.8 181.2,73.1 181.6,72.5 182.1,71.8 182.5,71.1 182.9,70.4 183.4,69.8 183.8,69.1 184.2,68.4 184.7,67.7 185.1,67.1 185.6,66.4 186.0,65.7 186.4,65.1 186.9,64.4 187.3,63.7 187.8,63.0 188.2,62.4 188.6,61.7 189.1,61.0 189.5,60.3 190.0,59.7 190.4,59.0 190.8,58.3\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"85.5\" cy=\"219.7\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"77.5\" y=\"235.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"296.2\" cy=\"219.7\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"304.2\" y=\"235.7\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><circle cx=\"190.8\" cy=\"58.3\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"198.8\" y=\"54.3\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">C</text><rect x=\"49.2\" y=\"198.8\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"75.5\" y=\"171.8\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"184.8\" y=\"198.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"211.2\" y=\"198.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"237.5\" y=\"198.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"290.2\" y=\"171.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"316.5\" y=\"198.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"342.8\" y=\"198.8\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"59.2\" y=\"210.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"85.5\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"190.8\" y=\"210.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"217.2\" y=\"210.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"243.5\" y=\"210.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"296.2\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"322.5\" y=\"210.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"348.8\" y=\"210.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"156.5\" y=\"251.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"156.5\" y=\"170.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"156.5\" y=\"143.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"172.5\" y=\"116.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"156.5\" y=\"89.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"156.5\" y=\"62.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"156.5\" y=\"35.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"370.0\" y=\"183.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"173.5\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>Triangeln är likbent. Bestäm triangelns area med hjälp av mittpunkten på \\(AB\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likbent: \\(AC=BC\\)</p><div class=\"facit-matte\">\\[AC=\\sqrt{4^2+6^2}=\\sqrt{52},\\qquad BC=\\sqrt{4^2+6^2}=\\sqrt{52}\\]</div></li><li><p class=\"facit-rubrik\">Mittpunkten \\(M\\) på basen \\(AB\\) med \\(M=\\left(\\dfrac{x_1+x_2}{2},\\ \\dfrac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[M=\\left(\\frac{-3+5}{2},\\ \\frac{-1+(-1)}{2}\\right)=(1,\\ -1)\\]</div><p>I en likbent triangel är sträckan från toppen till basens mittpunkt höjden.</p></li><li><p class=\"facit-rubrik\">Basen och höjden med \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[AB=8,\\qquad h=MC=\\sqrt{0^2+6^2}=6\\]</div></li><li><p class=\"facit-rubrik\">Arean \\(A=\\dfrac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{8\\cdot6}{2}=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean är 24 areaenheter.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 24,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Höjden i en likbent triangel går från toppen till basens mittpunkt.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2240",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Punkterna \\(P\\) och \\(Q\\) ligger på \\(x\\)-axeln och har båda avståndet 10 till punkten \\(A=(3,\\ 6)\\).</p><p>Bestäm arean av triangeln \\(APQ\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkter på \\(x\\)-axeln: \\((x,\\ 0)\\). Avståndet till \\(A\\) är \\(10\\)</p><div class=\"facit-matte\">\\[\\sqrt{(x-3)^2+(0-6)^2}=10\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och lös</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x-3)^2+36=100\\\\&(x-3)^2=64\\\\&x-3=\\pm8\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två punkter</p><div class=\"facit-matte\">\\[P=(-5,\\ 0),\\qquad Q=(11,\\ 0)\\]</div></li><li><p class=\"facit-rubrik\">Basen \\(PQ\\) och höjden från \\(A\\) till \\(x\\)-axeln</p><div class=\"facit-matte\">\\[PQ=11-(-5)=16,\\qquad h=6\\]</div></li><li><p class=\"facit-rubrik\">Arean \\(\\dfrac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{16\\cdot6}{2}=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Triangelns area är 48 areaenheter.</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 48,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Kalla punkterna (x, 0) och använd avståndsformeln. Det finns två lösningar.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10"
+  },
+  {
+    "id": "3.2241",
+    "kap": 3,
+    "omr": "avstandsformeln_mittpunktsformeln",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>En cirkel har sin medelpunkt på \\(y\\)-axeln och går genom punkterna \\(A=(2,\\ 7)\\) och \\(B=(6,\\ 3)\\).</p><p>Bestäm medelpunktens \\(y\\)-koordinat och cirkelns radie.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelpunkten \\(M=(0,\\ c)\\) ligger lika långt från \\(A\\) och \\(B\\)</p><div class=\"facit-matte\">\\[(2-0)^2+(7-c)^2=(6-0)^2+(3-c)^2\\]</div></li><li><p class=\"facit-rubrik\">Utveckla</p><div class=\"facit-matte\">\\[\\begin{aligned}&4+49-14c+c^2=36+9-6c+c^2\\\\&53-14c=45-6c\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(c\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&8=8c\\\\&c=1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Radien \\(r=MA\\) med \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[r=\\sqrt{2^2+6^2}=\\sqrt{40}\\approx6{,}32\\]</div><p>Kontroll: MB = √(36 + 4) = √40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelpunkten är \\((0,\\ 1)\\) och radien är \\(\\sqrt{40}\\approx6{,}32\\).</p></div>",
+    "familj": "Avståndsformeln och kombinerade problem",
+    "formaga": [
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      6.32
+    ],
+    "tolerans": [
+      0.01,
+      0.01
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Kalla medelpunkten (0, c). Den ligger lika långt från A och B.</p>",
+    "tillagd": "ma2 avstånd mittpunkt 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "y-koordinat",
+      "radie"
+    ],
+    "antalSvar": 2
   }
 ];

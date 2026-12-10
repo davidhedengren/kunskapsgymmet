@@ -101269,5 +101269,1467 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "m",
       "m"
     ]
+  },
+  {
+    "id": "1.1657",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En grupp på 12 personer går till en klätterhall. Inträdet kostar 160 kr för vuxna och 110 kr för ungdomar. Gruppen betalar 1 620 kr.</p><p>Låt \\(x\\) vara antalet vuxna och \\(y\\) antalet ungdomar. Vilket ekvationssystem beskriver situationen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet personer: \\(x+y=12\\)</p><p>Vuxna och ungdomar är tillsammans 12 personer.</p></li><li><p class=\"facit-rubrik\">Kostnaden: \\(160x+110y=1\\,620\\)</p><p>\\(x\\) vuxna kostar \\(160x\\) kr och \\(y\\) ungdomar kostar \\(110y\\) kr.</p></li><li><p class=\"facit-rubrik\">Kontroll med lösningen \\(x=6\\) och \\(y=6\\)</p><div class=\"facit-matte\">\\[6+6=12,\\qquad 160\\cdot6+110\\cdot6=960+660=1\\,620\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\begin{cases}x+y=12\\\\160x+110y=1\\,620\\end{cases}\\)</p></div>",
+    "familj": "Ställa upp ekvationssystem",
+    "formaga": [
+      "modellering",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "\\(\\begin{cases}x+y=12\\\\160x+110y=1\\,620\\end{cases}\\)",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "\\(\\begin{cases}x+y=1\\,620\\\\160x+110y=12\\end{cases}\\)",
+        "ratt": false,
+        "kommentar": "Antalet personer och beloppet har bytt plats."
+      },
+      {
+        "txt": "\\(\\begin{cases}x+y=12\\\\110x+160y=1\\,620\\end{cases}\\)",
+        "ratt": false,
+        "kommentar": "Priserna har bytt plats. Vuxna kostar 160 kr, så 160 hör ihop med x."
+      },
+      {
+        "txt": "\\(\\begin{cases}x+y=12\\\\160x+110y=1\\,620\\end{cases}\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\begin{cases}x\\cdot y=12\\\\160x+110y=1\\,620\\end{cases}\\)",
+        "ratt": false,
+        "kommentar": "Antalet personer är summan x + y, inte produkten."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>En ekvation räknar personer och en räknar kronor. Vilket pris hör ihop med de vuxna?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10"
+  },
+  {
+    "id": "1.1658",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En cykeluthyrning tar en fast avgift och ett pris per timme. Att hyra en cykel i 2 timmar kostar 130 kr och i 5 timmar kostar det 250 kr.</p><p>Bestäm priset per timme och den fasta avgiften.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med priset \\(k\\) kr per timme och avgiften \\(m\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}m+2k=130\\\\m+5k=250\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(m\\) tar ut varandra</p><div class=\"facit-matte\">\\[3k=120\\quad\\Rightarrow\\quad k=40\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k=40\\) i \\(m+2k=130\\)</p><div class=\"facit-matte\">\\[m+80=130\\quad\\Rightarrow\\quad m=50\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[50+2\\cdot40=130,\\qquad 50+5\\cdot40=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset är 40 kr per timme och den fasta avgiften är 50 kr.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      40,
+      50
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skillnaden mellan hyrorna beror bara på de 3 extra timmarna.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "pris per timme",
+      "fast avgift"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ]
+  },
+  {
+    "id": "1.1659",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En planka som är 31 dm lång sågas i två delar. Den ena delen ska bli 7 dm längre än den andra. Hur långa blir delarna?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 130\" width=\"440\" height=\"130\" role=\"img\" aria-label=\"En planka som är 31 dm lång delas av ett sågsnitt i en längre och en kortare del.\" style=\"max-width:100%;height:auto\"><title>En planka som är 31 dm lång delas av ett sågsnitt i en längre och en kortare del.</title><rect width=\"440\" height=\"130\" fill=\"#fff\"/><rect x=\"30.0\" y=\"62.0\" width=\"232.9\" height=\"30.0\" rx=\"2\" fill=\"#f1dcc0\" stroke=\"#203746\" stroke-width=\"2\"/><rect x=\"262.9\" y=\"62.0\" width=\"147.1\" height=\"30.0\" rx=\"2\" fill=\"#f1dcc0\" stroke=\"#203746\" stroke-width=\"2\"/><line x1=\"262.9\" y1=\"52.0\" x2=\"262.9\" y2=\"102.0\" stroke=\"#b13b19\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"30.0\" y1=\"32.0\" x2=\"410.0\" y2=\"32.0\" stroke=\"#203746\" stroke-width=\"1.5\"/><line x1=\"30.0\" y1=\"26.0\" x2=\"30.0\" y2=\"38.0\" stroke=\"#203746\" stroke-width=\"1.5\"/><line x1=\"410.0\" y1=\"26.0\" x2=\"410.0\" y2=\"38.0\" stroke=\"#203746\" stroke-width=\"1.5\"/><text x=\"220.0\" y=\"24.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">31 dm</text><text x=\"146.5\" y=\"82.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">längre del</text><text x=\"336.5\" y=\"82.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">kortare del</text><text x=\"262.9\" y=\"120.0\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">sågsnitt</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två villkor för den längre delen \\(x\\) och den kortare delen \\(y\\)</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=31\\\\x-y=7\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(y\\) och \\(-y\\) tar ut varandra</p><div class=\"facit-matte\">\\[2x=38\\quad\\Rightarrow\\quad x=19\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=19\\) i \\(x+y=31\\)</p><div class=\"facit-matte\">\\[19+y=31\\quad\\Rightarrow\\quad y=12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[19+12=31,\\qquad 19-12=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delarna blir 19 dm och 12 dm.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      19,
+      12
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Delarna är tillsammans 31 dm, och skillnaden mellan dem är 7 dm.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "längre delen",
+      "kortare delen"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "dm",
+      "dm"
+    ]
+  },
+  {
+    "id": "1.1660",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Två firmor hyr ut släpvagnar. Firma A tar 200 kr plus 10 kr per mil och firma B tar 100 kr plus 15 kr per mil. I figuren visas kostnaden \\(y\\) kr för \\(x\\) mil hos båda firmorna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Kostnaden i kr för x mil: firma A (blå) y = 200 + 10x och firma B (röd) y = 100 + 15x.\" style=\"max-width:100%;height:auto\"><title>Kostnaden i kr för x mil: firma A (blå) y = 200 + 10x och firma B (röd) y = 100 + 15x.</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"50.0\" y1=\"260.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.0\" y1=\"260.0\" x2=\"98.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"146.0\" y1=\"260.0\" x2=\"146.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.0\" y1=\"260.0\" x2=\"194.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"242.0\" y1=\"260.0\" x2=\"242.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"290.0\" y1=\"260.0\" x2=\"290.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"338.0\" y1=\"260.0\" x2=\"338.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"260.0\" x2=\"362.0\" y2=\"260.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"222.8\" x2=\"362.0\" y2=\"222.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"185.5\" x2=\"362.0\" y2=\"185.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"148.3\" x2=\"362.0\" y2=\"148.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"111.1\" x2=\"362.0\" y2=\"111.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"73.8\" x2=\"362.0\" y2=\"73.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"36.6\" x2=\"362.0\" y2=\"36.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"50.0\" y1=\"260.0\" x2=\"363.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,260.0 363.0,264.1 363.0,255.9\" fill=\"#203746\"/><line x1=\"50.0\" y1=\"260.0\" x2=\"50.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"50.0,8.0 54.0,17.0 46.0,17.0\" fill=\"#203746\"/><line x1=\"50.0\" y1=\"256.0\" x2=\"50.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"98.0\" y1=\"256.0\" x2=\"98.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"146.0\" y1=\"256.0\" x2=\"146.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.0\" y1=\"256.0\" x2=\"194.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"242.0\" y1=\"256.0\" x2=\"242.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"290.0\" y1=\"256.0\" x2=\"290.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"338.0\" y1=\"256.0\" x2=\"338.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"54.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"46.0\" y1=\"222.8\" x2=\"54.0\" y2=\"222.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"46.0\" y1=\"185.5\" x2=\"54.0\" y2=\"185.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"46.0\" y1=\"148.3\" x2=\"54.0\" y2=\"148.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"46.0\" y1=\"111.1\" x2=\"54.0\" y2=\"111.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"46.0\" y1=\"73.8\" x2=\"54.0\" y2=\"73.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"46.0\" y1=\"36.6\" x2=\"54.0\" y2=\"36.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"50.0,185.5 51.3,185.0 52.6,184.5 53.9,184.0 55.2,183.5 56.5,183.0 57.8,182.5 59.1,182.0 60.4,181.5 61.7,181.0 63.0,180.5 64.3,180.0 65.6,179.5 66.9,179.0 68.2,178.5 69.5,178.0 70.8,177.5 72.1,177.0 73.4,176.5 74.7,176.0 76.0,175.5 77.3,175.0 78.6,174.4 79.9,173.9 81.2,173.4 82.5,172.9 83.8,172.4 85.1,171.9 86.4,171.4 87.7,170.9 89.0,170.4 90.3,169.9 91.6,169.4 92.9,168.9 94.2,168.4 95.5,167.9 96.8,167.4 98.1,166.9 99.4,166.4 100.7,165.9 102.0,165.4 103.3,164.9 104.6,164.4 105.9,163.9 107.2,163.4 108.5,162.9 109.8,162.3 111.1,161.8 112.4,161.3 113.7,160.8 115.0,160.3 116.3,159.8 117.6,159.3 118.9,158.8 120.2,158.3 121.5,157.8 122.8,157.3 124.1,156.8 125.4,156.3 126.7,155.8 128.0,155.3 129.3,154.8 130.6,154.3 131.9,153.8 133.2,153.3 134.5,152.8 135.8,152.3 137.1,151.8 138.4,151.3 139.7,150.8 141.0,150.2 142.3,149.7 143.6,149.2 144.9,148.7 146.2,148.2 147.5,147.7 148.8,147.2 150.1,146.7 151.4,146.2 152.7,145.7 154.0,145.2 155.3,144.7 156.6,144.2 157.9,143.7 159.2,143.2 160.5,142.7 161.8,142.2 163.1,141.7 164.4,141.2 165.7,140.7 167.0,140.2 168.3,139.7 169.6,139.2 170.9,138.7 172.2,138.1 173.5,137.6 174.8,137.1 176.1,136.6 177.4,136.1 178.7,135.6 180.0,135.1 181.3,134.6 182.6,134.1 183.9,133.6 185.2,133.1 186.5,132.6 187.8,132.1 189.1,131.6 190.4,131.1 191.7,130.6 193.0,130.1 194.3,129.6 195.6,129.1 196.9,128.6 198.2,128.1 199.5,127.6 200.8,127.1 202.1,126.6 203.4,126.0 204.7,125.5 206.0,125.0 207.3,124.5 208.6,124.0 209.9,123.5 211.2,123.0 212.5,122.5 213.8,122.0 215.1,121.5 216.4,121.0 217.7,120.5 219.0,120.0 220.3,119.5 221.6,119.0 222.9,118.5 224.2,118.0 225.5,117.5 226.8,117.0 228.1,116.5 229.4,116.0 230.7,115.5 232.0,115.0 233.3,114.5 234.6,113.9 235.9,113.4 237.2,112.9 238.5,112.4 239.8,111.9 241.1,111.4 242.4,110.9 243.7,110.4 245.0,109.9 246.3,109.4 247.6,108.9 248.9,108.4 250.2,107.9 251.5,107.4 252.8,106.9 254.1,106.4 255.4,105.9 256.7,105.4 258.0,104.9 259.3,104.4 260.6,103.9 261.9,103.4 263.2,102.9 264.5,102.4 265.8,101.8 267.1,101.3 268.4,100.8 269.7,100.3 271.0,99.8 272.3,99.3 273.6,98.8 274.9,98.3 276.2,97.8 277.5,97.3 278.8,96.8 280.1,96.3 281.4,95.8 282.7,95.3 284.0,94.8 285.3,94.3 286.6,93.8 287.9,93.3 289.2,92.8 290.5,92.3 291.8,91.8 293.1,91.3 294.4,90.8 295.7,90.3 297.0,89.7 298.3,89.2 299.6,88.7 300.9,88.2 302.2,87.7 303.5,87.2 304.8,86.7 306.1,86.2 307.4,85.7 308.7,85.2 310.0,84.7 311.3,84.2 312.6,83.7 313.9,83.2 315.2,82.7 316.5,82.2 317.8,81.7 319.1,81.2 320.4,80.7 321.7,80.2 323.0,79.7 324.3,79.2 325.6,78.7 326.9,78.2 328.2,77.6 329.5,77.1 330.8,76.6 332.1,76.1 333.4,75.6 334.7,75.1 336.0,74.6 337.3,74.1 338.6,73.6 339.9,73.1 341.2,72.6 342.5,72.1 343.8,71.6 345.1,71.1 346.4,70.6 347.7,70.1 349.0,69.6 350.3,69.1 351.6,68.6 352.9,68.1 354.2,67.6 355.5,67.1 356.8,66.6 358.1,66.1 359.4,65.5 360.7,65.0 362.0,64.5\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"50.0,222.8 51.3,222.0 52.6,221.3 53.9,220.5 55.2,219.7 56.5,219.0 57.8,218.2 59.1,217.5 60.4,216.7 61.7,216.0 63.0,215.2 64.3,214.5 65.6,213.7 66.9,212.9 68.2,212.2 69.5,211.4 70.8,210.7 72.1,209.9 73.4,209.2 74.7,208.4 76.0,207.6 77.3,206.9 78.6,206.1 79.9,205.4 81.2,204.6 82.5,203.9 83.8,203.1 85.1,202.4 86.4,201.6 87.7,200.8 89.0,200.1 90.3,199.3 91.6,198.6 92.9,197.8 94.2,197.1 95.5,196.3 96.8,195.5 98.1,194.8 99.4,194.0 100.7,193.3 102.0,192.5 103.3,191.8 104.6,191.0 105.9,190.3 107.2,189.5 108.5,188.7 109.8,188.0 111.1,187.2 112.4,186.5 113.7,185.7 115.0,185.0 116.3,184.2 117.6,183.4 118.9,182.7 120.2,181.9 121.5,181.2 122.8,180.4 124.1,179.7 125.4,178.9 126.7,178.2 128.0,177.4 129.3,176.6 130.6,175.9 131.9,175.1 133.2,174.4 134.5,173.6 135.8,172.9 137.1,172.1 138.4,171.3 139.7,170.6 141.0,169.8 142.3,169.1 143.6,168.3 144.9,167.6 146.2,166.8 147.5,166.1 148.8,165.3 150.1,164.5 151.4,163.8 152.7,163.0 154.0,162.3 155.3,161.5 156.6,160.8 157.9,160.0 159.2,159.2 160.5,158.5 161.8,157.7 163.1,157.0 164.4,156.2 165.7,155.5 167.0,154.7 168.3,154.0 169.6,153.2 170.9,152.4 172.2,151.7 173.5,150.9 174.8,150.2 176.1,149.4 177.4,148.7 178.7,147.9 180.0,147.1 181.3,146.4 182.6,145.6 183.9,144.9 185.2,144.1 186.5,143.4 187.8,142.6 189.1,141.9 190.4,141.1 191.7,140.3 193.0,139.6 194.3,138.8 195.6,138.1 196.9,137.3 198.2,136.6 199.5,135.8 200.8,135.0 202.1,134.3 203.4,133.5 204.7,132.8 206.0,132.0 207.3,131.3 208.6,130.5 209.9,129.8 211.2,129.0 212.5,128.2 213.8,127.5 215.1,126.7 216.4,126.0 217.7,125.2 219.0,124.5 220.3,123.7 221.6,122.9 222.9,122.2 224.2,121.4 225.5,120.7 226.8,119.9 228.1,119.2 229.4,118.4 230.7,117.7 232.0,116.9 233.3,116.1 234.6,115.4 235.9,114.6 237.2,113.9 238.5,113.1 239.8,112.4 241.1,111.6 242.4,110.8 243.7,110.1 245.0,109.3 246.3,108.6 247.6,107.8 248.9,107.1 250.2,106.3 251.5,105.6 252.8,104.8 254.1,104.0 255.4,103.3 256.7,102.5 258.0,101.8 259.3,101.0 260.6,100.3 261.9,99.5 263.2,98.7 264.5,98.0 265.8,97.2 267.1,96.5 268.4,95.7 269.7,95.0 271.0,94.2 272.3,93.5 273.6,92.7 274.9,91.9 276.2,91.2 277.5,90.4 278.8,89.7 280.1,88.9 281.4,88.2 282.7,87.4 284.0,86.6 285.3,85.9 286.6,85.1 287.9,84.4 289.2,83.6 290.5,82.9 291.8,82.1 293.1,81.4 294.4,80.6 295.7,79.8 297.0,79.1 298.3,78.3 299.6,77.6 300.9,76.8 302.2,76.1 303.5,75.3 304.8,74.5 306.1,73.8 307.4,73.0 308.7,72.3 310.0,71.5 311.3,70.8 312.6,70.0 313.9,69.3 315.2,68.5 316.5,67.7 317.8,67.0 319.1,66.2 320.4,65.5 321.7,64.7 323.0,64.0 324.3,63.2 325.6,62.4 326.9,61.7 328.2,60.9 329.5,60.2 330.8,59.4 332.1,58.7 333.4,57.9 334.7,57.2 336.0,56.4 337.3,55.6 338.6,54.9 339.9,54.1 341.2,53.4 342.5,52.6 343.8,51.9 345.1,51.1 346.4,50.3 347.7,49.6 349.0,48.8 350.3,48.1 351.6,47.3 352.9,46.6 354.2,45.8 355.5,45.1 356.8,44.3 358.1,43.5 359.4,42.8 360.7,42.0 362.0,41.3\" fill=\"none\" stroke=\"#b13b19\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"74.0\" y=\"158.7\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><text x=\"126.8\" y=\"198.6\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><text x=\"98.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"146.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"194.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><text x=\"242.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"290.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><text x=\"338.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><text x=\"42.0\" y=\"227.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><text x=\"42.0\" y=\"190.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">200</text><text x=\"42.0\" y=\"152.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">300</text><text x=\"42.0\" y=\"115.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">400</text><text x=\"42.0\" y=\"78.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">500</text><text x=\"42.0\" y=\"41.1\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">600</text><text x=\"370.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">mil</text><text x=\"59.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">kr</text></svg></span><p>Vid hur många mil kostar firmorna lika mycket, och vad kostar hyran då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika kostnad: skärningspunkten \\((x,\\ y)\\) ligger på båda linjerna</p><p>Linjerna skär varandra i \\((20,\\ 400)\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: \\(200+10x=100+15x\\)</p><div class=\"facit-matte\">\\[200+10\\cdot20=400,\\qquad 100+15\\cdot20=400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Firmorna kostar lika mycket vid 20 mil. Hyran är då 400 kr.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      20,
+      400
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Leta upp punkten där linjerna korsar varandra och läs av båda koordinaterna.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "sträcka",
+      "kostnad"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "mil",
+      "kr"
+    ]
+  },
+  {
+    "id": "1.1661",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I en godispåse finns 60 bitar, sura och söta. Det finns fyra gånger så många söta bitar som sura. Hur många sura och hur många söta bitar finns i påsen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två villkor för \\(x\\) sura och \\(y\\) söta bitar</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=60\\\\y=4x\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: ersätt \\(y\\) med \\(4x\\)</p><div class=\"facit-matte\">\\[x+4x=60\\quad\\Rightarrow\\quad5x=60\\quad\\Rightarrow\\quad x=12\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=12\\) i \\(y=4x\\)</p><div class=\"facit-matte\">\\[y=4\\cdot12=48\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[12+48=60,\\qquad 48=4\\cdot12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns 12 sura och 48 söta bitar.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      12,
+      48
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Skriv de söta bitarna med hjälp av de sura och sätt in i summan.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "sura",
+      "söta"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1662",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>I en basketmatch gjorde ett lag \\(x\\) tvåpoängskorgar och \\(y\\) trepoängskorgar. Matchen beskrivs av ekvationssystemet</p><p>\\[\\begin{cases}x+y=9\\\\2x+3y=22\\end{cases}\\]</p><p>Vad betyder ekvationen \\(2x+3y=22\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2x\\) är poängen från tvåpoängskorgarna</p><p>Varje tvåpoängskorg ger 2 poäng, så \\(x\\) korgar ger \\(2x\\) poäng.</p></li><li><p class=\"facit-rubrik\">\\(3y\\) är poängen från trepoängskorgarna</p><p>På samma sätt ger \\(y\\) trepoängskorgar \\(3y\\) poäng.</p></li><li><p class=\"facit-rubrik\">Summan \\(2x+3y\\) är poängen från alla korgar</p><p>Ekvationen \\(x+y=9\\) räknar korgar och \\(2x+3y=22\\) räknar poäng. Lösningen \\(x=5\\), \\(y=4\\) ger \\(10+12=22\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Laget fick 22 poäng på dessa korgar.</p></div>",
+    "familj": "Ställa upp ekvationssystem",
+    "formaga": [
+      "begrepp",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Laget fick 22 poäng på dessa korgar.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Laget gjorde 22 korgar.",
+        "ratt": false,
+        "kommentar": "Antalet korgar är x + y = 9. Uttrycket 2x + 3y räknar poäng."
+      },
+      {
+        "txt": "Laget fick 22 poäng på dessa korgar.",
+        "ratt": true
+      },
+      {
+        "txt": "Laget gjorde 2 tvåpoängskorgar och 3 trepoängskorgar.",
+        "ratt": false,
+        "kommentar": "Talen 2 och 3 är poängen för varje korg, inte antalet korgar."
+      },
+      {
+        "txt": "Laget fick 22 poäng mer än motståndarna.",
+        "ratt": false,
+        "kommentar": "Ekvationen säger inget om motståndarna. Den räknar lagets egna poäng."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad får laget för varje tvåpoängskorg och varje trepoängskorg?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10"
+  },
+  {
+    "id": "1.1663",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>På en marknad kostar 2 kg potatis och 1 kg morötter 41 kr. Ett kilo potatis och ett kilo morötter kostar 29 kr. Vad kostar ett kilo potatis och vad kostar ett kilo morötter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med kilopriserna \\(p\\) och \\(m\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}2p+m=41\\\\p+m=29\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(m\\) tar ut varandra</p><div class=\"facit-matte\">\\[p=41-29=12\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(p=12\\) i \\(p+m=29\\)</p><div class=\"facit-matte\">\\[12+m=29\\quad\\Rightarrow\\quad m=17\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[2\\cdot12+17=41,\\qquad 12+17=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Potatisen kostar 12 kr per kilo och morötterna 17 kr per kilo.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      12,
+      17
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Det första köpet innehåller ett kilo potatis mer än det andra. Vad kostar det kilot?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "potatis",
+      "morötter"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ]
+  },
+  {
+    "id": "1.1664",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Kristin paddlar kanot på en å. Med strömmen har kanoten farten 8 km/h och mot strömmen 4 km/h. Hur stor är kanotens fart i stilla vatten, och hur stor är strömmens fart?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 440 190\" width=\"440\" height=\"190\" role=\"img\" aria-label=\"En å där vattnet strömmar åt höger. Med strömmen är kanotens fart 8 km/h och mot strömmen 4 km/h.\" style=\"max-width:100%;height:auto\"><title>En å där vattnet strömmar åt höger. Med strömmen är kanotens fart 8 km/h och mot strömmen 4 km/h.</title><rect width=\"440\" height=\"190\" fill=\"#fff\"/><rect x=\"0.0\" y=\"20.0\" width=\"440.0\" height=\"150.0\" rx=\"0\" fill=\"#d7ecf7\" stroke=\"none\" stroke-width=\"0\"/><line x1=\"40.0\" y1=\"95.0\" x2=\"91.0\" y2=\"95.0\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"100.0,95.0 91.0,99.0 91.0,91.0\" fill=\"#526777\"/><line x1=\"190.0\" y1=\"95.0\" x2=\"241.0\" y2=\"95.0\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"250.0,95.0 241.0,99.0 241.0,91.0\" fill=\"#526777\"/><line x1=\"340.0\" y1=\"95.0\" x2=\"391.0\" y2=\"95.0\" stroke=\"#526777\" stroke-width=\"2\"/><polygon points=\"400.0,95.0 391.0,99.0 391.0,91.0\" fill=\"#526777\"/><text x=\"220.0\" y=\"116.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">strömmen</text><line x1=\"60.0\" y1=\"55.0\" x2=\"219.0\" y2=\"55.0\" stroke=\"#0b6fa4\" stroke-width=\"3\"/><polygon points=\"230.0,55.0 219.0,60.0 219.0,50.0\" fill=\"#0b6fa4\"/><text x=\"60.0\" y=\"44.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" font-weight=\"bold\">med strömmen: 8 km/h</text><line x1=\"380.0\" y1=\"145.0\" x2=\"207.0\" y2=\"145.0\" stroke=\"#b13b19\" stroke-width=\"3\"/><polygon points=\"196.0,145.0 207.0,140.1 207.0,149.9\" fill=\"#b13b19\"/><text x=\"380.0\" y=\"164.0\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" font-weight=\"bold\">mot strömmen: 4 km/h</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kanotens fart \\(v\\) och strömmens fart \\(u\\)</p><p>Med strömmen läggs farterna ihop, mot strömmen dras strömmen bort.</p><div class=\"facit-matte\">\\[\\begin{cases}v+u=8\\\\v-u=4\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(u\\) och \\(-u\\) tar ut varandra</p><div class=\"facit-matte\">\\[2v=12\\quad\\Rightarrow\\quad v=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(v=6\\) i \\(v+u=8\\)</p><div class=\"facit-matte\">\\[6+u=8\\quad\\Rightarrow\\quad u=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kanotens fart i stilla vatten är 6 km/h och strömmens fart är 2 km/h.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      6,
+      2
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Med strömmen hjälper strömmen till. Mot strömmen bromsar den.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "kanoten",
+      "strömmen"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "km/h",
+      "km/h"
+    ]
+  },
+  {
+    "id": "1.1665",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>På en bondgård finns ankor och får. Djuren har tillsammans 18 huvuden och 50 ben. Hur många ankor och hur många får finns det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Huvuden och ben för \\(a\\) ankor och \\(f\\) får</p><p>En anka har 2 ben och ett får har 4 ben.</p><div class=\"facit-matte\">\\[\\begin{cases}a+f=18\\\\2a+4f=50\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(a+f=18\\) med 2 och subtrahera</p><div class=\"facit-matte\">\\[(2a+4f)-(2a+2f)=50-36\\quad\\Rightarrow\\quad 2f=14\\quad\\Rightarrow\\quad f=7\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(f=7\\) i \\(a+f=18\\)</p><div class=\"facit-matte\">\\[a=18-7=11\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[11+7=18,\\qquad 2\\cdot11+4\\cdot7=22+28=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns 11 ankor och 7 får.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      11,
+      7
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Varje djur har ett huvud. Hur många ben har en anka och ett får?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "ankor",
+      "får"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1666",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Två pizzor och en sallad kostar 260 kr. En pizza och två sallader kostar 235 kr. Hugo tror att en pizza kostar 95 kr och en sallad 70 kr. Stämmer det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationerna med pizzapriset \\(p\\) och salladspriset \\(s\\)</p><div class=\"facit-matte\">\\[\\begin{cases}2p+s=260\\\\p+2s=235\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(p=95\\) och \\(s=70\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[2\\cdot95+70=260,\\qquad 95+2\\cdot70=235\\]</div></li><li><p class=\"facit-rubrik\">Båda ekvationerna stämmer</p><p>Priserna löser ekvationssystemet, så Hugo har rätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, priserna stämmer i båda villkoren.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Ja, priserna stämmer i båda villkoren.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Nej, bara det första villkoret stämmer.",
+        "ratt": false,
+        "kommentar": "Kontrollera även det andra: 95 + 2 · 70 = 235. Det stämmer också."
+      },
+      {
+        "txt": "Ja, priserna stämmer i båda villkoren.",
+        "ratt": true
+      },
+      {
+        "txt": "Nej, inget av villkoren stämmer.",
+        "ratt": false,
+        "kommentar": "Det första villkoret stämmer: 2 · 95 + 70 = 260."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att lösa systemet.",
+        "ratt": false,
+        "kommentar": "Det räcker att sätta in priserna i båda ekvationerna och se om de stämmer."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in Hugos priser i båda villkoren. Det räcker inte att ett av dem stämmer.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10"
+  },
+  {
+    "id": "1.1667",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En rektangulär odling har omkretsen 42 m. Längden är 5 m större än bredden. Bestäm längden och bredden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 210\" width=\"380\" height=\"210\" role=\"img\" aria-label=\"En rektangulär odling med omkretsen 42 m. Sidorna heter längd och bredd.\" style=\"max-width:100%;height:auto\"><title>En rektangulär odling med omkretsen 42 m. Sidorna heter längd och bredd.</title><rect width=\"380\" height=\"210\" fill=\"#fff\"/><rect x=\"70.0\" y=\"40.0\" width=\"240.0\" height=\"120.0\" rx=\"2\" fill=\"#dcefd9\" stroke=\"#22764a\" stroke-width=\"2.5\"/><text x=\"190.0\" y=\"30.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\">längd</text><text x=\"62.0\" y=\"105.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\">bredd</text><text x=\"190.0\" y=\"105.0\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">omkrets 42 m</text><text x=\"190.0\" y=\"190.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">Längden är 5 m större än bredden.</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen och skillnaden för längden \\(l\\) och bredden \\(b\\)</p><div class=\"facit-matte\">\\[\\begin{cases}2l+2b=42\\\\l-b=5\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Dela den första ekvationen med 2</p><div class=\"facit-matte\">\\[l+b=21\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(l+b=21\\) och \\(l-b=5\\)</p><div class=\"facit-matte\">\\[2l=26\\quad\\Rightarrow\\quad l=13,\\qquad b=21-13=8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[2\\cdot13+2\\cdot8=42,\\qquad 13-8=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längden är 13 m och bredden är 8 m.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      13,
+      8
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Omkretsen består av två längder och två bredder.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "längd",
+      "bredd"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "m",
+      "m"
+    ]
+  },
+  {
+    "id": "1.1668",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>På en bowlinghall betalar man för skohyra och för varje serie. Ali hyr skor och spelar 2 serier för 170 kr. Bea hyr skor och spelar 3 serier för 235 kr. Vad kostar en serie och vad kostar skohyran?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationerna med seriepriset \\(x\\) kr och skohyran \\(s\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}s+2x=170\\\\s+3x=235\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: skohyran \\(s\\) tar ut varandra</p><div class=\"facit-matte\">\\[x=235-170=65\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=65\\) i \\(s+2x=170\\)</p><div class=\"facit-matte\">\\[s=170-130=40\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[40+2\\cdot65=170,\\qquad 40+3\\cdot65=235\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En serie kostar 65 kr och skohyran kostar 40 kr.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      65,
+      40
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Bea betalar för en serie mer än Ali. Vad kostar den serien?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "en serie",
+      "skohyra"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ]
+  },
+  {
+    "id": "1.1669",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En klass beställer 30 luvtröjor, några utan tryck och några med tryck. En tröja utan tryck kostar 120 kr och en med tryck kostar 180 kr. Beställningen kostar 4 560 kr. Hur många tröjor av varje slag beställer klassen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal och kostnad för \\(x\\) tröjor utan tryck och \\(y\\) med tryck</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=30\\\\120x+180y=4\\,560\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(30-y\\) i kostnadsekvationen</p><div class=\"facit-matte\">\\[120(30-y)+180y=4\\,560\\quad\\Rightarrow\\quad3\\,600+60y=4\\,560\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(y\\)</p><div class=\"facit-matte\">\\[60y=960\\quad\\Rightarrow\\quad y=16,\\qquad x=30-16=14\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[120\\cdot14+180\\cdot16=1\\,680+2\\,880=4\\,560\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klassen beställer 14 tröjor utan tryck och 16 tröjor med tryck.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      14,
+      16
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv en ekvation för antalet tröjor och en för kostnaden.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "utan tryck",
+      "med tryck"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1670",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Hampus blandar mjölk med 3 % fett och matlagningsgrädde med 15 % fett. Han vill få 6 liter blandning med 5 % fett. Hur många liter mjölk och hur många liter grädde behövs?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 470 190\" width=\"470\" height=\"190\" role=\"img\" aria-label=\"x liter mjölk med 3 % fett och y liter grädde med 15 % fett blir 6 liter med 5 % fett.\" style=\"max-width:100%;height:auto\"><title>x liter mjölk med 3 % fett och y liter grädde med 15 % fett blir 6 liter med 5 % fett.</title><rect width=\"470\" height=\"190\" fill=\"#fff\"/><rect x=\"20.0\" y=\"80.0\" width=\"100.0\" height=\"70.0\" rx=\"4\" fill=\"#fbfaf3\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"70.0\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">x liter</text><text x=\"70.0\" y=\"174.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">mjölk, 3 % fett</text><text x=\"140.0\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"bold\">+</text><rect x=\"160.0\" y=\"110.0\" width=\"100.0\" height=\"40.0\" rx=\"4\" fill=\"#fff3dc\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"210.0\" y=\"135.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">y liter</text><text x=\"210.0\" y=\"174.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">grädde, 15 % fett</text><text x=\"285.0\" y=\"120.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"26\" text-anchor=\"middle\" font-weight=\"bold\">=</text><rect x=\"310.0\" y=\"40.0\" width=\"140.0\" height=\"110.0\" rx=\"4\" fill=\"#fdf7ea\" stroke=\"#203746\" stroke-width=\"2\"/><text x=\"380.0\" y=\"100.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">6 liter</text><text x=\"380.0\" y=\"174.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\">blandning, 5 % fett</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen och fettet för \\(x\\) liter mjölk och \\(y\\) liter grädde</p><p>Blandningen ska innehålla 5 % av 6 liter fett, det vill säga 0,3 liter.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=6\\\\0{,}03x+0{,}15y=0{,}3\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(6-y\\)</p><div class=\"facit-matte\">\\[0{,}03(6-y)+0{,}15y=0{,}3\\quad\\Rightarrow\\quad0{,}18+0{,}12y=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(y\\)</p><div class=\"facit-matte\">\\[0{,}12y=0{,}12\\quad\\Rightarrow\\quad y=1,\\qquad x=6-1=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[0{,}03\\cdot5+0{,}15\\cdot1=0{,}15+0{,}15=0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs 5 liter mjölk och 1 liter grädde.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En ekvation gäller volymen. Den andra gäller hur mycket fett som finns i blandningen.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "mjölk",
+      "grädde"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "liter",
+      "liter"
+    ]
+  },
+  {
+    "id": "1.1671",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett flygplan flyger 1 800 km med medvind på 2 timmar. Tillbaka samma sträcka mot vinden tar det 2,5 timmar. Bestäm planets fart i stilla luft och vindens fart.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farterna med och mot vinden: \\(\\text{fart}=\\dfrac{\\text{sträcka}}{\\text{tid}}\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,800}{2}=900\\ \\text{km/h},\\qquad\\frac{1\\,800}{2{,}5}=720\\ \\text{km/h}\\]</div></li><li><p class=\"facit-rubrik\">Planets fart \\(v\\) och vindens fart \\(u\\)</p><div class=\"facit-matte\">\\[\\begin{cases}v+u=900\\\\v-u=720\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna</p><div class=\"facit-matte\">\\[2v=1\\,620\\quad\\Rightarrow\\quad v=810,\\qquad u=900-810=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Planets fart i stilla luft är 810 km/h och vindens fart är 90 km/h.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      810,
+      90
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Räkna först ut farten med vinden och farten mot vinden.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "planet",
+      "vinden"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "km/h",
+      "km/h"
+    ]
+  },
+  {
+    "id": "1.1672",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>I simhallen kostar varje besök 50 kr om man inte har kort. Med årskort betalar man 600 kr för kortet och 20 kr per besök. I figuren visas kostnaden \\(y\\) kr för \\(x\\) besök på båda sätten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 310\" width=\"380\" height=\"310\" role=\"img\" aria-label=\"Kostnaden i kr för x besök: utan kort (röd) y = 50x och med årskort (blå) y = 600 + 20x.\" style=\"max-width:100%;height:auto\"><title>Kostnaden i kr för x besök: utan kort (röd) y = 50x och med årskort (blå) y = 600 + 20x.</title><rect width=\"380\" height=\"310\" fill=\"#fff\"/><line x1=\"54.0\" y1=\"270.0\" x2=\"54.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"101.4\" y1=\"270.0\" x2=\"101.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"148.8\" y1=\"270.0\" x2=\"148.8\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"196.2\" y1=\"270.0\" x2=\"196.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"243.5\" y1=\"270.0\" x2=\"243.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"290.9\" y1=\"270.0\" x2=\"290.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"338.3\" y1=\"270.0\" x2=\"338.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"270.0\" x2=\"362.0\" y2=\"270.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"240.4\" x2=\"362.0\" y2=\"240.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"210.7\" x2=\"362.0\" y2=\"210.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"181.1\" x2=\"362.0\" y2=\"181.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"151.4\" x2=\"362.0\" y2=\"151.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"121.8\" x2=\"362.0\" y2=\"121.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"92.1\" x2=\"362.0\" y2=\"92.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"62.5\" x2=\"362.0\" y2=\"62.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"32.8\" x2=\"362.0\" y2=\"32.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"270.0\" x2=\"363.0\" y2=\"270.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,270.0 363.0,274.1 363.0,265.9\" fill=\"#203746\"/><line x1=\"54.0\" y1=\"270.0\" x2=\"54.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"54.0,8.0 58.0,17.0 50.0,17.0\" fill=\"#203746\"/><line x1=\"54.0\" y1=\"266.0\" x2=\"54.0\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"101.4\" y1=\"266.0\" x2=\"101.4\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"148.8\" y1=\"266.0\" x2=\"148.8\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"196.2\" y1=\"266.0\" x2=\"196.2\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"243.5\" y1=\"266.0\" x2=\"243.5\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"290.9\" y1=\"266.0\" x2=\"290.9\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"338.3\" y1=\"266.0\" x2=\"338.3\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"270.0\" x2=\"58.0\" y2=\"270.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"240.4\" x2=\"58.0\" y2=\"240.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"210.7\" x2=\"58.0\" y2=\"210.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"181.1\" x2=\"58.0\" y2=\"181.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"151.4\" x2=\"58.0\" y2=\"151.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"121.8\" x2=\"58.0\" y2=\"121.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"92.1\" x2=\"58.0\" y2=\"92.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"62.5\" x2=\"58.0\" y2=\"62.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"32.8\" x2=\"58.0\" y2=\"32.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"54.0,270.0 55.3,269.0 56.6,268.0 57.9,267.0 59.1,266.0 60.4,265.0 61.7,264.0 63.0,263.0 64.3,262.0 65.5,261.0 66.8,260.0 68.1,259.0 69.4,258.0 70.7,257.0 72.0,255.9 73.2,254.9 74.5,253.9 75.8,252.9 77.1,251.9 78.4,250.9 79.7,249.9 81.0,248.9 82.2,247.9 83.5,246.9 84.8,245.9 86.1,244.9 87.4,243.9 88.7,242.9 89.9,241.9 91.2,240.9 92.5,239.9 93.8,238.9 95.1,237.9 96.3,236.9 97.6,235.9 98.9,234.9 100.2,233.9 101.5,232.9 102.8,231.9 104.1,230.9 105.3,229.9 106.6,228.8 107.9,227.8 109.2,226.8 110.5,225.8 111.8,224.8 113.0,223.8 114.3,222.8 115.6,221.8 116.9,220.8 118.2,219.8 119.5,218.8 120.7,217.8 122.0,216.8 123.3,215.8 124.6,214.8 125.9,213.8 127.1,212.8 128.4,211.8 129.7,210.8 131.0,209.8 132.3,208.8 133.6,207.8 134.9,206.8 136.1,205.8 137.4,204.8 138.7,203.8 140.0,202.8 141.3,201.8 142.6,200.7 143.8,199.7 145.1,198.7 146.4,197.7 147.7,196.7 149.0,195.7 150.2,194.7 151.5,193.7 152.8,192.7 154.1,191.7 155.4,190.7 156.7,189.7 157.9,188.7 159.2,187.7 160.5,186.7 161.8,185.7 163.1,184.7 164.4,183.7 165.6,182.7 166.9,181.7 168.2,180.7 169.5,179.7 170.8,178.7 172.1,177.7 173.4,176.7 174.6,175.7 175.9,174.7 177.2,173.6 178.5,172.6 179.8,171.6 181.1,170.6 182.3,169.6 183.6,168.6 184.9,167.6 186.2,166.6 187.5,165.6 188.8,164.6 190.0,163.6 191.3,162.6 192.6,161.6 193.9,160.6 195.2,159.6 196.5,158.6 197.7,157.6 199.0,156.6 200.3,155.6 201.6,154.6 202.9,153.6 204.2,152.6 205.4,151.6 206.7,150.6 208.0,149.6 209.3,148.6 210.6,147.6 211.8,146.5 213.1,145.5 214.4,144.5 215.7,143.5 217.0,142.5 218.3,141.5 219.5,140.5 220.8,139.5 222.1,138.5 223.4,137.5 224.7,136.5 226.0,135.5 227.2,134.5 228.5,133.5 229.8,132.5 231.1,131.5 232.4,130.5 233.7,129.5 235.0,128.5 236.2,127.5 237.5,126.5 238.8,125.5 240.1,124.5 241.4,123.5 242.7,122.5 243.9,121.5 245.2,120.5 246.5,119.4 247.8,118.4 249.1,117.4 250.3,116.4 251.6,115.4 252.9,114.4 254.2,113.4 255.5,112.4 256.8,111.4 258.0,110.4 259.3,109.4 260.6,108.4 261.9,107.4 263.2,106.4 264.5,105.4 265.8,104.4 267.0,103.4 268.3,102.4 269.6,101.4 270.9,100.4 272.2,99.4 273.5,98.4 274.7,97.4 276.0,96.4 277.3,95.4 278.6,94.4 279.9,93.4 281.1,92.3 282.4,91.3 283.7,90.3 285.0,89.3 286.3,88.3 287.6,87.3 288.9,86.3 290.1,85.3 291.4,84.3 292.7,83.3 294.0,82.3 295.3,81.3 296.5,80.3 297.8,79.3 299.1,78.3 300.4,77.3 301.7,76.3 303.0,75.3 304.2,74.3 305.5,73.3 306.8,72.3 308.1,71.3 309.4,70.3 310.7,69.3 311.9,68.3 313.2,67.3 314.5,66.3 315.8,65.2 317.1,64.2 318.4,63.2 319.7,62.2 320.9,61.2 322.2,60.2 323.5,59.2 324.8,58.2 326.1,57.2 327.3,56.2 328.6,55.2 329.9,54.2 331.2,53.2 332.5,52.2 333.8,51.2 335.1,50.2 336.3,49.2 337.6,48.2 338.9,47.2 340.2,46.2 341.5,45.2 342.8,44.2 344.0,43.2 345.3,42.2 346.6,41.2 347.9,40.2 349.2,39.2 350.4,38.2 351.7,37.1 353.0,36.1 354.3,35.1 355.6,34.1 356.9,33.1 358.2,32.1 359.4,31.1 360.7,30.1 362.0,29.1\" fill=\"none\" stroke=\"#b13b19\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"54.0,181.1 55.3,180.7 56.6,180.3 57.9,179.9 59.1,179.5 60.4,179.1 61.7,178.6 63.0,178.2 64.3,177.8 65.5,177.4 66.8,177.0 68.1,176.6 69.4,176.2 70.7,175.8 72.0,175.4 73.2,175.0 74.5,174.6 75.8,174.2 77.1,173.8 78.4,173.4 79.7,173.0 81.0,172.6 82.2,172.2 83.5,171.8 84.8,171.4 86.1,171.0 87.4,170.6 88.7,170.2 89.9,169.8 91.2,169.4 92.5,169.0 93.8,168.6 95.1,168.2 96.3,167.8 97.6,167.4 98.9,167.0 100.2,166.6 101.5,166.2 102.8,165.8 104.1,165.4 105.3,165.0 106.6,164.6 107.9,164.2 109.2,163.8 110.5,163.4 111.8,163.0 113.0,162.6 114.3,162.2 115.6,161.8 116.9,161.4 118.2,161.0 119.5,160.6 120.7,160.2 122.0,159.8 123.3,159.4 124.6,159.0 125.9,158.6 127.1,158.2 128.4,157.8 129.7,157.4 131.0,157.0 132.3,156.6 133.6,156.2 134.9,155.8 136.1,155.4 137.4,155.0 138.7,154.6 140.0,154.2 141.3,153.8 142.6,153.4 143.8,153.0 145.1,152.6 146.4,152.2 147.7,151.8 149.0,151.3 150.2,150.9 151.5,150.5 152.8,150.1 154.1,149.7 155.4,149.3 156.7,148.9 157.9,148.5 159.2,148.1 160.5,147.7 161.8,147.3 163.1,146.9 164.4,146.5 165.6,146.1 166.9,145.7 168.2,145.3 169.5,144.9 170.8,144.5 172.1,144.1 173.4,143.7 174.6,143.3 175.9,142.9 177.2,142.5 178.5,142.1 179.8,141.7 181.1,141.3 182.3,140.9 183.6,140.5 184.9,140.1 186.2,139.7 187.5,139.3 188.8,138.9 190.0,138.5 191.3,138.1 192.6,137.7 193.9,137.3 195.2,136.9 196.5,136.5 197.7,136.1 199.0,135.7 200.3,135.3 201.6,134.9 202.9,134.5 204.2,134.1 205.4,133.7 206.7,133.3 208.0,132.9 209.3,132.5 210.6,132.1 211.8,131.7 213.1,131.3 214.4,130.9 215.7,130.5 217.0,130.1 218.3,129.7 219.5,129.3 220.8,128.9 222.1,128.5 223.4,128.1 224.7,127.7 226.0,127.3 227.2,126.9 228.5,126.5 229.8,126.1 231.1,125.7 232.4,125.3 233.7,124.9 235.0,124.5 236.2,124.0 237.5,123.6 238.8,123.2 240.1,122.8 241.4,122.4 242.7,122.0 243.9,121.6 245.2,121.2 246.5,120.8 247.8,120.4 249.1,120.0 250.3,119.6 251.6,119.2 252.9,118.8 254.2,118.4 255.5,118.0 256.8,117.6 258.0,117.2 259.3,116.8 260.6,116.4 261.9,116.0 263.2,115.6 264.5,115.2 265.8,114.8 267.0,114.4 268.3,114.0 269.6,113.6 270.9,113.2 272.2,112.8 273.5,112.4 274.7,112.0 276.0,111.6 277.3,111.2 278.6,110.8 279.9,110.4 281.1,110.0 282.4,109.6 283.7,109.2 285.0,108.8 286.3,108.4 287.6,108.0 288.9,107.6 290.1,107.2 291.4,106.8 292.7,106.4 294.0,106.0 295.3,105.6 296.5,105.2 297.8,104.8 299.1,104.4 300.4,104.0 301.7,103.6 303.0,103.2 304.2,102.8 305.5,102.4 306.8,102.0 308.1,101.6 309.4,101.2 310.7,100.8 311.9,100.4 313.2,100.0 314.5,99.6 315.8,99.2 317.1,98.8 318.4,98.4 319.7,98.0 320.9,97.6 322.2,97.2 323.5,96.8 324.8,96.3 326.1,95.9 327.3,95.5 328.6,95.1 329.9,94.7 331.2,94.3 332.5,93.9 333.8,93.5 335.1,93.1 336.3,92.7 337.6,92.3 338.9,91.9 340.2,91.5 341.5,91.1 342.8,90.7 344.0,90.3 345.3,89.9 346.6,89.5 347.9,89.1 349.2,88.7 350.4,88.3 351.7,87.9 353.0,87.5 354.3,87.1 355.6,86.7 356.9,86.3 358.2,85.9 359.4,85.5 360.7,85.1 362.0,84.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"172.5\" y=\"221.1\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">utan kort</text><text x=\"115.6\" y=\"142.5\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">årskort</text><text x=\"101.4\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"148.8\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"196.2\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><text x=\"243.5\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"290.9\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><text x=\"338.3\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><text x=\"46.0\" y=\"244.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">200</text><text x=\"46.0\" y=\"215.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">400</text><text x=\"46.0\" y=\"185.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">600</text><text x=\"46.0\" y=\"155.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">800</text><text x=\"46.0\" y=\"126.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1000</text><text x=\"46.0\" y=\"96.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1200</text><text x=\"46.0\" y=\"67.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1400</text><text x=\"46.0\" y=\"37.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1600</text><text x=\"370.0\" y=\"261.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">besök</text><text x=\"63.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">kr</text></svg></span><p>Hur många besök behövs för att årskortet ska bli billigare?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika kostnad: \\(50x=600+20x\\)</p><div class=\"facit-matte\">\\[30x=600\\quad\\Rightarrow\\quad x=20\\]</div><p>Linjerna skär varandra i \\((20,\\ 1\\,000)\\).</p></li><li><p class=\"facit-rubrik\">Efter skärningspunkten ligger årskortets linje lägst</p><p>Vid 20 besök kostar båda 1 000 kr. Vid fler besök är årskortet billigare.</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=21\\)</p><div class=\"facit-matte\">\\[50\\cdot21=1\\,050,\\qquad 600+20\\cdot21=1\\,020\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Årskortet blir billigare från 21 besök.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 21,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vid skärningspunkten kostar båda lika mycket. Vad händer efter den?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10"
+  },
+  {
+    "id": "1.1673",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett tvåsiffrigt tal har siffersumman 11. Om man byter plats på siffrorna blir det nya talet 27 större än det ursprungliga talet. Vilket är talet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiotalssiffran \\(a\\) och entalssiffran \\(b\\): talet är \\(10a+b\\)</p><p>Med siffrorna i omvänd ordning blir talet \\(10b+a\\).</p></li><li><p class=\"facit-rubrik\">Ställ upp ekvationerna</p><div class=\"facit-matte\">\\[\\begin{cases}a+b=11\\\\10b+a=10a+b+27\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Förenkla den andra ekvationen</p><div class=\"facit-matte\">\\[9b-9a=27\\quad\\Rightarrow\\quad b-a=3\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(a+b=11\\) och \\(b-a=3\\)</p><div class=\"facit-matte\">\\[2b=14\\quad\\Rightarrow\\quad b=7,\\qquad a=11-7=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[74-47=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet är 47.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 47,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ett tal med siffrorna a och b är värt 10a + b.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10"
+  },
+  {
+    "id": "1.1674",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Skolans kafeteria säljer smoothies för 35 kr och mellanmålsbars för 15 kr. En dag säljer de 64 varor och får in 1 640 kr. Hur många smoothies och hur många bars säljer de?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal och intäkt för \\(x\\) smoothies och \\(y\\) bars</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=64\\\\35x+15y=1\\,640\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\(64-x\\)</p><div class=\"facit-matte\">\\[35x+15(64-x)=1\\,640\\quad\\Rightarrow\\quad20x+960=1\\,640\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[20x=680\\quad\\Rightarrow\\quad x=34,\\qquad y=64-34=30\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[35\\cdot34+15\\cdot30=1\\,190+450=1\\,640\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kafeterian säljer 34 smoothies och 30 bars.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      34,
+      30
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En ekvation räknar varor och en räknar kronor.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "smoothies",
+      "bars"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1675",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Emma säljer tröjor för 40 kr och böcker för 15 kr på en loppis. Hon säljer 30 saker och får in 910 kr. Hon ställer upp ett ekvationssystem och får lösningen \\(x=18{,}4\\) tröjor och \\(y=11{,}6\\) böcker.</p><p>Vilken slutsats kan Emma dra?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systemet: \\(x+y=30\\) och \\(40x+15y=910\\)</p><div class=\"facit-matte\">\\[40\\cdot18{,}4+15\\cdot11{,}6=736+174=910\\]</div><p>Lösningen stämmer i båda ekvationerna.</p></li><li><p class=\"facit-rubrik\">Ett antal sålda saker är ett heltal</p><p>Emma kan inte ha sålt 18,4 tröjor. Om hon avrundar stämmer inte intäkten: 18 tröjor och 12 böcker ger 900 kr.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Någon av uppgifterna, till exempel intäkten eller antalet saker, måste vara fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet måste vara ett heltal, så någon av uppgifterna stämmer inte.</p></div>",
+    "familj": "Ställa upp ekvationssystem",
+    "formaga": [
+      "resonemang",
+      "modellering"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Antalet måste vara ett heltal, så någon av uppgifterna stämmer inte.",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Hon sålde 18 tröjor och 12 böcker.",
+        "ratt": false,
+        "kommentar": "Då blir intäkten 40 · 18 + 15 · 12 = 900 kr, inte 910 kr."
+      },
+      {
+        "txt": "Hon sålde 18,4 tröjor.",
+        "ratt": false,
+        "kommentar": "Man kan inte sälja en del av en tröja."
+      },
+      {
+        "txt": "Antalet måste vara ett heltal, så någon av uppgifterna stämmer inte.",
+        "ratt": true
+      },
+      {
+        "txt": "Ekvationssystemet saknar lösning.",
+        "ratt": false,
+        "kommentar": "Systemet har en lösning, men den passar inte i sammanhanget."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Kan man sälja en del av en tröja?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10"
+  },
+  {
+    "id": "1.1676",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett elbolag tar en fast avgift per månad och ett pris per kWh. I tabellen visas två månadsräkningar.</p><table class=\"data\" style=\"width:100%;max-width:420px\"><thead><tr><th scope=\"col\" style=\"text-align:center\">Månad</th><th scope=\"col\" style=\"text-align:center\">Förbrukning (kWh)</th><th scope=\"col\" style=\"text-align:center\">Kostnad (kr)</th></tr></thead><tbody><tr><td style=\"text-align:center;white-space:nowrap\">Oktober</td><td style=\"text-align:center;white-space:nowrap\">300</td><td style=\"text-align:center;white-space:nowrap\">640</td></tr><tr><td style=\"text-align:center;white-space:nowrap\">December</td><td style=\"text-align:center;white-space:nowrap\">450</td><td style=\"text-align:center;white-space:nowrap\">880</td></tr></tbody></table><p>Bestäm priset per kWh och den fasta avgiften.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationerna med priset \\(k\\) kr per kWh och avgiften \\(m\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}m+300k=640\\\\m+450k=880\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(m\\) tar ut varandra</p><div class=\"facit-matte\">\\[150k=240\\quad\\Rightarrow\\quad k=1{,}6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k=1{,}6\\) i \\(m+300k=640\\)</p><div class=\"facit-matte\">\\[m+480=640\\quad\\Rightarrow\\quad m=160\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[160+450\\cdot1{,}6=160+720=880\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset är 1,60 kr per kWh och den fasta avgiften är 160 kr.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1.6,
+      160
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Den fasta avgiften är lika stor båda månaderna. Vad kostar de extra 150 kWh?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "pris per kWh",
+      "fast avgift"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ]
+  },
+  {
+    "id": "1.1677",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Ett hönseri packar 150 ägg i 15 kartonger. En liten kartong rymmer 6 ägg och en stor kartong 12 ägg. Alla kartonger blir fulla. Hur många små och hur många stora kartonger används?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kartonger och ägg för \\(x\\) små och \\(y\\) stora kartonger</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=15\\\\6x+12y=150\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Dela äggekvationen med 6</p><div class=\"facit-matte\">\\[x+2y=25\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(x+y=15\\) från \\(x+2y=25\\)</p><div class=\"facit-matte\">\\[y=10,\\qquad x=15-10=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[5+10=15,\\qquad 6\\cdot5+12\\cdot10=30+120=150\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det används 5 små och 10 stora kartonger.</p></div>",
+    "familj": "Ställa upp ekvationssystem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      10
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Skriv en ekvation för antalet kartonger och en för antalet ägg.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "små",
+      "stora"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1678",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>För 5 år sedan var Saga fyra gånger så gammal som sin systerson Noah. Om 7 år är hon dubbelt så gammal som han. Hur gamla är Noah och Saga nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Åldrarna nu: Noah \\(n\\) år och Saga \\(s\\) år</p><p>För 5 år sedan var de \\(n-5\\) och \\(s-5\\) år. Om 7 år är de \\(n+7\\) och \\(s+7\\) år.</p><div class=\"facit-matte\">\\[\\begin{cases}s-5=4(n-5)\\\\s+7=2(n+7)\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(s\\) ur båda ekvationerna</p><div class=\"facit-matte\">\\[s=4n-15,\\qquad s=2n+7\\]</div></li><li><p class=\"facit-rubrik\">Sätt uttrycken lika</p><div class=\"facit-matte\">\\[4n-15=2n+7\\quad\\Rightarrow\\quad2n=22\\quad\\Rightarrow\\quad n=11,\\qquad s=29\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[24=4\\cdot6,\\qquad 36=2\\cdot18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noah är 11 år och Saga är 29 år.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      11,
+      29
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Hur gamla var de för 5 år sedan, och hur gamla är de om 7 år?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Noah",
+      "Saga"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "år",
+      "år"
+    ]
+  },
+  {
+    "id": "1.1679",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Två t-shirts och en keps kostar 470 kr. På rean sänks priset på t-shirtarna med 20 % och priset på kepsen med 10 %. Då kostar samma köp 387 kr. Vad kostade en t-shirt och en keps före rean?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före rean: \\(2t+k=470\\)</p><p>\\(t\\) och \\(k\\) är priserna i kronor före rean.</p></li><li><p class=\"facit-rubrik\">På rean: förändringsfaktorerna \\(0{,}8\\) och \\(0{,}9\\)</p><div class=\"facit-matte\">\\[2\\cdot0{,}8t+0{,}9k=387\\quad\\Rightarrow\\quad1{,}6t+0{,}9k=387\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(k\\) med \\(470-2t\\)</p><div class=\"facit-matte\">\\[1{,}6t+0{,}9(470-2t)=387\\quad\\Rightarrow\\quad-0{,}2t+423=387\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(t\\) och \\(k\\)</p><div class=\"facit-matte\">\\[t=\\frac{36}{0{,}2}=180,\\qquad k=470-360=110\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[1{,}6\\cdot180+0{,}9\\cdot110=288+99=387\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Före rean kostade en t-shirt 180 kr och en keps 110 kr.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      180,
+      110
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>En sänkning med 20 % betyder att man betalar 80 % av priset.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "t-shirt",
+      "keps"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ]
+  },
+  {
+    "id": "1.1680",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>På en skola går 540 elever i årskurs 1 och 2. Av eleverna i årskurs 1 cyklar 45 % till skolan, och av eleverna i årskurs 2 cyklar 30 %. Det är 207 elever som cyklar. Hur många elever går i varje årskurs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elever och cyklister för \\(x\\) elever i årskurs 1 och \\(y\\) i årskurs 2</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=540\\\\0{,}45x+0{,}30y=207\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\(540-x\\)</p><div class=\"facit-matte\">\\[0{,}45x+0{,}30(540-x)=207\\quad\\Rightarrow\\quad0{,}15x+162=207\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[0{,}15x=45\\quad\\Rightarrow\\quad x=300,\\qquad y=540-300=240\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[0{,}45\\cdot300+0{,}30\\cdot240=135+72=207\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det går 300 elever i årskurs 1 och 240 elever i årskurs 2.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      300,
+      240
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Antalet cyklister i en årskurs är andelen gånger antalet elever där.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "årskurs 1",
+      "årskurs 2"
+    ],
+    "antalSvar": 2
+  },
+  {
+    "id": "1.1681",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Johanna tar sig 12 km på 1,5 timmar. En del av tiden springer hon med farten 10 km/h, och resten av tiden går hon med farten 5 km/h. Hur många minuter springer hon och hur många minuter går hon?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 450 120\" width=\"450\" height=\"120\" role=\"img\" aria-label=\"Johannas 12 km på 1,5 timmar: först springer hon med 10 km/h, sedan går hon med 5 km/h.\" style=\"max-width:100%;height:auto\"><title>Johannas 12 km på 1,5 timmar: först springer hon med 10 km/h, sedan går hon med 5 km/h.</title><rect width=\"450\" height=\"120\" fill=\"#fff\"/><rect x=\"20.0\" y=\"50.0\" width=\"307.5\" height=\"26.0\" rx=\"2\" fill=\"#d7e9f5\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><rect x=\"327.5\" y=\"50.0\" width=\"102.5\" height=\"26.0\" rx=\"2\" fill=\"#e3f1e0\" stroke=\"#22764a\" stroke-width=\"2\"/><text x=\"173.8\" y=\"68.0\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">springer: 10 km/h</text><text x=\"378.8\" y=\"68.0\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">går: 5 km/h</text><line x1=\"20.0\" y1=\"28.0\" x2=\"430.0\" y2=\"28.0\" stroke=\"#203746\" stroke-width=\"1.5\"/><line x1=\"20.0\" y1=\"22.0\" x2=\"20.0\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"1.5\"/><line x1=\"430.0\" y1=\"22.0\" x2=\"430.0\" y2=\"34.0\" stroke=\"#203746\" stroke-width=\"1.5\"/><text x=\"225.0\" y=\"20.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">12 km på 1,5 timmar</text><text x=\"20.0\" y=\"100.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">start</text><text x=\"430.0\" y=\"100.0\" fill=\"#526777\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\">mål</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiderna \\(x\\) h (springer) och \\(y\\) h (går): \\(\\text{sträcka}=\\text{fart}\\cdot\\text{tid}\\)</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=1{,}5\\\\10x+5y=12\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\(1{,}5-x\\)</p><div class=\"facit-matte\">\\[10x+5(1{,}5-x)=12\\quad\\Rightarrow\\quad5x+7{,}5=12\\quad\\Rightarrow\\quad x=0{,}9\\]</div></li><li><p class=\"facit-rubrik\">Den andra tiden: \\(y=1{,}5-0{,}9=0{,}6\\) h</p><p>Gör om till minuter.</p><div class=\"facit-matte\">\\[0{,}9\\cdot60=54\\ \\text{min},\\qquad0{,}6\\cdot60=36\\ \\text{min}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in värdena i båda ekvationerna</p><div class=\"facit-matte\">\\[10\\cdot0{,}9+5\\cdot0{,}6=9+3=12\\ \\text{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Johanna springer i 54 minuter och går i 36 minuter.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "modellering",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      54,
+      36
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Ställ upp en ekvation för tiden och en för sträckan. Räkna i timmar.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "springer",
+      "går"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "min",
+      "min"
+    ]
+  },
+  {
+    "id": "1.1682",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Temperatur kan mätas i grader Celsius (°C) eller i grader Fahrenheit (°F). Vatten fryser vid 0 °C, som är 32 °F, och kokar vid 100 °C, som är 212 °F. Sambandet är linjärt: \\(F=kC+m\\).</p><p>Vid vilken temperatur visar båda skalorna samma tal?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två punkter ger \\(k\\) och \\(m\\)</p><div class=\"facit-matte\">\\[\\begin{cases}0k+m=32\\\\100k+m=212\\end{cases}\\]</div><div class=\"facit-matte\">\\[m=32,\\qquad100k=180\\quad\\Rightarrow\\quad k=1{,}8\\]</div></li><li><p class=\"facit-rubrik\">Samma tal: sätt \\(F=C\\) i \\(F=1{,}8C+32\\)</p><div class=\"facit-matte\">\\[C=1{,}8C+32\\quad\\Rightarrow\\quad-0{,}8C=32\\quad\\Rightarrow\\quad C=-40\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[1{,}8\\cdot(-40)+32=-72+32=-40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda skalorna visar samma tal vid −40 °C, som också är −40 °F.</p></div>",
+    "familj": "Ställa upp ekvationssystem",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -40,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först sambandet. Vad gäller om F och C är lika?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10"
+  },
+  {
+    "id": "1.1683",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/1/0",
+    "t": "<p>Ett UF-företag säljer tygpåsar för 79 kr styck. Företaget betalar 1 200 kr för en tryckram och 31 kr per påse. I figuren visas intäkten och kostnaden för \\(x\\) påsar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 310\" width=\"380\" height=\"310\" role=\"img\" aria-label=\"Intäkten y = 79x (grön) och kostnaden y = 1 200 + 31x (röd) i kr för x påsar.\" style=\"max-width:100%;height:auto\"><title>Intäkten y = 79x (grön) och kostnaden y = 1 200 + 31x (röd) i kr för x påsar.</title><rect width=\"380\" height=\"310\" fill=\"#fff\"/><line x1=\"54.0\" y1=\"270.0\" x2=\"54.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"90.2\" y1=\"270.0\" x2=\"90.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"126.5\" y1=\"270.0\" x2=\"126.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"162.7\" y1=\"270.0\" x2=\"162.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"198.9\" y1=\"270.0\" x2=\"198.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"235.2\" y1=\"270.0\" x2=\"235.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"271.4\" y1=\"270.0\" x2=\"271.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"307.6\" y1=\"270.0\" x2=\"307.6\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"343.9\" y1=\"270.0\" x2=\"343.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"270.0\" x2=\"362.0\" y2=\"270.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"240.4\" x2=\"362.0\" y2=\"240.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"210.7\" x2=\"362.0\" y2=\"210.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"181.1\" x2=\"362.0\" y2=\"181.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"151.4\" x2=\"362.0\" y2=\"151.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"121.8\" x2=\"362.0\" y2=\"121.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"92.1\" x2=\"362.0\" y2=\"92.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"62.5\" x2=\"362.0\" y2=\"62.5\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"32.8\" x2=\"362.0\" y2=\"32.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"54.0\" y1=\"270.0\" x2=\"363.0\" y2=\"270.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,270.0 363.0,274.1 363.0,265.9\" fill=\"#203746\"/><line x1=\"54.0\" y1=\"270.0\" x2=\"54.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"54.0,8.0 58.0,17.0 50.0,17.0\" fill=\"#203746\"/><line x1=\"54.0\" y1=\"266.0\" x2=\"54.0\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"90.2\" y1=\"266.0\" x2=\"90.2\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"126.5\" y1=\"266.0\" x2=\"126.5\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"162.7\" y1=\"266.0\" x2=\"162.7\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"198.9\" y1=\"266.0\" x2=\"198.9\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"235.2\" y1=\"266.0\" x2=\"235.2\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"271.4\" y1=\"266.0\" x2=\"271.4\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"307.6\" y1=\"266.0\" x2=\"307.6\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"343.9\" y1=\"266.0\" x2=\"343.9\" y2=\"274.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"270.0\" x2=\"58.0\" y2=\"270.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"240.4\" x2=\"58.0\" y2=\"240.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"210.7\" x2=\"58.0\" y2=\"210.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"181.1\" x2=\"58.0\" y2=\"181.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"151.4\" x2=\"58.0\" y2=\"151.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"121.8\" x2=\"58.0\" y2=\"121.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"92.1\" x2=\"58.0\" y2=\"92.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"62.5\" x2=\"58.0\" y2=\"62.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"50.0\" y1=\"32.8\" x2=\"58.0\" y2=\"32.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><polyline points=\"54.0,270.0 55.3,269.0 56.6,267.9 57.9,266.9 59.1,265.9 60.4,264.8 61.7,263.8 63.0,262.7 64.3,261.7 65.5,260.7 66.8,259.6 68.1,258.6 69.4,257.6 70.7,256.5 72.0,255.5 73.2,254.4 74.5,253.4 75.8,252.4 77.1,251.3 78.4,250.3 79.7,249.3 81.0,248.2 82.2,247.2 83.5,246.2 84.8,245.1 86.1,244.1 87.4,243.0 88.7,242.0 89.9,241.0 91.2,239.9 92.5,238.9 93.8,237.9 95.1,236.8 96.3,235.8 97.6,234.7 98.9,233.7 100.2,232.7 101.5,231.6 102.8,230.6 104.1,229.6 105.3,228.5 106.6,227.5 107.9,226.5 109.2,225.4 110.5,224.4 111.8,223.3 113.0,222.3 114.3,221.3 115.6,220.2 116.9,219.2 118.2,218.2 119.5,217.1 120.7,216.1 122.0,215.0 123.3,214.0 124.6,213.0 125.9,211.9 127.1,210.9 128.4,209.9 129.7,208.8 131.0,207.8 132.3,206.8 133.6,205.7 134.9,204.7 136.1,203.6 137.4,202.6 138.7,201.6 140.0,200.5 141.3,199.5 142.6,198.5 143.8,197.4 145.1,196.4 146.4,195.3 147.7,194.3 149.0,193.3 150.2,192.2 151.5,191.2 152.8,190.2 154.1,189.1 155.4,188.1 156.7,187.1 157.9,186.0 159.2,185.0 160.5,183.9 161.8,182.9 163.1,181.9 164.4,180.8 165.6,179.8 166.9,178.8 168.2,177.7 169.5,176.7 170.8,175.6 172.1,174.6 173.4,173.6 174.6,172.5 175.9,171.5 177.2,170.5 178.5,169.4 179.8,168.4 181.1,167.3 182.3,166.3 183.6,165.3 184.9,164.2 186.2,163.2 187.5,162.2 188.8,161.1 190.0,160.1 191.3,159.1 192.6,158.0 193.9,157.0 195.2,155.9 196.5,154.9 197.7,153.9 199.0,152.8 200.3,151.8 201.6,150.8 202.9,149.7 204.2,148.7 205.4,147.6 206.7,146.6 208.0,145.6 209.3,144.5 210.6,143.5 211.8,142.5 213.1,141.4 214.4,140.4 215.7,139.4 217.0,138.3 218.3,137.3 219.5,136.2 220.8,135.2 222.1,134.2 223.4,133.1 224.7,132.1 226.0,131.1 227.2,130.0 228.5,129.0 229.8,127.9 231.1,126.9 232.4,125.9 233.7,124.8 235.0,123.8 236.2,122.8 237.5,121.7 238.8,120.7 240.1,119.7 241.4,118.6 242.7,117.6 243.9,116.5 245.2,115.5 246.5,114.5 247.8,113.4 249.1,112.4 250.3,111.4 251.6,110.3 252.9,109.3 254.2,108.2 255.5,107.2 256.8,106.2 258.0,105.1 259.3,104.1 260.6,103.1 261.9,102.0 263.2,101.0 264.5,100.0 265.8,98.9 267.0,97.9 268.3,96.8 269.6,95.8 270.9,94.8 272.2,93.7 273.5,92.7 274.7,91.7 276.0,90.6 277.3,89.6 278.6,88.5 279.9,87.5 281.1,86.5 282.4,85.4 283.7,84.4 285.0,83.4 286.3,82.3 287.6,81.3 288.9,80.3 290.1,79.2 291.4,78.2 292.7,77.1 294.0,76.1 295.3,75.1 296.5,74.0 297.8,73.0 299.1,72.0 300.4,70.9 301.7,69.9 303.0,68.8 304.2,67.8 305.5,66.8 306.8,65.7 308.1,64.7 309.4,63.7 310.7,62.6 311.9,61.6 313.2,60.6 314.5,59.5 315.8,58.5 317.1,57.4 318.4,56.4 319.7,55.4 320.9,54.3 322.2,53.3 323.5,52.3 324.8,51.2 326.1,50.2 327.3,49.1 328.6,48.1 329.9,47.1 331.2,46.0 332.5,45.0 333.8,44.0 335.1,42.9 336.3,41.9 337.6,40.9 338.9,39.8 340.2,38.8 341.5,37.7 342.8,36.7 344.0,35.7 345.3,34.6 346.6,33.6 347.9,32.6 349.2,31.5 350.4,30.5 351.7,29.4 353.0,28.4 354.3,27.4 355.6,26.3 356.9,25.3 358.2,24.3 359.4,23.2 360.7,22.2 362.0,21.1\" fill=\"none\" stroke=\"#22764a\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"54.0,181.1 55.3,180.7 56.6,180.2 57.9,179.8 59.1,179.4 60.4,179.0 61.7,178.6 63.0,178.2 64.3,177.8 65.5,177.4 66.8,177.0 68.1,176.6 69.4,176.2 70.7,175.8 72.0,175.4 73.2,175.0 74.5,174.5 75.8,174.1 77.1,173.7 78.4,173.3 79.7,172.9 81.0,172.5 82.2,172.1 83.5,171.7 84.8,171.3 86.1,170.9 87.4,170.5 88.7,170.1 89.9,169.7 91.2,169.3 92.5,168.9 93.8,168.4 95.1,168.0 96.3,167.6 97.6,167.2 98.9,166.8 100.2,166.4 101.5,166.0 102.8,165.6 104.1,165.2 105.3,164.8 106.6,164.4 107.9,164.0 109.2,163.6 110.5,163.2 111.8,162.7 113.0,162.3 114.3,161.9 115.6,161.5 116.9,161.1 118.2,160.7 119.5,160.3 120.7,159.9 122.0,159.5 123.3,159.1 124.6,158.7 125.9,158.3 127.1,157.9 128.4,157.5 129.7,157.1 131.0,156.6 132.3,156.2 133.6,155.8 134.9,155.4 136.1,155.0 137.4,154.6 138.7,154.2 140.0,153.8 141.3,153.4 142.6,153.0 143.8,152.6 145.1,152.2 146.4,151.8 147.7,151.4 149.0,151.0 150.2,150.5 151.5,150.1 152.8,149.7 154.1,149.3 155.4,148.9 156.7,148.5 157.9,148.1 159.2,147.7 160.5,147.3 161.8,146.9 163.1,146.5 164.4,146.1 165.6,145.7 166.9,145.3 168.2,144.8 169.5,144.4 170.8,144.0 172.1,143.6 173.4,143.2 174.6,142.8 175.9,142.4 177.2,142.0 178.5,141.6 179.8,141.2 181.1,140.8 182.3,140.4 183.6,140.0 184.9,139.6 186.2,139.2 187.5,138.7 188.8,138.3 190.0,137.9 191.3,137.5 192.6,137.1 193.9,136.7 195.2,136.3 196.5,135.9 197.7,135.5 199.0,135.1 200.3,134.7 201.6,134.3 202.9,133.9 204.2,133.5 205.4,133.0 206.7,132.6 208.0,132.2 209.3,131.8 210.6,131.4 211.8,131.0 213.1,130.6 214.4,130.2 215.7,129.8 217.0,129.4 218.3,129.0 219.5,128.6 220.8,128.2 222.1,127.8 223.4,127.4 224.7,126.9 226.0,126.5 227.2,126.1 228.5,125.7 229.8,125.3 231.1,124.9 232.4,124.5 233.7,124.1 235.0,123.7 236.2,123.3 237.5,122.9 238.8,122.5 240.1,122.1 241.4,121.7 242.7,121.2 243.9,120.8 245.2,120.4 246.5,120.0 247.8,119.6 249.1,119.2 250.3,118.8 251.6,118.4 252.9,118.0 254.2,117.6 255.5,117.2 256.8,116.8 258.0,116.4 259.3,116.0 260.6,115.6 261.9,115.1 263.2,114.7 264.5,114.3 265.8,113.9 267.0,113.5 268.3,113.1 269.6,112.7 270.9,112.3 272.2,111.9 273.5,111.5 274.7,111.1 276.0,110.7 277.3,110.3 278.6,109.9 279.9,109.4 281.1,109.0 282.4,108.6 283.7,108.2 285.0,107.8 286.3,107.4 287.6,107.0 288.9,106.6 290.1,106.2 291.4,105.8 292.7,105.4 294.0,105.0 295.3,104.6 296.5,104.2 297.8,103.8 299.1,103.3 300.4,102.9 301.7,102.5 303.0,102.1 304.2,101.7 305.5,101.3 306.8,100.9 308.1,100.5 309.4,100.1 310.7,99.7 311.9,99.3 313.2,98.9 314.5,98.5 315.8,98.1 317.1,97.6 318.4,97.2 319.7,96.8 320.9,96.4 322.2,96.0 323.5,95.6 324.8,95.2 326.1,94.8 327.3,94.4 328.6,94.0 329.9,93.6 331.2,93.2 332.5,92.8 333.8,92.4 335.1,92.0 336.3,91.5 337.6,91.1 338.9,90.7 340.2,90.3 341.5,89.9 342.8,89.5 344.0,89.1 345.3,88.7 346.6,88.3 347.9,87.9 349.2,87.5 350.4,87.1 351.7,86.7 353.0,86.3 354.3,85.9 355.6,85.4 356.9,85.0 358.2,84.6 359.4,84.2 360.7,83.8 362.0,83.4\" fill=\"none\" stroke=\"#b13b19\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"278.7\" y=\"55.1\" fill=\"#22764a\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">intäkt</text><text x=\"112.0\" y=\"129.2\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">kostnad</text><text x=\"90.2\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"126.5\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><text x=\"162.7\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><text x=\"198.9\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><text x=\"235.2\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><text x=\"271.4\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><text x=\"307.6\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">35</text><text x=\"343.9\" y=\"288.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><text x=\"46.0\" y=\"244.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">400</text><text x=\"46.0\" y=\"215.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">800</text><text x=\"46.0\" y=\"185.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1200</text><text x=\"46.0\" y=\"155.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1600</text><text x=\"46.0\" y=\"126.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2000</text><text x=\"46.0\" y=\"96.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2400</text><text x=\"46.0\" y=\"67.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2800</text><text x=\"46.0\" y=\"37.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3200</text><text x=\"370.0\" y=\"261.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">påsar</text><text x=\"63.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">kr</text></svg></span><p>Hur många påsar måste företaget sälja för att gå med vinst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intäkt \\(79x\\) och kostnad \\(1\\,200+31x\\)</p><p>Vinst betyder att intäkten är större än kostnaden.</p></li><li><p class=\"facit-rubrik\">Lika stora vid skärningspunkten: \\(79x=1\\,200+31x\\)</p><div class=\"facit-matte\">\\[48x=1\\,200\\quad\\Rightarrow\\quad x=25\\]</div><p>Vid 25 påsar är vinsten 0 kr.</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=26\\)</p><div class=\"facit-matte\">\\[79\\cdot26=2\\,054,\\qquad 1\\,200+31\\cdot26=2\\,006\\]</div><p>Intäkten är 48 kr större än kostnaden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Företaget måste sälja 26 påsar för att gå med vinst.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 26,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Vid skärningspunkten går företaget jämnt upp. Hur många påsar behövs för vinst?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10"
+  },
+  {
+    "id": "1.1684",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Karin och Omar har samma kontantkort. Där betalar man ett pris per samtalsminut och ett pris per sms. En månad ringer Karin 120 minuter, skickar 80 sms och betalar 196 kr. Omar ringer 90 minuter, skickar 150 sms och betalar 192 kr.</p><p>a) Bestäm priset per minut och priset per sms.</p><p>b) Vad kostar 60 minuter och 40 sms?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Ekvationerna med minutpriset \\(a\\) kr och sms-priset \\(b\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}120a+80b=196\\\\90a+150b=192\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Gör \\(a\\)-termerna lika: multiplicera med 3 och med 4</p><div class=\"facit-matte\">\\[\\begin{cases}360a+240b=588\\\\360a+600b=768\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera och lös ut \\(b\\)</p><div class=\"facit-matte\">\\[360b=180\\quad\\Rightarrow\\quad b=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(b=0{,}5\\) i \\(120a+80b=196\\)</p><div class=\"facit-matte\">\\[120a+40=196\\quad\\Rightarrow\\quad a=\\frac{156}{120}=1{,}3\\]</div></li><li><p class=\"facit-rubrik\">b) Kostnaden \\(60a+40b\\)</p><div class=\"facit-matte\">\\[60\\cdot1{,}3+40\\cdot0{,}5=78+20=98\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Ett samtal kostar 1,30 kr per minut och ett sms 0,50 kr. b) 60 minuter och 40 sms kostar 98 kr.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1.3,
+      0.5,
+      98
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Multiplicera ekvationerna så att antingen minuterna eller sms:en får samma koefficient.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "pris per minut",
+      "pris per sms",
+      "kostnad"
+    ],
+    "antalSvar": 3,
+    "svarEnhet": [
+      "kr",
+      "kr",
+      "kr"
+    ]
+  },
+  {
+    "id": "1.1685",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Johan har saltlösningar med 5 % salt och med 20 % salt. Han vill blanda dem till en lösning med 15 % salt. Han har gott om lösningen med 5 % salt, men bara 1,5 liter av lösningen med 20 % salt.</p><p>Hur många liter lösning med 15 % salt kan han göra som mest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd hela lösningen med 20 % salt</p><p>Det är den starka lösningen som tar slut först. Därför används all den, och den svaga lösningen fylls på tills halten är 15 %.</p></li><li><p class=\"facit-rubrik\">Volymen \\(V\\) liter och mängden \\(x\\) liter av 5 %-lösningen</p><p>Saltet i blandningen är 15 % av hela volymen.</p><div class=\"facit-matte\">\\[\\begin{cases}x+1{,}5=V\\\\0{,}05x+0{,}20\\cdot1{,}5=0{,}15V\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(V\\) med \\(x+1{,}5\\)</p><div class=\"facit-matte\">\\[0{,}05x+0{,}3=0{,}15x+0{,}225\\quad\\Rightarrow\\quad0{,}1x=0{,}075\\quad\\Rightarrow\\quad x=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Volymen \\(V=0{,}75+1{,}5\\)</p><div class=\"facit-matte\">\\[V=2{,}25\\ \\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av saltet</p><div class=\"facit-matte\">\\[0{,}05\\cdot0{,}75+0{,}3=0{,}3375=0{,}15\\cdot2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Han kan göra 2,25 liter lösning med 15 % salt.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.25,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "liter",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Hela den starka lösningen ska användas. Hur mycket svag lösning behövs då?</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10"
+  },
+  {
+    "id": "1.1686",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Eva cyklar 24 km till jobbet med medvind på 1 timme. Hem tar det 1,5 timmar i motvind. Eva trampar lika hårt hela tiden, och vinden är lika stark åt båda hållen.</p><p>Hur många minuter hade turen till jobbet tagit utan vind?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farterna med och mot vinden: \\(\\text{fart}=\\dfrac{\\text{sträcka}}{\\text{tid}}\\)</p><div class=\"facit-matte\">\\[\\frac{24}{1}=24\\ \\text{km/h},\\qquad\\frac{24}{1{,}5}=16\\ \\text{km/h}\\]</div></li><li><p class=\"facit-rubrik\">Evas fart \\(v\\) och vindens fart \\(u\\)</p><div class=\"facit-matte\">\\[\\begin{cases}v+u=24\\\\v-u=16\\end{cases}\\]</div><div class=\"facit-matte\">\\[2v=40\\quad\\Rightarrow\\quad v=20,\\qquad u=4\\]</div></li><li><p class=\"facit-rubrik\">Tiden utan vind: \\(\\text{tid}=\\dfrac{\\text{sträcka}}{\\text{fart}}\\)</p><div class=\"facit-matte\">\\[\\frac{24}{20}=1{,}2\\ \\text{h}=1{,}2\\cdot60\\ \\text{min}=72\\ \\text{min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utan vind hade turen tagit 72 minuter.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 72,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "min",
+    "självrättning": true,
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm först Evas egen fart med ett ekvationssystem.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10"
+  },
+  {
+    "id": "1.1687",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Taxi A tar en grundavgift och ett pris per km. En resa på 6 km kostar 186 kr och en resa på 15 km kostar 375 kr. Taxi B har 60 kr högre grundavgift än taxi A men tar 3 kr mindre per km.</p><p>a) Vid vilken sträcka kostar taxibolagen lika mycket?</p><p>b) Hur mycket billigare är det billigaste bolaget för en resa på 40 km?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Taxi A: priset \\(k\\) kr per km och grundavgiften \\(m\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}m+6k=186\\\\m+15k=375\\end{cases}\\]</div><div class=\"facit-matte\">\\[9k=189\\quad\\Rightarrow\\quad k=21,\\qquad m=186-126=60\\]</div></li><li><p class=\"facit-rubrik\">Taxi B: grundavgiften 120 kr och 18 kr per km</p><div class=\"facit-matte\">\\[A(x)=60+21x,\\qquad B(x)=120+18x\\]</div></li><li><p class=\"facit-rubrik\">a) Lika kostnad: \\(60+21x=120+18x\\)</p><div class=\"facit-matte\">\\[3x=60\\quad\\Rightarrow\\quad x=20\\ \\text{km}\\]</div></li><li><p class=\"facit-rubrik\">b) Jämför vid \\(x=40\\)</p><div class=\"facit-matte\">\\[A(40)=60+840=900,\\qquad B(40)=120+720=840\\]</div><p>Efter 20 km är taxi B billigast, eftersom den har lägre pris per km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Bolagen kostar lika mycket vid 20 km. b) Taxi B är 60 kr billigare för 40 km.</p></div>",
+    "familj": "Ekonomiska problem med ekvationssystem",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      20,
+      60
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Bestäm taxi A:s pris först. Skriv sedan en formel för varje bolag.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "sträcka",
+      "skillnad"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "km",
+      "kr"
+    ]
+  },
+  {
+    "id": "1.1688",
+    "kap": 1,
+    "omr": "ekvationssystem_tillampningar",
+    "kurs": [
+      "2a",
+      "2b",
+      "2c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Lina går uppför en rulltrappa som rör sig uppåt. Det tar 24 sekunder. När rulltrappan står still tar det 40 sekunder för henne att gå upp i samma takt.</p><p>a) Hur lång tid tar det om Lina står still i den rörliga trappan?</p><p>b) En dag går Lina nedför samma rulltrappa medan den rör sig uppåt. Hur lång tid tar det om hon går i samma takt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farterna i trappans längd \\(L\\) per sekund</p><p>Linas fart \\(v\\) och trappans fart \\(u\\):</p><div class=\"facit-matte\">\\[\\begin{cases}v=\\dfrac{L}{40}\\\\v+u=\\dfrac{L}{24}\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(u\\)</p><div class=\"facit-matte\">\\[u=\\frac{L}{24}-\\frac{L}{40}=\\frac{5L-3L}{120}=\\frac{L}{60}\\]</div></li><li><p class=\"facit-rubrik\">a) Stå still: \\(\\text{tid}=\\dfrac{L}{u}\\)</p><div class=\"facit-matte\">\\[\\frac{L}{L/60}=60\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">b) Nedför mot trappan: farten \\(v-u\\)</p><div class=\"facit-matte\">\\[v-u=\\frac{L}{40}-\\frac{L}{60}=\\frac{3L-2L}{120}=\\frac{L}{120}\\quad\\Rightarrow\\quad\\text{tid}=120\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Trappan ensam tar 60 s. Mot trappan går det långsammare än när trappan står still.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Det tar 60 sekunder. b) Det tar 120 sekunder.</p></div>",
+    "familj": "Blandnings-, rörelse- och talproblem",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "miniräknare": true,
+    "geogebra": false,
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      60,
+      120
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "självrättning": true,
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "ledtrad": "<p>Låt trappans längd vara L. Uttryck Linas fart och trappans fart i L.</p>",
+    "tillagd": "ma2 ekvationssystem tillampningar 2026-12-10",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "står still",
+      "nedför"
+    ],
+    "antalSvar": 2,
+    "svarEnhet": [
+      "s",
+      "s"
+    ]
   }
 ];

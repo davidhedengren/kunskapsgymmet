@@ -126941,7 +126941,7 @@ window.BANK = [
     "niva": "E",
     "typ": "is, kvicksilver och zink",
     "poang": "(3/0/0)",
-    "t": "<p>Beräkna följande.</p><p><strong>a)</strong> I en frys kyls 200 g is från 0 °C till −30 °C. Hur mycket energi avger isen?</p><p><strong>b)</strong> Man värmer 20 g flytande kvicksilver från 20 °C till 357 °C utan att det förångas. Den specifika värmekapaciteten är 140 J/(kg·K). Hur mycket energi tar kvicksilvret upp?</p><p><strong>c)</strong> Zink tar upp 5,2 kJ och värms 45 K. Hur stor massa har zinken?</p>",
+    "t": "<p><strong>a)</strong> I en frys kyls 200 g is från 0 °C till −30 °C. Hur mycket energi avger isen?</p><p><strong>b)</strong> Man värmer 20 g flytande kvicksilver från 20 °C till 357 °C utan att det förångas. Den specifika värmekapaciteten är 140 J/(kg·K). Hur mycket energi tar kvicksilvret upp?</p><p><strong>c)</strong> Zink tar upp 5,2 kJ och värms 45 K. Hur stor massa har zinken?</p>",
     "kgInstruktion": "Isens specifika värmekapacitet är 2200 J/(kg·K). Zinkens specifika värmekapacitet är 390 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> </p><p>200 g = 0,200 kg. Temperaturminskningen är 30 K.</p>\\[Q=0{,}200\\cdot2200\\cdot30=13200\\,\\mathrm J\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(13200\\,\\mathrm{J}\\).</p><p><strong>b)</strong> </p><p>20 g = 0,020 kg. Temperaturökningen är 357 − 20 = 337 K.</p>\\[Q=0{,}020\\cdot140\\cdot337=943{,}6\\,\\mathrm J\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(944\\,\\mathrm{J}\\).</p><p><strong>c)</strong> </p><p>5,2 kJ = 5200 J.</p>\\[m=\\frac{Q}{c\\Delta T}=\\frac{5200}{390\\cdot45}\\approx0{,}2963\\,\\mathrm{kg}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}30\\,\\mathrm{kg}\\).</p></div>",
     "id": "7.140",
@@ -126980,7 +126980,7 @@ window.BANK = [
       "kg"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Beräkna följande.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
@@ -127800,7 +127800,7 @@ window.BANK = [
     "niva": "E",
     "typ": "verkningsgrad vid uppvärmning",
     "poang": "(2/0/0)",
-    "t": "<p>Beräkna tiden och verkningsgraden i följande fall.</p><p><strong>a)</strong> Man ska värma 0,250 kg soppa från 15 °C till 75 °C. Anta att soppans specifika värmekapacitet är 4180 J/(kg·K). Spisplattan har eleffekten 375 W och 80 % går till soppan. Hur lång tid tar uppvärmningen?</p><p><strong>b)</strong> En mikrovågsugn har eleffekten 800 W och värmer 0,240 kg vatten från 12 °C till 85 °C på 1 minut och 52 sekunder. Vattnets specifika värmekapacitet är 4180 J/(kg·K). Hur många procent av elenergin går till vattnet?</p>",
+    "t": "<p><strong>a)</strong> Man ska värma 0,250 kg soppa från 15 °C till 75 °C. Anta att soppans specifika värmekapacitet är 4180 J/(kg·K). Spisplattan har eleffekten 375 W och 80 % går till soppan. Hur lång tid tar uppvärmningen?</p><p><strong>b)</strong> En mikrovågsugn har eleffekten 800 W och värmer 0,240 kg vatten från 12 °C till 85 °C på 1 minut och 52 sekunder. Vattnets specifika värmekapacitet är 4180 J/(kg·K). Hur många procent av elenergin går till vattnet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> </p><p>Temperaturökningen är 60 K.</p>\\[Q=0{,}250\\cdot4180\\cdot60=62700\\,\\mathrm J\\]\\[P_{\\mathrm{soppa}}=0{,}80\\cdot375=300\\,\\mathrm W\\]\\[t=Q/P_{\\mathrm{soppa}}=62700/300=209\\,\\mathrm s\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(209\\,\\mathrm{s}\\).</p><p><strong>b)</strong> </p><p>Tiden är 60 + 52 = 112 s och temperaturökningen 73 K.</p>\\[\\begin{aligned}&Q_{\\mathrm{vatten}}\\\\ &=0{,}240\\cdot4180\\cdot73=73233{,}6\\,\\mathrm J\\end{aligned}\\]\\[E_{\\mathrm{el}}=Pt=800\\cdot112=89600\\,\\mathrm J\\]\\[\\eta=\\frac{73233{,}6}{89600}\\cdot100\\approx81{,}734\\,\\%\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(81{,}7\\,\\%\\).</p></div>",
     "id": "7.160",
     "miniräknare": true,
@@ -127834,12 +127834,12 @@ window.BANK = [
       "%"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Beräkna tiden och verkningsgraden i följande fall.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Man ska värma 0,250 kg soppa från 15 °C till 75 °C. Anta att soppans specifika värmekapacitet är 4180 J/(kg·K). Spisplattan har eleffekten 375 W och 80 % går till soppan. Hur lång tid tar uppvärmningen?",
-        "t": "<p>Beräkna tiden och verkningsgraden i följande fall.</p><p>Man ska värma 0,250 kg soppa från 15 °C till 75 °C. Anta att soppans specifika värmekapacitet är 4180 J/(kg·K). Spisplattan har eleffekten 375 W och 80 % går till soppan. Hur lång tid tar uppvärmningen?</p>",
+        "t": "<p>Man ska värma 0,250 kg soppa från 15 °C till 75 °C. Anta att soppans specifika värmekapacitet är 4180 J/(kg·K). Spisplattan har eleffekten 375 W och 80 % går till soppan. Hur lång tid tar uppvärmningen?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Temperaturökningen är 60 K.</p>\\[Q=0{,}250\\cdot4180\\cdot60=62700\\,\\mathrm J\\]\\[P_{\\mathrm{soppa}}=0{,}80\\cdot375=300\\,\\mathrm W\\]\\[t=Q/P_{\\mathrm{soppa}}=62700/300=209\\,\\mathrm s\\]<p><strong>Svar:</strong> \\(209\\,\\mathrm{s}\\).</p></div>",
         "ledtrad": "<p>Effekt är energi per tid: \\(P=E/t\\). Räkna först energin som vattnet tar upp.</p>",
         "niva": "E",
@@ -127850,7 +127850,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "En mikrovågsugn har eleffekten 800 W och värmer 0,240 kg vatten från 12 °C till 85 °C på 1 minut och 52 sekunder. Hur många procent av elenergin går till vattnet?",
-        "t": "<p>Beräkna tiden och verkningsgraden i följande fall.</p><p>En mikrovågsugn har eleffekten 800 W och värmer 0,240 kg vatten från 12 °C till 85 °C på 1 minut och 52 sekunder. Hur många procent av elenergin går till vattnet?</p>",
+        "t": "<p>En mikrovågsugn har eleffekten 800 W och värmer 0,240 kg vatten från 12 °C till 85 °C på 1 minut och 52 sekunder. Hur många procent av elenergin går till vattnet?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tiden är 60 + 52 = 112 s och temperaturökningen 73 K.</p>\\[\\begin{aligned}&Q_{\\mathrm{vatten}}\\\\ &=0{,}240\\cdot4180\\cdot73=73233{,}6\\,\\mathrm J\\end{aligned}\\]\\[E_{\\mathrm{el}}=Pt=800\\cdot112=89600\\,\\mathrm J\\]\\[\\eta=\\frac{73233{,}6}{89600}\\cdot100\\approx81{,}734\\,\\%\\]<p><strong>Svar:</strong> \\(81{,}7\\,\\%\\).</p></div>",
         "ledtrad": "<p>Verkningsgraden är energin som går till vattnet delad med elenergin.</p>",
         "niva": "E",
@@ -128030,7 +128030,7 @@ window.BANK = [
     "niva": "C",
     "typ": "jämviktstemperatur vid blandning",
     "poang": "(1/1/0)",
-    "t": "<p>Bestäm sluttemperaturen i varje blandning. Bortse från eventuella värmeförluster till omgivningen.</p><p><strong>a)</strong> Man blandar 2,0 kg vatten vid 62,5 °C med 1,2 kg vatten vid 17,2 °C. Vilken sluttemperatur får ämnena?</p><p><strong>b)</strong> I ett kärl blandas 1,5 kg vatten vid 51 °C med 0,80 liter etanol vid 15 °C. Vilken sluttemperatur får ämnena?</p>",
+    "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p><strong>a)</strong> Man blandar 2,0 kg vatten vid 62,5 °C med 1,2 kg vatten vid 17,2 °C. Vilken sluttemperatur får ämnena?</p><p><strong>b)</strong> I ett kärl blandas 1,5 kg vatten vid 51 °C med 0,80 liter etanol vid 15 °C. Vilken sluttemperatur får ämnena?</p>",
     "kgInstruktion": "Etanolens densitet är 0,79 kg/liter och dess specifika värmekapacitet 2400 J/(kg·K). Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> </p><p>Låt sluttemperaturen vara T. Det varma vattnet har massan 2 kg, det kalla vattnet har massan 1,2 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[2(62{,}5-T)=1{,}2(T-17{,}2)\\]<p>Multiplicera in och samla termerna med T:</p>\\[3{,}2T=145{,}64\\]\\[T=\\frac{145{,}64}{3{,}2}\\approx45{,}513\\,{}^\\circ\\mathrm C\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(45{,}5\\,{}^\\circ\\mathrm C\\).</p><p><strong>b)</strong> </p><p>Etanolens massa är 0,80 · 0,79 = 0,632 kg.</p><p>Låt sluttemperaturen vara T. Vattnet har massan 1,5 kg, etanolen har massan 0,632 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&1{,}5\\cdot4180(51-T)\\\\ &=0{,}632\\cdot2400(T-15)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[7786{,}8T=342522\\]\\[T=\\frac{342522}{7786{,}8}\\approx43{,}988\\,{}^\\circ\\mathrm C\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(44{,}0\\,{}^\\circ\\mathrm C\\).</p></div>",
     "id": "7.166",
@@ -128065,12 +128065,12 @@ window.BANK = [
       "°C"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Bestäm sluttemperaturen i varje blandning. Bortse från eventuella värmeförluster till omgivningen.</p>",
+    "spelIntro": "<p>Bortse från eventuella värmeförluster till omgivningen.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Man blandar 2,0 kg vatten vid 62,5 °C med 1,2 kg vatten vid 17,2 °C. Vilken sluttemperatur får ämnena?",
-        "t": "<p>Bestäm sluttemperaturen i varje blandning. Bortse från eventuella värmeförluster till omgivningen.</p><p>Man blandar 2,0 kg vatten vid 62,5 °C med 1,2 kg vatten vid 17,2 °C. Vilken sluttemperatur får ämnena?</p>",
+        "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>Man blandar 2,0 kg vatten vid 62,5 °C med 1,2 kg vatten vid 17,2 °C. Vilken sluttemperatur får ämnena?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Låt sluttemperaturen vara T. Det varma vattnet har massan 2 kg, det kalla vattnet har massan 1,2 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT. Vattnets specifika värmekapacitet är samma på båda sidor och förkortas bort:</p>\\[2(62{,}5-T)=1{,}2(T-17{,}2)\\]<p>Multiplicera in och samla termerna med T:</p>\\[3{,}2T=145{,}64\\]\\[T=\\frac{145{,}64}{3{,}2}\\approx45{,}513\\,{}^\\circ\\mathrm C\\]<p><strong>Svar:</strong> \\(45{,}5\\,{}^\\circ\\mathrm C\\).</p></div>",
         "ledtrad": "<p>Avgiven värme är lika med upptagen värme: \\(m_1c_1(T_1-T)=m_2c_2(T-T_2)\\). Lös ut sluttemperaturen T.</p>",
         "niva": "E",
@@ -128081,7 +128081,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "I ett kärl blandas 1,5 kg vatten vid 51 °C med 0,80 liter etanol vid 15 °C. Vilken sluttemperatur får ämnena?",
-        "t": "<p>Bestäm sluttemperaturen i varje blandning. Bortse från eventuella värmeförluster till omgivningen.</p><p>I ett kärl blandas 1,5 kg vatten vid 51 °C med 0,80 liter etanol vid 15 °C. Vilken sluttemperatur får ämnena?</p>",
+        "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>I ett kärl blandas 1,5 kg vatten vid 51 °C med 0,80 liter etanol vid 15 °C. Vilken sluttemperatur får ämnena?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Etanolens massa är 0,80 · 0,79 = 0,632 kg.</p><p>Låt sluttemperaturen vara T. Vattnet har massan 1,5 kg, etanolen har massan 0,632 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&1{,}5\\cdot4180(51-T)\\\\ &=0{,}632\\cdot2400(T-15)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[7786{,}8T=342522\\]\\[T=\\frac{342522}{7786{,}8}\\approx43{,}988\\,{}^\\circ\\mathrm C\\]<p><strong>Svar:</strong> \\(44{,}0\\,{}^\\circ\\mathrm C\\).</p></div>",
         "ledtrad": "<p>Avgiven värme är lika med upptagen värme: \\(m_1c_1(T_1-T)=m_2c_2(T-T_2)\\). Lös ut sluttemperaturen T.</p>",
         "niva": "C",
@@ -128107,7 +128107,7 @@ window.BANK = [
     "niva": "C",
     "typ": "het metall i vatten",
     "poang": "(0/2/0)",
-    "t": "<p>Bestäm sluttemperaturen i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p><p><strong>a)</strong> En kopparbit med massan 0,030 kg och temperaturen 300 °C läggs i 0,100 kg vatten vid 20 °C. Vilken sluttemperatur får ämnena?</p><p><strong>b)</strong> Man lägger 0,075 kg järn vid 200 °C i 0,200 kg vatten vid 12 °C. Vilken sluttemperatur får ämnena?</p>",
+    "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p><strong>a)</strong> En kopparbit med massan 0,030 kg och temperaturen 300 °C läggs i 0,100 kg vatten vid 20 °C. Vilken sluttemperatur får ämnena?</p><p><strong>b)</strong> Man lägger 0,075 kg järn vid 200 °C i 0,200 kg vatten vid 12 °C. Vilken sluttemperatur får ämnena?</p>",
     "kgInstruktion": "Kopparns specifika värmekapacitet är 385 J/(kg·K). Vattnets specifika värmekapacitet är 4180 J/(kg·K). Järnets specifika värmekapacitet är 450 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> </p><p>Låt sluttemperaturen vara T. Kopparn har massan 0,03 kg, vattnet har massan 0,1 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&0{,}03\\cdot385(300-T)\\\\ &=0{,}1\\cdot4180(T-20)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[429{,}55T=11825\\]\\[T=\\frac{11825}{429{,}55}\\approx27{,}529\\,{}^\\circ\\mathrm C\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(27{,}5\\,{}^\\circ\\mathrm C\\).</p><p><strong>b)</strong> </p><p>Låt sluttemperaturen vara T. Järnet har massan 0,075 kg, vattnet har massan 0,2 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&0{,}075\\cdot450(200-T)\\\\ &=0{,}2\\cdot4180(T-12)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[869{,}75T=16782\\]\\[T=\\frac{16782}{869{,}75}\\approx19{,}295\\,{}^\\circ\\mathrm C\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(19{,}3\\,{}^\\circ\\mathrm C\\).</p></div>",
     "id": "7.167",
@@ -128142,12 +128142,12 @@ window.BANK = [
       "°C"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Bestäm sluttemperaturen i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p>",
+    "spelIntro": "<p>Bortse från eventuella värmeförluster till omgivningen.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "En kopparbit med massan 0,030 kg och temperaturen 300 °C läggs i 0,100 kg vatten vid 20 °C. Vilken sluttemperatur får ämnena?",
-        "t": "<p>Bestäm sluttemperaturen i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p><p>En kopparbit med massan 0,030 kg och temperaturen 300 °C läggs i 0,100 kg vatten vid 20 °C. Vilken sluttemperatur får ämnena?</p>",
+        "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>En kopparbit med massan 0,030 kg och temperaturen 300 °C läggs i 0,100 kg vatten vid 20 °C. Vilken sluttemperatur får ämnena?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Låt sluttemperaturen vara T. Kopparn har massan 0,03 kg, vattnet har massan 0,1 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&0{,}03\\cdot385(300-T)\\\\ &=0{,}1\\cdot4180(T-20)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[429{,}55T=11825\\]\\[T=\\frac{11825}{429{,}55}\\approx27{,}529\\,{}^\\circ\\mathrm C\\]<p><strong>Svar:</strong> \\(27{,}5\\,{}^\\circ\\mathrm C\\).</p></div>",
         "ledtrad": "<p>Avgiven värme är lika med upptagen värme: \\(m_1c_1(T_1-T)=m_2c_2(T-T_2)\\). Lös ut sluttemperaturen T.</p>",
         "niva": "C",
@@ -128159,7 +128159,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Man lägger 0,075 kg järn vid 200 °C i 0,200 kg vatten vid 12 °C. Vilken sluttemperatur får ämnena?",
-        "t": "<p>Bestäm sluttemperaturen i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p><p>Man lägger 0,075 kg järn vid 200 °C i 0,200 kg vatten vid 12 °C. Vilken sluttemperatur får ämnena?</p>",
+        "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>Man lägger 0,075 kg järn vid 200 °C i 0,200 kg vatten vid 12 °C. Vilken sluttemperatur får ämnena?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Låt sluttemperaturen vara T. Järnet har massan 0,075 kg, vattnet har massan 0,2 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&0{,}075\\cdot450(200-T)\\\\ &=0{,}2\\cdot4180(T-12)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[869{,}75T=16782\\]\\[T=\\frac{16782}{869{,}75}\\approx19{,}295\\,{}^\\circ\\mathrm C\\]<p><strong>Svar:</strong> \\(19{,}3\\,{}^\\circ\\mathrm C\\).</p></div>",
         "ledtrad": "<p>Avgiven värme är lika med upptagen värme: \\(m_1c_1(T_1-T)=m_2c_2(T-T_2)\\). Lös ut sluttemperaturen T.</p>",
         "niva": "C",
@@ -128420,7 +128420,7 @@ window.BANK = [
     "niva": "C",
     "typ": "specifik värmekapacitet ur blandning",
     "poang": "(0/3/0)",
-    "t": "<p>Bestäm den specifika värmekapaciteten i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p><p><strong>a)</strong> En aluminiumbit som väger 22,0 g och har temperaturen 100,0 °C läggs i 67,0 g vatten vid 15,1 °C. Sluttemperaturen blir 20,6 °C. Bestäm metallens specifika värmekapacitet.</p><p><strong>b)</strong> Man lägger 100 g koppar vid 90 °C i 200 g vatten vid 15 °C. Sluttemperaturen blir 18 °C. Bestäm metallens specifika värmekapacitet.</p><p><strong>c)</strong> En okänd metallbit som väger 54 g och har temperaturen 100,7 °C läggs i 46,30 g vatten vid 25,00 °C. Sluttemperaturen blir 32,40 °C. Bestäm metallens specifika värmekapacitet.</p>",
+    "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p><strong>a)</strong> En aluminiumbit som väger 22,0 g och har temperaturen 100,0 °C läggs i 67,0 g vatten vid 15,1 °C. Sluttemperaturen blir 20,6 °C. Bestäm metallens specifika värmekapacitet.</p><p><strong>b)</strong> Man lägger 100 g koppar vid 90 °C i 200 g vatten vid 15 °C. Sluttemperaturen blir 18 °C. Bestäm metallens specifika värmekapacitet.</p><p><strong>c)</strong> En okänd metallbit som väger 54 g och har temperaturen 100,7 °C läggs i 46,30 g vatten vid 25,00 °C. Sluttemperaturen blir 32,40 °C. Bestäm metallens specifika värmekapacitet.</p>",
     "kgInstruktion": "Vattnets specifika värmekapacitet är 4180 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> </p><p>Massorna i beräkningen anges i kg. Vätskan värms 5,5 K och metallen svalnar 79,4 K.</p>\\[\\begin{aligned}&Q_{\\mathrm{vatska}}\\\\ &=0{,}067\\cdot4180\\cdot5{,}5=1540{,}33\\,\\mathrm J\\end{aligned}\\]<p>Metallen avger samma energi. Lös ut c ur Q = mcΔT.</p>\\[c=\\frac{1540{,}33}{0{,}022\\cdot79{,}4}\\approx881{,}801\\,\\mathrm{J/(kg\\cdot K)}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(882\\,\\mathrm{J/(kg\\cdot K)}\\).</p><p><strong>b)</strong> </p><p>Massorna i beräkningen anges i kg. Vätskan värms 3 K och metallen svalnar 72 K.</p>\\[Q_{\\mathrm{vatska}}=0{,}2\\cdot4180\\cdot3=2508\\,\\mathrm J\\]<p>Metallen avger samma energi. Lös ut c ur Q = mcΔT.</p>\\[c=\\frac{2508}{0{,}1\\cdot72}\\approx348{,}333\\,\\mathrm{J/(kg\\cdot K)}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(348\\,\\mathrm{J/(kg\\cdot K)}\\).</p><p><strong>c)</strong> </p><p>Massorna i beräkningen anges i kg. Vätskan värms 7,4 K och metallen svalnar 68,3 K.</p>\\[\\begin{aligned}&Q_{\\mathrm{vatska}}\\\\ &=0{,}0463\\cdot4180\\cdot7{,}4\\\\ &=1432{,}1516\\,\\mathrm J\\end{aligned}\\]<p>Metallen avger samma energi. Lös ut c ur Q = mcΔT.</p>\\[c=\\frac{1432{,}1516}{0{,}054\\cdot68{,}3}\\approx388{,}306\\,\\mathrm{J/(kg\\cdot K)}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(388\\,\\mathrm{J/(kg\\cdot K)}\\).</p></div>",
     "id": "7.176",
@@ -128460,12 +128460,12 @@ window.BANK = [
       "J/(kg·K)"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Bestäm den specifika värmekapaciteten i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p>",
+    "spelIntro": "<p>Bortse från eventuella värmeförluster till omgivningen.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "En aluminiumbit som väger 22,0 g och har temperaturen 100,0 °C läggs i 67,0 g vatten vid 15,1 °C. Sluttemperaturen blir 20,6 °C. Bestäm metallens specifika värmekapacitet.",
-        "t": "<p>Bestäm den specifika värmekapaciteten i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p><p>En aluminiumbit som väger 22,0 g och har temperaturen 100,0 °C läggs i 67,0 g vatten vid 15,1 °C. Sluttemperaturen blir 20,6 °C. Bestäm metallens specifika värmekapacitet.</p>",
+        "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>En aluminiumbit som väger 22,0 g och har temperaturen 100,0 °C läggs i 67,0 g vatten vid 15,1 °C. Sluttemperaturen blir 20,6 °C. Bestäm metallens specifika värmekapacitet.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Massorna i beräkningen anges i kg. Vätskan värms 5,5 K och metallen svalnar 79,4 K.</p>\\[\\begin{aligned}&Q_{\\mathrm{vatska}}\\\\ &=0{,}067\\cdot4180\\cdot5{,}5=1540{,}33\\,\\mathrm J\\end{aligned}\\]<p>Metallen avger samma energi. Lös ut c ur Q = mcΔT.</p>\\[c=\\frac{1540{,}33}{0{,}022\\cdot79{,}4}\\approx881{,}801\\,\\mathrm{J/(kg\\cdot K)}\\]<p><strong>Svar:</strong> \\(882\\,\\mathrm{J/(kg\\cdot K)}\\).</p></div>",
         "ledtrad": "<p>Avgiven värme är lika med upptagen värme. Lös ut metallens specifika värmekapacitet.</p>",
         "niva": "C",
@@ -128477,7 +128477,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Man lägger 100 g koppar vid 90 °C i 200 g vatten vid 15 °C. Sluttemperaturen blir 18 °C. Bestäm metallens specifika värmekapacitet.",
-        "t": "<p>Bestäm den specifika värmekapaciteten i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p><p>Man lägger 100 g koppar vid 90 °C i 200 g vatten vid 15 °C. Sluttemperaturen blir 18 °C. Bestäm metallens specifika värmekapacitet.</p>",
+        "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>Man lägger 100 g koppar vid 90 °C i 200 g vatten vid 15 °C. Sluttemperaturen blir 18 °C. Bestäm metallens specifika värmekapacitet.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Massorna i beräkningen anges i kg. Vätskan värms 3 K och metallen svalnar 72 K.</p>\\[Q_{\\mathrm{vatska}}=0{,}2\\cdot4180\\cdot3=2508\\,\\mathrm J\\]<p>Metallen avger samma energi. Lös ut c ur Q = mcΔT.</p>\\[c=\\frac{2508}{0{,}1\\cdot72}\\approx348{,}333\\,\\mathrm{J/(kg\\cdot K)}\\]<p><strong>Svar:</strong> \\(348\\,\\mathrm{J/(kg\\cdot K)}\\).</p></div>",
         "ledtrad": "<p>Avgiven värme är lika med upptagen värme. Lös ut metallens specifika värmekapacitet.</p>",
         "niva": "C",
@@ -128489,7 +128489,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "En okänd metallbit som väger 54 g och har temperaturen 100,7 °C läggs i 46,30 g vatten vid 25,00 °C. Sluttemperaturen blir 32,40 °C. Bestäm metallens specifika värmekapacitet.",
-        "t": "<p>Bestäm den specifika värmekapaciteten i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p><p>En okänd metallbit som väger 54 g och har temperaturen 100,7 °C läggs i 46,30 g vatten vid 25,00 °C. Sluttemperaturen blir 32,40 °C. Bestäm metallens specifika värmekapacitet.</p>",
+        "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>En okänd metallbit som väger 54 g och har temperaturen 100,7 °C läggs i 46,30 g vatten vid 25,00 °C. Sluttemperaturen blir 32,40 °C. Bestäm metallens specifika värmekapacitet.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Massorna i beräkningen anges i kg. Vätskan värms 7,4 K och metallen svalnar 68,3 K.</p>\\[\\begin{aligned}&Q_{\\mathrm{vatska}}\\\\ &=0{,}0463\\cdot4180\\cdot7{,}4\\\\ &=1432{,}1516\\,\\mathrm J\\end{aligned}\\]<p>Metallen avger samma energi. Lös ut c ur Q = mcΔT.</p>\\[c=\\frac{1432{,}1516}{0{,}054\\cdot68{,}3}\\approx388{,}306\\,\\mathrm{J/(kg\\cdot K)}\\]<p><strong>Svar:</strong> \\(388\\,\\mathrm{J/(kg\\cdot K)}\\).</p></div>",
         "ledtrad": "<p>Avgiven värme är lika med upptagen värme. Lös ut metallens specifika värmekapacitet.</p>",
         "niva": "C",
@@ -128511,7 +128511,7 @@ window.BANK = [
     "niva": "C",
     "typ": "jämvikt med kall och varm metall",
     "poang": "(0/3/0)",
-    "t": "<p>Bestäm sluttemperaturen i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p><p><strong>a)</strong> En aluminiumbit med massan 0,080 kg och temperaturen 100 °C läggs i 0,200 kg vatten vid 21 °C. Vilken sluttemperatur får ämnena?</p><p><strong>b)</strong> En kopparbit med massan 0,075 kg tas direkt från frysen och har temperaturen −18 °C. Den läggs i 0,300 kg vatten vid 65 °C. Vilken sluttemperatur får ämnena?</p><p><strong>c)</strong> Man lägger en järnspik med massan 0,018 kg och temperaturen 7,6 °C i 0,200 kg vatten vid 75 °C. Vilken sluttemperatur får ämnena?</p>",
+    "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p><strong>a)</strong> En aluminiumbit med massan 0,080 kg och temperaturen 100 °C läggs i 0,200 kg vatten vid 21 °C. Vilken sluttemperatur får ämnena?</p><p><strong>b)</strong> En kopparbit med massan 0,075 kg tas direkt från frysen och har temperaturen −18 °C. Den läggs i 0,300 kg vatten vid 65 °C. Vilken sluttemperatur får ämnena?</p><p><strong>c)</strong> Man lägger en järnspik med massan 0,018 kg och temperaturen 7,6 °C i 0,200 kg vatten vid 75 °C. Vilken sluttemperatur får ämnena?</p>",
     "kgInstruktion": "Aluminiumets specifika värmekapacitet är 900 J/(kg·K). Vattnets specifika värmekapacitet är 4180 J/(kg·K). Kopparns specifika värmekapacitet är 385 J/(kg·K). Järnets specifika värmekapacitet är 450 J/(kg·K).",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong> </p><p>Låt sluttemperaturen vara T. Aluminiumet har massan 0,08 kg, vattnet har massan 0,2 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&0{,}08\\cdot900(100-T)\\\\ &=0{,}2\\cdot4180(T-21)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[908T=24756\\]\\[T=\\frac{24756}{908}\\approx27{,}264\\,{}^\\circ\\mathrm C\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(27{,}3\\,{}^\\circ\\mathrm C\\).</p><p><strong>b)</strong> </p><p>Låt sluttemperaturen vara T. Kopparn har massan 0,075 kg, vattnet har massan 0,3 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&0{,}3\\cdot4180(65-T)\\\\ &=0{,}075\\cdot385(T+18)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[1282{,}875T=80990{,}25\\]\\[T=\\frac{80990{,}25}{1282{,}875}\\approx63{,}132\\,{}^\\circ\\mathrm C\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(63{,}1\\,{}^\\circ\\mathrm C\\).</p><p><strong>c)</strong> </p><p>Låt sluttemperaturen vara T. Järnet har massan 0,018 kg, vattnet har massan 0,2 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&0{,}2\\cdot4180(75-T)\\\\ &=0{,}018\\cdot450(T-7{,}6)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[844{,}1T=62761{,}56\\]\\[T=\\frac{62761{,}56}{844{,}1}\\approx74{,}353\\,{}^\\circ\\mathrm C\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(74{,}4\\,{}^\\circ\\mathrm C\\).</p></div>",
     "id": "7.177",
@@ -128551,12 +128551,12 @@ window.BANK = [
       "°C"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Bestäm sluttemperaturen i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p>",
+    "spelIntro": "<p>Bortse från eventuella värmeförluster till omgivningen.</p>",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "En aluminiumbit med massan 0,080 kg och temperaturen 100 °C läggs i 0,200 kg vatten vid 21 °C. Vilken sluttemperatur får ämnena?",
-        "t": "<p>Bestäm sluttemperaturen i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p><p>En aluminiumbit med massan 0,080 kg och temperaturen 100 °C läggs i 0,200 kg vatten vid 21 °C. Vilken sluttemperatur får ämnena?</p>",
+        "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>En aluminiumbit med massan 0,080 kg och temperaturen 100 °C läggs i 0,200 kg vatten vid 21 °C. Vilken sluttemperatur får ämnena?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Låt sluttemperaturen vara T. Aluminiumet har massan 0,08 kg, vattnet har massan 0,2 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&0{,}08\\cdot900(100-T)\\\\ &=0{,}2\\cdot4180(T-21)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[908T=24756\\]\\[T=\\frac{24756}{908}\\approx27{,}264\\,{}^\\circ\\mathrm C\\]<p><strong>Svar:</strong> \\(27{,}3\\,{}^\\circ\\mathrm C\\).</p></div>",
         "ledtrad": "<p>Avgiven värme är lika med upptagen värme: \\(m_1c_1(T_1-T)=m_2c_2(T-T_2)\\). Lös ut sluttemperaturen T.</p>",
         "niva": "C",
@@ -128568,7 +128568,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "En kopparbit med massan 0,075 kg tas direkt från frysen och har temperaturen −18 °C. Den läggs i 0,300 kg vatten vid 65 °C. Vilken sluttemperatur får ämnena?",
-        "t": "<p>Bestäm sluttemperaturen i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p><p>En kopparbit med massan 0,075 kg tas direkt från frysen och har temperaturen −18 °C. Den läggs i 0,300 kg vatten vid 65 °C. Vilken sluttemperatur får ämnena?</p>",
+        "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>En kopparbit med massan 0,075 kg tas direkt från frysen och har temperaturen −18 °C. Den läggs i 0,300 kg vatten vid 65 °C. Vilken sluttemperatur får ämnena?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Låt sluttemperaturen vara T. Kopparn har massan 0,075 kg, vattnet har massan 0,3 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&0{,}3\\cdot4180(65-T)\\\\ &=0{,}075\\cdot385(T+18)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[1282{,}875T=80990{,}25\\]\\[T=\\frac{80990{,}25}{1282{,}875}\\approx63{,}132\\,{}^\\circ\\mathrm C\\]<p><strong>Svar:</strong> \\(63{,}1\\,{}^\\circ\\mathrm C\\).</p></div>",
         "ledtrad": "<p>Avgiven värme är lika med upptagen värme: \\(m_1c_1(T_1-T)=m_2c_2(T-T_2)\\). Lös ut sluttemperaturen T.</p>",
         "niva": "C",
@@ -128580,7 +128580,7 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Man lägger en järnspik med massan 0,018 kg och temperaturen 7,6 °C i 0,200 kg vatten vid 75 °C. Vilken sluttemperatur får ämnena?",
-        "t": "<p>Bestäm sluttemperaturen i varje försök. Bortse från eventuella värmeförluster till omgivningen.</p><p>Man lägger en järnspik med massan 0,018 kg och temperaturen 7,6 °C i 0,200 kg vatten vid 75 °C. Vilken sluttemperatur får ämnena?</p>",
+        "t": "<p>Bortse från eventuella värmeförluster till omgivningen.</p><p>Man lägger en järnspik med massan 0,018 kg och temperaturen 7,6 °C i 0,200 kg vatten vid 75 °C. Vilken sluttemperatur får ämnena?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>Låt sluttemperaturen vara T. Järnet har massan 0,018 kg, vattnet har massan 0,2 kg.</p><p>Energin som de varmare ämnena avger tas upp av de kallare. Använd Q = mcΔT på båda sidor:</p>\\[\\begin{aligned}&0{,}2\\cdot4180(75-T)\\\\ &=0{,}018\\cdot450(T-7{,}6)\\end{aligned}\\]<p>Multiplicera in och samla termerna med T:</p>\\[844{,}1T=62761{,}56\\]\\[T=\\frac{62761{,}56}{844{,}1}\\approx74{,}353\\,{}^\\circ\\mathrm C\\]<p><strong>Svar:</strong> \\(74{,}4\\,{}^\\circ\\mathrm C\\).</p></div>",
         "ledtrad": "<p>Avgiven värme är lika med upptagen värme: \\(m_1c_1(T_1-T)=m_2c_2(T-T_2)\\). Lös ut sluttemperaturen T.</p>",
         "niva": "C",
@@ -129262,7 +129262,7 @@ window.BANK = [
     "niva": "E",
     "typ": "smältning och kondensation",
     "poang": "(2/0/0)",
-    "t": "<p>Beräkna följande storheter.</p><p><strong>a)</strong></p><p>Ett aluminiumgöt med massan 1,2 kg har nått smältpunkten och ska smälta.</p><p>Hur mycket energi behövs?</p><p><strong>b)</strong></p><p>Etanolånga med massan 25 g kondenserar till vätska med samma temperatur.</p><p>Hur mycket energi avges?</p>",
+    "t": "<p><strong>a)</strong></p><p>Ett aluminiumgöt med massan 1,2 kg har nått smältpunkten och ska smälta.</p><p>Hur mycket energi behövs?</p><p><strong>b)</strong></p><p>Etanolånga med massan 25 g kondenserar till vätska med samma temperatur.</p><p>Hur mycket energi avges?</p>",
     "kgInstruktion": "Aluminiumets smältvärme är 397 kJ/kg. Etanolens ångbildningsvärme är 840 kJ/kg.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p>\\[\\begin{aligned}&Q=mL_f=1{,}2\\cdot397\\\\ &=476{,}4\\,\\mathrm{kJ}\\end{aligned}\\]<p>Omvandla kJ till J.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(476000\\,\\mathrm{J}\\).</p><p><strong>b)</strong></p><p>25 g = 0,025 kg.</p>\\[\\begin{aligned}&Q=mL_v=0{,}025\\cdot840\\\\ &=21\\,\\mathrm{kJ}\\end{aligned}\\]<p>21 kJ = 21 000 J.</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(21000\\,\\mathrm{J}\\).</p></div>",
     "id": "7.190",
@@ -129296,12 +129296,12 @@ window.BANK = [
       "J"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Beräkna energin för följande fasändringar.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
         "fraga": "Ett aluminiumgöt med massan 1,2 kg har nått smältpunkten och ska smälta. Hur mycket energi behövs?",
-        "t": "<p>Beräkna energin för följande fasändringar.</p><p>Ett aluminiumgöt med massan 1,2 kg har nått smältpunkten och ska smälta. Hur mycket energi behövs?</p>",
+        "t": "<p>Ett aluminiumgöt med massan 1,2 kg har nått smältpunkten och ska smälta. Hur mycket energi behövs?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\">\\[\\begin{aligned}&Q=mL_f=1{,}2\\cdot397\\\\ &=476{,}4\\,\\mathrm{kJ}\\end{aligned}\\]<p>Omvandla kJ till J.</p><p><strong>Svar:</strong> \\(476000\\,\\mathrm{J}\\).</p></div>",
         "ledtrad": "<p>Använd Q = mL_f och omvandla kJ till J.</p>",
         "niva": "E",
@@ -129313,7 +129313,7 @@ window.BANK = [
       {
         "etikett": "b",
         "fraga": "Etanolånga med massan 25 g kondenserar till vätska med samma temperatur. Hur mycket energi avges?",
-        "t": "<p>Beräkna energin för följande fasändringar.</p><p>Etanolånga med massan 25 g kondenserar till vätska med samma temperatur. Hur mycket energi avges?</p>",
+        "t": "<p>Etanolånga med massan 25 g kondenserar till vätska med samma temperatur. Hur mycket energi avges?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><p>25 g = 0,025 kg.</p>\\[\\begin{aligned}&Q=mL_v=0{,}025\\cdot840\\\\ &=21\\,\\mathrm{kJ}\\end{aligned}\\]<p>21 kJ = 21 000 J.</p><p><strong>Svar:</strong> \\(21000\\,\\mathrm{J}\\).</p></div>",
         "ledtrad": "<p>Omvandla gram till kilogram och använd Q = mL_v.</p>",
         "niva": "E",
@@ -129339,7 +129339,7 @@ window.BANK = [
     "niva": "E",
     "typ": "värma och smälta",
     "poang": "(3/0/0)",
-    "t": "<p>Beräkna följande storheter.</p><p><strong>a)</strong></p><p>En järnbit med massan 55 g värms från 25 °C till 1538 °C och smälter.</p><p>Hur mycket energi behövs?</p><p><strong>b)</strong></p><p>En isbit med massan 18 g och temperaturen −18 °C ska värmas till 0 °C och smälta.</p><p>Hur mycket energi behövs?</p><p><strong>c)</strong></p><p>Vatten vid 21 °C tillförs 0,10 MJ. Det värms till 100 °C och förångas helt.</p><p>Hur mycket vatten kan omvandlas till ånga?</p>",
+    "t": "<p><strong>a)</strong></p><p>En järnbit med massan 55 g värms från 25 °C till 1538 °C och smälter.</p><p>Hur mycket energi behövs?</p><p><strong>b)</strong></p><p>En isbit med massan 18 g och temperaturen −18 °C ska värmas till 0 °C och smälta.</p><p>Hur mycket energi behövs?</p><p><strong>c)</strong></p><p>Vatten vid 21 °C tillförs 0,10 MJ. Det värms till 100 °C och förångas helt.</p><p>Hur mycket vatten kan omvandlas till ånga?</p>",
     "kgInstruktion": "Järnets specifika värmekapacitet är 0,45 kJ/(kg·K) och smältvärmet är 276 kJ/kg. Isens specifika värmekapacitet är 2,2 kJ/(kg·K). Isens smältvärme är 334 kJ/kg. Vattnets specifika värmekapacitet är 4,18 kJ/(kg·K). Vattnets ångbildningsvärme är 2260 kJ/kg.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><p>55 g = 0,055 kg. Temperaturökningen är 1538 − 25 = 1513 K.</p>\\[\\begin{aligned}&Q_{\\rm värm}=0{,}055\\cdot0{,}45\\cdot1513\\\\ &=37{,}44675\\,\\mathrm{kJ}\\end{aligned}\\]\\[\\begin{aligned}&Q_{\\rm smält}=0{,}055\\cdot276\\\\ &=15{,}18\\,\\mathrm{kJ}\\end{aligned}\\]\\[\\begin{aligned}&Q_{\\rm tot}=(37{,}44675+15{,}18)\\cdot1000\\\\ &=52626{,}75\\,\\mathrm{J}\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(52600\\,\\mathrm{J}\\).</p><p><strong>b)</strong></p><p>18 g = 0,018 kg. Isen värms 18 K och smälter.</p>\\[\\begin{aligned}&Q_{\\rm värm}=0{,}018\\cdot2{,}2\\cdot18\\\\ &=0{,}7128\\,\\mathrm{kJ}\\end{aligned}\\]\\[\\begin{aligned}&Q_{\\rm smält}=0{,}018\\cdot334\\\\ &=6{,}012\\,\\mathrm{kJ}\\end{aligned}\\]\\[\\begin{aligned}&Q_{\\rm tot}=(0{,}7128+6{,}012)\\cdot1000\\\\ &=6724{,}8\\,\\mathrm{J}\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(6720\\,\\mathrm{J}\\).</p><p><strong>c)</strong></p><p>0,10 MJ = 100 kJ. Varje kilogram behöver energi för att värmas 79 K och förångas:</p>\\[\\begin{aligned}&\\frac{Q}{m}=4{,}18\\cdot79+2260\\\\ &=2590{,}22\\,\\mathrm{kJ/kg}\\end{aligned}\\]\\[\\begin{aligned}&m=\\frac{100}{2590{,}22}\\\\ &\\approx0{,}0386\\,\\mathrm{kg}\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0386\\,\\mathrm{kg}\\).</p></div>",
     "id": "7.191",

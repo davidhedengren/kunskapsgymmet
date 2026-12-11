@@ -4374,7 +4374,7 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm det saknade trigonometriska värdet exakt.</p><p>a) \\(\\sin v=3/5\\), \\(0&lt;v&lt;90^\\circ\\). Bestäm \\(\\cos v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos v=-5/13\\), \\(90^\\circ&lt;v&lt;180^\\circ\\). Bestäm \\(\\sin v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin v=-8/17\\), \\(270^\\circ&lt;v&lt;360^\\circ\\). Bestäm \\(\\cos v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos v=7/25\\), \\(270^\\circ&lt;v&lt;360^\\circ\\). Bestäm \\(\\sin v\\).</p>",
+    "t": "<p>a) \\(\\sin v=3/5\\), \\(0&lt;v&lt;90^\\circ\\). Bestäm \\(\\cos v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos v=-5/13\\), \\(90^\\circ&lt;v&lt;180^\\circ\\). Bestäm \\(\\sin v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin v=-8/17\\), \\(270^\\circ&lt;v&lt;360^\\circ\\). Bestäm \\(\\cos v\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos v=7/25\\), \\(270^\\circ&lt;v&lt;360^\\circ\\). Bestäm \\(\\sin v\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-\\frac{9}{25}=\\frac{16}{25}\\]</div></li><li><p class=\"facit-rubrik\">\\(0^\\circ\\lt v\\lt 90^\\circ\\): cosinus positiv</p><div class=\"facit-matte\">\\[\\cos v=\\frac45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac45\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\sin^2v=1-\\frac{25}{169}=\\frac{144}{169}\\]</div></li><li><p class=\"facit-rubrik\">\\(90^\\circ\\lt v\\lt 180^\\circ\\): sinus positiv</p><div class=\"facit-matte\">\\[\\sin v=\\frac{12}{13}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{12}{13}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\cos^2v=1-\\frac{64}{289}=\\frac{225}{289}\\]</div></li><li><p class=\"facit-rubrik\">\\(270^\\circ\\lt v\\lt 360^\\circ\\): cosinus positiv</p><div class=\"facit-matte\">\\[\\cos v=\\frac{15}{17}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{17}\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2v+\\cos^2v=1\\)</p><div class=\"facit-matte\">\\[\\sin^2v=1-\\frac{49}{625}=\\frac{576}{625}\\]</div></li><li><p class=\"facit-rubrik\">\\(270^\\circ\\lt v\\lt 360^\\circ\\): sinus negativ</p><div class=\"facit-matte\">\\[\\sin v=-\\frac{24}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{24}{25}\\)</p></div></div>",
     "familj": "Trigonometriska ettan och identiteter",
     "formaga": [
@@ -4453,7 +4453,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "trig_identiteter__trigonometriska_ettan_och_identiteter",
     "ledtrad": "<p>Använd trigonometriska ettan, \\(\\sin^2v+\\cos^2v=1\\), och kvadranten för att välja tecken.</p>",
-    "spelIntro": "<p>Bestäm det saknade trigonometriska värdet exakt.</p>",
+    "spelIntro": "",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -5827,7 +5827,7 @@ window.BANKMATO2 = [
         "arbetsinsats": 1
       }
     ],
-    "spelIntro": "<p>Använd additions- eller subtraktionsformler och ange exakta värden.</p>",
+    "spelIntro": "",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -6497,7 +6497,7 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm det saknade värdet. Använd kvadranten för att avgöra om värdet är positivt eller negativt.</p><p>a) \\(\\sin x=\\frac35\\), första kvadranten. Bestäm \\(\\cos x\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=-\\frac5{13}\\), andra kvadranten. Bestäm \\(\\sin x\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin x=-\\frac8{17}\\), fjärde kvadranten. Bestäm \\(\\cos x\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos x=-\\frac7{25}\\), tredje kvadranten. Bestäm \\(\\sin x\\).</p>",
+    "t": "<p>a) \\(\\sin x=\\frac35\\), första kvadranten. Bestäm \\(\\cos x\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(\\cos x=-\\frac5{13}\\), andra kvadranten. Bestäm \\(\\sin x\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(\\sin x=-\\frac8{17}\\), fjärde kvadranten. Bestäm \\(\\cos x\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(\\cos x=-\\frac7{25}\\), tredje kvadranten. Bestäm \\(\\sin x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><div class=\"facit-matte\">\\[\\cos^2x=1-\\frac{9}{25}=\\frac{16}{25}\\]</div></li><li><p class=\"facit-rubrik\">Första kvadranten: cosinus positiv</p><div class=\"facit-matte\">\\[\\cos x=\\frac45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac45\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><div class=\"facit-matte\">\\[\\sin^2x=1-\\frac{25}{169}=\\frac{144}{169}\\]</div></li><li><p class=\"facit-rubrik\">Andra kvadranten: sinus positiv</p><div class=\"facit-matte\">\\[\\sin x=\\frac{12}{13}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{12}{13}\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><div class=\"facit-matte\">\\[\\cos^2x=1-\\frac{64}{289}=\\frac{225}{289}\\]</div></li><li><p class=\"facit-rubrik\">Fjärde kvadranten: cosinus positiv</p><div class=\"facit-matte\">\\[\\cos x=\\frac{15}{17}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{17}\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trigonometriska ettan: \\(\\sin^2x+\\cos^2x=1\\)</p><div class=\"facit-matte\">\\[\\sin^2x=1-\\frac{49}{625}=\\frac{576}{625}\\]</div></li><li><p class=\"facit-rubrik\">Tredje kvadranten: sinus negativ</p><div class=\"facit-matte\">\\[\\sin x=-\\frac{24}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac{24}{25}\\)</p></div></div>",
     "familj": "Trigonometriska ettan och identiteter",
     "formaga": [
@@ -6576,7 +6576,7 @@ window.BANKMATO2 = [
     ],
     "familjNyckel": "trig_identiteter__trigonometriska_ettan_och_identiteter",
     "ledtrad": "<p>Använd trigonometriska ettan, \\(\\sin^2v+\\cos^2v=1\\), och kvadranten för att välja tecken.</p>",
-    "spelIntro": "<p>Bestäm det saknade värdet. Använd kvadranten för att avgöra om värdet är positivt eller negativt.</p>",
+    "spelIntro": "",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "omrTidigare": [
@@ -34299,7 +34299,7 @@ window.BANKMATO2 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Ange den inre funktionen.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
@@ -34650,7 +34650,7 @@ window.BANKMATO2 = [
       "d"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Derivera med kedjeregeln.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
@@ -78554,7 +78554,7 @@ window.BANKMATO2 = [
     "poang": "4/0/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Bestäm absolutbelopp och argument för resultatet utan att först gå över till rektangulär form.</p><p>a) \\(z_1=3\\left(\\cos(20^\\circ)+i\\sin(20^\\circ)\\right)\\), \\(z_2=2\\left(\\cos(40^\\circ)+i\\sin(40^\\circ)\\right)\\). Bestäm \\(z_1z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(z_1/z_2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(z_2^2\\).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) Bestäm \\(1/z_1\\).</p>",
+    "t": "<p>\\(z_1=3\\left(\\cos20^\\circ+i\\sin20^\\circ\\right)\\) och \\(z_2=2\\left(\\cos40^\\circ+i\\sin40^\\circ\\right)\\).</p><p>Bestäm absolutbelopp och argument utan att först gå över till rektangulär form.</p><p>a) \\(z_1z_2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) \\(z_1/z_2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) \\(z_2^2\\)<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) \\(1/z_1\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>absolutbelopp <strong>6</strong>, argument <strong>60°</strong>.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) absolutbelopp <strong>\\(3/2\\)</strong>, argument <strong>−20°</strong> (eller 340°).<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) absolutbelopp <strong>4</strong>, argument <strong>80°</strong>.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>d) absolutbelopp <strong>\\(1/3\\)</strong>, argument <strong>−20°</strong> (eller 340°).</p></li></ol></div></div></div></div>",
     "familj": "Absolutbelopp och argument för komplexa tal",
     "formaga": [
@@ -78583,11 +78583,11 @@ window.BANKMATO2 = [
     "familjNyckel": "polar_form__absolutbelopp_och_argument_for_komplexa_tal",
     "ledtrad": "<p>Vid multiplikation multipliceras beloppen och argumenten adderas. Vid division delas beloppen och argumenten subtraheras.</p>",
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Bestäm absolutbelopp och argument utan att gå över till rektangulär form.</p><p>\\[z_1=3\\left(\\cos20^\\circ+i\\sin20^\\circ\\right),\\qquad z_2=2\\left(\\cos40^\\circ+i\\sin40^\\circ\\right).\\]</p>",
+    "spelIntro": "<p>\\[z_1=3\\left(\\cos20^\\circ+i\\sin20^\\circ\\right),\\qquad z_2=2\\left(\\cos40^\\circ+i\\sin40^\\circ\\right).\\]</p><p>Räkna utan att gå över till rektangulär form.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(z_1=3\\left(\\cos(20^\\circ)+i\\sin(20^\\circ)\\right)\\), \\(z_2=2\\left(\\cos(40^\\circ)+i\\sin(40^\\circ)\\right)\\). Bestäm \\(z_1z_2\\).</p>",
+        "fraga": "<p>Bestäm absolutbelopp och argument för \\(z_1z_2\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>absolutbelopp 6, argument 60°.</p></li></ol></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -78596,7 +78596,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>Bestäm \\(z_1/z_2\\).</p>",
+        "fraga": "<p>Bestäm absolutbelopp och argument för \\(z_1/z_2\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>absolutbelopp \\(3/2\\), argument −20° (eller 340°).</p></li></ol></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -78605,7 +78605,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>Bestäm \\(z_2^2\\).</p>",
+        "fraga": "<p>Bestäm absolutbelopp och argument för \\(z_2^2\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>absolutbelopp 4, argument 80°.</p></li></ol></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -78614,7 +78614,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>Bestäm \\(1/z_1\\).</p>",
+        "fraga": "<p>Bestäm absolutbelopp och argument för \\(1/z_1\\).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>absolutbelopp \\(1/3\\), argument −20° (eller 340°).</p></li></ol></div>",
         "niva": "E",
         "poang": "1/0/0",

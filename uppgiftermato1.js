@@ -582,8 +582,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "3/0/0",
+    "niva": "C",
+    "poang": "0/3/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\). En sekant dras genom punkterna på grafen där \\(x=2\\) och \\(x=2+h\\), med \\(h\\neq0\\).</p><p>a) Visa att sekantens lutning kan skrivas \\(4+h\\).<br>b) Bestäm gränsvärdet för sekantens lutning när \\(h\\to0\\).<br>c) Använd resultatet för att bestämma ekvationen för tangenten till grafen i punkten där \\(x=2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k_h=\\frac{f(2+h)-f(2)}{(2+h)-2}=\\frac{(2+h)^2-4}{h}\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((2+h)^2=4+4h+h^2\\)</p><div class=\"facit-matte\">\\[k_h=\\frac{4+4h+h^2-4}{h}=\\frac{4h+h^2}{h}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut h i täljaren och förkorta</p><div class=\"facit-matte\">\\[k_h=\\frac{h(4+h)}{h}=4+h\\qquad(h\\ne0)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är \\(4+h\\).</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När h blir allt mindre försvinner termen h</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(4+h)=4+0=4\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet är tangentens lutning</p><p>Sekanten närmar sig tangenten i punkten där \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangeringspunkten</p><div class=\"facit-matte\">\\[f(2)=2^2=4\\quad\\Rightarrow\\quad(2,\\,4)\\]</div></li><li><p class=\"facit-rubrik\">Enpunktsformen: \\(y-y_1=k(x-x_1)\\) med \\(k=4\\)</p><div class=\"facit-matte\">\\[y-4=4(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut y</p><div class=\"facit-matte\">\\[y=4x-8+4=4x-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x-4\\)</p></div></div>",
     "familj": "Sekant, tangent och gränsvärde",
@@ -622,7 +622,7 @@ window.BANKMATO1 = [
       "Beräkna och tolka gränsvärden"
     ],
     "ledtrad": "<p>Sekantens lutning är ändringen i y dividerad med ändringen i x.</p>",
-    "traningsniva": 2,
+    "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": true,
     "manuellKomplettering": [
@@ -637,24 +637,24 @@ window.BANKMATO1 = [
         "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\). En sekant dras genom punkterna på grafen där \\(x=2\\) och \\(x=2+h\\), med \\(h\\neq0\\).</p><div class=\"spel-en-del\">Visa att sekantens lutning kan skrivas \\(4+h\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k_h=\\frac{f(2+h)-f(2)}{(2+h)-2}=\\frac{(2+h)^2-4}{h}\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((2+h)^2=4+4h+h^2\\)</p><div class=\"facit-matte\">\\[k_h=\\frac{4+4h+h^2-4}{h}=\\frac{4h+h^2}{h}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut h i täljaren och förkorta</p><div class=\"facit-matte\">\\[k_h=\\frac{h(4+h)}{h}=4+h\\qquad(h\\ne0)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är \\(4+h\\).</p></div>",
         "ledtrad": "<p>Sekantens lutning är ändringen i y dividerad med ändringen i x. Vilka y-värden har punkterna?</p>",
-        "niva": "E",
-        "poang": "1/0/0"
+        "niva": "C",
+        "poang": "0/1/0"
       },
       {
         "etikett": "b",
         "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\). En sekant dras genom punkterna på grafen där \\(x=2\\) och \\(x=2+h\\), med \\(h\\neq0\\).</p><p>Sekantens lutning kan skrivas \\(4+h\\).</p><div class=\"spel-en-del\">Bestäm gränsvärdet för sekantens lutning när \\(h\\to0\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När h blir allt mindre försvinner termen h</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(4+h)=4+0=4\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet är tangentens lutning</p><p>Sekanten närmar sig tangenten i punkten där \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
         "ledtrad": "<p>Vad händer med uttrycket \\(4+h\\) när \\(h\\) blir allt mindre?</p>",
-        "niva": "E",
-        "poang": "1/0/0"
+        "niva": "C",
+        "poang": "0/1/0"
       },
       {
         "etikett": "c",
         "t": "<p>För funktionen \\(f(x)=x^2\\) går sekantens lutning mellan punkterna med x-koordinaterna \\(2\\) och \\(2+h\\) mot 4 när \\(h\\to0\\).</p><div class=\"spel-en-del\">Bestäm ekvationen för tangenten till grafen i punkten där \\(x=2\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangeringspunkten</p><div class=\"facit-matte\">\\[f(2)=2^2=4\\quad\\Rightarrow\\quad(2,\\,4)\\]</div></li><li><p class=\"facit-rubrik\">Enpunktsformen: \\(y-y_1=k(x-x_1)\\) med \\(k=4\\)</p><div class=\"facit-matte\">\\[y-4=4(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut y</p><div class=\"facit-matte\">\\[y=4x-8+4=4x-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x-4\\)</p></div>",
         "ledtrad": "<p>Vilken lutning har tangenten, och vilken punkt på grafen går den genom?</p>",
-        "niva": "E",
-        "poang": "1/0/0"
+        "niva": "C",
+        "poang": "0/1/0"
       }
     ],
     "omrTidigare": [
@@ -128637,7 +128637,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Förenkla så långt som möjligt.</p><p>a) \\(\\dfrac{x^2-9}{x+2}\\cdot\\dfrac{x+2}{x-3}\\)</p><p>b) \\(\\dfrac{x^2-16}{x+1}\\div\\dfrac{x-4}{x+1}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{2}{x-1}+\\dfrac{3}{x+2}\\)</p>",
+    "t": "<p>a) Förenkla \\(\\dfrac{x^2-9}{x+2}\\cdot\\dfrac{x+2}{x-3}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-16}{x+1}\\div\\dfrac{x-4}{x+1}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{2}{x-1}+\\dfrac{3}{x+2}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-9)(x+2)}{(x+2)(x-3)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-9=(x+3)(x-3)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+3)(x-3)(x+2)}{(x+2)(x-3)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+2)\\) och \\((x-3)\\)</p><div class=\"facit-matte\">\\[x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-16}{x+1}\\div\\dfrac{x-4}{x+1}\\\\&=\\dfrac{x^2-16}{x+1}\\cdot\\dfrac{x+1}{x-4}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+4)(x-4)(x+1)}{(x+1)(x-4)}\\\\&=x+4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x-1)(x+2)\\).</p><div class=\"facit-matte\">\\[\\dfrac{2(x+2)}{(x-1)(x+2)}+\\dfrac{3(x-1)}{(x-1)(x+2)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{2x+4+3x-3}{(x-1)(x+2)}\\\\&=\\dfrac{5x+1}{(x-1)(x+2)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(5x+1\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5x+1}{(x-1)(x+2)}\\)</p></div></div></div></div>",
     "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
     "rättSvar": [
@@ -128663,11 +128663,11 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Förenkla så långt som möjligt.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(\\dfrac{x^2-9}{x+2}\\cdot\\dfrac{x+2}{x-3}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-9}{x+2}\\cdot\\dfrac{x+2}{x-3}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-9)(x+2)}{(x+2)(x-3)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-9=(x+3)(x-3)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+3)(x-3)(x+2)}{(x+2)(x-3)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+2)\\) och \\((x-3)\\)</p><div class=\"facit-matte\">\\[x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div>",
         "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
         "niva": "E",
@@ -128677,7 +128677,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "\\(\\dfrac{x^2-16}{x+1}\\div\\dfrac{x-4}{x+1}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-16}{x+1}\\div\\dfrac{x-4}{x+1}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-16}{x+1}\\div\\dfrac{x-4}{x+1}\\\\&=\\dfrac{x^2-16}{x+1}\\cdot\\dfrac{x+1}{x-4}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+4)(x-4)(x+1)}{(x+1)(x-4)}\\\\&=x+4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+4\\)</p></div>",
         "ledtrad": "<p>Byt division mot multiplikation med det inverterade bråket.</p>",
         "niva": "E",
@@ -128717,7 +128717,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Beräkna och förkorta så långt som möjligt.</p><p>a) \\(\\dfrac{x^2-25}{x+1}\\cdot\\dfrac{x+1}{x-5}\\)</p><p>b) \\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{1}{x-2}+\\dfrac{4}{x-1}\\)</p>",
+    "t": "<p>a) Förenkla \\(\\dfrac{x^2-25}{x+1}\\cdot\\dfrac{x+1}{x-5}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{1}{x-2}+\\dfrac{4}{x-1}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-25)(x+1)}{(x+1)(x-5)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-25=(x+5)(x-5)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+5)(x-5)(x+1)}{(x+1)(x-5)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+1)\\) och \\((x-5)\\)</p><div class=\"facit-matte\">\\[x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\\\&=\\dfrac{x^2-4}{x+3}\\cdot\\dfrac{x+3}{x-2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+2)(x-2)(x+3)}{(x+3)(x-2)}\\\\&=x+2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x-2)(x-1)\\).</p><div class=\"facit-matte\">\\[\\dfrac{(x-1)}{(x-2)(x-1)}+\\dfrac{4(x-2)}{(x-2)(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x-1+4x-8}{(x-2)(x-1)}\\\\&=\\dfrac{5x-9}{(x-2)(x-1)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(5x-9\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5x-9}{(x-2)(x-1)}\\)</p></div></div></div></div>",
     "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
     "rättSvar": [
@@ -128743,11 +128743,11 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Beräkna och förkorta så långt som möjligt.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(\\dfrac{x^2-25}{x+1}\\cdot\\dfrac{x+1}{x-5}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-25}{x+1}\\cdot\\dfrac{x+1}{x-5}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-25)(x+1)}{(x+1)(x-5)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-25=(x+5)(x-5)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+5)(x-5)(x+1)}{(x+1)(x-5)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+1)\\) och \\((x-5)\\)</p><div class=\"facit-matte\">\\[x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+5\\)</p></div>",
         "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
         "niva": "E",
@@ -128757,7 +128757,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "\\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\\\&=\\dfrac{x^2-4}{x+3}\\cdot\\dfrac{x+3}{x-2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+2)(x-2)(x+3)}{(x+3)(x-2)}\\\\&=x+2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div>",
         "ledtrad": "<p>Byt division mot multiplikation med det inverterade bråket.</p>",
         "niva": "E",
@@ -128797,7 +128797,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Skriv som ett enda bråk i förkortad form.</p><p>a) \\(\\dfrac{x^2-4}{x+4}\\cdot\\dfrac{x+4}{x-2}\\)</p><p>b) \\(\\dfrac{x^2-36}{x+2}\\div\\dfrac{x-6}{x+2}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{3}{x-1}+\\dfrac{2}{x+3}\\)</p>",
+    "t": "<p>a) Förenkla \\(\\dfrac{x^2-4}{x+4}\\cdot\\dfrac{x+4}{x-2}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-36}{x+2}\\div\\dfrac{x-6}{x+2}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{3}{x-1}+\\dfrac{2}{x+3}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-4)(x+4)}{(x+4)(x-2)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-4=(x+2)(x-2)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+2)(x-2)(x+4)}{(x+4)(x-2)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+4)\\) och \\((x-2)\\)</p><div class=\"facit-matte\">\\[x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-36}{x+2}\\div\\dfrac{x-6}{x+2}\\\\&=\\dfrac{x^2-36}{x+2}\\cdot\\dfrac{x+2}{x-6}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+6)(x-6)(x+2)}{(x+2)(x-6)}\\\\&=x+6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x-1)(x+3)\\).</p><div class=\"facit-matte\">\\[\\dfrac{3(x+3)}{(x-1)(x+3)}+\\dfrac{2(x-1)}{(x-1)(x+3)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{3x+9+2x-2}{(x-1)(x+3)}\\\\&=\\dfrac{5x+7}{(x-1)(x+3)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(5x+7\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5x+7}{(x-1)(x+3)}\\)</p></div></div></div></div>",
     "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
     "rättSvar": [
@@ -128823,11 +128823,11 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Skriv som ett enda bråk i förkortad form.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(\\dfrac{x^2-4}{x+4}\\cdot\\dfrac{x+4}{x-2}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-4}{x+4}\\cdot\\dfrac{x+4}{x-2}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-4)(x+4)}{(x+4)(x-2)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-4=(x+2)(x-2)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+2)(x-2)(x+4)}{(x+4)(x-2)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+4)\\) och \\((x-2)\\)</p><div class=\"facit-matte\">\\[x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div>",
         "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
         "niva": "E",
@@ -128837,7 +128837,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "\\(\\dfrac{x^2-36}{x+2}\\div\\dfrac{x-6}{x+2}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-36}{x+2}\\div\\dfrac{x-6}{x+2}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-36}{x+2}\\div\\dfrac{x-6}{x+2}\\\\&=\\dfrac{x^2-36}{x+2}\\cdot\\dfrac{x+2}{x-6}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+6)(x-6)(x+2)}{(x+2)(x-6)}\\\\&=x+6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+6\\)</p></div>",
         "ledtrad": "<p>Byt division mot multiplikation med det inverterade bråket.</p>",
         "niva": "E",
@@ -128877,7 +128877,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Förenkla så långt som möjligt.</p><p>a) \\(\\dfrac{x^2-16}{x+3}\\cdot\\dfrac{x+3}{x-4}\\)</p><p>b) \\(\\dfrac{x^2-1}{x+5}\\div\\dfrac{x-1}{x+5}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{2}{x+3}+\\dfrac{1}{x+2}\\)</p>",
+    "t": "<p>a) Förenkla \\(\\dfrac{x^2-16}{x+3}\\cdot\\dfrac{x+3}{x-4}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-1}{x+5}\\div\\dfrac{x-1}{x+5}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{2}{x+3}+\\dfrac{1}{x+2}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-16)(x+3)}{(x+3)(x-4)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-16=(x+4)(x-4)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+4)(x-4)(x+3)}{(x+3)(x-4)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+3)\\) och \\((x-4)\\)</p><div class=\"facit-matte\">\\[x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-1}{x+5}\\div\\dfrac{x-1}{x+5}\\\\&=\\dfrac{x^2-1}{x+5}\\cdot\\dfrac{x+5}{x-1}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+1)(x-1)(x+5)}{(x+5)(x-1)}\\\\&=x+1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+1\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x+3)(x+2)\\).</p><div class=\"facit-matte\">\\[\\dfrac{2(x+2)}{(x+3)(x+2)}+\\dfrac{(x+3)}{(x+3)(x+2)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{2x+4+x+3}{(x+3)(x+2)}\\\\&=\\dfrac{3x+7}{(x+3)(x+2)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(3x+7\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3x+7}{(x+3)(x+2)}\\)</p></div></div></div></div>",
     "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
     "rättSvar": [
@@ -128903,11 +128903,11 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Förenkla så långt som möjligt.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(\\dfrac{x^2-16}{x+3}\\cdot\\dfrac{x+3}{x-4}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-16}{x+3}\\cdot\\dfrac{x+3}{x-4}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-16)(x+3)}{(x+3)(x-4)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-16=(x+4)(x-4)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+4)(x-4)(x+3)}{(x+3)(x-4)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+3)\\) och \\((x-4)\\)</p><div class=\"facit-matte\">\\[x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+4\\)</p></div>",
         "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
         "niva": "E",
@@ -128917,7 +128917,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "\\(\\dfrac{x^2-1}{x+5}\\div\\dfrac{x-1}{x+5}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-1}{x+5}\\div\\dfrac{x-1}{x+5}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-1}{x+5}\\div\\dfrac{x-1}{x+5}\\\\&=\\dfrac{x^2-1}{x+5}\\cdot\\dfrac{x+5}{x-1}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+1)(x-1)(x+5)}{(x+5)(x-1)}\\\\&=x+1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+1\\)</p></div>",
         "ledtrad": "<p>Byt division mot multiplikation med det inverterade bråket.</p>",
         "niva": "E",
@@ -128957,7 +128957,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Beräkna och förkorta så långt som möjligt.</p><p>a) \\(\\dfrac{x^2-36}{x+1}\\cdot\\dfrac{x+1}{x-6}\\)</p><p>b) \\(\\dfrac{x^2-9}{x+4}\\div\\dfrac{x-3}{x+4}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{1}{x-4}+\\dfrac{3}{x-2}\\)</p>",
+    "t": "<p>a) Förenkla \\(\\dfrac{x^2-36}{x+1}\\cdot\\dfrac{x+1}{x-6}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-9}{x+4}\\div\\dfrac{x-3}{x+4}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{1}{x-4}+\\dfrac{3}{x-2}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-36)(x+1)}{(x+1)(x-6)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-36=(x+6)(x-6)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+6)(x-6)(x+1)}{(x+1)(x-6)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+1)\\) och \\((x-6)\\)</p><div class=\"facit-matte\">\\[x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-9}{x+4}\\div\\dfrac{x-3}{x+4}\\\\&=\\dfrac{x^2-9}{x+4}\\cdot\\dfrac{x+4}{x-3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+3)(x-3)(x+4)}{(x+4)(x-3)}\\\\&=x+3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x-4)(x-2)\\).</p><div class=\"facit-matte\">\\[\\dfrac{(x-2)}{(x-4)(x-2)}+\\dfrac{3(x-4)}{(x-4)(x-2)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x-2+3x-12}{(x-4)(x-2)}\\\\&=\\dfrac{4x-14}{(x-4)(x-2)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(4x-14\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4x-14}{(x-4)(x-2)}\\)</p></div></div></div></div>",
     "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
     "rättSvar": [
@@ -128983,11 +128983,11 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Beräkna och förkorta så långt som möjligt.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(\\dfrac{x^2-36}{x+1}\\cdot\\dfrac{x+1}{x-6}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-36}{x+1}\\cdot\\dfrac{x+1}{x-6}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-36)(x+1)}{(x+1)(x-6)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-36=(x+6)(x-6)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+6)(x-6)(x+1)}{(x+1)(x-6)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+1)\\) och \\((x-6)\\)</p><div class=\"facit-matte\">\\[x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+6\\)</p></div>",
         "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
         "niva": "E",
@@ -128997,7 +128997,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "\\(\\dfrac{x^2-9}{x+4}\\div\\dfrac{x-3}{x+4}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-9}{x+4}\\div\\dfrac{x-3}{x+4}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-9}{x+4}\\div\\dfrac{x-3}{x+4}\\\\&=\\dfrac{x^2-9}{x+4}\\cdot\\dfrac{x+4}{x-3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+3)(x-3)(x+4)}{(x+4)(x-3)}\\\\&=x+3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div>",
         "ledtrad": "<p>Byt division mot multiplikation med det inverterade bråket.</p>",
         "niva": "E",
@@ -129037,7 +129037,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Skriv som ett enda bråk i förkortad form.</p><p>a) \\(\\dfrac{x^2-1}{x+5}\\cdot\\dfrac{x+5}{x-1}\\)</p><p>b) \\(\\dfrac{x^2-25}{x+1}\\div\\dfrac{x-5}{x+1}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{4}{x-1}+\\dfrac{1}{x+3}\\)</p>",
+    "t": "<p>a) Förenkla \\(\\dfrac{x^2-1}{x+5}\\cdot\\dfrac{x+5}{x-1}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-25}{x+1}\\div\\dfrac{x-5}{x+1}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{4}{x-1}+\\dfrac{1}{x+3}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-1)(x+5)}{(x+5)(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-1=(x+1)(x-1)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+1)(x-1)(x+5)}{(x+5)(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+5)\\) och \\((x-1)\\)</p><div class=\"facit-matte\">\\[x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+1\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-25}{x+1}\\div\\dfrac{x-5}{x+1}\\\\&=\\dfrac{x^2-25}{x+1}\\cdot\\dfrac{x+1}{x-5}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+5)(x-5)(x+1)}{(x+1)(x-5)}\\\\&=x+5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x-1)(x+3)\\).</p><div class=\"facit-matte\">\\[\\dfrac{4(x+3)}{(x-1)(x+3)}+\\dfrac{(x-1)}{(x-1)(x+3)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{4x+12+x-1}{(x-1)(x+3)}\\\\&=\\dfrac{5x+11}{(x-1)(x+3)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(5x+11\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5x+11}{(x-1)(x+3)}\\)</p></div></div></div></div>",
     "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
     "rättSvar": [
@@ -129063,11 +129063,11 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Skriv som ett enda bråk i förkortad form.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(\\dfrac{x^2-1}{x+5}\\cdot\\dfrac{x+5}{x-1}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-1}{x+5}\\cdot\\dfrac{x+5}{x-1}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-1)(x+5)}{(x+5)(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-1=(x+1)(x-1)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+1)(x-1)(x+5)}{(x+5)(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+5)\\) och \\((x-1)\\)</p><div class=\"facit-matte\">\\[x+1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+1\\)</p></div>",
         "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
         "niva": "E",
@@ -129077,7 +129077,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "\\(\\dfrac{x^2-25}{x+1}\\div\\dfrac{x-5}{x+1}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-25}{x+1}\\div\\dfrac{x-5}{x+1}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-25}{x+1}\\div\\dfrac{x-5}{x+1}\\\\&=\\dfrac{x^2-25}{x+1}\\cdot\\dfrac{x+1}{x-5}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+5)(x-5)(x+1)}{(x+1)(x-5)}\\\\&=x+5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+5\\)</p></div>",
         "ledtrad": "<p>Byt division mot multiplikation med det inverterade bråket.</p>",
         "niva": "E",
@@ -129117,7 +129117,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Förenkla så långt som möjligt.</p><p>a) \\(\\dfrac{x^2-49}{x+2}\\cdot\\dfrac{x+2}{x-7}\\)</p><p>b) \\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{2}{x-5}+\\dfrac{1}{x-1}\\)</p>",
+    "t": "<p>a) Förenkla \\(\\dfrac{x^2-49}{x+2}\\cdot\\dfrac{x+2}{x-7}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{2}{x-5}+\\dfrac{1}{x-1}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-49)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-49=(x+7)(x-7)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+7)(x-7)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+2)\\) och \\((x-7)\\)</p><div class=\"facit-matte\">\\[x+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\\\&=\\dfrac{x^2-4}{x+3}\\cdot\\dfrac{x+3}{x-2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+2)(x-2)(x+3)}{(x+3)(x-2)}\\\\&=x+2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x-5)(x-1)\\).</p><div class=\"facit-matte\">\\[\\dfrac{2(x-1)}{(x-5)(x-1)}+\\dfrac{(x-5)}{(x-5)(x-1)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{2x-2+x-5}{(x-5)(x-1)}\\\\&=\\dfrac{3x-7}{(x-5)(x-1)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(3x-7\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3x-7}{(x-5)(x-1)}\\)</p></div></div></div></div>",
     "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
     "rättSvar": [
@@ -129143,11 +129143,11 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Förenkla så långt som möjligt.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(\\dfrac{x^2-49}{x+2}\\cdot\\dfrac{x+2}{x-7}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-49}{x+2}\\cdot\\dfrac{x+2}{x-7}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-49)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-49=(x+7)(x-7)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+7)(x-7)(x+2)}{(x+2)(x-7)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+2)\\) och \\((x-7)\\)</p><div class=\"facit-matte\">\\[x+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+7\\)</p></div>",
         "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
         "niva": "E",
@@ -129157,7 +129157,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "\\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-4}{x+3}\\div\\dfrac{x-2}{x+3}\\\\&=\\dfrac{x^2-4}{x+3}\\cdot\\dfrac{x+3}{x-2}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+2)(x-2)(x+3)}{(x+3)(x-2)}\\\\&=x+2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div>",
         "ledtrad": "<p>Byt division mot multiplikation med det inverterade bråket.</p>",
         "niva": "E",
@@ -129197,7 +129197,7 @@ window.BANKMATO1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Beräkna och förkorta så långt som möjligt.</p><p>a) \\(\\dfrac{x^2-9}{x+6}\\cdot\\dfrac{x+6}{x-3}\\)</p><p>b) \\(\\dfrac{x^2-16}{x+4}\\div\\dfrac{x-4}{x+4}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{5}{x-2}+\\dfrac{2}{x+1}\\)</p>",
+    "t": "<p>a) Förenkla \\(\\dfrac{x^2-9}{x+6}\\cdot\\dfrac{x+6}{x-3}\\)</p><p>b) Förenkla \\(\\dfrac{x^2-16}{x+4}\\div\\dfrac{x-4}{x+4}\\)</p><p>c) Skriv som ett enda bråk: \\(\\dfrac{5}{x-2}+\\dfrac{2}{x+1}\\)</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-9)(x+6)}{(x+6)(x-3)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-9=(x+3)(x-3)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+3)(x-3)(x+6)}{(x+6)(x-3)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+6)\\) och \\((x-3)\\)</p><div class=\"facit-matte\">\\[x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-16}{x+4}\\div\\dfrac{x-4}{x+4}\\\\&=\\dfrac{x^2-16}{x+4}\\cdot\\dfrac{x+4}{x-4}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+4)(x-4)(x+4)}{(x+4)(x-4)}\\\\&=x+4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensam nämnare: produkten av de två nämnarna</p><p>Förläng varje bråk med den faktor som saknas, så att båda får nämnaren \\((x-2)(x+1)\\).</p><div class=\"facit-matte\">\\[\\dfrac{5(x+1)}{(x-2)(x+1)}+\\dfrac{2(x-2)}{(x-2)(x+1)}\\]</div></li><li><p class=\"facit-rubrik\">Addera täljarna och förenkla</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{5x+5+2x-4}{(x-2)(x+1)}\\\\&=\\dfrac{7x+1}{(x-2)(x+1)}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att bråket inte kan förkortas</p><p>Täljaren \\(7x+1\\) har inte någon faktor gemensam med nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7x+1}{(x-2)(x+1)}\\)</p></div></div></div></div>",
     "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
     "rättSvar": [
@@ -129223,11 +129223,11 @@ window.BANKMATO1 = [
       "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>Beräkna och förkorta så långt som möjligt.</p>",
+    "spelIntro": "",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "\\(\\dfrac{x^2-9}{x+6}\\cdot\\dfrac{x+6}{x-3}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-9}{x+6}\\cdot\\dfrac{x+6}{x-3}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera täljare med täljare och nämnare med nämnare</p><div class=\"facit-matte\">\\[\\dfrac{(x^2-9)(x+6)}{(x+6)(x-3)}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-9=(x+3)(x-3)\\)</p><div class=\"facit-matte\">\\[\\dfrac{(x+3)(x-3)(x+6)}{(x+6)(x-3)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk de gemensamma faktorerna \\((x+6)\\) och \\((x-3)\\)</p><div class=\"facit-matte\">\\[x+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+3\\)</p></div>",
         "ledtrad": "<p>Skriv produkten som ett enda bråk och faktorisera innan du förkortar.</p>",
         "niva": "E",
@@ -129237,7 +129237,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "fraga": "\\(\\dfrac{x^2-16}{x+4}\\div\\dfrac{x-4}{x+4}\\)",
+        "fraga": "Förenkla \\(\\dfrac{x^2-16}{x+4}\\div\\dfrac{x-4}{x+4}\\)",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division med ett bråk är multiplikation med det inverterade bråket</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{x^2-16}{x+4}\\div\\dfrac{x-4}{x+4}\\\\&=\\dfrac{x^2-16}{x+4}\\cdot\\dfrac{x+4}{x-4}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln och förkortning</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{(x+4)(x-4)(x+4)}{(x+4)(x-4)}\\\\&=x+4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+4\\)</p></div>",
         "ledtrad": "<p>Byt division mot multiplikation med det inverterade bråket.</p>",
         "niva": "E",

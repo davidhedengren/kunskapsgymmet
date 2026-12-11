@@ -4248,7 +4248,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION="2026-12-11-ma3-derivata-potens-2";
+const BANK_VERSION="2026-12-11-felrapporter-0756";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -11670,14 +11670,19 @@ function faktoriseratSvarRatt(anv,facit){
     const potens=s.match(/^(.+)\^\(?([1-9]\d*)\)?$/);
     return potens ? faktorer(potens[1]) : [s];
   };
+  // Graden räknas i varje variabel för sig (felrapport Ma2 1.1435/1.1467, 2026-12-11): 3a(3a+2) och 5b(2a-3)
+  // underkändes förut eftersom bara x var tillåtet. Faktorns grad är den högsta graden i någon variabel.
   const grad=s=>{
-    let p=nerdamer(s);
-    for(let n=0;n<=12;n++){
-      if(!p.variables().length) return n;
-      if(p.variables().some(v=>v!=="x")) throw Error("Okänd variabel");
-      p=nerdamer.diff(p,"x");
+    const p0=nerdamer(s);let hogst=0;
+    for(const v of p0.variables()){
+      let p=p0,n=0;
+      while(p.variables().includes(v)){
+        if(++n>12) throw Error("Ingen polynomfaktor");
+        p=nerdamer.diff(p,v);
+      }
+      hogst=Math.max(hogst,n);
     }
-    throw Error("Ingen polynomfaktor");
+    return hogst;
   };
   try{
     // Summan måste först skrivas som en produkt. Även 4x + 8 har grad 1.

@@ -78508,7 +78508,7 @@ window.BANKMATO2 = [
         "uttryck",
         "uttryck"
       ],
-      "uttryck"
+      "polar"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
@@ -79317,10 +79317,10 @@ window.BANKMATO2 = [
       }
     ],
     "svarFormat": [
-      "uttryck",
-      "uttryck",
-      "uttryck",
-      "uttryck"
+      "polar_0_2pi",
+      "polar_0_2pi",
+      "polar_0_2pi",
+      "polar_0_2pi"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -79456,7 +79456,7 @@ window.BANKMATO2 = [
       "b"
     ],
     "svarFormat": [
-      "uttryck",
+      "polar_0_2pi",
       "numeriskt"
     ],
     "spelDelning": "deluppgifter",
@@ -79530,8 +79530,8 @@ window.BANKMATO2 = [
     "poang": "2/1/0",
     "miniräknare": false,
     "geogebra": false,
-    "t": "<p>Det komplexa talet är \\(z=1+i\\sqrt3\\).</p><p>a) Bestäm \\(z^5\\) exakt med polär form.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(1/z\\) på både rektangulär och polär form.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Kontrollera att absolutbeloppen uppfyller \\(|z|\\,|1/z|=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[z=2e^{i\\pi/3}\\].</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[z^5=32e^{i5\\pi/3}=\\boxed{16-16\\sqrt3 i}\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Polärt \\(\\boxed{\\frac12e^{-i\\pi/3}}\\).</p></li><li><div class=\"facit-berakning\"><p>Rektangulärt</p><div class=\"facit-matte\">\\[(1-i\\sqrt3)/4=\\boxed{1/4-(\\sqrt3/4)i}\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[|z|=2\\],</div></li><li><p>\\(|1/z|=1/2\\), produkten är \\(\\boxed{1}\\).</p></li></ol></div></div></div></div>",
+    "t": "<p>Det komplexa talet är \\(z=1+i\\sqrt3\\).</p><p>a) Bestäm \\(z^5\\) exakt med polär form.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>b) Bestäm \\(1/z\\) på både rektangulär och polär form.<br><span aria-hidden=\"true\" style=\"display:block;height:7px\"></span>c) Bestäm \\(|1/z|\\) och kontrollera att \\(|z|\\,|1/z|=1\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[z=2e^{i\\pi/3}\\].</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[z^5=32e^{i5\\pi/3}=\\boxed{16-16\\sqrt3 i}\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Polärt \\(\\boxed{\\frac12e^{-i\\pi/3}}\\).</p></li><li><div class=\"facit-berakning\"><p>Rektangulärt</p><div class=\"facit-matte\">\\[(1-i\\sqrt3)/4=\\boxed{1/4-(\\sqrt3/4)i}\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolutbelopp: \\(|a+bi|=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[|z|=\\sqrt{1^2+\\left(\\sqrt3\\right)^2}=\\sqrt4=2\\]</div></li><li><p class=\"facit-rubrik\">Använd \\(1/z=\\dfrac14-\\dfrac{\\sqrt3}{4}i\\) från b)</p><div class=\"facit-matte\">\\[\\left|\\frac1z\\right|=\\sqrt{\\frac{1}{16}+\\frac{3}{16}}=\\sqrt{\\frac14}=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[|z|\\cdot\\left|\\frac1z\\right|=2\\cdot\\frac12=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|1/z|=\\dfrac12\\)</p></div></div></div></div>",
     "familj": "Växla mellan former för komplexa tal",
     "formaga": [
       "procedur",
@@ -79541,7 +79541,7 @@ window.BANKMATO2 = [
     "rättSvar": [
       "16-16\\sqrt3 i",
       null,
-      1
+      0.5
     ],
     "tolerans": [
       null,
@@ -79589,8 +79589,8 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>Kontrollera att absolutbeloppen uppfyller \\(|z|\\,|1/z|=1\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[z=2e^{i\\pi/3}\\].</div></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[|z|=2\\],</div></li><li><p>\\(|1/z|=1/2\\), produkten är \\(\\boxed{1}\\).</p></li></ol></div></div>",
+        "fraga": "<p>Bestäm \\(|1/z|\\) och kontrollera att \\(|z|\\,|1/z|=1\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[z=2e^{i\\pi/3}\\].</div></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolutbelopp: \\(|a+bi|=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[|z|=\\sqrt{1^2+\\left(\\sqrt3\\right)^2}=\\sqrt4=2\\]</div></li><li><p class=\"facit-rubrik\">Förläng med konjugatet: \\(\\dfrac1z=\\dfrac{\\bar z}{z\\bar z}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{1+i\\sqrt3}=\\frac{1-i\\sqrt3}{1+3}=\\frac14-\\frac{\\sqrt3}{4}i\\]</div></li><li><p class=\"facit-rubrik\">Absolutbelopp: \\(|a+bi|=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[\\left|\\frac1z\\right|=\\sqrt{\\frac{1}{16}+\\frac{3}{16}}=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[|z|\\cdot\\left|\\frac1z\\right|=2\\cdot\\frac12=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|1/z|=\\dfrac12\\)</p></div></div>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
@@ -79644,9 +79644,9 @@ window.BANKMATO2 = [
       "c"
     ],
     "svarFormat": [
-      "uttryck",
-      "uttryck",
-      "uttryck"
+      "polar_0_2pi",
+      "polar_0_2pi",
+      "polar_0_2pi"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
@@ -80487,7 +80487,7 @@ window.BANKMATO2 = [
     "tolerans": null,
     "självrättning": true,
     "ledtrad": "<p>Multiplicera beloppen och addera exponenterna.</p>",
-    "svarFormat": "uttryck",
+    "svarFormat": "polar",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "omrTidigare": [
@@ -80561,9 +80561,9 @@ window.BANKMATO2 = [
       }
     ],
     "svarFormat": [
-      "uttryck",
-      "uttryck",
-      "uttryck"
+      "polar",
+      "polar",
+      "polar"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -80644,9 +80644,9 @@ window.BANKMATO2 = [
       }
     ],
     "svarFormat": [
-      "uttryck",
-      "uttryck",
-      "uttryck"
+      "polar",
+      "polar",
+      "polar"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -80934,10 +80934,10 @@ window.BANKMATO2 = [
       }
     ],
     "svarFormat": [
-      "uttryck",
-      "uttryck",
-      "uttryck",
-      "uttryck"
+      "polar",
+      "polar",
+      "polar",
+      "polar"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -80988,8 +80988,8 @@ window.BANKMATO2 = [
       "b"
     ],
     "svarFormat": [
-      "uttryck",
-      "uttryck"
+      "polar",
+      "polar"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
@@ -81286,9 +81286,9 @@ window.BANKMATO2 = [
       }
     ],
     "svarFormat": [
-      "uttryck",
-      "uttryck",
-      "uttryck"
+      "polar",
+      "polar",
+      "polar"
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
@@ -81948,10 +81948,10 @@ window.BANKMATO2 = [
       "d"
     ],
     "svarFormat": [
-      "uttryck",
-      "uttryck",
-      "uttryck",
-      "uttryck"
+      "polar",
+      "polar",
+      "polar",
+      "polar"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
@@ -82045,10 +82045,10 @@ window.BANKMATO2 = [
       "d"
     ],
     "svarFormat": [
-      "uttryck",
-      "uttryck",
-      "uttryck",
-      "uttryck"
+      "polar_0_2pi",
+      "polar_0_2pi",
+      "polar_0_2pi",
+      "polar_0_2pi"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [

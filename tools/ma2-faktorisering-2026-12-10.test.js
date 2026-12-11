@@ -42,7 +42,8 @@ test('faktoriseringar har formatet faktoriserat', () => {
     '1.1456', '1.1459', '1.1462']) {
     const q = Q(id);
     assert.equal(q.svarstyp, 'uttryck', id);
-    assert.equal(q.svarFormat, 'faktoriserat', id);
+    // Största gemensamma faktor har formatet största_faktor sedan felrapporten 2026-12-11.
+    assert.equal(q.svarFormat, id === '1.1435' ? 'största_faktor' : 'faktoriserat', id);
     assert.match(q.rättSvar, /^\d*[a-z]?\(.*\)(\^2|\(.*\))*$/, id);
   }
 });

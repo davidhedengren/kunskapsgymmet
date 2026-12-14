@@ -16,9 +16,12 @@
 --     (gruppmedlem.via_klass). Den som gick med själv eller lades till av läraren ligger kvar.
 --
 -- Behörighet: en elev läggs bara till automatiskt om gruppen är synlig (alla kan redan gå med i den via
--- "Hitta min lärare"), eller om eleven går på samma skola som någon av gruppens lärare. Det är samma
--- regel som när läraren själv lägger till elever. Den som väljer ett klassnamn från en annan skola hamnar
--- alltså inte i en dold grupp.
+-- "Hitta min lärare"), om eleven går på samma skola som någon av gruppens lärare, eller om eleven redan
+-- finns i någon annan grupp hos gruppens lärare. Det är samma regel som för elevlistan när läraren själv
+-- lägger till elever (kg_private.lar_valbar_elev), så det som där står som "att lägga till" i den kopplade
+-- klassen kommer med. Den som väljer ett klassnamn från en annan skola hamnar inte i en dold grupp.
+-- Ändrat 2026-12-14 (samma dag): kravet på samma skola räckte inte. Elever utan vald skola som fanns i
+-- lärarens andra grupper kom inte med.
 -- =====================================================================
 
 begin;
@@ -37,6 +40,10 @@ returns boolean language sql stable security definer set search_path to '' as $$
                    join kg_private.larprofil l on l.skola_id = e.skola_id and l.aktiv
                    join kg_private.grupplarare gl on gl.user_id = l.user_id
                   where e.user_id = p_user and gl.grupp_id = p_grupp)
+      or exists (select 1 from kg_private.grupplarare gl
+                   join kg_private.grupplarare gl2 on gl2.user_id = gl.user_id
+                   join kg_private.gruppmedlem m on m.grupp_id = gl2.grupp_id
+                  where gl.grupp_id = p_grupp and m.user_id = p_user)
     )
 $$;
 revoke all on function kg_private.klass_grupp_tillaten(bigint, uuid) from public, anon, authenticated;

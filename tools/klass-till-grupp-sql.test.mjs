@@ -170,3 +170,15 @@ test('admin som gör en klass till lärargrupp kopplar gruppen till klassen', { 
   await valjKlass(b, 11);
   assert.deepEqual(await medlem(r.id, b), { via_klass: true }, 'elev som väljer klassen senare kommer med');
 });
+
+test('elev utan vald skola som finns i lärarens andra grupp kommer med (samma regel som elevlistan)', { skip: hoppa }, async () => {
+  await migrera();
+  await koppla(100, 10);
+  const utanSkola = U(80);
+  await db.query(`INSERT INTO kg_private.gruppmedlem(grupp_id, user_id) VALUES (101, $1)`, [utanSkola]);  // lärarens Fy1-grupp
+  await valjKlass(utanSkola, 10);
+  assert.deepEqual(await medlem(100, utanSkola), { via_klass: true });
+  const okand = U(81);
+  await valjKlass(okand, 10);
+  assert.equal(await medlem(100, okand), null, 'okänd elev utan skola och utan grupp hos läraren kommer inte med');
+});

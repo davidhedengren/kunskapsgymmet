@@ -18853,7 +18853,7 @@ async function lamnaGrupp(id,knapp){
 
 /* ── Admin: koppla en befintlig topplisteklass till en lärare ── */
 async function kgAdminKlassTillGrupp(id,namn){
-  const epost=prompt(`Lärarens e-postadress för ${namn}:\n\nDet skapas en lärargrupp med samma namn och alla nuvarande elever i ${namn}. Elever som går med i topplisteklassen senare kommer inte med automatiskt.`,"");
+  const epost=prompt(`Lärarens e-postadress för ${namn}:\n\nDet skapas en lärargrupp med samma namn och alla nuvarande elever i ${namn}. Elever som går med i topplisteklassen senare läggs till i gruppen automatiskt.`,"");
   if(!epost || !epost.trim()) return;
   const r=await klassRpc("kg_admin_grupp_fran_klass",{p_klass:id,p_epost:epost.trim()});
   if(r?.saknas){ toast("Lärarfunktionerna är inte aktiverade i databasen än."); return; }
@@ -20046,7 +20046,8 @@ async function larGruppKlass(){
       <div class="modal-topp"><div><div class="lbl">${esc(g.namn)}</div><h2 id="larklass-rubrik">Klass på topplistan</h2></div>
         <button class="iconbtn" onclick="stangModal('larklassruta')" aria-label="Stäng">✕</button></div>
       <p class="modal-text">Alla elever i gruppen läggs i klassen. Även de som inte syns med namn på topplistan räknas in i klassens poäng.
-        Nya elever som går med i gruppen hamnar i klassen automatiskt. Eleverna kan själva byta klass efteråt.</p>
+        Nya elever som går med i gruppen hamnar i klassen automatiskt, och elever som väljer klassen läggs till i gruppen.
+        Byter en elev klass tas hen bort ur gruppen igen, om hen kom med via klassen.</p>
       <div class="provform">
         <label class="provfalt"><span>Klass</span>
           <select class="admin-sok" id="larklass-val" onchange="document.getElementById('larklass-nyfalt').hidden=this.value!=='ny'">
@@ -20092,7 +20093,7 @@ async function larSparaGruppKlass(taBort){
   stangModal("larklassruta");
   state.minKlass=undefined;
   if(!g.klass) toast("Kopplingen är borttagen. Eleverna ligger kvar i klassen.");
-  else toast(`${Number(r.elever)||0} elever ligger nu i ${g.klass.namn}${r.flyttade?` (${r.flyttade} flyttades)`:""}. Nya elever hamnar där automatiskt.`);
+  else toast(`${Number(r.elever)||0} elever ligger nu i ${g.klass.namn}${r.flyttade?` (${r.flyttade} flyttades)`:""}. Elever som väljer klassen läggs till i gruppen automatiskt.`);
   larRitaGrupp();
 }
 /* ===== Kvalitetsgranskning av uppgiftsbankerna (admin) =====

@@ -2347,6 +2347,8 @@ table.tteck th{background:var(--surface2);font-weight:600;white-space:nowrap;pad
 .kvuppgift svg{max-width:100%;height:auto}
 .kvfacit{margin:8px 0 0;font-size:12.5px;color:var(--ink2);word-break:break-word}
 .larklassrad{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:13.5px;color:var(--ink2)}
+.larklassrad span{flex:1 1 260px}
+.larklassrad.saknas{padding:10px 12px;border:1px dashed var(--hair);border-radius:12px}
 .klassdolda{margin:8px 4px 2px;font-size:12.5px;color:var(--ink3)}
 .aklass-elev{display:flex;align-items:center;gap:10px;justify-content:space-between;padding:8px 0;border-top:1px solid var(--hair)}
 .aklass-elev:first-of-type{border-top:0}
@@ -3277,6 +3279,14 @@ html[data-theme="dark"] .sol svg:not(.katex svg){background:#fff;border-radius:1
 .provkort-spar i{display:block;height:100%;border-radius:99px;background:var(--acc);transition:width .4s var(--ease)}
 .provkort.klart .provkort-spar i{background:var(--good)}
 .provkod-rad{margin:0 0 14px;text-align:right}
+.hemkort-larare{display:flex;align-items:center;gap:16px;margin:12px 0 6px;padding:16px 18px;border-radius:18px;
+  border:1px solid var(--acc);background:var(--surface);color:var(--ink);text-align:left;cursor:pointer;width:100%;
+  font:inherit;transition:border-color .2s,transform .2s}
+.hemkort-larare:hover{transform:translateY(-1px)}
+.hemkort-larare .hk-ikon{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--accSoft);color:var(--accInk)}
+.hemkort-larare b{display:block;font-family:var(--ui);font-size:16px}
+.hemkort-larare .hk-sub{display:block;color:var(--ink2);font-size:14px;margin-top:2px}
+.hemkort-larare .hk-pil{margin-left:auto;color:var(--ink3)}
 .provbanner .provkod-rad{margin:0}
 button.lank{background:none;border:0;padding:0;color:var(--accInk);font:inherit;font-size:13px;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 @media (max-width:560px){
@@ -3903,7 +3913,7 @@ function loggaIn(){ if(MOLN_PA()) bytGate("val"); }
 function returAdress(){ return location.origin+location.pathname; }
 async function loggaUt(){
   stangKunskap();
-  arLarare=false; arAdmin=false; felOppnaAntal=null; provLista=null;
+  arLarare=false; arAdmin=false; felOppnaAntal=null; provLista=null; minaGrupperLista=null;
   kgOnlineRensa();
   larData={grupper:null,elever:{}}; larElevval=null; state.larGrupp=null; state.larElev=null;
   larProfil=null; arGruppLarare=false; larProfilHamtad=false; arElevRoll=false; minSkola=undefined;
@@ -17377,6 +17387,7 @@ const PROV_LOKAL_KEY="kunskapsgymmet-prov-v1:";
 const PROV_PASS=10;
 const PROV_OMFATTNING=[{n:15,namn:"Kort"},{n:30,namn:"Normal"},{n:50,namn:"Grundlig"}];
 let provLista=null;           /* elevens träningspass; false = inte installerat i databasen */
+let minaGrupperLista=null;    /* elevens lärargrupper (kg_mina_grupper); false = inte installerat */
 let provRapportTimer=null;
 let provSkapa=null;           /* lärarens formulär under arbete */
 let provLararLista=[];        /* lärarens pass, för bekräftelsetexter */
@@ -17498,8 +17509,19 @@ async function provRitaBanner(){
   const kursvy=state.view==="dashboard" && state.course;
   const lista=(provLista||[]).filter(p=>!kursvy || p.kurs===state.course);
   const egen=document.getElementById("egen-traning-rubrik");if(egen)egen.hidden=!lista.length;
+  /* Elev utan lärargrupp: tydligt kort på startsidan i stället för bara en länk (användarbeslut 2026-12-14). */
+  if(!kursvy && minaGrupperLista===null){
+    const r=await klassRpc("kg_mina_grupper");
+    minaGrupperLista=r?.saknas?false:(Array.isArray(r)?r:null);
+    if(!el.isConnected) return;
+  }
+  const utanGrupp=!kursvy && Array.isArray(minaGrupperLista) && !minaGrupperLista.length;
+  const hittaKort=`<button type="button" class="hemkort-larare" onclick="oppnaHittaLarare()">
+      <span class="hk-ikon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9.5" r="2.6"/><path d="M3.5 19.5c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><path d="M14.8 15.2c.7-.4 1.4-.6 2.2-.6 2.2 0 3.8 1.5 4.3 4.2"/></svg></span>
+      <span><b>Gå med i din lärares grupp</b><span class="hk-sub">Sök din skola och välj din lärares grupp. Då kan läraren ge dig träningspass och se hur det går för dig.</span></span>
+      <span class="hk-pil" aria-hidden="true">→</span></button>`;
   if(!lista.length){
-    el.innerHTML = kursvy ? "" : `<div class="provkod-rad"><button class="lank" onclick="oppnaHittaLarare()">Hitta min lärare</button></div>`;
+    el.innerHTML = kursvy ? "" : utanGrupp ? hittaKort : `<div class="provkod-rad"><button class="lank" onclick="oppnaHittaLarare()">Hitta min lärare</button></div>`;
     return;
   }
   el.innerHTML=`<section class="provbanner" aria-label="Träningspass">
@@ -17559,7 +17581,7 @@ async function provAnslutVantande(){
   const r=await provAnslutKod(kod);
   if(r && !r.saknas){ try{ localStorage.removeItem(PROV_VANT_KEY); }catch(_){} }
   if(r?.ok){
-    provLista=null; await provHamtaMina(); provRitaBanner();
+    provLista=null; minaGrupperLista=null; await provHamtaMina(); provRitaBanner();
     toast(provAnslutBesked(r,kod));
   }else if(r && !r.saknas){
     toast("Länken fungerar inte. Be din lärare om en ny länk.");
@@ -18303,6 +18325,11 @@ async function larRitaGrupp(){
       <h2>${esc(g.namn)}</h2>${g.kurs?`<p class="lartext">${esc(larKursNamn(g.kurs))}</p>`:""}
       <div class="provkodbox"><span>Länk</span><b class="provlank">${esc(larGruppLank(g.kod))}</b>
         <button class="btn sm" onclick="larKopiera(larGruppLank('${esc(g.kod)}'),'Länken är kopierad.')">Kopiera länk</button></div>
+      <div class="larklassrad${g.klass?"":" saknas"}">${g.klass
+          ?`<span>Klass: <b>${esc(g.klass.namn)}</b>. Elever som väljer klassen kommer med i gruppen automatiskt.</span>
+        <button class="btn sm quiet" onclick="larGruppKlass()">Byt klass</button>`
+          :`<span>Ingen klass kopplad. Koppla gruppen till en klass, så kommer elever som väljer klassen med automatiskt.</span>
+        <button class="btn sm" onclick="larGruppKlass()">Koppla till klass</button>`}</div>
       <div class="larverktyg">
         <button class="btn sm primary" onclick="larNyttPass(${Number(g.id)})">Skapa träningspass</button>
         <button class="btn sm" onclick="larOppnaElevval()">Lägg till / flytta elever</button>
@@ -18317,8 +18344,6 @@ async function larRitaGrupp(){
         <span class="vtext">Synlig i skolans lista, så att eleverna kan gå med via Hitta min lärare</span>
         <span class="vspar" aria-hidden="true"><i></i></span></button>
       ${larData.kursstod?`<label class="provfalt larkursval"><span>Gruppens kurs</span><select class="admin-sok" onchange="larBytKurs(this)"><option value="">Välj kurs …</option>${larKursAlternativ(g.kurs)}</select></label>`:""}
-      <div class="larklassrad"><span>Klass på topplistan: <b>${g.klass?esc(g.klass.namn):"ingen"}</b></span>
-        <button class="btn sm quiet" onclick="larGruppKlass()">${g.klass?"Byt klass":"Koppla till klass"}</button></div>
       </details>
     </div>
     <div class="toppvy" role="tablist">
@@ -18848,7 +18873,7 @@ async function lamnaGrupp(id,knapp){
   const r=await klassRpc("kg_grupp_lamna",{p_grupp:id});
   if(!r?.ok){ toast("Kunde inte lämna gruppen."); return; }
   rad?.remove(); toast(`Du har lämnat ${namn}.`);
-  provLista=null; provRitaBanner();
+  provLista=null; minaGrupperLista=null; provRitaBanner();
 }
 
 /* ── Admin: koppla en befintlig topplisteklass till en lärare ── */
@@ -19047,7 +19072,7 @@ async function hittaGaMed(id,knapp){
   const r=await klassRpc("kg_grupp_ga_med",{p_grupp:id});
   if(!r?.ok){ toast("Kunde inte gå med i gruppen."); return; }
   if(knapp) knapp.outerHTML=`<span class="hitta-med">Du är med</span>`;
-  provLista=null; await provHamtaMina(); provRitaBanner();
+  provLista=null; minaGrupperLista=null; await provHamtaMina(); provRitaBanner();
   toast(provAnslutBesked(r,""));
 }
 

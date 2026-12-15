@@ -42819,7 +42819,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -43397,7 +43396,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -43477,7 +43475,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -43509,7 +43506,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -43582,7 +43578,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -46005,7 +46000,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -46036,7 +46030,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -46085,7 +46078,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -46128,7 +46120,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -46179,7 +46170,7 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En tank innehåller 600 liter vatten. Under de första 4 minuterna rinner \\(r\\) liter per minut ut. Därefter halveras utflödet. Efter totalt 10 minuter finns 320 liter kvar.</p><p>a) Bestäm \\(r\\).<br>b) Beskriv vattenmängden \\(V(t)\\) med funktionsuttryck för \\(0\\le t\\le10\\).<br>c) Gör en tabell för \\(t=0,4,10\\).</p>",
+    "t": "<p>En tank innehåller 600 liter vatten. Under de första 4 minuterna rinner \\(r\\) liter per minut ut. Därefter halveras utflödet. Efter totalt 10 minuter finns 320 liter kvar.</p><p>a) Bestäm \\(r\\).<br>b) Beskriv vattenmängden \\(V(t)\\) med två formler, en för varje del av intervallet \\(0\\le t\\le10\\).<br>c) Gör en tabell för \\(t=0,4,10\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Under de första 4 minuterna försvinner \\(4r\\) liter.</p></li><li><p>Under de följande 6 minuterna är hastigheten \\(r/2\\), så då försvinner \\(6\\cdot r/2=3r\\) liter.</p></li><li><p>Totalt har \\(600-320=280\\) liter runnit ut:</p><div class=\"facit-matte\">\\[4r+3r=280\\Rightarrow r=40\\].</div></li><li><p>Under de första 4 minuterna är</p></li><li><p>\\(V(t)=600-40t\\), för \\(0\\le t\\le4\\).</p></li><li><p>Efter 4 minuter återstår 440 liter.</p></li><li><p>Därefter blir</p></li><li><p>\\(V(t)=440-20(t-4)=520-20t\\), för \\(4&lt;t\\le10\\).</p></li></ol><table class=\"data\"><tbody><tr><th>t</th><th>0</th><th>4</th><th>10</th></tr><tr><th>V(t)</th><td>600</td><td>440</td><td>320</td></tr></tbody></table><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(r=40\\) liter per minut.</strong> Båda uttrycken ger 440 liter vid övergången \\(t=4\\).</p></li></ol></div>",
     "familj": "Från tabell till formel",
     "geogebra": false,
@@ -46245,7 +46236,7 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>En tank innehåller 600 liter vatten. Under de första 4 minuterna rinner \\(r\\) liter per minut ut. Därefter halveras utflödet. Efter totalt 10 minuter finns 320 liter kvar.</p><p>Beskriv vattenmängden \\(V(t)\\) med funktionsuttryck för \\(0\\le t\\le10\\).</p><p><em>Du kan använda att \\(r=40\\) liter per minut.</em></p>",
+        "t": "<p>En tank innehåller 600 liter vatten. Under de första 4 minuterna rinner \\(r\\) liter per minut ut. Därefter halveras utflödet. Efter totalt 10 minuter finns 320 liter kvar.</p><p>Beskriv vattenmängden \\(V(t)\\) med två formler, en för varje del av intervallet \\(0\\le t\\le10\\).</p><p><em>Du kan använda att \\(r=40\\) liter per minut.</em></p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För \\(0\\le t\\le4\\) är \\(V(t)=600-40t\\).</p></li><li><p>Efter 4 minuter återstår 440 liter och därefter minskar mängden med 20 L/min: \\(V(t)=440-20(t-4)=520-20t\\) för \\(4&lt;t\\le10\\).</p></li></ol></div>",
         "niva": "C",
         "poang": "0/1/0",
@@ -46277,7 +46268,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -46309,7 +46299,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -46353,7 +46342,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -46432,7 +46420,7 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Tabellen visar tre funktionsvärden.</p><table class='data'><tr><th>x</th><th>0</th><th>1</th><th>2</th></tr><tr><th>f(x)</th><td>1</td><td>3</td><td>5</td></tr></table><p>Hugo säger att tabellen visar att \\(f(x)=2x+1\\) för alla \\(x\\). Visa att han inte kan vara säker genom att hitta ett annat funktionsuttryck som ger samma tre värden som i tabellen, men inte samma värden för alla \\(x\\).</p>",
+    "t": "<p>Tabellen visar tre funktionsvärden.</p><table class='data'><tr><th>x</th><th>0</th><th>1</th><th>2</th></tr><tr><th>f(x)</th><td>1</td><td>3</td><td>5</td></tr></table><p>Hugo säger att tabellen visar att \\(f(x)=2x+1\\) för alla \\(x\\). Visa att han inte kan vara säker genom att hitta en annan funktion som ger samma tre värden som i tabellen, men inte samma värden för alla \\(x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Uttrycket \\(2x+1\\) passar tabellen, men tabellen anger bara tre värden.</p></li><li><p>Ett annat exempel är</p></li><li><p>\\[g(x)=2x+1+x(x-1)(x-2).\\]</p></li><li><p>För \\(x=0,1,2\\) blir produkten \\(x(x-1)(x-2)=0\\), så \\(g\\) ger tabellvärdena 1, 3 och 5.</p></li><li><p>Men för exempelvis \\(x=3\\) är \\(g(3)=7+3\\cdot2\\cdot1=13\\), medan \\(2\\cdot3+1=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Tabellen räcker därför inte för att bestämma funktionen på ett enda sätt.</strong></p></div></div>",
     "familj": "Från tabell till formel",
     "geogebra": false,
@@ -46459,7 +46447,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53561,7 +53548,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53815,7 +53801,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -54542,7 +54527,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57633,7 +57617,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57666,7 +57649,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57698,7 +57680,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57731,7 +57712,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57764,7 +57744,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57797,7 +57776,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57829,7 +57807,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57862,7 +57839,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57907,7 +57883,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57940,7 +57915,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -60887,7 +60861,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -60919,7 +60892,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -60952,7 +60924,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -61029,7 +61000,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -61110,7 +61080,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -62905,7 +62874,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -62937,7 +62905,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -62969,7 +62936,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -63001,7 +62967,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -63033,7 +62998,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -63065,7 +63029,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -111532,7 +111495,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -111565,7 +111527,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -112453,7 +112414,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -114368,7 +114328,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -114401,7 +114360,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -114435,7 +114393,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -114468,7 +114425,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -114534,7 +114490,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -114568,7 +114523,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -114601,7 +114555,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -114669,7 +114622,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "representationer",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -144346,7 +144298,7 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "3/0/0",
-  "t": "<p>En kran fyller en tank. Tanken är tom när kranen öppnas. Tabellen visar hur mycket vatten som finns i tanken vid olika tider. Kranen ger lika mycket vatten varje sekund.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,5</td><td>3</td><td>4,5</td></tr></tbody></table><p>a) Är volymen proportionell mot tiden? Motivera ditt svar.</p><p>b) Hur många minuter efter starten finns 180 liter i tanken?</p>",
+  "t": "<p>En kran fyller en tom tank med lika mycket vatten varje sekund. Värdetabellen visar volymen efter olika lång tid.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,5</td><td>3</td><td>4,5</td></tr></tbody></table><p>a) Är volymen proportionell mot tiden? Motivera ditt svar.</p><p>b) Hur många minuter efter starten finns 180 liter i tanken?</p>",
   "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför volymen med tiden</p><div class=\"facit-matte\">\\[\\frac{1{,}5}{10}=0{,}15\\text{ liter/s}\\]</div><p>Samma kvot fås i de andra kolumnerna. Tanken är tom vid starten och flödet är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, volymen är proportionell mot tiden.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna hur många liter kranen ger per sekund</p><div class=\"facit-matte\">\\[\\frac{1{,}5}{10}=0{,}15\\text{ liter/s}\\]</div></li><li><p class=\"facit-rubrik\">Dela den önskade volymen med flödet</p><div class=\"facit-matte\">\\[t=\\frac{180}{0{,}15}=1200\\text{ s}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla sekunderna till minuter</p><div class=\"facit-matte\">\\[\\frac{1200}{60}=20\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 minuter.</p></div></div></div></div>",
   "familj": "Tabeller och matematiska modeller",
   "formaga": [
@@ -144385,7 +144337,7 @@ window.BANKMA1 = [
   "spelDelar": [
     {
       "etikett": "a",
-      "t": "<p>En kran fyller en tank. Tanken är tom när kranen öppnas. Tabellen visar hur mycket vatten som finns i tanken vid olika tider. Kranen ger lika mycket vatten varje sekund.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,5</td><td>3</td><td>4,5</td></tr></tbody></table><p>Är volymen proportionell mot tiden, och varför?</p>",
+      "t": "<p>En kran fyller en tom tank med lika mycket vatten varje sekund. Värdetabellen visar volymen efter olika lång tid.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,5</td><td>3</td><td>4,5</td></tr></tbody></table><p>Är volymen proportionell mot tiden, och varför?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför volymen med tiden</p><div class=\"facit-matte\">\\[\\frac{1{,}5}{10}=0{,}15\\text{ liter/s}\\]</div><p>Samma kvot fås i de andra kolumnerna. Tanken är tom vid starten och flödet är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, volymen är proportionell mot tiden.</p></div>",
       "ledtrad": "<p>Ett proportionellt samband har samma kvot i varje kolumn och går genom origo. Vad står det vid tiden 0?</p>",
       "traningsniva": 2,
@@ -144411,7 +144363,7 @@ window.BANKMA1 = [
     },
     {
       "etikett": "b",
-      "t": "<p>En kran fyller en tank. Tanken är tom när kranen öppnas. Tabellen visar hur mycket vatten som finns i tanken vid olika tider. Kranen ger lika mycket vatten varje sekund.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,5</td><td>3</td><td>4,5</td></tr></tbody></table><p>Hur många minuter efter starten finns 180 liter i tanken?</p>",
+      "t": "<p>En kran fyller en tom tank med lika mycket vatten varje sekund. Värdetabellen visar volymen efter olika lång tid.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,5</td><td>3</td><td>4,5</td></tr></tbody></table><p>Hur många minuter efter starten finns 180 liter i tanken?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna hur många liter kranen ger per sekund</p><div class=\"facit-matte\">\\[\\frac{1{,}5}{10}=0{,}15\\text{ liter/s}\\]</div></li><li><p class=\"facit-rubrik\">Dela den önskade volymen med flödet</p><div class=\"facit-matte\">\\[t=\\frac{180}{0{,}15}=1200\\text{ s}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla sekunderna till minuter</p><div class=\"facit-matte\">\\[\\frac{1200}{60}=20\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 minuter.</p></div>",
       "ledtrad": "<p>Räkna ut ökningen i liter per sekund. Dividera volymökningen som behövs med flödet.</p>",
       "traningsniva": 2,
@@ -144432,7 +144384,7 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "3/0/0",
-  "t": "<p>En kran fyller en tank. Tanken är tom när kranen öppnas. Tabellen visar hur mycket vatten som finns i tanken vid olika tider. Kranen ger lika mycket vatten varje sekund.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,2</td><td>2,4</td><td>3,6</td></tr></tbody></table><p>a) Är volymen proportionell mot tiden? Motivera ditt svar.</p><p>b) Hur många minuter efter starten finns 72 liter i tanken?</p>",
+  "t": "<p>En tom tank fylls med vatten i jämn takt. I värdetabellen ser du hur många liter som finns i tanken efter olika många sekunder.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,2</td><td>2,4</td><td>3,6</td></tr></tbody></table><p>a) Är volymen proportionell mot tiden? Motivera ditt svar.</p><p>b) Hur många minuter efter starten finns 72 liter i tanken?</p>",
   "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför volymen med tiden</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{10}=0{,}12\\text{ liter/s}\\]</div><p>Samma kvot fås i de andra kolumnerna. Tanken är tom vid starten och flödet är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, volymen är proportionell mot tiden.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna hur många liter kranen ger per sekund</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{10}=0{,}12\\text{ liter/s}\\]</div></li><li><p class=\"facit-rubrik\">Dela den önskade volymen med flödet</p><div class=\"facit-matte\">\\[t=\\frac{72}{0{,}12}=600\\text{ s}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla sekunderna till minuter</p><div class=\"facit-matte\">\\[\\frac{600}{60}=10\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 minuter.</p></div></div></div></div>",
   "familj": "Tabeller och matematiska modeller",
   "formaga": [
@@ -144471,7 +144423,7 @@ window.BANKMA1 = [
   "spelDelar": [
     {
       "etikett": "a",
-      "t": "<p>En kran fyller en tank. Tanken är tom när kranen öppnas. Tabellen visar hur mycket vatten som finns i tanken vid olika tider. Kranen ger lika mycket vatten varje sekund.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,2</td><td>2,4</td><td>3,6</td></tr></tbody></table><p>Är volymen proportionell mot tiden, och varför?</p>",
+      "t": "<p>En tom tank fylls med vatten i jämn takt. I värdetabellen ser du hur många liter som finns i tanken efter olika många sekunder.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,2</td><td>2,4</td><td>3,6</td></tr></tbody></table><p>Är volymen proportionell mot tiden, och varför?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför volymen med tiden</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{10}=0{,}12\\text{ liter/s}\\]</div><p>Samma kvot fås i de andra kolumnerna. Tanken är tom vid starten och flödet är konstant.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, volymen är proportionell mot tiden.</p></div>",
       "ledtrad": "<p>Ett proportionellt samband har samma kvot i varje kolumn och går genom origo. Vad står det vid tiden 0?</p>",
       "traningsniva": 2,
@@ -144497,7 +144449,7 @@ window.BANKMA1 = [
     },
     {
       "etikett": "b",
-      "t": "<p>En kran fyller en tank. Tanken är tom när kranen öppnas. Tabellen visar hur mycket vatten som finns i tanken vid olika tider. Kranen ger lika mycket vatten varje sekund.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,2</td><td>2,4</td><td>3,6</td></tr></tbody></table><p>Hur många minuter efter starten finns 72 liter i tanken?</p>",
+      "t": "<p>En tom tank fylls med vatten i jämn takt. I värdetabellen ser du hur många liter som finns i tanken efter olika många sekunder.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>10</td><td>20</td><td>30</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>0</td><td>1,2</td><td>2,4</td><td>3,6</td></tr></tbody></table><p>Hur många minuter efter starten finns 72 liter i tanken?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna hur många liter kranen ger per sekund</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{10}=0{,}12\\text{ liter/s}\\]</div></li><li><p class=\"facit-rubrik\">Dela den önskade volymen med flödet</p><div class=\"facit-matte\">\\[t=\\frac{72}{0{,}12}=600\\text{ s}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla sekunderna till minuter</p><div class=\"facit-matte\">\\[\\frac{600}{60}=10\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 minuter.</p></div>",
       "ledtrad": "<p>Räkna ut ökningen i liter per sekund. Dividera volymökningen som behövs med flödet.</p>",
       "traningsniva": 2,
@@ -144518,7 +144470,7 @@ window.BANKMA1 = [
   ],
   "niva": "C",
   "poang": "0/3/0",
-  "t": "<p>En kran fyller en tank. Tabellen visar hur mycket vatten som finns i tanken vid olika tider. Kranen ger lika mycket vatten varje sekund.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>20</td><td>40</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>6</td><td>10</td><td>14</td></tr></tbody></table><p>a) Är volymen proportionell mot tiden? Motivera ditt svar.</p><p>b) Hur många minuter efter starten finns 60 liter i tanken?</p>",
+  "t": "<p>En tank innehåller redan vatten när kranen öppnas. Vattnet rinner in med jämn hastighet. Värdetabellen visar hur volymen ändras.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>20</td><td>40</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>6</td><td>10</td><td>14</td></tr></tbody></table><p>a) Är volymen proportionell mot tiden? Motivera ditt svar.</p><p>b) Hur många minuter efter starten finns 60 liter i tanken?</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><p>a) Vid tiden 0 finns redan 6 liter i tanken. Volymen kan därför inte skrivas som ett tal gånger tiden. Sambandet är linjärt, men inte proportionellt.</p><p>b)</p><p>Kranens flöde är ökningen i volym dividerad med tiden mellan två mätningar:</p>\\[\\frac{4}{20}=0{,}2\\text{ liter/s}\\]<p>Tanken ska få ytterligare 60 − 6 = 54 liter.</p><p>Tiden från starten blir</p>\\[\\frac{54}{0{,}2}=270\\text{ s}\\]<p>Skriv tiden i minuter:</p>\\[270/60=4{,}5\\text{ min}\\]<p class=\"facit-svar\"><strong>Svar:</strong> a) nej; b) 4,5 minuter</p></div>",
   "familj": "Tabeller och matematiska modeller",
   "formaga": [
@@ -144557,7 +144509,7 @@ window.BANKMA1 = [
   "spelDelar": [
     {
       "etikett": "a",
-      "t": "<p>En kran fyller en tank. Tabellen visar hur mycket vatten som finns i tanken vid olika tider. Kranen ger lika mycket vatten varje sekund.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>20</td><td>40</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>6</td><td>10</td><td>14</td></tr></tbody></table><p>Är volymen proportionell mot tiden, och varför?</p>",
+      "t": "<p>En tank innehåller redan vatten när kranen öppnas. Vattnet rinner in med jämn hastighet. Värdetabellen visar hur volymen ändras.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>20</td><td>40</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>6</td><td>10</td><td>14</td></tr></tbody></table><p>Är volymen proportionell mot tiden, och varför?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><p>Vid tiden 0 finns redan 6 liter i tanken. Volymen kan därför inte skrivas som ett tal gånger tiden. Sambandet är linjärt, men inte proportionellt.</p><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div>",
       "ledtrad": "<p>Är kvoten volym/tid konstant? Hur mycket vatten finns vid tiden 0?</p>",
       "traningsniva": 3,
@@ -144584,7 +144536,7 @@ window.BANKMA1 = [
     },
     {
       "etikett": "b",
-      "t": "<p>En kran fyller en tank. Tabellen visar hur mycket vatten som finns i tanken vid olika tider. Kranen ger lika mycket vatten varje sekund.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>20</td><td>40</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>6</td><td>10</td><td>14</td></tr></tbody></table><p>Hur många minuter efter starten finns 60 liter i tanken?</p>",
+      "t": "<p>En tank innehåller redan vatten när kranen öppnas. Vattnet rinner in med jämn hastighet. Värdetabellen visar hur volymen ändras.</p><table class=\"prov-flodestabell\"><caption>Vatten i tanken</caption><tbody><tr><th scope=\"row\">Tid (s)</th><td>0</td><td>20</td><td>40</td></tr><tr><th scope=\"row\">Volym (liter)</th><td>6</td><td>10</td><td>14</td></tr></tbody></table><p>Hur många minuter efter starten finns 60 liter i tanken?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kranens flöde är ökningen i volym dividerad med tiden mellan två mätningar:</p>\\[\\frac{4}{20}=0{,}2\\text{ liter/s}\\]<p>Tanken ska få ytterligare 60 − 6 = 54 liter.</p><p>Tiden från starten blir</p>\\[\\frac{54}{0{,}2}=270\\text{ s}\\]<p>Skriv tiden i minuter:</p>\\[270/60=4{,}5\\text{ min}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 4,5 minuter</p></div>",
       "ledtrad": "<p>Räkna ut ökningen i liter per sekund. Dividera volymökningen som behövs med flödet.</p>",
       "traningsniva": 3,
@@ -192060,7 +192012,6 @@ window.BANKMA1 = [
   "rättSvar": 18,
   "tolerans": 0,
   "kurs": [
-    "1a",
     "1b",
     "1c"
   ],
@@ -192089,7 +192040,6 @@ window.BANKMA1 = [
   "rättSvar": null,
   "tolerans": null,
   "kurs": [
-    "1a",
     "1b",
     "1c"
   ],
@@ -192137,7 +192087,6 @@ window.BANKMA1 = [
   "rättSvar": 45,
   "tolerans": 0,
   "kurs": [
-    "1a",
     "1b",
     "1c"
   ],
@@ -192167,7 +192116,6 @@ window.BANKMA1 = [
   "rättSvar": 72,
   "tolerans": 0,
   "kurs": [
-    "1a",
     "1b",
     "1c"
   ],
@@ -192197,7 +192145,6 @@ window.BANKMA1 = [
   "rättSvar": 4,
   "tolerans": 0,
   "kurs": [
-    "1a",
     "1b",
     "1c"
   ]
@@ -192825,5 +192772,3927 @@ window.BANKMA1 = [
     "1c"
   ],
   "svarEnhet": "%"
-}
+},
+  {
+    "id": "2.660",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>På ett gym kostar det 240 kr i månaden och 35 kr per besök. Kostnaden \\(y\\) kr för \\(x\\) besök ges av \\(y=240+35x\\).</p><p>Vilka tal saknas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>?</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>240</td><td>?</td><td>380</td><td>520</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=35\\cdot 2+240=310\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=380\\) i formeln</p><p>\\(380=35x+240\\). Det ger \\(35x=140\\), alltså \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>240</td><td>310</td><td>380</td><td>520</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 310 och 4.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      310,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 2",
+      "x när y = 380"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.661",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från ord till formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En skrivbok kostar 38 kr. För tre skrivböcker betalar Inez 174 kr med frakt. Frakten är lika stor oavsett hur många böcker hon köper.</p><p>Skriv en formel för priset \\(y\\) kr för \\(x\\) skrivböcker med frakt.</p>",
+    "ledtrad": "<p>Vad kostar de tre böckerna utan frakt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm frakten</p><p>Tre böcker kostar \\(3\\cdot38=114\\) kr. Frakten är \\(174-114=60\\) kr.</p></li><li><p class=\"facit-rubrik\">Lägg till frakten</p><p>Böckerna kostar \\(38x\\) kr. Lägg till 60 kr en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=38x+60\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "38*x+60",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.662",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilken formel hör till den räta linjen i figuren?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 331\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-3,-3) och (2,7).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"329\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M86 30v264M110 30v264M134 30v264M158 30v264M182 30v264M206 30v264M230 30v264M254 30v264M86 294.0h168M86 270.0h168M86 246.0h168M86 222.0h168M86 198.0h168M86 174.0h168M86 150.0h168M86 126.0h168M86 102.0h168M86 78.0h168M86 54.0h168M86 30.0h168\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M86 198.0H268 M182 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M269 198.0l-9 -4v8Z M182 13l-4 9h8Z\"/><text x=\"275\" y=\"214.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"197\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M98.0 294.0L230.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"86\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"110\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"134\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"158\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"182\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"206\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"230\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"254\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"70\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"70\" y=\"275.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"70\" y=\"251.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"70\" y=\"227.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"70\" y=\"203.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"70\" y=\"179.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"70\" y=\"155.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"70\" y=\"131.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"70\" y=\"107.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"70\" y=\"83.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"70\" y=\"59.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"70\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span>",
+    "ledtrad": "<p>Välj två punkter där grafen går genom rutkryss. Vilka talpar får du?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter på grafen</p><p>Två av punkterna är \\((0,3)\\) och \\((1,5)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=2x+3\\)</p><p>För \\(x=0\\) ger formeln \\(y=3\\). För \\(x=1\\) ger den \\(y=5\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x+3\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=3x+2\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 2. Rätt värde är 3."
+      },
+      {
+        "txt": "\\(y=2x-3\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = −3. Rätt värde är 3."
+      },
+      {
+        "txt": "\\(y=2x+3\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=-2x+3\\)",
+        "ratt": false,
+        "kommentar": "För x = 1 ger den här formeln y = 1. Rätt värde är 5."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.663",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan text, graf och tabell",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "problemlösning"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Värdetabellen visar vad tre paket kostar att skicka. Vilket är det lägsta priset per kilogram?</p><table class=\"data\"><tbody><tr><th scope=\"row\">Vikt (kg)</th><td>2</td><td>3</td><td>5</td></tr><tr><th scope=\"row\">Pris (kr)</th><td>54</td><td>72</td><td>125</td></tr></tbody></table>",
+    "ledtrad": "<p>Dela varje pris med paketets vikt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför priserna per kilogram</p><p>Priserna i kr/kg är \\(54/2=27\\), \\(72/3=24\\) och \\(125/5=25\\).</p></li><li><p class=\"facit-rubrik\">Välj det lägsta priset</p><p>Paketet som väger 3 kg har lägst pris per kilogram.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kr/kg.</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 24,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr/kg"
+  },
+  {
+    "id": "2.664",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Efter \\(x\\) timmar finns \\(y\\) Wh kvar i ett batteri. Under urladdningen gäller \\(y=1200-75x\\).</p><p>Fyll i de tal som saknas i värdetabellen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>?</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>?</td><td>900</td><td>600</td><td>0</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=-75\\cdot 0+1200=1200\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=600\\) i formeln</p><p>\\(600=-75x+1200\\). Det ger \\(-75x=-600\\), alltså \\(x=8\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=0\\) i formeln</p><p>\\(0=-75x+1200\\). Det ger \\(-75x=-1200\\), alltså \\(x=16\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>8</td><td>16</td></tr><tr><th scope=\"row\">y</th><td>1200</td><td>900</td><td>600</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 1200, 8 och 16.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1200,
+      8,
+      16
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 0",
+      "x när y = 600",
+      "x när y = 0"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.665",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Värdetabellen visar en linjär funktion. Beskriv funktionen med en formel.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>1</td><td>7</td><td>13</td></tr></tbody></table>",
+    "ledtrad": "<p>Hur mycket ändras \\(y\\) när \\(x\\) ökar med 1? Vilket värde har \\(y\\) då \\(x=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två kolumner</p><p>När \\(x\\) ökar med 2 ändras \\(y\\) med 6. För varje steg i \\(x\\)-led ändras alltså \\(y\\) med \\(6/2=3\\).</p></li><li><p class=\"facit-rubrik\">Läs av värdet då \\(x=0\\)</p><p>Tabellen ger \\(y=1\\). Det är konstanten i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+1\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "3*x+1",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.666",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Gör klart värdetabellen för funktionen \\(y=2x-1\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>0</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>−3</td><td>?</td><td>?</td><td>?</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=2\\cdot 0-1=-1\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=2\\cdot 2-1=3\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><p>\\(y=2\\cdot 4-1=7\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>0</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>−3</td><td>−1</td><td>3</td><td>7</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen −1, 3 och 7.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      3,
+      7
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 0",
+      "y när x = 2",
+      "y när x = 4"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.667",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Värdetabellen och grafen beskriver samma funktion. Vilka tal saknas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>?</td><td>1</td><td>2</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>8</td><td>6</td><td>?</td><td>−2</td></tr></tbody></table><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 331\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,8) och (5,-2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"329\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M93 30v264M115 30v264M137 30v264M159 30v264M181 30v264M203 30v264M225 30v264M247 30v264M93 294.0h154M93 272.0h154M93 250.0h154M93 228.0h154M93 206.0h154M93 184.0h154M93 162.0h154M93 140.0h154M93 118.0h154M93 96.0h154M93 74.0h154M93 52.0h154M93 30.0h154\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M93 228.0H261 M115 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M262 228.0l-9 -4v8Z M115 13l-4 9h8Z\"/><text x=\"268\" y=\"244.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"130\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M104.0 30.0L236.0 294.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"93\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"115\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"137\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"159\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"181\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"203\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"225\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"247\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"77\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"77\" y=\"277.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"77\" y=\"255.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"77\" y=\"233.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"77\" y=\"211.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"77\" y=\"189.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"77\" y=\"167.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"77\" y=\"145.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"77\" y=\"123.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"77\" y=\"101.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"77\" y=\"79.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"77\" y=\"57.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"77\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text></g></svg></span>",
+    "ledtrad": "<p>Börja i den rad där talet är känt. Läs av det andra värdet på grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=8\\)</p><p>Följ den vågräta linjen vid \\(y=8\\) till grafen. Läs av \\(x=0\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(y\\) när \\(x=2\\)</p><p>Följ den lodräta linjen vid \\(x=2\\) till grafen. Läs av \\(y=4\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=-2\\)</p><p>Följ den vågräta linjen vid \\(y=-2\\) till grafen. Läs av \\(x=5\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>8</td><td>6</td><td>4</td><td>−2</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 0, 4 och 5.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      0,
+      4,
+      5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "x när y = 8",
+      "y när x = 2",
+      "x när y = −2"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.668",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan text, graf och tabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "3/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>En funktion beskrivs med orden ”Börja med 8 och dra ifrån det dubbla värdet av \\(x\\).”</p><p>a) Beskriv funktionen med en formel.</p><p>b) Gör en värdetabell för \\(x=0, 1, 3\\) och \\(4\\).</p><p>c) Rita grafen.</p>",
+    "ledtrad": "<p>Börja med att skriva vad du gör med \\(x\\) för att få \\(y\\). Varje kolumn i tabellen ger en punkt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Skriv formeln</p><p>Det dubbla värdet av \\(x\\) är \\(2x\\). Formeln är \\(y=-2x+8\\).</p></li><li><p class=\"facit-rubrik\">b) Beräkna värdena</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=1\\) får vi \\(y=-2\\cdot 1+8=6\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>8</td><td>6</td><td>2</td><td>0</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Rita grafen</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 331\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,8) och (5,-2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"329\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M93 30v264M115 30v264M137 30v264M159 30v264M181 30v264M203 30v264M225 30v264M247 30v264M93 294.0h154M93 272.0h154M93 250.0h154M93 228.0h154M93 206.0h154M93 184.0h154M93 162.0h154M93 140.0h154M93 118.0h154M93 96.0h154M93 74.0h154M93 52.0h154M93 30.0h154\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M93 228.0H261 M115 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M262 228.0l-9 -4v8Z M115 13l-4 9h8Z\"/><text x=\"268\" y=\"244.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"130\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M104.0 30.0L236.0 294.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"115\" cy=\"52.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"137\" cy=\"96.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"181\" cy=\"184.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"203\" cy=\"228.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"93\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"115\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"137\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"159\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"181\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"203\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"225\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"247\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"77\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"77\" y=\"277.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"77\" y=\"255.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"77\" y=\"233.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"77\" y=\"211.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"77\" y=\"189.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"77\" y=\"167.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"77\" y=\"145.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"77\" y=\"123.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"77\" y=\"101.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"77\" y=\"79.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"77\" y=\"57.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"77\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=-2x+8\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
+    "svarstyp": "figur",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.669",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Efter \\(x\\) minuter finns \\(y\\) liter vatten kvar i en tank. Vilken av funktionerna nedan passar till värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>90</td><td>78</td><td>66</td><td>54</td></tr></tbody></table>",
+    "ledtrad": "<p>Pröva ett talpar i taget. Kontrollera även nästa kolumn om flera funktioner passar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av värdetabellen</p><p>Två av punkterna är \\((0,90)\\) och \\((6,54)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=-6x+90\\)</p><p>För \\(x=0\\) ger formeln \\(y=90\\). För \\(x=6\\) ger den \\(y=54\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-6x+90\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=-6x+90\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=6x+90\\)",
+        "ratt": false,
+        "kommentar": "För x = 2 ger den här formeln y = 102. Rätt värde är 78."
+      },
+      {
+        "txt": "\\(y=-12x+90\\)",
+        "ratt": false,
+        "kommentar": "För x = 2 ger den här formeln y = 66. Rätt värde är 78."
+      },
+      {
+        "txt": "\\(y=-6x+96\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 96. Rätt värde är 90."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.670",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "resonemang",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Mira har gjort en värdetabell till funktionen \\(y=4x-3\\). Ett av hennes \\(y\\)-värden är fel. Vilket tal ska stå där i stället?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>0</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>−7</td><td>−3</td><td>5</td><td>18</td></tr></tbody></table>",
+    "ledtrad": "<p>Kontrollera ett talpar i taget genom att sätta in värdet på \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera de tre första kolumnerna</p><p>För \\(x=-1\\), \\(0\\) och \\(2\\) får vi \\(y=-7\\), \\(-3\\) och \\(5\\). Alla tre stämmer.</p></li><li><p class=\"facit-rubrik\">Kontrollera \\(x=5\\)</p><p>\\(y=4\\cdot5-3=17\\). Mira har skrivit 18.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17.</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 17,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.671",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": true,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Två kärl fylls med vatten. Graferna visar vattendjupet \\(y\\) cm efter \\(x\\) sekunder. Läs av den punkt som visar när vattnet står lika högt i båda kärlen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 359\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,4) och (6,10). Rät linje genom (0,0) och (5,10).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"357\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M66 30v260M92 30v260M118 30v260M144 30v260M170 30v260M196 30v260M222 30v260M248 30v260M274 30v260M66 290.0h208M66 264.0h208M66 238.0h208M66 212.0h208M66 186.0h208M66 160.0h208M66 134.0h208M66 108.0h208M66 82.0h208M66 56.0h208M66 30.0h208\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M66 290.0H288 M66 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M289 290.0l-9 -4v8Z M66 13l-4 9h8Z\"/><text x=\"295\" y=\"306.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"81\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M66 186.0L222.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 340h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"345\" text-anchor=\"middle\" fill=\"#b2371a\" >y = x+4</text><path d=\"M66 290.0L196.0 30.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\" stroke-dasharray=\"8 4\"/><path d=\"M186 340h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\" stroke-dasharray=\"8 4\"/><text x=\"268\" y=\"345\" text-anchor=\"middle\" fill=\"#095e98\" >y = 2x</text><text x=\"66\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"92\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"118\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"144\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"170\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"196\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"222\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"248\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"274\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"50\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"50\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"50\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"50\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"50\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"50\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"50\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"50\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"50\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"50\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"50\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >10</text></g></svg></span>",
+    "ledtrad": "<p>Läs först av \\(x\\) och sedan \\(y\\) där linjerna möts.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av koordinaterna</p><p>Linjerna möts vid \\(x=4\\). Båda har då värdet \\(y=8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,8)\\).</p></div>",
+    "svarstyp": "punkt",
+    "rättSvar": "(4,8)",
+    "tolerans": null,
+    "svarFormat": "punkt"
+  },
+  {
+    "id": "2.672",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Fyll i värdetabellen för funktionen \\(y=3x+2\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>2</td><td>?</td><td>8</td><td>?</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><p>\\(y=3\\cdot 1+2=5\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=3\\cdot 3+2=11\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>2</td><td>5</td><td>8</td><td>11</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5 och 11.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      11
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 1",
+      "y när x = 3"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.673",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Grafen till en funktion är en rät linje. Vilken formel beskriver funktionen i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>1</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>13</td><td>7</td><td>−1</td></tr></tbody></table>",
+    "ledtrad": "<p>Hur mycket ändras \\(y\\) när \\(x\\) ökar med 1? Vilket värde har \\(y\\) då \\(x=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två kolumner</p><p>När \\(x\\) ökar med 3 ändras \\(y\\) med −6. För varje steg i \\(x\\)-led ändras alltså \\(y\\) med \\(-6/3=-2\\).</p></li><li><p class=\"facit-rubrik\">Bestäm värdet då \\(x=0\\)</p><p>Använd talparet \\((-2,13)\\). Konstanten blir \\(13-(-2\\cdot (-2))=9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x+9\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "-2*x+9",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.674",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilken funktion har värdena i tabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td></tr><tr><th scope=\"row\">y</th><td>6</td><td>10</td><td>14</td></tr></tbody></table>",
+    "ledtrad": "<p>Pröva ett talpar i taget. Kontrollera även nästa kolumn om flera funktioner passar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av värdetabellen</p><p>Två av punkterna är \\((0,6)\\) och \\((2,14)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=4x+6\\)</p><p>För \\(x=0\\) ger formeln \\(y=6\\). För \\(x=2\\) ger den \\(y=14\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x+6\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=6x+4\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 4. Rätt värde är 6."
+      },
+      {
+        "txt": "\\(y=4x+6\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=4x-6\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = −6. Rätt värde är 6."
+      },
+      {
+        "txt": "\\(y=-4x+6\\)",
+        "ratt": false,
+        "kommentar": "För x = 1 ger den här formeln y = 2. Rätt värde är 10."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.675",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Att hyra en cykel kostar \\(y\\) kr för \\(x\\) timmar. Priset ges av \\(y=80+45x\\).</p><p>Vilka tal fattas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>3</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>80</td><td>125</td><td>?</td><td>350</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=45\\cdot 3+80=215\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=350\\) i formeln</p><p>\\(350=45x+80\\). Det ger \\(45x=270\\), alltså \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>3</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>80</td><td>125</td><td>215</td><td>350</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 215 och 6.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      215,
+      6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 3",
+      "x när y = 350"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.676",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från ord till formel",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En funktion beskrivs med orden ”\\(y\\) är fem mer än tre gånger \\(x\\).”</p><p>Beskriv funktionen med en formel.</p>",
+    "ledtrad": "<p>Vilket räknesätt motsvarar orden ”fem mer”?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Översätt orden till en formel</p><p>Tre gånger \\(x\\) är \\(3x\\). Lägg sedan till 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+5\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "3*x+5",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.677",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Utgå från funktionen \\(y=12-2x\\).</p><p>a) Beräkna \\(y\\) då \\(x=3\\).</p><p>b) Bestäm \\(x\\) så att \\(y=2\\).</p>",
+    "ledtrad": "<p>Byt ut \\(x\\) mot det givna talet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=-2\\cdot 3+12=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=6\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=2\\)</p><p>\\(-2x+12=2\\).</p></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><p>\\(-2x=-10\\) ger \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\).</p></div></div></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      6,
+      5
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>Utgå från funktionen \\(y=12-2x\\).</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Utgå från funktionen \\(y=12-2x\\).</p><p>Beräkna \\(y\\) då \\(x=3\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=-2\\cdot 3+12=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=6\\).</p></div>",
+        "ledtrad": "<p>Byt ut \\(x\\) mot det givna talet.</p>",
+        "traningsniva": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Utgå från funktionen \\(y=12-2x\\).</p><p>Bestäm \\(x\\) så att \\(y=2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=2\\)</p><p>\\(-2x+12=2\\).</p></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><p>\\(-2x=-10\\) ger \\(x=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\).</p></div>",
+        "ledtrad": "<p>Sätt in det givna värdet på \\(y\\) och lös ekvationen.</p>",
+        "traningsniva": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      }
+    ]
+  },
+  {
+    "id": "2.678",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilken linjär funktion beskriver värdena i tabellen? Svara med en formel.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>3</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>5</td><td>11</td><td>17</td></tr></tbody></table>",
+    "ledtrad": "<p>Hur mycket ändras \\(y\\) när \\(x\\) ökar med 1? Vilket värde har \\(y\\) då \\(x=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två kolumner</p><p>När \\(x\\) ökar med 2 ändras \\(y\\) med 6. För varje steg i \\(x\\)-led ändras alltså \\(y\\) med \\(6/2=3\\).</p></li><li><p class=\"facit-rubrik\">Bestäm värdet då \\(x=0\\)</p><p>Använd talparet \\((1,5)\\). Konstanten blir \\(5-(3\\cdot 1)=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+2\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "3*x+2",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.679",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilken av formlerna beskriver den avtagande funktionen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 319\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-2,8) och (8,3).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"317\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M30 30v252M58 30v252M86 30v252M114 30v252M142 30v252M170 30v252M198 30v252M226 30v252M254 30v252M282 30v252M310 30v252M30 282.0h280M30 254.0h280M30 226.0h280M30 198.0h280M30 170.0h280M30 142.0h280M30 114.0h280M30 86.0h280M30 58.0h280M30 30.0h280\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M30 282.0H324 M86 282V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M325 282.0l-9 -4v8Z M86 13l-4 9h8Z\"/><text x=\"331\" y=\"298.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"101\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M30 58.0L310 198.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"30\" y=\"307\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"58\" y=\"307\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"86\" y=\"307\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"114\" y=\"307\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"142\" y=\"307\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"170\" y=\"307\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"198\" y=\"307\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"226\" y=\"307\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"254\" y=\"307\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"282\" y=\"307\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"310\" y=\"307\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"14\" y=\"287.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"14\" y=\"259.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"14\" y=\"231.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"14\" y=\"203.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"14\" y=\"175.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"14\" y=\"147.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"14\" y=\"119.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"14\" y=\"91.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"14\" y=\"63.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"14\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text></g></svg></span>",
+    "ledtrad": "<p>Välj två punkter där grafen går genom rutkryss. Vilka talpar får du?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter på grafen</p><p>Två av punkterna är \\((0,7)\\) och \\((4,5)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=-0{,}5x+7\\)</p><p>För \\(x=0\\) ger formeln \\(y=7\\). För \\(x=4\\) ger den \\(y=5\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-0{,}5x+7\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=-2x+7\\)",
+        "ratt": false,
+        "kommentar": "För x = 4 ger den här formeln y = −1. Rätt värde är 5."
+      },
+      {
+        "txt": "\\(y=0{,}5x+7\\)",
+        "ratt": false,
+        "kommentar": "För x = 4 ger den här formeln y = 9. Rätt värde är 5."
+      },
+      {
+        "txt": "\\(y=-0{,}5x-7\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = −7. Rätt värde är 7."
+      },
+      {
+        "txt": "\\(y=-0{,}5x+7\\)",
+        "ratt": true
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.680",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från ord till formel",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "modellering"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En taxiresa kostar 40 kr i startavgift och 6 kr per kilometer.</p><p>Beskriv kostnaden \\(y\\) kr för en resa på \\(x\\) km med en formel.</p>",
+    "ledtrad": "<p>Hur mycket kostar själva körningen om du åker \\(x\\) km?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de två kostnaderna</p><p>Sträckan kostar \\(6x\\) kr. Startavgiften 40 kr tillkommer en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=6x+40\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "6*x+40",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.681",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En tank töms på vatten. Efter \\(x\\) minuter finns \\(y\\) liter kvar.</p><p>Fyll i värdetabellen med hjälp av formeln \\(y=200-15x\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>200</td><td>?</td><td>170</td><td>?</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><p>\\(y=-15\\cdot 1+200=185\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><p>\\(y=-15\\cdot 4+200=140\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>200</td><td>185</td><td>170</td><td>140</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 185 och 140.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      185,
+      140
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 1",
+      "y när x = 4"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.682",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilken funktion ger de här talparen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td></tr><tr><th scope=\"row\">y</th><td>1</td><td>3</td><td>5</td></tr></tbody></table>",
+    "ledtrad": "<p>Pröva ett talpar i taget. Kontrollera även nästa kolumn om flera funktioner passar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av värdetabellen</p><p>Två av punkterna är \\((0,1)\\) och \\((2,5)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=2x+1\\)</p><p>För \\(x=0\\) ger formeln \\(y=1\\). För \\(x=2\\) ger den \\(y=5\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x+1\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=x+2\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 2. Rätt värde är 1."
+      },
+      {
+        "txt": "\\(y=2x-1\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = −1. Rätt värde är 1."
+      },
+      {
+        "txt": "\\(y=-2x+1\\)",
+        "ratt": false,
+        "kommentar": "För x = 1 ger den här formeln y = −1. Rätt värde är 3."
+      },
+      {
+        "txt": "\\(y=2x+1\\)",
+        "ratt": true
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.683",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Funktionen \\(y=5-x\\) beskrivs också i värdetabellen. Vilka tal saknas?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>?</td><td>?</td><td>3</td><td>?</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=-0+5=5\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\)</p><p>\\(y=-1+5=4\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><p>\\(y=-5+5=0\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>5</td><td>4</td><td>3</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5, 4 och 0.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      4,
+      0
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 0",
+      "y när x = 1",
+      "y när x = 5"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.684",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En rät linje går genom punkterna i värdetabellen. Vilken formel beskriver linjen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>0</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>1</td><td>4</td><td>10</td></tr></tbody></table>",
+    "ledtrad": "<p>Hur mycket ändras \\(y\\) när \\(x\\) ökar med 1? Vilket värde har \\(y\\) då \\(x=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två kolumner</p><p>När \\(x\\) ökar med 2 ändras \\(y\\) med 3. För varje steg i \\(x\\)-led ändras alltså \\(y\\) med \\(3/2=1{,}5\\).</p></li><li><p class=\"facit-rubrik\">Läs av värdet då \\(x=0\\)</p><p>Tabellen ger \\(y=4\\). Det är konstanten i formeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=1{,}5x+4\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "1.5*x+4",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.685",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilken av funktionerna nedan passar till alla tre kolumnerna?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td></tr><tr><th scope=\"row\">y</th><td>2</td><td>4</td><td>6</td></tr></tbody></table>",
+    "ledtrad": "<p>Pröva ett talpar i taget. Kontrollera även nästa kolumn om flera funktioner passar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av värdetabellen</p><p>Två av punkterna är \\((0,2)\\) och \\((2,6)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=2x+2\\)</p><p>För \\(x=0\\) ger formeln \\(y=2\\). För \\(x=2\\) ger den \\(y=6\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x+2\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=2x\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 0. Rätt värde är 2."
+      },
+      {
+        "txt": "\\(y=2x+2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=x+2\\)",
+        "ratt": false,
+        "kommentar": "För x = 1 ger den här formeln y = 3. Rätt värde är 4."
+      },
+      {
+        "txt": "\\(y=x+3\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 3. Rätt värde är 2."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.686",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilket tal saknas i värdetabellen till funktionen \\(y=4x-1\\)?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>−1</td><td>3</td><td>?</td><td>11</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=4\\cdot 2-1=7\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>−1</td><td>3</td><td>7</td><td>11</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.687",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Värdetabellen hör till en rät linje. Skriv en formel som beskriver funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>2</td><td>5</td><td>8</td><td>11</td></tr><tr><th scope=\"row\">y</th><td>13</td><td>22</td><td>31</td><td>40</td></tr></tbody></table>",
+    "ledtrad": "<p>Hur mycket ändras \\(y\\) när \\(x\\) ökar med 1? Vilket värde har \\(y\\) då \\(x=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två kolumner</p><p>När \\(x\\) ökar med 3 ändras \\(y\\) med 9. För varje steg i \\(x\\)-led ändras alltså \\(y\\) med \\(9/3=3\\).</p></li><li><p class=\"facit-rubrik\">Bestäm värdet då \\(x=0\\)</p><p>Använd talparet \\((2,13)\\). Konstanten blir \\(13-(3\\cdot 2)=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+7\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "3*x+7",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.688",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "resonemang"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Ali säger att talparen i värdetabellen ligger på en rät linje. Tre av dem gör det.</p><p>Vilket \\(y\\)-värde ska ersätta 11 för att alla fyra ska ligga på linjen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>3</td><td>6</td><td>11</td><td>12</td></tr></tbody></table>",
+    "ledtrad": "<p>Jämför de två första kolumnerna. Hur mycket ska \\(y\\) öka för varje steg? </p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför lika stora steg i \\(x\\)</p><p>Från \\(x=1\\) till \\(x=2\\) ökar \\(y\\) med 3. På en rät linje ökar \\(y\\) lika mycket för varje sådant steg.</p></li><li><p class=\"facit-rubrik\">Kontrollera följden</p><p>Värdena ska vara 3, 6, 9 och 12. Det tredje värdet måste ändras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 9,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.689",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En bil är 40 km hemifrån och kör vidare bort från hemmet. Efter \\(x\\) timmar är avståndet \\(y\\) km.</p><p>Fyll i värdetabellen för \\(y=40+70x\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>?</td><td>110</td><td>?</td><td>320</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=70\\cdot 0+40=40\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=70\\cdot 2+40=180\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=320\\) i formeln</p><p>\\(320=70x+40\\). Det ger \\(70x=280\\), alltså \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>1</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>40</td><td>110</td><td>180</td><td>320</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 40, 180 och 4.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      40,
+      180,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 0",
+      "y när x = 2",
+      "x när y = 320"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.690",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Bestäm följande värden utan att rita grafen.</p><p>a) Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p><p>b) Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
+    "ledtrad": "<p>Vilket värde har \\(x\\) på \\(y\\)-axeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><p>\\(y=4\\cdot 0-8=-8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-8\\). Skärningspunkten är \\((0,-8)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(4x-8=0\\) ger \\(4x=8\\). Därför är \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\). Skärningspunkten är \\((2,0)\\).</p></div></div></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -8,
+      2.0
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Bestäm följande värden utan att rita grafen.</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Bestäm följande värden utan att rita grafen.</p><p>Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><p>\\(y=4\\cdot 0-8=-8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-8\\). Skärningspunkten är \\((0,-8)\\).</p></div>",
+        "ledtrad": "<p>Vilket värde har \\(x\\) på \\(y\\)-axeln?</p>",
+        "traningsniva": 3,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      },
+      {
+        "etikett": "b",
+        "t": "<p>En funktion beskrivs med formeln \\(y=4x-8\\). Bestäm följande värden utan att rita grafen.</p><p>Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(4x-8=0\\) ger \\(4x=8\\). Därför är \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\). Skärningspunkten är \\((2,0)\\).</p></div>",
+        "ledtrad": "<p>Vilket värde har \\(y\\) på \\(x\\)-axeln?</p>",
+        "traningsniva": 3,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      }
+    ]
+  },
+  {
+    "id": "2.691",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från ord till formel",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "modellering"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En taxiresa kostar 40 kr i grundavgift och 12 kr per kilometer. Vilken formel beskriver priset \\(y\\) kr för \\(x\\) km?</p>",
+    "ledtrad": "<p>Vilket värde har \\(y\\) när \\(x=0\\)? Hur ändras \\(y\\) när \\(x\\) ökar med 1?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka sambandet</p><p>Startavgiften är 40 kr. Varje kilometer kostar ytterligare 12 kr.</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=12x+40\\)</p><p>För \\(x=0\\) ger formeln \\(y=40\\). För \\(x=1\\) ger den \\(y=52\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=12x+40\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=12x+40\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=40x+12\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 12. Rätt värde är 40."
+      },
+      {
+        "txt": "\\(y=12x\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 0. Rätt värde är 40."
+      },
+      {
+        "txt": "\\(y=x+52\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 52. Rätt värde är 40."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.692",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från ord till formel",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "modellering"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Ett ljus är 20 cm långt. När det brinner minskar längden med 1,5 cm per timme. Vilken funktion beskriver längden \\(y\\) cm efter \\(x\\) timmar medan ljuset brinner?</p>",
+    "ledtrad": "<p>Vilket värde har \\(y\\) när \\(x=0\\)? Hur ändras \\(y\\) när \\(x\\) ökar med 1?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolka sambandet</p><p>Ljuset är 20 cm från början. Efter två timmar är det \\(20-3=17\\) cm långt.</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=-1{,}5x+20\\)</p><p>För \\(x=0\\) ger formeln \\(y=20\\). För \\(x=2\\) ger den \\(y=17\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-1{,}5x+20\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=1{,}5x+20\\)",
+        "ratt": false,
+        "kommentar": "För x = 2 ger den här formeln y = 23. Rätt värde är 17."
+      },
+      {
+        "txt": "\\(y=-1{,}5x+20\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=-x+20\\)",
+        "ratt": false,
+        "kommentar": "För x = 2 ger den här formeln y = 18. Rätt värde är 17."
+      },
+      {
+        "txt": "\\(y=-1{,}5x\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 0. Rätt värde är 20."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.693",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Grafen är en vågrät linje. Vilken funktion hör den till?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 291\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-2,4) och (6,4).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"289\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M42 30v224M74 30v224M106 30v224M138 30v224M170 30v224M202 30v224M234 30v224M266 30v224M298 30v224M42 254.0h256M42 222.0h256M42 190.0h256M42 158.0h256M42 126.0h256M42 94.0h256M42 62.0h256M42 30.0h256\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M42 222.0H312 M106 254V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M313 222.0l-9 -4v8Z M106 13l-4 9h8Z\"/><text x=\"319\" y=\"238.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"121\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M42 94.0L298 94.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"42\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"74\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"106\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"138\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"170\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"202\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"234\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"266\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"298\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"26\" y=\"259.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"26\" y=\"227.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"26\" y=\"195.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"26\" y=\"163.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"26\" y=\"131.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"26\" y=\"99.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"26\" y=\"67.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"26\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text></g></svg></span>",
+    "ledtrad": "<p>Välj två punkter där grafen går genom rutkryss. Vilka talpar får du?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter på grafen</p><p>Två av punkterna är \\((0,4)\\) och \\((3,4)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=4\\)</p><p>För \\(x=0\\) ger formeln \\(y=4\\). För \\(x=3\\) ger den \\(y=4\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=4x\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 0. Rätt värde är 4."
+      },
+      {
+        "txt": "\\(y=x+4\\)",
+        "ratt": false,
+        "kommentar": "För x = 3 ger den här formeln y = 7. Rätt värde är 4."
+      },
+      {
+        "txt": "\\(y=4\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=-4\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = −4. Rätt värde är 4."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.694",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Fyll i de båda luckorna i värdetabellen för \\(y=7x+5\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>?</td><td>3</td><td>7</td></tr><tr><th scope=\"row\">y</th><td>12</td><td>19</td><td>26</td><td>?</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=19\\) i formeln</p><p>\\(19=7x+5\\). Det ger \\(7x=14\\), alltså \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=7\\)</p><p>\\(y=7\\cdot 7+5=54\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>7</td></tr><tr><th scope=\"row\">y</th><td>12</td><td>19</td><td>26</td><td>54</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 2 och 54.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      54
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "x när y = 19",
+      "y när x = 7"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.695",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Värdetabellen och grafen beskriver samma funktion. Vilka tal saknas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>0</td><td>?</td><td>10</td></tr></tbody></table><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 331\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,0) och (4,10).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"329\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M110 30v264M134 30v264M158 30v264M182 30v264M206 30v264M230 30v264M110 294.0h120M110 270.0h120M110 246.0h120M110 222.0h120M110 198.0h120M110 174.0h120M110 150.0h120M110 126.0h120M110 102.0h120M110 78.0h120M110 54.0h120M110 30.0h120\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M110 294.0H244 M110 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M245 294.0l-9 -4v8Z M110 13l-4 9h8Z\"/><text x=\"251\" y=\"310.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"125\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M110 294.0L215.60000000000002 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"110\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"134\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"158\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"182\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"206\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"230\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"94\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"94\" y=\"275.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"94\" y=\"251.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"94\" y=\"227.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"94\" y=\"203.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"94\" y=\"179.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"94\" y=\"155.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"94\" y=\"131.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"94\" y=\"107.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"94\" y=\"83.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"94\" y=\"59.0\" text-anchor=\"middle\" fill=\"#193447\" >10</text><text x=\"94\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >11</text></g></svg></span>",
+    "ledtrad": "<p>Börja i den rad där talet är känt. Läs av det andra värdet på grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(y\\) när \\(x=2\\)</p><p>Följ den lodräta linjen vid \\(x=2\\) till grafen. Läs av \\(y=5\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=10\\)</p><p>Följ den vågräta linjen vid \\(y=10\\) till grafen. Läs av \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>0</td><td>5</td><td>10</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5 och 4.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5.0,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 2",
+      "x när y = 10"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.696",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En funktion har formeln \\(y=60-3x\\). Vilka tre tal saknas?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>?</td><td>10</td><td>15</td><td>20</td></tr><tr><th scope=\"row\">y</th><td>60</td><td>45</td><td>30</td><td>?</td><td>?</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=45\\) i formeln</p><p>\\(45=-3x+60\\). Det ger \\(-3x=-15\\), alltså \\(x=5\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=15\\)</p><p>\\(y=-3\\cdot 15+60=15\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=20\\)</p><p>\\(y=-3\\cdot 20+60=0\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>5</td><td>10</td><td>15</td><td>20</td></tr><tr><th scope=\"row\">y</th><td>60</td><td>45</td><td>30</td><td>15</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 5, 15 och 0.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      15,
+      0
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "x när y = 45",
+      "y när x = 15",
+      "y när x = 20"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.697",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Använd grafen för att bestämma \\(x\\) då \\(y=8\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 331\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-1,-1) och (2,8).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"329\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M104 30v264M126 30v264M148 30v264M170 30v264M192 30v264M214 30v264M236 30v264M104 294.0h132M104 272.0h132M104 250.0h132M104 228.0h132M104 206.0h132M104 184.0h132M104 162.0h132M104 140.0h132M104 118.0h132M104 96.0h132M104 74.0h132M104 52.0h132M104 30.0h132\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M104 250.0H250 M148 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M251 250.0l-9 -4v8Z M148 13l-4 9h8Z\"/><text x=\"257\" y=\"266.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"163\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M118.66666666666667 294.0L206.66666666666666 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"104\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"126\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"148\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"170\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"192\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"214\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"236\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"88\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"88\" y=\"277.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"88\" y=\"255.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"88\" y=\"233.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"88\" y=\"211.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"88\" y=\"189.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"88\" y=\"167.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"88\" y=\"145.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"88\" y=\"123.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"88\" y=\"101.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"88\" y=\"79.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"88\" y=\"57.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"88\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >10</text></g></svg></span>",
+    "ledtrad": "<p>Utgå från \\(y\\)-axeln och följ rutnätet fram till grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av talparet</p><p>Vid \\(y=8\\) går grafen genom punkten \\((2,8)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.698",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilka tal ska stå på frågetecknens plats för att värdetabellen och grafen ska beskriva samma funktion?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>?</td><td>−2</td><td>0</td><td>?</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>4</td><td>?</td><td>2</td><td>0</td><td>?</td></tr></tbody></table><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 228\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,4) och (6,-1).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"226\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M32 30v161M55 30v161M78 30v161M101 30v161M124 30v161M147 30v161M170 30v161M193 30v161M216 30v161M239 30v161M262 30v161M285 30v161M308 30v161M32 191.0h276M32 168.0h276M32 145.0h276M32 122.0h276M32 99.0h276M32 76.0h276M32 53.0h276M32 30.0h276\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M32 145.0H322 M147 191V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M323 145.0l-9 -4v8Z M147 13l-4 9h8Z\"/><text x=\"329\" y=\"161.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"162\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M32 41.5L308 179.5\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"32\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"55\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"78\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"101\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"124\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"147\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"170\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"193\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"216\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"239\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"262\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"285\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"308\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"16\" y=\"196.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"16\" y=\"173.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"16\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"16\" y=\"127.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"16\" y=\"104.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"16\" y=\"81.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"16\" y=\"58.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"16\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text></g></svg></span>",
+    "ledtrad": "<p>Börja i den rad där talet är känt. Läs av det andra värdet på grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=4\\)</p><p>Följ den vågräta linjen vid \\(y=4\\) till grafen. Läs av \\(x=-4\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(y\\) när \\(x=-2\\)</p><p>Följ den lodräta linjen vid \\(x=-2\\) till grafen. Läs av \\(y=3\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=0\\)</p><p>Följ den vågräta linjen vid \\(y=0\\) till grafen. Läs av \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(y\\) när \\(x=6\\)</p><p>Följ den lodräta linjen vid \\(x=6\\) till grafen. Läs av \\(y=-1\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−4</td><td>−2</td><td>0</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>4</td><td>3</td><td>2</td><td>0</td><td>−1</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen −4, 3, 4 och −1.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -4,
+      3.0,
+      4,
+      -1.0
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "x när y = 4",
+      "y när x = −2",
+      "x när y = 0",
+      "y när x = 6"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.699",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": true,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>a) Rita graferna till \\(y=2x+1\\) och \\(y=-x+4\\) i samma koordinatsystem.</p><p>b) Läs av grafernas skärningspunkt.</p>",
+    "ledtrad": "<p>Gör en värdetabell för varje funktion. Använd samma skala för båda graferna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Bestäm två punkter på varje linje</p><p>Välj två \\(x\\)-värden för varje funktion.</p></li><li><p class=\"facit-rubrik\">Rita linjen \\(y=2x+1\\)</p><p>Markera \\((0,1)\\) och \\((-1,-1)\\). Dra linjen genom punkterna.</p></li><li><p class=\"facit-rubrik\">Rita linjen \\(y=-x+4\\)</p><p>Markera \\((0,4)\\) och \\((-1,5)\\). Dra linjen genom punkterna.</p></li><li><p class=\"facit-rubrik\">b) Läs av skärningspunkten</p><p>Där linjerna möts är \\(x=1\\) och \\(y=3\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 359\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-1,-1) och (3,7). Rät linje genom (-1,5) och (6,-2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"357\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M79 290.0h182M79 264.0h182M79 238.0h182M79 212.0h182M79 186.0h182M79 160.0h182M79 134.0h182M79 108.0h182M79 82.0h182M79 56.0h182M79 30.0h182\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M79 238.0H275 M105 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M276 238.0l-9 -4v8Z M105 13l-4 9h8Z\"/><text x=\"282\" y=\"254.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"120\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M79 264.0L196.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 340h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"345\" text-anchor=\"middle\" fill=\"#b2371a\" >y = 2x+1</text><path d=\"M79 108.0L261 290.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\" stroke-dasharray=\"8 4\"/><path d=\"M186 340h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\" stroke-dasharray=\"8 4\"/><text x=\"268\" y=\"345\" text-anchor=\"middle\" fill=\"#095e98\" >y = −x+4</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"63\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"63\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"63\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"63\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"63\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"63\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"63\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"63\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"63\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"63\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"63\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graferna skär varandra i \\((1,3)\\).</p></div>",
+    "svarstyp": "figur",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.700",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": true,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>a) Rita linjerna \\(y=3-2x\\) och \\(y=x+6\\) i ett koordinatsystem.</p><p>b) I vilken punkt möts linjerna?</p>",
+    "ledtrad": "<p>Gör en värdetabell för varje funktion. Använd samma skala för båda graferna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Bestäm två punkter på varje linje</p><p>Välj två \\(x\\)-värden för varje funktion.</p></li><li><p class=\"facit-rubrik\">Rita linjen \\(y=-2x+3\\)</p><p>Markera \\((0,3)\\) och \\((-1,5)\\). Dra linjen genom punkterna.</p></li><li><p class=\"facit-rubrik\">Rita linjen \\(y=x+6\\)</p><p>Markera \\((0,6)\\) och \\((-1,5)\\). Dra linjen genom punkterna.</p></li><li><p class=\"facit-rubrik\">b) Läs av skärningspunkten</p><p>Där linjerna möts är \\(x=-1\\) och \\(y=5\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 363\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-2,7) och (3,-3). Rät linje genom (-5,1) och (2,8).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"361\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M62 30v264M86 30v264M110 30v264M134 30v264M158 30v264M182 30v264M206 30v264M230 30v264M254 30v264M278 30v264M62 294.0h216M62 270.0h216M62 246.0h216M62 222.0h216M62 198.0h216M62 174.0h216M62 150.0h216M62 126.0h216M62 102.0h216M62 78.0h216M62 54.0h216M62 30.0h216\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M62 222.0H292 M182 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M293 222.0l-9 -4v8Z M182 13l-4 9h8Z\"/><text x=\"299\" y=\"238.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"197\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M122.0 30.0L254.0 294.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 344h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"349\" text-anchor=\"middle\" fill=\"#b2371a\" >y = −2x+3</text><path d=\"M62 198.0L230.0 30.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\" stroke-dasharray=\"8 4\"/><path d=\"M186 344h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\" stroke-dasharray=\"8 4\"/><text x=\"268\" y=\"349\" text-anchor=\"middle\" fill=\"#095e98\" >y = x+6</text><text x=\"62\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"86\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"110\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"134\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"158\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"182\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"206\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"230\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"254\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"278\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"46\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"46\" y=\"275.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"46\" y=\"251.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"46\" y=\"227.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"46\" y=\"203.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"46\" y=\"179.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"46\" y=\"155.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"46\" y=\"131.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"46\" y=\"107.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"46\" y=\"83.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"46\" y=\"59.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"46\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graferna skär varandra i \\((-1,5)\\).</p></div>",
+    "svarstyp": "figur",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.701",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>För vilket värde på \\(x\\) skär grafen \\(x\\)-axeln?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,6) och (4,-2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M92 30v260M118 30v260M144 30v260M170 30v260M196 30v260M222 30v260M248 30v260M92 290.0h156M92 264.0h156M92 238.0h156M92 212.0h156M92 186.0h156M92 160.0h156M92 134.0h156M92 108.0h156M92 82.0h156M92 56.0h156M92 30.0h156\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M92 212.0H262 M118 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M263 212.0l-9 -4v8Z M118 13l-4 9h8Z\"/><text x=\"269\" y=\"228.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"133\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M105.0 30.0L235.0 290.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"92\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"118\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"144\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"170\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"196\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"222\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"248\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"76\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"76\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"76\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"76\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"76\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"76\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"76\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"76\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"76\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"76\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"76\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span>",
+    "ledtrad": "<p>Utgå från \\(y\\)-axeln och följ rutnätet fram till grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av talparet</p><p>Vid \\(y=0\\) går grafen genom punkten \\((3,0)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.702",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Ett \\(y\\)-värde i tabellen stämmer inte med grafen. Vilket värde ska stå där i stället?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−4</td><td>0</td><td>2</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>−1</td><td>1</td><td>3</td><td>4</td></tr></tbody></table><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 228\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,-1) och (6,4).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"226\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M32 30v161M55 30v161M78 30v161M101 30v161M124 30v161M147 30v161M170 30v161M193 30v161M216 30v161M239 30v161M262 30v161M285 30v161M308 30v161M32 191.0h276M32 168.0h276M32 145.0h276M32 122.0h276M32 99.0h276M32 76.0h276M32 53.0h276M32 30.0h276\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M32 145.0H322 M147 191V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M323 145.0l-9 -4v8Z M147 13l-4 9h8Z\"/><text x=\"329\" y=\"161.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"162\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M32 179.5L308 41.5\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"32\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"55\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"78\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"101\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"124\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"147\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"170\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"193\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"216\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"239\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"262\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"285\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"308\" y=\"216\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"16\" y=\"196.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"16\" y=\"173.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"16\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"16\" y=\"127.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"16\" y=\"104.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"16\" y=\"81.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"16\" y=\"58.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"16\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text></g></svg></span>",
+    "ledtrad": "<p>Kontrollera varje kolumn för sig.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med grafen</p><p>För \\(x=2\\) går linjen genom \\((2,2)\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera hela värdetabellen</p><p>De andra talparen stämmer.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−4</td><td>0</td><td>2</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>−1</td><td>1</td><td>2</td><td>4</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 2.0,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.703",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Grafen hör till en av funktionerna nedan. Vilken?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-2,-4) och (2,8).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M110 30v260M130 30v260M150 30v260M170 30v260M190 30v260M210 30v260M230 30v260M110 290.0h120M110 270.0h120M110 250.0h120M110 230.0h120M110 210.0h120M110 190.0h120M110 170.0h120M110 150.0h120M110 130.0h120M110 110.0h120M110 90.0h120M110 70.0h120M110 50.0h120M110 30.0h120\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M110 210.0H244 M170 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M245 210.0l-9 -4v8Z M170 13l-4 9h8Z\"/><text x=\"251\" y=\"226.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"185\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M130.0 290.0L216.66666666666669 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"110\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"130\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"150\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"170\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"190\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"210\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"230\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"94\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"94\" y=\"275.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"94\" y=\"255.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"94\" y=\"235.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"94\" y=\"215.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"94\" y=\"195.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"94\" y=\"175.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"94\" y=\"155.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"94\" y=\"135.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"94\" y=\"115.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"94\" y=\"95.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"94\" y=\"75.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"94\" y=\"55.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"94\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text></g></svg></span>",
+    "ledtrad": "<p>Välj två punkter där grafen går genom rutkryss. Vilka talpar får du?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter på grafen</p><p>Två av punkterna är \\((0,2)\\) och \\((2,8)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=3x+2\\)</p><p>För \\(x=0\\) ger formeln \\(y=2\\). För \\(x=2\\) ger den \\(y=8\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+2\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=3x+2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=2x+3\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 3. Rätt värde är 2."
+      },
+      {
+        "txt": "\\(y=3x-2\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = −2. Rätt värde är 2."
+      },
+      {
+        "txt": "\\(y=-3x+2\\)",
+        "ratt": false,
+        "kommentar": "För x = 2 ger den här formeln y = −4. Rätt värde är 8."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.704",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Läs av skärningspunkten mellan graferna till \\(y=2x+1\\) och \\(y=-x+7\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 359\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-1,-1) och (3,7). Rät linje genom (-1,8) och (6,1).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"357\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M79 290.0h182M79 264.0h182M79 238.0h182M79 212.0h182M79 186.0h182M79 160.0h182M79 134.0h182M79 108.0h182M79 82.0h182M79 56.0h182M79 30.0h182\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M79 238.0H275 M105 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M276 238.0l-9 -4v8Z M105 13l-4 9h8Z\"/><text x=\"282\" y=\"254.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"120\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M79 264.0L196.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 340h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"345\" text-anchor=\"middle\" fill=\"#b2371a\" >y = 2x+1</text><path d=\"M79 30.0L261 212.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\" stroke-dasharray=\"8 4\"/><path d=\"M186 340h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\" stroke-dasharray=\"8 4\"/><text x=\"268\" y=\"345\" text-anchor=\"middle\" fill=\"#095e98\" >y = −x+7</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"63\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"63\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"63\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"63\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"63\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"63\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"63\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"63\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"63\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"63\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"63\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text></g></svg></span>",
+    "ledtrad": "<p>Läs först av \\(x\\) och sedan \\(y\\) där linjerna möts.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av koordinaterna</p><p>Linjerna möts vid \\(x=2\\). Båda har då värdet \\(y=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,5)\\).</p></div>",
+    "svarstyp": "punkt",
+    "rättSvar": "(2,5)",
+    "tolerans": null,
+    "svarFormat": "punkt"
+  },
+  {
+    "id": "2.705",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": true,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Graferna visar två funktioner. För vilket värde på \\(x\\) är den heldragna grafens \\(y\\)-värde 3 större än den streckade grafens?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 363\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,-2) och (5,8). Rät linje genom (-1,-1) och (6,6).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"361\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M93 30v264M115 30v264M137 30v264M159 30v264M181 30v264M203 30v264M225 30v264M247 30v264M93 294.0h154M93 272.0h154M93 250.0h154M93 228.0h154M93 206.0h154M93 184.0h154M93 162.0h154M93 140.0h154M93 118.0h154M93 96.0h154M93 74.0h154M93 52.0h154M93 30.0h154\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M93 228.0H261 M115 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M262 228.0l-9 -4v8Z M115 13l-4 9h8Z\"/><text x=\"268\" y=\"244.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"130\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M104.0 294.0L236.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 344h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"349\" text-anchor=\"middle\" fill=\"#b2371a\" >y = 2x−2</text><path d=\"M93 250.0L247 96.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\" stroke-dasharray=\"8 4\"/><path d=\"M186 344h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\" stroke-dasharray=\"8 4\"/><text x=\"268\" y=\"349\" text-anchor=\"middle\" fill=\"#095e98\" >y = x</text><text x=\"93\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"115\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"137\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"159\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"181\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"203\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"225\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"247\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"77\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"77\" y=\"277.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"77\" y=\"255.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"77\" y=\"233.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"77\" y=\"211.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"77\" y=\"189.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"77\" y=\"167.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"77\" y=\"145.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"77\" y=\"123.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"77\" y=\"101.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"77\" y=\"79.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"77\" y=\"57.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"77\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text></g></svg></span>",
+    "ledtrad": "<p>Jämför grafernas höjd vid samma \\(x\\)-värde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av avståndet i höjdled</p><p>Vid \\(x=5\\) har den heldragna grafen värdet 8 och den streckade värdet 5.</p></li><li><p class=\"facit-rubrik\">Kontrollera skillnaden</p><p>\\(8-5=3\\). Avståndet ökar med en ruta för varje steg åt höger efter skärningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.706",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilket värde har \\(y\\) där grafen skär \\(y\\)-axeln?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 328\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,-1) och (4,7).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"326\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M54 30v261M83 30v261M112 30v261M141 30v261M170 30v261M199 30v261M228 30v261M257 30v261M286 30v261M54 291.0h232M54 262.0h232M54 233.0h232M54 204.0h232M54 175.0h232M54 146.0h232M54 117.0h232M54 88.0h232M54 59.0h232M54 30.0h232\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M54 233.0H300 M170 291V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M301 233.0l-9 -4v8Z M170 13l-4 9h8Z\"/><text x=\"307\" y=\"249.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"185\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M54 262.0L286 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"54\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"83\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"112\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"141\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"170\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"199\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"228\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"257\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"286\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"38\" y=\"296.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"38\" y=\"267.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"38\" y=\"238.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"38\" y=\"209.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"38\" y=\"180.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"38\" y=\"151.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"38\" y=\"122.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"38\" y=\"93.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"38\" y=\"64.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"38\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span>",
+    "ledtrad": "<p>Utgå från \\(x\\)-axeln och följ rutnätet fram till grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av talparet</p><p>Vid \\(x=0\\) går grafen genom punkten \\((0,3)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.707",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>I vilken punkt skär de två graferna varandra?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 363\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,10) och (5,0). Rät linje genom (0,1) och (7,8).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"361\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M86 30v264M110 30v264M134 30v264M158 30v264M182 30v264M206 30v264M230 30v264M254 30v264M86 294.0h168M86 270.0h168M86 246.0h168M86 222.0h168M86 198.0h168M86 174.0h168M86 150.0h168M86 126.0h168M86 102.0h168M86 78.0h168M86 54.0h168M86 30.0h168\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M86 270.0H268 M86 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M269 270.0l-9 -4v8Z M86 13l-4 9h8Z\"/><text x=\"275\" y=\"286.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"101\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M86 30.0L218.0 294.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 344h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"349\" text-anchor=\"middle\" fill=\"#b2371a\" >y = −2x+10</text><path d=\"M86 246.0L254 78.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\" stroke-dasharray=\"8 4\"/><path d=\"M186 344h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\" stroke-dasharray=\"8 4\"/><text x=\"268\" y=\"349\" text-anchor=\"middle\" fill=\"#095e98\" >y = x+1</text><text x=\"86\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"110\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"134\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"158\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"182\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"206\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"230\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"254\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"70\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"70\" y=\"275.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"70\" y=\"251.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"70\" y=\"227.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"70\" y=\"203.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"70\" y=\"179.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"70\" y=\"155.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"70\" y=\"131.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"70\" y=\"107.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"70\" y=\"83.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"70\" y=\"59.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"70\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >10</text></g></svg></span>",
+    "ledtrad": "<p>Läs först av \\(x\\) och sedan \\(y\\) där linjerna möts.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av koordinaterna</p><p>Linjerna möts vid \\(x=3\\). Båda har då värdet \\(y=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,4)\\).</p></div>",
+    "svarstyp": "punkt",
+    "rättSvar": "(3,4)",
+    "tolerans": null,
+    "svarFormat": "punkt"
+  },
+  {
+    "id": "2.708",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Priset för att beställa foton består av en fast avgift och ett pris per bild.</p><p>Formeln är \\(y=2x+b\\), där \\(x\\) är antalet bilder och \\(y\\) priset i kronor. Bestäm \\(b\\) med hjälp av värdetabellen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>5</td><td>15</td></tr><tr><th scope=\"row\">y</th><td>28</td><td>48</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in antalet bilder och priset från samma kolumn.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd den första beställningen</p><p>\\(28=2\\cdot5+b\\) ger \\(b=28-10=18\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera den andra beställningen</p><p>\\(2\\cdot15+18=48\\), vilket stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=18\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 18,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.709",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vid en föreställning finns \\(y\\) biljetter kvar efter \\(x\\) timmar. Vilken funktion stämmer med alla värden i tabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>3</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>140</td><td>100</td><td>40</td></tr></tbody></table>",
+    "ledtrad": "<p>Pröva ett talpar i taget. Kontrollera även nästa kolumn om flera funktioner passar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av värdetabellen</p><p>Två av punkterna är \\((1,140)\\) och \\((6,40)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=-20x+160\\)</p><p>För \\(x=1\\) ger formeln \\(y=140\\). För \\(x=6\\) ger den \\(y=40\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-20x+160\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=-20x+160\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=20x+160\\)",
+        "ratt": false,
+        "kommentar": "För x = 1 ger den här formeln y = 180. Rätt värde är 140."
+      },
+      {
+        "txt": "\\(y=-10x+160\\)",
+        "ratt": false,
+        "kommentar": "För x = 1 ger den här formeln y = 150. Rätt värde är 140."
+      },
+      {
+        "txt": "\\(y=-20x+140\\)",
+        "ratt": false,
+        "kommentar": "För x = 1 ger den här formeln y = 120. Rätt värde är 140."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.710",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Det kostar \\(y\\) kr att hyra ett skåp i \\(x\\) hela timmar. Fyll i värdetabellen för \\(y=10+5x\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>15</td><td>?</td><td>?</td><td>30</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=5\\cdot 2+10=20\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=5\\cdot 3+10=25\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>15</td><td>20</td><td>25</td><td>30</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 20 och 25.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      20,
+      25
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 2",
+      "y när x = 3"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.711",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "resonemang",
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En träbit torkar. Efter \\(x\\) dygn är längden \\(y\\) mm enligt formeln \\(y=80-2x\\).</p><p>Ett värde i den undre raden har skrivits av fel. Vilket är det rätta värdet?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>80</td><td>76</td><td>73</td><td>68</td></tr></tbody></table>",
+    "ledtrad": "<p>Kontrollera varje kolumn för sig.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna de rätta värdena</p><p>För \\(x=4\\) ger formeln \\(y=-2\\cdot 4+80=72\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera hela värdetabellen</p><p>De andra talparen stämmer.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>80</td><td>76</td><td>72</td><td>68</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72.</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 72,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.712",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En färja tar 48 passagerare per tur. Om färjan är full varje gång har \\(y=48x\\) passagerare åkt med efter \\(x\\) turer.</p><p>Vilka tal saknas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>48</td><td>?</td><td>?</td><td>192</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\)</p><p>\\(y=48\\cdot 2=96\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=48\\cdot 3=144\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>48</td><td>96</td><td>144</td><td>192</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 96 och 144.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      96,
+      144
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 2",
+      "y när x = 3"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.713",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En funktion beskrivs med formeln \\(y=3x+1\\).</p><p>a) Beräkna \\(y\\) då \\(x=5\\).</p><p>b) Bestäm \\(x\\) så att \\(y=31\\).</p>",
+    "ledtrad": "<p>Byt ut \\(x\\) mot det givna talet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><p>\\(y=3\\cdot 5+1=16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=16\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=31\\)</p><p>\\(3x+1=31\\).</p></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><p>\\(3x=30\\) ger \\(x=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\).</p></div></div></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      16,
+      10
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>En funktion beskrivs med formeln \\(y=3x+1\\).</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>En funktion beskrivs med formeln \\(y=3x+1\\).</p><p>Beräkna \\(y\\) då \\(x=5\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\)</p><p>\\(y=3\\cdot 5+1=16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=16\\).</p></div>",
+        "ledtrad": "<p>Byt ut \\(x\\) mot det givna talet.</p>",
+        "traningsniva": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      },
+      {
+        "etikett": "b",
+        "t": "<p>En funktion beskrivs med formeln \\(y=3x+1\\).</p><p>Bestäm \\(x\\) så att \\(y=31\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=31\\)</p><p>\\(3x+1=31\\).</p></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><p>\\(3x=30\\) ger \\(x=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\).</p></div>",
+        "ledtrad": "<p>Sätt in det givna värdet på \\(y\\) och lös ekvationen.</p>",
+        "traningsniva": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      }
+    ]
+  },
+  {
+    "id": "2.714",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan text, graf och tabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "3/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>En funktion beskrivs med orden ”\\(y\\) är 10 minus \\(x\\).”</p><p>a) Beskriv funktionen med en formel.</p><p>b) Gör en värdetabell för \\(x=0, 2, 4\\) och \\(6\\).</p><p>c) Rita grafen för \\(0\\le x\\le 10\\).</p>",
+    "ledtrad": "<p>Börja med att skriva vad du gör med \\(x\\) för att få \\(y\\). Varje kolumn i tabellen ger en punkt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Skriv formeln</p><p>Utgå från 10 och subtrahera \\(x\\). Formeln är \\(y=-x+10\\).</p></li><li><p class=\"facit-rubrik\">b) Beräkna värdena</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=2\\) får vi \\(y=-2+10=8\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>10</td><td>8</td><td>6</td><td>4</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Rita grafen</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,10) och (10,0).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M40 30v260M66 30v260M92 30v260M118 30v260M144 30v260M170 30v260M196 30v260M222 30v260M248 30v260M274 30v260M300 30v260M40 290.0h260M40 264.0h260M40 238.0h260M40 212.0h260M40 186.0h260M40 160.0h260M40 134.0h260M40 108.0h260M40 82.0h260M40 56.0h260M40 30.0h260\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M40 290.0H314 M40 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M315 290.0l-9 -4v8Z M40 13l-4 9h8Z\"/><text x=\"321\" y=\"306.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"55\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M40 30.0L300 290.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"40\" cy=\"30.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"92\" cy=\"82.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"144\" cy=\"134.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"196\" cy=\"186.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"40\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"66\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"92\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"118\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"144\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"170\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"196\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"222\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"248\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"274\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"300\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >10</text><text x=\"24\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"24\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"24\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"24\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"24\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"24\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"24\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"24\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"24\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"24\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"24\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >10</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=-x+10\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
+    "svarstyp": "figur",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.715",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En funktion beskrivs med formeln \\(y=20+35x\\).</p><p>Vilka tal saknas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>4</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>55</td><td>90</td><td>?</td><td>300</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><p>\\(y=35\\cdot 4+20=160\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=300\\) i formeln</p><p>\\(300=35x+20\\). Det ger \\(35x=280\\), alltså \\(x=8\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>4</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>55</td><td>90</td><td>160</td><td>300</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 160 och 8.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      160,
+      8
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 4",
+      "x när y = 300"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.716",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Grafen och värdetabellen hör till samma funktion. Rita av tabellen och fyll i de tal som saknas.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>?</td><td>0</td><td>?</td><td>4</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>−3</td><td>?</td><td>0</td><td>?</td><td>2</td></tr></tbody></table><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 251\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,-3) och (6,2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"249\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M32 30v184M55 30v184M78 30v184M101 30v184M124 30v184M147 30v184M170 30v184M193 30v184M216 30v184M239 30v184M262 30v184M285 30v184M308 30v184M32 214.0h276M32 191.0h276M32 168.0h276M32 145.0h276M32 122.0h276M32 99.0h276M32 76.0h276M32 53.0h276M32 30.0h276\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M32 122.0H322 M147 214V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M323 122.0l-9 -4v8Z M147 13l-4 9h8Z\"/><text x=\"329\" y=\"138.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"162\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M32 202.5L308 64.5\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"32\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"55\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"78\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"101\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"124\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"147\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"170\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"193\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"216\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"239\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"262\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"285\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"308\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"16\" y=\"219.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"16\" y=\"196.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"16\" y=\"173.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"16\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"16\" y=\"127.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"16\" y=\"104.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"16\" y=\"81.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"16\" y=\"58.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"16\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text></g></svg></span>",
+    "ledtrad": "<p>Börja i den rad där talet är känt. Läs av det andra värdet på grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=-3\\)</p><p>Följ den vågräta linjen vid \\(y=-3\\) till grafen. Läs av \\(x=-4\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(y\\) när \\(x=0\\)</p><p>Följ den lodräta linjen vid \\(x=0\\) till grafen. Läs av \\(y=-1\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=0\\)</p><p>Följ den vågräta linjen vid \\(y=0\\) till grafen. Läs av \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(y\\) när \\(x=4\\)</p><p>Följ den lodräta linjen vid \\(x=4\\) till grafen. Läs av \\(y=1\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=2\\)</p><p>Följ den vågräta linjen vid \\(y=2\\) till grafen. Läs av \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−4</td><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>−3</td><td>−1</td><td>0</td><td>1</td><td>2</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen −4, −1, 2, 1 och 6.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -4,
+      -1.0,
+      2,
+      1.0,
+      6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "x när y = −3",
+      "y när x = 0",
+      "x när y = 0",
+      "y när x = 4",
+      "x när y = 2"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.717",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Värdetabellen hör till en av följande funktioner. Vilken?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>3</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>4</td><td>10</td><td>16</td></tr></tbody></table>",
+    "ledtrad": "<p>Pröva ett talpar i taget. Kontrollera även nästa kolumn om flera funktioner passar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av värdetabellen</p><p>Två av punkterna är \\((1,4)\\) och \\((5,16)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=3x+1\\)</p><p>För \\(x=1\\) ger formeln \\(y=4\\). För \\(x=5\\) ger den \\(y=16\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+1\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=x+3\\)",
+        "ratt": false,
+        "kommentar": "För x = 3 ger den här formeln y = 6. Rätt värde är 10."
+      },
+      {
+        "txt": "\\(y=-x+5\\)",
+        "ratt": false,
+        "kommentar": "För x = 3 ger den här formeln y = 2. Rätt värde är 10."
+      },
+      {
+        "txt": "\\(y=3x+1\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=2x+2\\)",
+        "ratt": false,
+        "kommentar": "För x = 3 ger den här formeln y = 8. Rätt värde är 10."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.718",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilken av funktionerna nedan hör till grafen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,-3) och (4,5).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M79 290.0h182M79 264.0h182M79 238.0h182M79 212.0h182M79 186.0h182M79 160.0h182M79 134.0h182M79 108.0h182M79 82.0h182M79 56.0h182M79 30.0h182\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M79 186.0H275 M131 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M276 186.0l-9 -4v8Z M131 13l-4 9h8Z\"/><text x=\"282\" y=\"202.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"146\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M118.0 290.0L248.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"63\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"63\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"63\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"63\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"63\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"63\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"63\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"63\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"63\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"63\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"63\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text></g></svg></span>",
+    "ledtrad": "<p>Välj två punkter där grafen går genom rutkryss. Vilka talpar får du?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter på grafen</p><p>Två av punkterna är \\((0,-3)\\) och \\((2,1)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=2x-3\\)</p><p>För \\(x=0\\) ger formeln \\(y=-3\\). För \\(x=2\\) ger den \\(y=1\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-3\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=x-1\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = −1. Rätt värde är −3."
+      },
+      {
+        "txt": "\\(y=2x-3\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=-3x+2\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 2. Rätt värde är −3."
+      },
+      {
+        "txt": "\\(y=x+2\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 2. Rätt värde är −3."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.719",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": true,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>a) Rita graferna till \\(y=x+1\\) och \\(y=2x+1\\) i samma koordinatsystem.</p><p>b) Läs av grafernas skärningspunkt.</p>",
+    "ledtrad": "<p>Gör en värdetabell för varje funktion. Använd samma skala för båda graferna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Bestäm två punkter på varje linje</p><p>Välj två \\(x\\)-värden för varje funktion.</p></li><li><p class=\"facit-rubrik\">Rita linjen \\(y=x+1\\)</p><p>Markera \\((0,1)\\) och \\((-1,0)\\). Dra linjen genom punkterna.</p></li><li><p class=\"facit-rubrik\">Rita linjen \\(y=2x+1\\)</p><p>Markera \\((0,1)\\) och \\((-1,-1)\\). Dra linjen genom punkterna.</p></li><li><p class=\"facit-rubrik\">b) Läs av skärningspunkten</p><p>Där linjerna möts är \\(x=-0\\) och \\(y=1\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 359\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,-3) och (5,6). Rät linje genom (-2,-3) och (2,5).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"357\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M53 30v260M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M287 30v260M53 290.0h234M53 264.0h234M53 238.0h234M53 212.0h234M53 186.0h234M53 160.0h234M53 134.0h234M53 108.0h234M53 82.0h234M53 56.0h234M53 30.0h234\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M53 186.0H301 M157 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M302 186.0l-9 -4v8Z M157 13l-4 9h8Z\"/><text x=\"308\" y=\"202.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"172\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M53 264.0L287 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 340h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"345\" text-anchor=\"middle\" fill=\"#b2371a\" >y = x+1</text><path d=\"M92.0 290.0L222.0 30.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\" stroke-dasharray=\"8 4\"/><path d=\"M186 340h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\" stroke-dasharray=\"8 4\"/><text x=\"268\" y=\"345\" text-anchor=\"middle\" fill=\"#095e98\" >y = 2x+1</text><text x=\"53\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"287\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"37\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"37\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"37\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"37\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"37\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"37\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"37\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"37\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"37\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"37\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"37\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graferna skär varandra i \\((-0,1)\\).</p></div>",
+    "svarstyp": "figur",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.720",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "resonemang",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>Utgå från funktionen \\(y=-3x-2\\). Visa utan att rita grafen hur du bestämmer skärningspunkten med</p><p>a) \\(y\\)-axeln</p><p>b) \\(x\\)-axeln.</p>",
+    "ledtrad": "<p>Vilken koordinat är noll på respektive axel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) På \\(y\\)-axeln är \\(x=0\\)</p><p>\\(y=-3\\cdot 0-2=-2\\). Punkten är \\((0,-2)\\).</p></li><li><p class=\"facit-rubrik\">b) På \\(x\\)-axeln är \\(y=0\\)</p><p>\\(-3x-2=0\\) ger \\(-3x=2\\). Dividera med \\(-3\\) för att få \\(x=-\\frac{2}{3}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\((0,-2)\\). b) \\((-\\frac{2}{3},0)\\).</p></div>",
+    "svarstyp": "resonemang",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.721",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan text, graf och tabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "3/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>Om det tar \\(x\\) sekunder från blixten till åskknallen är avståndet till blixten ungefär \\(y\\) km, där \\(y=\\frac{x}{3}\\).</p><p>a) Hur långt bort är blixten om det tar 12 sekunder innan du hör åskan?</p><p>b) Gör en värdetabell för \\(x=0\\), \\(3\\), \\(6\\) och \\(9\\).</p><p>c) Rita grafen för \\(0\\le x\\le 12\\).</p>",
+    "ledtrad": "<p>Dela tiden i sekunder med 3. Sätt ut tiden på den vågräta axeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Sätt \\(x=12\\)</p><p>Avståndet blir \\(12/3=4\\) km.</p></li><li><p class=\"facit-rubrik\">b) Dela varje tid med 3</p><p>För till exempel 6 s är avståndet \\(6/3=2\\) km.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x (s)</th><td>0</td><td>3</td><td>6</td><td>9</td></tr><tr><th scope=\"row\">y (km)</th><td>0</td><td>1</td><td>2</td><td>3</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Rita grafen</p><p>Markera talparen och dra linjen från \\((0,0)\\) till \\((12,4)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 182\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (0,0) och (12,4).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"180\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M32 30v115M55 30v115M78 30v115M101 30v115M124 30v115M147 30v115M170 30v115M193 30v115M216 30v115M239 30v115M262 30v115M285 30v115M308 30v115M32 145.0h276M32 122.0h276M32 99.0h276M32 76.0h276M32 53.0h276M32 30.0h276\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M32 145.0H322 M32 145V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M323 145.0l-9 -4v8Z M32 13l-4 9h8Z\"/><text x=\"329\" y=\"161.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"47\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M32 145.0L308 53.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"32\" cy=\"145.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"101\" cy=\"122.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"170\" cy=\"99.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"239\" cy=\"76.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"308\" cy=\"53.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"32\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"55\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"78\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"101\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"124\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"147\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"170\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"193\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"216\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"239\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >9</text><text x=\"262\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >10</text><text x=\"285\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >11</text><text x=\"308\" y=\"170\" text-anchor=\"middle\" fill=\"#193447\" >12</text><text x=\"16\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"16\" y=\"127.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"16\" y=\"104.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"16\" y=\"81.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"16\" y=\"58.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"16\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Ungefär 4 km. b) och c) Se värdetabellen och grafen ovan.</p></div>",
+    "svarstyp": "figur",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.722",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En rät linje har formeln \\(y=2x+5\\).</p><p>a) Beräkna \\(y\\) då \\(x=0\\).</p><p>b) Bestäm \\(x\\) så att \\(y=13\\).</p>",
+    "ledtrad": "<p>Byt ut \\(x\\) mot det givna talet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=2\\cdot 0+5=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=13\\)</p><p>\\(2x+5=13\\).</p></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><p>\\(2x=8\\) ger \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div></div></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      5,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>En rät linje har formeln \\(y=2x+5\\).</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>En rät linje har formeln \\(y=2x+5\\).</p><p>Beräkna \\(y\\) då \\(x=0\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=0\\)</p><p>\\(y=2\\cdot 0+5=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\).</p></div>",
+        "ledtrad": "<p>Byt ut \\(x\\) mot det givna talet.</p>",
+        "traningsniva": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      },
+      {
+        "etikett": "b",
+        "t": "<p>En rät linje har formeln \\(y=2x+5\\).</p><p>Bestäm \\(x\\) så att \\(y=13\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=13\\)</p><p>\\(2x+5=13\\).</p></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><p>\\(2x=8\\) ger \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div>",
+        "ledtrad": "<p>Sätt in det givna värdet på \\(y\\) och lös ekvationen.</p>",
+        "traningsniva": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      }
+    ]
+  },
+  {
+    "id": "2.723",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från ord till formel",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>”\\(y\\) är hälften av \\(x\\).”</p><p>Skriv en formel som beskriver funktionen.</p>",
+    "ledtrad": "<p>Hur räknar du ut hälften av ett tal?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela \\(x\\) med 2</p><p>Hälften av ett tal är talet delat med 2. Därför är \\(y=\\frac{x}{2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=0{,}5x\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "0.5*x",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.724",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilket värde har \\(y\\) när \\(x=-2\\)? Läs av i grafen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 328\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,6) och (5,-3).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"326\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M39 30v261M68 30v261M97 30v261M126 30v261M155 30v261M184 30v261M213 30v261M242 30v261M271 30v261M300 30v261M39 291.0h261M39 262.0h261M39 233.0h261M39 204.0h261M39 175.0h261M39 146.0h261M39 117.0h261M39 88.0h261M39 59.0h261M39 30.0h261\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M39 204.0H314 M155 291V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M315 204.0l-9 -4v8Z M155 13l-4 9h8Z\"/><text x=\"321\" y=\"220.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"170\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M39 30.0L300 291.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"39\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"68\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"97\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"126\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"155\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"184\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"213\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"242\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"271\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"300\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"23\" y=\"296.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"23\" y=\"267.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"23\" y=\"238.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"23\" y=\"209.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"23\" y=\"180.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"23\" y=\"151.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"23\" y=\"122.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"23\" y=\"93.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"23\" y=\"64.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"23\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text></g></svg></span>",
+    "ledtrad": "<p>Utgå från \\(x\\)-axeln och följ rutnätet fram till grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av talparet</p><p>Vid \\(x=-2\\) går grafen genom punkten \\((-2,4)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.725",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Gör klart värdetabellen med hjälp av grafen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>0</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>?</td><td>−3</td><td>?</td><td>?</td></tr></tbody></table><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 328\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-2,-5) och (6,3).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"326\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M39 30v261M68 30v261M97 30v261M126 30v261M155 30v261M184 30v261M213 30v261M242 30v261M271 30v261M300 30v261M39 291.0h261M39 262.0h261M39 233.0h261M39 204.0h261M39 175.0h261M39 146.0h261M39 117.0h261M39 88.0h261M39 59.0h261M39 30.0h261\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M39 146.0H314 M126 291V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M315 146.0l-9 -4v8Z M126 13l-4 9h8Z\"/><text x=\"321\" y=\"162.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"141\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M68.0 291.0L300 59.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"39\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"68\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"97\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"126\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"155\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"184\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"213\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"242\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"271\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"300\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"23\" y=\"296.0\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"23\" y=\"267.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"23\" y=\"238.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"23\" y=\"209.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"23\" y=\"180.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"23\" y=\"151.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"23\" y=\"122.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"23\" y=\"93.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"23\" y=\"64.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"23\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text></g></svg></span>",
+    "ledtrad": "<p>Börja i den rad där talet är känt. Läs av det andra värdet på grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(y\\) när \\(x=-1\\)</p><p>Följ den lodräta linjen vid \\(x=-1\\) till grafen. Läs av \\(y=-4\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(y\\) när \\(x=2\\)</p><p>Följ den lodräta linjen vid \\(x=2\\) till grafen. Läs av \\(y=-1\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(y\\) när \\(x=4\\)</p><p>Följ den lodräta linjen vid \\(x=4\\) till grafen. Läs av \\(y=1\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>0</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>−4</td><td>−3</td><td>−1</td><td>1</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen −4, −1 och 1.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -4,
+      -1,
+      1
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = −1",
+      "y när x = 2",
+      "y när x = 4"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.726",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilken formel beskriver funktionen i figuren?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 331\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-3,6) och (6,-3).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"329\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M62 30v264M86 30v264M110 30v264M134 30v264M158 30v264M182 30v264M206 30v264M230 30v264M254 30v264M278 30v264M62 294.0h216M62 270.0h216M62 246.0h216M62 222.0h216M62 198.0h216M62 174.0h216M62 150.0h216M62 126.0h216M62 102.0h216M62 78.0h216M62 54.0h216M62 30.0h216\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M62 198.0H292 M134 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M293 198.0l-9 -4v8Z M134 13l-4 9h8Z\"/><text x=\"299\" y=\"214.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"149\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M62 54.0L278 270.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"62\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"86\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"110\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"134\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"158\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"182\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"206\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"230\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"254\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"278\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"46\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"46\" y=\"275.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"46\" y=\"251.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"46\" y=\"227.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"46\" y=\"203.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"46\" y=\"179.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"46\" y=\"155.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"46\" y=\"131.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"46\" y=\"107.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"46\" y=\"83.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"46\" y=\"59.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"46\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span>",
+    "ledtrad": "<p>Välj två punkter där grafen går genom rutkryss. Vilka talpar får du?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter på grafen</p><p>Två av punkterna är \\((0,3)\\) och \\((3,0)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=-x+3\\)</p><p>För \\(x=0\\) ger formeln \\(y=3\\). För \\(x=3\\) ger den \\(y=0\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-x+3\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=-x+3\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=x-3\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = −3. Rätt värde är 3."
+      },
+      {
+        "txt": "\\(y=x+3\\)",
+        "ratt": false,
+        "kommentar": "För x = 3 ger den här formeln y = 6. Rätt värde är 0."
+      },
+      {
+        "txt": "\\(y=3x+1\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 1. Rätt värde är 3."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.727",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan text, graf och tabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "3/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>”\\(y\\) är två mer än \\(x\\).”</p><p>a) Beskriv funktionen med en formel.</p><p>b) Gör en värdetabell för \\(x=-2, 0, 1\\) och \\(3\\).</p><p>c) Rita grafen.</p>",
+    "ledtrad": "<p>Börja med att skriva vad du gör med \\(x\\) för att få \\(y\\). Varje kolumn i tabellen ger en punkt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Skriv formeln</p><p>Addera 2 till \\(x\\). Formeln är \\(y=x+2\\).</p></li><li><p class=\"facit-rubrik\">b) Beräkna värdena</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=0\\) får vi \\(y=0+2=2\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>0</td><td>1</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>0</td><td>2</td><td>3</td><td>5</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Rita grafen</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,-2) och (5,7).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M53 30v260M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M287 30v260M53 290.0h234M53 264.0h234M53 238.0h234M53 212.0h234M53 186.0h234M53 160.0h234M53 134.0h234M53 108.0h234M53 82.0h234M53 56.0h234M53 30.0h234\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M53 212.0H301 M157 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M302 212.0l-9 -4v8Z M157 13l-4 9h8Z\"/><text x=\"308\" y=\"228.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"172\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M53 264.0L287 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"105\" cy=\"212.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"157\" cy=\"160.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"183\" cy=\"134.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"235\" cy=\"82.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"53\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"287\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"37\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"37\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"37\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"37\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"37\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"37\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"37\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"37\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"37\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"37\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"37\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=x+2\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
+    "svarstyp": "figur",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.728",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilka tal saknas i värdetabellen för funktionen \\(y=x-6\\)?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>−6</td><td>−4</td><td>?</td><td>0</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><p>\\(y=4-6=-2\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=0\\) i formeln</p><p>\\(0=x-6\\). Det ger \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>−6</td><td>−4</td><td>−2</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen −2 och 6.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -2,
+      6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "y när x = 4",
+      "x när y = 0"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.729",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan text, graf och tabell",
+    "traningsniva": 1,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>På en loppmarknad kostar alla böcker lika mycket. Värdetabellen visar priset \\(y\\) kr för \\(x\\) böcker.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>8</td><td>16</td><td>24</td><td>32</td><td>40</td></tr></tbody></table><p>a) Vad kostar fyra böcker?</p><p>b) Hur många böcker får du för 24 kr?</p>",
+    "ledtrad": "<p>Leta upp 4 i den övre raden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(y\\) vid \\(x=4\\)</p><p>I samma kolumn som 4 står 32.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 kr.</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(x\\) vid \\(y=24\\)</p><p>Ovanför 24 står 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 böcker.</p></div></div></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      32,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>På en loppmarknad kostar alla böcker lika mycket. Värdetabellen visar priset \\(y\\) kr för \\(x\\) böcker.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>8</td><td>16</td><td>24</td><td>32</td><td>40</td></tr></tbody></table>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>På en loppmarknad kostar alla böcker lika mycket. Värdetabellen visar priset \\(y\\) kr för \\(x\\) böcker.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>8</td><td>16</td><td>24</td><td>32</td><td>40</td></tr></tbody></table><p>Vad kostar fyra böcker?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(y\\) vid \\(x=4\\)</p><p>I samma kolumn som 4 står 32.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 kr.</p></div>",
+        "ledtrad": "<p>Leta upp 4 i den övre raden.</p>",
+        "traningsniva": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      },
+      {
+        "etikett": "b",
+        "t": "<p>På en loppmarknad kostar alla böcker lika mycket. Värdetabellen visar priset \\(y\\) kr för \\(x\\) böcker.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>8</td><td>16</td><td>24</td><td>32</td><td>40</td></tr></tbody></table><p>Hur många böcker får du för 24 kr?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(x\\) vid \\(y=24\\)</p><p>Ovanför 24 står 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 böcker.</p></div>",
+        "ledtrad": "<p>Leta efter 24 i prisraden.</p>",
+        "traningsniva": 1,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      }
+    ],
+    "svarEnhet": [
+      "kr",
+      "böcker"
+    ]
+  },
+  {
+    "id": "2.730",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En värdetabell ska göras till funktionen \\(y=4-3x\\).</p><p>a) Beräkna \\(y\\) då \\(x=-2\\).</p><p>b) Bestäm \\(x\\) så att \\(y=-8\\).</p>",
+    "ledtrad": "<p>Byt ut \\(x\\) mot det givna talet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\)</p><p>\\(y=-3\\cdot (-2)+4=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=-8\\)</p><p>\\(-3x+4=-8\\).</p></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><p>\\(-3x=-12\\) ger \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div></div></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      10,
+      4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>En värdetabell ska göras till funktionen \\(y=4-3x\\).</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>En värdetabell ska göras till funktionen \\(y=4-3x\\).</p><p>Beräkna \\(y\\) då \\(x=-2\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=-2\\)</p><p>\\(y=-3\\cdot (-2)+4=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10\\).</p></div>",
+        "ledtrad": "<p>Byt ut \\(x\\) mot det givna talet.</p>",
+        "traningsniva": 2,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      },
+      {
+        "etikett": "b",
+        "t": "<p>En värdetabell ska göras till funktionen \\(y=4-3x\\).</p><p>Bestäm \\(x\\) så att \\(y=-8\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(y=-8\\)</p><p>\\(-3x+4=-8\\).</p></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><p>\\(-3x=-12\\) ger \\(x=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div>",
+        "ledtrad": "<p>Sätt in det givna värdet på \\(y\\) och lös ekvationen.</p>",
+        "traningsniva": 2,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      }
+    ]
+  },
+  {
+    "id": "2.731",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Till vilken av funktionerna hör värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−4</td><td>0</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>0</td><td>2</td><td>5</td></tr></tbody></table>",
+    "ledtrad": "<p>Pröva ett talpar i taget. Kontrollera även nästa kolumn om flera funktioner passar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av värdetabellen</p><p>Två av punkterna är \\((-4,0)\\) och \\((6,5)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=0{,}5x+2\\)</p><p>För \\(x=-4\\) ger formeln \\(y=0\\). För \\(x=6\\) ger den \\(y=5\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=0{,}5x+2\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=2x\\)",
+        "ratt": false,
+        "kommentar": "För x = −4 ger den här formeln y = −8. Rätt värde är 0."
+      },
+      {
+        "txt": "\\(y=0{,}5x\\)",
+        "ratt": false,
+        "kommentar": "För x = −4 ger den här formeln y = −2. Rätt värde är 0."
+      },
+      {
+        "txt": "\\(y=0{,}5x+2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=-0{,}5x+2\\)",
+        "ratt": false,
+        "kommentar": "För x = −4 ger den här formeln y = 4. Rätt värde är 0."
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.732",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Använd grafen för att bestämma de tre tal som saknas i värdetabellen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>?</td><td>0</td><td>1</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>−5</td><td>?</td><td>−1</td><td>3</td></tr></tbody></table><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 331\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-1,-5) och (4,5).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"329\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M86 30v264M110 30v264M134 30v264M158 30v264M182 30v264M206 30v264M230 30v264M254 30v264M86 294.0h168M86 270.0h168M86 246.0h168M86 222.0h168M86 198.0h168M86 174.0h168M86 150.0h168M86 126.0h168M86 102.0h168M86 78.0h168M86 54.0h168M86 30.0h168\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M86 150.0H268 M134 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M269 150.0l-9 -4v8Z M134 13l-4 9h8Z\"/><text x=\"275\" y=\"166.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"149\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M98.0 294.0L230.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"86\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"110\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"134\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"158\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"182\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"206\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"230\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"254\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"70\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−6</text><text x=\"70\" y=\"275.0\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"70\" y=\"251.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"70\" y=\"227.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"70\" y=\"203.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"70\" y=\"179.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"70\" y=\"155.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"70\" y=\"131.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"70\" y=\"107.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"70\" y=\"83.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"70\" y=\"59.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"70\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text></g></svg></span>",
+    "ledtrad": "<p>Börja i den rad där talet är känt. Läs av det andra värdet på grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=-5\\)</p><p>Följ den vågräta linjen vid \\(y=-5\\) till grafen. Läs av \\(x=-1\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(y\\) när \\(x=0\\)</p><p>Följ den lodräta linjen vid \\(x=0\\) till grafen. Läs av \\(y=-3\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=3\\)</p><p>Följ den vågräta linjen vid \\(y=3\\) till grafen. Läs av \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>0</td><td>1</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>−5</td><td>−3</td><td>−1</td><td>3</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen −1, −3 och 3.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      -3,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "x när y = −5",
+      "y när x = 0",
+      "x när y = 3"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.733",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Grafen visar en linjär funktion. Beskriv funktionen med en formel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 331\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-2,7) och (4,-5).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"329\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M82 30v264M104 30v264M126 30v264M148 30v264M170 30v264M192 30v264M214 30v264M236 30v264M258 30v264M82 294.0h176M82 272.0h176M82 250.0h176M82 228.0h176M82 206.0h176M82 184.0h176M82 162.0h176M82 140.0h176M82 118.0h176M82 96.0h176M82 74.0h176M82 52.0h176M82 30.0h176\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M82 184.0H272 M148 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M273 184.0l-9 -4v8Z M148 13l-4 9h8Z\"/><text x=\"279\" y=\"200.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"163\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M104.0 30.0L236.0 294.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"82\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"104\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"126\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"148\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"170\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"192\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"214\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"236\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"258\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"66\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"66\" y=\"277.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"66\" y=\"255.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"66\" y=\"233.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"66\" y=\"211.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"66\" y=\"189.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"66\" y=\"167.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"66\" y=\"145.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"66\" y=\"123.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"66\" y=\"101.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"66\" y=\"79.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"66\" y=\"57.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"66\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span>",
+    "ledtrad": "<p>Var skär grafen \\(y\\)-axeln? Vad händer med \\(y\\) när du går en ruta åt höger?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av grafen vid \\(x=0\\)</p><p>Linjen skär \\(y\\)-axeln i \\((0,3)\\).</p></li><li><p class=\"facit-rubrik\">Gå ett steg åt höger</p><p>Då går linjen ned två steg till \\((1,1)\\). För varje steg minskar \\(y\\) med 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x+3\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "-2*x+3",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.734",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan text, graf och tabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "3/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>En funktion beskrivs med orden ”Dela \\(x\\) med två och dra sedan bort ett.”</p><p>a) Beskriv funktionen med en formel.</p><p>b) Gör en värdetabell för \\(x=-4, 0, 2\\) och \\(6\\).</p><p>c) Rita grafen.</p>",
+    "ledtrad": "<p>Börja med att skriva vad du gör med \\(x\\) för att få \\(y\\). Varje kolumn i tabellen ger en punkt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Skriv formeln</p><p>Först får vi \\(\\frac{x}{2}\\). Sedan drar vi bort 1. Formeln är \\(y=0{,}5x-1\\).</p></li><li><p class=\"facit-rubrik\">b) Beräkna värdena</p><p>Sätt in ett \\(x\\)-värde i taget. För \\(x=0\\) får vi \\(y=0{,}5\\cdot 0-1=-1\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−4</td><td>0</td><td>2</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>−3</td><td>−1</td><td>0</td><td>2</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">c) Rita grafen</p><p>Markera talparen i koordinatsystemet och dra en rät linje genom punkterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 251\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-4,-3) och (6,2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"249\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M32 30v184M55 30v184M78 30v184M101 30v184M124 30v184M147 30v184M170 30v184M193 30v184M216 30v184M239 30v184M262 30v184M285 30v184M308 30v184M32 214.0h276M32 191.0h276M32 168.0h276M32 145.0h276M32 122.0h276M32 99.0h276M32 76.0h276M32 53.0h276M32 30.0h276\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M32 122.0H322 M147 214V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M323 122.0l-9 -4v8Z M147 13l-4 9h8Z\"/><text x=\"329\" y=\"138.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"162\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M32 202.5L308 64.5\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><circle cx=\"55\" cy=\"191.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"147\" cy=\"145.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"193\" cy=\"122.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><circle cx=\"285\" cy=\"76.0\" r=\"3.9\" fill=\"#922e15\" stroke=\"#fff\" stroke-width=\"1\"/><text x=\"32\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"55\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"78\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"101\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"124\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"147\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"170\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"193\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"216\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"239\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"262\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"285\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"308\" y=\"239\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"16\" y=\"219.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"16\" y=\"196.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"16\" y=\"173.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"16\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"16\" y=\"127.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"16\" y=\"104.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"16\" y=\"81.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"16\" y=\"58.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"16\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(y=0{,}5x-1\\). b) och c) Se värdetabellen och grafen ovan.</p></div>",
+    "svarstyp": "figur",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.735",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": true,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>a) Rita graferna till \\(y=x-3\\) och \\(y=-x+5\\) i samma koordinatsystem.</p><p>b) Läs av grafernas skärningspunkt.</p>",
+    "ledtrad": "<p>Gör en värdetabell för varje funktion. Använd samma skala för båda graferna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Bestäm två punkter på varje linje</p><p>Välj två \\(x\\)-värden för varje funktion.</p></li><li><p class=\"facit-rubrik\">Rita linjen \\(y=x-3\\)</p><p>Markera \\((0,-3)\\) och \\((-1,-4)\\). Dra linjen genom punkterna.</p></li><li><p class=\"facit-rubrik\">Rita linjen \\(y=-x+5\\)</p><p>Markera \\((0,5)\\) och \\((-1,6)\\). Dra linjen genom punkterna.</p></li><li><p class=\"facit-rubrik\">b) Läs av skärningspunkten</p><p>Där linjerna möts är \\(x=4\\) och \\(y=1\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 359\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-1,-4) och (7,4). Rät linje genom (-1,6) och (7,-2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"357\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M66 30v260M92 30v260M118 30v260M144 30v260M170 30v260M196 30v260M222 30v260M248 30v260M274 30v260M66 290.0h208M66 264.0h208M66 238.0h208M66 212.0h208M66 186.0h208M66 160.0h208M66 134.0h208M66 108.0h208M66 82.0h208M66 56.0h208M66 30.0h208\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M66 186.0H288 M92 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M289 186.0l-9 -4v8Z M92 13l-4 9h8Z\"/><text x=\"295\" y=\"202.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"107\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M66 290.0L274 82.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 340h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"345\" text-anchor=\"middle\" fill=\"#b2371a\" >y = x−3</text><path d=\"M66 30.0L274 238.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\" stroke-dasharray=\"8 4\"/><path d=\"M186 340h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\" stroke-dasharray=\"8 4\"/><text x=\"268\" y=\"345\" text-anchor=\"middle\" fill=\"#095e98\" >y = −x+5</text><text x=\"66\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"92\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"118\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"144\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"170\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"196\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"222\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"248\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"274\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"50\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"50\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"50\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"50\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"50\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"50\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"50\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"50\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"50\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"50\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"50\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graferna skär varandra i \\((4,1)\\).</p></div>",
+    "svarstyp": "figur",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.736",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Båda koordinaterna i grafernas skärningspunkt är negativa. Vilka är koordinaterna?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 359\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-5,-6) och (3,2). Rät linje genom (-6,1) och (1,-6).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"357\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M53 30v260M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M287 30v260M53 290.0h234M53 264.0h234M53 238.0h234M53 212.0h234M53 186.0h234M53 160.0h234M53 134.0h234M53 108.0h234M53 82.0h234M53 56.0h234M53 30.0h234\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M53 134.0H301 M209 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M302 134.0l-9 -4v8Z M209 13l-4 9h8Z\"/><text x=\"308\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"224\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M79.0 290.0L287 82.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 340h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"345\" text-anchor=\"middle\" fill=\"#b2371a\" >y = x−1</text><path d=\"M53 108.0L235.0 290.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\" stroke-dasharray=\"8 4\"/><path d=\"M186 340h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\" stroke-dasharray=\"8 4\"/><text x=\"268\" y=\"345\" text-anchor=\"middle\" fill=\"#095e98\" >y = −x−5</text><text x=\"53\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−6</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"287\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"37\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−6</text><text x=\"37\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"37\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"37\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"37\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"37\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"37\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"37\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"37\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"37\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"37\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text></g></svg></span>",
+    "ledtrad": "<p>Läs först av \\(x\\) och sedan \\(y\\) där linjerna möts.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av koordinaterna</p><p>Linjerna möts vid \\(x=-2\\). Båda har då värdet \\(y=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-2,-3)\\).</p></div>",
+    "svarstyp": "punkt",
+    "rättSvar": "(-2,-3)",
+    "tolerans": null,
+    "svarFormat": "punkt"
+  },
+  {
+    "id": "2.737",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Grafen är en rät linje. Skriv en formel som ger \\(y\\) för varje värde på \\(x\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>2</td><td>4</td><td>7</td><td>9</td></tr><tr><th scope=\"row\">y</th><td>5</td><td>3</td><td>0</td><td>−2</td></tr></tbody></table>",
+    "ledtrad": "<p>Hur mycket ändras \\(y\\) när \\(x\\) ökar med 1? Vilket värde har \\(y\\) då \\(x=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två kolumner</p><p>När \\(x\\) ökar med 2 ändras \\(y\\) med −2. För varje steg i \\(x\\)-led ändras alltså \\(y\\) med \\(-2/2=-1\\).</p></li><li><p class=\"facit-rubrik\">Bestäm värdet då \\(x=0\\)</p><p>Använd talparet \\((2,5)\\). Konstanten blir \\(5-(-2)=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-x+7\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "-x+7",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.738",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från formel till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En dunk innehåller 12 liter saft. Det går åt 1,5 liter till varje kanna. När \\(x\\) kannor har fyllts finns \\(y=12-1{,}5x\\) liter kvar.</p><p>Vilka tal saknas i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>?</td><td>4</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>12</td><td>9</td><td>?</td><td>0</td></tr></tbody></table>",
+    "ledtrad": "<p>Sätt in det kända värdet i varje kolumn i formeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=9\\) i formeln</p><p>\\(9=-1{,}5x+12\\). Det ger \\(-1{,}5x=-3\\), alltså \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><p>\\(y=-1{,}5\\cdot 4+12=6\\).</p></li><li><p class=\"facit-rubrik\">Sätt \\(y=0\\) i formeln</p><p>\\(0=-1{,}5x+12\\). Det ger \\(-1{,}5x=-12\\), alltså \\(x=8\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>12</td><td>9</td><td>6</td><td>0</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen 2, 6 och 8.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      2,
+      6.0,
+      8
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "x när y = 9",
+      "y när x = 4",
+      "x när y = 0"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.739",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "1/0/0",
+    "formaga": [
+      "begrepp"
+    ],
+    "arbetsinsats": 1,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Grafen skär båda axlarna. Vilken av formlerna stämmer med grafen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-5,3) och (4,-6).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M53 30v260M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M287 30v260M53 290.0h234M53 264.0h234M53 238.0h234M53 212.0h234M53 186.0h234M53 160.0h234M53 134.0h234M53 108.0h234M53 82.0h234M53 56.0h234M53 30.0h234\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M53 134.0H301 M183 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M302 134.0l-9 -4v8Z M183 13l-4 9h8Z\"/><text x=\"308\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"198\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M53 56.0L287 290.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"53\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"287\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"37\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−6</text><text x=\"37\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"37\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"37\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"37\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"37\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"37\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"37\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"37\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"37\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"37\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text></g></svg></span>",
+    "ledtrad": "<p>Välj två punkter där grafen går genom rutkryss. Vilka talpar får du?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av två punkter på grafen</p><p>Två av punkterna är \\((0,-2)\\) och \\((-3,1)\\).</p></li><li><p class=\"facit-rubrik\">Pröva \\(y=-x-2\\)</p><p>För \\(x=0\\) ger formeln \\(y=-2\\). För \\(x=-3\\) ger den \\(y=1\\). Ingen av de andra formlerna ger båda värdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-x-2\\).</p></div>",
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "alternativ": [
+      {
+        "txt": "\\(y=x-2\\)",
+        "ratt": false,
+        "kommentar": "För x = −3 ger den här formeln y = −5. Rätt värde är 1."
+      },
+      {
+        "txt": "\\(y=-x+2\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 2. Rätt värde är −2."
+      },
+      {
+        "txt": "\\(y=-2x+1\\)",
+        "ratt": false,
+        "kommentar": "För x = 0 ger den här formeln y = 1. Rätt värde är −2."
+      },
+      {
+        "txt": "\\(y=-x-2\\)",
+        "ratt": true
+      }
+    ],
+    "visaAlternativ": true
+  },
+  {
+    "id": "2.740",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från graf till värdetabell",
+    "traningsniva": 2,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Vilka värden på \\(x\\) och \\(y\\) fattas i värdetabellen? Läs av i grafen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>?</td><td>−2</td><td>0</td><td>?</td></tr><tr><th scope=\"row\">y</th><td>3</td><td>1</td><td>?</td><td>−4</td></tr></tbody></table><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-5,4) och (4,-5).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M40 30v260M66 30v260M92 30v260M118 30v260M144 30v260M170 30v260M196 30v260M222 30v260M248 30v260M274 30v260M300 30v260M40 290.0h260M40 264.0h260M40 238.0h260M40 212.0h260M40 186.0h260M40 160.0h260M40 134.0h260M40 108.0h260M40 82.0h260M40 56.0h260M40 30.0h260\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M40 160.0H314 M170 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M315 160.0l-9 -4v8Z M170 13l-4 9h8Z\"/><text x=\"321\" y=\"176.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"185\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M40 56.0L274.0 290.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"40\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"66\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"92\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"118\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"144\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"170\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"196\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"222\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"248\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"274\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"300\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"24\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"24\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"24\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"24\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"24\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"24\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"24\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"24\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"24\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"24\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"24\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text></g></svg></span>",
+    "ledtrad": "<p>Börja i den rad där talet är känt. Läs av det andra värdet på grafen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=3\\)</p><p>Följ den vågräta linjen vid \\(y=3\\) till grafen. Läs av \\(x=-4\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(y\\) när \\(x=0\\)</p><p>Följ den lodräta linjen vid \\(x=0\\) till grafen. Läs av \\(y=-1\\).</p></li><li><p class=\"facit-rubrik\">Läs av \\(x\\) när \\(y=-4\\)</p><p>Följ den vågräta linjen vid \\(y=-4\\) till grafen. Läs av \\(x=3\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera talparen</p><p>Varje kolumn visar ett talpar som hör till funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−4</td><td>−2</td><td>0</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>3</td><td>1</td><td>−1</td><td>−4</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vänster blir talen −4, −1 och 3.</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -4,
+      -1,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "x när y = 3",
+      "y när x = 0",
+      "x när y = −4"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.741",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Beräkna de båda värdena med hjälp av formeln \\(y=-2x-6\\).</p><p>a) Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p><p>b) Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
+    "ledtrad": "<p>Vilket värde har \\(x\\) på \\(y\\)-axeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><p>\\(y=-2\\cdot 0-6=-6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-6\\). Skärningspunkten är \\((0,-6)\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(-2x-6=0\\) ger \\(-2x=6\\). Därför är \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\). Skärningspunkten är \\((-3,0)\\).</p></div></div></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -6,
+      -3.0
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>Beräkna de båda värdena med hjälp av formeln \\(y=-2x-6\\).</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "t": "<p>Beräkna de båda värdena med hjälp av formeln \\(y=-2x-6\\).</p><p>Vilket är \\(y\\)-värdet där grafen skär \\(y\\)-axeln?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(x=0\\)</p><p>\\(y=-2\\cdot 0-6=-6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-6\\). Skärningspunkten är \\((0,-6)\\).</p></div>",
+        "ledtrad": "<p>Vilket värde har \\(x\\) på \\(y\\)-axeln?</p>",
+        "traningsniva": 3,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      },
+      {
+        "etikett": "b",
+        "t": "<p>Beräkna de båda värdena med hjälp av formeln \\(y=-2x-6\\).</p><p>Vilket är \\(x\\)-värdet där grafen skär \\(x\\)-axeln?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(y=0\\)</p><p>\\(-2x-6=0\\) ger \\(-2x=6\\). Därför är \\(x=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\). Skärningspunkten är \\((-3,0)\\).</p></div>",
+        "ledtrad": "<p>Vilket värde har \\(y\\) på \\(x\\)-axeln?</p>",
+        "traningsniva": 3,
+        "niva": "E",
+        "poang": "1/0/0",
+        "arbetsinsats": 1,
+        "miniräknare": false,
+        "geogebra": false
+      }
+    ]
+  },
+  {
+    "id": "2.742",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Värdetabellen visar tre punkter på en rät linje. Bestäm en formel för funktionen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>2</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>11</td><td>5</td><td>−1</td></tr></tbody></table>",
+    "ledtrad": "<p>Hur mycket ändras \\(y\\) när \\(x\\) ökar med 1? Vilket värde har \\(y\\) då \\(x=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två kolumner</p><p>När \\(x\\) ökar med 4 ändras \\(y\\) med −6. För varje steg i \\(x\\)-led ändras alltså \\(y\\) med \\(-6/4=-1{,}5\\).</p></li><li><p class=\"facit-rubrik\">Bestäm värdet då \\(x=0\\)</p><p>Använd talparet \\((-2,11)\\). Konstanten blir \\(11-(-1{,}5\\cdot (-2))=8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-1{,}5x+8\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "-1.5*x+8",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.743",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Grafen till \\(y=3x+b\\) går genom samma punkt på \\(y\\)-axeln som grafen i figuren.</p><p>Vilket värde har \\(y\\) på grafen till \\(y=3x+b\\) när \\(x=4\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-5,3) och (4,-6).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M40 30v260M66 30v260M92 30v260M118 30v260M144 30v260M170 30v260M196 30v260M222 30v260M248 30v260M274 30v260M300 30v260M40 290.0h260M40 264.0h260M40 238.0h260M40 212.0h260M40 186.0h260M40 160.0h260M40 134.0h260M40 108.0h260M40 82.0h260M40 56.0h260M40 30.0h260\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M40 134.0H314 M170 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M315 134.0l-9 -4v8Z M170 13l-4 9h8Z\"/><text x=\"321\" y=\"150.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"185\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M40 56.0L274.0 290.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"40\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"66\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"92\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"118\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"144\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"170\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"196\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"222\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"248\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"274\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"300\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"24\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−6</text><text x=\"24\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"24\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"24\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"24\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"24\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"24\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"24\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"24\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"24\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"24\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text></g></svg></span>",
+    "ledtrad": "<p>Vilket värde har \\(y\\) när \\(x=0\\) på båda graferna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm \\(b\\)</p><p>Linjen i figuren skär \\(y\\)-axeln i \\((0,-2)\\). Den andra linjen har alltså \\(b=-2\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><p>\\(y=3\\cdot4-2=10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 10,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.744",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En funktion har formeln \\(y=ax+5\\).</p><p>Vilket värde ska stå i stället för frågetecknet i värdetabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>0</td><td>3</td></tr><tr><th scope=\"row\">y</th><td>−1</td><td>5</td><td>?</td></tr></tbody></table>",
+    "ledtrad": "<p>Använd kolumnen där \\(x=-2\\) för att bestämma \\(a\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd talparet \\((-2,-1)\\)</p><p>\\(-1=-2a+5\\) ger \\(-6=-2a\\). Alltså är \\(a=3\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><p>\\(y=3\\cdot3+5=14\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14.</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 14,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.745",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Två funktioner beskrivs av \\(y=2x+3\\) och \\(y=15-x\\).</p><p>Bestäm skärningspunkten utan att rita graferna.</p>",
+    "ledtrad": "<p>I skärningspunkten ger båda formlerna samma värde på \\(y\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt formlerna lika</p><p>\\(2x+3=15-x\\) ger \\(3x=12\\), alltså \\(x=4\\).</p></li><li><p class=\"facit-rubrik\">Beräkna \\(y\\)</p><p>\\(y=15-4=11\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,11)\\).</p></div>",
+    "svarstyp": "punkt",
+    "rättSvar": "(4,11)",
+    "tolerans": null,
+    "svarFormat": "punkt"
+  },
+  {
+    "id": "2.746",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En rät linje skär \\(x\\)-axeln vid \\(x=6\\) och \\(y\\)-axeln vid \\(y=3\\).</p><p>Beskriv funktionen med en formel.</p>",
+    "ledtrad": "<p>Vilka koordinater har de båda skärningspunkterna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm två punkter</p><p>Skärningspunkterna är \\((6,0)\\) och \\((0,3)\\).</p></li><li><p class=\"facit-rubrik\">Jämför förändringarna</p><p>När \\(x\\) ökar med 6 minskar \\(y\\) med 3. För varje steg åt höger minskar \\(y\\) med \\(3/6=0{,}5\\). Värdet vid \\(x=0\\) är 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-0{,}5x+3\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "-0.5*x+3",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.747",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "begrepp",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": true,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>a) Rita graferna till \\(y=0{,}5x+2\\) och \\(y=-x-1\\) i samma koordinatsystem.</p><p>b) Läs av grafernas skärningspunkt.</p>",
+    "ledtrad": "<p>Gör en värdetabell för varje funktion. Använd samma skala för båda graferna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Bestäm två punkter på varje linje</p><p>Välj två \\(x\\)-värden för varje funktion.</p></li><li><p class=\"facit-rubrik\">Rita linjen \\(y=0{,}5x+2\\)</p><p>Markera \\((0,2)\\) och \\((-2,1)\\). Dra linjen genom punkterna.</p></li><li><p class=\"facit-rubrik\">Rita linjen \\(y=-x-1\\)</p><p>Markera \\((0,-1)\\) och \\((-1,0)\\). Dra linjen genom punkterna.</p></li><li><p class=\"facit-rubrik\">b) Läs av skärningspunkten</p><p>Där linjerna möts är \\(x=-2\\) och \\(y=1\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 349\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-6,-1) och (4,4). Rät linje genom (-6,5) och (4,-5).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"347\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M32 30v250M57 30v250M82 30v250M107 30v250M132 30v250M157 30v250M182 30v250M207 30v250M232 30v250M257 30v250M282 30v250M307 30v250M32 280.0h275M32 255.0h275M32 230.0h275M32 205.0h275M32 180.0h275M32 155.0h275M32 130.0h275M32 105.0h275M32 80.0h275M32 55.0h275M32 30.0h275\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M32 155.0H321 M182 280V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M322 155.0l-9 -4v8Z M182 13l-4 9h8Z\"/><text x=\"328\" y=\"171.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"197\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M32 180.0L307 42.5\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 330h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"335\" text-anchor=\"middle\" fill=\"#b2371a\" >y = 0,5x+2</text><path d=\"M32 30.0L282.0 280.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\" stroke-dasharray=\"8 4\"/><path d=\"M186 330h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\" stroke-dasharray=\"8 4\"/><text x=\"268\" y=\"335\" text-anchor=\"middle\" fill=\"#095e98\" >y = −x−1</text><text x=\"32\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >−6</text><text x=\"57\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"82\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"107\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"132\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"157\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"182\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"207\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"232\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"257\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"282\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"307\" y=\"305\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"16\" y=\"285.0\" text-anchor=\"middle\" fill=\"#193447\" >−5</text><text x=\"16\" y=\"260.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"16\" y=\"235.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"16\" y=\"210.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"16\" y=\"185.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"16\" y=\"160.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"16\" y=\"135.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"16\" y=\"110.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"16\" y=\"85.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"16\" y=\"60.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"16\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text></g></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Graferna skär varandra i \\((-2,1)\\).</p></div>",
+    "svarstyp": "figur",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.748",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "problemlösning"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Tabellen visar en linjär funktion. Ett \\(x\\)-värde och ett \\(y\\)-värde saknas.</p><p>Bestäm båda talen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>?</td><td>2</td><td>5</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>14</td><td>8</td><td>2</td><td>?</td></tr></tbody></table>",
+    "ledtrad": "<p>Jämför de två kolumner som är fullständiga.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför kolumnerna i mitten</p><p>När \\(x\\) ökar med 3 minskar \\(y\\) med 6.</p></li><li><p class=\"facit-rubrik\">Gå åt båda hållen</p><p>Från \\(y=8\\) till \\(y=14\\) är det 6 uppåt. Gå 3 steg åt vänster från \\(x=2\\) till \\(x=-1\\). Från \\(x=5\\) till \\(x=8\\) minskar \\(y\\) från 2 till \\(-4\\).</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>2</td><td>5</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>14</td><td>8</td><td>2</td><td>−4</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(y=-4\\).</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      -1,
+      -4
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "x när y = 14",
+      "y när x = 8"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.749",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "resonemang",
+      "procedur"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": false,
+    "självrättning": false,
+    "t": "<p>En rät linje har formeln \\(y=2x-5\\). Beräkna utan att rita var linjen skär</p><p>a) \\(y\\)-axeln</p><p>b) \\(x\\)-axeln. Visa hur du gör.</p>",
+    "ledtrad": "<p>Vilken koordinat är noll på respektive axel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) På \\(y\\)-axeln är \\(x=0\\)</p><p>\\(y=2\\cdot 0-5=-5\\). Punkten är \\((0,-5)\\).</p></li><li><p class=\"facit-rubrik\">b) På \\(x\\)-axeln är \\(y=0\\)</p><p>\\(2x-5=0\\) ger \\(2x=5\\). Dividera med \\(2\\) för att få \\(x=\\frac{5}{2}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\((0,-5)\\). b) \\((\\frac{5}{2},0)\\).</p></div>",
+    "svarstyp": "resonemang",
+    "rättSvar": null,
+    "tolerans": null
+  },
+  {
+    "id": "2.750",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": true,
+    "geogebra": true,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En av funktionerna beskrivs av grafen. Den andra har formeln \\(y=2x-4\\).</p><p>För vilket värde på \\(x\\) ger funktionerna samma värde på \\(y\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-2,7) och (7,-2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M53 30v260M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M287 30v260M53 290.0h234M53 264.0h234M53 238.0h234M53 212.0h234M53 186.0h234M53 160.0h234M53 134.0h234M53 108.0h234M53 82.0h234M53 56.0h234M53 30.0h234\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M53 212.0H301 M105 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M302 212.0l-9 -4v8Z M105 13l-4 9h8Z\"/><text x=\"308\" y=\"228.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"120\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M53 30.0L287 264.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"53\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"287\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"37\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"37\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"37\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"37\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"37\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"37\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"37\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"37\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"37\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"37\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"37\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span>",
+    "ledtrad": "<p>Läs av var grafen skär \\(y\\)-axeln och hur mycket \\(y\\) ändras per steg åt höger.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv grafen med en formel</p><p>Grafen går genom \\((0,5)\\) och \\((1,4)\\). Formeln är \\(y=5-x\\).</p></li><li><p class=\"facit-rubrik\">Jämför funktionerna</p><p>\\(5-x=2x-4\\) ger \\(9=3x\\). Då är \\(x=3\\). Båda funktionerna ger \\(y=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.751",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "problemlösning"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Graferna till \\(y=2x+1\\) och \\(y=kx-5\\) skär varandra där \\(x=3\\).</p><p>Bestäm \\(k\\).</p>",
+    "ledtrad": "<p>Börja med att beräkna \\(y\\) för den första funktionen vid \\(x=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm skärningspunkten</p><p>\\(y=2\\cdot3+1=7\\). Båda graferna går genom \\((3,7)\\).</p></li><li><p class=\"facit-rubrik\">Använd den andra formeln</p><p>\\(7=3k-5\\) ger \\(12=3k\\). Alltså är \\(k=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.752",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan text, graf och tabell",
+    "traningsniva": 3,
+    "niva": "E",
+    "poang": "2/0/0",
+    "formaga": [
+      "problemlösning"
+    ],
+    "arbetsinsats": 2,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>När en vattentunna fylls ökar vattenmängden lika mycket varje minut. Värdetabellen visar hur många liter \\(y\\) som finns i tunnan efter \\(x\\) minuter.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>2</td><td>5</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>26</td><td>44</td><td>62</td></tr></tbody></table><p>Efter hur många minuter finns det 80 liter i tunnan?</p>",
+    "ledtrad": "<p>Jämför ökningen av vattenmängden med tidsskillnaden mellan två kolumner.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två mätningar</p><p>På 3 minuter ökar vattenmängden med \\(44-26=18\\) liter.</p></li><li><p class=\"facit-rubrik\">Fortsätt värdetabellen</p><p>Från 62 till 80 liter är det också 18 liter. Det tar alltså ytterligare 3 minuter efter den sista mätningen. Totalt går det \\(8+3=11\\) minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 minuter.</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 11,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "min"
+  },
+  {
+    "id": "2.753",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 4,
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Värdetabellerna hör till två räta linjer. Några värden saknas.</p><p>I vilken punkt skär linjerna varandra?</p><p>Linje A</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>1</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>−1</td><td>5</td><td>?</td></tr></tbody></table><p>Linje B</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>6</td></tr><tr><th scope=\"row\">y</th><td>12</td><td>?</td><td>6</td></tr></tbody></table>",
+    "ledtrad": "<p>Hur mycket ändras \\(y\\) för varje steg i \\(x\\)-led i respektive tabell?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ linje A</p><p>När \\(x\\) ökar med 3 ökar \\(y\\) med 6. För varje steg ökar alltså \\(y\\) med 2. Ett steg bakåt från \\((1,5)\\) ger \\((0,3)\\). Formeln är \\(y=2x+3\\).</p></li><li><p class=\"facit-rubrik\">Följ linje B</p><p>När \\(x\\) ökar med 6 minskar \\(y\\) med 6. Formeln är \\(y=12-x\\).</p></li><li><p class=\"facit-rubrik\">Sätt formlerna lika</p><p>\\(2x+3=12-x\\) ger \\(3x=9\\) och \\(x=3\\). Då är \\(y=12-3=9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,9)\\).</p></div>",
+    "svarstyp": "punkt",
+    "rättSvar": "(3,9)",
+    "tolerans": null,
+    "svarFormat": "punkt"
+  },
+  {
+    "id": "2.754",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 4,
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En rät linje är parallell med grafen i figuren och går genom punkten \\((4,-1)\\).</p><p>Beskriv den nya linjen med en formel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 291\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-2,5) och (8,0).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"289\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M30 30v224M58 30v224M86 30v224M114 30v224M142 30v224M170 30v224M198 30v224M226 30v224M254 30v224M282 30v224M310 30v224M30 254.0h280M30 226.0h280M30 198.0h280M30 170.0h280M30 142.0h280M30 114.0h280M30 86.0h280M30 58.0h280M30 30.0h280\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M30 198.0H324 M86 254V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M325 198.0l-9 -4v8Z M86 13l-4 9h8Z\"/><text x=\"331\" y=\"214.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"101\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M30 58.0L310 198.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"30\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"58\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"86\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"114\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"142\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"170\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"198\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"226\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"254\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"282\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"310\" y=\"279\" text-anchor=\"middle\" fill=\"#193447\" >8</text><text x=\"14\" y=\"259.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"14\" y=\"231.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"14\" y=\"203.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"14\" y=\"175.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"14\" y=\"147.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"14\" y=\"119.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"14\" y=\"91.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"14\" y=\"63.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"14\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text></g></svg></span>",
+    "ledtrad": "<p>Hur många rutor nedåt går grafen om du går två rutor åt höger?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av förändringen</p><p>Grafen går genom \\((0,4)\\) och \\((2,3)\\). På två steg åt höger sjunker den ett steg. Lutningen är \\(-0{,}5\\).</p></li><li><p class=\"facit-rubrik\">Följ den parallella linjen</p><p>Börja i \\((4,-1)\\). Fyra steg åt vänster innebär två steg uppåt. Den nya linjen skär därför \\(y\\)-axeln vid \\(y=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-0{,}5x+1\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "-0.5*x+1",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.755",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan text, graf och tabell",
+    "traningsniva": 4,
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En termometer har två skalor. På den ena visas temperaturen i grader Celsius och på den andra i grader Fahrenheit. Sambandet är linjärt.</p><table class=\"data\"><tbody><tr><th scope=\"row\">°C</th><td>0</td><td>20</td></tr><tr><th scope=\"row\">°F</th><td>32</td><td>68</td></tr></tbody></table><p>Vid vilken temperatur i grader Celsius visar de båda skalorna samma tal?</p>",
+    "ledtrad": "<p>Hur mycket ökar värdet i grader Fahrenheit per grad Celsius? Kalla sedan talet på båda skalorna för \\(x\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv en formel</p><p>När temperaturen ökar med 20 °C ökar den med 36 °F. Då är \\(y=1{,}8x+32\\), där \\(x\\) är temperaturen i °C och \\(y\\) temperaturen i °F.</p></li><li><p class=\"facit-rubrik\">Låt båda skalorna visa \\(x\\)</p><p>\\(x=1{,}8x+32\\) ger \\(-0{,}8x=32\\). Då är \\(x=-40\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −40 °C.</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": -40,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°C"
+  },
+  {
+    "id": "2.756",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 4,
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Ett av de fem \\(y\\)-värdena i värdetabellen är fel. De fyra övriga talparen ligger på en rät linje.</p><p>Beskriv den linjen med en formel.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−2</td><td>0</td><td>2</td><td>4</td><td>8</td></tr><tr><th scope=\"row\">y</th><td>8</td><td>5</td><td>2</td><td>0</td><td>−7</td></tr></tbody></table>",
+    "ledtrad": "<p>Börja med tre kolumner där stegen i \\(x\\) är lika stora. Kontrollera sedan formeln mot resten av tabellen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför de tre första kolumnerna</p><p>När \\(x\\) ökar med 2 minskar \\(y\\) med 3. Vid \\(x=0\\) är \\(y=5\\). Pröva därför \\(y=5-1{,}5x\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera de två sista kolumnerna</p><p>För \\(x=4\\) ger formeln \\(y=5-6=-1\\). För \\(x=8\\) ger den \\(y=5-12=-7\\). Fyra talpar stämmer. Det är nollan som är fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5-1{,}5x\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "-1.5*x+5",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.757",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 4,
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Värdetabellen beskriver en linjär funktion. Tänk dig att du byter plats på de båda talraderna så att de gamla \\(y\\)-värdena blir nya \\(x\\)-värden och tvärtom.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−1</td><td>1</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>−8</td><td>−4</td><td>2</td></tr></tbody></table><p>Vilken formel beskriver den nya funktionen?</p>",
+    "ledtrad": "<p>Gör först den nya värdetabellen. Vilka talpar får du?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Byt plats på raderna</p><p>Nu är till exempel \\((2,4)\\) en punkt på den nya grafen.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−8</td><td>−4</td><td>2</td></tr><tr><th scope=\"row\">y</th><td>−1</td><td>1</td><td>4</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Bestäm förändringen</p><p>När \\(x\\) ökar från \\(-8\\) till \\(-4\\) ökar \\(y\\) med 2. Ökningen per steg är \\(2/4=0{,}5\\).</p></li><li><p class=\"facit-rubrik\">Gå från \\(x=2\\) till \\(x=0\\)</p><p>Två steg åt vänster från \\((2,4)\\) ger ett steg nedåt till \\((0,3)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=0{,}5x+3\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "0.5*x+3",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.758",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 4,
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Två räta linjer skär varandra där \\(x=2\\). Den ena linjen visas i figuren. Den andra har formeln \\(y=kx-3\\).</p><p>Bestäm \\(k\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 327\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-2,7) och (7,-2).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"325\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M53 30v260M79 30v260M105 30v260M131 30v260M157 30v260M183 30v260M209 30v260M235 30v260M261 30v260M287 30v260M53 290.0h234M53 264.0h234M53 238.0h234M53 212.0h234M53 186.0h234M53 160.0h234M53 134.0h234M53 108.0h234M53 82.0h234M53 56.0h234M53 30.0h234\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M53 212.0H301 M105 290V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M302 212.0l-9 -4v8Z M105 13l-4 9h8Z\"/><text x=\"308\" y=\"228.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"120\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M53 30.0L287 264.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"53\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"79\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"105\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"131\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"157\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"183\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"209\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"235\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"261\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"287\" y=\"315\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"37\" y=\"295.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"37\" y=\"269.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"37\" y=\"243.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"37\" y=\"217.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"37\" y=\"191.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"37\" y=\"165.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"37\" y=\"139.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"37\" y=\"113.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"37\" y=\"87.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"37\" y=\"61.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"37\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span>",
+    "ledtrad": "<p>Läs av den första linjens \\(y\\)-värde vid \\(x=2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av skärningspunkten</p><p>Då \\(x=2\\) ger grafen \\(y=3\\). Båda linjerna går genom \\((2,3)\\).</p></li><li><p class=\"facit-rubrik\">Sätt in talparet i formeln</p><p>\\(3=2k-3\\) ger \\(2k=6\\). Alltså är \\(k=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.759",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 5,
+    "niva": "A",
+    "poang": "0/1/2",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": true,
+    "geogebra": true,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Värdetabellen och grafen beskriver var sin linjär funktion.</p><p>För två olika värden på \\(x\\) skiljer det 3 mellan funktionernas \\(y\\)-värden. Vilka är dessa \\(x\\)-värden?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>2</td><td>4</td></tr><tr><th scope=\"row\">y</th><td>−1</td><td>3</td><td>7</td></tr></tbody></table><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 328\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-1,6) och (6,-1).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"326\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M68 30v261M97 30v261M126 30v261M155 30v261M184 30v261M213 30v261M242 30v261M271 30v261M68 291.0h203M68 262.0h203M68 233.0h203M68 204.0h203M68 175.0h203M68 146.0h203M68 117.0h203M68 88.0h203M68 59.0h203M68 30.0h203\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M68 233.0H285 M97 291V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M286 233.0l-9 -4v8Z M97 13l-4 9h8Z\"/><text x=\"292\" y=\"249.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"112\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M68 59.0L271 262.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"68\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"97\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"126\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"155\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"184\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"213\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"242\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"271\" y=\"316\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"52\" y=\"296.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"52\" y=\"267.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"52\" y=\"238.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"52\" y=\"209.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"52\" y=\"180.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"52\" y=\"151.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"52\" y=\"122.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"52\" y=\"93.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"52\" y=\"64.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"52\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span>",
+    "ledtrad": "<p>Vilken av funktionerna ger det största värdet till vänster om skärningspunkten? Hur är det till höger?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beskriv båda funktionerna</p><p>I tabellen ökar \\(y\\) med 4 när \\(x\\) ökar med 2. Formeln är \\(y=2x-1\\). Grafen går genom \\((0,5)\\) och \\((5,0)\\) och har formeln \\(y=5-x\\).</p></li><li><p class=\"facit-rubrik\">När grafen ligger 3 högre</p><p>\\(5-x=2x-1+3\\) ger \\(3x=3\\), alltså \\(x=1\\).</p></li><li><p class=\"facit-rubrik\">När tabellen ger 3 mer</p><p>\\(2x-1=5-x+3\\) ger \\(3x=9\\), alltså \\(x=3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) och \\(x=3\\).</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      1,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "svarsstruktur": "mängd",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "antalSvar": 2,
+    "kgInstruktion": "Ange ett värde i varje svarsfält. Ordningen spelar ingen roll."
+  },
+  {
+    "id": "2.760",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 5,
+    "niva": "A",
+    "poang": "0/1/2",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En rät linje går genom de tre punkterna i värdetabellen. I den mittersta kolumnen är \\(y\\) precis 13 större än \\(x\\).</p><p>Vilka två tal saknas?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>2</td><td>?</td><td>10</td></tr><tr><th scope=\"row\">y</th><td>6</td><td>?</td><td>26</td></tr></tbody></table>",
+    "ledtrad": "<p>Bestäm först linjens formel med hjälp av de två fullständiga kolumnerna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm linjens lutning</p><p>När \\(x\\) ökar med 8 ökar \\(y\\) med 20. Lutningen är \\(20/8=2{,}5\\).</p></li><li><p class=\"facit-rubrik\">Bestäm formeln</p><p>Talparet \\((2,6)\\) ger konstanten \\(6-2{,}5\\cdot2=1\\). Därför är \\(y=2{,}5x+1\\).</p></li><li><p class=\"facit-rubrik\">Använd skillnaden mellan talen</p><p>\\(2{,}5x+1=x+13\\) ger \\(1{,}5x=12\\). Därför är \\(x=8\\) och \\(y=8+13=21\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\) och \\(y=21\\).</p></div>",
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      8,
+      21
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarEtiketter": [
+      "x",
+      "y"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ]
+  },
+  {
+    "id": "2.761",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Grafer och skärningspunkter",
+    "traningsniva": 5,
+    "niva": "A",
+    "poang": "0/1/2",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": true,
+    "geogebra": true,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En tredje rät linje går genom de två grafernas skärningspunkt och genom punkten \\((6,-2)\\).</p><p>Beskriv den tredje linjen med en formel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 363\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-1,-2) och (4,8). Rät linje genom (-2,8) och (7,-1).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"361\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M62 30v264M86 30v264M110 30v264M134 30v264M158 30v264M182 30v264M206 30v264M230 30v264M254 30v264M278 30v264M62 294.0h216M62 270.0h216M62 246.0h216M62 222.0h216M62 198.0h216M62 174.0h216M62 150.0h216M62 126.0h216M62 102.0h216M62 78.0h216M62 54.0h216M62 30.0h216\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M62 222.0H292 M110 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M293 222.0l-9 -4v8Z M110 13l-4 9h8Z\"/><text x=\"299\" y=\"238.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"125\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M74.0 294.0L206.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><path d=\"M28 344h24\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.8\" /><text x=\"110\" y=\"349\" text-anchor=\"middle\" fill=\"#b2371a\" >y = 2x</text><path d=\"M62 30.0L278 246.0\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.9\" stroke-dasharray=\"8 4\"/><path d=\"M186 344h24\" fill=\"none\" stroke=\"#095e98\" stroke-width=\"2.8\" stroke-dasharray=\"8 4\"/><text x=\"268\" y=\"349\" text-anchor=\"middle\" fill=\"#095e98\" >y = −x+6</text><text x=\"62\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"86\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"110\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"134\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"158\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"182\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"206\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"230\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"254\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"278\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"46\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"46\" y=\"275.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"46\" y=\"251.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"46\" y=\"227.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"46\" y=\"203.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"46\" y=\"179.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"46\" y=\"155.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"46\" y=\"131.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"46\" y=\"107.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"46\" y=\"83.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"46\" y=\"59.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text><text x=\"46\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >8</text></g></svg></span>",
+    "ledtrad": "<p>Vilka två punkter känner du till på den tredje linjen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av skärningspunkten</p><p>Graferna möts i \\((2,4)\\).</p></li><li><p class=\"facit-rubrik\">Bestäm förändringen</p><p>Från \\((2,4)\\) till \\((6,-2)\\) ökar \\(x\\) med 4 medan \\(y\\) minskar med 6. Lutningen är \\(-6/4=-1{,}5\\).</p></li><li><p class=\"facit-rubrik\">Bestäm konstanten</p><p>Linjen går genom \\((6,-2)\\). Då är \\(-2=-9+b\\), vilket ger \\(b=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=7-1{,}5x\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "-1.5*x+7",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  },
+  {
+    "id": "2.762",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Från tabell till formel",
+    "traningsniva": 5,
+    "niva": "A",
+    "poang": "0/1/2",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>I en värdetabell till en linjär funktion har två tal i \\(y\\)-raden bytt plats. Alla andra tal står rätt.</p><p>Vilket värde har \\(y\\) då \\(x=0\\) i den rätta tabellen?</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−3</td><td>−1</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>11</td><td>−5</td><td>1</td><td>7</td></tr></tbody></table>",
+    "ledtrad": "<p>Pröva att ordna värdena på \\(y\\) från störst till minst eller tvärtom. Vilken ordning kan du få genom ett enda byte?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordna talen</p><p>Eftersom \\(x\\) ökar måste \\(y\\) antingen öka hela tiden eller minska hela tiden. För stigande ordning måste alla fyra värdena flyttas. Fallande ordning får vi genom att byta plats på \\(-5\\) och 7.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>−3</td><td>−1</td><td>2</td><td>5</td></tr><tr><th scope=\"row\">y</th><td>11</td><td>7</td><td>1</td><td>−5</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">Kontrollera förändringen</p><p>På två steg från \\(x=-3\\) till \\(x=-1\\) minskar \\(y\\) med 4. På vart och ett av de följande intervallen minskar \\(y\\) med 6 på tre steg. Minskningen är hela tiden 2 per steg.</p></li><li><p class=\"facit-rubrik\">Gå från \\(x=-1\\) till \\(x=0\\)</p><p>Ett steg åt höger ger \\(y=7-2=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt"
+  },
+  {
+    "id": "2.763",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan text, graf och tabell",
+    "traningsniva": 5,
+    "niva": "A",
+    "poang": "0/1/2",
+    "formaga": [
+      "problemlösning",
+      "modellering"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En behållare fylls med vatten i jämn takt. Efter 3 minuter och efter 11 minuter läser Sam av vattenmängden. Summan av de båda avläsningarna är 86 liter.</p><p>Efter 5 minuter finns 35 liter i behållaren. Hur mycket vatten fanns där från början?</p>",
+    "ledtrad": "<p>Vilken tid ligger mitt emellan 3 och 11 minuter? Vad vet du om vattenmängden då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd att grafen är en rät linje</p><p>Efter 7 minuter ligger vattenmängden mitt emellan de två avläsningarna. Den är därför \\(86/2=43\\) liter.</p></li><li><p class=\"facit-rubrik\">Bestäm ökningen per minut</p><p>Från minut 5 till minut 7 ökar volymen med \\(43-35=8\\) liter. Det blir 4 liter per minut.</p></li><li><p class=\"facit-rubrik\">Räkna tillbaka till starten</p><p>Från början fanns \\(35-5\\cdot4=15\\) liter i behållaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 liter.</p></div>",
+    "svarstyp": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "liter"
+  },
+  {
+    "id": "2.764",
+    "kap": 2,
+    "omr": "representationer",
+    "kurs": [
+      "1a"
+    ],
+    "familj": "Växla mellan graf och formel",
+    "traningsniva": 5,
+    "niva": "A",
+    "poang": "0/1/2",
+    "formaga": [
+      "problemlösning",
+      "begrepp"
+    ],
+    "arbetsinsats": 3,
+    "miniräknare": false,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>En elev har ritat grafen till \\(y=2x+1\\). Sedan har eleven flyttat hela grafen tre rutor åt höger och två rutor uppåt. Varje ruta motsvarar en enhet på båda axlarna.</p><p>Vilken formel beskriver den flyttade grafen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"344\" viewBox=\"0 0 344 331\" style=\"height:auto;max-width:100%\" role=\"img\" aria-label=\"Rät linje genom (-2,-3) och (3,7).\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"329\" fill=\"white\" rx=\"8\"/><g font-family=\"Arial, sans-serif\" font-size=\"14\"><path d=\"M62 30v264M86 30v264M110 30v264M134 30v264M158 30v264M182 30v264M206 30v264M230 30v264M254 30v264M278 30v264M62 294.0h216M62 270.0h216M62 246.0h216M62 222.0h216M62 198.0h216M62 174.0h216M62 150.0h216M62 126.0h216M62 102.0h216M62 78.0h216M62 54.0h216M62 30.0h216\" fill=\"none\" stroke=\"#9b9faa\" stroke-width=\"1.2\" /><path d=\"M62 198.0H292 M134 294V15\" fill=\"none\" stroke=\"#193447\" stroke-width=\"1.8\" /><path fill=\"#193447\" d=\"M293 198.0l-9 -4v8Z M134 13l-4 9h8Z\"/><text x=\"299\" y=\"214.0\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">x</text><text x=\"149\" y=\"14\" text-anchor=\"middle\" fill=\"#193447\" font-style=\"italic\">y</text><path d=\"M74.0 294.0L206.0 30.0\" fill=\"none\" stroke=\"#b2371a\" stroke-width=\"2.9\" /><text x=\"62\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"86\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"110\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"134\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"158\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"182\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"206\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"230\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"254\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"278\" y=\"319\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"46\" y=\"299.0\" text-anchor=\"middle\" fill=\"#193447\" >−4</text><text x=\"46\" y=\"275.0\" text-anchor=\"middle\" fill=\"#193447\" >−3</text><text x=\"46\" y=\"251.0\" text-anchor=\"middle\" fill=\"#193447\" >−2</text><text x=\"46\" y=\"227.0\" text-anchor=\"middle\" fill=\"#193447\" >−1</text><text x=\"46\" y=\"203.0\" text-anchor=\"middle\" fill=\"#193447\" >0</text><text x=\"46\" y=\"179.0\" text-anchor=\"middle\" fill=\"#193447\" >1</text><text x=\"46\" y=\"155.0\" text-anchor=\"middle\" fill=\"#193447\" >2</text><text x=\"46\" y=\"131.0\" text-anchor=\"middle\" fill=\"#193447\" >3</text><text x=\"46\" y=\"107.0\" text-anchor=\"middle\" fill=\"#193447\" >4</text><text x=\"46\" y=\"83.0\" text-anchor=\"middle\" fill=\"#193447\" >5</text><text x=\"46\" y=\"59.0\" text-anchor=\"middle\" fill=\"#193447\" >6</text><text x=\"46\" y=\"35.0\" text-anchor=\"middle\" fill=\"#193447\" >7</text></g></svg></span>",
+    "ledtrad": "<p>Välj en punkt på linjen. Var hamnar den när grafen flyttas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta en punkt</p><p>Punkten \\((0,1)\\) hamnar först i \\((3,1)\\) och sedan i \\((3,3)\\).</p></li><li><p class=\"facit-rubrik\">Behåll linjens lutning</p><p>Lutningen ändras inte vid förflyttningen. Den nya formeln är därför \\(y=2x+b\\).</p></li><li><p class=\"facit-rubrik\">Använd den nya punkten</p><p>\\(3=2\\cdot3+b\\) ger \\(b=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x-3\\).</p></div>",
+    "svarstyp": "uttryck",
+    "rättSvar": "2*x-3",
+    "tolerans": null,
+    "svarFormat": "uttryck"
+  }
 ];

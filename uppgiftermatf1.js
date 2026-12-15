@@ -10953,14 +10953,14 @@ window.BANKMATF1 = [
     "geogebra": false,
     "familj": "Restklasser och tillämpningar av modulo",
     "svarstyp": "numeriskt",
-    "rättSvar": 11,
+    "rättSvar": "11.00",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
+    "svarFormat": "kort_text",
     "ledtrad": "<p>En tolvtimmarsklocka har period 12. Reducera antalet timmar modulo 12 innan du flyttar visaren.</p>",
     "traningsniva": 2
   },
@@ -45485,20 +45485,20 @@ window.BANKMATF1 = [
     "typ": "klockaritmetik",
     "poang": "3/0/0",
     "t": "<ol type=\"a\"><li>En analog klocka (12 timmar) visar 11. Vad visar den om 80 timmar?</li><li>En digital klocka (24 timmar) visar 12.00. Vad visar timvisningen om 45 timmar?</li><li>I dag är det tisdag. Vilken veckodag är det om exakt 1 000 dagar?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(80\\equiv8\\pmod{12}\\) och \\(11+8=19\\equiv7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(45\\equiv21\\pmod{24}\\) och \\(12+21=33\\equiv9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 (klockan 09.00)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1\\,000=142\\cdot7+6\\].</div></li><li><p>Sex dagar efter tisdag är måndag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> måndag</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(80\\equiv8\\pmod{12}\\) och \\(11+8=19\\equiv7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 (klockan 7.00)</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(45\\equiv21\\pmod{24}\\) och \\(12+21=33\\equiv9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 09.00</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1\\,000=142\\cdot7+6\\].</div></li><li><p>Sex dagar efter tisdag är måndag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> måndag</p></li></ol></div>",
     "id": "2.679",
     "miniräknare": false,
     "geogebra": false,
     "familj": "Restklasser och tillämpningar av modulo",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      7,
-      9,
+      "7.00",
+      "09.00",
       "måndag"
     ],
     "tolerans": [
-      0,
-      0,
+      null,
+      null,
       null
     ],
     "självrättning": true,
@@ -45506,8 +45506,8 @@ window.BANKMATF1 = [
       "procedur"
     ],
     "svarFormat": [
-      "numeriskt",
-      "numeriskt",
+      "kort_text",
+      "kort_text",
       "kort_text"
     ],
     "svarsstruktur": "ordnad",
@@ -45523,7 +45523,7 @@ window.BANKMATF1 = [
         "etikett": "a",
         "fraga": "En analog klocka (12 timmar) visar 11. Vad visar den om 80 timmar?",
         "t": "<p>En analog klocka (12 timmar) visar 11. Vad visar den om 80 timmar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(80\\equiv8\\pmod{12}\\) och \\(11+8=19\\equiv7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(80\\equiv8\\pmod{12}\\) och \\(11+8=19\\equiv7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 (klockan 7.00)</p></div>",
         "ledtrad": "<p>Räkna modulo 12.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -45533,7 +45533,7 @@ window.BANKMATF1 = [
         "etikett": "b",
         "fraga": "En digital klocka (24 timmar) visar 12.00. Vad visar timvisningen om 45 timmar?",
         "t": "<p>En digital klocka (24 timmar) visar 12.00. Vad visar timvisningen om 45 timmar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(45\\equiv21\\pmod{24}\\) och \\(12+21=33\\equiv9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 (klockan 09.00)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(45\\equiv21\\pmod{24}\\) och \\(12+21=33\\equiv9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 09.00</p></div>",
         "ledtrad": "<p>Räkna modulo 24.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -56638,13 +56638,14 @@ window.BANKMATF1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Klockan är 17.00. Vad visar klockan efter \\(7^{123}\\) timmar? Ange timtalet från 0 till 23.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 190\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"En digital klocka visar 17:00.\"><title>En digital klocka visar 17:00.</title><rect width=\"500\" height=\"190\" fill=\"white\" rx=\"10\"/><rect x=\"110\" y=\"25\" width=\"280\" height=\"92\" rx=\"12\" fill=\"#e6eff9\" stroke=\"#2463a2\" stroke-width=\"2\"/><text x=\"250\" y=\"84\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"42\" fill=\"#173548\">17:00</text><text x=\"250\" y=\"154\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#173548\">Vad visar klockan efter 7¹²³ timmar?</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klockans period är 24 timmar</p><p>Klockan upprepar sig efter 24 timmar. Vi behöver därför resten modulo 24.</p><div class=\"facit-matte\">\\[7^2=49\\equiv1\\pmod{24}\\]</div></li><li><p class=\"facit-rubrik\">Para ihop 122 av faktorerna sju</p><p>Exponentens 61 par ger resten 1. En faktor 7 återstår.</p><div class=\"facit-matte\">\\[7^{123}=(7^2)^{61}\\cdot7\\equiv7\\]</div></li><li><p class=\"facit-rubrik\">Lägg sju timmar till starttiden</p><p>17+7 = 24, så klockan visar 00.00.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 0 (klockan 00.00).</strong></p></div>",
+    "t": "<p>Klockan är 17.00. Vad visar klockan efter \\(7^{123}\\) timmar?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 190\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"En digital klocka visar 17:00.\"><title>En digital klocka visar 17:00.</title><rect width=\"500\" height=\"190\" fill=\"white\" rx=\"10\"/><rect x=\"110\" y=\"25\" width=\"280\" height=\"92\" rx=\"12\" fill=\"#e6eff9\" stroke=\"#2463a2\" stroke-width=\"2\"/><text x=\"250\" y=\"84\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"42\" fill=\"#173548\">17:00</text><text x=\"250\" y=\"154\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#173548\">Vad visar klockan efter 7¹²³ timmar?</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klockans period är 24 timmar</p><p>Klockan upprepar sig efter 24 timmar. Vi behöver därför resten modulo 24.</p><div class=\"facit-matte\">\\[7^2=49\\equiv1\\pmod{24}\\]</div></li><li><p class=\"facit-rubrik\">Para ihop 122 av faktorerna sju</p><p>Exponentens 61 par ger resten 1. En faktor 7 återstår.</p><div class=\"facit-matte\">\\[7^{123}=(7^2)^{61}\\cdot7\\equiv7\\]</div></li><li><p class=\"facit-rubrik\">Lägg sju timmar till starttiden</p><p>17+7 = 24, så klockan visar 00.00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 00.00</p></div>",
     "ledtrad": "<p>Vilken period har klockan? Leta efter ett mönster i potensresterna.</p>",
-    "rättSvar": 0,
+    "rättSvar": "00.00",
     "svarstyp": "numeriskt",
-    "svarFormat": "numeriskt",
-    "tolerans": 0
+    "svarFormat": "kort_text",
+    "tolerans": null,
+    "kgInstruktion": "Svara med ett klockslag mellan 00.00 och 23.59."
   },
   {
     "id": "2.724",

@@ -2346,6 +2346,12 @@ table.tteck th{background:var(--surface2);font-weight:600;white-space:nowrap;pad
 .kvuppgift{font-size:14px}
 .kvuppgift svg{max-width:100%;height:auto}
 .kvfacit{margin:8px 0 0;font-size:12.5px;color:var(--ink2);word-break:break-word}
+.kvtopp input[type=date]{width:auto}
+.ustal{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--ink2)}
+.ustal b{color:var(--ink)}
+.ustal .lag{color:var(--bad)}
+.kvtyp-us-fel{background:var(--badSoft);color:var(--bad)}
+.kvtyp-us-varn{background:var(--warnSoft);color:var(--warn)}
 .larklassrad{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;font-size:13.5px;color:var(--ink2)}
 .larklassrad span{flex:1 1 260px}
 .larklassrad.saknas{padding:10px 12px;border:1px dashed var(--hair);border-radius:12px}
@@ -6509,6 +6515,7 @@ function kgAdminRita(){
       <button class="${kgAdminFlik==="larare"?"pa":""}" onclick="kgAdminBytFlik('larare')">Lärare</button>
       <button class="${kgAdminFlik==="skolor"?"pa":""}" onclick="kgAdminBytFlik('skolor')">Skolor</button>
       <button class="${kgAdminFlik==="kvalitet"?"pa":""}" onclick="kgAdminBytFlik('kvalitet')">Kvalitet</button>
+      <button class="${kgAdminFlik==="elevsvar"?"pa":""}" onclick="kgAdminBytFlik('elevsvar')">Elevsvar</button>
     </div>
     <div id="adminlista"></div>
     <div class="admin-notis">Online nu betyder heartbeat under de senaste två minuterna. Dagsstatistik använder svensk kalenderdag. Aktiv tid är en uppskattning från synliga heartbeat-signaler och räknas därför inte som exakt skärmtid.${har?"":" Kör SQL-filen för adminstatistik v8 för att börja samla dagsstatistik."}</div>`;
@@ -6640,6 +6647,7 @@ function kgAdminRitaLista(){
   if(kgAdminFlik==="larare"){ kgAdminRitaLarare(host); return; }
   if(kgAdminFlik==="skolor"){ kgAdminRitaSkolor(host); return; }
   if(kgAdminFlik==="kvalitet"){ kvRita(); return; }
+  if(kgAdminFlik==="elevsvar"){ usRita(); return; }
   if(kgAdminFlik==="anvandare"){
     const gammal=document.getElementById("admin-sok")?.value||"";
     const q=gammal.trim().toLowerCase();
@@ -20494,6 +20502,121 @@ function kvRita(snabb){
             <div class="kvvisa" id="kvvisa-${f.nr}" hidden></div></div>`;
       }).join("")+(syn.length>400?`<p class="modal-text">Visar de första 400 av ${syn.length}. Filtrera på en kontroll eller kurs.</p>`:"")
       :`<p class="modal-text">Inga fynd${kv.filter?" för den här kontrollen":""}. 🎉</p>`}`:""}`;
+}
+/* ===== Elevsvar: statistik per uppgift (admin, 2026-12-15) =====
+   kg_admin_uppgiftsstat (sql/2026-12-15-uppgiftsstatistik-steg1.sql) summerar elevernas sparade
+   historik, alltså de senaste 300 försöken per kurs i molnsparningen. Lärarkonton räknas inte, och en
+   uppgift visas först när minst fem elever har svarat. Inga enskilda elever syns. Signalerna är
+   tumregler som pekar ut uppgifter att läsa igenom, inte säkra fel
+   (Uppgiftslabbet agent/UPPGIFTSSTATISTIK_FORSLAG_2026-12-15.md). */
+const US_SIGNAL={
+  fel:    {txt:"Nästan alla fel",           klass:"us-fel"},
+  svar:   {txt:"Svårare än nivån",          klass:"us-varn"},
+  felval: {txt:"Samma felval",              klass:"us-varn"},
+  ledtrad:{txt:"Ledtråden behövs nästan alltid", klass:"us-varn"},
+  latt:   {txt:"För lätt för nivån",        klass:""}
+};
+const us={kurs:null,sedan:"",lista:null,laddar:false,filter:"signal",status:""};
+function usSignaler(r,q){
+  const n=Number(r.forsok)||0; if(!n) return [];
+  const andel=r.ratt/n, ledtrad=r.ledtrad/n, niva=q?levelNumber(q):0, fel=n-r.ratt, topp=r.miss?.[0], s=[];
+  if(andel<.25 && r.elever>=8) s.push("fel");
+  else if(niva && niva<=2 && andel<.45) s.push("svar");
+  if(topp && fel>=4 && topp.antal>fel/2) s.push("felval");
+  if(ledtrad>=.7) s.push("ledtrad");
+  if(niva>=4 && andel>=.95 && ledtrad<.1) s.push("latt");
+  return s;
+}
+const usNyckel=(id,del)=>String(id)+"|"+(del||"");
+async function usHamta(){
+  if(us.laddar || !us.kurs) return;
+  us.laddar=true; us.lista=null; us.status="Hämtar statistik …"; usRita();
+  const r=await klassRpc("kg_admin_uppgiftsstat",{p_kurs:us.kurs,p_sedan:us.sedan||null,p_min_elever:5});
+  if(!r?.ok){
+    us.laddar=false;
+    us.status=r?.saknas ? "Kör sql/2026-12-15-uppgiftsstatistik-steg1.sql i Supabase först."
+      : r?.code==="admin_kravs" ? "Bara admin kan se statistiken." : "Kunde inte hämta statistiken.";
+    usRita(); return;
+  }
+  us.status="Läser banken …"; usRita();
+  const kort=new Map();
+  try{
+    const bank=await kvLaddaKurs(us.kurs);
+    for(const t of bank){
+      if(!t) continue;
+      kort.set(usNyckel(t.id),t);
+      let delar; try{ delar=expandGameTask(t); }catch(_){ delar=[]; }
+      delar.forEach(q=>{ kort.set(usNyckel(q.ursprungsId||q.id,q.deluppgift),q); if(!kort.has(usNyckel(q.id))) kort.set(usNyckel(q.id),q); });
+    }
+  }catch(_){ /* utan bank visas statistiken ändå, men utan nivå och text */ }
+  us.lista=(r.lista||[]).map((x,nr)=>{
+    const q=kort.get(usNyckel(x.uppgift,x.del)) || kort.get(usNyckel(x.uppgift));
+    return {...x,nr,q,sig:usSignaler(x,q)};
+  });
+  us.laddar=false; us.status=""; usRita();
+}
+function usSynliga(){
+  return (us.lista||[]).filter(x=>us.filter==="alla" || (us.filter==="signal" ? x.sig.length : x.sig.includes(us.filter)));
+}
+function usProcent(a,n){ return n ? Math.round(100*a/n)+" %" : "–"; }
+function usRapportText(){
+  const rader=[`Elevsvar · ${COURSES[us.kurs]?.name||us.kurs} [${us.kurs}] · ${new Date().toLocaleDateString("sv-SE")}`
+    +(us.sedan?` · svar sedan ${us.sedan}`:""),""];
+  usSynliga().forEach(x=>{
+    rader.push(`  #${x.uppgift}${x.del?" del "+x.del:""}  ${x.sig.map(k=>US_SIGNAL[k].txt.toLowerCase()).join(", ")||"–"}`
+      +`\n      ${x.elever} elever, ${x.forsok} försök, ${usProcent(x.ratt,x.forsok)} rätt, ledtråd ${usProcent(x.ledtrad,x.forsok)}`
+      +(x.miss?.length?`\n      felval: ${x.miss.slice(0,3).map(m=>`${m.miss} (${m.antal})`).join(", ")}`:""));
+  });
+  return rader.join("\n");
+}
+function usKopiera(){
+  navigator.clipboard?.writeText(usRapportText()).then(()=>toast("Listan är kopierad.")).catch(()=>toast("Kunde inte kopiera."));
+}
+function usVisa(nr,knapp){
+  const x=us.lista?.[nr]; const box=document.getElementById("usvisa-"+nr); if(!x||!box) return;
+  if(!box.hidden){ box.hidden=true; knapp.textContent="Visa"; return; }
+  const q=x.q;
+  box.innerHTML=q ? `<div class="kvuppgift tbody">${q.t||""}</div>
+      <p class="kvfacit"><b>Facit:</b> ${esc(JSON.stringify(q["rättSvar"]))}${q.svarFormat?` · format ${esc(JSON.stringify(q.svarFormat))}`:""}${q.svarEnhet?` · enhet ${esc(JSON.stringify(q.svarEnhet))}`:""}</p>`
+    : `<p class="modal-text">Uppgiften finns inte längre i banken med det här id:t.</p>`;
+  box.hidden=false; knapp.textContent="Dölj";
+  renderMath(box);
+}
+function usRita(){
+  const host=document.getElementById("adminlista"); if(!host || kgAdminFlik!=="elevsvar") return;
+  if(!us.kurs) us.kurs=COURSES[state.course] ? state.course : Object.keys(COURSES)[0];
+  const lista=us.lista, syn=usSynliga();
+  const antal=k=>(lista||[]).filter(x=>k==="alla"||(k==="signal"?x.sig.length:x.sig.includes(k))).length;
+  const chips=[["signal","Med signal"],...Object.entries(US_SIGNAL).map(([k,v])=>[k,v.txt]),["alla","Alla"]];
+  host.innerHTML=`<div class="kvtopp">
+      <select class="admin-sok" onchange="us.kurs=this.value;us.lista=null;usRita()" ${us.laddar?"disabled":""}>
+        ${Object.entries(COURSES).map(([id,c])=>`<option value="${id}"${us.kurs===id?" selected":""}>${esc(c.name)}</option>`).join("")}
+      </select>
+      <label class="kvvisaok">Svar sedan <input type="date" value="${esc(us.sedan)}" onchange="us.sedan=this.value"></label>
+      <button class="btn sm primary" onclick="usHamta()" ${us.laddar?"disabled":""}>${lista?"Hämta igen":"Hämta"}</button>
+      ${lista&&!us.laddar?`<button class="btn sm" onclick="usKopiera()">Kopiera listan</button>`:""}
+    </div>
+    ${us.status?`<p class="modal-text">${esc(us.status)}</p>`:""}
+    ${!lista&&!us.laddar&&!us.status?`<p class="modal-text">Statistiken bygger på inloggade elevers senaste 300 försök per kurs.
+      Lärarkonton räknas inte, och en uppgift visas först när minst fem elever har svarat. Välj ett datum efter en rättelse
+      för att bara räkna svaren på den nya versionen. Signalerna är tumregler: läs uppgiften innan du ändrar något, och
+      kopiera listan till chatten med Claude för åtgärd i Uppgiftslabbet.</p>`:""}
+    ${lista&&!us.laddar?`<div class="kvchips">
+        ${chips.map(([k,txt])=>`<button class="${us.filter===k?"pa":""}" onclick="us.filter='${k}';usRita()">${esc(txt)} <b>${antal(k)}</b></button>`).join("")}
+      </div>
+      ${syn.length?syn.slice(0,300).map(x=>{
+        const q=x.q, andel=x.forsok?x.ratt/x.forsok:0;
+        return `<div class="kvfynd"><div class="kvrad"><span>
+            <span><b>#${esc(x.uppgift)}${x.del?" del "+esc(x.del):""}</b>${x.sig.map(k=>`<span class="kvtyp ${US_SIGNAL[k].klass?"kvtyp-"+US_SIGNAL[k].klass:""}">${esc(US_SIGNAL[k].txt)}</span>`).join("")}</span>
+            <small>${q?`nivå ${levelNumber(q)} · ${esc(areaName(q.omr))}`:"finns inte i banken"}</small>
+            <span class="ustal"><span><b>${x.elever}</b> elever</span><span><b>${x.forsok}</b> försök</span>
+              <span class="${andel<.45?"lag":""}"><b>${usProcent(x.ratt,x.forsok)}</b> rätt</span><span>ledtråd <b>${usProcent(x.ledtrad,x.forsok)}</b></span></span>
+            ${x.miss?.length?`<small>Valda felaktiga alternativ: ${x.miss.slice(0,3).map(m=>`${esc(m.miss)} (${m.antal})`).join(" · ")}</small>`:""}
+          </span>
+          <span class="kvknappar"><button class="btn sm quiet" onclick="usVisa(${x.nr},this)">Visa</button></span></div>
+          <div class="kvvisa" id="usvisa-${x.nr}" hidden></div></div>`;
+      }).join("")+(syn.length>300?`<p class="modal-text">Visar de första 300 av ${syn.length}.</p>`:"")
+      :`<p class="modal-text">${lista.length?"Inga uppgifter med den här signalen.":"Ingen uppgift har svar från minst fem elever ännu."}</p>`}`:""}`;
 }
 </script>
 <script src="admin-statistik.js?v=2026-10-11-analys"></script>

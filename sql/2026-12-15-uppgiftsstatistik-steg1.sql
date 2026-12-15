@@ -1,6 +1,6 @@
 -- =====================================================================
 -- Kunskapsgymmet: statistik per uppgift, steg 1 (admin)
--- FÖRSLAG 2026-12-15, INTE KÖRD. Se Uppgiftslabbet agent/UPPGIFTSSTATISTIK_FORSLAG_2026-12-15.md.
+-- 2026-12-15. Används av adminfliken Elevsvar i index.html (usHamta). Se Uppgiftslabbet agent/UPPGIFTSSTATISTIK_FORSLAG_2026-12-15.md.
 --
 -- Läser bara det som redan finns i elevernas molnsparning: de senaste 300 försöken per kurs
 -- (uppgifts-id, deluppgift, rätt/fel, ledtråd, valda felaktiga alternativ). Ingen ny data sparas

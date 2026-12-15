@@ -4264,7 +4264,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION="2026-12-15-ma4-delkort";
+const BANK_VERSION="2026-12-15-kvalitet";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -20151,7 +20151,10 @@ const KV_KONTROLL={
 /* Matteuppgifter som redan är granskade och ska vara utan miniräknare (2026-10-02, 2026-11-27). */
 const KV_RAKNARE_GRANSKADE=new Set(["ma1:0.40","ma1:0.49","ma1:0.58","ma1:0.61","ma1:0.67","ma1:0.73","ma1:0.88","ma1:0.94","ma1:0.100","ma1:0.103","ma1:0.176","ma1:0.177","ma1:0.178","ma1:0.179","ma1:0.180","ma1:0.181","ma1:0.182","ma1:0.183","ma1:0.184","ma1:0.185","ma1:0.186","ma1:0.189","ma1:0.190","ma1:0.191","ma1:0.192","ma1:0.197","ma1:0.212","ma1:0.213","ma1:0.214","ma1:0.215","ma1:0.216","ma1:0.217","ma1:0.218","ma1:0.219","ma1:0.220","ma1:0.221","ma1:0.222","ma1:0.223","ma1:0.224","ma1:0.225","ma1:0.226","ma1:0.227","ma1:0.229","ma1:0.230","ma1:0.231","ma1:0.236","ma1:0.237","ma1:0.238","ma1:0.239","ma1:0.240","ma1:0.241","ma1:0.242","ma1:0.243","ma1:0.244","ma1:0.245","ma1:0.246","ma1:0.247","ma1:0.249","ma1:0.250","ma1:0.251","ma1:0.309","ma1:0.311","ma1:0.312","ma1:0.331","ma1:0.333","ma1:0.410","ma1:0.415","ma1:0.416","ma1:0.421","ma1:0.422","ma1:0.502","ma1:0.503","ma1:0.506","ma1:0.507","ma1:0.508","ma1:0.509","ma1:0.510","ma1:0.514","ma1:0.515","ma1:0.517","ma1:0.520","ma1:0.521","ma1:0.522","ma1:0.523","ma1:0.524","ma1:0.525","ma1:0.528","ma1:0.529","ma1:0.532","ma1:0.533","ma1:0.534","ma1:0.535","ma1:0.537","ma1:0.538","ma1:0.539","ma1:0.542","ma1:0.545","ma1:0.546","ma1:0.547","ma1:0.548","ma1:0.549","ma1:0.550","ma1:0.552","ma1:0.560","ma1:0.561","ma1:0.562","ma1:0.565","ma1:0.569","ma1:0.570","ma1:0.572","ma1:0.580","ma1:0.581","ma1:0.603","ma1:0.604","ma1:0.605","ma1:0.606","ma1:0.607","ma1:0.608","ma1:0.609","ma1:0.610","ma1:0.611","ma1:0.612","ma1:0.613","ma1:0.614","ma1:0.615","ma1:0.616","ma1:0.617","ma1:0.618","ma1:0.619","ma1:0.620","ma1:0.621","ma1:0.622","ma1:0.710","ma1:0.717","ma1:0.718","ma1:0.719","ma1:0.720","ma1:0.721","ma1:0.722","ma1:0.723","ma1:0.724","ma1:0.725","ma1:0.726","ma1:0.727","ma1:0.728","ma1:0.729","ma1:0.730","ma1:0.731","ma1:0.740","ma1:0.744","ma1:0.752","ma1:0.753","ma1:0.778","ma1:2.138","ma1:3.77","ma1:3.142","ma1:3.244","ma1:3.406","ma1:3.476","ma1:3.477","ma1:3.512","ma1:3.517","ma1:5.22","ma1:5.181","ma1:5.284","ma1:5.470","ma1:5.480","ma1:5.490","ma1:5.534","ma1:5.556","ma1:6.01","ma1:6.31","ma1:6.138","ma1:6.410","ma1:6.415","ma1:1.1113","ma1:7.28","ma1:7.68","ma1:7.110","ma1:7.112","ma1:7.115","ma1:7.117","ma1:7.182","ma1:7.451","ma1:7.500","ma1:7.508","ma1:7.509","ma1:0.811","ma1:0.885","ma1:0.886","ma1:0.896","ma1:0.899","ma1:0.900","ma1:0.901","ma1:0.902","ma1:0.904","ma1:0.905","ma1:0.906","ma1:0.907","ma1:0.908","ma1:0.911","ma1:0.914","ma1:0.959","ma1:0.995","ma1:0.996","ma1:0.998","ma1:0.999","ma1:0.1000","ma1:0.1001","ma1:0.1003","ma1:0.1005","ma1:0.1043","ma1:0.1047","ma1:0.1052","ma1:0.1053","ma1:0.1054","ma2:2.483","ma2:4.254","mato1:2.60","mato1:2.95","mato1:2.100","mato1:3.591","mato1:3.819","mato1:3.820","mato2:1.494","mato2:2.574","mato2:2.567","mato2:2.570","matf1:1.62","matf1:2.169","matf1:2.380","matf1:3.18","matf1:3.26","matf1:3.118","matf1:4.133","matf1:3.278","matf1:3.279","matf1:4.510",
   /* Granskade 2026-11-27 (kvalitetsrapporten): avrundning, positionssystem, grundpotensform, prefix, procentform eller enkel huvudräkning. */
-  "ma1:5.34","ma1:7.180","ma1:0.1085","ma1:0.1086","ma1:0.1087","ma1:0.1088","ma1:0.1089","ma1:0.1090","ma1:0.1102","ma1:0.1109","ma1:0.1111","ma1:0.1115","ma1:0.1116","ma1:0.1117","ma1:0.1119","ma1:7.713","ma1:0.1202","ma1:2.621","ma1:2.628","ma1:0.1234","ma1:5.632","ma1:0.1368","ma1:0.1369","ma1:0.1377","ma1:0.1378","ma1:0.1379","ma1:0.1380","ma1:0.1381","ma1:0.1384","ma1:0.1385","ma1:0.1386","ma2:3.163","ma2:3.311","ma2:3.313","ma2:1.1081","ma2:2.1181","mato1:4.411","mato1:4.574","mato1:2.1275","mato2:6.02","matf1:3.286","matf1:1.801"]);
+  "ma1:5.34","ma1:7.180","ma1:0.1085","ma1:0.1086","ma1:0.1087","ma1:0.1088","ma1:0.1089","ma1:0.1090","ma1:0.1102","ma1:0.1109","ma1:0.1111","ma1:0.1115","ma1:0.1116","ma1:0.1117","ma1:0.1119","ma1:7.713","ma1:0.1202","ma1:2.621","ma1:2.628","ma1:0.1234","ma1:5.632","ma1:0.1368","ma1:0.1369","ma1:0.1377","ma1:0.1378","ma1:0.1379","ma1:0.1380","ma1:0.1381","ma1:0.1384","ma1:0.1385","ma1:0.1386","ma2:3.163","ma2:3.311","ma2:3.313","ma2:1.1081","ma2:2.1181","mato1:4.411","mato1:4.574","mato1:2.1275","mato2:6.02","matf1:3.286","matf1:1.801",
+  /* Granskade 2026-12-15 (kvalitetsrapporten): logaritmer ur tabell, avläsning i graf, konjugatregeln som räknesätt, exakta
+     gränsvärden och derivatavärden, GeoGebra-knappar och tolkning. Räknaren skulle ta bort det som prövas. */
+  "ma1:2.656","ma2:2.1314","ma2:2.1315","ma2:2.1594","ma2:2.1706","ma2:2.1784","ma2:1.1289","ma2:4.2209","ma2:4.2249","mato1:2.1307","mato1:4.679","mato1:2.1479","mato1:2.1506","mato1:2.1515","mato1:1.1473","mato1:2.1555","mato1:2.1565","mato1:2.1596","mato1:3.1544","mato1:3.1546","mato1:3.1557","mato1:1.1507","mato1:1.1511","mato1:1.1512","mato1:1.1518","mato1:1.1520","mato1:1.1522","mato1:1.1527","mato1:2.1832","mato1:2.1833","mato1:2.1843","mato2:2.771","mato2:2.820","matf1:3.120"]);
 const kv={kurs:"alla",fynd:null,ok:new Map(),kor:false,filter:null,visaOk:false,visaSma:false,status:""};
 
 function kvSignatur(s){
@@ -20170,6 +20173,10 @@ function kvFacit(q){
   let info, layout;
   try{ info=expectedAnswersForTask(q); layout=answerLayout(q); }catch(e){ return [`kan inte läsa facit (${e.message})`]; }
   if(!info.auto) return fel;
+  /* Flervalskort rättas av kollaAlt på alternativens ratt-flagga; eleven klickar och skriver inget. Att skriva in
+     rättSvar utan LaTeX gav 145 falsklarm (kvalitetsrapporten 2026-12-15). Kontrollera i stället att minst ett
+     alternativ är rätt. rättSvar används inte i rättningen; äldre kort har där en bokstav eller en kortform. */
+  if(arAlt(q)) return altRader(q).some(a=>a.ratt) ? [] : ["inget alternativ är markerat som rätt"];
   const prova=(anv,f,enh,tol,i,fmt,vad)=>{
     let ok=false;
     try{ ok=delSvarRatt(anv,f,enh,tol,q,i,fmt); }catch(e){ fel.push(`${vad}: fel i rättningen (${e.message})`); return; }

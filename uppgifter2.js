@@ -69890,7 +69890,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -70433,7 +70433,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -70677,7 +70677,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -70726,7 +70726,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -70901,7 +70901,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -70950,7 +70950,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -70999,7 +70999,7 @@ window.BANK2 = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71027,7 +71027,7 @@ window.BANK2 = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71055,7 +71055,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71132,7 +71132,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71181,7 +71181,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71209,7 +71209,7 @@ window.BANK2 = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71293,7 +71293,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71349,7 +71349,7 @@ window.BANK2 = [
       "begrepp",
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71398,7 +71398,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71526,7 +71526,7 @@ window.BANK2 = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71583,7 +71583,7 @@ window.BANK2 = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71726,7 +71726,7 @@ window.BANK2 = [
       "begrepp",
       "modellering"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71769,7 +71769,7 @@ window.BANK2 = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "rivningskulan från vändläge till vändläge",
-    "t": "<p>En rivningskula hänger i en 12 m lång vajer från en kran och svänger med små utslag.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"En kran med en rivningskula i en 12 meter lång vajer som svänger mellan två vändlägen.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"30.0\" x2=\"330.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"100.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"30.0\" x2=\"250.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"175\" r=\"16\" fill=\"#4a5b6a\" stroke=\"#172b3a\"/><line x1=\"250.0\" y1=\"30.0\" x2=\"200.0\" y2=\"152.0\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"250.0\" y1=\"30.0\" x2=\"300.0\" y2=\"152.0\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"256.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\">12 m</text><rect x=\"340\" y=\"110\" width=\"50\" height=\"90\" fill=\"#c9b79a\" stroke=\"#172b3a\"/></svg></span><p>Hur lång tid tar det för kulan att gå från det ena vändläget till det andra?</p>",
+    "t": "<p>En rivningskula hänger i en 12 m lång vajer från en kran och svänger med små utslag.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 215\" role=\"img\" aria-label=\"En kran med en rivningskula i en 12 meter lång vajer som svänger mellan två vändlägen.\" style=\"width:100%;max-width:420px\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"200.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"30.0\" x2=\"330.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"60.0\" y1=\"60.0\" x2=\"100.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linecap=\"round\"/><line x1=\"250.0\" y1=\"30.0\" x2=\"250.0\" y2=\"160.0\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"175\" r=\"16\" fill=\"#4a5b6a\" stroke=\"#172b3a\"/><line x1=\"250.0\" y1=\"30.0\" x2=\"200.0\" y2=\"152.0\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><line x1=\"250.0\" y1=\"30.0\" x2=\"300.0\" y2=\"152.0\" stroke=\"#9aa9b6\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-dasharray=\"5 4\"/><text x=\"256.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"start\" fill=\"#c8372d\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"3.3\" stroke-linejoin=\"round\" paint-order=\"stroke\">12 m</text><rect x=\"340\" y=\"110\" width=\"50\" height=\"90\" fill=\"#c9b79a\" stroke=\"#172b3a\"/></svg></span><p>Hur lång tid tar det för kulan att gå från det ena vändläget till det andra?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(L=12\\) m, \\(g=9{,}82\\) m/s². Sökt: tiden för en halv period.</p></li><li><p class=\"facit-rubrik\">Pendelns period: \\(T=2\\pi\\sqrt{\\dfrac{L}{g}}\\)</p><div class=\"facit-matte\">\\[T=2\\pi\\sqrt{\\frac{12\\ \\text{m}}{9{,}82\\ \\text{m/s}^2}}\\approx6{,}95\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Från vändläge till vändläge: \\(\\dfrac T2\\)</p><div class=\"facit-matte\">\\[\\frac{T}{2}\\approx3{,}5\\ \\text{s}\\]</div><p>En hel period är fram och tillbaka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar ungefär 3,5 s.</p></div>",
     "familj": "Pendelns period",
     "formaga": [
@@ -71833,7 +71833,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -71972,7 +71972,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -72106,7 +72106,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -72326,7 +72326,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -73058,7 +73058,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -73107,7 +73107,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -73189,7 +73189,7 @@ window.BANK2 = [
     "spel": true,
     "självrättning": true,
     "svarstyp": "numeriskt",
-    "svarFormat": "grader",
+    "svarFormat": "numeriskt",
     "rättSvar": 11.309932474020215,
     "tolerans": 0.01,
     "svarEnhet": "°",
@@ -73212,7 +73212,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -73343,7 +73343,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -73392,7 +73392,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -73525,7 +73525,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -73658,7 +73658,7 @@ window.BANK2 = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -73708,7 +73708,7 @@ window.BANK2 = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,

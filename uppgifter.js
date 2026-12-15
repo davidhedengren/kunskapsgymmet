@@ -257266,7 +257266,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -257345,7 +257345,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -257487,7 +257487,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -257536,7 +257536,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -262936,7 +262936,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -262985,7 +262985,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263034,7 +263034,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263062,7 +263062,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263111,7 +263111,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263161,7 +263161,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263211,7 +263211,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263289,7 +263289,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263339,7 +263339,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263388,7 +263388,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263437,7 +263437,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263486,7 +263486,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263514,7 +263514,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263649,7 +263649,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263726,7 +263726,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263775,7 +263775,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263803,7 +263803,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263852,7 +263852,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -263959,7 +263959,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -264121,7 +264121,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -264149,7 +264149,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -264282,7 +264282,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -264310,7 +264310,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -264360,7 +264360,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -264794,7 +264794,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -264880,7 +264880,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -265007,7 +265007,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -265143,7 +265143,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -265192,7 +265192,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -265241,7 +265241,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -265826,7 +265826,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -265876,7 +265876,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -265902,7 +265902,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -265952,7 +265952,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266029,7 +266029,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266078,7 +266078,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": [
@@ -266122,7 +266122,7 @@ window.BANK = [
       "procedur",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": [
@@ -266221,7 +266221,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266247,7 +266247,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266296,7 +266296,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266429,7 +266429,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266564,7 +266564,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266613,7 +266613,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266662,7 +266662,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266711,7 +266711,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266760,7 +266760,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266809,7 +266809,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266836,7 +266836,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266886,7 +266886,7 @@ window.BANK = [
       "procedur",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266936,7 +266936,7 @@ window.BANK = [
       "procedur",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -266985,7 +266985,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267040,7 +267040,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267089,7 +267089,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267165,7 +267165,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267214,7 +267214,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267263,7 +267263,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267395,7 +267395,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267444,7 +267444,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267493,7 +267493,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267542,7 +267542,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267591,7 +267591,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267640,7 +267640,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267689,7 +267689,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267823,7 +267823,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267872,7 +267872,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267921,7 +267921,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -267970,7 +267970,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268019,7 +268019,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268068,7 +268068,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268118,7 +268118,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268168,7 +268168,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268218,7 +268218,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": [
@@ -268262,7 +268262,7 @@ window.BANK = [
       "procedur",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268311,7 +268311,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268360,7 +268360,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268465,7 +268465,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268543,7 +268543,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268705,7 +268705,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268754,7 +268754,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268831,7 +268831,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -268881,7 +268881,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269063,7 +269063,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269112,7 +269112,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269141,7 +269141,7 @@ window.BANK = [
       "begrepp",
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269190,7 +269190,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269240,7 +269240,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269289,7 +269289,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269339,7 +269339,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269389,7 +269389,7 @@ window.BANK = [
       "procedur",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269465,7 +269465,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269514,7 +269514,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269563,7 +269563,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269612,7 +269612,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269661,7 +269661,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269738,7 +269738,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269794,7 +269794,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269930,7 +269930,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -269958,7 +269958,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270042,7 +270042,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270226,7 +270226,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270275,7 +270275,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270352,7 +270352,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270380,7 +270380,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270408,7 +270408,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270437,7 +270437,7 @@ window.BANK = [
       "begrepp",
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270571,7 +270571,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270733,7 +270733,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270898,7 +270898,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270926,7 +270926,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -270954,7 +270954,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271004,7 +271004,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271032,7 +271032,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271081,7 +271081,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271131,7 +271131,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271180,7 +271180,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271209,7 +271209,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271267,7 +271267,7 @@ window.BANK = [
       "procedur",
       "modellering"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271295,7 +271295,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271323,7 +271323,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271372,7 +271372,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271421,7 +271421,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271450,7 +271450,7 @@ window.BANK = [
       "begrepp",
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271587,7 +271587,7 @@ window.BANK = [
       "procedur",
       "modellering"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": [
@@ -271634,7 +271634,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271662,7 +271662,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271718,7 +271718,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271767,7 +271767,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271797,7 +271797,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271854,7 +271854,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271883,7 +271883,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": [
@@ -271959,7 +271959,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -271987,7 +271987,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -272015,7 +272015,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -272127,7 +272127,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -272156,7 +272156,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275217,7 +275217,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275245,7 +275245,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275273,7 +275273,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275435,7 +275435,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275512,7 +275512,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275569,7 +275569,7 @@ window.BANK = [
       "begrepp",
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275618,7 +275618,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275646,7 +275646,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275731,7 +275731,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275759,7 +275759,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275787,7 +275787,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275836,7 +275836,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275885,7 +275885,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275934,7 +275934,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -275961,7 +275961,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -276045,7 +276045,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -276094,7 +276094,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -276451,7 +276451,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -276500,7 +276500,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -276690,7 +276690,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -276768,7 +276768,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -276817,7 +276817,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -276951,7 +276951,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -277306,7 +277306,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -277383,7 +277383,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -277412,7 +277412,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -277441,7 +277441,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -277608,7 +277608,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -277876,7 +277876,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -277925,7 +277925,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278143,7 +278143,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278169,7 +278169,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278245,7 +278245,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278294,7 +278294,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278343,7 +278343,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278393,7 +278393,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278443,7 +278443,7 @@ window.BANK = [
       "procedur",
       "problemlösning"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278492,7 +278492,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278541,7 +278541,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278590,7 +278590,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278619,7 +278619,7 @@ window.BANK = [
       "procedur",
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278646,7 +278646,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278695,7 +278695,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278745,7 +278745,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278844,7 +278844,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278893,7 +278893,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278970,7 +278970,7 @@ window.BANK = [
     "formaga": [
       "procedur"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -278999,7 +278999,7 @@ window.BANK = [
       "begrepp",
       "resonemang"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
@@ -279076,7 +279076,7 @@ window.BANK = [
     "formaga": [
       "begrepp"
     ],
-    "miniräknare": false,
+    "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,

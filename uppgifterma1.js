@@ -57883,6 +57883,11 @@ window.BANKMA1 = [
     "svarsstruktur": "ordnad",
     "familjTidigare": [
       "Växla mellan tabell och formel"
+    ],
+    "svarEtiketter": [
+      "y när x = 0",
+      "y när x = 1",
+      "y när x = 2"
     ]
   },
   {

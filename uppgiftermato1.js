@@ -14535,7 +14535,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Rörelse och momentan hastighet"
-    ]
+    ],
+    "svarsstruktur": "mängd"
   },
   {
     "id": "2.30",
@@ -24438,7 +24439,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Extrempunkter från derivata"
-    ]
+    ],
+    "svarsstruktur": "mängd"
   },
   {
     "id": "2.283",
@@ -31646,6 +31648,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Kontinuitet med två villkor"
+    ],
+    "svarEtiketter": [
+      "a",
+      "b"
     ]
   },
   {
@@ -31858,6 +31864,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Parameter i gränsvärde"
+    ],
+    "svarEtiketter": [
+      "a",
+      "gränsvärdet"
     ]
   },
   {
@@ -32243,6 +32253,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ekonomisk optimering med derivata"
+    ],
+    "svarEtiketter": [
+      "x",
+      "maximal intäkt (kr)"
     ]
   },
   {
@@ -35639,6 +35653,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
+    ],
+    "svarEtiketter": [
+      "längden x (m)",
+      "kortsidan y (m)"
     ]
   },
   {
@@ -36040,6 +36058,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med kostnadsvillkor"
+    ],
+    "svarEtiketter": [
+      "kortsidan (m)",
+      "sidan längs floden (m)"
     ]
   },
   {
@@ -40148,6 +40170,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna ackumulerad mängd från en förändringshastighet"
+    ],
+    "svarEtiketter": [
+      "tid t (min)",
+      "största vattenmängd (liter)"
     ]
   },
   {
@@ -41279,6 +41305,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tillämpad optimering med derivata"
+    ],
+    "svarEtiketter": [
+      "det ena talet",
+      "det andra talet"
     ]
   },
   {
@@ -45226,6 +45256,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Tillämpad optimering med derivata"
+    ],
+    "svarEtiketter": [
+      "det ena talet",
+      "det andra talet"
     ]
   },
   {
@@ -45511,6 +45545,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Geometrisk optimering med derivata"
+    ],
+    "svarEtiketter": [
+      "djup (m)",
+      "bredd (m)"
     ]
   },
   {
@@ -45746,6 +45784,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Maximera intäkt från linjär efterfrågemodell"
+    ],
+    "svarEtiketter": [
+      "biljettpris (kr)",
+      "största intäkt (kr)"
     ]
   },
   {
@@ -48383,6 +48425,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Skilja integralvärde från geometrisk area"
+    ],
+    "svarEtiketter": [
+      "integralen",
+      "arean"
     ]
   },
   {
@@ -52630,6 +52676,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna sträcka och förflyttning från hastighet"
+    ],
+    "svarEtiketter": [
+      "tid (s)",
+      "sträcka (m)"
     ]
   },
   {
@@ -53871,6 +53921,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestäm tangent till kubisk funktion"
+    ],
+    "svarEtiketter": [
+      "k",
+      "m"
     ]
   },
   {
@@ -55292,6 +55346,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Globalt min/max på slutet intervall"
+    ],
+    "svarEtiketter": [
+      "minsta värde",
+      "största värde"
     ]
   },
   {
@@ -55454,6 +55512,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestäm värdemängd för derivata"
+    ],
+    "svarEtiketter": [
+      "minsta hastighet (kg/år)",
+      "största hastighet (kg/år)"
     ]
   },
   {
@@ -60818,6 +60880,11 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera en målfunktion grafiskt"
+    ],
+    "svarEtiketter": [
+      "största värdet av Z",
+      "x",
+      "y"
     ]
   },
   {
@@ -61289,6 +61356,11 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Optimera en målfunktion grafiskt"
+    ],
+    "svarEtiketter": [
+      "minsta värdet av Z",
+      "x",
+      "y"
     ]
   },
   {
@@ -61507,7 +61579,8 @@ window.BANKMATO1 = [
     ],
     "omrTidigare": [
       "enhetscirkeln_trig"
-    ]
+    ],
+    "svarsstruktur": "mängd"
   },
   {
     "id": "4.160",
@@ -61649,7 +61722,8 @@ window.BANKMATO1 = [
     ],
     "omrTidigare": [
       "enhetscirkeln_trig"
-    ]
+    ],
+    "svarsstruktur": "mängd"
   },
   {
     "id": "4.163",
@@ -61774,6 +61848,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma koordinater och vinklar i enhetscirkeln"
+    ],
+    "svarEtiketter": [
+      "cos v",
+      "sin v"
     ]
   },
   {
@@ -61843,6 +61921,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Beräkna och analysera geometriska summor"
+    ],
+    "svarEtiketter": [
+      "första termen",
+      "kvoten"
     ]
   },
   {
@@ -62388,6 +62470,11 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Ställa upp och lösa linjära optimeringsproblem"
+    ],
+    "svarEtiketter": [
+      "x",
+      "y",
+      "minimikostnad"
     ]
   },
   {
@@ -62609,7 +62696,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Analysera parameter i linjär optimering"
-    ]
+    ],
+    "svarsstruktur": "mängd"
   },
   {
     "id": "4.191",
@@ -63022,7 +63110,8 @@ window.BANKMATO1 = [
     "svarFormat": "flera_delar",
     "omrTidigare": [
       "enhetscirkeln_trig"
-    ]
+    ],
+    "svarsstruktur": "mängd"
   },
   {
     "id": "4.203",
@@ -64408,7 +64497,8 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Lösa trigonometriska ekvationer med enhetscirkeln"
     ],
-    "kgInstruktion": "Svara med en decimal."
+    "kgInstruktion": "Svara med en decimal.",
+    "svarsstruktur": "mängd"
   },
   {
     "id": "4.239",
@@ -64449,7 +64539,8 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Lösa trigonometriska ekvationer med enhetscirkeln"
     ],
-    "kgInstruktion": "Svara med en decimal."
+    "kgInstruktion": "Svara med en decimal.",
+    "svarsstruktur": "mängd"
   },
   {
     "id": "4.240",
@@ -64490,7 +64581,11 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Bestämma koordinater och vinklar i enhetscirkeln"
     ],
-    "kgInstruktion": "Svara med tre decimaler."
+    "kgInstruktion": "Svara med tre decimaler.",
+    "svarEtiketter": [
+      "cos 37°",
+      "sin 37°"
+    ]
   },
   {
     "id": "4.241",
@@ -64530,7 +64625,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Exakta trigonometriska värden och symmetri i enhetscirkeln"
-    ]
+    ],
+    "svarsstruktur": "mängd"
   },
   {
     "id": "4.242",
@@ -65246,6 +65342,10 @@ window.BANKMATO1 = [
     "spel": true,
     "familjTidigare": [
       "Identifiera optimal hörnpunkt"
+    ],
+    "svarEtiketter": [
+      "x",
+      "y"
     ]
   },
   {
@@ -65637,6 +65737,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma koordinater och vinklar i enhetscirkeln"
+    ],
+    "svarEtiketter": [
+      "cos 30°",
+      "sin 30°"
     ]
   },
   {
@@ -65677,6 +65781,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma koordinater och vinklar i enhetscirkeln"
+    ],
+    "svarEtiketter": [
+      "cos 120°",
+      "sin 120°"
     ]
   },
   {
@@ -65717,6 +65825,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma koordinater och vinklar i enhetscirkeln"
+    ],
+    "svarEtiketter": [
+      "cos 225°",
+      "sin 225°"
     ]
   },
   {
@@ -65757,6 +65869,10 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Bestämma koordinater och vinklar i enhetscirkeln"
+    ],
+    "svarEtiketter": [
+      "cos 330°",
+      "sin 330°"
     ]
   },
   {
@@ -66269,6 +66385,10 @@ window.BANKMATO1 = [
     "svarFormat": "flera_delar",
     "familjTidigare": [
       "Beräkna och analysera geometriska summor"
+    ],
+    "svarEtiketter": [
+      "första termen a",
+      "kvoten k"
     ]
   },
   {
@@ -71695,7 +71815,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Definitionsmängd med två förbjudna värden"
-    ]
+    ],
+    "svarsstruktur": "mängd"
   },
   {
     "id": "1.492",
@@ -72828,7 +72949,8 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Definitionsmängd med två förbjudna värden"
-    ]
+    ],
+    "svarsstruktur": "mängd"
   },
   {
     "id": "1.584",

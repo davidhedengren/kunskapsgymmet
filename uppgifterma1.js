@@ -149682,8 +149682,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "x delat med tal",
-  "t": "<p>Lös ekvationen \\(\\frac{x}{4}=6\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med nämnaren</p><div class=\"facit-matte\">\\[x=6\\cdot4=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=24\\)</p></div>",
+  "t": "<p>Lös ekvationen \\(\\frac{x}{7}=3\\).</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda leden med nämnaren</p><div class=\"facit-matte\">\\[x=3\\cdot7=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=21\\)</p></div>",
   "familj": "Ekvationer med nämnare",
   "formaga": [
     "procedur"
@@ -149694,10 +149694,10 @@ window.BANKMA1 = [
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Multiplicera båda leden med 4.</p>",
+  "ledtrad": "<p>Multiplicera båda leden med 7.</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
-  "rättSvar": 24,
+  "rättSvar": 21,
   "tolerans": 0
 },
 {

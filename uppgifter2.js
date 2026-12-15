@@ -8222,20 +8222,20 @@ window.BANK2 = [
     "niva": "E",
     "typ": "stämgaffel",
     "poang": "(2/0/0)",
-    "t": "<p>En stämgaffel med frekvensen 440,0 Hz slås an. Avståndet mellan skänklarnas vändlägen är 2,24 mm.</p><ol type=\"a\"><li>Bestäm skänklarnas största fart.</li><li>Bestäm skänklarnas största acceleration.</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A=1{,}12\\) mm.</p></li><li><div class=\"facit-matte\">\\[v_{max}=2\\pi\\cdot440{,}0\\cdot1{,}12\\cdot10^{-3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}10\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=\\omega^2A\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\,560\\) m/s²</p></li></ol></div>",
+    "t": "<p>Mitten av en gitarrsträng svänger harmoniskt med frekvensen 196 Hz. Avståndet mellan strängens vändlägen är 3,00 mm.</p><ol type=\"a\"><li>Bestäm strängens största fart.</li><li>Bestäm strängens största acceleration.</li></ol>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol type=\"a\"><li><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(f=196\\) Hz. Amplituden är halva avståndet mellan vändlägena: \\(A=1{,}50\\) mm \\(=1{,}50\\cdot10^{-3}\\) m. Sökt: strängens största fart \\(v_{\\max}\\).</p></li><li><p class=\"facit-rubrik\">Vinkelfrekvensen: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot196\\approx1\\,231{,}5\\ \\text{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största fart: \\(v_{\\max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_{\\max}=1{,}50\\cdot10^{-3}\\cdot1\\,231{,}5\\approx1{,}85\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}85\\) m/s</p></li><li><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(f=196\\) Hz. Amplituden är halva avståndet mellan vändlägena: \\(A=1{,}50\\) mm \\(=1{,}50\\cdot10^{-3}\\) m. Sökt: strängens största acceleration \\(a_{\\max}\\).</p></li><li><p class=\"facit-rubrik\">Största acceleration: \\(a_{\\max}=A\\omega^2\\) med \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[a_{\\max}=1{,}50\\cdot10^{-3}\\cdot(2\\pi\\cdot196)^2\\approx2{,}27\\cdot10^{3}\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}27\\cdot10^{3}\\) m/s²</p></li></ol></div>",
     "id": "2.517",
     "miniräknare": true,
     "geogebra": false,
     "familj": "Amplitud, period, fart och acceleration",
     "svarstyp": "flera_delar",
     "rättSvar": [
-      3.0963537193781,
-      8560.18424598803
+      1.8472564803107983,
+      2274.904336033492
     ],
     "tolerans": [
-      0.0464,
-      128.0
+      0.0277,
+      34.1
     ],
     "självrättning": true,
     "formaga": [
@@ -8255,24 +8255,24 @@ window.BANK2 = [
       "m/s²"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>En stämgaffel med frekvensen 440,0 Hz slås an. Avståndet mellan skänklarnas vändlägen är 2,24 mm.</p>",
+    "spelIntro": "<p>Mitten av en gitarrsträng svänger harmoniskt med frekvensen 196 Hz. Avståndet mellan strängens vändlägen är 3,00 mm.</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Bestäm skänklarnas största fart.",
-        "t": "<p>En stämgaffel med frekvensen 440,0 Hz slås an. Avståndet mellan skänklarnas vändlägen är 2,24 mm.</p><p>Bestäm skänklarnas största fart.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(A=1{,}12\\) mm.</p></li><li><div class=\"facit-matte\">\\[v_{max}=2\\pi\\cdot440{,}0\\cdot1{,}12\\cdot10^{-3}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}10\\) m/s</p></div>",
-        "ledtrad": "<p>Amplituden är halva avståndet.</p>",
+        "fraga": "Bestäm strängens största fart.",
+        "t": "<p>Mitten av en gitarrsträng svänger harmoniskt med frekvensen 196 Hz. Avståndet mellan strängens vändlägen är 3,00 mm.</p><p>Bestäm strängens största fart.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(f=196\\) Hz. Amplituden är halva avståndet mellan vändlägena: \\(A=1{,}50\\) mm \\(=1{,}50\\cdot10^{-3}\\) m. Sökt: strängens största fart \\(v_{\\max}\\).</p></li><li><p class=\"facit-rubrik\">Vinkelfrekvensen: \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[\\omega=2\\pi\\cdot196\\approx1\\,231{,}5\\ \\text{rad/s}\\]</div></li><li><p class=\"facit-rubrik\">Största fart: \\(v_{\\max}=A\\omega\\)</p><div class=\"facit-matte\">\\[v_{\\max}=1{,}50\\cdot10^{-3}\\cdot1\\,231{,}5\\approx1{,}85\\ \\text{m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}85\\) m/s</p></div>",
+        "ledtrad": "<p>Amplituden är halva avståndet mellan vändlägena.</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2
       },
       {
         "etikett": "b",
-        "fraga": "Bestäm skänklarnas största acceleration.",
-        "t": "<p>En stämgaffel med frekvensen 440,0 Hz slås an. Avståndet mellan skänklarnas vändlägen är 2,24 mm.</p><p>Bestäm skänklarnas största acceleration.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[a_{max}=\\omega^2A\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\,560\\) m/s²</p></div>",
-        "ledtrad": "<p>\\(a_{max}=A\\omega^2\\).</p>",
+        "fraga": "Bestäm strängens största acceleration.",
+        "t": "<p>Mitten av en gitarrsträng svänger harmoniskt med frekvensen 196 Hz. Avståndet mellan strängens vändlägen är 3,00 mm.</p><p>Bestäm strängens största acceleration.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(f=196\\) Hz. Amplituden är halva avståndet mellan vändlägena: \\(A=1{,}50\\) mm \\(=1{,}50\\cdot10^{-3}\\) m. Sökt: strängens största acceleration \\(a_{\\max}\\).</p></li><li><p class=\"facit-rubrik\">Största acceleration: \\(a_{\\max}=A\\omega^2\\) med \\(\\omega=2\\pi f\\)</p><div class=\"facit-matte\">\\[a_{\\max}=1{,}50\\cdot10^{-3}\\cdot(2\\pi\\cdot196)^2\\approx2{,}27\\cdot10^{3}\\ \\text{m/s}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}27\\cdot10^{3}\\) m/s²</p></div>",
+        "ledtrad": "<p>Använd \\(a_{\\max}=A\\omega^2\\) med \\(\\omega=2\\pi f\\).</p>",
         "niva": "E",
         "poang": "(1/0/0)",
         "traningsniva": 2

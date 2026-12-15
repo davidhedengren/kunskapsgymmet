@@ -195765,5 +195765,444 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Lutningen i x = 1 är n. Skriv tangentens ekvation och sätt y = 0.</p>",
     "tillagd": "ma3 derivata potens 2 2026-12-11"
+  },
+  {
+    "id": "3.1593",
+    "kap": 3,
+    "omr": "primitiva",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Konstanten i primitiva funktioner",
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": false,
+    "geogebra": false,
+    "självrättning": true,
+    "t": "<p>\\(F\\) och \\(G\\) är primitiva funktioner till \\(f(x)=3x^2-4\\). Du vet att \\(F(1)=6\\) och \\(G(-1)=5\\).</p><p>Bestäm \\(F(100)-G(100)\\).</p>",
+    "ledtrad": "<p>Vad händer med termerna som innehåller \\(x\\) när du subtraherar två primitiva funktioner till samma funktion?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd \\(F^\\prime=G^\\prime=f\\)</p><p>\\(F(x)=x^3-4x+C\\) och \\(G(x)=x^3-4x+D\\).</p></li><li><p class=\"facit-rubrik\">Använd de två funktionsvärdena</p><p>\\(F(1)=-3+C=6\\) ger \\(C=9\\). På samma sätt ger \\(G(-1)=3+D=5\\) att \\(D=2\\).</p></li><li><p class=\"facit-rubrik\">Jämför funktionerna vid samma x-värde</p><p>För varje \\(x\\) gäller \\(F(x)-G(x)=9-2=7\\). Det gäller även för \\(x=100\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 1e-09
+  },
+  {
+    "id": "3.1594",
+    "kap": 3,
+    "omr": "primitiva",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Bestämma primitiva funktioner",
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "resonemang",
+      "procedur"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": false,
+    "geogebra": false,
+    "självrättning": true,
+    "t": "<p>\\(F\\) är en primitiv funktion till \\(f(x)=3x^2+ax+b\\), där \\(a\\) och \\(b\\) är konstanter. Grafen till \\(F\\) har samma höjd vid \\(x=-3\\) och \\(x=3\\).</p><p>Vilket värde måste \\(b\\) ha?</p>",
+    "ledtrad": "<p>Skriv upp \\(F(3)\\) och \\(F(-3)\\). Vilka termer får samma värde i båda uttrycken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm en primitiv funktion</p><p>\\(F(x)=x^3+\\frac{a}{2}x^2+bx+C\\).</p></li><li><p class=\"facit-rubrik\">Använd \\(F(3)=F(-3)\\)</p><p>\\(F(3)=27+4{,}5a+3b+C\\) och \\(F(-3)=-27+4{,}5a-3b+C\\). Termerna \\(4{,}5a\\) och \\(C\\) är lika på båda sidor.</p></li><li><p class=\"facit-rubrik\">Lös ekvationen för b</p><p>Det återstår \\(27+3b=-27-3b\\). Då är \\(6b=-54\\), alltså \\(b=-9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=-9\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": -9,
+    "tolerans": 1e-09
+  },
+  {
+    "id": "3.1595",
+    "kap": 3,
+    "omr": "primitiva",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Konstanten i primitiva funktioner",
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "problemlösning"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": false,
+    "geogebra": false,
+    "självrättning": true,
+    "t": "<p>Låt \\(F\\) vara en primitiv funktion till \\(f(x)=3x^2-3\\). Linjen \\(y=9x-4\\) tangerar grafen till \\(F\\). Tangeringspunkten ligger till höger om \\(y\\)-axeln.</p><p>Bestäm \\(F(0)\\).</p>",
+    "ledtrad": "<p>Tangenten ger information om både \\(F\\) och \\(F^\\prime\\) i samma punkt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning ger \\(F^\\prime(x)=9\\)</p><p>I tangeringspunkten gäller \\(F^\\prime(x)=9\\). Då är \\(3x^2-3=9\\), så \\(x^2=4\\). Punkten ligger till höger om \\(y\\)-axeln, vilket ger \\(x=2\\).</p></li><li><p class=\"facit-rubrik\">Bestäm punktens höjd</p><p>Punkten ligger på linjen, så \\(F(2)=9\\cdot2-4=14\\).</p></li><li><p class=\"facit-rubrik\">Bestäm konstanten</p><p>\\(F(x)=x^3-3x+C\\) ger \\(8-6+C=14\\). Därför är \\(F(0)=C=12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(0)=12\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 12,
+    "tolerans": 1e-09
+  },
+  {
+    "id": "3.1596",
+    "kap": 3,
+    "omr": "primitiva",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Konstanten i primitiva funktioner",
+    "niva": "A",
+    "poang": "0/1/2",
+    "formaga": [
+      "resonemang",
+      "problemlösning"
+    ],
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": true,
+    "geogebra": true,
+    "självrättning": true,
+    "t": "<p>\\(F\\) är en primitiv funktion till \\(f(x)=3x^2-12\\). Grafen till \\(F\\) skär \\(x\\)-axeln i tre olika punkter.</p><p>Hur många olika heltalsvärden kan \\(F(0)\\) ha?</p>",
+    "ledtrad": "<p>Hur måste grafens lokala maximipunkt och minimipunkt ligga i förhållande till \\(x\\)-axeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från \\(F^\\prime(x)=3x^2-12\\)</p><p>\\(F(x)=x^3-12x+C\\), så \\(F(0)=C\\).</p></li><li><p class=\"facit-rubrik\">Bestäm de två extremvärdena</p><p>\\(F^\\prime(x)=3(x-2)(x+2)\\) har i tur och ordning tecknen \\(+,-,+\\). Det lokala maximivärdet är \\(F(-2)=16+C\\) och det lokala minimivärdet är \\(F(2)=-16+C\\).</p></li><li><p class=\"facit-rubrik\">Kräv tre olika skärningar</p><p>Eftersom den ledande termen är \\(x^3\\) går grafen nedåt åt vänster och uppåt åt höger. Den skär axeln en gång på varje växande eller avtagande del precis när \\(16+C\\gt0\\) och \\(-16+C\\lt0\\). Vid likhet tangerar grafen axeln i en extrempunkt.</p></li><li><p class=\"facit-rubrik\">Räkna heltalen</p><p>\\(-16\\lt C\\lt16\\) ger heltalen från \\(-15\\) till \\(15\\), alltså \\(15+1+15=31\\) värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31 olika heltalsvärden.</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 31,
+    "tolerans": 1e-09
+  },
+  {
+    "id": "3.1597",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Funktionens graf och derivatans graf",
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": true,
+    "geogebra": true,
+    "självrättning": true,
+    "t": "<p>Figuren visar grafen till derivatan \\(f^\\prime\\). Den består av räta linjesegment. Du vet att \\(f(0)=1\\).</p><p>Hur många lösningar har ekvationen \\(f(x)=2\\) i intervallet \\(0\\le x\\le6\\)?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 338 241\" width=\"338\" role=\"img\" aria-label=\"Grafen till derivatan består av räta linjesegment genom punkterna (0, 2), (2, 0), (3, −2), (4, 0) och (6, 4).\" style=\"max-width:100%;height:auto\"><rect width=\"338\" height=\"241\" fill=\"white\"/><g font-family=\"sans-serif\" font-size=\"14\" fill=\"#19283d\" text-anchor=\"middle\"><path d=\"M38 26V212\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"28\" y=\"168\">0</text><path d=\"M82 26V212\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"82\" y=\"168\">1</text><path d=\"M126 26V212\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"116\" y=\"168\">2</text><path d=\"M170 26V212\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"170\" y=\"168\">3</text><path d=\"M214 26V212\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"226\" y=\"168\">4</text><path d=\"M258 26V212\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"258\" y=\"168\">5</text><path d=\"M302 26V212\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"302\" y=\"168\">6</text><path d=\"M38 209H302\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"20\" y=\"214\">−2</text><path d=\"M38 179H302\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"20\" y=\"184\">−1</text><path d=\"M38 119H302\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"20\" y=\"124\">1</text><path d=\"M38 89H302\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"20\" y=\"94\">2</text><path d=\"M38 59H302\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"20\" y=\"64\">3</text><path d=\"M38 29H302\" stroke=\"#a29ea8\" stroke-width=\".8\"/><text x=\"20\" y=\"34\">4</text><path d=\"M38 219V12M32 21L38 12L44 21M30 149H326M317 143L326 149L317 155\" fill=\"none\" stroke=\"#19283d\" stroke-width=\"1.6\"/><text x=\"63\" y=\"16\" font-style=\"italic\">f′(x)</text><text x=\"323\" y=\"171\" font-style=\"italic\">x</text><path d=\"M38 89L126 149L170 209L214 149L302 29\" stroke=\"#15589c\" stroke-width=\"3\" stroke-linejoin=\"round\" fill=\"none\"/><circle cx=\"38\" cy=\"89\" r=\"3.4\" fill=\"#15589c\"/><circle cx=\"126\" cy=\"149\" r=\"3.4\" fill=\"#15589c\"/><circle cx=\"170\" cy=\"209\" r=\"3.4\" fill=\"#15589c\"/><circle cx=\"214\" cy=\"149\" r=\"3.4\" fill=\"#15589c\"/><circle cx=\"302\" cy=\"29\" r=\"3.4\" fill=\"#15589c\"/></g></svg></span>",
+    "ledtrad": "<p>Använd trianglarnas areor för att bestämma hur mycket \\(f\\) ändras mellan derivatans nollställen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av tecknet på derivatan</p><p>\\(f\\) växer från \\(x=0\\) till \\(x=2\\), avtar till \\(x=4\\) och växer sedan till \\(x=6\\).</p></li><li><p class=\"facit-rubrik\">Använd areorna som förändringar</p><p>De tre trianglarna har basen 2 och höjderna 2, 2 och 4. Den mittersta ligger under axeln. Förändringarna är därför \\(+2\\), \\(-2\\) och \\(+4\\).</p></li><li><p class=\"facit-rubrik\">Räkna skärningar med \\(y=2\\)</p><p>Funktionsvärdena är i tur och ordning \\(1\\), \\(3\\), \\(1\\) och \\(5\\). På var och en av de tre delarna passerar grafen till \\(f\\) höjden 2 exakt en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tre lösningar.</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09
+  },
+  {
+    "id": "3.1598",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Växande och avtagande",
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "modellering",
+      "begrepp"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": false,
+    "geogebra": false,
+    "självrättning": true,
+    "t": "<p>Under åtta timmar mäts besöksflödet på en festival. Enligt en modell kommer det in \\(68-2(t-3)^2\\) personer per timme, där \\(t\\) är tiden i timmar från mätningens början. Samtidigt lämnar 36 personer per timme området.</p><p>Under hur lång tid ökar antalet besökare på området samtidigt som inflödet av besökare minskar?</p>",
+    "ledtrad": "<p>Skilj mellan hur många som kommer in per timme och hur snabbt antalet på området förändras.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När minskar inflödet?</p><p>Inflödet är som störst vid \\(t=3\\) och minskar därefter eftersom \\((t-3)^2\\) ökar.</p></li><li><p class=\"facit-rubrik\">När är inflödet större än \\(36\\) personer per timme?</p><p>Det krävs att \\(68-2(t-3)^2\\gt36\\). Då är \\((t-3)^2\\lt16\\), alltså \\(-1\\lt t\\lt7\\). Under mätningen gäller detta från start fram till \\(t=7\\).</p></li><li><p class=\"facit-rubrik\">Kombinera villkoren</p><p>Båda villkoren är uppfyllda från timme 3 till timme 7. Det är \\(7-3=4\\) timmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 timmar.</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 4,
+    "tolerans": 1e-09,
+    "svarEnhet": "h"
+  },
+  {
+    "id": "3.1599",
+    "kap": 3,
+    "omr": "derivatan_och_grafen",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Funktionens graf och derivatans graf",
+    "niva": "A",
+    "poang": "0/1/2",
+    "formaga": [
+      "resonemang",
+      "problemlösning"
+    ],
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": true,
+    "geogebra": true,
+    "självrättning": true,
+    "t": "<p>För en funktion \\(f\\) gäller \\(f^\\prime(x)=6-(x-2)^2\\). Låt \\(g(x)=f(x)-kx\\), där \\(k\\) är ett positivt heltal.</p><p>Vilket är det största värdet på \\(k\\) som ger \\(g\\) exakt en lokal extrempunkt i det öppna intervallet \\(0\\lt x\\lt5\\)?</p>",
+    "ledtrad": "<p>Jämför grafen till \\(f^\\prime\\) med linjen \\(y=k\\). När byter \\(g^\\prime\\) tecken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sök teckenbyten hos \\(g^\\prime(x)=f^\\prime(x)-k\\)</p><p>\\(g^\\prime(x)=f^\\prime(x)-k\\). Ett teckenbyte sker när grafen till \\(f^\\prime\\) korsar linjen \\(y=k\\).</p></li><li><p class=\"facit-rubrik\">Jämför de två delarna av parabeln</p><p>\\(f^\\prime\\) ökar från 2 till 6 när \\(x\\) går från 0 till 2. Sedan minskar den till \\(-3\\) vid \\(x=5\\). För \\(k=1\\) och \\(k=2\\) finns bara en korsning i det öppna intervallet. Vid \\(k=2\\) ligger den andra vid \\(x=0\\).</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 217\" width=\"340\" role=\"img\" aria-label=\"Linjen y = 2 skär derivatans parabel vid x = 0 och x = 4. Bara den andra punkten ligger inne i intervallet.\" style=\"max-width:100%;height:auto\"><rect width=\"340\" height=\"217\" fill=\"white\"/><g fill=\"#15243c\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\"><path d=\"M34 24V204\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M87 24V204\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M140 24V204\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M193 24V204\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M246 24V204\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M299 24V204\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 200H299\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 183H299\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 166H299\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 149H299\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 132H299\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 115H299\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 98H299\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 81H299\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 64H299\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 47H299\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 30H299\" stroke=\"#a29ea8\" stroke-width=\".8\"/><path d=\"M34 205V10M29 18L34 10L39 18M26 132H327M318 127L327 132L318 137\" stroke=\"#19283d\" stroke-width=\"1.6\" fill=\"none\"/><path d=\"M34 98Q166.5 -72 299 183\" fill=\"none\" stroke=\"#15589c\" stroke-width=\"2.8\"/><path d=\"M34 98H305\" stroke=\"#914427\" stroke-width=\"2.2\" stroke-dasharray=\"6 3\"/><circle cx=\"34\" cy=\"98\" r=\"4.3\" stroke=\"#15589c\" stroke-width=\"2\" fill=\"white\"/><circle cx=\"246\" cy=\"98\" r=\"4\" fill=\"#15589c\"/><circle cx=\"299\" cy=\"183\" r=\"4\" stroke=\"#15589c\" stroke-width=\"2\" fill=\"white\"/><text x=\"34\" y=\"151\">0</text><text x=\"87\" y=\"151\">1</text><text x=\"140\" y=\"151\">2</text><text x=\"193\" y=\"151\">3</text><text x=\"246\" y=\"151\">4</text><text x=\"299\" y=\"151\">5</text><text x=\"16\" y=\"103\">2</text><text x=\"16\" y=\"69\">4</text><text x=\"16\" y=\"35\">6</text><text x=\"16\" y=\"188\">−3</text><text x=\"145\" y=\"20\">f′(x)</text><text x=\"289\" y=\"88\">y = 2</text><text x=\"321\" y=\"154\">x</text></g></svg></span></li><li><p class=\"facit-rubrik\">Uteslut större heltal</p><p>För \\(k=3,4,5\\) finns två korsningar. Vid \\(k=6\\) tangerar linjen parabeln utan teckenbyte, och för \\(k\\gt6\\) finns ingen skärning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 1e-09
+  },
+  {
+    "id": "1.1624",
+    "kap": 1,
+    "omr": "absolutbelopp",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Olikheter med absolutbelopp",
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "modellering",
+      "problemlösning"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": false,
+    "geogebra": false,
+    "självrättning": true,
+    "t": "<p>Längs en rak väg anges läget \\(x\\) i kilometer. En sändare vid \\(x=6\\) har en räckvidd på 5 km. För att undvika störningar måste en mottagare dessutom vara minst 1,5 km från en kraftledning som korsar vägen vid \\(x=4\\). Avstånden mäts längs vägen.</p><p>Hur lång är den sammanlagda sträcka där mottagaren är inom sändarens räckvidd och tillräckligt långt från kraftledningen?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 124\" width=\"340\" role=\"img\" aria-label=\"Vägen med kraftledningen vid 4 km och sändaren vid 6 km.\" style=\"max-width:100%;height:auto\"><rect width=\"340\" height=\"124\" fill=\"white\"/><g fill=\"#15243c\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\"><path d=\"M17 72H324M315 66L324 72L315 78\" stroke=\"#142d41\" stroke-width=\"1.7\" fill=\"none\"/><path d=\"M21 67V77\" stroke=\"#142d41\"/><text x=\"21\" y=\"95\">0</text><path d=\"M45 67V77\" stroke=\"#142d41\"/><text x=\"45\" y=\"95\">1</text><path d=\"M69 67V77\" stroke=\"#142d41\"/><text x=\"69\" y=\"95\">2</text><path d=\"M93 67V77\" stroke=\"#142d41\"/><text x=\"93\" y=\"95\">3</text><path d=\"M117 67V77\" stroke=\"#142d41\"/><text x=\"117\" y=\"95\">4</text><path d=\"M141 67V77\" stroke=\"#142d41\"/><text x=\"141\" y=\"95\">5</text><path d=\"M165 67V77\" stroke=\"#142d41\"/><text x=\"165\" y=\"95\">6</text><path d=\"M189 67V77\" stroke=\"#142d41\"/><text x=\"189\" y=\"95\">7</text><path d=\"M213 67V77\" stroke=\"#142d41\"/><text x=\"213\" y=\"95\">8</text><path d=\"M237 67V77\" stroke=\"#142d41\"/><text x=\"237\" y=\"95\">9</text><path d=\"M261 67V77\" stroke=\"#142d41\"/><text x=\"261\" y=\"95\">10</text><path d=\"M285 67V77\" stroke=\"#142d41\"/><text x=\"285\" y=\"95\">11</text><path d=\"M309 67V77\" stroke=\"#142d41\"/><text x=\"309\" y=\"95\">12</text><path d=\"M117 44V58M165 28V58\" stroke=\"#45617d\" stroke-width=\"1.5\"/><path d=\"M117 44H70M165 28H213\" stroke=\"#45617d\" stroke-width=\"1.5\"/><circle cx=\"117\" cy=\"72\" r=\"4\" fill=\"#ad4f18\"/><circle cx=\"165\" cy=\"72\" r=\"4\" fill=\"#196686\"/><text x=\"71\" y=\"36\">Kraftledning</text><text x=\"228\" y=\"21\">Sändare</text><text x=\"302\" y=\"116\">x (km)</text></g></svg></span>",
+    "ledtrad": "<p>Skriv avstånden till sändaren och kraftledningen som absolutbelopp. Markera sedan båda villkoren på samma tallinje.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räckvidden ger \\(|x-6|\\le5\\)</p><p>Villkoret \\(|x-6|\\le5\\) ger \\(1\\le x\\le11\\).</p></li><li><p class=\"facit-rubrik\">Ta hänsyn till störningarna</p><p>Avståndet till kraftledningen ska uppfylla \\(|x-4|\\ge1{,}5\\). Då är \\(x\\le2{,}5\\) eller \\(x\\ge5{,}5\\).</p></li><li><p class=\"facit-rubrik\">Lägg ihop de två sträckorna</p><p>Kvar blir sträckorna från 1 till 2,5 och från 5,5 till 11. Den totala längden är \\((2{,}5-1)+(11-5{,}5)=7\\) km.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 km.</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 1e-09,
+    "svarEnhet": "km"
+  },
+  {
+    "id": "1.1625",
+    "kap": 1,
+    "omr": "absolutbelopp",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Parameterproblem med absolutbelopp",
+    "niva": "A",
+    "poang": "0/1/2",
+    "formaga": [
+      "resonemang"
+    ],
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": false,
+    "geogebra": false,
+    "självrättning": true,
+    "t": "<p>För vilket värde på konstanten \\(a\\) har ekvationen \\(\\bigl\\lvert\\,|x-2|-3\\,\\bigr\\rvert=a\\) exakt tre olika reella lösningar?</p>",
+    "ledtrad": "<p>Sätt \\(u=|x-2|\\). Hur många olika \\(x\\) motsvarar ett positivt värde på \\(u\\)? Vad händer när \\(u=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt \\(u=|x-2|\\)</p><p>Sätt \\(u=|x-2|\\). Om \\(a\\lt0\\) saknas lösningar. För \\(a\\ge0\\) ger \\(|u-3|=a\\) att \\(u=3+a\\) eller \\(u=3-a\\).</p></li><li><p class=\"facit-rubrik\">Räkna hur många x varje värde ger</p><p>Ett positivt \\(u\\) ger två lösningar, \\(x=2\\pm u\\). Ett negativt \\(u\\) ger ingen. För att få ett udda antal lösningar måste ett av värdena vara noll.</p></li><li><p class=\"facit-rubrik\">Kontrollera det enda möjliga fallet</p><p>\\(3-a=0\\) ger \\(a=3\\). Då är \\(u=0\\) eller \\(u=6\\), vilket ger precis \\(x=-4,2,8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09
+  },
+  {
+    "id": "1.1626",
+    "kap": 1,
+    "omr": "absolutbelopp",
+    "kurs": [
+      "1c"
+    ],
+    "familj": "Parameterproblem med absolutbelopp",
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "problemlösning",
+      "resonemang"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": false,
+    "geogebra": false,
+    "självrättning": true,
+    "t": "<p>Bestäm det minsta värdet på \\(a\\) som gör att minst åtta heltal \\(x\\) uppfyller \\(|x-1|+|x-5|\\le a\\).</p>",
+    "ledtrad": "<p>Hur stor är summan av avstånden för heltalen mellan 1 och 5? Vad händer för varje steg utanför det intervallet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med \\(1\\le x\\le5\\)</p><p>För \\(x=1,2,3,4,5\\) är summan av avstånden till 1 och 5 lika med 4. Det ger fem heltal.</p></li><li><p class=\"facit-rubrik\">Gå ett steg i taget åt båda hållen</p><p>Utanför intervallet ökar båda avstånden med 1 per steg. Talen 0 och 6 ger summan 6, medan \\(-1\\) och 7 ger summan 8.</p></li><li><p class=\"facit-rubrik\">Pröva gränsen</p><p>För \\(a\\lt8\\) får vi högst sju heltal. Vid \\(a=8\\) får vi nio och därmed minst åtta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=8\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 8,
+    "tolerans": 1e-09
+  },
+  {
+    "id": "1.1627",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Faktorisera polynom",
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "problemlösning",
+      "procedur"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": false,
+    "geogebra": false,
+    "självrättning": true,
+    "t": "<p>Bestäm alla reella nollställen till polynomet \\(p(x)=(x^2-2x)^2-9\\).</p>",
+    "ledtrad": "<p>Se \\(x^2-2x\\) som ett enda uttryck och använd konjugatregeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln ger \\(u^2-9=(u-3)(u+3)\\)</p><p>Sätt \\(u=x^2-2x\\). Då är \\(p(x)=(u-3)(u+3)\\).</p></li><li><p class=\"facit-rubrik\">Faktorisera den första faktorn</p><p>\\(x^2-2x-3=(x-3)(x+1)\\) ger nollställena \\(3\\) och \\(-1\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera den andra faktorn</p><p>\\(x^2-2x+3=(x-1)^2+2\\) är positiv för alla reella \\(x\\). Därför finns inga fler reella nollställen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=3\\).</p></div>",
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      -1,
+      3
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "antalSvar": 2,
+    "svarEtiketter": [
+      "x",
+      "x"
+    ],
+    "kgInstruktion": "Skriv ett värde i varje svarsfält. Ordningen spelar ingen roll."
+  },
+  {
+    "id": "1.1628",
+    "kap": 1,
+    "omr": "faktorisera_polynom",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Faktorform och nollställen",
+    "niva": "A",
+    "poang": "0/1/2",
+    "formaga": [
+      "resonemang",
+      "problemlösning"
+    ],
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": false,
+    "geogebra": false,
+    "självrättning": true,
+    "t": "<p>Polynomet \\(p(x)=(x-2)(x^2+ax+9)\\) har exakt två olika reella nollställen.</p><p>Bestäm alla möjliga värden på \\(a\\).</p>",
+    "ledtrad": "<p>Det ena nollstället är redan känt. Kan andragradsfaktorn ha två olika nollställen utan att hela polynomet får tre?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från faktorn \\(x-2\\)</p><p>Faktorn \\(x-2\\) ger alltid nollstället 2. Den andra faktorn måste därför ge exakt ett nytt nollställe.</p></li><li><p class=\"facit-rubrik\">Fall 1. Andragradsfaktorn har en dubbelrot</p><p>Då är faktorn en kvadrat \\((x+b)^2\\). Eftersom \\(b^2=9\\) gäller \\(b=\\pm3\\), så \\(a=2b=\\pm6\\). För \\(a=6\\) blir faktorn \\((x+3)^2\\) och för \\(a=-6\\) blir den \\((x-3)^2\\). Båda ger ett nytt nollställe.</p></li><li><p class=\"facit-rubrik\">Fall 2. Andragradsfaktorn har två olika rötter</p><p>En av dem måste vara 2. Insättning ger \\(4+2a+9=0\\), så \\(a=-6{,}5\\). Faktorn blir \\((x-2)(x-4{,}5)\\), vilket ger ett nytt nollställe även i detta fall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-6{,}5\\), \\(a=-6\\) eller \\(a=6\\).</p></div>",
+    "svarstyp": "flera_delar",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "rättSvar": [
+      -6.5,
+      -6,
+      6
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarsstruktur": "mängd",
+    "antalSvar": 3,
+    "svarEtiketter": [
+      "a",
+      "a",
+      "a"
+    ],
+    "kgInstruktion": "Skriv ett värde i varje svarsfält. Ordningen spelar ingen roll."
+  },
+  {
+    "id": "3.1600",
+    "kap": 3,
+    "omr": "integral_area",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Integralens egenskaper",
+    "niva": "C",
+    "poang": "0/2/0",
+    "formaga": [
+      "begrepp",
+      "problemlösning"
+    ],
+    "traningsniva": 4,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": false,
+    "geogebra": false,
+    "självrättning": true,
+    "t": "<p>Mellan \\(x=0\\) och \\(x=6\\) är den sammanlagda arean mellan grafen till \\(f\\) och \\(x\\)-axeln 17 areaenheter. Dessutom gäller</p><p>\\(\\displaystyle\\int_0^6\\bigl(f(x)+2\\bigr)\\,dx=15\\).</p><p>Hur stor del av arean ligger under \\(x\\)-axeln? Svara i areaenheter.</p>",
+    "ledtrad": "<p>Ta först reda på integralen av enbart \\(f\\). Hur bidrar området under axeln till integralen respektive arean?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort bidraget från \\(\\int_0^6 2\\,dx\\)</p><p>Integralen av 2 på intervallet är \\(2\\cdot6=12\\). Då är integralen av \\(f\\) lika med \\(15-12=3\\).</p></li><li><p class=\"facit-rubrik\">Jämför area och integral</p><p>Låt \\(A\\) vara arean ovanför axeln och \\(B\\) arean under. Då är \\(A+B=17\\) och \\(A-B=3\\).</p></li><li><p class=\"facit-rubrik\">Bestäm den undre arean</p><p>Subtrahera den andra ekvationen från den första. Då får vi \\(2B=14\\), alltså \\(B=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 areaenheter.</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 7,
+    "tolerans": 1e-09
+  },
+  {
+    "id": "3.1601",
+    "kap": 3,
+    "omr": "integral_area",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "familj": "Integral som area under en graf",
+    "niva": "A",
+    "poang": "0/1/2",
+    "formaga": [
+      "resonemang",
+      "problemlösning"
+    ],
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "miniräknare": true,
+    "geogebra": true,
+    "självrättning": true,
+    "t": "<p>För \\(a\\gt2\\) är \\(A\\) den sammanlagda arean mellan linjen \\(y=x-2\\) och \\(x\\)-axeln från \\(x=0\\) till \\(x=a\\).</p><p>Bestäm \\(a\\) så att \\(\\displaystyle\\int_0^a(x-2)\\,dx=\\frac35 A\\).</p>",
+    "ledtrad": "<p>Linjen delar upp området i två trianglar. Skriv både integralen och arean med hjälp av samma två triangelareor.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd triangelns area \\(\\frac{bh}{2}\\)</p><p>Linjen skär \\(x\\)-axeln vid \\(x=2\\). Till vänster ligger en triangel under axeln med bas och höjd 2. Arean är \\(2\\cdot2/2=2\\).</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 213\" width=\"340\" role=\"img\" aria-label=\"Principskiss. Linjen skär x-axeln vid 2. Den vänstra triangeln ligger under axeln och den högra ovanför.\" style=\"max-width:100%;height:auto\"><rect width=\"340\" height=\"213\" fill=\"white\"/><g fill=\"#15243c\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\"><path d=\"M38 115V181L116 115Z\" fill=\"#f3d9bd\"/><path d=\"M116 115L233 16V115Z\" fill=\"#d2e8ef\"/>\n <path d=\"M38 196V10M32 19L38 10L44 19M23 115H322M313 109L322 115L313 121\" fill=\"none\" stroke=\"#1b2b40\" stroke-width=\"1.6\"/>\n <path d=\"M233 16V115M32 181H38\" stroke=\"#192e45\" stroke-width=\"1.7\" stroke-dasharray=\"5 3\"/>\n <path d=\"M38 181L233 16\" stroke=\"#13598c\" stroke-width=\"2.7\"/><text x=\"19\" y=\"185\">−2</text><text x=\"25\" y=\"133\">0</text><text x=\"122\" y=\"134\">2</text><text x=\"233\" y=\"134\">a</text><text x=\"319\" y=\"135\">x</text><text x=\"22\" y=\"21\">y</text><text x=\"143\" y=\"43\">y = x − 2</text><text x=\"247\" y=\"195\">Ej skalenlig</text></g></svg></span></li><li><p class=\"facit-rubrik\">Jämför skillnad och summa</p><p>Kalla den högra triangelns area \\(B\\). Integralen är \\(B-2\\) och \\(A=B+2\\). Villkoret ger \\(5(B-2)=3(B+2)\\), alltså \\(2B=16\\) och \\(B=8\\).</p></li><li><p class=\"facit-rubrik\">Bestäm högra gränsen</p><p>Den högra triangeln har både bas och höjd \\(a-2\\). Därför är \\((a-2)^2/2=8\\). Eftersom \\(a\\gt2\\) blir \\(a-2=4\\) och \\(a=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\).</p></div>",
+    "svarstyp": "numeriskt",
+    "svarFormat": "numeriskt",
+    "rättSvar": 6,
+    "tolerans": 1e-09
   }
 ];

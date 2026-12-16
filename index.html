@@ -2075,6 +2075,9 @@ table.tteck th{background:var(--surface2);font-weight:600;white-space:nowrap;pad
 .passnav{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:4px 0 14px;font-size:13px;color:var(--ink2)}
 .passnav small{flex-basis:100%;font-size:12px;color:var(--ink3)}
 .passnav .btn:disabled{opacity:.45;cursor:default}
+/* Uppgiftsnummer och ”Föregående” i kortets topp, på samma rad som nivån. */
+.tmeta .kortnav{margin:0 4px 0 0;gap:8px;flex-wrap:nowrap;font-size:13px;font-weight:600}
+.tmeta .kortnav .btn{min-height:0}
 /* Admin: bläddra mellan uppgifter utan att göra dem. */
 .adminblad{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:4px 0 14px;padding:8px 10px;border:1px dashed var(--hair2);border-radius:14px;background:var(--surface2);font-size:12.5px;color:var(--ink2)}
 .adminblad .ab-lbl{font-size:10.5px;font-weight:750;letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}
@@ -3327,8 +3330,12 @@ svg .figursvar{visibility:hidden}
   .ttop .train-status .xpmeter{order:0;flex:1 1 auto}
   /* Första uppgiften i passet: ”← Föregående” är avstängd och raden säger inget
      som punkterna inte redan visar. */
-  .passnav:has(#pass-back:disabled):not(:has(small)){display:none}
-  .passnav{margin:0 0 10px}
+  .passnav:not(.kortnav):has(#pass-back:disabled):not(:has(small)){display:none}
+  .passnav:not(.kortnav){margin:0 0 10px}
+  /* I kortets topp: bara pilen, och ingen pil på passets första uppgift. */
+  .tmeta .kortnav .kortnav-text{display:none}
+  .tmeta .kortnav #pass-back{padding:4px 10px}
+  .tmeta .kortnav #pass-back:disabled{display:none}
 }
 @media(hover:none){
   .symfler{height:42px;border-radius:12px;font-size:14px}
@@ -10115,10 +10122,21 @@ function passSvarStatus(){
     state[k] instanceof Set ? new Set(state[k]) :
     Array.isArray(state[k]) ? state[k].slice() : state[k]]));
 }
-function passNavigationHtml(){
+/* plats: utan värde hela raden som förut. "topp" (över kortet) visar bara Öva igen-raden;
+   "kort" ger den vanliga raden inne i kortets topp, på samma rad som nivån (kvalitetslyft fas 2). */
+function passNavigationHtml(plats){
   const h=state.passHistory||[];
   if(state.adminBlad || !h.length || state.passCourse!==state.course) return "";
   const i=state.passIndex;
+  if(plats==="topp" && !state.passReview) return "";
+  if(plats==="kort"){
+    if(state.passReview) return "";
+    return `<nav class="passnav kortnav" aria-label="Uppgifter i detta pass">
+    <button class="btn sm" id="pass-back" onclick="passBakat()" ${i<=0?"disabled":""} title="Föregående uppgift"
+      aria-label="Föregående uppgift"><span aria-hidden="true">←</span><span class="kortnav-text" aria-hidden="true"> Föregående</span></button>
+    <span class="kortnav-nr">Uppgift ${i+1}</span>
+  </nav>`;
+  }
   return `<nav class="passnav" aria-label="Uppgifter i detta pass">
     <button class="btn sm" id="pass-back" onclick="passBakat()" ${i<=0?"disabled":""}>← Föregående</button>
     <span>${state.passReview?`Öva igen · Uppgift ${i+1} av ${h.length}`:`Uppgift ${i+1}`}</span>
@@ -13512,7 +13530,7 @@ function symbolUrval(t,amne){
   const euler=/(?<![A-Za-zåäöÅÄÖ\\])e(?![A-Za-zåäöÅÄÖ])/.test(facit) || /e\^|\\mathrm\{e\}|\\ln|\bln\b/.test(text);
   const mangd=format.some(f=>/m[äa]ngd/.test(f)) || /∅|\{/.test(facit) || /lösningsmängd|tomma mängden/i.test(text);
   let visa;
-  if(baraText) visa=new Set();
+  if(baraText || textfraga(t,svar)) visa=new Set();
   else if(baraTal) visa=new Set(amne==="fysik" ? ["−",",","·10ⁿ"] : ["−",",",...(tiopotens?["·10ⁿ"]:[])]);
   else if(amne==="fysik") visa=new Set(alla.map(k=>k[0]));
   else visa=new Set(["−","x²","xⁿ","a/b","√","(",")",
@@ -13521,6 +13539,22 @@ function symbolUrval(t,amne){
   const extra=[[",",","],["·10ⁿ","@tiopotens"]].filter(k=>visa.has(k[0]) && !alla.some(a=>a[0]===k[0]));
   const synliga=[...alla.filter(k=>visa.has(k[0])),...extra];
   return {synliga,fler:alla.filter(k=>!visa.has(k[0]))};
+}
+/* Självbedömda svar som är rena textsvar (kvalitetslyft fas 2, 2026-12-16): ”Har han rätt? Motivera
+   ditt svar.” (Ma1 2.445a) eller ett fält med textformat utan facit. Då ligger alla tecken bakom
+   ”Fler tecken”. Frågor med formler, beräkningar eller flera deluppgifter behåller raden, så att
+   ”Ge ett exempel på en funktion” och ”Motivera med beräkning” har tecknen framme. */
+const RESONEMANGSORD=/motivera|förklara|beskriv|varför|resonera|jämför|tolka|vad betyder|vad innebär|ge en (anledning|förklaring)|har (hon|han|hen|de|eleven)\b[^.?]*rätt|stämmer (det|påståendet)|hur kan (man|du)|vilken slutsats|diskutera|kommentera|argumentera|bedöm/i;
+const RAKNEORD=/visa att|(^|[^a-zåäö])lös([^a-zåäö]|$)|beräkn|bestäm|derivera|förenkla|ställ upp|skriv (en |ett |de |den )?(formel|ekvation|uttryck|funktion|samband)|räkna|härled|integrera|faktorisera|ta fram|rita|skissa|konstruera|hur (stor|stort|mycket|lång|långt|många|bra)|vilket värde|vilka värden|mellan vilka|för vilka|vid vilka|vilken (tid|tidpunkt|frekvens)|ange|ge (ett )?exempel/i;
+function textfraga(t,svar){
+  if(svar.some(v=>v!==null && v!==undefined && v!=="")) return false;
+  const format=[].concat(t?.svarFormat??[]).map(f=>String(f??"").toLowerCase()).filter(Boolean);
+  if(format.length) return format.every(f=>TEXTFORMAT.includes(f));
+  const div=document.createElement("div");
+  div.innerHTML=String(t?.t||"").replace(/<table[\s\S]*?<\/table>/gi," ").replace(/<svg[\s\S]*?<\/svg>/gi," ");
+  const text=div.textContent.replace(/\s+/g," ");
+  return RESONEMANGSORD.test(text) && !RAKNEORD.test(text)
+    && !/(^|[\s.?!])[a-e]\)/.test(text) && !/\\\(|\\\[|=|\^|[<>≤≥]/.test(text);
 }
 function visaFlerTecken(knapp){
   const rad=knapp.closest(".symrad");
@@ -15306,9 +15340,9 @@ function renderTraining(){
         <div class="dots" title="${state.sessionDone} av ${state.sessionTarget}">${dots}</div>
         <button class="iconbtn" onclick="toggleTheme()" title="Byt färgläge">${themeIcon()}</button>
       </div>
-      ${passNavigationHtml()}${adminBladHtml()}
+      ${passNavigationHtml("topp")}${adminBladHtml()}
       <article class="task">
-        <div class="tmeta">${meta}${felFlaggaHtml(t)}</div>
+        <div class="tmeta">${passNavigationHtml("kort")}${meta}${felFlaggaHtml(t)}</div>
         <div class="tbody">${kedjaTbody(t) ?? (t.t||"")}</div>
         <div class="azone${state.answered?" besvarad":""}" id="answer-zone">
           <div class="notice"><b aria-hidden="true">✎</b><span>Skriv ner fullständiga lösningar med papper och penna innan du skriver in svaren här.</span></div>
@@ -15897,9 +15931,9 @@ function renderTeckenTask(t){
         <div class="dots" title="${state.sessionDone} av ${state.sessionTarget}">${dots}</div>
         <button class="iconbtn" onclick="toggleTheme()" title="Byt färgläge">${themeIcon()}</button>
       </div>
-      ${passNavigationHtml()}${adminBladHtml()}
+      ${passNavigationHtml("topp")}${adminBladHtml()}
       <article class="task">
-        <div class="tmeta">${levelChip(t)}${toolIcons(t)}${felFlaggaHtml(t)}</div>
+        <div class="tmeta">${passNavigationHtml("kort")}${levelChip(t)}${toolIcons(t)}${felFlaggaHtml(t)}</div>
         <div class="tbody">${t.t||""}</div>
         <div class="azone" id="answer-zone">
           <div class="notice"><b aria-hidden="true">✎</b><span>Gör beräkningarna med papper och penna och fyll sedan i teckentabellen.</span></div>
@@ -16013,9 +16047,9 @@ function renderAltTask(t){
         <div class="dots" title="${state.sessionDone} av ${state.sessionTarget}">${dots}</div>
         <button class="iconbtn" onclick="toggleTheme()" title="Byt färgläge">${themeIcon()}</button>
       </div>
-      ${passNavigationHtml()}${adminBladHtml()}
+      ${passNavigationHtml("topp")}${adminBladHtml()}
       <article class="task">
-        <div class="tmeta">${levelChip(t)}${felFlaggaHtml(t)}</div>
+        <div class="tmeta">${passNavigationHtml("kort")}${levelChip(t)}${felFlaggaHtml(t)}</div>
         <div class="tbody">${kedjaTbody(t) ?? (t.t||"")}${kallRad(t)}</div>
         <div class="azone" id="answer-zone">
           <h3>Ditt svar</h3>

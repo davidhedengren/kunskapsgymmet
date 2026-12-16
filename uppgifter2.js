@@ -11099,14 +11099,16 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Förstärkt (maximum)",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Ljudet från den ena högtalaren går 0,50 m längre. Det är precis en våglängd, så vågtopparna når P samtidigt."
       },
       {
         "txt": "Försvagat (minimum)",
         "ratt": false,
-        "kommentar": "Vägskillnaden delat med våglängden är 0,50/0,50 = 1, ett heltal. Vågorna förstärker varandra."
+        "kommentar": "För att få ett minimum behöver den ena vågen färdas en halv våglängd extra utöver ett helt antal våglängder."
       }
-    ]
+    ],
+    "geogebra": false
   },
   {
     "id": "2.91",
@@ -11816,7 +11818,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "interferens__konstruktiv_och_destruktiv_interferens",
-    "ledtrad": "<p>Vid superposition adderas vågornas elongationer punkt för punkt.</p>",
+    "ledtrad": "<p>Tänk dig att varje våg ger ett utslag på 1 cm uppåt. Hur stort blir det gemensamma utslaget?</p>",
     "familjTidigare": [
       "Interferens från flera källor"
     ],
@@ -11825,24 +11827,26 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Amplituden fördubblas",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Om varje vågtopp är 1 cm hög blir den gemensamma toppen 2 cm hög. Båda vågorna bidrar lika mycket."
       },
       {
         "txt": "Amplituden blir noll",
         "ratt": false,
-        "kommentar": "Två toppar som sammanfaller ger en dubbelt så hög topp, inte noll."
+        "kommentar": "För fullständig utsläckning behöver en topp möta en lika djup dal."
       },
       {
         "txt": "Amplituden är oförändrad",
         "ratt": false,
-        "kommentar": "När två toppar sammanfaller adderas de."
+        "kommentar": "Om amplituden var oförändrad skulle bara en av topparna bidra. Här ger båda vågorna ett utslag uppåt."
       },
       {
         "txt": "Amplituden halveras",
         "ratt": false,
-        "kommentar": "När två toppar sammanfaller adderas de, så amplituden blir större."
+        "kommentar": "För att toppen ska bli lägre behöver den andra vågen ge ett utslag nedåt. Här är båda utslagen uppåt."
       }
-    ]
+    ],
+    "geogebra": false
   },
   {
     "id": "2.117",
@@ -11864,7 +11868,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "interferens__konstruktiv_och_destruktiv_interferens",
-    "ledtrad": "<p>För vågor som startar i fas fås konstruktiv interferens när vägskillnaden är ett helt antal våglängder.</p>",
+    "ledtrad": "<p>Hur många hela våglängder ryms i vägskillnaden? Blir det någon del av en våglängd över?</p>",
     "familjTidigare": [
       "Interferens från flera källor"
     ],
@@ -11873,14 +11877,16 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Konstruktiv",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "På 0,80 m ryms två hela våglängder. Vågorna är därför i fas även när de kommer fram."
       },
       {
         "txt": "Destruktiv",
         "ratt": false,
-        "kommentar": "Vägskillnaden delat med våglängden är 0,80/0,40 = 2, ett heltal. Vågorna förstärker varandra."
+        "kommentar": "Utsläckning kräver att en vågtopp möter en vågdal. En förskjutning med två hela perioder ger topp mot topp."
       }
-    ]
+    ],
+    "geogebra": false
   },
   {
     "id": "2.118",
@@ -11902,7 +11908,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "interferens__konstruktiv_och_destruktiv_interferens",
-    "ledtrad": "<p>För vågor som startar i fas fås destruktiv interferens vid en udda multipel av en halv våglängd.</p>",
+    "ledtrad": "<p>Hur stor del av en våglängd är 0,25 m? Tänk på hur långt det är mellan en topp och nästa dal.</p>",
     "familjTidigare": [
       "Interferens från flera källor"
     ],
@@ -11911,14 +11917,16 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Destruktiv",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "En vågtopp från den ena källan möter en vågdal från den andra. Den extra sträckan 0,25 m är en halv våglängd."
       },
       {
         "txt": "Konstruktiv",
         "ratt": false,
-        "kommentar": "Vägskillnaden delat med våglängden är 0,25/0,50 = 0,5, alltså en halv våglängd extra. Vågorna släcker ut varandra."
+        "kommentar": "Förstärkning får man här vid vägskillnaderna 0 m, 0,50 m, 1,00 m och så vidare. Punkten ligger mitt emellan två sådana värden."
       }
-    ]
+    ],
+    "geogebra": false
   },
   {
     "id": "2.119",
@@ -12003,14 +12011,16 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Minimum",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Vägskillnaden är 0,90 m, alltså en och en halv våglängd. Den sista halva våglängden gör att vågorna kommer fram i motfas."
       },
       {
         "txt": "Maximum",
         "ratt": false,
-        "kommentar": "Vägskillnaden delat med våglängden är 0,90/0,60 = 1,5, alltså en halv våglängd extra. Vågorna släcker ut varandra."
+        "kommentar": "För ett maximum skulle vägskillnaden behöva vara till exempel 0,60 m eller 1,20 m."
       }
-    ]
+    ],
+    "geogebra": false
   },
   {
     "id": "2.122",
@@ -13012,7 +13022,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "interferens__konstruktiv_och_destruktiv_interferens",
-    "ledtrad": "<p>C ligger på symmetrilinjen, så avstånden till högtalarna är lika.</p>",
+    "ledtrad": "<p>Jämför först avstånden till C. Vad ändras när sladdarna till den ena högtalaren byter plats?</p>",
     "familjTidigare": [
       "Interferens från flera källor"
     ],
@@ -13021,24 +13031,26 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Vägskillnaden är 0. I fas hörs ett maximum, i motfas ett minimum.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Ljudet tar lika lång tid från båda högtalarna till C. Den fasskillnad som finns vid högtalarna finns därför kvar i C."
       },
       {
         "txt": "Vägskillnaden är 0. I fas hörs ett minimum, i motfas ett maximum.",
         "ratt": false,
-        "kommentar": "Det är omvänt. I fas och med samma väg möts topp mot topp, så det blir maximum."
+        "kommentar": "När högtalarna spelar i fas når två trycktoppar C samtidigt. Det ger ett starkare ljud."
       },
       {
         "txt": "Vägskillnaden är en halv våglängd. I fas hörs ett minimum.",
         "ratt": false,
-        "kommentar": "C ligger mitt emellan högtalarna, så vägskillnaden är 0."
+        "kommentar": "Mät från vardera högtalaren till C. För att få en halv våglängd i skillnad måste den ena vägen vara längre."
       },
       {
         "txt": "Vägskillnaden är 0. Maximum hörs i båda fallen.",
         "ratt": false,
-        "kommentar": "I motfas möts topp mot dal när vägskillnaden är 0. Det ger ett minimum."
+        "kommentar": "När sladdarna kastas om ger den ena högtalaren ett undertryck samtidigt som den andra ger ett övertryck."
       }
-    ]
+    ],
+    "geogebra": false
   },
   {
     "id": "2.152",
@@ -13069,14 +13081,16 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Interferensmaximum",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Det ena ljudet går 7,2 − 6,4 = 0,8 m längre till P. Det är en hel våglängd, så trycktopparna kommer fram samtidigt."
       },
       {
         "txt": "Interferensminimum",
         "ratt": false,
-        "kommentar": "Vägskillnaden delat med våglängden är 0,8/0,80 = 1, ett heltal. Vågorna förstärker varandra."
+        "kommentar": "På en halv period färdas ljudet 0,40 m. Här är skillnaden mellan vägarna dubbelt så stor."
       }
-    ]
+    ],
+    "geogebra": false
   },
   {
     "id": "2.153",
@@ -13289,14 +13303,16 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Försvagat, P ligger i ett minimum",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Våglängden är 340/680 = 0,50 m. På den extra sträckan 0,75 m ryms en och en halv våglängd. Ljudet försvagas därför i P."
       },
       {
         "txt": "Förstärkt, P ligger i ett maximum",
         "ratt": false,
-        "kommentar": "Vägskillnaden delat med våglängden är 0,75/0,50 = 1,5, alltså en halv våglängd extra. Vågorna släcker ut varandra."
+        "kommentar": "Högtalarna spelar i fas, men ljudet tar olika lång tid till P. För ett maximum måste tidsskillnaden vara ett helt antal perioder."
       }
-    ]
+    ],
+    "geogebra": false
   },
   {
     "id": "2.157",
@@ -13777,7 +13793,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "interferens__konstruktiv_och_destruktiv_interferens",
-    "ledtrad": "<p>Beräkna avstånden från källorna till P. Beräkna vägskillnaden.</p>",
+    "ledtrad": "<p>Rita en rätvinklig triangel för varje väg till P. Hur långt är det från vardera källan till punkten mitt för P?</p>",
     "familjTidigare": [
       "Interferens från flera källor"
     ],
@@ -13786,14 +13802,16 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Minimum",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Från källorna till P är det ungefär 2,83 m och 2,24 m. Skillnaden 0,59 m är halva våglängden, så topp möter dal."
       },
       {
         "txt": "Maximum",
         "ratt": false,
-        "kommentar": "Vägskillnaden är \\(\\sqrt8-\\sqrt5\\approx0{,}59\\) m, ungefär en halv våglängd. Det ger ett minimum."
+        "kommentar": "Avståndet 0,50 m går från M till P. För interferensen behöver du i stället jämföra de två sneda vägarna från källorna."
       }
-    ]
+    ],
+    "geogebra": false
   },
   {
     "id": "2.165",
@@ -13824,14 +13842,16 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Starkt, P ligger i ett maximum",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Ljudet går ungefär 0,46 m längre från den ena högtalaren. Det är en hel våglängd vid 735 Hz, så ljuden förstärker varandra."
       },
       {
         "txt": "Svagt, P ligger i ett minimum",
         "ratt": false,
-        "kommentar": "Vägskillnaden är ungefär 0,46 m, och våglängden är 340/735 ≈ 0,46 m. En hel våglängd ger ett maximum."
+        "kommentar": "För det första minimumet skulle vägarna skilja sig med ungefär 0,23 m. Här är skillnaden dubbelt så stor."
       }
-    ]
+    ],
+    "geogebra": false
   },
   {
     "id": "2.166",
@@ -13853,7 +13873,7 @@ window.BANK2 = [
     "tolerans": null,
     "självrättning": true,
     "familjNyckelTidigare": "interferens__konstruktiv_och_destruktiv_interferens",
-    "ledtrad": "<p>Beräkna vägskillnaden. För källor i fas ger heltalsmultiplar av \\(\\lambda\\) maximum och halvtalsmultiplar minimum; för gitter kan du använda \\(d\\sin\\theta=m\\lambda\\).</p>",
+    "ledtrad": "<p>Använd Pythagoras sats för att få de båda avstånden till P. Jämför skillnaden med våglängden för tonen på 223 Hz.</p>",
     "familjTidigare": [
       "Interferens från flera källor"
     ],
@@ -13862,14 +13882,16 @@ window.BANK2 = [
     "alternativ": [
       {
         "txt": "Minimum",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Vägarna till P skiljer sig med 0,76 m. Det är hälften av våglängden 1,52 m, så ljudvågorna når P i motfas."
       },
       {
         "txt": "Maximum",
         "ratt": false,
-        "kommentar": "Vägskillnaden är ungefär 0,76 m, och våglängden är 340/223 ≈ 1,52 m. En halv våglängd ger ett minimum."
+        "kommentar": "Ett maximum kräver att ett helt antal våglängder ryms i vägskillnaden. Här ryms mindre än en hel våglängd och vägarna är olika långa."
       }
-    ]
+    ],
+    "geogebra": false
   },
   {
     "id": "2.167",
@@ -18472,12 +18494,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Följ strömpilen med höger tumme. Åt vilket håll ska de andra fingrarna peka när fältet går mot dig?</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "nedåt", "ratt": true}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
-    "traningsniva": 1
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Pilen åt höger visar hur strömmen går. Den magnetiska kraften verkar tvärs över ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Åt vänster skulle kraften verka längs ledaren, fast mot strömmen. Här ska den bilda rät vinkel med ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Uppåt skulle kraften peka om fältet gick in i papperet. Punkterna visar att det kommer mot dig."}, {"txt": "nedåt", "ratt": true, "kommentar": "Rikta höger tumme åt höger och fingrarna ut ur papperet, mot dig. Handflatan visar att kraften är riktad nedåt."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft in i papperet skulle vara motriktad fältet. Kraften ska stå vinkelrätt mot fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Punkterna visar magnetfältet. Eftersom det pekar mot dig måste kraften ligga i papperets plan."}],
+    "traningsniva": 1,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "3.162",
@@ -18498,12 +18522,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Håll höger tumme längs staven i strömmens riktning. Vad betyder punkterna i figuren?</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
-    "traningsniva": 1
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Höger och vänster ligger båda längs staven. Kraften ska vara vinkelrät mot den."}, {"txt": "vänster", "ratt": false, "kommentar": "Åt vänster går strömmen. Titta på vart handflatan är vänd när tummen pekar åt vänster."}, {"txt": "uppåt", "ratt": true, "kommentar": "Punkterna visar att fältet går mot dig. Med höger tumme åt vänster och fingrarna mot dig vänds handflatan uppåt."}, {"txt": "nedåt", "ratt": false, "kommentar": "Nedåt stämmer för ström åt höger i det här fältet. Titta på åt vilket håll pilen på staven pekar."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Då skulle kraften peka rakt mot magnetfältet. Tänk på att vinkeln mellan dem ska vara 90°."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Fältet pekar ut ur papperet. En kraft i samma riktning skulle sakna den räta vinkeln mot fältet."}],
+    "traningsniva": 1,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "3.163",
@@ -18524,12 +18550,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Kraften ska vara vinkelrät mot både ledaren och fältet. Vilka två riktningar återstår?</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": true}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
-    "traningsniva": 1
+    "alternativ": [{"txt": "höger", "ratt": true, "kommentar": "Håll höger tumme uppåt längs ledaren. När fingrarna pekar mot dig är handflatan vänd åt höger."}, {"txt": "vänster", "ratt": false, "kommentar": "Med strömmen uppåt skulle ett fält in i papperet ge kraft åt vänster. Här visar punkterna motsatt fältriktning."}, {"txt": "uppåt", "ratt": false, "kommentar": "Tummen pekar uppåt i strömmens riktning. Handflatan visar kraftens riktning."}, {"txt": "nedåt", "ratt": false, "kommentar": "Nedåt är motsatt strömriktningen. Kraften verkar i stället åt sidan, vinkelrätt mot ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft bort från dig skulle vara parallell med fältlinjerna och riktad mot fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Ut ur papperet är magnetfältets riktning. Den magnetiska kraften är vinkelrät mot den."}],
+    "traningsniva": 1,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "3.164",
@@ -18550,12 +18578,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Börja med höger tumme längs strömpilen. Vrid sedan handen så att fingrarna pekar mot dig.</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
-    "traningsniva": 1
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "En kraft åt höger får man om strömmen går uppåt i det här fältet. Följ pilen på staven med tummen."}, {"txt": "vänster", "ratt": true, "kommentar": "Följ strömpilen nedåt med höger tumme. Låt fingrarna peka ut ur papperet. Då visar handflatan åt vänster."}, {"txt": "uppåt", "ratt": false, "kommentar": "Rakt uppåt är längs staven. Fältet ger en kraft tvärs över den."}, {"txt": "nedåt", "ratt": false, "kommentar": "Strömpilen pekar nedåt. Använd den för att placera tummen och läs sedan av handflatans riktning."}, {"txt": "in i pappret", "ratt": false, "kommentar": "In i papperet är motsatt fältets riktning. En vinkelrät kraft måste här ligga i papperets plan."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Punkterna visar vart de övriga fingrarna ska peka. Det är handflatan som visar kraftens riktning."}],
+    "traningsniva": 1,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "3.165",
@@ -18576,12 +18606,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Tänk på kryssen som bakänden av pilar. Går magnetfältet mot dig eller bort från dig?</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
-    "traningsniva": 1
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Strömmen går åt höger genom kopparstaven. Vilka riktningar är vinkelräta mot staven?"}, {"txt": "vänster", "ratt": false, "kommentar": "En kraft åt vänster skulle ligga i stavens längdriktning. Magnetfältet trycker staven åt sidan."}, {"txt": "uppåt", "ratt": true, "kommentar": "Kryssen visar att fältet går bort från dig. Pekar höger tumme åt höger och fingrarna bort från dig, blir kraften riktad uppåt."}, {"txt": "nedåt", "ratt": false, "kommentar": "Om kryssen byttes mot punkter skulle kraften bli riktad nedåt. Ett byte av fältriktning vänder kraften."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kryssen visar magnetfältets riktning in i papperet. Kraften ska bilda 90° med den riktningen."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Ut ur papperet skulle ge 180° mellan kraften och fältet. Vinkeln ska vara 90°."}],
+    "traningsniva": 1,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "3.166",
@@ -18602,12 +18634,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Låt höger tumme följa strömmen uppåt. Hur måste du vrida handen för att fingrarna ska följa fältet?</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "vänster", "ratt": true}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}],
-    "traningsniva": 1
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Åt höger vore rätt om fältet pekade mot dig. Ett kryss visar bakänden av en pil som går bort från dig."}, {"txt": "vänster", "ratt": true, "kommentar": "Med höger tumme uppåt och fingrarna in i papperet pekar handflatan åt vänster. Det är åt det hållet ledaren trycks."}, {"txt": "uppåt", "ratt": false, "kommentar": "Strömmen följer ledaren uppåt. Kraften måste verka tvärs över den."}, {"txt": "nedåt", "ratt": false, "kommentar": "Nedåt skulle kraften verka rakt mot strömmen. Pröva en riktning som bildar 90° med strömpilen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Det är fältet som pekar in i papperet. Kraften är vinkelrät mot fältet och syns därför som en pil i papperets plan."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "En kraft mot dig skulle ligga längs en fältlinje. Den magnetiska kraften verkar tvärs mot fältlinjerna."}],
+    "traningsniva": 1,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "3.167",
@@ -18628,12 +18662,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Vad visar punkten mitt i ledaren? Här ska tummen följa strömmen och de övriga fingrarna följa fältpilarna.</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}],
-    "traningsniva": 2
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Pilarna åt höger visar fältet. Kraften ska stå vinkelrätt mot dessa pilar."}, {"txt": "vänster", "ratt": false, "kommentar": "Åt vänster är rakt mot fältpilarna. Kraften måste vara vinkelrät mot dem."}, {"txt": "uppåt", "ratt": true, "kommentar": "Här visar punkten strömmen. Rikta höger tumme mot dig och fingrarna åt höger längs fältet. Handflatan är då vänd uppåt."}, {"txt": "nedåt", "ratt": false, "kommentar": "Nedåt får du om tummen pekar in i papperet. Punkten i ledarens mitt visar att strömmen går ut ur papperet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft in i papperet skulle ligga längs ledaren och peka mot strömmen."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Punkten visar strömmen mot dig. Kraften ska bilda rät vinkel med strömmen och ligger därför i papperets plan."}],
+    "traningsniva": 2,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "3.168",
@@ -18655,12 +18691,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Titta först på krysset i ledaren. Visar det en ström mot dig eller bort från dig?</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": true}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}],
-    "traningsniva": 2
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "En kraft åt höger skulle peka rakt mot magnetfältet. Fältlinjerna och kraften ska bilda en rät vinkel."}, {"txt": "vänster", "ratt": false, "kommentar": "Fältpilarna pekar åt vänster. Den magnetiska kraften måste här gå antingen uppåt eller nedåt."}, {"txt": "uppåt", "ratt": true, "kommentar": "Strömmen går bort från dig. Rikta höger tumme in i papperet och följ fältpilarna åt vänster med fingrarna. Handflatan pekar då uppåt."}, {"txt": "nedåt", "ratt": false, "kommentar": "Om strömmen kom ut ur papperet skulle kraften peka nedåt. Krysset visar att strömmen går in i papperet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Krysset visar att strömmen går in i papperet. Riktningen hör alltså till tummen i högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": false, "kommentar": "Ut ur papperet är rakt mot strömmen. Kraften måste ligga i det plan som är vinkelrätt mot ledaren."}],
+    "traningsniva": 2,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "3.169",
@@ -18681,12 +18719,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Både strömmen och magnetfältet ligger i papperets plan. Vilka riktningar är vinkelräta mot båda?</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}],
-    "traningsniva": 2
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Strömmen går åt höger genom ledaren. Kraften verkar tvärs mot strömmen."}, {"txt": "vänster", "ratt": false, "kommentar": "Vänster är vinkelrätt mot fältet men längs ledaren. Kraften ska bilda en rät vinkel med båda."}, {"txt": "uppåt", "ratt": false, "kommentar": "Uppåt är fältets riktning. Håll fingrarna uppåt och använd handflatan för att hitta kraftens riktning."}, {"txt": "nedåt", "ratt": false, "kommentar": "Rakt nedåt skulle ge en kraft längs fältlinjerna. Kraften ska vara vinkelrät mot dem."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft in i papperet skulle man få med ström åt vänster. Här går strömmen åt höger."}, {"txt": "ut ur pappret", "ratt": true, "kommentar": "Strömmen går åt höger och fältet uppåt. Lägg höger hand så att tummen följer strömmen och fingrarna följer fältet. Handflatan vetter mot dig."}],
+    "traningsniva": 2,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "3.170",
@@ -18707,12 +18747,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Lägg höger tumme längs strömpilen och rikta fingrarna nedåt. Vart är handflatan vänd?</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}],
-    "traningsniva": 2
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Åt höger är motsatt strömpilen. Även den riktningen ligger längs ledaren."}, {"txt": "vänster", "ratt": false, "kommentar": "Pilen åt vänster hör till strömmen. Kraften kan varken gå med eller mot strömmen."}, {"txt": "uppåt", "ratt": false, "kommentar": "En kraft uppåt skulle vara motriktad magnetfältet. Sök en riktning som bildar rät vinkel med fältpilarna."}, {"txt": "nedåt", "ratt": false, "kommentar": "Det är magnetfältet som är riktat nedåt. Kraften ska vara vinkelrät även mot det fältet."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft bort från dig skulle stämma om fältet pekade uppåt. Här pekar fältpilarna nedåt."}, {"txt": "ut ur pappret", "ratt": true, "kommentar": "Låt höger tumme peka åt vänster och fingrarna nedåt. Handflatan är vänd mot dig, så kraften går ut ur papperet."}],
+    "traningsniva": 2,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "3.171",
@@ -18733,12 +18775,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Skilj på pilen mellan kontakterna och de vågräta pilarna. Vilken pil ska höger tumme följa?</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}],
-    "traningsniva": 2
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Pilarna åt höger visar fältets riktning. De anger hur du ska hålla fingrarna när tummen pekar nedåt."}, {"txt": "vänster", "ratt": false, "kommentar": "En kraft åt vänster skulle bilda 180° med fältet i stället för 90°."}, {"txt": "uppåt", "ratt": false, "kommentar": "Uppåt går längs ledaren från den nedre kontakten till den övre. Kraften ska stå vinkelrätt mot ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Strömmen går nedåt mellan kontakterna. Kraften kan därför inte gå nedåt längs samma ledare."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Pekar tummen uppåt blir kraften riktad in i papperet. Strömpilen mellan kontakterna pekar nedåt."}, {"txt": "ut ur pappret", "ratt": true, "kommentar": "Höger tumme ska följa strömmen nedåt. När fingrarna samtidigt pekar åt höger är handflatan vänd ut ur papperet."}],
+    "traningsniva": 2,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "3.172",
@@ -18759,12 +18803,14 @@ window.BANK2 = [
     "rättSvar": null,
     "tolerans": null,
     "självrättning": true,
-    "ledtrad": "<p>För en strömförande ledare gäller \\(F=BIL\\sin\\theta\\). Bestäm riktningen med högerhandsregeln och håll isär strömriktning, magnetfält och kraft.</p>",
+    "ledtrad": "<p>Håll höger tumme uppåt längs strömmen. Låt fingrarna följa fältpilarna. Är handflatan vänd mot dig eller bort från dig?</p>",
     "familjTidigare": [
       "Riktningsfrågor: kraft på ledare i magnetfält"
     ],
-    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Kraften är vinkelrät mot magnetfältet, så den kan inte peka längs fältet."}, {"txt": "uppåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "nedåt", "ratt": false, "kommentar": "Kraften är vinkelrät mot strömmen, så den kan inte peka längs ledaren."}, {"txt": "in i pappret", "ratt": false, "kommentar": "Kraften pekar åt motsatt håll. Kontrollera med högerhandsregeln."}, {"txt": "ut ur pappret", "ratt": true}],
-    "traningsniva": 2
+    "alternativ": [{"txt": "höger", "ratt": false, "kommentar": "Höger är motsatt fältets riktning. Leta efter en riktning vinkelrät mot både staven och fältet."}, {"txt": "vänster", "ratt": false, "kommentar": "Magnetfältet är riktat åt vänster. Kraften får du genom att se åt vilket håll handflatan är vänd."}, {"txt": "uppåt", "ratt": false, "kommentar": "Uppåt längs staven går strömmen. Kraften ska vara vinkelrät mot staven."}, {"txt": "nedåt", "ratt": false, "kommentar": "Då skulle kraften peka längs staven. Den magnetiska kraften måste vara vinkelrät mot strömpilen."}, {"txt": "in i pappret", "ratt": false, "kommentar": "En kraft in i papperet skulle passa om fältet gick åt höger. Följ fältpilarna åt vänster med fingrarna."}, {"txt": "ut ur pappret", "ratt": true, "kommentar": "Rikta höger tumme uppåt längs staven och fingrarna åt vänster. Handflatan visar att kraften är riktad mot dig."}],
+    "traningsniva": 2,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "kap": 3,
@@ -23853,14 +23899,14 @@ window.BANK2 = [
       true
     ],
     "familjNyckelTidigare": "avstandsmatning__avstandsmodul",
-    "ledtrad": "<p>På magnitudskalan betyder ett lägre tal större observerad ljusstyrka. Absolut magnitud är den magnitud stjärnan skulle ha på avståndet 10 pc.</p>",
+    "ledtrad": "<p>Vilka två tal beskriver hur ljusa stjärnorna ser ut från jorden? Börja med att jämföra dem.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>Stjärna A har apparent magnitud +3,2 och absolut magnitud +5,0. Stjärna B har apparent magnitud +9,1.</p><div class=\"spel-en-del\"><p>Vilken stjärna ser ljusast ut från jorden?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m_A=3{,}2&lt;m_B=9{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stjärna A ser ljusast ut eftersom dess apparenta magnitud är lägre: +3,2 jämfört med +9,1.</p></div></div>",
-        "ledtrad": "<p>På magnitudskalan betyder ett lägre tal större observerad ljusstyrka. Absolut magnitud är den magnitud stjärnan skulle ha på avståndet 10 pc.</p>",
+        "ledtrad": "<p>Vilka värden i uppgiften är apparenta magnituder? På magnitudskalan motsvarar ett lägre tal en ljusare stjärna.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "svarstyp": "alternativ",
@@ -23873,20 +23919,22 @@ window.BANK2 = [
           {
             "txt": "A",
             "ratt": true,
-            "kommentar": "Lägre magnitud betyder ljusare."
+            "kommentar": "Jämför de apparenta magnituderna +3,2 och +9,1. På magnitudskalan motsvarar det lägre talet den ljusare stjärnan."
           },
           {
             "txt": "B",
             "ratt": false,
-            "kommentar": "+9,1 är ett större tal och betyder svagare."
+            "kommentar": "En stjärna med magnitud +9,1 är så ljussvag att den normalt inte syns för blotta ögat."
           }
-        ]
+        ],
+        "miniräknare": true,
+        "geogebra": false
       },
       {
         "etikett": "b",
         "t": "<p>Stjärna A har apparent magnitud +3,2 och absolut magnitud +5,0. Stjärna B har apparent magnitud +9,1.</p><div class=\"spel-en-del\"><p>Ligger stjärna A närmare eller längre bort än 10 pc?</p></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m_A&lt;M_A\\Rightarrow d_A&lt;10\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ligger närmare än 10 pc eftersom \\(m_A\\\\lt M_A\\).</p></div></div>",
-        "ledtrad": "<p>På magnitudskalan betyder ett lägre tal större observerad ljusstyrka. Absolut magnitud är den magnitud stjärnan skulle ha på avståndet 10 pc.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[m_A&lt;M_A\\Rightarrow d_A&lt;10\\ \\mathrm{pc}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ligger närmare än 10 pc eftersom \\(m_A\\lt M_A\\).</p></div></div>",
+        "ledtrad": "<p>Jämför hur ljus A ser ut från jorden med hur ljus den skulle se ut på 10 pc. Vad händer med ljusstyrkan när avståndet ökar?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "svarstyp": "alternativ",
@@ -23899,25 +23947,27 @@ window.BANK2 = [
           {
             "txt": "Närmare än 10 pc",
             "ratt": true,
-            "kommentar": "A ser ljusare ut (m < M) än den skulle göra på 10 pc."
+            "kommentar": "A ser ljusare ut från jorden än den skulle göra på 10 pc. Den måste alltså ligga närmare oss än så."
           },
           {
             "txt": "Längre bort än 10 pc",
             "ratt": false,
-            "kommentar": "Då skulle m vara större än M."
+            "kommentar": "På större avstånd än 10 pc skulle A se ljussvagare ut och ha en apparent magnitud över +5,0."
           },
           {
             "txt": "Precis 10 pc",
             "ratt": false,
-            "kommentar": "Då skulle m och M vara lika."
+            "kommentar": "På just det avståndet skulle båda magnituderna för A vara +5,0."
           }
-        ]
+        ],
+        "miniräknare": true,
+        "geogebra": false
       },
       {
         "etikett": "c",
         "t": "<p>Stjärna A har apparent magnitud +3,2 och absolut magnitud +5,0. Stjärna B har apparent magnitud +9,1.</p><div class=\"spel-en-del\"><p>Vad är skillnaden mellan apparent och absolut magnitud?</p></div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Svar:</strong> Apparent magnitud beskriver hur ljus stjärnan ser ut från jorden. Absolut magnitud är den magnitud den skulle ha på avståndet 10 pc.</p></div></div>",
-        "ledtrad": "<p>På magnitudskalan betyder ett lägre tal större observerad ljusstyrka. Absolut magnitud är den magnitud stjärnan skulle ha på avståndet 10 pc.</p>",
+        "ledtrad": "<p>Tänk dig att två lika ljusstarka stjärnor ligger olika långt bort. Vilken magnitud skulle vara densamma för båda?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "svarstyp": "alternativ",
@@ -23929,22 +23979,27 @@ window.BANK2 = [
         "alternativ": [
           {
             "txt": "Apparent magnitud är hur ljus stjärnan ser ut härifrån, absolut magnitud hur ljus den skulle se ut på 10 pc",
-            "ratt": true
+            "ratt": true,
+            "kommentar": "Med absolut magnitud jämför vi stjärnor på samma tänkta avstånd. Då påverkar deras olika avstånd till jorden inte jämförelsen."
           },
           {
             "txt": "Apparent magnitud gäller blått ljus, absolut magnitud rött ljus",
-            "ratt": false
+            "ratt": false,
+            "kommentar": "Man kan ange både apparent och absolut magnitud för samma färg på ljuset."
           },
           {
             "txt": "Absolut magnitud är alltid större än apparent magnitud",
             "ratt": false,
-            "kommentar": "Det beror på avståndet."
+            "kommentar": "För en stjärna på 10 pc är magnituderna lika. Längre bort blir den apparenta magnituden större än den absoluta."
           },
           {
             "txt": "De är samma sak men mäts med olika teleskop",
-            "ratt": false
+            "ratt": false,
+            "kommentar": "Ett större teleskop samlar in mer ljus, men ett byte av teleskop ändrar inte stjärnans magnitud."
           }
-        ]
+        ],
+        "miniräknare": true,
+        "geogebra": false
       }
     ],
     "omrTidigare": [
@@ -23969,7 +24024,9 @@ window.BANK2 = [
       "c"
     ],
     "svarsstruktur": "ordnad",
-    "traningsniva": 1
+    "traningsniva": 1,
+    "miniräknare": true,
+    "geogebra": false
   },
   {
     "id": "5.25",
@@ -58959,22 +59016,22 @@ window.BANK2 = [
     {
       "txt": "Minimum i P och maximum i Q",
       "ratt": true,
-      "kommentar": "Topp + dal släcker ut, topp + topp förstärker."
+      "kommentar": "I P möts en topp och en dal, så vågorna försvagar varandra. I Q möts två toppar och vågorna förstärker varandra."
     },
     {
       "txt": "Maximum i P och minimum i Q",
       "ratt": false,
-      "kommentar": "Det är tvärtom."
+      "kommentar": "Följ linjerna till P. Där är den ena streckad. I Q är båda heldragna."
     },
     {
       "txt": "Maximum i båda punkterna",
       "ratt": false,
-      "kommentar": "I P möter en topp en dal."
+      "kommentar": "I Q stämmer det. Titta på den streckade linjen som går genom P. Den visar en vågdal."
     },
     {
       "txt": "Minimum i båda punkterna",
       "ratt": false,
-      "kommentar": "I Q möts två toppar."
+      "kommentar": "Titta särskilt på Q. Där finns ingen streckad linje som visar en vågdal."
     }
   ]
 },
@@ -60235,7 +60292,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Högerhandsregeln: tummen längs strömmen, fingrarna längs fältet.</p>",
+  "ledtrad": "<p>Vad betyder kryssen? Rikta höger tumme längs strömmen och de andra fingrarna längs magnetfältet.</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -60245,32 +60302,33 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "uppåt",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Håll höger tumme åt höger längs strömpilen. När fingrarna pekar in i papperet är handflatan vänd uppåt."
     },
     {
       "txt": "nedåt",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln igen."
+      "kommentar": "Nedåt skulle stämma om fältet gick ut ur papperet. Kryssen visar att det går in i papperet."
     },
     {
       "txt": "åt höger",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln igen."
+      "kommentar": "Pilen åt höger visar strömmen. Kraften ska vara vinkelrät mot ledaren."
     },
     {
       "txt": "åt vänster",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln igen."
+      "kommentar": "Åt vänster är längs ledaren, mot strömmen. Kraften verkar tvärs över ledaren."
     },
     {
       "txt": "in i pappret",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln igen."
+      "kommentar": "Kryssen visar magnetfältets riktning. Kraften måste vara vinkelrät mot fältet."
     },
     {
       "txt": "ut ur pappret",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln igen."
+      "kommentar": "En kraft ut ur papperet skulle vara riktad rakt mot fältet. Här måste kraften ligga i papperets plan."
     }
   ],
   "typ": "avgöra kraftens riktning på ledare, sökt riktning",
@@ -60301,7 +60359,8 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Noll",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Fältet går längs ledaren. Det finns därför ingen del av magnetfältet som är vinkelrät mot strömmen."
     },
     {
       "txt": "Största möjliga",
@@ -60311,12 +60370,12 @@ window.BANK2 = [
     {
       "txt": "Hälften av den största kraften",
       "ratt": false,
-      "kommentar": "Vid parallell ström och fält blir kraften noll."
+      "kommentar": "Halva den största kraften får du till exempel vid 30° mellan ström och fält. Här är vinkeln 0°."
     },
     {
       "txt": "Det beror på strömmens storlek",
       "ratt": false,
-      "kommentar": "Oavsett ström blir kraften noll när de är parallella."
+      "kommentar": "Även om strömmen ökar är vinkeln fortfarande 0°. Faktorn sin 0° är noll."
     }
   ],
   "typ": "ledare parallell med fältet, begrepp",
@@ -60366,7 +60425,7 @@ window.BANK2 = [
   "miniräknare": true,
   "geogebra": false,
   "självrättning": true,
-  "ledtrad": "<p>Högerhandsregeln: tummen längs strömmen, fingrarna längs fältet.</p>",
+  "ledtrad": "<p>Tänk dig att du ser spetsen på en pil i varje punkt. Åt vilket håll ska fingrarna peka om tummen följer strömmen?</p>",
   "spel": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
@@ -60377,31 +60436,32 @@ window.BANK2 = [
     {
       "txt": "uppåt",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln igen."
+      "kommentar": "Uppåt är längs ledaren, fast mot strömmen. Kraften måste verka tvärs över ledaren."
     },
     {
       "txt": "nedåt",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln igen."
+      "kommentar": "Nedåt visar hur strömmen går. Den magnetiska kraften bildar rät vinkel med strömmen."
     },
     {
       "txt": "åt höger",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln igen."
+      "kommentar": "En kraft åt höger skulle kräva att fältet gick in i papperet. Punkterna visar ett fält som kommer mot dig."
     },
     {
       "txt": "åt vänster",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Med höger tumme nedåt längs ledaren och fingrarna ut mot dig är handflatan vänd åt vänster."
     },
     {
       "txt": "in i pappret",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln igen."
+      "kommentar": "En pil in i papperet skulle peka rakt mot fältet. Kraften ska bilda rät vinkel med det."
     },
     {
       "txt": "ut ur pappret",
       "ratt": false,
-      "kommentar": "Kontrollera högerhandsregeln igen."
+      "kommentar": "Punkterna visar att magnetfältet är riktat mot dig. Kraften ligger därför i papperets plan."
     }
   ],
   "typ": "avgöra kraftens riktning på ledare, sökt riktning",
@@ -68601,12 +68661,13 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "A uppåt, B snett nedåt åt höger",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "I A ger högerhandsregeln en kraft uppåt. I B går fältet ut ur papperet. Vrid strömpilen ett kvarts varv medurs för att få kraftens riktning där."
     },
     {
       "txt": "A nedåt, B snett uppåt åt vänster",
       "ratt": false,
-      "kommentar": "Båda dessa riktningar fås om kraftens riktning vänds."
+      "kommentar": "Kryssen i A visar fält in i papperet och punkterna i B visar fält ut ur papperet. Byter man plats på dem vänder båda krafterna."
     },
     {
       "txt": "A uppåt, B snett uppåt åt höger",
@@ -68616,7 +68677,7 @@ window.BANK2 = [
     {
       "txt": "A nedåt, B snett nedåt åt vänster",
       "ratt": false,
-      "kommentar": "I A går fältet in i papperet. Kontrollera vilken sida av ledaren kraften pekar mot."
+      "kommentar": "I B skulle en kraft snett nedåt åt vänster verka längs ledaren, rakt mot strömmen."
     }
   ]
 },
@@ -68649,11 +68710,12 @@ window.BANK2 = [
     {
       "txt": "A åt vänster, B uppåt",
       "ratt": false,
-      "kommentar": "Båda krafterna har här vänts åt motsatt håll."
+      "kommentar": "Det här blir riktningarna om man vänder på båda strömmarna. Punkten i A föreställer spetsen på en pil som kommer mot dig."
     },
     {
       "txt": "A åt höger, B nedåt",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Rikta höger tumme mot dig i A och bort från dig i B. När fingrarna följer fältpilarna visar handflatan åt höger i A och nedåt i B."
     },
     {
       "txt": "A nedåt, B åt höger",
@@ -68705,7 +68767,8 @@ window.BANK2 = [
     },
     {
       "txt": "Lodrätt uppåt",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "I vyn uppifrån ger ström åt höger och fält uppåt en kraft ut ur bilden. Det motsvarar lodrätt uppåt i verkligheten."
     },
     {
       "txt": "Mot väster",
@@ -68816,7 +68879,7 @@ window.BANK2 = [
     {
       "txt": "59 mN åt öster",
       "ratt": false,
-      "kommentar": "Storleken stämmer. Prova högerhandsregeln med ström mot norr och fält nedåt."
+      "kommentar": "Storleken stämmer. En kraft åt öster skulle man få om den lodräta delen av jordfältet pekade uppåt."
     },
     {
       "txt": "20 mN lodrätt nedåt",
@@ -68825,7 +68888,8 @@ window.BANK2 = [
     },
     {
       "txt": "59 mN åt väster",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Bara fältets lodräta del bidrar. Den är ungefär 49 µT. Med strömmen mot norr och fältet nedåt blir kraften 59 mN åt väster."
     }
   ]
 },
@@ -68862,7 +68926,8 @@ window.BANK2 = [
     },
     {
       "txt": "0,10 mN uppåt",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "I ett homogent fält ger bågen samma totala kraft som en rak ledare från A till B. Avståndet är tre skalstreck, alltså 3,0 cm. Ström åt höger ger här kraft uppåt."
     },
     {
       "txt": "0,034 mN uppåt",
@@ -68914,7 +68979,8 @@ window.BANK2 = [
     },
     {
       "txt": "Kraften på PQ går ut ur papperet och kraften på RS in i papperet. Nettokraften är noll.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "I PQ och RS går samma ström åt motsatta håll över lika långa sträckor. Krafterna tar ut varandra och QR ligger längs fältet."
     },
     {
       "txt": "Alla tre delarna är var för sig kraftfria.",
@@ -69063,12 +69129,13 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "6,0 mN uppåt",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den vänstra zonen ger 10,8 mN uppåt och den högra 4,8 mN nedåt. Skillnaden blir 6,0 mN uppåt."
     },
     {
       "txt": "6,0 mN nedåt",
       "ratt": false,
-      "kommentar": "Kraften är störst i den vänstra zonen. Använd högerhandsregeln där."
+      "kommentar": "Kryssen i vänstra zonen visar fält in i papperet. Med ström åt höger pekar kraften i den zonen uppåt."
     },
     {
       "txt": "16 mN uppåt",
@@ -69111,7 +69178,7 @@ window.BANK2 = [
     {
       "txt": "Den minskar med 2,0 g",
       "ratt": false,
-      "kommentar": "Magneten påverkas av motkraften till kraften på ledaren."
+      "kommentar": "Det är ledaren som påverkas av en kraft uppåt. På vågen står magneten, som påverkas av motkraften."
     },
     {
       "txt": "Den är oförändrad",
@@ -69120,7 +69187,8 @@ window.BANK2 = [
     },
     {
       "txt": "Den ökar med 2,0 g",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Magneten trycks nedåt med 19,6 mN. Det är lika mycket som tyngden av en massa på 2,0 g."
     },
     {
       "txt": "Den ökar med 19,6 g",
@@ -69158,7 +69226,7 @@ window.BANK2 = [
     {
       "txt": "50°",
       "ratt": false,
-      "kommentar": "Den kompletterande vinkeln till 90° ger i allmänhet en annan sinus."
+      "kommentar": "Vid 50° är ledaren närmare att vara vinkelrät mot fältet än vid 40°. Då blir kraften större."
     },
     {
       "txt": "80°",
@@ -69167,7 +69235,8 @@ window.BANK2 = [
     },
     {
       "txt": "140°",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Vid 40° och 140° lutar ledaren lika mycket åt var sitt håll från 90°. Den del av fältet som är vinkelrät mot ledaren blir lika stor."
     },
     {
       "txt": "160°",
@@ -69860,19 +69929,23 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Fyrdubbla accelerationsspänningen.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "När radien halveras måste våglängden halveras och rörelsemängden fördubblas. Rörelseenergin beror på rörelsemängden i kvadrat. Därför behövs fyra gånger så hög spänning."
     },
     {
       "txt": "Fördubbla accelerationsspänningen.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Dubbel spänning ger dubbel rörelseenergi. Ringens radie blir då 18/√2 mm, ungefär 13 mm."
     },
     {
       "txt": "Halvera accelerationsspänningen.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Vid lägre spänning får elektronerna mindre rörelsemängd. Då ökar våglängden och ringen blir större."
     },
     {
       "txt": "Sänk accelerationsspänningen till en fjärdedel.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "En fjärdedel så stor spänning ger halva rörelsemängden. Radien skulle då öka till 36 mm."
     }
   ],
   "visaAlternativ": true
@@ -70820,19 +70893,23 @@ window.BANK2 = [
   "alternativ": [
     {
       "txt": "Båda delarna av ljuset.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Ljuset med frekvensen 600 THz har våglängden 500 nm. Det ligger under filtrets nedre gräns på 550 nm."
     },
     {
       "txt": "Ingen av de två delarna.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Pröva den lägre frekvensen i sambandet λ = c/f. Svaret i meter behöver räknas om till nanometer innan du jämför."
     },
     {
       "txt": "Bara ljuset med frekvensen 500 THz.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Ljus med frekvensen 500 THz har våglängden 600 nm. Den ligger mitt i det intervall som filtret släpper igenom."
     },
     {
       "txt": "Bara ljuset med frekvensen 600 THz.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Filtret släpper igenom ljus med våglängden 600 nm. Vid frekvensen 600 THz är våglängden 500 nm."
     }
   ],
   "visaAlternativ": true

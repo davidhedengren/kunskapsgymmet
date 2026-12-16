@@ -10010,6 +10010,7 @@ function chooseTask(){
   }
   if(state.prov) pool=pool.filter(t=>state.prov.nivaer.includes(assessmentLevelOf(t)));
   if(state.prov?.alla) pool=provEjGjorda(pool);
+  if(state.prov) pool=provInomElevensNivaer(pool);
   if(!pool.length) return null;
   if(state.focusNiva){
     const vill=[].concat(state.focusNiva).map(String);
@@ -18138,6 +18139,31 @@ function provNivaKandidater(pool,area){
   const lista=pool.filter(t=>assessmentLevelOf(t)===mal);
   return lista.length?lista:null;
 }
+/* Nivåspärr i lärarens pass (användarbeslut 2026-12-16): ett pass till en grupp ska inte ge en svag elev
+   uppgifter på nivå 4–5 som hen inte nått i sin egen träning. I ett gruppass får eleven därför bara
+   träningsnivåer upp till den högsta som är upplåst eller öppen i hens egen träning i området
+   (nivaUpplastOmrade, tranarNivaLage), samma regel som tränaren använder. Har området inga uppgifter
+   där tas områdets lägsta nivå. En elev som läraren har valt individuellt (prov.individuell från
+   kg_prov_for_mig, sql/2026-12-16-traningspass-individuell.sql) får alla nivåer läraren valt. */
+function provNivaTak(area){
+  const lage=tranarNivaLage(area);
+  const oppna=lage ? NIVAER.filter(L=>lage.oppen[L]).map(Number) : [];
+  return Math.max(nivaUpplastOmrade(area),...oppna);
+}
+function provInomElevensNivaer(pool){
+  if(!state.prov || state.prov.individuell===true) return pool;
+  const per=new Map();
+  for(const t of pool){ const o=t.omr||"ovrigt"; if(!per.has(o)) per.set(o,[]); per.get(o).push(t); }
+  const ut=[];
+  for(const [o,lista] of per){
+    const tak=provNivaTak(o);
+    const inom=lista.filter(t=>Number(levelOf(t))<=tak);
+    if(inom.length){ ut.push(...inom); continue; }
+    const lagst=Math.min(...lista.map(t=>Number(levelOf(t))));
+    ut.push(...lista.filter(t=>Number(levelOf(t))===lagst));
+  }
+  return ut;
+}
 function provRegistrera(t,correct){
   const p=state.prov; if(!p||!t) return;
   const d=provLokal(p.id);
@@ -18385,7 +18411,8 @@ function provRitaSkapa(){
       <p class="menytext">Valda elever och hela valda grupper ser passet på sin startsida. Andra elever kan också gå med om du delar länken med dem.${s.datum?" Det visas till och med dagen efter slutdatumet.":""}</p></div>
 
     <div class="provfalt"><span>Nivåer som ska tränas</span>
-      <div class="provchips">${["E","C","A"].map(L=>`<button type="button" class="valruta${s.nivaer.includes(L)?" vald":""}" onclick="provVaxlaNiva('${L}')"><span class="kryss" aria-hidden="true"></span><span class="valnamn">${L}</span></button>`).join("")}</div></div>
+      <div class="provchips">${["E","C","A"].map(L=>`<button type="button" class="valruta${s.nivaer.includes(L)?" vald":""}" onclick="provVaxlaNiva('${L}')"><span class="kryss" aria-hidden="true"></span><span class="valnamn">${L}</span></button>`).join("")}</div>
+      <p class="menytext">I en grupp får varje elev bara nivåer som hen har nått i sin egen träning, så att ingen får för svåra uppgifter. Elever du väljer individuellt får alla nivåer du valt.</p></div>
 
     <div class="provfalt"><span>Omfattning</span>
       <div class="provchips">${PROV_OMFATTNING.map(o=>`<button type="button" class="valruta${!s.alla&&s.antal===o.n?" vald":""}" onclick="provSkapa.alla=false;provSkapa.antal=${o.n};provRitaSkapa()"><span class="kryss" aria-hidden="true"></span><span class="valnamn">${o.namn} – ca ${o.n} uppgifter</span></button>`).join("")}

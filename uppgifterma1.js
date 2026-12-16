@@ -64692,7 +64692,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken förändringsfaktor motsvarar en minskning med 14 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1-0{,}14=0{,}86\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,86</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter en minskning med 14 % finns 86 % kvar</p><div class=\"facit-matte\">\\[100\\ \\%-14\\ \\%=86\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Skriv 86 % i decimalform</p><div class=\"facit-matte\">\\[86\\ \\%=0{,}86\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,86</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -64709,7 +64709,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.06",
@@ -65627,7 +65628,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Momsen på en vara är 25 % av priset utan moms.</p><p>a) En verkstadsfaktura är 2 400 kr utan moms. Vad blir priset med moms?<br>b) En cykel kostar 1 875 kr med moms. Vad kostar den utan moms?<br>c) Hur mycket av de 1 875 kronorna är moms?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Lägg till 25 % genom att multiplicera med 1,25.</p>\\[2400\\cdot1{,}25=3000\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 3 000 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Priset med moms är 1,25 gånger priset utan moms.</p>\\[1875/1{,}25=1500\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 1 500 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Räkna först bort momsen och jämför de två priserna.</p>\\[1875/1{,}25=1500\\,\\mathrm{kr}.\\]\\[1875-1500=375\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 375 kr.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset med moms är 125 % av priset utan moms</p><div class=\"facit-matte\">\\[2\\,400\\cdot1{,}25=3\\,000\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 875 kr är 125 % av priset utan moms \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}25\\cdot x=1\\,875\\\\&x=\\frac{1\\,875}{1{,}25}=1\\,500\\ \\text{kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vanligt fel</p><p>Att dra bort 25 % av 1 875 kr ger fel svar, eftersom momsen räknas på priset utan moms.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut priset utan moms</p><div class=\"facit-matte\">\\[\\frac{1\\,875}{1{,}25}=1\\,500\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Momsen är skillnaden mellan priserna</p><div class=\"facit-matte\">\\[1\\,875-1\\,500=375\\ \\text{kr}\\]</div><p>Kontroll: 25 % av 1 500 kr är 375 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 375 kr</p></div></div></div></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -65653,24 +65654,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Momsen på en vara är 25 % av priset utan moms.</p><div class=\"spel-en-del\">En verkstadsfaktura är 2 400 kr utan moms. Vad blir priset med moms?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lägg till 25 % genom att multiplicera med 1,25.</p>\\[2400\\cdot1{,}25=3000\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 3 000 kr.</p></div>",
-        "ledtrad": "<p>Multiplicera priset utan moms med 1,25.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset med moms är 125 % av priset utan moms</p><div class=\"facit-matte\">\\[2\\,400\\cdot1{,}25=3\\,000\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 000 kr</p></div>",
+        "ledtrad": "<p>Med moms betalar du 125 % av priset utan moms.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Momsen på en vara är 25 % av priset utan moms.</p><div class=\"spel-en-del\">En cykel kostar 1 875 kr med moms. Vad kostar den utan moms?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Priset med moms är 1,25 gånger priset utan moms.</p>\\[1875/1{,}25=1500\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 1 500 kr.</p></div>",
-        "ledtrad": "<p>Dividera priset med moms med 1,25 för att få priset utan moms.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 875 kr är 125 % av priset utan moms \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}25\\cdot x=1\\,875\\\\&x=\\frac{1\\,875}{1{,}25}=1\\,500\\ \\text{kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vanligt fel</p><p>Att dra bort 25 % av 1 875 kr ger fel svar, eftersom momsen räknas på priset utan moms.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 kr</p></div>",
+        "ledtrad": "<p>Hur många procent av priset utan moms är 1 875 kr?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "c",
         "t": "<p>En cykel kostar 1 875 kr med moms. Momsen är 25 % av priset utan moms.</p><p>Hur mycket av de 1 875 kronorna är moms?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först bort momsen och jämför de två priserna.</p>\\[1875/1{,}25=1500\\,\\mathrm{kr}.\\]\\[1875-1500=375\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 375 kr.</p></div>",
-        "ledtrad": "<p>Dividera priset med moms med 1,25 för att få priset utan moms.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut priset utan moms</p><div class=\"facit-matte\">\\[\\frac{1\\,875}{1{,}25}=1\\,500\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Momsen är skillnaden mellan priserna</p><div class=\"facit-matte\">\\[1\\,875-1\\,500=375\\ \\text{kr}\\]</div><p>Kontroll: 25 % av 1 500 kr är 375 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 375 kr</p></div>",
+        "ledtrad": "<p>Ta reda på vad cykeln kostar utan moms. Hur mycket skiljer det från 1 875 kr?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -65691,7 +65692,8 @@ window.BANKMA1 = [
       "numeriskt",
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.29",
@@ -65704,8 +65706,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilken förändringsfaktor motsvarar en minskning med 18 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1-0{,}18=0{,}82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,82</p></div>",
+    "t": "<p>En ny mobiltelefon tappar 18 % av sitt värde under det första året. Vilken förändringsfaktor motsvarar minskningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Telefonen behåller 82 % av sitt värde</p><div class=\"facit-matte\">\\[100\\ \\%-18\\ \\%=82\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorn är 82 % skrivet i decimalform</p><div class=\"facit-matte\">\\[82\\ \\%=0{,}82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,82</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -65716,13 +65718,14 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Efter en minskning med 18 % återstår 100 % minus 18 % av ursprungsvärdet.</p>",
+    "ledtrad": "<p>Hur många procent av sitt värde har telefonen kvar efter ett år?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.30",
@@ -65735,9 +65738,9 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Ett pris minskar från 1 280 kr till 1 088 kr.</p><p>a) Bestäm förändringsfaktorn och minskningen i procent.<br>b) Med hur många procent måste priset sedan öka för att komma tillbaka till 1 280 kr?</p>",
+    "t": "<p>Ett par skidskor kostar 1 280 kr. På rean kostar de 1 088 kr.</p><p>a) Bestäm förändringsfaktorn och sänkningen i procent.<br>b) Efter rean höjs priset till 1 280 kr igen. Med hur många procent höjs priset?</p>",
     "kgInstruktion": "Avrunda svaret i b) till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{1088}{1280}=0{,}85\\), alltså 15 % minskning.</p></li></ol></div></div>\n<div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Återgångsfaktorn är \\(\\frac{1280}{1088}\\approx1{,}17647\\).</p></li></ol></div></div>\n<p class=\"facit-svar\"><strong>Svar:</strong> <strong>Det krävs cirka 17,6 % ökning.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är reapriset delat med det ordinarie priset</p><div class=\"facit-matte\">\\[\\frac{1\\,088}{1\\,280}=0{,}85\\]</div></li><li><p class=\"facit-rubrik\">Tolka faktorn</p><p>Skorna kostar 85 % av det ordinarie priset, så priset har sänkts med 15 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringsfaktorn är 0,85 och sänkningen 15 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nu är reapriset, 1 088 kr, det gamla priset</p><div class=\"facit-matte\">\\[\\frac{1\\,280}{1\\,088}\\approx1{,}176\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 1,176 betyder en höjning med ungefär 17,6 %</p><p>Höjningen blir större än 15 %, eftersom den räknas på det lägre reapriset.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset höjs med ungefär 17,6 %.</p></div></div></div></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -65769,7 +65772,7 @@ window.BANKMA1 = [
       "b) Ökning (%)"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Börja med kvoten nytt/gammalt. När du går tillbaka är jämförelsebasen den nya, lägre nivån.</p>",
+    "ledtrad": "<p>Förändringsfaktorn är det nya priset delat med det gamla. Tänk på vilket pris som är det gamla när priset höjs igen.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -65777,31 +65780,35 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett pris minskar från 1 280 kr till 1 088 kr.</p><p>Bestäm förändringsfaktorn och minskningen i procent.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{1088}{1280}=0{,}85\\), alltså 15 % minskning.</p></li></ol></div>",
+        "t": "<p>Ett par skidskor kostar 1 280 kr. På rean kostar de 1 088 kr.</p><p>Bestäm förändringsfaktorn och sänkningen i procent.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är reapriset delat med det ordinarie priset</p><div class=\"facit-matte\">\\[\\frac{1\\,088}{1\\,280}=0{,}85\\]</div></li><li><p class=\"facit-rubrik\">Tolka faktorn</p><p>Skorna kostar 85 % av det ordinarie priset, så priset har sänkts med 15 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringsfaktorn är 0,85 och sänkningen 15 %.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Börja med kvoten nytt/gammalt. När du går tillbaka är jämförelsebasen den nya, lägre nivån.</p>",
+        "ledtrad": "<p>Dividera reapriset med det ordinarie priset.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Förändringsfaktor", "Minskning i procent"]
+        "svarEtiketter": [
+          "Förändringsfaktor",
+          "Minskning i procent"
+        ]
       },
       {
         "etikett": "b",
-        "t": "<p>Ett pris minskar från 1 280 kr till 1 088 kr.</p><p>Med hur många procent måste priset sedan öka för att komma tillbaka till 1 280 kr?</p>",
+        "t": "<p>Ett par skidskor kostar 1 280 kr. På rean kostar de 1 088 kr.</p><p>Efter rean höjs priset till 1 280 kr igen. Med hur många procent höjs priset?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Återgångsfaktorn är \\(\\frac{1280}{1088}\\approx1{,}17647\\).</p></li><li><p>Ökningen är \\(17{,}647\\ldots\\,\\%\\), alltså <strong>cirka 17,6 %</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nu är reapriset, 1 088 kr, det gamla priset</p><div class=\"facit-matte\">\\[\\frac{1\\,280}{1\\,088}\\approx1{,}176\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 1,176 betyder en höjning med ungefär 17,6 %</p><p>Höjningen blir större än 15 %, eftersom den räknas på det lägre reapriset.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset höjs med ungefär 17,6 %.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Börja med kvoten nytt/gammalt. När du går tillbaka är jämförelsebasen den nya, lägre nivån.</p>",
+        "ledtrad": "<p>Vilket pris utgår du från när priset höjs igen?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.31",
@@ -65814,8 +65821,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En vara kostar 840 kr.</p><p>a) Vad blir priset efter en ökning med förändringsfaktorn 1,15?<br>b) Vad blir priset om det i stället sänks så att förändringsfaktorn blir 0,90?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Nytt värde: \\(\\text{nytt}=\\text{förändringsfaktor}\\cdot\\text{gammalt}\\)</p><div class=\"facit-matte\">\\[840\\cdot1{,}15=966\\]</div></li><li><p class=\"facit-rubrik\">b) Nytt värde: \\(\\text{nytt}=\\text{förändringsfaktor}\\cdot\\text{gammalt}\\)</p><div class=\"facit-matte\">\\[840\\cdot0{,}90=756\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 966 kr b) 756 kr</p></div>",
+    "t": "<p>Ett par vinterkängor kostar 840 kr.</p><p>a) Vad kostar kängorna om priset ändras med förändringsfaktorn 1,15?<br>b) Vad kostar kängorna om priset i stället ändras med förändringsfaktorn 0,90?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera priset med förändringsfaktorn</p><div class=\"facit-matte\">\\[840\\cdot1{,}15=966\\ \\text{kr}\\]</div><p>Faktorn är större än 1, så priset höjs med 15 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 966 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera priset med förändringsfaktorn</p><div class=\"facit-matte\">\\[840\\cdot0{,}90=756\\ \\text{kr}\\]</div><p>Faktorn är mindre än 1, så priset sänks med 10 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 756 kr</p></div></div></div></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -65834,59 +65841,65 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En vara kostar 840 kr.</p><div class=\"spel-en-del\">Vad blir priset efter en ökning med förändringsfaktorn 1,15?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nytt värde: \\(\\text{nytt}=\\text{förändringsfaktor}\\cdot\\text{gammalt}\\)</p><div class=\"facit-matte\">\\[840\\cdot1{,}15=966\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 966 kr</p></div>",
-        "ledtrad": "<p>Multiplicera ursprungspriset med faktorn 1,15.</p>",
+        "t": "<p>Ett par vinterkängor kostar 840 kr.</p><p>Vad kostar kängorna om priset ändras med förändringsfaktorn 1,15?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera priset med förändringsfaktorn</p><div class=\"facit-matte\">\\[840\\cdot1{,}15=966\\ \\text{kr}\\]</div><p>Faktorn är större än 1, så priset höjs med 15 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 966 kr</p></div>",
+        "ledtrad": "<p>Hur räknar man ut ett nytt pris när man känner förändringsfaktorn?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>En vara kostar 840 kr.</p><div class=\"spel-en-del\">Priset sänks så att förändringsfaktorn blir 0,90. Vad blir det nya priset?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nytt värde: \\(\\text{nytt}=\\text{förändringsfaktor}\\cdot\\text{gammalt}\\)</p><div class=\"facit-matte\">\\[840\\cdot0{,}90=756\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 756 kr</p></div>",
-        "ledtrad": "<p>Multiplicera ursprungspriset med faktorn 0,90.</p>",
+        "t": "<p>Ett par vinterkängor kostar 840 kr.</p><p>Vad kostar kängorna om priset i stället ändras med förändringsfaktorn 0,90?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera priset med förändringsfaktorn</p><div class=\"facit-matte\">\\[840\\cdot0{,}90=756\\ \\text{kr}\\]</div><p>Faktorn är mindre än 1, så priset sänks med 10 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 756 kr</p></div>",
+        "ledtrad": "<p>Är 0,90 större eller mindre än 1? Ska priset bli högre eller lägre?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>En förändringsfaktor multipliceras direkt med ursprungspriset. Jämför vad faktorer över respektive under 1 gör med priset.</p>",
+    "ledtrad": "<p>Det nya priset är det gamla priset gånger förändringsfaktorn.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "3.32",
-  "kap": 3,
-  "omr": "forandringsfaktor",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "A",
-  "poang": "0/1/2",
-  "t": "<p>Priset på en vara höjs först med \\(p\\) procent och sänks därefter med lika många procent.</p><p>Visa att slutpriset blir lägre än ursprungspriset när \\(0&lt;p&lt;100\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Låt ursprungspriset vara \\(P\\) och skriv \\(p\\) procent som decimaltalet \\(x=\\frac{p}{100}\\), där \\(0&lt;x&lt;1\\).</p></li><li><p>Höjningen ger förändringsfaktorn \\(1+x\\) och sänkningen \\(1-x\\).</p></li><li><p>Slutpriset blir</p></li><li><p>\\[P(1+x)(1-x)=P(1-x^2).\\]</p></li><li><p>Eftersom \\(x&gt;0\\) är \\(x^2&gt;0\\), och därmed \\(1-x^2&lt;1\\).</p></li></ol><p class=\"facit-svar\"><strong>Slutpriset \\(P(1-x^2)\\) är alltså alltid mindre än \\(P\\).</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontroll: vid \\(p=20\\) blir faktorn \\(1{,}2\\cdot0{,}8=0{,}96\\), och vid \\(p=50\\) blir den \\(1{,}5\\cdot0{,}5=0{,}75\\).</p></li><li><p>Ju större \\(p\\), desto större blir förlusten.</p></li><li><p>Skillnaden beror på att höjningen räknas på det <em>lägre</em> ursprungspriset medan sänkningen räknas på det <em>högre</em> mellanpriset.</p></li></ol></div>",
-  "familj": "Räkna med förändringsfaktor",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "resonemang",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": false,
-  "formaga": [
-    "resonemang"
-  ],
-  "ledtrad": "<p>Skriv p procent som ett decimaltal x. Undersök produkten av faktorerna (1+x) och (1−x).</p>",
-  "traningsniva": 5,
-  "arbetsinsats": 1,
-  "spel": false,
-  "familjTidigare": [
-    "Bestämma och använda förändringsfaktor"
-  ]
-},
+    "id": "3.32",
+    "kap": 3,
+    "omr": "forandringsfaktor",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "A",
+    "poang": "0/1/2",
+    "t": "<p>Priset på en vara höjs först med \\(p\\) procent och sänks därefter med lika många procent.</p><p>Visa att slutpriset blir lägre än ursprungspriset när \\(0&lt;p&lt;100\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procentsatsen som decimaltal: \\(x=\\frac{p}{100}\\), där \\(0&lt;x&lt;1\\)</p><p>Höjningen har förändringsfaktorn \\(1+x\\) och sänkningen \\(1-x\\). Med ursprungspriset \\(P\\) blir slutpriset \\(P(1+x)(1-x)\\).</p></li><li><p class=\"facit-rubrik\">Multiplicera de två förändringsfaktorerna (konjugatregeln)</p><div class=\"facit-matte\">\\[P(1+x)(1-x)=P(1-x^2)\\]</div></li><li><p class=\"facit-rubrik\">Faktorn \\(1-x^2\\) är mindre än 1</p><p>Eftersom \\(x&gt;0\\) är \\(x^2&gt;0\\), och då är \\(1-x^2&lt;1\\). Slutpriset är alltså lägre än \\(P\\).</p></li><li><p class=\"facit-rubrik\">Varför det blir så</p><p>Höjningen räknas på det lägre ursprungspriset, men sänkningen räknas på det högre priset efter höjningen. Med \\(p=20\\) blir den totala faktorn \\(1{,}2\\cdot0{,}8=0{,}96\\), alltså 4 % lägre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutpriset är \\(P(1-x^2)\\), som alltid är mindre än \\(P\\) när \\(0&lt;p&lt;100\\).</p></div>",
+    "familj": "Räkna med förändringsfaktor",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "resonemang",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": false,
+    "formaga": [
+      "resonemang"
+    ],
+    "ledtrad": "<p>Skriv p procent som ett decimaltal x. Undersök produkten av faktorerna (1+x) och (1−x).</p>",
+    "traningsniva": 5,
+    "arbetsinsats": 1,
+    "spel": false,
+    "familjTidigare": [
+      "Bestämma och använda förändringsfaktor"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "3.33",
     "kap": 3,
@@ -65899,7 +65912,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Priset på en jacka sänks med 6 % på rean. Vilken förändringsfaktor motsvarar sänkningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1-0{,}06=0{,}94\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,94</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På rean kostar jackan 94 % av det ordinarie priset</p><div class=\"facit-matte\">\\[1-0{,}06=0{,}94\\]</div><p>Att multiplicera priset med 0,94 är samma sak som att ta 94 % av det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,94</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -65916,7 +65929,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "3.34",
@@ -68655,8 +68669,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Efter en ökning med 18 % är ett värde 17 700.</p>\n<p>a) Bestäm värdet före ökningen.<br>b) Om ursprungsvärdet i stället hade minskat med 6 %, vilket värde hade man då fått?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[V=\\frac{17700}{1{,}18}=15000\\].</div></li></ol></div></div>\n<div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[15000\\cdot0{,}94=14100\\].</div></li></ol></div></div>\n<p class=\"facit-svar\"><strong>Svar:</strong> <strong>15 000 respektive 14 100.</strong></p></div></div>",
+    "t": "<p>Efter en prishöjning med 18 % kostar en elcykel 17 700 kr.</p><p>a) Vad kostade elcykeln före höjningen?<br>b) Anta att det ursprungliga priset i stället hade sänkts med 6 %. Vad hade elcykeln kostat då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">17 700 kr är 118 % av det ursprungliga priset \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}18\\cdot x=17\\,700\\\\&x=\\frac{17\\,700}{1{,}18}=15\\,000\\ \\text{kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>15 000 · 1,18 = 17 700 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter en sänkning med 6 % återstår 94 % av priset</p><div class=\"facit-matte\">\\[1-0{,}06=0{,}94\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera det ursprungliga priset med 0,94</p><div class=\"facit-matte\">\\[15\\,000\\cdot0{,}94=14\\,100\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 100 kr</p></div></div></div></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -68675,28 +68689,33 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Efter en ökning med 18 % är ett värde 17 700.</p>\n<div class=\"spel-en-del\">Bestäm värdet före ökningen.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(V=\\frac{17700}{1{,}18}=15000\\).</p></div></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "t": "<p>Efter en prishöjning med 18 % kostar en elcykel 17 700 kr.</p><p>Vad kostade elcykeln före höjningen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">17 700 kr är 118 % av det ursprungliga priset \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}18\\cdot x=17\\,700\\\\&x=\\frac{17\\,700}{1{,}18}=15\\,000\\ \\text{kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>15 000 · 1,18 = 17 700 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 000 kr</p></div>",
+        "ledtrad": "<p>Hur många procent av det ursprungliga priset är 17 700 kr?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "b",
-        "t": "<p>Efter en ökning med 18 % är ett värde 17 700.</p>\n<div class=\"spel-en-del\">Om ursprungsvärdet i stället hade minskat med 6 %, vilket värde hade man då fått?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(15000\\cdot0{,}94=14100\\).</p></div><p class=\"facit-svar\"><strong>15 000 respektive 14 100.</strong></p></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "t": "<p>Efter en prishöjning med 18 % kostar en elcykel 17 700 kr.</p><p>Anta att det ursprungliga priset i stället hade sänkts med 6 %. Vad hade elcykeln kostat då?</p><p><em>Elcykeln kostade 15 000 kr före höjningen.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter en sänkning med 6 % återstår 94 % av priset</p><div class=\"facit-matte\">\\[1-0{,}06=0{,}94\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera det ursprungliga priset med 0,94</p><div class=\"facit-matte\">\\[15\\,000\\cdot0{,}94=14\\,100\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 100 kr</p></div>",
+        "ledtrad": "<p>Utgå från priset före höjningen. Vilken förändringsfaktor hör till en sänkning med 6 %?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
     ],
-    "ledtrad": "<p>17 700 är 118 % av ursprungsvärdet. Börja därför med att gå baklänges genom att dividera med 1,18.</p>",
+    "ledtrad": "<p>Hur många procent av det ursprungliga priset är 17 700 kr?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.101",
@@ -68710,7 +68729,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En maskins energianvändning minskar från 250 kWh till 215 kWh.</p><p>a) Bestäm förändringsfaktorn.<br>b) Hur många procent är minskningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringsfaktorn är kvoten nytt/gammalt:</p></li><li><p>\\[\\frac{215}{250}=0{,}86.\\]</p></li><li><p>Det betyder att 86 % återstår, alltså har energianvändningen minskat med \\(100-86=14\\) %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 0,86 &nbsp; b) 14 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är den nya energianvändningen delad med den gamla</p><div class=\"facit-matte\">\\[\\frac{215}{250}=0{,}86\\]</div><p>Faktorn är mindre än 1 eftersom energianvändningen minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,86</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn</p><div class=\"facit-matte\">\\[\\frac{215}{250}=0{,}86\\]</div></li><li><p class=\"facit-rubrik\">86 % av energianvändningen finns kvar, så minskningen är</p><div class=\"facit-matte\">\\[100\\ \\%-86\\ \\%=14\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energianvändningen har minskat med 14 %.</p></div></div></div></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -68738,27 +68757,28 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En maskins energianvändning minskar från 250 kWh till 215 kWh.</p><p>Bestäm förändringsfaktorn.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,86 &nbsp;</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är den nya energianvändningen delad med den gamla</p><div class=\"facit-matte\">\\[\\frac{215}{250}=0{,}86\\]</div><p>Faktorn är mindre än 1 eftersom energianvändningen minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,86</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Förändringsfaktorn är kvoten nytt/gammalt. Hur mycket saknas sedan från 1?</p>",
+        "ledtrad": "<p>Dividera den nya energianvändningen med den gamla.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En maskins energianvändning minskar från 250 kWh till 215 kWh.</p><p>Hur många procent är minskningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>14 %.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn</p><div class=\"facit-matte\">\\[\\frac{215}{250}=0{,}86\\]</div></li><li><p class=\"facit-rubrik\">86 % av energianvändningen finns kvar, så minskningen är</p><div class=\"facit-matte\">\\[100\\ \\%-86\\ \\%=14\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energianvändningen har minskat med 14 %.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Förändringsfaktorn är kvoten nytt/gammalt. Hur mycket saknas sedan från 1?</p>",
+        "ledtrad": "<p>Hur många procent av 250 kWh är 215 kWh?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.102",
@@ -68772,7 +68792,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Priset på en produkt förändras med faktorn \\(q\\), där \\(q&gt;1\\). Samtidigt förändras antalet sålda produkter med faktorn \\(1{,}5-0{,}5q\\).</p><p>Den totala intäkten är oförändrad.</p><p>a) Bestäm \\(q\\). Lös ekvationen grafiskt.<br>b) Tolka de två förändringarna i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Intäktsfaktorn är \\(q(1,5-0,5q)\\), och den ska vara 1.</p></li><li><div class=\"facit-matte\">\\[q(1,5-0,5q)=1\\Rightarrow q^2-3q+2=0\\].</div></li><li><div class=\"facit-matte\">\\[(q-1)(q-2)=0\\].</div></li><li><p>Eftersom \\(q&gt;1\\) är \\(q=2\\).</p></li><li><p>Prisfaktorn är 2: <strong>+100 %</strong>.</p></li><li><p>Antalsfaktorn blir 0,5: <strong>−50 %</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intäkten är pris gånger antal, så intäktens faktor är produkten av faktorerna</p><p>Oförändrad intäkt betyder att den totala faktorn är 1:</p><div class=\"facit-matte\">\\[q(1{,}5-0{,}5q)=1\\]</div></li><li><p class=\"facit-rubrik\">Rita \\(y=q(1{,}5-0{,}5q)\\) och linjen \\(y=1\\)</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" role=\"img\" aria-label=\"Grafen till y = q(1,5 − 0,5q), en nedåtvänd parabel, och den vågräta linjen y = 1. De skär varandra i punkterna (1, 1) och (2, 1).\" style=\"max-width:100%;height:auto\"><title>Grafen till y = q(1,5 − 0,5q), en nedåtvänd parabel, och den vågräta linjen y = 1. De skär varandra i punkterna (1, 1) och (2, 1).</title><rect width=\"380\" height=\"270\" fill=\"#fff\"/><line x1=\"63.6\" y1=\"230.0\" x2=\"63.6\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"151.3\" y1=\"230.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"239.1\" y1=\"230.0\" x2=\"239.1\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"326.9\" y1=\"230.0\" x2=\"326.9\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"133.1\" x2=\"362.0\" y2=\"133.1\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"72.5\" x2=\"362.0\" y2=\"72.5\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"193.7\" x2=\"363.0\" y2=\"193.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,193.7 363.0,197.7 363.0,189.6\" fill=\"#203746\"/><line x1=\"63.6\" y1=\"230.0\" x2=\"63.6\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"63.6,8.0 67.6,17.0 59.5,17.0\" fill=\"#203746\"/><line x1=\"63.6\" y1=\"189.7\" x2=\"63.6\" y2=\"197.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"151.3\" y1=\"189.7\" x2=\"151.3\" y2=\"197.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"151.3\" y=\"211.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"239.1\" y1=\"189.7\" x2=\"239.1\" y2=\"197.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"239.1\" y=\"211.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"326.9\" y1=\"189.7\" x2=\"326.9\" y2=\"197.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"326.9\" y=\"211.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"59.6\" y1=\"133.1\" x2=\"67.6\" y2=\"133.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"55.6\" y=\"137.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,5</text><line x1=\"59.6\" y1=\"72.5\" x2=\"67.6\" y2=\"72.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"55.6\" y=\"77.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"370.0\" y=\"184.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">q</text><text x=\"72.6\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"63.6\" y1=\"72.5\" x2=\"362.0\" y2=\"72.5\" stroke=\"#b13b19\" stroke-width=\"1.8\" stroke-dasharray=\"7 5\"/><polyline points=\"63.6,193.7 64.7,191.2 65.9,188.9 67.1,186.5 68.2,184.1 69.4,181.8 70.6,179.5 71.7,177.2 72.9,175.0 74.1,172.7 75.3,170.5 76.4,168.3 77.6,166.1 78.8,164.0 79.9,161.8 81.1,159.7 82.3,157.6 83.5,155.6 84.6,153.5 85.8,151.5 87.0,149.5 88.1,147.5 89.3,145.6 90.5,143.6 91.6,141.7 92.8,139.8 94.0,137.9 95.2,136.1 96.3,134.3 97.5,132.5 98.7,130.7 99.8,128.9 101.0,127.2 102.2,125.4 103.3,123.7 104.5,122.0 105.7,120.4 106.9,118.8 108.0,117.1 109.2,115.5 110.4,114.0 111.5,112.4 112.7,110.9 113.9,109.4 115.1,107.9 116.2,106.4 117.4,105.0 118.6,103.6 119.7,102.2 120.9,100.8 122.1,99.4 123.2,98.1 124.4,96.8 125.6,95.5 126.8,94.2 127.9,93.0 129.1,91.7 130.3,90.5 131.4,89.4 132.6,88.2 133.8,87.1 134.9,85.9 136.1,84.8 137.3,83.8 138.5,82.7 139.6,81.7 140.8,80.7 142.0,79.7 143.1,78.7 144.3,77.7 145.5,76.8 146.7,75.9 147.8,75.0 149.0,74.2 150.2,73.3 151.3,72.5 152.5,71.7 153.7,70.9 154.8,70.2 156.0,69.5 157.2,68.7 158.4,68.1 159.5,67.4 160.7,66.7 161.9,66.1 163.0,65.5 164.2,64.9 165.4,64.4 166.5,63.8 167.7,63.3 168.9,62.8 170.1,62.3 171.2,61.9 172.4,61.5 173.6,61.1 174.7,60.7 175.9,60.3 177.1,60.0 178.3,59.6 179.4,59.3 180.6,59.1 181.8,58.8 182.9,58.6 184.1,58.3 185.3,58.1 186.4,58.0 187.6,57.8 188.8,57.7 190.0,57.6 191.1,57.5 192.3,57.4 193.5,57.4 194.6,57.4 195.8,57.4 197.0,57.4 198.1,57.4 199.3,57.5 200.5,57.6 201.7,57.7 202.8,57.8 204.0,58.0 205.2,58.1 206.3,58.3 207.5,58.6 208.7,58.8 209.9,59.1 211.0,59.3 212.2,59.6 213.4,60.0 214.5,60.3 215.7,60.7 216.9,61.1 218.0,61.5 219.2,61.9 220.4,62.3 221.6,62.8 222.7,63.3 223.9,63.8 225.1,64.4 226.2,64.9 227.4,65.5 228.6,66.1 229.7,66.7 230.9,67.4 232.1,68.1 233.3,68.7 234.4,69.5 235.6,70.2 236.8,70.9 237.9,71.7 239.1,72.5 240.3,73.3 241.5,74.2 242.6,75.0 243.8,75.9 245.0,76.8 246.1,77.7 247.3,78.7 248.5,79.7 249.6,80.7 250.8,81.7 252.0,82.7 253.2,83.8 254.3,84.8 255.5,85.9 256.7,87.1 257.8,88.2 259.0,89.4 260.2,90.5 261.3,91.7 262.5,93.0 263.7,94.2 264.9,95.5 266.0,96.8 267.2,98.1 268.4,99.4 269.5,100.8 270.7,102.2 271.9,103.6 273.1,105.0 274.2,106.4 275.4,107.9 276.6,109.4 277.7,110.9 278.9,112.4 280.1,114.0 281.2,115.5 282.4,117.1 283.6,118.8 284.8,120.4 285.9,122.0 287.1,123.7 288.3,125.4 289.4,127.2 290.6,128.9 291.8,130.7 292.9,132.5 294.1,134.3 295.3,136.1 296.5,137.9 297.6,139.8 298.8,141.7 300.0,143.6 301.1,145.6 302.3,147.5 303.5,149.5 304.7,151.5 305.8,153.5 307.0,155.6 308.2,157.6 309.3,159.7 310.5,161.8 311.7,164.0 312.8,166.1 314.0,168.3 315.2,170.5 316.4,172.7 317.5,175.0 318.7,177.2 319.9,179.5 321.0,181.8 322.2,184.1 323.4,186.5 324.5,188.9 325.7,191.2 326.9,193.7 328.1,196.1 329.2,198.5 330.4,201.0 331.6,203.5 332.7,206.0 333.9,208.6 335.1,211.1 336.3,213.7 337.4,216.3 338.6,219.0 339.8,221.6 340.9,224.3 342.1,227.0 343.3,229.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"151.3\" cy=\"72.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"143.3\" y=\"60.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(1, 1)</text><circle cx=\"239.1\" cy=\"72.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"247.1\" y=\"60.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(2, 1)</text><text x=\"348.8\" y=\"58.0\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 1</text></svg></span><p>Graferna skär varandra där \\(q=1\\) och \\(q=2\\).</p></li><li><p class=\"facit-rubrik\">Välj lösningen med \\(q&gt;1\\)</p><p>Priset ska öka, så \\(q=2\\).</p></li><li><p class=\"facit-rubrik\">Alternativ: pq-formeln</p><p>Multiplicera ut och multiplicera båda leden med \\(-2\\), så att ekvationen får normalform.</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}5q-0{,}5q^2=1\\\\&q^2-3q+2=0\\\\&q=1{,}5\\pm\\sqrt{1{,}5^2-2}=1{,}5\\pm0{,}5\\end{aligned}\\]</div><p>Det ger \\(q=1\\) eller \\(q=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Prisfaktorn \\(q=2\\)</p><p>Priset fördubblas, alltså en ökning med 100 %.</p></li><li><p class=\"facit-rubrik\">Antalsfaktorn</p><div class=\"facit-matte\">\\[1{,}5-0{,}5\\cdot2=0{,}5\\]</div><p>Antalet sålda produkter halveras, alltså en minskning med 50 %.</p></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(2\\cdot0{,}5=1\\), så intäkten är oförändrad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset ökar med 100 % och antalet sålda minskar med 50 %.</p></div></div></div></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": true,
     "miniräknare": true,
@@ -68812,7 +68832,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Priset på en produkt förändras med faktorn \\(q\\), där \\(q&gt;1\\). Samtidigt förändras antalet sålda produkter med faktorn \\(1{,}5-0{,}5q\\).</p><p>Den totala intäkten är oförändrad.</p><p>Bestäm \\(q\\). Lös ekvationen grafiskt.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Oförändrad intäkt ger</p><div class=\"facit-matte\">\\[q(1{,}5-0{,}5q)=1\\].</div></div></li><li><div class=\"facit-berakning\"><p>Det ger</p><div class=\"facit-matte\">\\[q^2-3q+2=0\\Rightarrow(q-1)(q-2)=0\\].</div></div></li><li><p>Eftersom \\(q&gt;1\\) fås \\(q=2\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intäkten är pris gånger antal, så intäktens faktor är produkten av faktorerna</p><p>Oförändrad intäkt betyder att den totala faktorn är 1:</p><div class=\"facit-matte\">\\[q(1{,}5-0{,}5q)=1\\]</div></li><li><p class=\"facit-rubrik\">Rita \\(y=q(1{,}5-0{,}5q)\\) och linjen \\(y=1\\)</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 270\" width=\"380\" height=\"270\" role=\"img\" aria-label=\"Grafen till y = q(1,5 − 0,5q), en nedåtvänd parabel, och den vågräta linjen y = 1. De skär varandra i punkterna (1, 1) och (2, 1).\" style=\"max-width:100%;height:auto\"><title>Grafen till y = q(1,5 − 0,5q), en nedåtvänd parabel, och den vågräta linjen y = 1. De skär varandra i punkterna (1, 1) och (2, 1).</title><rect width=\"380\" height=\"270\" fill=\"#fff\"/><line x1=\"63.6\" y1=\"230.0\" x2=\"63.6\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"151.3\" y1=\"230.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"239.1\" y1=\"230.0\" x2=\"239.1\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"326.9\" y1=\"230.0\" x2=\"326.9\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"133.1\" x2=\"362.0\" y2=\"133.1\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"72.5\" x2=\"362.0\" y2=\"72.5\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"193.7\" x2=\"363.0\" y2=\"193.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,193.7 363.0,197.7 363.0,189.6\" fill=\"#203746\"/><line x1=\"63.6\" y1=\"230.0\" x2=\"63.6\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"63.6,8.0 67.6,17.0 59.5,17.0\" fill=\"#203746\"/><line x1=\"63.6\" y1=\"189.7\" x2=\"63.6\" y2=\"197.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"151.3\" y1=\"189.7\" x2=\"151.3\" y2=\"197.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"151.3\" y=\"211.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"239.1\" y1=\"189.7\" x2=\"239.1\" y2=\"197.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"239.1\" y=\"211.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"326.9\" y1=\"189.7\" x2=\"326.9\" y2=\"197.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"326.9\" y=\"211.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"59.6\" y1=\"133.1\" x2=\"67.6\" y2=\"133.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"55.6\" y=\"137.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,5</text><line x1=\"59.6\" y1=\"72.5\" x2=\"67.6\" y2=\"72.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"55.6\" y=\"77.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"370.0\" y=\"184.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">q</text><text x=\"72.6\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"63.6\" y1=\"72.5\" x2=\"362.0\" y2=\"72.5\" stroke=\"#b13b19\" stroke-width=\"1.8\" stroke-dasharray=\"7 5\"/><polyline points=\"63.6,193.7 64.7,191.2 65.9,188.9 67.1,186.5 68.2,184.1 69.4,181.8 70.6,179.5 71.7,177.2 72.9,175.0 74.1,172.7 75.3,170.5 76.4,168.3 77.6,166.1 78.8,164.0 79.9,161.8 81.1,159.7 82.3,157.6 83.5,155.6 84.6,153.5 85.8,151.5 87.0,149.5 88.1,147.5 89.3,145.6 90.5,143.6 91.6,141.7 92.8,139.8 94.0,137.9 95.2,136.1 96.3,134.3 97.5,132.5 98.7,130.7 99.8,128.9 101.0,127.2 102.2,125.4 103.3,123.7 104.5,122.0 105.7,120.4 106.9,118.8 108.0,117.1 109.2,115.5 110.4,114.0 111.5,112.4 112.7,110.9 113.9,109.4 115.1,107.9 116.2,106.4 117.4,105.0 118.6,103.6 119.7,102.2 120.9,100.8 122.1,99.4 123.2,98.1 124.4,96.8 125.6,95.5 126.8,94.2 127.9,93.0 129.1,91.7 130.3,90.5 131.4,89.4 132.6,88.2 133.8,87.1 134.9,85.9 136.1,84.8 137.3,83.8 138.5,82.7 139.6,81.7 140.8,80.7 142.0,79.7 143.1,78.7 144.3,77.7 145.5,76.8 146.7,75.9 147.8,75.0 149.0,74.2 150.2,73.3 151.3,72.5 152.5,71.7 153.7,70.9 154.8,70.2 156.0,69.5 157.2,68.7 158.4,68.1 159.5,67.4 160.7,66.7 161.9,66.1 163.0,65.5 164.2,64.9 165.4,64.4 166.5,63.8 167.7,63.3 168.9,62.8 170.1,62.3 171.2,61.9 172.4,61.5 173.6,61.1 174.7,60.7 175.9,60.3 177.1,60.0 178.3,59.6 179.4,59.3 180.6,59.1 181.8,58.8 182.9,58.6 184.1,58.3 185.3,58.1 186.4,58.0 187.6,57.8 188.8,57.7 190.0,57.6 191.1,57.5 192.3,57.4 193.5,57.4 194.6,57.4 195.8,57.4 197.0,57.4 198.1,57.4 199.3,57.5 200.5,57.6 201.7,57.7 202.8,57.8 204.0,58.0 205.2,58.1 206.3,58.3 207.5,58.6 208.7,58.8 209.9,59.1 211.0,59.3 212.2,59.6 213.4,60.0 214.5,60.3 215.7,60.7 216.9,61.1 218.0,61.5 219.2,61.9 220.4,62.3 221.6,62.8 222.7,63.3 223.9,63.8 225.1,64.4 226.2,64.9 227.4,65.5 228.6,66.1 229.7,66.7 230.9,67.4 232.1,68.1 233.3,68.7 234.4,69.5 235.6,70.2 236.8,70.9 237.9,71.7 239.1,72.5 240.3,73.3 241.5,74.2 242.6,75.0 243.8,75.9 245.0,76.8 246.1,77.7 247.3,78.7 248.5,79.7 249.6,80.7 250.8,81.7 252.0,82.7 253.2,83.8 254.3,84.8 255.5,85.9 256.7,87.1 257.8,88.2 259.0,89.4 260.2,90.5 261.3,91.7 262.5,93.0 263.7,94.2 264.9,95.5 266.0,96.8 267.2,98.1 268.4,99.4 269.5,100.8 270.7,102.2 271.9,103.6 273.1,105.0 274.2,106.4 275.4,107.9 276.6,109.4 277.7,110.9 278.9,112.4 280.1,114.0 281.2,115.5 282.4,117.1 283.6,118.8 284.8,120.4 285.9,122.0 287.1,123.7 288.3,125.4 289.4,127.2 290.6,128.9 291.8,130.7 292.9,132.5 294.1,134.3 295.3,136.1 296.5,137.9 297.6,139.8 298.8,141.7 300.0,143.6 301.1,145.6 302.3,147.5 303.5,149.5 304.7,151.5 305.8,153.5 307.0,155.6 308.2,157.6 309.3,159.7 310.5,161.8 311.7,164.0 312.8,166.1 314.0,168.3 315.2,170.5 316.4,172.7 317.5,175.0 318.7,177.2 319.9,179.5 321.0,181.8 322.2,184.1 323.4,186.5 324.5,188.9 325.7,191.2 326.9,193.7 328.1,196.1 329.2,198.5 330.4,201.0 331.6,203.5 332.7,206.0 333.9,208.6 335.1,211.1 336.3,213.7 337.4,216.3 338.6,219.0 339.8,221.6 340.9,224.3 342.1,227.0 343.3,229.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"151.3\" cy=\"72.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"143.3\" y=\"60.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(1, 1)</text><circle cx=\"239.1\" cy=\"72.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"247.1\" y=\"60.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(2, 1)</text><text x=\"348.8\" y=\"58.0\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 1</text></svg></span><p>Graferna skär varandra där \\(q=1\\) och \\(q=2\\).</p></li><li><p class=\"facit-rubrik\">Välj lösningen med \\(q&gt;1\\)</p><p>Priset ska öka, så \\(q=2\\).</p></li><li><p class=\"facit-rubrik\">Alternativ: pq-formeln</p><p>Multiplicera ut och multiplicera båda leden med \\(-2\\), så att ekvationen får normalform.</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}5q-0{,}5q^2=1\\\\&q^2-3q+2=0\\\\&q=1{,}5\\pm\\sqrt{1{,}5^2-2}=1{,}5\\pm0{,}5\\end{aligned}\\]</div><p>Det ger \\(q=1\\) eller \\(q=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q=2\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Intäkten är pris gånger antal. Multiplicera därför de två förändringsfaktorerna och sätt produkten lika med 1.</p>",
@@ -68822,7 +68842,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Priset på en produkt förändras med faktorn \\(q\\), där \\(q&gt;1\\). Samtidigt förändras antalet sålda produkter med faktorn \\(1{,}5-0{,}5q\\).</p><p>Den totala intäkten är oförändrad.</p><p>Tolka de två förändringarna i procent.</p><p><em>Du kan använda \\(q=2\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Prisfaktorn \\(q=2\\) betyder att priset ökar med 100 %.</p></li><li><p>Antalsfaktorn blir \\(1{,}5-0{,}5\\cdot2=0{,}5\\), alltså minskar antalet sålda produkter med 50 %.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Prisfaktorn \\(q=2\\)</p><p>Priset fördubblas, alltså en ökning med 100 %.</p></li><li><p class=\"facit-rubrik\">Antalsfaktorn</p><div class=\"facit-matte\">\\[1{,}5-0{,}5\\cdot2=0{,}5\\]</div><p>Antalet sålda produkter halveras, alltså en minskning med 50 %.</p></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(2\\cdot0{,}5=1\\), så intäkten är oförändrad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset ökar med 100 % och antalet sålda minskar med 50 %.</p></div>",
         "niva": "A",
         "poang": "0/0/1",
         "ledtrad": "<p>Intäkten är pris gånger antal. Multiplicera därför de två förändringsfaktorerna och sätt produkten lika med 1.</p>",
@@ -68833,7 +68853,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.103",
@@ -68846,8 +68867,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett värde ändras från 500 till 575.</p><p>a) Bestäm förändringsfaktorn.<br>b) Ange förändringen i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{575}{500}=1{,}15.\\]</p></li><li><p>Faktor 1,15 betyder att det nya värdet är 115 % av det gamla.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 1,15 &nbsp; b) ökning med 15 %.</p></div>",
+    "t": "<p>En konsertbiljett kostade 500 kr förra året. I år kostar den 575 kr.</p><p>a) Bestäm förändringsfaktorn.<br>b) Hur många procent har priset höjts?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är det nya priset delat med det gamla</p><div class=\"facit-matte\">\\[\\frac{575}{500}=1{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,15</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Årets pris är 115 % av förra årets pris</p><div class=\"facit-matte\">\\[\\frac{575}{500}=1{,}15=115\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Höjningen är det som ligger över 100 %</p><div class=\"facit-matte\">\\[115\\ \\%-100\\ \\%=15\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset har höjts med 15 %.</p></div></div></div></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -68865,7 +68886,7 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Beräkna kvoten \\(575/500\\). Hur läser du sedan av procentökningen ur faktorn?</p>",
+    "ledtrad": "<p>Förändringsfaktorn är det nya priset delat med det gamla.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -68874,28 +68895,29 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett värde ändras från 500 till 575.</p><p>Bestäm förändringsfaktorn.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1,15 &nbsp;</p></li></ol></div>",
+        "t": "<p>En konsertbiljett kostade 500 kr förra året. I år kostar den 575 kr.</p><p>Bestäm förändringsfaktorn.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är det nya priset delat med det gamla</p><div class=\"facit-matte\">\\[\\frac{575}{500}=1{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,15</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna kvoten \\(575/500\\). Hur läser du sedan av procentökningen ur faktorn?</p>",
+        "ledtrad": "<p>Dividera årets pris med förra årets pris.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Ett värde ändras från 500 till 575.</p><p>Ange förändringen i procent.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>ökning med 15 %.</p></li></ol></div>",
+        "t": "<p>En konsertbiljett kostade 500 kr förra året. I år kostar den 575 kr.</p><p>Hur många procent har priset höjts?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Årets pris är 115 % av förra årets pris</p><div class=\"facit-matte\">\\[\\frac{575}{500}=1{,}15=115\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Höjningen är det som ligger över 100 %</p><div class=\"facit-matte\">\\[115\\ \\%-100\\ \\%=15\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset har höjts med 15 %.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna kvoten \\(575/500\\). Hur läser du sedan av procentökningen ur faktorn?</p>",
+        "ledtrad": "<p>Hur många procent av förra årets pris är årets pris?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.104",
@@ -70749,7 +70771,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En begagnad elgitarr annonseras först för 720 kr. Efter några dagar höjs priset till 900 kr.</p><p>a) Bestäm förändringsfaktorn för höjningen.<br>b) Hur många procent höjdes priset?<br>c) Säljaren ångrar sig och sänker tillbaka priset till 720 kr. Hur många procent motsvarar den sänkningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{900}{720}=\\)<strong>1,25</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Faktorn 1,25 svarar mot en <strong>ökning med 25 %</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{720}{900}=0{,}80\\), alltså en <strong>minskning med 20 %</strong>.<br>Lägg märke till att sänkningen inte är 25 %, eftersom den räknas på det högre priset 900 kr</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är det nya priset delat med det första</p><div class=\"facit-matte\">\\[\\frac{900}{720}=1{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">900 kr är 125 % av 720 kr</p><div class=\"facit-matte\">\\[\\frac{900}{720}=1{,}25=125\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Höjningen är det som ligger över 100 %</p><div class=\"facit-matte\">\\[125\\ \\%-100\\ \\%=25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset höjdes med 25 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nu är 900 kr det gamla priset</p><div class=\"facit-matte\">\\[\\frac{720}{900}=0{,}80\\]</div></li><li><p class=\"facit-rubrik\">80 % av priset finns kvar, så sänkningen är</p><div class=\"facit-matte\">\\[100\\ \\%-80\\ \\%=20\\ \\%\\]</div><p>Sänkningen är bara 20 %, fast höjningen var 25 %. Det beror på att sänkningen räknas på det högre priset, 900 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sänkningen är 20 %.</p></div></div></div></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -70771,24 +70793,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En begagnad elgitarr annonseras först för 720 kr. Efter några dagar höjs priset till 900 kr.</p><div class=\"spel-en-del\">Bestäm förändringsfaktorn för höjningen.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{900}{720}=\\)<strong>1,25</strong></p></div></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är det nya priset delat med det första</p><div class=\"facit-matte\">\\[\\frac{900}{720}=1{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25</p></div>",
+        "ledtrad": "<p>Dividera det nya priset med det första priset.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>En begagnad elgitarr annonseras först för 720 kr. Efter några dagar höjs priset till 900 kr.</p><div class=\"spel-en-del\">Hur många procent höjdes priset?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p></li></ol><div class=\"spel-en-del\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Faktorn 1,25 svarar mot en <strong>ökning med 25 %</strong></p></li></ol></div></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">900 kr är 125 % av 720 kr</p><div class=\"facit-matte\">\\[\\frac{900}{720}=1{,}25=125\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Höjningen är det som ligger över 100 %</p><div class=\"facit-matte\">\\[125\\ \\%-100\\ \\%=25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset höjdes med 25 %.</p></div>",
+        "ledtrad": "<p>Hur många procent av 720 kr är 900 kr?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "c",
         "t": "<p>En begagnad elgitarr annonseras först för 720 kr. Efter några dagar höjs priset till 900 kr.</p><div class=\"spel-en-del\">Säljaren ångrar sig och sänker tillbaka priset till 720 kr. Hur många procent motsvarar den sänkningen?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{720}{900}=0{,}80\\), alltså en <strong>minskning med 20 %</strong>.<br>Lägg märke till att sänkningen inte är 25 %, eftersom den räknas på det högre priset 900 kr</p></div></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nu är 900 kr det gamla priset</p><div class=\"facit-matte\">\\[\\frac{720}{900}=0{,}80\\]</div></li><li><p class=\"facit-rubrik\">80 % av priset finns kvar, så sänkningen är</p><div class=\"facit-matte\">\\[100\\ \\%-80\\ \\%=20\\ \\%\\]</div><p>Sänkningen är bara 20 %, fast höjningen var 25 %. Det beror på att sänkningen räknas på det högre priset, 900 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sänkningen är 20 %.</p></div>",
+        "ledtrad": "<p>Vilket pris jämför du med när priset sänks från 900 kr?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -70799,7 +70821,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.151",
@@ -70812,8 +70835,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilken förändringsfaktor motsvarar en ökning med 12 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}12=1{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,12</p></div>",
+    "t": "<p>Ett månadskort för bussen blir 12 % dyrare vid årsskiftet. Vilken förändringsfaktor motsvarar höjningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter höjningen kostar kortet 112 % av det gamla priset</p><div class=\"facit-matte\">\\[1+0{,}12=1{,}12\\]</div><p>Faktorn är större än 1 eftersom priset ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,12</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -70824,13 +70847,14 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>En ökning med 12 % betyder att det nya värdet är 112 % av det gamla.</p>",
+    "ledtrad": "<p>Hur många procent av det gamla priset kostar kortet efter höjningen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.152",
@@ -70842,7 +70866,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Ett ursprungligt värde \\(V\\) multipliceras med förändringsfaktorn \\(q\\). Resultatet blir 360 större än \\(V\\).</p><p>Om förändringsfaktorn i stället hade varit \\(q-0{,}08\\), skulle resultatet bara ha blivit 120 större än \\(V\\).</p><p>Bestäm \\(V\\), \\(q\\) och den procentuella ökningen i det första fallet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> \\(V(q-1)=360\\) och \\(V(q-1,08)=120\\).</p></li><li><div class=\"facit-berakning\"><p>Subtraktion ger</p><div class=\"facit-matte\">\\[0{,}08V=240\\Rightarrow V=3000\\].</div></div></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[3000(q-1)=360\\Rightarrow q=1{,}12\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(V=3000\\), \\(q=1{,}12\\), alltså 12 % ökning.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen i det första fallet</p><div class=\"facit-matte\">\\[V\\cdot q-V=360\\quad\\Rightarrow\\quad V(q-1)=360\\]</div></li><li><p class=\"facit-rubrik\">Ökningen i det andra fallet, med faktorn \\(q-0{,}08\\)</p><div class=\"facit-matte\">\\[V(q-0{,}08)-V=120\\quad\\Rightarrow\\quad V(q-1{,}08)=120\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera ekvationerna, så försvinner \\(q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&V(q-1)-V(q-1{,}08)=360-120\\\\&0{,}08V=240\\\\&V=3\\,000\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(V\\) i den första ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&3\\,000(q-1)=360\\\\&q-1=0{,}12\\\\&q=1{,}12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka och kontrollera</p><p>Faktorn 1,12 betyder en ökning med 12 %. Kontroll: 3 000 · 0,12 = 360 och 3 000 · 0,04 = 120.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V=3\\,000\\), \\(q=1{,}12\\) och ökningen är 12 %.</p></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -70875,7 +70899,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.153",
@@ -70888,25 +70913,26 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett pris multipliceras med 1,12. Beskriv förändringen i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1{,}12-1=0{,}12=12\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset ökar med 12 %.</p></div>",
+    "t": "<p>En fotbollsklubb höjer medlemsavgiften genom att multiplicera den med 1,04. Hur många procent höjs avgiften?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,04 betyder att den nya avgiften är 104 % av den gamla</p><div class=\"facit-matte\">\\[1{,}04=104\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Höjningen är det som ligger över 100 %</p><div class=\"facit-matte\">\\[104\\ \\%-100\\ \\%=4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avgiften höjs med 4 %.</p></div>",
     "familj": "Från förändringsfaktor till procent",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 12,
+    "rättSvar": 4,
     "tolerans": 0.01,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Faktorn 1,12 betyder att slutvärdet är 112 % av startvärdet.</p>",
+    "ledtrad": "<p>Skriv 1,04 i procent. Hur mycket över 100 % är det?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.154",
@@ -70919,8 +70945,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En arbetskostnad är 25 % större än materialkostnaden. Arbetskostnaden är 7 500 kr.</p>\n<p>a) Bestäm materialkostnaden.<br>b) På summan av arbete och material läggs därefter ett påslag på 15 %. Bestäm slutkostnaden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(M=\\frac{7500}{1{,}25}=6000\\) kr.</p></li></ol></div></div>\n<div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Före påslag är summan \\(6000+7500=13500\\) kr.</p></li></ol></div></div>\n<ol class=\"facit-steglista\" role=\"list\"><li><p>\\(13500\\cdot1{,}15=\\)<strong>15 525 kr</strong>.</p></li></ol></div></div>",
+    "t": "<p>När ett badrum renoveras är arbetskostnaden 25 % större än materialkostnaden. Arbetskostnaden är 7 500 kr.</p><p>a) Hur stor är materialkostnaden?<br>b) Firman lägger sedan på 15 % på summan av arbete och material. Vad blir slutkostnaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnaden är 125 % av materialkostnaden \\(M\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}25\\cdot M=7\\,500\\\\&M=\\frac{7\\,500}{1{,}25}=6\\,000\\ \\text{kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>25 % av 6 000 kr är 1 500 kr, och 6 000 + 1 500 = 7 500 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop arbete och material</p><div class=\"facit-matte\">\\[6\\,000+7\\,500=13\\,500\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Ett påslag på 15 % ger förändringsfaktorn 1,15</p><div class=\"facit-matte\">\\[13\\,500\\cdot1{,}15=15\\,525\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 525 kr</p></div></div></div></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -70935,7 +70961,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Om arbetskostnaden är 25 % större än materialkostnaden motsvarar 7 500 kr faktorn 1,25 gånger materialkostnaden.</p>",
+    "ledtrad": "<p>Arbetskostnaden är 25 % större än materialkostnaden. Hur många procent av materialkostnaden är 7 500 kr?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -70943,28 +70969,33 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En arbetskostnad är 25 % större än materialkostnaden. Arbetskostnaden är 7 500 kr.</p><p>Bestäm materialkostnaden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(M=\\frac{7500}{1{,}25}=6000\\) kr.</p></li></ol></div>",
+        "t": "<p>När ett badrum renoveras är arbetskostnaden 25 % större än materialkostnaden. Arbetskostnaden är 7 500 kr.</p><p>Hur stor är materialkostnaden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnaden är 125 % av materialkostnaden \\(M\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}25\\cdot M=7\\,500\\\\&M=\\frac{7\\,500}{1{,}25}=6\\,000\\ \\text{kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>25 % av 6 000 kr är 1 500 kr, och 6 000 + 1 500 = 7 500 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 000 kr</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Om arbetskostnaden är 25 % större än materialkostnaden motsvarar 7 500 kr faktorn 1,25 gånger materialkostnaden.</p>",
+        "ledtrad": "<p>Hur många procent av materialkostnaden är arbetskostnaden?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En arbetskostnad är 25 % större än materialkostnaden. Arbetskostnaden är 7 500 kr.</p><p>På summan av arbete och material läggs därefter ett påslag på 15 %. Bestäm slutkostnaden.</p><p><em>Du kan använda materialkostnaden 6 000 kr.</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Före påslag är summan \\(6000+7500=13500\\) kr.</p></li><li><p>\\(13500\\cdot1{,}15=\\)<strong>15 525 kr</strong>.</p></li></ol></div>",
+        "t": "<p>När ett badrum renoveras är arbetskostnaden 25 % större än materialkostnaden. Arbetskostnaden är 7 500 kr.</p><p>Firman lägger sedan på 15 % på summan av arbete och material. Vad blir slutkostnaden?</p><p><em>Materialkostnaden är 6 000 kr.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop arbete och material</p><div class=\"facit-matte\">\\[6\\,000+7\\,500=13\\,500\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Ett påslag på 15 % ger förändringsfaktorn 1,15</p><div class=\"facit-matte\">\\[13\\,500\\cdot1{,}15=15\\,525\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 525 kr</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Om arbetskostnaden är 25 % större än materialkostnaden motsvarar 7 500 kr faktorn 1,25 gånger materialkostnaden.</p>",
+        "ledtrad": "<p>Räkna först ut summan av arbete och material. Vilken förändringsfaktor hör till ett påslag på 15 %?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.155",
@@ -70978,7 +71009,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken förändringsfaktor motsvarar en ökning med 25 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}25=1{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett värde som ökar med 25 % blir 125 % av det ursprungliga</p><div class=\"facit-matte\">\\[100\\ \\%+25\\ \\%=125\\ \\%=1{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -70989,13 +71020,14 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>En ökning med 25 % innebär att 125 % av ursprungsvärdet återstår som nytt värde.</p>",
+    "ledtrad": "<p>Hur många procent av det ursprungliga värdet är det nya värdet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.156",
@@ -71009,7 +71041,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En hyra höjs med 7 %. Vilken förändringsfaktor motsvarar höjningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}07=1{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,07</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nya hyran är 107 % av den gamla</p><div class=\"facit-matte\">\\[1+0{,}07=1{,}07\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med en tänkt hyra</p><p>En hyra på 6 000 kr blir 6 000 · 1,07 = 6 420 kr. Det är 420 kr mer, och 420 kr är 7 % av 6 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,07</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -71020,13 +71052,14 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>En ökning med 7 % innebär att det nya värdet är 107 % av det gamla.</p>",
+    "ledtrad": "<p>Hur många procent av den gamla hyran är den nya hyran?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.157",
@@ -71039,8 +71072,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilken förändringsfaktor motsvarar en prishöjning med 35 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}35=1{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,35</p></div>",
+    "t": "<p>Priset på kaffe steg med 35 % under ett år. Vilken förändringsfaktor motsvarar prishöjningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det nya priset är 135 % av det gamla</p><div class=\"facit-matte\">\\[1+0{,}35=1{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,35</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -71051,13 +71084,14 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>En prishöjning med 35 % gör det nya priset till 135 % av det gamla.</p>",
+    "ledtrad": "<p>Hur många procent av det gamla priset är det nya priset?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.158",
@@ -71071,7 +71105,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Skriv förändringsfaktorn.</p><p>a) En ökning med 7 %<br>b) En minskning med 7 %<br>c) En ökning med 150 %</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Vid ökning: \\(1+\\frac{p}{100}\\).</p></li><li><p>Vid minskning: \\(1-\\frac{p}{100}\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>1,07</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>0,93</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(1+1{,}50=\\)<strong>2,50</strong></p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter ökningen är värdet 107 % av det ursprungliga</p><div class=\"facit-matte\">\\[1+0{,}07=1{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,07</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter minskningen finns 93 % kvar</p><div class=\"facit-matte\">\\[1-0{,}07=0{,}93\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,93</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">150 % läggs till de ursprungliga 100 %</p><div class=\"facit-matte\">\\[1+1{,}50=2{,}50\\]</div><p>En faktor större än 2 betyder att värdet mer än fördubblas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,50</p></div></div></div></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -71092,24 +71126,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Skriv förändringsfaktorn.</p><div class=\"spel-en-del\">En ökning med 7 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p></li><li><p>Vid ökning: \\(1+\\frac{p}{100}\\).</p></li><li><p>Vid minskning: \\(1-\\frac{p}{100}\\).</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>1,07</strong></p></div></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter ökningen är värdet 107 % av det ursprungliga</p><div class=\"facit-matte\">\\[1+0{,}07=1{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,07</p></div>",
+        "ledtrad": "<p>Hur många procent av det ursprungliga värdet blir det nya värdet?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Skriv förändringsfaktorn.</p><div class=\"spel-en-del\">En minskning med 7 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p></li><li><p>Vid ökning: \\(1+\\frac{p}{100}\\).</p></li><li><p>Vid minskning: \\(1-\\frac{p}{100}\\).</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>0,93</strong></p></div></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter minskningen finns 93 % kvar</p><div class=\"facit-matte\">\\[1-0{,}07=0{,}93\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,93</p></div>",
+        "ledtrad": "<p>Hur många procent av det ursprungliga värdet finns kvar?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Skriv förändringsfaktorn.</p><div class=\"spel-en-del\">En ökning med 150 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p></li><li><p>Vid ökning: \\(1+\\frac{p}{100}\\).</p></li><li><p>Vid minskning: \\(1-\\frac{p}{100}\\).</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(1+1{,}50=\\)<strong>2,50</strong></p></div></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">150 % läggs till de ursprungliga 100 %</p><div class=\"facit-matte\">\\[1+1{,}50=2{,}50\\]</div><p>En faktor större än 2 betyder att värdet mer än fördubblas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,50</p></div>",
+        "ledtrad": "<p>En ökning med 150 % betyder att 150 % läggs till de ursprungliga 100 %.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -71120,7 +71154,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.159",
@@ -71134,7 +71169,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Vilken procentuell förändring motsvarar faktorn:</p><p>a) 1,12<br>b) 0,93<br>c) 1,004</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1{,}12-1=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">b) Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[0{,}93-1=-0{,}07\\]</div></li><li><p class=\"facit-rubrik\">c) Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1{,}004-1=0{,}004\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) +12 % b) −7 % c) +0,4 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,12 betyder 112 % av startvärdet</p><div class=\"facit-matte\">\\[1{,}12=112\\ \\%\\]</div><p>Det är 12 % mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ökning med 12 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 0,93 betyder 93 % av startvärdet</p><div class=\"facit-matte\">\\[0{,}93=93\\ \\%\\]</div><p>Det är 7 % mindre än 100 %, alltså en minskning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> minskning med 7 %, det vill säga −7 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,004 betyder 100,4 % av startvärdet</p><div class=\"facit-matte\">\\[1{,}004=100{,}4\\ \\%\\]</div><p>Det är 0,4 % mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ökning med 0,4 %</p></div></div></div></div>",
     "familj": "Från förändringsfaktor till procent",
     "geogebra": false,
     "miniräknare": false,
@@ -71155,35 +71190,36 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Vilken procentuell förändring motsvarar faktorn:</p><div class=\"spel-en-del\">1,12</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1{,}12-1=0{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> +12 %</p></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,12 betyder 112 % av startvärdet</p><div class=\"facit-matte\">\\[1{,}12=112\\ \\%\\]</div><p>Det är 12 % mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ökning med 12 %</p></div>",
+        "ledtrad": "<p>Skriv faktorn i procent och jämför med 100 %.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Vilken procentuell förändring motsvarar faktorn:</p><div class=\"spel-en-del\">0,93</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[0{,}93-1=-0{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −7 %</p></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 0,93 betyder 93 % av startvärdet</p><div class=\"facit-matte\">\\[0{,}93=93\\ \\%\\]</div><p>Det är 7 % mindre än 100 %, alltså en minskning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> minskning med 7 %, det vill säga −7 %</p></div>",
+        "ledtrad": "<p>Är faktorn större eller mindre än 1? Vad betyder det för förändringen?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Vilken procentuell förändring motsvarar faktorn:</p><div class=\"spel-en-del\">1,004</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1{,}004-1=0{,}004\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> +0,4 %</p></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,004 betyder 100,4 % av startvärdet</p><div class=\"facit-matte\">\\[1{,}004=100{,}4\\ \\%\\]</div><p>Det är 0,4 % mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ökning med 0,4 %</p></div>",
+        "ledtrad": "<p>Skriv 1,004 i procent. Var noga med decimalerna.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Jämför varje faktor med 1. Skillnaden från 1, uttryckt i procent, ger förändringen.</p>",
+    "ledtrad": "<p>Skriv varje faktor i procent och jämför med 100 %.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.160",
@@ -72280,7 +72316,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Skriv förändringsfaktorn för:</p><p>a) ökning med 8 %<br>b) minskning med 15 %<br>c) ökning med 2,5 %</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}08=1{,}08\\]</div></li><li><p class=\"facit-rubrik\">b) Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1-0{,}15=0{,}85\\]</div></li><li><p class=\"facit-rubrik\">c) Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}025=1{,}025\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 1,08 b) 0,85 c) 1,025</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det nya värdet är 108 % av det gamla</p><div class=\"facit-matte\">\\[1+0{,}08=1{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,08</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter minskningen finns 85 % kvar</p><div class=\"facit-matte\">\\[1-0{,}15=0{,}85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,85</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2,5 % i decimalform är 0,025</p><div class=\"facit-matte\">\\[1+0{,}025=1{,}025\\]</div><p>Skriv inte 1,25. Det vore en ökning med 25 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,025</p></div></div></div></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -72301,24 +72337,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Skriv förändringsfaktorn för:</p><div class=\"spel-en-del\">ökning med 8 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}08=1{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,08</p></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det nya värdet är 108 % av det gamla</p><div class=\"facit-matte\">\\[1+0{,}08=1{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,08</p></div>",
+        "ledtrad": "<p>Hur många procent av det gamla värdet är det nya?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Skriv förändringsfaktorn för:</p><div class=\"spel-en-del\">minskning med 15 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1-0{,}15=0{,}85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,85</p></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter minskningen finns 85 % kvar</p><div class=\"facit-matte\">\\[1-0{,}15=0{,}85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,85</p></div>",
+        "ledtrad": "<p>Hur många procent finns kvar efter minskningen?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Skriv förändringsfaktorn för:</p><div class=\"spel-en-del\">ökning med 2,5 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}025=1{,}025\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,025</p></div>",
-        "ledtrad": "<p>Översätt först procentförändringen till en förändringsfaktor: vid ökning \\(1+p\\) och vid minskning \\(1-p\\), där \\(p\\) skrivs i decimalform.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2,5 % i decimalform är 0,025</p><div class=\"facit-matte\">\\[1+0{,}025=1{,}025\\]</div><p>Skriv inte 1,25. Det vore en ökning med 25 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,025</p></div>",
+        "ledtrad": "<p>Skriv 2,5 % som decimaltal. Hur många hundradelar är det?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -72329,7 +72365,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.185",
@@ -74455,13 +74492,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En förändringsfaktor är 1,12. Vilken procentuell förändring motsvarar den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1{,}12-1=0{,}12=12\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 % ökning</p></div>",
+    "t": "<p>Antalet resenärer på en tåglinje ändrades med förändringsfaktorn 1,19 från ett år till nästa. Hur många procent ökade antalet resenärer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet resenärer är 119 % av antalet året innan</p><div class=\"facit-matte\">\\[1{,}19=119\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Ökningen är det som ligger över 100 %</p><div class=\"facit-matte\">\\[119\\ \\%-100\\ \\%=19\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet resenärer ökade med 19 %.</p></div>",
     "familj": "Från förändringsfaktor till procent",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 12,
+    "rättSvar": 19,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -74469,13 +74506,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Faktor 1,12 betyder 112 % av ursprungsvärdet.</p>",
+    "ledtrad": "<p>Hur många procent av förra årets antal är 1,19?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.241",
@@ -74488,13 +74526,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En förändringsfaktor är 0,93. Hur stor procentuell minskning motsvarar den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1-0{,}93=0{,}07=7\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 %</p></div>",
+    "t": "<p>Ett företags utsläpp av koldioxid ändrades med förändringsfaktorn 0,97 under ett år. Hur många procent minskade utsläppen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utsläppen är nu 97 % av vad de var</p><div class=\"facit-matte\">\\[0{,}97=97\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Det som saknas till 100 % är minskningen</p><div class=\"facit-matte\">\\[100\\ \\%-97\\ \\%=3\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utsläppen minskade med 3 %.</p></div>",
     "familj": "Från förändringsfaktor till procent",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 7,
+    "rättSvar": 3,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -74502,13 +74540,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Faktor 0,93 betyder att 93 % återstår. Hur många procent har då försvunnit?</p>",
+    "ledtrad": "<p>Hur många procent av de tidigare utsläppen finns kvar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.242",
@@ -74521,13 +74560,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Efter en förändring multipliceras värdet med 1,006. Hur stor är förändringen i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1{,}006-1=0{,}006=0{,}6\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,6 % ökning</p></div>",
+    "t": "<p>Priset på en liter mjölk multipliceras med 1,015. Hur många procent höjs priset?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det nya priset är 101,5 % av det gamla</p><div class=\"facit-matte\">\\[1{,}015=101{,}5\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Höjningen är det som ligger över 100 %</p><div class=\"facit-matte\">\\[101{,}5\\ \\%-100\\ \\%=1{,}5\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset höjs med 1,5 %.</p></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.6,
+    "rättSvar": 1.5,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -74535,13 +74574,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur långt över 1 ligger faktorn 1,006? Skriv den skillnaden i procent.</p>",
+    "ledtrad": "<p>Hur många procent är 1,015? Jämför med 100 %.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.243",
@@ -74554,8 +74594,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde multipliceras med 0,845. Hur stor är den procentuella minskningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1-0{,}845=0{,}155=15{,}5\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15,5 %</p></div>",
+    "t": "<p>Antalet fåglar som räknades vid en sjö var i år 0,845 gånger så många som förra året. Hur många procent färre fåglar räknades i år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I år räknades 84,5 % så många fåglar som förra året</p><div class=\"facit-matte\">\\[0{,}845=84{,}5\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Minskningen är det som saknas till 100 %</p><div class=\"facit-matte\">\\[100\\ \\%-84{,}5\\ \\%=15{,}5\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det räknades 15,5 % färre fåglar.</p></div>",
     "familj": "Från förändringsfaktor till procent",
     "geogebra": false,
     "miniräknare": false,
@@ -74568,13 +74608,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Faktor 0,845 betyder att 84,5 % återstår av ursprungsvärdet.</p>",
+    "ledtrad": "<p>Hur många procent av förra årets antal är ”0,845 gånger så många”?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.244",
@@ -74588,7 +74629,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En bils värde minskar med 2,5 % under ett år. Vilken förändringsfaktor motsvarar minskningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1-0{,}025=0{,}975\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,975</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bilen behåller 97,5 % av sitt värde</p><div class=\"facit-matte\">\\[100\\ \\%-2{,}5\\ \\%=97{,}5\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Skriv 97,5 % i decimalform</p><div class=\"facit-matte\">\\[97{,}5\\ \\%=0{,}975\\]</div><p>Var noga med decimalerna: 2,5 % är 0,025, inte 0,25.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,975</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -74607,7 +74648,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.245",
@@ -77667,7 +77709,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Elpriset steg med 9 % mellan två månader. Vilken förändringsfaktor motsvarar ökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}09=1{,}09\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,09</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det nya elpriset är 109 % av det gamla</p><div class=\"facit-matte\">\\[1+0{,}09=1{,}09\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,09</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -77679,13 +77721,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Förändringsfaktorn = 1 + ökningen i decimalform, eller 1 − minskningen i decimalform.</p>",
+    "ledtrad": "<p>Hur många procent av förra månadens elpris är det nya priset?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.472",
@@ -77699,7 +77742,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Antalet besökare på en badplats minskade med 12 % jämfört med förra sommaren. Vilken förändringsfaktor motsvarar minskningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1-0{,}12=0{,}88\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,88</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I somras kom 88 % så många besökare som sommaren innan</p><div class=\"facit-matte\">\\[1-0{,}12=0{,}88\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,88</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -77711,13 +77754,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Förändringsfaktorn = 1 + ökningen i decimalform, eller 1 − minskningen i decimalform.</p>",
+    "ledtrad": "<p>Hur många procent av förra sommarens besökare kom i somras?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.473",
@@ -77730,26 +77774,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förändringsfaktorn är 1,35. Med hur många procent har värdet ökat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1{,}35-1=0{,}35=35\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 %</p></div>",
+    "t": "<p>En webbutik sålde 1,42 gånger så många cyklar i maj som i april. Med hur många procent ökade försäljningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Försäljningen i maj var 142 % av försäljningen i april</p><div class=\"facit-matte\">\\[1{,}42=142\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Ökningen är det som ligger över 100 %</p><div class=\"facit-matte\">\\[142\\ \\%-100\\ \\%=42\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Försäljningen ökade med 42 %.</p></div>",
     "familj": "Från förändringsfaktor till procent",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 35,
+    "rättSvar": 42,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Förändringsfaktorn = 1 + ökningen i decimalform, eller 1 − minskningen i decimalform.</p>",
+    "ledtrad": "<p>”1,42 gånger så många” är en förändringsfaktor. Hur många procent är 1,42?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.474",
@@ -77762,26 +77807,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förändringsfaktorn är 0,94. Med hur många procent har värdet minskat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1-0{,}94=0{,}06=6\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 %</p></div>",
+    "t": "<p>Förändringsfaktorn är 0,92. Med hur många procent har värdet minskat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdet är nu 92 % av det ursprungliga</p><div class=\"facit-matte\">\\[0{,}92=92\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Det som saknas till 100 % är minskningen</p><div class=\"facit-matte\">\\[100\\ \\%-92\\ \\%=8\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet har minskat med 8 %.</p></div>",
     "familj": "Från förändringsfaktor till procent",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 6,
+    "rättSvar": 8,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Förändringsfaktorn = 1 + ökningen i decimalform, eller 1 − minskningen i decimalform.</p>",
+    "ledtrad": "<p>Hur många procent av värdet finns kvar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.475",
@@ -77794,26 +77840,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Antalet följare på ett konto ökade med 150 % på en månad. Vilken förändringsfaktor motsvarar ökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+1{,}50=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5</p></div>",
+    "t": "<p>Antalet följare på ett konto ökade med 120 % på en månad. Vilken förändringsfaktor motsvarar ökningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">120 % i decimalform är 1,20</p><div class=\"facit-matte\">\\[120\\ \\%=1{,}20\\]</div></li><li><p class=\"facit-rubrik\">Lägg ökningen till 1, som står för antalet följare från början</p><div class=\"facit-matte\">\\[1+1{,}20=2{,}20\\]</div><p>Antalet följare har alltså mer än fördubblats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,2</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 2.5,
+    "rättSvar": 2.2,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Förändringsfaktorn = 1 + ökningen i decimalform, eller 1 − minskningen i decimalform.</p>",
+    "ledtrad": "<p>Antalet från början är 100 %. Hur många procent är antalet efter ökningen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.476",
@@ -77827,7 +77874,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kommuns befolkning växte med 0,6 % under ett år. Vilken förändringsfaktor motsvarar ökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}006=1{,}006\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,006</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,6 % som decimaltal</p><div class=\"facit-matte\">\\[0{,}6\\ \\%=0{,}006\\]</div></li><li><p class=\"facit-rubrik\">Befolkningen är 100,6 % av befolkningen året innan</p><div class=\"facit-matte\">\\[1+0{,}006=1{,}006\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,006</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -77839,13 +77886,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Förändringsfaktorn = 1 + ökningen i decimalform, eller 1 − minskningen i decimalform.</p>",
+    "ledtrad": "<p>Skriv först 0,6 % som decimaltal. Tänk på att 1 % är 0,01.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.477",
@@ -77859,7 +77907,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vattennivån i en damm sjönk med 0,5 % under en torr månad. Vilken förändringsfaktor motsvarar det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1-0{,}005=0{,}995\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,995</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,5 % som decimaltal</p><div class=\"facit-matte\">\\[0{,}5\\ \\%=0{,}005\\]</div></li><li><p class=\"facit-rubrik\">Kvar i dammen finns 99,5 % av vattnet</p><div class=\"facit-matte\">\\[1-0{,}005=0{,}995\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,995</p></div>",
     "familj": "Från procent till förändringsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -77871,13 +77919,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Förändringsfaktorn = 1 + ökningen i decimalform, eller 1 − minskningen i decimalform.</p>",
+    "ledtrad": "<p>Hur många procent av vattnet finns kvar? Skriv det som decimaltal.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.478",
@@ -77891,7 +77940,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En lön ökar från 420 kr per timme till 546 kr per timme. Bestäm förändringsfaktorn.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är kvoten nytt delat med gammalt</p><div class=\"facit-matte\">\\[\\frac{546}{420}=1{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,3</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är den nya lönen delad med den gamla</p><div class=\"facit-matte\">\\[\\frac{546}{420}=1{,}3\\]</div></li><li><p class=\"facit-rubrik\">Tolka faktorn</p><p>Den nya timlönen är 130 % av den gamla, alltså 30 % högre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,3</p></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -77903,13 +77952,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Förändringsfaktorn = 1 + ökningen i decimalform, eller 1 − minskningen i decimalform.</p>",
+    "ledtrad": "<p>Dividera den nya timlönen med den gamla.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.479",
@@ -77922,8 +77972,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett pris på 300 kr ändras med förändringsfaktorn 0,85. Vad blir det nya priset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nytt värde: \\(\\text{nytt}=\\text{förändringsfaktor}\\cdot\\text{gammalt}\\)</p><div class=\"facit-matte\">\\[300\\cdot0{,}85=255\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 255 kr</p></div>",
+    "t": "<p>En tröja kostar 300 kr. På rean multipliceras priset med 0,85. Vad kostar tröjan på rean?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera det ordinarie priset med förändringsfaktorn</p><div class=\"facit-matte\">\\[300\\cdot0{,}85=255\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Tolka faktorn</p><p>Tröjan kostar 85 % av det ordinarie priset, alltså 15 % mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 255 kr</p></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -77935,13 +77985,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Förändringsfaktorn = 1 + ökningen i decimalform, eller 1 − minskningen i decimalform.</p>",
+    "ledtrad": "<p>Vad gör du med det ordinarie priset och faktorn 0,85?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.480",
@@ -77954,8 +78006,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Efter en höjning med 8 % kostar en vara 540 kr. Vad kostade den före höjningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Det gamla priset · 1,08 = 540, så det gamla priset är</p><div class=\"facit-matte\">\\[\\frac{540}{1{,}08}=500 k r\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>500</strong></p></div></div>",
+    "t": "<p>Efter en höjning med 8 % kostar ett årskort på simhallen 540 kr. Vad kostade årskortet före höjningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">540 kr är 108 % av det gamla priset \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}08\\cdot x=540\\\\&x=\\frac{540}{1{,}08}=500\\ \\text{kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>500 · 1,08 = 540 kr. Att dra bort 8 % från 540 kr ger 496,80 kr, vilket är fel, eftersom höjningen räknas på det gamla priset.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500 kr</p></div>",
     "familj": "Räkna med förändringsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -77967,13 +78019,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Förändringsfaktorn = 1 + ökningen i decimalform, eller 1 − minskningen i decimalform.</p>",
+    "ledtrad": "<p>Hur många procent av det gamla priset är 540 kr?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.481",
@@ -77986,8 +78040,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Förändringsfaktorn är 0,75. Med hur många procent har värdet minskat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1-0{,}75=0{,}25=25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
+    "t": "<p>Antalet sålda glassar i en kiosk ändrades med förändringsfaktorn 0,75 från augusti till september. Med hur många procent minskade försäljningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I september såldes 75 % så många glassar som i augusti</p><div class=\"facit-matte\">\\[0{,}75=75\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Det som saknas till 100 % är minskningen</p><div class=\"facit-matte\">\\[100\\ \\%-75\\ \\%=25\\ \\%\\]</div><p>Faktorn 0,75 betyder att tre fjärdedelar finns kvar, alltså har en fjärdedel försvunnit.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Försäljningen minskade med 25 %.</p></div>",
     "familj": "Från förändringsfaktor till procent",
     "geogebra": false,
     "miniräknare": false,
@@ -77999,13 +78053,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Förändringsfaktorn = 1 + ökningen i decimalform, eller 1 − minskningen i decimalform.</p>",
+    "ledtrad": "<p>Hur många procent av augustis försäljning är 0,75?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda förändringsfaktor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.543",
@@ -78019,7 +78074,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ett pris höjs först med \\(p\\) procent. Sedan sänks det nya priset med lika många procent. Slutpriset blir 4 % lägre än det ursprungliga priset.</p><p>Bestäm \\(p\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(x=\\frac{p}{100}\\) blir förändringsfaktorerna \\(1+x\\) och \\(1-x\\).</p></li><li><p>Den totala förändringsfaktorn är 0,96:</p></li><li><p>\\[\\begin{aligned}(1+x)(1-x)&=0{,}96\\\\1-x^2&=0{,}96\\\\x^2&=0{,}04\\end{aligned}\\]</p></li><li><p>\\(x=0{,}2\\), eftersom \\(x\\) är positivt.</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[p=20\\].</div></div></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[1{,}20\\cdot0{,}80=0{,}96\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=20\\), alltså 20 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv förändringarna som förändringsfaktorer</p><p>Med \\(x=\\frac{p}{100}\\) är faktorerna \\(1+x\\) och \\(1-x\\). Slutpriset är 4 % lägre, så den totala faktorn är 0,96.</p></li><li><p class=\"facit-rubrik\">Produkten av faktorerna är 0,96</p><div class=\"facit-matte\">\\[\\begin{aligned}&(1+x)(1-x)=0{,}96\\\\&1-x^2=0{,}96\\\\&x^2=0{,}04\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Välj den positiva lösningen</p><div class=\"facit-matte\">\\[x=0{,}2\\quad\\Rightarrow\\quad p=20\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(1{,}20\\cdot0{,}80=0{,}96\\), alltså 4 % lägre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=20\\), alltså 20 %</p></div>",
     "familj": "Räkna med förändringsfaktor",
     "formaga": [
       "problemlösning",
@@ -78035,7 +78090,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 20,
     "tolerans": null,
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.482",

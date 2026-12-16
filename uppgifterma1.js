@@ -67470,8 +67470,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett pris sänks från 640 kr till 544 kr. Hur stor är sänkningen i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen i kronor</p><div class=\"facit-matte\">\\[640-544=96\\]</div></li><li><p class=\"facit-rubrik\">Procentuell förändring: \\(\\frac{\\text{förändringen}}{\\text{ursprungligt värde}}\\)</p><div class=\"facit-matte\">\\[\\frac{96}{640}=0{,}15=15\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
+    "t": "<p>Ett par jeans kostar 640 kr. På rean sänks priset till 544 kr. Hur stor är sänkningen i procent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sänkningen i kronor</p><div class=\"facit-matte\">\\[640-544=96\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Jämför sänkningen med ordinarie pris, 640 kr</p><div class=\"facit-matte\">\\[\\frac{96}{640}=0{,}15=15\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": true,
@@ -67482,13 +67482,14 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Beräkna först minskningen i kronor och jämför den med ursprungspriset 640 kr.</p>",
+    "ledtrad": "<p>Beräkna först sänkningen i kronor och jämför den med ordinarie pris, 640 kr.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "3.70",
@@ -67924,8 +67925,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En vara kostar 2 400 kr och rabatten är 15 %. Vad kostar varan efter rabatt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nytt värde: \\(\\text{nytt}=\\text{förändringsfaktor}\\cdot\\text{gammalt}\\)</p><div class=\"facit-matte\">\\[2\\,400\\cdot0{,}85=2\\,040\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 040 kr</p></div>",
+    "t": "<p>En diskmaskin kostar 2 400 kr. Under en kampanj får du 15 % rabatt. Vad betalar du för diskmaskinen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med 15 % rabatt betalar du 85 % av priset</p><div class=\"facit-matte\">\\[1-0{,}15=0{,}85\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera priset med förändringsfaktorn 0,85</p><div class=\"facit-matte\">\\[2\\,400\\cdot0{,}85=2\\,040\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 040 kr</p></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": true,
@@ -67942,7 +67943,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "3.80",
@@ -73064,7 +73066,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En klass har 32 elever. 75 % är närvarande. Hur många elever är det?</p>",
+    "t": "<p>En klass har 32 elever. En dag är 75 % av eleverna närvarande. Hur många elever är närvarande?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent av ett tal: \\(\\text{andel i decimalform}\\cdot\\text{det hela}\\)</p><div class=\"facit-matte\">\\[0{,}75\\cdot32=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 elever</p></div>",
     "familj": "Procent av ett tal",
     "geogebra": false,
@@ -73082,7 +73084,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.201",
@@ -74283,8 +74286,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Andelen ökar från 30 % till 38 %. Hur många <strong>procentenheter</strong> är ökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Begrepp:</strong> Procentenheter är den direkta skillnaden mellan två procentsatser.</p></li><li><p>Subtrahera därför procentsatserna.</p></li><li><div class=\"facit-berakning\"><p>Procentenheter är skillnaden mellan procentsatserna:</p><div class=\"facit-matte\">\\[38-30=8\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>8 procentenheter</strong>.</p></div></div>",
+    "t": "<p>Andelen elever som cyklar till skolan ökar från 30 % till 38 %. Hur många procentenheter är ökningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen i procentenheter är skillnaden mellan andelarna</p><div class=\"facit-matte\">\\[38-30=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 procentenheter</p></div>",
     "familj": "Procentenheter och jämförelser",
     "geogebra": false,
     "miniräknare": false,
@@ -74303,7 +74306,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra procent, procentenheter och procentuell skillnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.236",
@@ -74316,8 +74320,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Andelen minskar från 52 % till 39 %. Hur många procentenheter är minskningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Begrepp:</strong> Procentenheter är den direkta skillnaden mellan två procentsatser.</p></li><li><p>Subtrahera därför procentsatserna.</p></li><li><div class=\"facit-matte\">\\[52-39=13\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>13 procentenheter</strong>.</p></div></div>",
+    "t": "<p>Andelen hushåll som har en fast telefon minskar under några år från 52 % till 39 %. Hur många procentenheter är minskningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen i procentenheter är skillnaden mellan andelarna</p><div class=\"facit-matte\">\\[52-39=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 procentenheter</p></div>",
     "familj": "Procentenheter och jämförelser",
     "geogebra": false,
     "miniräknare": false,
@@ -74336,7 +74340,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra procent, procentenheter och procentuell skillnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.237",
@@ -74349,8 +74354,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En andel ökar från 40 % till 50 %. Hur stor är ökningen i <strong>procent</strong> räknat från det ursprungliga värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Begrepp:</strong> Vid procentuell förändring jämförs ändringen med ursprungsvärdet: \\(\\text{förändring}/\\text{ursprung}\\cdot100\\%\\).</p></li><li><p>Ökningen är 10 procentenheter.</p></li><li><div class=\"facit-berakning\"><p>Relativt 40 % blir</p><div class=\"facit-matte\">\\[10/40=0{,}25=25\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>25 %</strong>.</p></div></div>",
+    "t": "<p>Andelen ekologiska varor i en butik ökar från 40 % till 50 %. Med hur många procent har andelen ökat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen är 10 procentenheter</p><div class=\"facit-matte\">\\[50-40=10\\]</div></li><li><p class=\"facit-rubrik\">Jämför ökningen med den ursprungliga andelen, 40 %</p><div class=\"facit-matte\">\\[\\frac{10}{40}=0{,}25=25\\ \\%\\]</div><p>Andelen har ökat med 10 procentenheter, vilket är 25 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
     "familj": "Procentenheter och jämförelser",
     "geogebra": false,
     "miniräknare": false,
@@ -74363,13 +74368,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ökningen är 10 procentenheter. För relativ procentuell ökning ska du jämföra de 10 med den ursprungliga andelen 40.</p>",
+    "ledtrad": "<p>Ökningen är 10 procentenheter. Hur stor del av den ursprungliga andelen, 40 %, är det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Jämföra procent, procentenheter och procentuell skillnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.238",
@@ -74415,8 +74421,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En andel sjunker från 25 % till 20 %. Hur stor är minskningen i procent räknat från den ursprungliga andelen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Begrepp:</strong> Vid procentuell förändring jämförs ändringen med ursprungsvärdet: \\(\\text{förändring}/\\text{ursprung}\\cdot100\\%\\).</p></li><li><p>Minskningen är 5 procentenheter.</p></li><li><div class=\"facit-berakning\"><p>Relativt 25 % är</p><div class=\"facit-matte\">\\[5/25=0{,}20=20\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>20 %</strong>.</p></div></div>",
+    "t": "<p>Bland nya bilar i en kommun sjunker andelen med dieselmotor från 25 % till 20 %. Med hur många procent har andelen minskat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen är 5 procentenheter</p><div class=\"facit-matte\">\\[25-20=5\\]</div></li><li><p class=\"facit-rubrik\">Jämför minskningen med den ursprungliga andelen, 25 %</p><div class=\"facit-matte\">\\[\\frac{5}{25}=0{,}20=20\\ \\%\\]</div><p>Andelen har minskat med 5 procentenheter, vilket är 20 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 %</p></div>",
     "familj": "Procentenheter och jämförelser",
     "geogebra": false,
     "miniräknare": false,
@@ -74429,13 +74435,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Minskningen är 5 procentenheter. För procentuell minskning ska de 5 jämföras med ursprungliga 25.</p>",
+    "ledtrad": "<p>Minskningen är 5 procentenheter. Hur stor del av den ursprungliga andelen, 25 %, är det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Jämföra procent, procentenheter och procentuell skillnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.240",
@@ -76685,8 +76692,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vara kostar 400 kr. Priset höjs med 15 %. Vad blir det nya priset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nytt värde: \\(\\text{nytt}=\\text{förändringsfaktor}\\cdot\\text{gammalt}\\)</p><div class=\"facit-matte\">\\[400\\cdot1{,}15=460\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 460 kr</p></div>",
+    "t": "<p>Ett gymkort kostar 400 kr i månaden. Vid årsskiftet höjs priset med 15 %. Vad kostar kortet efter höjningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter höjningen kostar kortet 115 % av det gamla priset</p><div class=\"facit-matte\">\\[1+0{,}15=1{,}15\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera det gamla priset med förändringsfaktorn</p><div class=\"facit-matte\">\\[400\\cdot1{,}15=460\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 460 kr</p></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": false,
@@ -76698,13 +76705,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Procent betyder hundradelar. Delen = andelen · det hela.</p>",
+    "ledtrad": "<p>Hur många procent av det gamla priset kostar kortet efter höjningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.446",
@@ -76717,8 +76725,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En jacka kostar 250 kr och sänks med 12 %. Vad blir det nya priset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nytt värde: \\(\\text{nytt}=\\text{förändringsfaktor}\\cdot\\text{gammalt}\\)</p><div class=\"facit-matte\">\\[250\\cdot0{,}88=220\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 220 kr</p></div>",
+    "t": "<p>Ett par hörlurar kostar 250 kr. Priset sänks med 12 %. Vad kostar hörlurarna efter sänkningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter sänkningen återstår 88 % av priset</p><div class=\"facit-matte\">\\[1-0{,}12=0{,}88\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera det gamla priset med förändringsfaktorn</p><div class=\"facit-matte\">\\[250\\cdot0{,}88=220\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 220 kr</p></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": true,
@@ -76730,13 +76738,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Procent betyder hundradelar. Delen = andelen · det hela.</p>",
+    "ledtrad": "<p>Hur många procent av det gamla priset återstår när priset sänks med 12 %?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.447",
@@ -76749,8 +76758,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett pris sänks från 500 kr till 425 kr. Hur många procent är sänkningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen i kronor</p><div class=\"facit-matte\">\\[500-425=75\\]</div></li><li><p class=\"facit-rubrik\">Procentuell förändring: \\(\\frac{\\text{förändringen}}{\\text{ursprungligt värde}}\\)</p><div class=\"facit-matte\">\\[\\frac{75}{500}=0{,}15=15\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
+    "t": "<p>Ett par skor kostade 500 kr. Nu säljs de för 425 kr. Hur många procent har priset sänkts?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sänkningen i kronor</p><div class=\"facit-matte\">\\[500-425=75\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Jämför sänkningen med det gamla priset, 500 kr</p><div class=\"facit-matte\">\\[\\frac{75}{500}=0{,}15=15\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": false,
@@ -76762,13 +76771,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Procent betyder hundradelar. Delen = andelen · det hela.</p>",
+    "ledtrad": "<p>Hur många kronor har priset sänkts? Jämför med vad skorna kostade från början.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.448",
@@ -76813,8 +76823,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett antal ökar från 60 till 75. Hur många procent är ökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen</p><div class=\"facit-matte\">\\[75-60=15\\]</div></li><li><p class=\"facit-rubrik\">Procentuell förändring: \\(\\frac{\\text{förändringen}}{\\text{ursprungligt värde}}\\)</p><div class=\"facit-matte\">\\[\\frac{15}{60}=0{,}25=25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
+    "t": "<p>En skolkör hade 60 medlemmar i höstas. Nu är de 75. Hur många procent har antalet medlemmar ökat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen i antal medlemmar</p><div class=\"facit-matte\">\\[75-60=15\\]</div></li><li><p class=\"facit-rubrik\">Jämför ökningen med antalet i höstas, 60</p><div class=\"facit-matte\">\\[\\frac{15}{60}=0{,}25=25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": false,
@@ -76826,13 +76836,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Procent betyder hundradelar. Delen = andelen · det hela.</p>",
+    "ledtrad": "<p>Hur många nya medlemmar har kören fått? Jämför med hur många de var i höstas.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.450",
@@ -76845,8 +76856,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett antal minskar från 80 till 60. Hur många procent är minskningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringen</p><div class=\"facit-matte\">\\[80-60=20\\]</div></li><li><p class=\"facit-rubrik\">Procentuell förändring: \\(\\frac{\\text{förändringen}}{\\text{ursprungligt värde}}\\)</p><div class=\"facit-matte\">\\[\\frac{20}{80}=0{,}25=25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
+    "t": "<p>Förra säsongen gjorde ett innebandylag 80 mål. I år gjorde laget 60 mål. Hur många procent färre mål gjorde laget i år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen i antal mål</p><div class=\"facit-matte\">\\[80-60=20\\]</div></li><li><p class=\"facit-rubrik\">Jämför minskningen med antalet mål förra säsongen, 80</p><div class=\"facit-matte\">\\[\\frac{20}{80}=0{,}25=25\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Om man i stället delar med 60 får man ungefär 33 %. Det är fel, eftersom jämförelsen ska göras med det man utgår från, förra säsongen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": false,
@@ -76858,13 +76869,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Procent betyder hundradelar. Delen = andelen · det hela.</p>",
+    "ledtrad": "<p>Med vilket antal mål ska minskningen jämföras: förra säsongens eller årets?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.451",
@@ -144329,8 +144341,8 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>En månadslön är 28 000 kr före skatt. Efter skatt betalas 21 560 kr ut. Hur många procent av lönen går till skatt?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skatten är skillnaden mellan lönen före och efter skatt:</p>\\[28000-21560=6440\\text{ kr}\\]<p>Jämför skatten med lönen före skatt:</p>\\[\\frac{6440}{28000}\\cdot100\\approx23\\,\\%\\]<p class=\"facit-svar\"><strong>Svar:</strong> 23 %</p></div>",
+  "t": "<p>Jonna har 28 000 kr i månadslön före skatt. Hon betalar 23 % i skatt. Hur mycket får hon ut efter skatt?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter skatten är dragen återstår 77 % av lönen</p><div class=\"facit-matte\">\\[100\\ \\%-23\\ \\%=77\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Beräkna 77 % av lönen före skatt</p><div class=\"facit-matte\">\\[0{,}77\\cdot28\\,000=21\\,560\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>Skatten är 28 000 − 21 560 = 6 440 kr, och 6 440/28 000 = 0,23 = 23 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 560 kr</p></div>",
   "familj": "Procent i tillämpningar",
   "formaga": [
     "procedur"
@@ -144338,11 +144350,11 @@ window.BANKMA1 = [
   "miniräknare": true,
   "geogebra": false,
   "svarstyp": "numeriskt",
-  "rättSvar": 23.0,
-  "tolerans": 0.05,
+  "rättSvar": 21560,
+  "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur stor är skatten i kronor? Vilken lön är det hela som procenttalet ska jämföras med?</p>",
+  "ledtrad": "<p>Hur många procent av lönen blir kvar när skatten är dragen?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -144351,7 +144363,8 @@ window.BANKMA1 = [
     "uppgift": 22,
     "variant": 1
   },
-  "svarEnhet": "%"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.549",
@@ -144364,8 +144377,8 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>En månadslön är 32 000 kr före skatt. Efter skatt betalas 24 000 kr ut. Hur många procent av lönen går till skatt?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skatten är skillnaden mellan lönen före och efter skatt:</p>\\[32000-24000=8000\\text{ kr}\\]<p>Jämför skatten med lönen före skatt:</p>\\[\\frac{8000}{32000}\\cdot100\\approx25\\,\\%\\]<p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
+  "t": "<p>Efter skatt får Omar ut 24 000 kr i månaden. Skatten är 25 % av lönen före skatt. Hur stor är hans lön före skatt?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">24 000 kr är det som återstår, alltså 75 % av lönen före skatt</p><div class=\"facit-matte\">\\[100\\ \\%-25\\ \\%=75\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Räkna baklänges: lönen \\(x\\) gånger 0,75 ska bli 24 000 kr</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}75\\cdot x=24\\,000\\\\&x=\\frac{24\\,000}{0{,}75}=32\\,000\\ \\text{kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>25 % av 32 000 kr är 8 000 kr, och 32 000 − 8 000 = 24 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 000 kr</p></div>",
   "familj": "Procent i tillämpningar",
   "formaga": [
     "procedur"
@@ -144373,11 +144386,11 @@ window.BANKMA1 = [
   "miniräknare": true,
   "geogebra": false,
   "svarstyp": "numeriskt",
-  "rättSvar": 25.0,
-  "tolerans": 0.05,
+  "rättSvar": 32000,
+  "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Hur stor är skatten i kronor? Vilken lön är det hela som procenttalet ska jämföras med?</p>",
+  "ledtrad": "<p>Hur många procent av lönen före skatt är de 24 000 kr som Omar får ut?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -144386,7 +144399,8 @@ window.BANKMA1 = [
     "uppgift": 22,
     "variant": 2
   },
-  "svarEnhet": "%"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "2.550",
@@ -144693,8 +144707,8 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>Priset för ett nytt kök är 80 000 kr. Av detta är 20 000 kr arbetskostnad. Ett avdrag på 30 % av arbetskostnaden görs. Vad blir priset efter avdraget?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Avdraget beräknas på arbetskostnaden:</p>\\[0{,}3\\cdot20000=6000\\text{ kr}\\]<p>Dra av beloppet från hela priset:</p>\\[80000-6000=74000\\text{ kr}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 74000 kr</p></div>",
+  "t": "<p>Ett nytt kök kostar 80 000 kr, varav 20 000 kr är arbetskostnad. Familjen Berg får ett avdrag på 30 % av arbetskostnaden. Med hur många procent blir hela köket billigare tack vare avdraget?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avdraget är 30 % av arbetskostnaden</p><div class=\"facit-matte\">\\[0{,}30\\cdot20\\,000=6\\,000\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Jämför avdraget med hela priset, 80 000 kr</p><div class=\"facit-matte\">\\[\\frac{6\\,000}{80\\,000}=0{,}075=7{,}5\\ \\%\\]</div><p>Avdraget är 30 % av arbetskostnaden men bara 7,5 % av hela priset, eftersom arbetet är en liten del av kostnaden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 %</p></div>",
   "familj": "Procent i tillämpningar",
   "formaga": [
     "procedur"
@@ -144702,11 +144716,11 @@ window.BANKMA1 = [
   "miniräknare": true,
   "geogebra": false,
   "svarstyp": "numeriskt",
-  "rättSvar": 74000.0,
-  "tolerans": 1e-09,
+  "rättSvar": 7.5,
+  "tolerans": 0.05,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Vilken del av priset gäller procentavdraget?</p>",
+  "ledtrad": "<p>Hur många kronor är avdraget? Jämför sedan med hela priset, inte med arbetskostnaden.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -144715,7 +144729,8 @@ window.BANKMA1 = [
     "uppgift": 24,
     "variant": 1
   },
-  "svarEnhet": "kr"
+  "svarEnhet": "%",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "3.552",
@@ -144728,8 +144743,8 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>Priset för en renovering är 65 000 kr. Av detta är 15 000 kr arbetskostnad. Ett avdrag på 20 % av arbetskostnaden görs. Vad blir priset efter avdraget?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Avdraget beräknas på arbetskostnaden:</p>\\[0{,}2\\cdot15000=3000\\text{ kr}\\]<p>Dra av beloppet från hela priset:</p>\\[65000-3000=62000\\text{ kr}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 62000 kr</p></div>",
+  "t": "<p>Lina bytte fönster i sitt radhus. Hon fick ett avdrag på 20 % av arbetskostnaden och betalade då 62 000 kr. Utan avdraget hade fönsterbytet kostat 65 000 kr. Hur stor var arbetskostnaden?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avdraget i kronor är skillnaden mellan priserna</p><div class=\"facit-matte\">\\[65\\,000-62\\,000=3\\,000\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">3 000 kr är 20 % av arbetskostnaden \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}20\\cdot x=3\\,000\\\\&x=\\frac{3\\,000}{0{,}20}=15\\,000\\ \\text{kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>20 % av 15 000 kr är 3 000 kr, och 65 000 − 3 000 = 62 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 000 kr</p></div>",
   "familj": "Procent i tillämpningar",
   "formaga": [
     "procedur"
@@ -144737,11 +144752,11 @@ window.BANKMA1 = [
   "miniräknare": true,
   "geogebra": false,
   "svarstyp": "numeriskt",
-  "rättSvar": 62000.0,
+  "rättSvar": 15000,
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Vilken del av priset gäller procentavdraget?</p>",
+  "ledtrad": "<p>Hur många kronor var avdraget? Det beloppet är 20 % av arbetskostnaden.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -144750,7 +144765,8 @@ window.BANKMA1 = [
     "uppgift": 24,
     "variant": 2
   },
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "7.544",

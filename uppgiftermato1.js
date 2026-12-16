@@ -584,7 +584,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\). En sekant dras genom punkterna på grafen där \\(x=2\\) och \\(x=2+h\\), med \\(h\\neq0\\).</p><p>a) Visa att sekantens lutning kan skrivas \\(4+h\\).<br>b) Bestäm gränsvärdet för sekantens lutning när \\(h\\to0\\).<br>c) Använd resultatet för att bestämma ekvationen för tangenten till grafen i punkten där \\(x=2\\).</p>",
+    "t": "<p>En sekant till kurvan \\(y=x^2\\) går genom kurvans punkter där \\(x=2\\) och \\(x=2+h\\), med \\(h\\neq0\\).</p><p>a) Visa att sekantens lutning kan skrivas \\(4+h\\).<br>b) Bestäm gränsvärdet för sekantens lutning när \\(h\\to0\\).<br>c) Använd resultatet för att bestämma ekvationen för tangenten till grafen i punkten där \\(x=2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k_h=\\frac{f(2+h)-f(2)}{(2+h)-2}=\\frac{(2+h)^2-4}{h}\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((2+h)^2=4+4h+h^2\\)</p><div class=\"facit-matte\">\\[k_h=\\frac{4+4h+h^2-4}{h}=\\frac{4h+h^2}{h}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut h i täljaren och förkorta</p><div class=\"facit-matte\">\\[k_h=\\frac{h(4+h)}{h}=4+h\\qquad(h\\ne0)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är \\(4+h\\).</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När h blir allt mindre försvinner termen h</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(4+h)=4+0=4\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet är tangentens lutning</p><p>Sekanten närmar sig tangenten i punkten där \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangeringspunkten</p><div class=\"facit-matte\">\\[f(2)=2^2=4\\quad\\Rightarrow\\quad(2,\\,4)\\]</div></li><li><p class=\"facit-rubrik\">Enpunktsformen: \\(y-y_1=k(x-x_1)\\) med \\(k=4\\)</p><div class=\"facit-matte\">\\[y-4=4(x-2)\\]</div></li><li><p class=\"facit-rubrik\">Lös ut y</p><div class=\"facit-matte\">\\[y=4x-8+4=4x-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x-4\\)</p></div></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "geogebra": false,
@@ -634,7 +634,7 @@ window.BANKMATO1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\). En sekant dras genom punkterna på grafen där \\(x=2\\) och \\(x=2+h\\), med \\(h\\neq0\\).</p><div class=\"spel-en-del\">Visa att sekantens lutning kan skrivas \\(4+h\\).</div>",
+        "t": "<p>En sekant till kurvan \\(y=x^2\\) går genom kurvans punkter där \\(x=2\\) och \\(x=2+h\\), med \\(h\\neq0\\).</p><div class=\"spel-en-del\">Visa att sekantens lutning kan skrivas \\(4+h\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k_h=\\frac{f(2+h)-f(2)}{(2+h)-2}=\\frac{(2+h)^2-4}{h}\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((2+h)^2=4+4h+h^2\\)</p><div class=\"facit-matte\">\\[k_h=\\frac{4+4h+h^2-4}{h}=\\frac{4h+h^2}{h}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut h i täljaren och förkorta</p><div class=\"facit-matte\">\\[k_h=\\frac{h(4+h)}{h}=4+h\\qquad(h\\ne0)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är \\(4+h\\).</p></div>",
         "ledtrad": "<p>Sekantens lutning är ändringen i y dividerad med ändringen i x. Vilka y-värden har punkterna?</p>",
         "niva": "C",
@@ -642,7 +642,7 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\). En sekant dras genom punkterna på grafen där \\(x=2\\) och \\(x=2+h\\), med \\(h\\neq0\\).</p><p>Sekantens lutning kan skrivas \\(4+h\\).</p><div class=\"spel-en-del\">Bestäm gränsvärdet för sekantens lutning när \\(h\\to0\\).</div>",
+        "t": "<p>En sekant till kurvan \\(y=x^2\\) går genom kurvans punkter där \\(x=2\\) och \\(x=2+h\\), med \\(h\\neq0\\).</p><p>Sekantens lutning kan skrivas \\(4+h\\).</p><div class=\"spel-en-del\">Bestäm gränsvärdet för sekantens lutning när \\(h\\to0\\).</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När h blir allt mindre försvinner termen h</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(4+h)=4+0=4\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet är tangentens lutning</p><p>Sekanten närmar sig tangenten i punkten där \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
         "ledtrad": "<p>Vad händer med uttrycket \\(4+h\\) när \\(h\\) blir allt mindre?</p>",
         "niva": "C",
@@ -2524,7 +2524,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+1\\). Bestäm sekantens lutning mellan punkterna på grafen där \\(x=1\\) respektive \\(x=3\\).</p>",
+    "t": "<p>Beräkna lutningen för sekanten till kurvan \\(y=x^2+1\\) mellan kurvans punkter där \\(x=1\\) respektive \\(x=3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionsvärdena i de två punkterna</p><div class=\"facit-matte\">\\[f(1)=1^2+1=2,\\qquad f(3)=3^2+1=10\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\frac{10-2}{3-1}=\\frac82=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "geogebra": false,
@@ -10119,7 +10119,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-2x+1\\). Punkterna \\(A=(1,\\,f(1))\\) och \\(B=(1+h,\\,f(1+h))\\) ligger på grafen.</p><p>Bestäm lutningen för sekanten genom \\(A\\) och \\(B\\). Vad närmar sig lutningen när \\(h\\) går mot 0?</p>",
+    "t": "<p>Punkterna \\(A=(1,\\,f(1))\\) och \\(B=(1+h,\\,f(1+h))\\) ligger på grafen till \\(f(x)=x^3-2x+1\\).</p><p>Bestäm lutningen för sekanten genom \\(A\\) och \\(B\\). Vad närmar sig lutningen när \\(h\\) går mot 0?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(h\\) blir liten närmar sig sekanten tangenten vid \\(x=1\\).</p></li><li><p>Lutningen närmar sig \\(f^{\\prime}(1)\\).</p></li><li><p>\\(f^{\\prime}(x)=3x^2-2\\), alltså \\(f^{\\prime}(1)=1\\).</p></li><li><p>Sekantens lutning närmar sig därför \\(\\boxed{1}\\).</p></li></ol></div><p class=\"facit-svar\"><strong>Svar: \\(1\\)</strong></p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "geogebra": false,
@@ -145105,7 +145105,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\).</p><p>Beräkna lutningen för sekanten genom punkterna på grafen där \\(x=1\\) och \\(x=4\\).</p>",
+    "t": "<p>En sekant skär kurvan \\(y=x^2\\) i punkterna där \\(x=1\\) och \\(x=4\\).</p><p>Beräkna sekantens lutning.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkternas y-koordinater</p><div class=\"facit-matte\">\\[f(1)=1,\\quad f(4)=16\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\frac{\\Delta y}{\\Delta x}=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{16-1}{4-1}=\\frac{15}{3}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 5.</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -145272,7 +145272,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x+2\\).</p><p>Vilken lutning har sekanten genom punkterna på grafen där \\(x=0\\) och \\(x=5\\)?</p>",
+    "t": "<p>Grafen till \\(f(x)=3x+2\\) är en rät linje.</p><p>Vilken lutning har sekanten genom punkterna på grafen där \\(x=0\\) och \\(x=5\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkternas y-koordinater</p><div class=\"facit-matte\">\\[f(0)=2,\\quad f(5)=17\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\frac{\\Delta y}{\\Delta x}=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{17-2}{5-0}=\\frac{15}{5}=3\\]</div></li><li><p class=\"facit-rubrik\">Grafen är en rät linje med lutningen 3</p><p>Alla sekanter sammanfaller med linjen och har samma lutning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 3.</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -145360,7 +145360,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-2x\\).</p><p>Bestäm lutningen för sekanten mellan \\(x=-1\\) och \\(x=3\\). Vad innebär resultatet för sekantens läge?</p>",
+    "t": "<p>En sekant dras till kurvan \\(y=x^2-2x\\) mellan kurvans punkter där \\(x=-1\\) och \\(x=3\\).</p><p>Bestäm sekantens lutning. Vad innebär resultatet för sekantens läge?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkternas y-koordinater</p><div class=\"facit-matte\">\\[f(-1)=1+2=3,\\quad f(3)=9-6=3\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\frac{\\Delta y}{\\Delta x}=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{3-3}{3-(-1)}=\\frac{0}{4}=0\\]</div></li><li><p class=\"facit-rubrik\">Lutningen 0 betyder en horisontell sekant</p><p>Punkterna har samma y-koordinat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 0, så sekanten är horisontell.</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -145559,7 +145559,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+ax\\). Sekanten mellan \\(x=0\\) och \\(x=2\\) har lutningen 5.</p><p>Bestäm \\(a\\).</p>",
+    "t": "<p>Sekanten till kurvan \\(y=x^2+ax\\) mellan \\(x=0\\) och \\(x=2\\) har lutningen 5.</p><p>Bestäm konstanten \\(a\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkternas y-koordinater</p><div class=\"facit-matte\">\\[f(0)=0,\\quad f(2)=4+2a\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\frac{\\Delta y}{\\Delta x}=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{4+2a-0}{2-0}=5\\\\&4+2a=10\\\\&a=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -145667,7 +145667,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+3\\).</p><p>Förenkla uttrycket för sekantens lutning mellan \\(x=1\\) och \\(x=1+h\\), där \\(h\\ne0\\).</p>",
+    "t": "<p>En sekant dras till kurvan \\(y=x^2+3\\) mellan kurvans punkter där \\(x=1\\) och \\(x=1+h\\), med \\(h\\ne0\\).</p><p>Teckna och förenkla ett uttryck för sekantens lutning.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\frac{\\Delta y}{\\Delta x}=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{f(1+h)-f(1)}{h}\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\((1+h)^2=1+2h+h^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1+h)-f(1)=1+2h+h^2+3-4=2h+h^2\\\\&k=\\frac{2h+h^2}{h}=2+h\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2+h\\)</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -145696,7 +145696,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sqrt{x}\\).</p><p>Beräkna lutningen för sekanten mellan \\(x=1\\) och \\(x=9\\).</p>",
+    "t": "<p>Beräkna lutningen för sekanten till kurvan \\(y=\\sqrt{x}\\) mellan kurvans punkter där \\(x=1\\) och \\(x=9\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkternas y-koordinater</p><div class=\"facit-matte\">\\[f(1)=\\sqrt1=1,\\quad f(9)=\\sqrt9=3\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\frac{\\Delta y}{\\Delta x}=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{3-1}{9-1}=\\frac{2}{8}=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 0,25.</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -145786,7 +145786,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-4x\\). Sekanten mellan \\(x=1\\) och \\(x=1+h\\) är horisontell.</p><p>Bestäm \\(h\\).</p>",
+    "t": "<p>En horisontell sekant till kurvan \\(y=x^2-4x\\) går genom kurvans punkter där \\(x=1\\) och \\(x=1+h\\).</p><p>Bestäm \\(h\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\frac{\\Delta y}{\\Delta x}=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1+h)-f(1)=(1+2h+h^2-4-4h)-(1-4)=h^2-2h\\\\&k=\\frac{h^2-2h}{h}=h-2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Horisontell sekant: \\(k=0\\)</p><div class=\"facit-matte\">\\[h-2=0\\quad\\Rightarrow\\quad h=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med f(1) och f(3)</p><p>\\(f(1)=-3\\) och \\(f(3)=9-12=-3\\). Punkterna har samma y-koordinat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h=2\\)</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -146007,7 +146007,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3\\).</p><p>Sekanten genom punkterna där \\(x=1\\) och \\(x=1+h\\), där \\(h\\gt0\\), ska ha lutningen 4. Bestäm \\(h\\).</p>",
+    "t": "<p>En sekant till kurvan \\(y=x^3\\) går genom kurvans punkter där \\(x=1\\) och \\(x=1+h\\), där \\(h\\gt0\\).</p><p>Bestäm \\(h\\) så att sekanten får lutningen 4.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\frac{\\Delta y}{\\Delta x}=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(1+h)^3-1=3h+3h^2+h^3\\\\&k=\\frac{3h+3h^2+h^3}{h}=3+3h+h^2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln för \\(h^2+3h-1=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3+3h+h^2=4\\\\&h^2+3h-1=0\\\\&h=-1{,}5\\pm\\sqrt{2{,}25+1}\\\\&h=-1{,}5+\\sqrt{3{,}25}\\approx0{,}303\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(h\\gt0\\)</p><p>Den andra roten är negativ och förkastas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> h ≈ 0,303</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -187372,7 +187372,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\sqrt{x}\\).</p><p>Vilken lutning har sekanten mellan \\(x=0\\) och \\(x=4\\)?</p>",
+    "t": "<p>En sekant skär kurvan \\(y=\\sqrt{x}\\) i punkterna där \\(x=0\\) och \\(x=4\\).</p><p>Vilken lutning har sekanten?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[f(0)=\\sqrt0=0\\qquad f(4)=\\sqrt4=2\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[k=\\frac{2-0}{4-0}=\\frac{2}{4}=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 0,5.</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -187694,7 +187694,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^2\\).</p><p>Förenkla uttrycket för sekantens lutning mellan \\(x=-1\\) och \\(x=-1+h\\), där \\(h\\ne0\\).</p>",
+    "t": "<p>En sekant till parabeln \\(y=2x^2\\) går genom parabelns punkter där \\(x=-1\\) och \\(x=-1+h\\), med \\(h\\ne0\\).</p><p>Förenkla uttrycket för sekantens lutning.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[k=\\frac{f(-1+h)-f(-1)}{h}\\]</div></li><li><p class=\"facit-rubrik\">Utveckla kvadraten</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(-1+h)=2(1-2h+h^2)=2-4h+2h^2\\\\&f(-1)=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med h</p><div class=\"facit-matte\">\\[k=\\frac{2-4h+2h^2-2}{h}=\\frac{-4h+2h^2}{h}=-4+2h\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2h-4\\)</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -187753,7 +187753,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3-x\\).</p><p>Beräkna lutningen för sekanten mellan \\(x=2\\) och \\(x=4\\).</p>",
+    "t": "<p>Beräkna lutningen för den sekant till kurvan \\(y=x^3-x\\) som går genom kurvans punkter där \\(x=2\\) och \\(x=4\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[f(2)=8-2=6\\qquad f(4)=64-4=60\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[k=\\frac{60-6}{4-2}=\\frac{54}{2}=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 27.</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -187782,7 +187782,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^2\\). Sekanten mellan \\(x=1\\) och \\(x=3\\) har lutningen 14.</p><p>Bestäm \\(a\\).</p>",
+    "t": "<p>Kurvan \\(y=ax^2\\) har en sekant mellan \\(x=1\\) och \\(x=3\\) med lutningen 14.</p><p>Bestäm \\(a\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[k=\\frac{f(3)-f(1)}{3-1}=\\frac{9a-a}{2}=\\frac{8a}{2}=4a\\]</div></li><li><p class=\"facit-rubrik\">Sätt lutningen lika med 14</p><div class=\"facit-matte\">\\[\\begin{aligned}&4a=14\\\\&a=3{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3{,}5\\)</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -187957,7 +187957,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3\\).</p><p>Bestäm ekvationen för tangenten i punkten där \\(x=2\\). Tangentens lutning ska du ta fram som ett gränsvärde av sekanternas lutningar.</p>",
+    "t": "<p>Grafen till \\(f(x)=x^3\\) har en tangent i punkten där \\(x=2\\).</p><p>Bestäm tangentens ekvation. Tangentens lutning ska du ta fram som ett gränsvärde av sekanternas lutningar.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(b)-f(a)}{b-a}\\) mellan \\(x=2\\) och \\(x=2+h\\)</p><div class=\"facit-matte\">\\[k=\\frac{(2+h)^3-8}{h}\\]</div></li><li><p class=\"facit-rubrik\">Utveckla \\((2+h)^3=(2+h)(4+4h+h^2)\\)</p><div class=\"facit-matte\">\\[(2+h)^3=8+12h+6h^2+h^3\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är ett gränsvärde: \\(k=\\lim\\limits_{h\\to0}\\dfrac{f(a+h)-f(a)}{h}\\)</p><div class=\"facit-matte\">\\[\\frac{12h+6h^2+h^3}{h}=12+6h+h^2\\ \\to\\ 12\\]</div></li><li><p class=\"facit-rubrik\">Räta linjens ekvation genom \\((2,\\,8)\\): \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&8=12\\cdot2+m\\\\&m=-16\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tangentens ekvation</p><div class=\"facit-matte\">\\[y=12x-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=12x-16\\)</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -188078,7 +188078,7 @@ window.BANKMATO1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3\\). En sekant dras mellan punkterna på grafen där \\(x=-1\\) och \\(x=3\\).</p><p>Någonstans mellan punkterna har grafen en tangent som är parallell med sekanten. Bestäm tangeringspunktens x-koordinat.</p>",
+    "t": "<p>En sekant dras till kurvan \\(y=x^3\\) mellan kurvans punkter där \\(x=-1\\) och \\(x=3\\).</p><p>Någonstans mellan punkterna har grafen en tangent som är parallell med sekanten. Bestäm tangeringspunktens x-koordinat.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[k=\\frac{27-(-1)}{3-(-1)}=\\frac{28}{4}=7\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är ett gränsvärde: \\(k=\\lim\\limits_{h\\to0}\\dfrac{f(a+h)-f(a)}{h}\\) i punkten där \\(x=a\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{(a+h)^3-a^3}{h}=\\frac{3a^2h+3ah^2+h^3}{h}\\\\&=3a^2+3ah+h^2\\ \\to\\ 3a^2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma lutning som sekanten</p><div class=\"facit-matte\">\\[\\begin{aligned}&3a^2=7\\\\&a=\\pm\\sqrt{\\tfrac73}\\approx\\pm1{,}53\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Välj punkten mellan x = −1 och x = 3</p><p>\\(-1{,}53\\) ligger utanför intervallet, så \\(a=\\sqrt{7/3}\\approx1{,}53\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten har \\(x=\\sqrt{7/3}\\approx1{,}53\\).</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -196396,7 +196396,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-3\\).</p><p>Beräkna lutningen för sekanten mellan \\(x=3\\) och \\(x=6\\).</p>",
+    "t": "<p>En sekant förbinder punkterna på kurvan \\(y=x^2-3\\) där \\(x=3\\) och \\(x=6\\).</p><p>Beräkna sekantens lutning.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[f(3)=9-3=6\\qquad f(6)=36-3=33\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[k=\\frac{33-6}{6-3}=\\frac{27}{3}=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 9.</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -196533,7 +196533,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{12}{x}\\).</p><p>Beräkna lutningen för sekanten mellan \\(x=1\\) och \\(x=2\\).</p>",
+    "t": "<p>Beräkna lutningen för sekanten till kurvan \\(y=\\dfrac{12}{x}\\) mellan \\(x=1\\) och \\(x=2\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[f(1)=\\frac{12}{1}=12\\qquad f(2)=\\frac{12}{2}=6\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[k=\\frac{6-12}{2-1}=\\frac{-6}{1}=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är −6.</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -196653,7 +196653,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=20-x^2\\).</p><p>Beräkna lutningen för sekanten mellan \\(x=2\\) och \\(x=6\\).</p>",
+    "t": "<p>Beräkna lutningen för sekanten till parabeln \\(y=20-x^2\\) mellan \\(x=2\\) och \\(x=6\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[f(2)=20-4=16\\qquad f(6)=20-36=-16\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[k=\\frac{-16-16}{6-2}=\\frac{-32}{4}=-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är −8.</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [
@@ -197028,7 +197028,7 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^2+x\\).</p><p>Bestäm tangentens lutning i punkten där \\(x=-2\\) genom att förenkla sekantens lutning mellan \\(x=-2\\) och \\(x=-2+h\\).</p>",
+    "t": "<p>Grafen till \\(f(x)=2x^2+x\\) har en tangent i punkten där \\(x=-2\\).</p><p>Bestäm tangentens lutning genom att förenkla sekantens lutning mellan \\(x=-2\\) och \\(x=-2+h\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(-2)=8-2=6\\\\&f(-2+h)=2(4-4h+h^2)-2+h=6-7h+2h^2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(b)-f(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[k=\\frac{6-7h+2h^2-6}{h}=\\frac{-7h+2h^2}{h}=-7+2h\\]</div></li><li><p class=\"facit-rubrik\">Tangentens lutning är ett gränsvärde: \\(k=\\lim\\limits_{h\\to0}\\dfrac{f(a+h)-f(a)}{h}\\)</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(-7+2h)=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är −7.</p></div>",
     "familj": "Sekant, tangent och gränsvärde",
     "formaga": [

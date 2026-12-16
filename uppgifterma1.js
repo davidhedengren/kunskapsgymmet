@@ -64824,8 +64824,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett lån på 120 000 kr har månadsräntan 0,5 % och amorteras med 5 000 kr per månad. Hur stor är den första månadsbetalningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}005\\cdot120\\,000=600\\]</div></li><li><p class=\"facit-rubrik\">Betalning = amortering + ränta</p><div class=\"facit-matte\">\\[5\\,000+600=5\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 600 kr</p></div>",
+    "t": "<p>Emir lånar 120 000 kr till en begagnad bil. Månadsräntan är 0,5 %, och han amorterar 5 000 kr per månad. Hur stor är den första månadsbetalningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första månadens ränta räknas på hela lånet</p><div class=\"facit-matte\">\\[0{,}005\\cdot120\\,000=600\\]</div></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[5\\,000+600=5\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 600 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -64836,13 +64836,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Beräkna först 0,5 % av 120 000 kr. Lägg sedan räntan till amorteringen 5 000 kr.</p>",
+    "ledtrad": "<p>Hur stor är räntan den första månaden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.10",
@@ -66328,7 +66330,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Vid rak amortering är amorteringen 6 000 kr per månad och månadsräntan 0,8 %. Den första betalningen är 6 960 kr. Hur stort var lånet från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Skilj på amortering och ränta.</p></li><li><p>Amorteringen minskar skulden, medan räntan beräknas på den skuld som gäller för den aktuella perioden.</p></li><li><p>Räntan var 960 kr.</p></li><li><div class=\"facit-matte\">\\[0{,}008K=960\\].</div></li><li><p><strong>120 000 kr</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan är det som inte är amortering</p><div class=\"facit-matte\">\\[6\\,960-6\\,000=960\\]</div></li><li><p class=\"facit-rubrik\">Räntan är 0,8 % av lånet</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}008K=960\\\\&K=\\frac{960}{0{,}008}=120\\,000\\end{aligned}\\]</div><p>Kontroll: 0,8 % av 120 000 kr är 960 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 000 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -66339,13 +66341,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Första betalningen består av 6 000 kr amortering och resten ränta. När du vet räntan i kronor kan du använda 0,8 % av startskulden.</p>",
+    "ledtrad": "<p>Hur mycket av den första betalningen är ränta?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.42",
@@ -66357,8 +66361,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>72 000 kr amorteras med 3 000 kr per månad. Hur många amorteringar krävs för att betala av lånet helt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><div class=\"facit-matte\">\\[\\frac{72\\,000}{3\\,000}=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 månader</p></div>",
+    "t": "<p>Ett kafé lånar 72 000 kr till en ny espressomaskin. Lånet amorteras med 3 000 kr per månad. Hur många amorteringar behövs för att betala av hela lånet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje månad minskar skulden med 3 000 kr</p><div class=\"facit-matte\">\\[\\frac{72\\,000}{3\\,000}=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 månader</p></div>",
     "familj": "Amortering och skuld",
     "geogebra": false,
     "miniräknare": true,
@@ -66370,13 +66374,15 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Här behövs ingen ränta. Hur många amorteringar på 3 000 kr ryms i 72 000 kr?</p>",
+    "ledtrad": "<p>Hur många gånger ryms 3 000 kr i 72 000 kr?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "månader",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.43",
@@ -66389,7 +66395,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Ett billån på 240 000 kr ska betalas av med rak amortering under 48 månader. Månadsräntan är 0,4 % och beräknas på skulden vid månadens början.</p><p>a) Hur stor är amorteringen varje månad?<br>b) Hur stor blir räntan den första månaden?<br>c) Hur stor är skulden när den 24:e betalningen ska göras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{240\\,000}{48}=\\)<strong>5 000 kr per månad</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(240\\,000\\cdot0{,}004=\\)<strong>960 kr</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Före den 24:e betalningen har 23 amorteringar gjorts:<br>\\(240\\,000-23\\cdot5\\,000=240\\,000-115\\,000=\\)<strong>125 000 kr</strong></p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela lånet på 48 månader</p><div class=\"facit-matte\">\\[\\frac{240\\,000}{48}=5\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första månadens ränta på hela lånet</p><div class=\"facit-matte\">\\[0{,}004\\cdot240\\,000=960\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 960 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före den 24:e betalningen har 23 amorteringar gjorts</p><div class=\"facit-matte\">\\[23\\cdot5\\,000=115\\,000\\]</div></li><li><p class=\"facit-rubrik\">Skulden som är kvar</p><div class=\"facit-matte\">\\[240\\,000-115\\,000=125\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 125 000 kr</p></div></div></div></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -66405,7 +66411,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Amorteringen fås genom att dela lånet på 48 månader. Före den 24:e betalningen har exakt 23 amorteringar redan gjorts.</p>",
+    "ledtrad": "<p>Dela lånet på 48 månader. Före den 24:e betalningen har 23 amorteringar gjorts.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -66414,37 +66420,41 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett billån på 240 000 kr ska betalas av med rak amortering under 48 månader. Månadsräntan är 0,4 % och beräknas på skulden vid månadens början.</p><p>Hur stor är amorteringen varje månad?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{240\\,000}{48}=\\)<strong>5 000 kr per månad</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela lånet på 48 månader</p><div class=\"facit-matte\">\\[\\frac{240\\,000}{48}=5\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 000 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Amorteringen fås genom att dela lånet på 48 månader. Före den 24:e betalningen har exakt 23 amorteringar redan gjorts.</p>",
+        "ledtrad": "<p>Fördela lånet lika på alla månader.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarEnhet": "kr"
       },
       {
         "etikett": "b",
         "t": "<p>Ett billån på 240 000 kr ska betalas av med rak amortering under 48 månader. Månadsräntan är 0,4 % och beräknas på skulden vid månadens början.</p><p>Hur stor blir räntan den första månaden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(240\\,000\\cdot0{,}004=\\)<strong>960 kr</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första månadens ränta på hela lånet</p><div class=\"facit-matte\">\\[0{,}004\\cdot240\\,000=960\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 960 kr</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Amorteringen fås genom att dela lånet på 48 månader. Före den 24:e betalningen har exakt 23 amorteringar redan gjorts.</p>",
+        "ledtrad": "<p>Räntan räknas på skulden när månaden börjar.</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarEnhet": "kr"
       },
       {
         "etikett": "c",
         "t": "<p>Ett billån på 240 000 kr ska betalas av med rak amortering under 48 månader. Månadsräntan är 0,4 % och beräknas på skulden vid månadens början.</p><p>Hur stor är skulden när den 24:e betalningen ska göras?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Före den 24:e betalningen har 23 amorteringar gjorts:<br>\\(240\\,000-23\\cdot5\\,000=240\\,000-115\\,000=\\)<strong>125 000 kr</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före den 24:e betalningen har 23 amorteringar gjorts</p><div class=\"facit-matte\">\\[23\\cdot5\\,000=115\\,000\\]</div></li><li><p class=\"facit-rubrik\">Skulden som är kvar</p><div class=\"facit-matte\">\\[240\\,000-115\\,000=125\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 125 000 kr</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Amorteringen fås genom att dela lånet på 48 månader. Före den 24:e betalningen har exakt 23 amorteringar redan gjorts.</p>",
+        "ledtrad": "<p>Amorteringen är 5 000 kr per månad. Hur många amorteringar har gjorts före den 24:e betalningen?</p>",
         "traningsniva": 3,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarEnhet": "kr"
       }
     ],
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.44",
@@ -68373,8 +68383,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett lån är 50 000 kr. Månadsräntan är 1 % och amorteringen är 2 500 kr. Hur stor är första månadsbetalningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}01\\cdot50\\,000=500\\]</div></li><li><p class=\"facit-rubrik\">Betalning = amortering + ränta</p><div class=\"facit-matte\">\\[2\\,500+500=3\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 000 kr</p></div>",
+    "t": "<p>Ett lån till ett nytt kök är på 50 000 kr. Månadsräntan är 1 %, och amorteringen är 2 500 kr per månad. Hur stor är den första månadsbetalningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta på hela skulden första månaden</p><div class=\"facit-matte\">\\[0{,}01\\cdot50\\,000=500\\]</div></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[2\\,500+500=3\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 000 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -68385,13 +68395,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Första månadens ränta beräknas på hela skulden 50 000 kr. Lägg den till amorteringen 2 500 kr.</p>",
+    "ledtrad": "<p>Räkna först räntan i kronor.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.91",
@@ -68404,7 +68416,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett lån amorteras med samma belopp varje månad. Förklara varför räntekostnaden brukar minska under lånets gång.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid rak amortering minskar skulden med samma belopp varje månad.</p></li><li><p>Räntan beräknas däremot på den skuld som finns kvar.</p></li><li><p>När skulden blir mindre blir därför också räntekostnaden för nästa period mindre, om räntesatsen är oförändrad.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan räknas på skulden som är kvar</p><p>Varje amortering minskar skulden. Med samma räntesats blir räntan i kronor då mindre för varje månad.</p></li><li><p class=\"facit-rubrik\">Exempel</p><p>100 000 kr med 0,5 % månadsränta ger 500 kr. Efter amorteringar ned till 80 000 kr är räntan 400 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skulden minskar, och räntan räknas på den skuld som är kvar.</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -68423,7 +68435,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.92",
@@ -68435,8 +68448,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån på 24 000 kr amorteras med 2 000 kr per månad. Hur många månader tar det att amortera hela lånet om ränta bortses från?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><div class=\"facit-matte\">\\[\\frac{24\\,000}{2\\,000}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 månader</p></div>",
+    "t": "<p>Moa lånar 24 000 kr av sina föräldrar till körkortet. Hon betalar tillbaka 2 000 kr i månaden, och föräldrarna tar ingen ränta. Hur många månader tar det innan lånet är betalt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela skulden med beloppet varje månad</p><div class=\"facit-matte\">\\[\\frac{24\\,000}{2\\,000}=12\\]</div><p>Utan ränta är betalningen bara amortering.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 månader</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": false,
@@ -68448,13 +68461,15 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Dela lånebeloppet 24 000 kr med amorteringen 2 000 kr per månad.</p>",
+    "ledtrad": "<p>Hur många gånger ryms 2 000 kr i 24 000 kr?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "månader",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.93",
@@ -68466,8 +68481,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett lån på 90 000 kr amorteras med 7 500 kr per månad. Månadsräntan är 0,6 %. Hur mycket betalas totalt under de tre första månaderna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><div class=\"facit-matte\">\\[\\text{skuld: }90\\,000,\\ 82\\,500,\\ 75\\,000\\]</div></li><li><p class=\"facit-rubrik\">Räntor</p><div class=\"facit-matte\">\\[540,\\ 495,\\ 450\\]</div></li><li><p class=\"facit-rubrik\">Betalning = amortering + ränta</p><div class=\"facit-matte\">\\[8\\,040+7\\,995+7\\,950=23\\,985\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 985 kr</p></div>",
+    "t": "<p>Sara lånar 90 000 kr till ett nytt badrum. Hon amorterar 7 500 kr per månad, och månadsräntan är 0,6 %. Hur mycket betalar hon sammanlagt under de tre första månaderna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden före varje betalning</p><div class=\"facit-matte\">\\[90\\,000,\\quad82\\,500,\\quad75\\,000\\]</div></li><li><p class=\"facit-rubrik\">Räntan varje månad är 0,6 % av skulden</p><div class=\"facit-matte\">\\[540,\\quad495,\\quad450\\]</div></li><li><p class=\"facit-rubrik\">Betalningarna är amortering plus ränta</p><div class=\"facit-matte\">\\[\\begin{aligned}&8\\,040+7\\,995+7\\,950\\\\&=23\\,985\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 985 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -68478,13 +68493,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Räkna månad för månad. Efter varje amortering minskar skulden innan nästa månads ränta beräknas.</p>",
+    "ledtrad": "<p>Räkna månad för månad. Vilken skuld gäller den andra månaden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.94",
@@ -68496,8 +68513,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett lån är 60 000 kr och amorteras med 2 500 kr per månad. Hur stor är skulden direkt efter den sjätte amorteringen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><div class=\"facit-matte\">\\[60\\,000-6\\cdot2\\,500=45\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 000 kr</p></div>",
+    "t": "<p>Ali lånar 60 000 kr till en motorcykel och amorterar 2 500 kr per månad. Hur stor är skulden direkt efter den sjätte amorteringen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sex amorteringar tillsammans</p><div class=\"facit-matte\">\\[6\\cdot2\\,500=15\\,000\\]</div></li><li><p class=\"facit-rubrik\">Dra det amorterade från lånet</p><div class=\"facit-matte\">\\[60\\,000-15\\,000=45\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 000 kr</p></div>",
     "familj": "Amortering och skuld",
     "geogebra": false,
     "miniräknare": true,
@@ -68508,13 +68525,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Efter sex amorteringar har skulden minskat med sex gånger 2 500 kr.</p>",
+    "ledtrad": "<p>Hur mycket har skulden minskat efter sex amorteringar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.95",
@@ -68526,8 +68545,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Ett lån på 80 000 kr amorteras med 4 000 kr per månad. Månadsräntan är 0,5 %. Från och med vilken månad blir räntekostnaden mindre än 200 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Skilj på amortering och ränta.</p></li><li><p>Amorteringen minskar skulden, medan räntan beräknas på den skuld som gäller för den aktuella perioden.</p></li><li><p>Månad 11 är räntan exakt 200 kr.</p></li><li><p>Månad 12 är skulden före betalningen 36 000 kr och räntan 180 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Från månad 12.</strong></p></div>",
+    "t": "<p>En frisersalong lånar 80 000 kr till nya stolar. Lånet amorteras med 4 000 kr per månad, och månadsräntan är 0,5 %. Från och med vilken månad blir räntekostnaden mindre än 200 kr?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilken skuld ger räntan 200 kr?</p><div class=\"facit-matte\">\\[\\frac{200}{0{,}005}=40\\,000\\]</div><p>Räntan är mindre än 200 kr när skulden före betalningen är mindre än 40 000 kr.</p></li><li><p class=\"facit-rubrik\">Skulden före betalningen i månad n</p><div class=\"facit-matte\">\\[80\\,000-(n-1)\\cdot4\\,000\\]</div><p>Månad 11: 80 000 − 40 000 = 40 000 kr, ränta exakt 200 kr. Månad 12: 36 000 kr, ränta 180 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från månad 12</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -68539,13 +68558,14 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Räntan blir mindre än 200 kr när skulden före betalningen är mindre än \\(200/0{,}005\\).</p>",
+    "ledtrad": "<p>Vid vilken skuld blir räntan exakt 200 kr?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.96",
@@ -68557,8 +68577,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån på 96 000 kr amorteras med 4 000 kr varje månad. Hur stor är skulden direkt efter den sjunde amorteringen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><div class=\"facit-matte\">\\[96\\,000-7\\cdot4\\,000=68\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 68 000 kr</p></div>",
+    "t": "<p>En familj lånar 96 000 kr till solceller på taket. De amorterar 4 000 kr varje månad. Hur stor är skulden direkt efter den sjunde amorteringen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden har minskat med sju amorteringar</p><div class=\"facit-matte\">\\[\\begin{aligned}&96\\,000-7\\cdot4\\,000\\\\&=96\\,000-28\\,000=68\\,000\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 68 000 kr</p></div>",
     "familj": "Amortering och skuld",
     "geogebra": false,
     "miniräknare": true,
@@ -68569,13 +68589,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Beräkna hur mycket som totalt har amorterats under sju månader och dra det från 96 000 kr.</p>",
+    "ledtrad": "<p>Hur mycket har amorterats på sju månader?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.97",
@@ -68587,8 +68609,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En dator kostar 7 200 kr kontant. Vid avbetalning betalas 229 kr i 36 månader, 35 kr i månadsavgift och 450 kr i startavgift.</p><p>Hur mycket dyrare blir avbetalningen än kontantköpet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total kostnad vid avbetalning</p><div class=\"facit-matte\">\\[36\\cdot(229+35)+450=9\\,954\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kontantpriset</p><div class=\"facit-matte\">\\[9\\,954-7\\,200=2\\,754\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 754 kr</p></div>",
+    "t": "<p>En mobiltelefon kostar 7 200 kr kontant. Vid avbetalning betalar man 229 kr i månaden i 36 månader, en månadsavgift på 35 kr och en startavgift på 450 kr. Hur mycket dyrare blir avbetalningen än att betala kontant?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje månad betalas 229 kr plus 35 kr i avgift</p><div class=\"facit-matte\">\\[36\\cdot(229+35)=36\\cdot264=9\\,504\\]</div></li><li><p class=\"facit-rubrik\">Lägg till startavgiften</p><div class=\"facit-matte\">\\[9\\,504+450=9\\,954\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kontantpriset</p><div class=\"facit-matte\">\\[9\\,954-7\\,200=2\\,754\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 754 kr</p></div>",
     "familj": "Jämföra lån och avbetalning",
     "geogebra": false,
     "miniräknare": true,
@@ -68599,13 +68621,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Räkna först hela avbetalningskostnaden: alla månadsbelopp, alla månadsavgifter och startavgiften. Jämför sedan med 7 200 kr.</p>",
+    "ledtrad": "<p>Vilka tre slags kostnader finns vid avbetalningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.98",
@@ -68618,7 +68642,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad händer med räntekostnaden från månad till månad vid rak amortering, om räntesatsen är oförändrad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><p>Skulden minskar varje månad, så räntan blir lägre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den minskar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden minskar med samma belopp varje månad</p><p>Räntan är en fast procent av skulden, så den blir lägre varje månad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den minskar.</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -68629,13 +68653,14 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vid rak amortering blir skulden mindre varje månad. Vad gör det med räntan när räntesatsen är oförändrad?</p>",
+    "ledtrad": "<p>Vad händer med skulden när man amorterar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.99",
@@ -68648,7 +68673,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "1/2/2",
     "t": "<p>Två lån har samma startbelopp 84 000 kr, samma månadsränta 2,0 % och återbetalas på 48 månader.</p><span class=\"fig\"><svg width=\"470\" height=\"300\" viewBox=\"0 0 470 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Diagram för två lån med olika amorteringsmönster\"><rect x=\"1\" y=\"1\" width=\"468\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<text x=\"125\" y=\"35\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"15.42\">Lån A</text>\n<text x=\"350\" y=\"35\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"15.42\">Lån B</text>\n<rect x=\"55\" y=\"75\" width=\"140\" height=\"150\" fill=\"#F1F1F1\" stroke=\"#2B2527\"/>\n<path d=\"M55 105 L195 175 L195 225 L55 225 Z\" fill=\"#E0E5EA\" stroke=\"#315F91\"/>\n<path d=\"M55 75 L195 75 L195 175 L55 105 Z\" fill=\"#F7E7E3\" stroke=\"#B43123\"/>\n<rect x=\"280\" y=\"75\" width=\"140\" height=\"150\" fill=\"#F1F1F1\" stroke=\"#2B2527\"/>\n<rect x=\"280\" y=\"160\" width=\"140\" height=\"65\" fill=\"#E0E5EA\" stroke=\"#315F91\"/>\n<path d=\"M280 75 L420 145 L420 160 L280 160 Z\" fill=\"#F7E7E3\" stroke=\"#B43123\"/>\n<text x=\"75\" y=\"250\" font-family=\"monospace\" font-size=\"12.85\">amortering/ränta över tid</text>\n</svg></span><p>Lån A har rak amortering. Lån B har samma månadsbetalning varje månad, 2 738,55 kr (ett så kallat annuitetslån).</p><p>a) Bestäm den totala räntekostnaden för lån A.<br>b) Bestäm den totala räntekostnaden för lån B.<br>c) Förklara varför kostnaderna skiljer sig trots samma lånebelopp och räntesats.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rak amortering är \\(84\\,000/48=1\\,750\\) kr.</p></li><li><p>Skulden före betalningarna är \\(84\\,000,82\\,250,\\ldots,1\\,750\\).</p></li><li><p>Medelvärdet är \\((84\\,000+1\\,750)/2=42\\,875\\) kr, så total ränta blir \\(0{,}02\\cdot42\\,875\\cdot48=\\)<strong>41 160 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Total betalning för B är \\(2\\,738,55\\cdot48=131\\,450,40\\) kr.</p></li><li><p>Räntekostnaden är därför <strong>47 450,40 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I annuitetslånet amorteras mindre i början, så skulden ligger högre under längre tid.</p></li><li><p>Eftersom räntan beräknas på kvarvarande skuld blir den totala räntan större.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: amorteringen per månad</p><div class=\"facit-matte\">\\[\\frac{84\\,000}{48}=1\\,750\\]</div></li><li><p class=\"facit-rubrik\">Skulderna före betalningarna minskar lika mycket</p><p>84 000, 82 250, …, 1 750 kr. Medelskulden är</p><div class=\"facit-matte\">\\[\\frac{84\\,000+1\\,750}{2}=42\\,875\\]</div></li><li><p class=\"facit-rubrik\">Ränta på medelskulden i 48 månader</p><div class=\"facit-matte\">\\[0{,}02\\cdot42\\,875\\cdot48=41\\,160\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 160 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla betalningar för lån B</p><div class=\"facit-matte\">\\[48\\cdot2\\,738{,}55=131\\,450{,}40\\]</div></li><li><p class=\"facit-rubrik\">Räntan är det som betalas utöver lånet</p><div class=\"facit-matte\">\\[131\\,450{,}40-84\\,000=47\\,450{,}40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 47 450,40 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden i lån B minskar långsamt i början</p><p>I ett annuitetslån är betalningen i början mest ränta, så amorteringen är liten. Skulden är därför högre än i lån A under nästan hela tiden.</p></li><li><p class=\"facit-rubrik\">Högre skuld ger mer ränta</p><p>Räntan räknas på skulden som är kvar, så lån B får högre total ränta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skulden i lån B är högre under längre tid, så räntan blir större.</p></div></div></div></div>",
     "familj": "Jämföra lån och avbetalning",
     "geogebra": false,
     "miniräknare": true,
@@ -68684,7 +68709,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.100",
@@ -69747,7 +69773,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Du behöver låna 60 000 kr i 12 månader.</p><p><strong>A:</strong> rak amortering 5 000 kr/mån och 0,6 % månadsränta.<br><strong>B:</strong> fast månadsbetalning 5 230 kr, utan andra avgifter.</p><p>Vilket lån blir billigast totalt och med hur mycket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> För A är summan av skulderna före betalning 390 000 kr, så räntan blir 2 340 kr.</p></li><li><p>Totalt 62 340 kr.</p></li><li><p>B kostar \\(5230\\cdot12=62\\,760\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>A är 420 kr billigare.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lån A: summan av skulderna före betalningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&60\\,000+55\\,000+\\ldots+5\\,000\\\\&=390\\,000\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lån A: ränta och total kostnad</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}006\\cdot390\\,000=2\\,340\\\\&60\\,000+2\\,340=62\\,340\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lån B: tolv lika stora betalningar</p><div class=\"facit-matte\">\\[12\\cdot5\\,230=62\\,760\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><div class=\"facit-matte\">\\[62\\,760-62\\,340=420\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lån A är billigast, 420 kr billigare.</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -69767,13 +69793,14 @@ window.BANKMA1 = [
       "Skillnad (kr)"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>För A kan du summera de tolv skulderna före betalning som en aritmetisk följd och beräkna räntan på summan. För B är totalkostnaden direkt \\(12\\cdot5230\\).</p>",
+    "ledtrad": "<p>Räkna vad varje lån kostar totalt. I A minskar skulden med 5 000 kr i månaden.</p>",
     "traningsniva": 4,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.126",
@@ -72428,8 +72455,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett lån på 50 000 kr amorteras med 2 500 kr per månad. Månadsräntan är 0,8 %. Hur stor är räntekostnaden den andra månaden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden efter första amorteringen</p><div class=\"facit-matte\">\\[50\\,000-2\\,500=47\\,500\\]</div></li><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}008\\cdot47\\,500=380\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 380 kr</p></div>",
+    "t": "<p>Ett lån till en ny altan är på 50 000 kr. Det amorteras med 2 500 kr per månad, och månadsräntan är 0,8 %. Hur stor är räntan den andra månaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden när andra månaden börjar</p><div class=\"facit-matte\">\\[50\\,000-2\\,500=47\\,500\\]</div></li><li><p class=\"facit-rubrik\">Andra månadens ränta</p><div class=\"facit-matte\">\\[0{,}008\\cdot47\\,500=380\\]</div><p>Första månaden var räntan 400 kr. Den minskar när skulden minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 380 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -72440,13 +72467,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Efter den första amorteringen återstår 47 500 kr. Det är den skulden som den andra månadens ränta beräknas på.</p>",
+    "ledtrad": "<p>Hur stor är skulden efter den första amorteringen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.186",
@@ -73227,7 +73256,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett lån på 96 000 kr amorteras med samma belopp varje månad under 4 år. Månadsräntan är 0,5 % på kvarvarande skuld.</p><p>Bestäm den första månadsbetalningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fyra år är 48 månader, så amorteringen är \\(96\\,000/48=2\\,000\\) kr.</p></li><li><p>Första månadens ränta är \\(0{,}005\\cdot96\\,000=480\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 2 480 kr.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra år är 48 månader</p><div class=\"facit-matte\">\\[\\frac{96\\,000}{48}=2\\,000\\]</div><p>Amorteringen är 2 000 kr.</p></li><li><p class=\"facit-rubrik\">Ränta på hela lånet första månaden</p><div class=\"facit-matte\">\\[0{,}005\\cdot96\\,000=480\\]</div></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[2\\,000+480=2\\,480\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 480 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -73238,13 +73267,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Gör om fyra år till antal månader. Bestäm först amorteringen per månad och lägg sedan till första månadens ränta.</p>",
+    "ledtrad": "<p>Bestäm först amorteringen per månad.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.203",
@@ -73288,13 +73319,13 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En butik erbjuder två betalningsalternativ för en dator.</p><p>A: kontant 14 900 kr.<br>B: 1 900 kr direkt och därefter 620 kr per månad i 24 månader.</p><p>Butiken påstår att avbetalning ”bara kostar 10 % mer”. Kontrollera påståendet och ange den faktiska procentuella merkostnaden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> B kostar \\(1900+24\\cdot620=16\\,780\\) kr.</p></li><li><p>Merkostnaden är 1880 kr.</p></li><li><div class=\"facit-matte\">\\[\\frac{1880}{14900}\\approx0{,}1262\\].</div></li><li><p><strong>Avbetalningen kostar cirka 12,6 % mer</strong>, så påståendet är fel.</p></li></ol></div></div>",
+    "t": "<p>En butik erbjuder två betalningsalternativ för en dator.</p><p>A: kontant 14 900 kr.<br>B: 1 900 kr direkt och därefter 650 kr per månad i 24 månader.</p><p>Butiken påstår att avbetalning ”bara kostar 10 % mer”. Kontrollera påståendet och ange den faktiska procentuella merkostnaden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela kostnaden för alternativ B</p><div class=\"facit-matte\">\\[\\begin{aligned}&1\\,900+24\\cdot650\\\\&=1\\,900+15\\,600=17\\,500\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Merkostnaden i kronor</p><div class=\"facit-matte\">\\[17\\,500-14\\,900=2\\,600\\]</div></li><li><p class=\"facit-rubrik\">Merkostnaden i procent av kontantpriset</p><div class=\"facit-matte\">\\[\\frac{2\\,600}{14\\,900}\\approx0{,}174=17{,}4\\ \\%\\]</div><p>Avbetalningen kostar alltså betydligt mer än 10 % extra. Påståendet stämmer inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 17,4 % mer, så påståendet är fel.</p></div>",
     "familj": "Jämföra lån och avbetalning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 12.6,
+    "rättSvar": 17.449664429530202,
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
@@ -73309,7 +73340,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.205",
@@ -73900,7 +73932,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Ett lån på 120 000 kr betalas av med rak amortering på 10 000 kr per månad, alltså är lånet slutbetalt efter 12 månader. Månadsräntan är 0,5 % och beräknas varje månad på skulden <em>innan</em> månadens betalning.</p><p>a) Hur stor är skulden före betalningen den första månaden, och hur stor är den före betalningen den tolfte månaden?<br>b) Skulden minskar med lika mycket varje månad. Bestäm den genomsnittliga skulden under de tolv månaderna.<br>c) Använd genomsnittet för att bestämma den totala räntekostnaden, utan att beräkna varje månads ränta för sig.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första månaden är skulden 120 000 kr.</p></li><li><p>Före den tolfte betalningen har elva amorteringar gjorts:</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[120\\,000-11\\cdot10\\,000=10\\,000\\text{ kr}.\\]</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skulderna bildar en aritmetisk följd från 120 000 kr till 10 000 kr.</p></li><li><p>Medelvärdet är</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{120\\,000+10\\,000}{2}=65\\,000\\text{ kr}.\\]</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den totala räntan kan beräknas från den genomsnittliga skulden:</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[0{,}005\\cdot65\\,000\\cdot12=3\\,900\\text{ kr}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: genomsnittlig skuld 65 000 kr och total ränta 3 900 kr.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före den första betalningen</p><p>Skulden är hela lånet, 120 000 kr.</p></li><li><p class=\"facit-rubrik\">Före den tolfte betalningen har elva amorteringar gjorts</p><div class=\"facit-matte\">\\[120\\,000-11\\cdot10\\,000=10\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 000 kr och 10 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden minskar lika mycket varje månad</p><p>Då är medelvärdet mitt emellan första och sista skulden.</p><div class=\"facit-matte\">\\[\\frac{120\\,000+10\\,000}{2}=65\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta på medelskulden i tolv månader</p><div class=\"facit-matte\">\\[0{,}005\\cdot65\\,000\\cdot12=3\\,900\\]</div><p>Kontroll: första räntan är 600 kr och sista 50 kr. Medelvärdet 325 kr gånger 12 är 3 900 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 900 kr</p></div></div></div></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -73936,7 +73968,7 @@ window.BANKMA1 = [
       "b) genomsnittlig skuld",
       "c) total ränta"
     ],
-    "ledtrad": "<p>Skulderna före betalningarna är 120 000, 110 000, …, 10 000 kr. Deras medelvärde kan användas för att få den totala räntan direkt.</p>",
+    "ledtrad": "<p>Skulderna före betalningarna är 120 000, 110 000, …, 10 000 kr.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -73945,39 +73977,43 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett lån på 120 000 kr betalas av med rak amortering på 10 000 kr per månad, alltså är lånet slutbetalt efter 12 månader. Månadsräntan är 0,5 % och beräknas varje månad på skulden <em>innan</em> månadens betalning.</p><p>Hur stor är skulden före betalningen den första månaden, och hur stor är den före betalningen den tolfte månaden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första månaden är skulden 120 000 kr.</p></li><li><p>Före den tolfte betalningen har elva amorteringar gjorts:</p></li><li><p>\\[120\\,000-11\\cdot10\\,000=10\\,000\\text{ kr}.\\]</p></li><li><p><strong></strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Före den första betalningen</p><p>Skulden är hela lånet, 120 000 kr.</p></li><li><p class=\"facit-rubrik\">Före den tolfte betalningen har elva amorteringar gjorts</p><div class=\"facit-matte\">\\[120\\,000-11\\cdot10\\,000=10\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 000 kr och 10 000 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Skulderna före betalningarna är 120 000, 110 000, …, 10 000 kr. Deras medelvärde kan användas för att få den totala räntan direkt.</p>",
+        "ledtrad": "<p>Hur många amorteringar har gjorts före den tolfte betalningen?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Första månaden", "Tolfte månaden"]
+        "svarEtiketter": [
+          "Första månaden",
+          "Tolfte månaden"
+        ]
       },
       {
         "etikett": "b",
         "t": "<p>Ett lån på 120 000 kr betalas av med rak amortering på 10 000 kr per månad, alltså är lånet slutbetalt efter 12 månader. Månadsräntan är 0,5 % och beräknas varje månad på skulden <em>innan</em> månadens betalning.</p><p>Skulden minskar med lika mycket varje månad. Bestäm den genomsnittliga skulden under de tolv månaderna.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skulderna bildar en aritmetisk följd från 120 000 kr till 10 000 kr.</p></li><li><p>Medelvärdet är</p></li><li><p>\\[\\frac{120\\,000+10\\,000}{2}=65\\,000\\text{ kr}.\\]</p></li><li><p><strong></strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden minskar lika mycket varje månad</p><p>Då är medelvärdet mitt emellan första och sista skulden.</p><div class=\"facit-matte\">\\[\\frac{120\\,000+10\\,000}{2}=65\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 000 kr</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Skulderna före betalningarna är 120 000, 110 000, …, 10 000 kr. Deras medelvärde kan användas för att få den totala räntan direkt.</p>",
+        "ledtrad": "<p>Skulden går från 120 000 kr till 10 000 kr i lika stora steg.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Ett lån på 120 000 kr betalas av med rak amortering på 10 000 kr per månad, alltså är lånet slutbetalt efter 12 månader. Månadsräntan är 0,5 % och beräknas varje månad på skulden <em>innan</em> månadens betalning.</p><p>Använd genomsnittet för att bestämma den totala räntekostnaden, utan att beräkna varje månads ränta för sig.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den totala räntan kan beräknas från den genomsnittliga skulden:</p></li><li><p>\\[0{,}005\\cdot65\\,000\\cdot12=3\\,900\\text{ kr}.\\]</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta på medelskulden i tolv månader</p><div class=\"facit-matte\">\\[0{,}005\\cdot65\\,000\\cdot12=3\\,900\\]</div><p>Kontroll: första räntan är 600 kr och sista 50 kr. Medelvärdet 325 kr gånger 12 är 3 900 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 900 kr</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Skulderna före betalningarna är 120 000, 110 000, …, 10 000 kr. Deras medelvärde kan användas för att få den totala räntan direkt.</p>",
+        "ledtrad": "<p>Medelskulden är 65 000 kr. Räntan är 0,5 % per månad i tolv månader.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.222",
@@ -74054,7 +74090,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett lån på 72 000 kr ska amorteras med samma belopp varje månad under 8 år. Hur stor blir amorteringen per månad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal månader</p><div class=\"facit-matte\">\\[8\\cdot12=96\\]</div></li><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><div class=\"facit-matte\">\\[\\frac{72\\,000}{96}=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Åtta år i månader</p><div class=\"facit-matte\">\\[8\\cdot12=96\\]</div></li><li><p class=\"facit-rubrik\">Fördela lånet på 96 amorteringar</p><div class=\"facit-matte\">\\[\\frac{72\\,000}{96}=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 kr per månad</p></div>",
     "familj": "Amortering och skuld",
     "geogebra": false,
     "miniräknare": true,
@@ -74065,13 +74101,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Åtta år är 96 månader. Fördela 72 000 kr jämnt över dessa amorteringar.</p>",
+    "ledtrad": "<p>Hur många månader är åtta år?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.225",
@@ -74740,8 +74778,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån är 120 000 kr. Rak amortering är 2 000 kr per månad och månadsräntan är 0,5 %. Hur stor är den första betalningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första månadens ränta är \\(120000\\cdot0{,}005=600\\) kr.</p></li><li><p>Betalningen är amortering + ränta: \\(2000+600=2600\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>2 600 kr</strong>.</p></div></div>",
+    "t": "<p>En segelbåt köps med ett lån på 120 000 kr. Lånet har rak amortering på 2 000 kr per månad, och månadsräntan är 0,5 %. Hur stor är den första betalningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan första månaden</p><div class=\"facit-matte\">\\[0{,}005\\cdot120\\,000=600\\]</div></li><li><p class=\"facit-rubrik\">Lägg till amorteringen</p><div class=\"facit-matte\">\\[2\\,000+600=2\\,600\\]</div><p>I början är räntan stor jämfört med amorteringen, eftersom skulden är stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 600 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -74753,13 +74791,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Första månaden beräknas räntan på hela skulden 120 000 kr. Lägg den till 2 000 kr i amortering.</p>",
+    "ledtrad": "<p>På vilken skuld räknas räntan den första månaden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.246",
@@ -74771,8 +74811,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån har kvarvarande skuld 80 000 kr. Den månatliga amorteringen är 2 500 kr och månadsräntan 0,4 %. Hur stor blir månadens betalning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räntan är \\(80000\\cdot0{,}004=320\\) kr.</p></li><li><p>Betalningen blir \\(2500+320=2820\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>2 820 kr</strong>.</p></div></div>",
+    "t": "<p>Efter några år är skulden på ett billån 80 000 kr. Amorteringen är 2 500 kr per månad och månadsräntan 0,4 %. Hur stor blir månadens betalning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan räknas på skulden som är kvar</p><div class=\"facit-matte\">\\[0{,}004\\cdot80\\,000=320\\]</div></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[2\\,500+320=2\\,820\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 820 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -74784,13 +74824,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna 0,4 % av den kvarvarande skulden 80 000 kr och lägg till amorteringen 2 500 kr.</p>",
+    "ledtrad": "<p>Räkna 0,4 % av skulden som är kvar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.247",
@@ -74803,7 +74845,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vid rak amortering är månadens betalning 3 900 kr och amorteringen 3 000 kr. Skulden före betalningen är 150 000 kr. Bestäm månadsräntan i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räntan i kronor är \\(3900-3000=900\\) kr.</p></li><li><div class=\"facit-berakning\"><p>Räntesatsen blir</p><div class=\"facit-matte\">\\[900/150000=0{,}006\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: 0,6 %.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan i kronor</p><div class=\"facit-matte\">\\[3\\,900-3\\,000=900\\]</div></li><li><p class=\"facit-rubrik\">Månadsräntan = ränta / skuld</p><div class=\"facit-matte\">\\[\\frac{900}{150\\,000}=0{,}006=0{,}6\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,6 %</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -74815,13 +74857,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ta först reda på hur stor del av betalningen som är ränta i kronor.</p>",
+    "ledtrad": "<p>Hur stor del av betalningen är ränta?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.248",
@@ -74834,7 +74877,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Första betalningen på ett lån med rak amortering är 4 250 kr. Amorteringen är 3 500 kr. Hur stor är första månadens ränta i kronor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Betalning = amortering + ränta</p><div class=\"facit-matte\">\\[\\text{ränta}=4\\,250-3\\,500=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[4\\,250=3\\,500+\\text{ränta}\\]</div></li><li><p class=\"facit-rubrik\">Räntan är det som återstår</p><div class=\"facit-matte\">\\[4\\,250-3\\,500=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -74846,13 +74889,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Betalningen består av amortering och ränta. Vilken del återstår när 3 500 kr tas bort från 4 250 kr?</p>",
+    "ledtrad": "<p>Vilka två delar består betalningen av?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.249",
@@ -74864,8 +74909,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett lån på 96 000 kr amorteras med 2 000 kr per månad. Månadsräntan är 0,5 %. Hur stor blir den <strong>andra</strong> betalningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter första amorteringen återstår \\(96000-2000=94000\\) kr.</p></li><li><p>Andra månadens ränta är \\(94000\\cdot0{,}005=470\\) kr.</p></li><li><p>Betalningen blir \\(2000+470=2470\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>2 470 kr</strong>.</p></div></div>",
+    "t": "<p>En värmepump köps med ett lån på 96 000 kr. Lånet amorteras med 2 000 kr per månad, och månadsräntan är 0,5 %. Hur stor blir den andra betalningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden när andra månaden börjar</p><div class=\"facit-matte\">\\[96\\,000-2\\,000=94\\,000\\]</div></li><li><p class=\"facit-rubrik\">Ränta på den skulden</p><div class=\"facit-matte\">\\[0{,}005\\cdot94\\,000=470\\]</div></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[2\\,000+470=2\\,470\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 470 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -74877,13 +74922,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Efter första amorteringen är skulden 94 000 kr. Andra månadens ränta beräknas på den skulden.</p>",
+    "ledtrad": "<p>Vilken skuld gäller under den andra månaden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.250",
@@ -74896,7 +74943,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lån A har 4 % årsränta och ingen avgift. Lån B har 3,6 % årsränta men en årsavgift på 600 kr. För ett lån på 20 000 kr under ett år, vilket alternativ ger lägst kostnad om vi bortser från amortering under året?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lån A kostar \\(20000\\cdot0{,}04=800\\) kr.</p></li><li><p>Lån B kostar \\(20000\\cdot0{,}036+600=1320\\) kr.</p></li><li><p>A är billigare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lån A.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden för lån A</p><div class=\"facit-matte\">\\[0{,}04\\cdot20\\,000=800\\]</div></li><li><p class=\"facit-rubrik\">Kostnaden för lån B</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}036\\cdot20\\,000+600\\\\&=720+600=1\\,320\\end{aligned}\\]</div><p>Den lägre räntan sparar bara 80 kr, men avgiften är 600 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lån A</p></div>",
     "familj": "Jämföra lån och avbetalning",
     "geogebra": false,
     "miniräknare": true,
@@ -74907,14 +74954,30 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Jämför 4 % av 20 000 kr med 3,6 % av 20 000 kr plus årsavgiften 600 kr.</p>",
+    "ledtrad": "<p>Räkna båda kostnaderna i kronor. Glöm inte avgiften.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
     ],
-    "alternativ": [{"txt": "Lån A", "ratt": true}, {"txt": "Lån B", "ratt": false, "kommentar": "B kostar 720 + 600 = 1 320 kr, men A bara 800 kr."}, {"txt": "Samma kostnad", "ratt": false, "kommentar": "A kostar 800 kr och B kostar 720 + 600 = 1 320 kr."}]
+    "alternativ": [
+      {
+        "txt": "Lån A",
+        "ratt": true
+      },
+      {
+        "txt": "Lån B",
+        "ratt": false,
+        "kommentar": "B kostar 720 + 600 = 1 320 kr, men A bara 800 kr."
+      },
+      {
+        "txt": "Samma kostnad",
+        "ratt": false,
+        "kommentar": "A kostar 800 kr och B kostar 720 + 600 = 1 320 kr."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.251",
@@ -74927,7 +74990,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två lån på samma belopp har rak amortering. Lån A amorteras på 24 månader och lån B på 48 månader. Vilket får störst amortering per månad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><p>Samma skuld delad på färre månader ger större amortering per månad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lån A</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma skuld fördelas på olika många månader</p><p>Med 120 000 kr som exempel: A amorterar 5 000 kr per månad och B 2 500 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lån A</p></div>",
     "familj": "Jämföra lån och avbetalning",
     "geogebra": false,
     "miniräknare": true,
@@ -74938,14 +75001,30 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Samma skuld ska fördelas på olika många månader. Färre månader innebär hur stor amortering per månad?</p>",
+    "ledtrad": "<p>Färre månader: blir varje amortering större eller mindre?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
     ],
-    "alternativ": [{"txt": "Lån A", "ratt": true}, {"txt": "Lån B", "ratt": false, "kommentar": "Lån B delas på fler månader, så varje amortering blir mindre."}, {"txt": "Samma", "ratt": false, "kommentar": "Samma belopp delas på olika många månader."}]
+    "alternativ": [
+      {
+        "txt": "Lån A",
+        "ratt": true
+      },
+      {
+        "txt": "Lån B",
+        "ratt": false,
+        "kommentar": "Lån B delas på fler månader, så varje amortering blir mindre."
+      },
+      {
+        "txt": "Samma",
+        "ratt": false,
+        "kommentar": "Samma belopp delas på olika många månader."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.252",
@@ -74958,7 +75037,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett lån kan amorteras med 2 000 kr/mån eller 3 000 kr/mån. Vilket alternativ gör att skulden efter 10 månader är lägst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med 3 000 kr per månad har 30 000 kr amorterats efter 10 månader, jämfört med 20 000 kr.</p></li><li><p>Därför är skulden lägre i ”3 000 kr/mån”.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 000 kr/mån.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amorterat efter tio månader</p><div class=\"facit-matte\">\\[\\begin{aligned}&10\\cdot2\\,000=20\\,000\\\\&10\\cdot3\\,000=30\\,000\\end{aligned}\\]</div><p>Mer amorterat betyder lägre skuld.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 000 kr/mån</p></div>",
     "familj": "Jämföra lån och avbetalning",
     "geogebra": false,
     "miniräknare": true,
@@ -74969,14 +75048,30 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Jämför hur mycket som totalt har amorterats efter tio månader i de två alternativen.</p>",
+    "ledtrad": "<p>Hur mycket har betalats av efter tio månader i de två alternativen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
     ],
-    "alternativ": [{"txt": "2 000 kr/mån", "ratt": false, "kommentar": "Med 2 000 kr i månaden betalas mindre av skulden."}, {"txt": "3 000 kr/mån", "ratt": true}, {"txt": "Samma skuld", "ratt": false, "kommentar": "Olika stora amorteringar ger olika skulder."}]
+    "alternativ": [
+      {
+        "txt": "2 000 kr/mån",
+        "ratt": false,
+        "kommentar": "Med 2 000 kr i månaden betalas mindre av skulden."
+      },
+      {
+        "txt": "3 000 kr/mån",
+        "ratt": true
+      },
+      {
+        "txt": "Samma skuld",
+        "ratt": false,
+        "kommentar": "Olika stora amorteringar ger olika skulder."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.253",
@@ -74989,7 +75084,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lån A: 100 000 kr med 5 % årsränta. Lån B: 100 000 kr med 4,5 % årsränta och 700 kr årsavgift. Jämför första årets ränte- och avgiftskostnad, utan hänsyn till amortering. Vilket är billigast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A kostar \\(5000\\) kr.</p></li><li><p>B kostar \\(4500+700=5200\\) kr.</p></li><li><p>A är därför 200 kr billigare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första årets kostnad för A</p><div class=\"facit-matte\">\\[0{,}05\\cdot100\\,000=5\\,000\\]</div></li><li><p class=\"facit-rubrik\">Första årets kostnad för B</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}045\\cdot100\\,000+700\\\\&=4\\,500+700=5\\,200\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lån A är 200 kr billigare.</p></div>",
     "familj": "Jämföra lån och avbetalning",
     "geogebra": false,
     "miniräknare": true,
@@ -75000,14 +75095,30 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Räkna första årets räntekostnad för båda lånen och kom ihåg att lägga 700 kr till kostnaden för lån B.</p>",
+    "ledtrad": "<p>Räkna räntan för båda lånen. Lägg till avgiften för B.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
     ],
-    "alternativ": [{"txt": "A", "ratt": true}, {"txt": "B", "ratt": false, "kommentar": "B kostar 4 500 + 700 = 5 200 kr, men A bara 5 000 kr."}, {"txt": "Lika", "ratt": false, "kommentar": "A kostar 5 000 kr och B kostar 4 500 + 700 = 5 200 kr."}]
+    "alternativ": [
+      {
+        "txt": "A",
+        "ratt": true
+      },
+      {
+        "txt": "B",
+        "ratt": false,
+        "kommentar": "B kostar 4 500 + 700 = 5 200 kr, men A bara 5 000 kr."
+      },
+      {
+        "txt": "Lika",
+        "ratt": false,
+        "kommentar": "A kostar 5 000 kr och B kostar 4 500 + 700 = 5 200 kr."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.254",
@@ -75020,7 +75131,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Två lån har samma räntesats och samma startskuld. Lån A har större rak amortering per månad än lån B. Vilket resonemang om den totala räntekostnaden är bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den större amorteringen i lån A gör att skulden sjunker snabbare.</p></li><li><p>Eftersom räntan varje period beräknas på kvarvarande skuld blir ränteunderlaget lägre under fler perioder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ger normalt lägre total ränta, eftersom skulden minskar snabbare och framtida ränta beräknas på en lägre skuld.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden i A minskar snabbare</p><p>A amorterar mer varje månad, så skulden i A är lägre än i B under hela tiden.</p></li><li><p class=\"facit-rubrik\">Räntan räknas på skulden som är kvar</p><p>Lägre skuld varje månad ger lägre ränta varje månad. Därför blir den totala räntan lägre i A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A ger lägre total ränta, eftersom skulden minskar snabbare.</p></div>",
     "familj": "Jämföra lån och avbetalning",
     "geogebra": false,
     "miniräknare": true,
@@ -75032,14 +75143,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Fokusera på vad som händer med den skuld som nästa periods ränta beräknas på.</p>",
+    "ledtrad": "<p>Vilket lån har lägst skuld efter några månader?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
     ],
-    "alternativ": [{"txt": "De ger alltid samma totala ränta, eftersom både räntesatsen och startskulden är samma.", "ratt": false, "kommentar": "Räntan beror på hur stor skulden är, och skulden minskar snabbare i A."}, {"txt": "B ger normalt lägre total ränta, eftersom en mindre amortering gör att en större del av varje betalning kan användas till ränta.", "ratt": false, "kommentar": "Mer ränta är en kostnad, inte en fördel."}, {"txt": "A ger normalt lägre total ränta, eftersom skulden minskar snabbare och framtida ränta beräknas på en lägre skuld.", "ratt": true}, {"txt": "Det går inte att jämföra, eftersom den första månadens ränta är lika stor för båda lånen.", "ratt": false, "kommentar": "Efter första månaden är skulden i A mindre, så räntan blir lägre."}]
+    "alternativ": [
+      {
+        "txt": "De ger alltid samma totala ränta, eftersom både räntesatsen och startskulden är samma.",
+        "ratt": false,
+        "kommentar": "Räntan beror på hur stor skulden är, och skulden minskar snabbare i A."
+      },
+      {
+        "txt": "B ger normalt lägre total ränta, eftersom en mindre amortering gör att en större del av varje betalning kan användas till ränta.",
+        "ratt": false,
+        "kommentar": "Mer ränta är en kostnad, inte en fördel."
+      },
+      {
+        "txt": "A ger normalt lägre total ränta, eftersom skulden minskar snabbare och framtida ränta beräknas på en lägre skuld.",
+        "ratt": true
+      },
+      {
+        "txt": "Det går inte att jämföra, eftersom den första månadens ränta är lika stor för båda lånen.",
+        "ratt": false,
+        "kommentar": "Efter första månaden är skulden i A mindre, så räntan blir lägre."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.255",
@@ -79890,8 +80022,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån på 120 000 kr ska betalas tillbaka med lika stora amorteringar varje år i 8 år. Hur stor är amorteringen per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><div class=\"facit-matte\">\\[\\frac{120\\,000}{8}=15\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 000 kr</p></div>",
+    "t": "<p>En bostadsrättsförening lånar 120 000 kr för att byta fönster i trapphusen. Lånet ska betalas tillbaka med lika stora amorteringar varje år i 8 år. Hur stor är amorteringen per år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: skulden delas lika på alla år</p><div class=\"facit-matte\">\\[\\frac{120\\,000}{8}=15\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 000 kr per år</p></div>",
     "familj": "Amortering och skuld",
     "geogebra": false,
     "miniräknare": true,
@@ -79904,13 +80036,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Amorteringen är den del av skulden som betalas tillbaka. Fördela skulden lika på alla år.</p>",
+    "ledtrad": "<p>Dela lånet på antalet år.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.528",
@@ -79922,8 +80055,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån på 45 000 kr ska betalas tillbaka med lika stora amorteringar varje år i 5 år. Hur stor är amorteringen per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><div class=\"facit-matte\">\\[\\frac{45\\,000}{5}=9\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 000 kr</p></div>",
+    "t": "<p>En fotbollsklubb lånar 45 000 kr till nya mål och nät. Klubben betalar tillbaka lånet med lika stora amorteringar varje år i 5 år. Hur stor är amorteringen per år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela lånet lika på fem år</p><div class=\"facit-matte\">\\[\\frac{45\\,000}{5}=9\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 000 kr per år</p></div>",
     "familj": "Amortering och skuld",
     "geogebra": false,
     "miniräknare": false,
@@ -79936,13 +80069,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Amorteringen är den del av skulden som betalas tillbaka. Fördela skulden lika på alla år.</p>",
+    "ledtrad": "<p>Hur mycket av skulden ska betalas varje år?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.529",
@@ -79954,8 +80088,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En skuld är 90 000 kr och räntan är 4 % per år. Hur stor är räntekostnaden för ett år om skulden inte ändras under året?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}04\\cdot90\\,000=3\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 600 kr</p></div>",
+    "t": "<p>Elias har ett lån på 90 000 kr som han inte amorterar på just nu. Räntan är 4 % per år. Hur mycket betalar han i ränta på ett år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan är 4 % av skulden</p><div class=\"facit-matte\">\\[0{,}04\\cdot90\\,000=3\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 600 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": false,
@@ -79968,13 +80102,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Räntan beräknas på den kvarvarande skulden.</p>",
+    "ledtrad": "<p>Skriv 4 % i decimalform.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.530",
@@ -79986,8 +80121,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En skuld är 250 000 kr och räntan är 3,5 % per år. Hur stor är räntekostnaden för ett år om skulden inte ändras under året?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}035\\cdot250\\,000=8\\,750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 750 kr</p></div>",
+    "t": "<p>En familj har ett bolån på 250 000 kr och har fått göra uppehåll med amorteringen i ett år. Räntan är 3,5 % per år. Hur mycket ränta betalar familjen det året?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3,5 % av skulden</p><div class=\"facit-matte\">\\[0{,}035\\cdot250\\,000=8\\,750\\]</div><p>Skulden är densamma hela året, så räntan räknas på 250 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 750 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -80000,13 +80135,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Räntan beräknas på den kvarvarande skulden.</p>",
+    "ledtrad": "<p>Vilket decimaltal är 3,5 %?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.531",
@@ -80018,8 +80154,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån på 60 000 kr amorteras med 10 000 kr i slutet av varje år. Räntan är 5 % per år och beräknas på skulden vid årets början. Hur stor är räntan år 3?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Före år 3 har 2 amorteringar gjorts: skulden är</p><div class=\"facit-matte\">\\[60\\,000-2\\cdot 10\\,000=40\\,000 k r\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Räntan:</p><div class=\"facit-matte\">\\[40\\,000\\cdot 0{,}05=2000 k r\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>2000 kr</strong></p></div></div>",
+    "t": "<p>En båtklubb lånar 60 000 kr till en ny brygga. Lånet amorteras med 10 000 kr i slutet av varje år. Räntan är 5 % per år och räknas på skulden när året börjar. Hur stor är räntan år 3?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden när år 3 börjar</p><p>Två amorteringar har gjorts.</p><div class=\"facit-matte\">\\[60\\,000-2\\cdot10\\,000=40\\,000\\]</div></li><li><p class=\"facit-rubrik\">Räntan år 3</p><div class=\"facit-matte\">\\[0{,}05\\cdot40\\,000=2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 000 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -80032,13 +80168,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Hur stor är skulden när år 3 börjar?</p>",
+    "ledtrad": "<p>Hur många amorteringar har gjorts när år 3 börjar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.532",
@@ -80050,8 +80187,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån på 200 000 kr amorteras med 25 000 kr i slutet av varje år. Räntan är 4 % per år och beräknas på skulden vid årets början. Hur stor är räntan år 4?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Före år 4 har 3 amorteringar gjorts: skulden är</p><div class=\"facit-matte\">\\[200\\,000-3\\cdot 25\\,000=125\\,000 k r\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Räntan:</p><div class=\"facit-matte\">\\[125\\,000\\cdot 0{,}04=5000 k r\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>5000 kr</strong></p></div></div>",
+    "t": "<p>Ett åkeri lånar 200 000 kr till en ny släpvagn. Lånet amorteras med 25 000 kr i slutet av varje år. Räntan är 4 % per år och räknas på skulden när året börjar. Hur stor är räntan år 4?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden när år 4 börjar</p><p>Tre amorteringar har gjorts.</p><div class=\"facit-matte\">\\[200\\,000-3\\cdot25\\,000=125\\,000\\]</div></li><li><p class=\"facit-rubrik\">Räntan år 4</p><div class=\"facit-matte\">\\[0{,}04\\cdot125\\,000=5\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 000 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "geogebra": false,
     "miniräknare": true,
@@ -80064,13 +80201,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Hur stor är skulden när år 4 börjar?</p>",
+    "ledtrad": "<p>Hur många amorteringar har gjorts när år 4 börjar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.533",
@@ -80082,8 +80220,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån på 80 000 kr amorteras med 8000 kr per år. Räntan är 6 % per år på skulden. Hur mycket betalar låntagaren totalt det första året?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ränta:</p><div class=\"facit-matte\">\\[80\\,000\\cdot 0{,}06=4800 k r\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Total betalning:</p><div class=\"facit-matte\">\\[8000+4800=12\\,800 k r\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>12 800 kr</strong></p></div></div>",
+    "t": "<p>En restaurang lånar 80 000 kr till ett nytt kylrum. Lånet amorteras med 8 000 kr per år, och räntan är 6 % per år på skulden. Hur mycket betalar restaurangen sammanlagt det första året?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första årets ränta räknas på hela lånet</p><div class=\"facit-matte\">\\[0{,}06\\cdot80\\,000=4\\,800\\]</div></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[8\\,000+4\\,800=12\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 800 kr</p></div>",
     "familj": "Amortering och skuld",
     "geogebra": false,
     "miniräknare": true,
@@ -80096,13 +80234,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Betalningen består av två delar: amortering och ränta.</p>",
+    "ledtrad": "<p>Vilka två delar betalar restaurangen det första året?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.534",
@@ -80114,8 +80253,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån på 150 000 kr amorteras med 15 000 kr per år. Räntan är 4 % per år på skulden. Hur mycket betalar låntagaren totalt det första året?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ränta:</p><div class=\"facit-matte\">\\[150\\,000\\cdot 0{,}04=6000 k r\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Total betalning:</p><div class=\"facit-matte\">\\[15\\,000+6000=21\\,000 k r\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>21 000 kr</strong></p></div></div>",
+    "t": "<p>Familjen Nilsson lånar 150 000 kr till en elbil. Lånet amorteras med 15 000 kr per år, och räntan är 4 % per år på skulden. Hur mycket betalar familjen sammanlagt det första året?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta det första året</p><div class=\"facit-matte\">\\[0{,}04\\cdot150\\,000=6\\,000\\]</div></li><li><p class=\"facit-rubrik\">Amortering plus ränta</p><div class=\"facit-matte\">\\[15\\,000+6\\,000=21\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 000 kr</p></div>",
     "familj": "Amortering och skuld",
     "geogebra": false,
     "miniräknare": true,
@@ -80128,13 +80267,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Betalningen består av två delar: amortering och ränta.</p>",
+    "ledtrad": "<p>Hur stor är räntan det första året?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Amortering, ränta och lånekostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.539",
@@ -80147,7 +80287,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ett lån på 120 000 kr amorteras med lika stora belopp en gång per år i 10 år. Räntan är 4 % per år och betalas på den skuld som finns kvar under året.</p><p>Hur mycket betalar låntagaren totalt i ränta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Amorteringen är \\(\\frac{120\\,000}{10}=12\\,000\\) kr per år.</p></li><li><p>Skulden under år 1, 2, …, 10 är 120 000, 108 000, …, 12 000 kr.</p></li><li><p>Räntan år \\(k\\) är 4 % av skulden.</p></li><li><p>Summan av skulderna är</p></li><li><p>\\[12\\,000\\cdot(10+9+\\dots+1)=12\\,000\\cdot55=660\\,000\\text{ kr}.\\]</p></li><li><p>Total ränta: \\(0{,}04\\cdot660\\,000=26\\,400\\) kr.</p></li><li><p>Kontroll: första årets ränta är 4 800 kr och sista årets 480 kr.</p></li><li><p>Medelvärdet 2 640 kr gånger 10 år blir 26 400 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 400 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amorteringen per år</p><div class=\"facit-matte\">\\[\\frac{120\\,000}{10}=12\\,000\\]</div></li><li><p class=\"facit-rubrik\">Skulderna under åren</p><p>120 000, 108 000, …, 12 000 kr.</p><div class=\"facit-matte\">\\[\\begin{aligned}&12\\,000\\cdot(10+9+\\ldots+1)\\\\&=12\\,000\\cdot55=660\\,000\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Räntan är 4 % av summan</p><div class=\"facit-matte\">\\[0{,}04\\cdot660\\,000=26\\,400\\]</div><p>Kontroll: första årets ränta är 4 800 kr och sista årets 480 kr. Medelvärdet 2 640 kr gånger 10 år är 26 400 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 400 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "formaga": [
       "problemlösning",
@@ -80156,14 +80296,15 @@ window.BANKMA1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Gör en tabell med skulden och räntan för varje år. Räntan minskar lika mycket varje år.</p>",
+    "ledtrad": "<p>Gör en tabell med skulden och räntan för några år. Hur ändras räntan från år till år?</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 26400,
     "tolerans": 1,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.01",
@@ -161106,7 +161247,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Diagrammet visar skulden på ett lån med rak amortering i slutet av varje år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"250\" viewBox=\"0 0 370 250\" role=\"img\" aria-label=\"Stapeldiagram: skulden är 60 000 kr vid start och 48 000 kr efter år 1 och fortsätter minska lika mycket varje år.\"><title>Stapeldiagram: skulden är 60 000 kr vid start och 48 000 kr efter år 1 och fortsätter minska lika mycket varje år.</title><rect x=\"1\" y=\"1\" width=\"368\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"350.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">skuld (kr)</text><rect x=\"85\" y=\"62.2\" width=\"40\" height=\"147.8\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">start</text><rect x=\"77.6\" y=\"42.2\" width=\"54.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"54.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">60 000</text><rect x=\"155\" y=\"91.7\" width=\"40\" height=\"118.3\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">år 1</text><rect x=\"147.6\" y=\"71.7\" width=\"54.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"83.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">48 000</text><rect x=\"225\" y=\"121.3\" width=\"40\" height=\"88.7\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"245.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">år 2</text><rect x=\"295\" y=\"150.9\" width=\"40\" height=\"59.1\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"315.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">år 3</text></svg></span><p>Hur stor är amorteringen per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><p>Skulden minskar lika mycket varje år.</p><div class=\"facit-matte\">\\[60\\,000-48\\,000=12\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 000 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av hur mycket skulden minskar på ett år</p><div class=\"facit-matte\">\\[60\\,000-48\\,000=12\\,000\\]</div><p>Vid rak amortering minskar skulden lika mycket varje år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 000 kr per år</p></div>",
     "familj": "Amortering och skuld",
     "formaga": [
       "begrepp"
@@ -161117,12 +161258,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Hur mycket minskar skulden på ett år?</p>",
+    "ledtrad": "<p>Hur mycket minskar skulden det första året?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 12000,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.661",
@@ -161134,8 +161276,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån på 36 000 kr amorteras med 1 200 kr per månad. Hur många månader tar det att betala av lånet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><div class=\"facit-matte\">\\[\\frac{36\\,000}{1\\,200}=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 månader</p></div>",
+    "t": "<p>Linnea köper en elcykel för 36 000 kr på lån och amorterar 1 200 kr per månad. Hur många månader tar det att betala av lånet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet amorteringar</p><div class=\"facit-matte\">\\[\\frac{36\\,000}{1\\,200}=30\\]</div><p>Kontroll: 30 · 1 200 = 36 000.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 månader</p></div>",
     "familj": "Amortering och skuld",
     "formaga": [
       "procedur"
@@ -161146,12 +161288,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Dela skulden med amorteringen.</p>",
+    "ledtrad": "<p>Hur många gånger ryms 1 200 kr i 36 000 kr?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 30,
     "tolerans": 0,
-    "svarEnhet": "månader"
+    "svarEnhet": "månader",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.662",
@@ -161164,7 +161307,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tabellen är en del av en amorteringsplan. Månadsräntan är 0,5 %.</p><table class=\"data\"><tbody><tr><th>Månad</th><td>Skuld före</td><td>Amortering</td><td>Ränta</td><td>Att betala</td></tr><tr><th>1</th><td>50 000</td><td>2 000</td><td>250</td><td>2 250</td></tr><tr><th>2</th><td>48 000</td><td>2 000</td><td>?</td><td>?</td></tr></tbody></table><p>Hur stor är räntan i månad 2?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><p>Läs av skulden i början av månad 2 i tabellen.</p><div class=\"facit-matte\">\\[0{,}005\\cdot48\\,000=240\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av skulden före betalningen i månad 2</p><p>Skulden är 48 000 kr.</p></li><li><p class=\"facit-rubrik\">Månadsräntan 0,5 % på skulden</p><div class=\"facit-matte\">\\[0{,}005\\cdot48\\,000=240\\]</div><p>Kontroll med månad 1: 0,005 · 50 000 = 250, som i tabellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 240 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "formaga": [
       "procedur"
@@ -161175,12 +161318,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räntan räknas på skulden före betalningen.</p>",
+    "ledtrad": "<p>Vilken skuld räknas räntan på i månad 2?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 240,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.663",
@@ -161193,7 +161337,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett lån på 30 000 kr amorteras med 2 500 kr per månad. Månadsräntan är 1 %. Diagrammet visar de fyra första betalningarna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"230\" viewBox=\"0 0 380 230\" role=\"img\" aria-label=\"Staplar för fyra månadsbetalningar: en lika stor blå del för amorteringen 2 500 kr och en orange räntedel som blir mindre varje månad.\"><title>Staplar för fyra månadsbetalningar: en lika stor blå del för amorteringen 2 500 kr och en orange räntedel som blir mindre varje månad.</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"100.0\" width=\"40\" height=\"100.0\" fill=\"#2f6fca\"/><rect x=\"60\" y=\"52.0\" width=\"40\" height=\"48.0\" fill=\"#c2410c\"/><text x=\"80.0\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">mån 1</text><rect x=\"130\" y=\"100.0\" width=\"40\" height=\"100.0\" fill=\"#2f6fca\"/><rect x=\"130\" y=\"56.0\" width=\"40\" height=\"44.0\" fill=\"#c2410c\"/><text x=\"150.0\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">mån 2</text><rect x=\"200\" y=\"100.0\" width=\"40\" height=\"100.0\" fill=\"#2f6fca\"/><rect x=\"200\" y=\"60.0\" width=\"40\" height=\"40.0\" fill=\"#c2410c\"/><text x=\"220.0\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">mån 3</text><rect x=\"270\" y=\"100.0\" width=\"40\" height=\"100.0\" fill=\"#2f6fca\"/><rect x=\"270\" y=\"64.0\" width=\"40\" height=\"36.0\" fill=\"#c2410c\"/><text x=\"290.0\" y=\"218.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">mån 4</text><line x1=\"50.0\" y1=\"200.0\" x2=\"350.0\" y2=\"200.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><rect x=\"80\" y=\"20\" width=\"12\" height=\"12\" fill=\"#2f6fca\"/><text x=\"98.0\" y=\"31.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\">amortering 2 500 kr</text><rect x=\"240\" y=\"20\" width=\"12\" height=\"12\" fill=\"#c2410c\"/><text x=\"258.0\" y=\"31.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\">ränta 1 %</text></svg></span><p>Hur mycket ska betalas totalt i månad 3?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skulden före månad 3 är \\(30\\,000-2\\cdot2\\,500=25\\,000\\) kr.</p></li><li><div class=\"facit-matte\">\\[0{,}01\\cdot25\\,000=250\\]</div></li><li><div class=\"facit-matte\">\\[2\\,500+250=2\\,750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 750 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden före den tredje betalningen</p><div class=\"facit-matte\">\\[30\\,000-2\\cdot2\\,500=25\\,000\\]</div></li><li><p class=\"facit-rubrik\">Ränta i månad 3</p><div class=\"facit-matte\">\\[0{,}01\\cdot25\\,000=250\\]</div></li><li><p class=\"facit-rubrik\">Betalningen är amortering plus ränta</p><div class=\"facit-matte\">\\[2\\,500+250=2\\,750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 750 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "formaga": [
       "procedur"
@@ -161204,12 +161348,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna först ut skulden före den tredje betalningen.</p>",
+    "ledtrad": "<p>Hur många amorteringar har gjorts före den tredje betalningen?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 2750,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.664",
@@ -161221,8 +161366,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån på 200 000 kr amorteras med 20 000 kr i slutet av varje år. Räntan är 3 % per år. Hur stor är räntan för år 2?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Under år 2 är skulden \\(200\\,000-20\\,000=180\\,000\\) kr.</p></li><li><div class=\"facit-matte\">\\[0{,}03\\cdot180\\,000=5\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 400 kr.</p></div>",
+    "t": "<p>En ridskola lånar 200 000 kr till ett nytt stall. Lånet amorteras med 20 000 kr i slutet av varje år, och räntan är 3 % per år. Hur stor är räntan för år 2?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden under år 2</p><div class=\"facit-matte\">\\[200\\,000-20\\,000=180\\,000\\]</div></li><li><p class=\"facit-rubrik\">Räntan år 2</p><div class=\"facit-matte\">\\[0{,}03\\cdot180\\,000=5\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 400 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "formaga": [
       "procedur"
@@ -161238,7 +161383,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 5400,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.665",
@@ -161251,7 +161397,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Graferna visar hur skulden förändras med tiden för tre olika lån.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"170\" viewBox=\"0 0 380 170\" role=\"img\" aria-label=\"Tre grafer över skuld mot tid: A är en rät linje nedåt till noll, B är en kurva som planar ut, C är en kurva som faller allt brantare.\"><title>Tre grafer över skuld mot tid: A är en rät linje nedåt till noll, B är en kurva som planar ut, C är en kurva som faller allt brantare.</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"125.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"30.0\" y1=\"130.0\" x2=\"30.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"30.0,35.0 30.9,36.0 31.9,36.9 32.9,37.9 33.8,38.8 34.8,39.8 35.7,40.7 36.6,41.6 37.6,42.6 38.5,43.5 39.5,44.5 40.5,45.5 41.4,46.4 42.4,47.4 43.3,48.3 44.2,49.2 45.2,50.2 46.1,51.1 47.1,52.1 48.0,53.0 49.0,54.0 50.0,55.0 50.9,55.9 51.8,56.8 52.8,57.8 53.8,58.8 54.7,59.7 55.7,60.7 56.6,61.6 57.5,62.5 58.5,63.5 59.5,64.5 60.4,65.4 61.3,66.3 62.3,67.3 63.2,68.2 64.2,69.2 65.2,70.2 66.1,71.1 67.0,72.1 68.0,73.0 68.9,73.9 69.9,74.9 70.8,75.8 71.8,76.8 72.8,77.8 73.7,78.7 74.7,79.7 75.6,80.6 76.6,81.6 77.5,82.5 78.4,83.4 79.4,84.4 80.3,85.3 81.3,86.3 82.2,87.2 83.2,88.2 84.2,89.2 85.1,90.1 86.1,91.1 87.0,92.0 87.9,92.9 88.9,93.9 89.8,94.8 90.8,95.8 91.8,96.8 92.7,97.7 93.7,98.7 94.6,99.6 95.5,100.6 96.5,101.5 97.5,102.4 98.4,103.4 99.3,104.3 100.3,105.3 101.2,106.2 102.2,107.2 103.2,108.2 104.1,109.1 105.0,110.1 106.0,111.0 107.0,111.9 107.9,112.9 108.9,113.9 109.8,114.8 110.8,115.8 111.7,116.7 112.6,117.6 113.6,118.6 114.5,119.6 115.5,120.5 116.5,121.4 117.4,122.4 118.4,123.4 119.3,124.3 120.2,125.2 121.2,126.2 122.1,127.1 123.1,128.1 124.0,129.1 125.0,130.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><text x=\"78.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><line x1=\"150.0\" y1=\"130.0\" x2=\"245.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"150.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"150.0,35.0 150.9,37.1 151.9,39.1 152.8,41.2 153.8,43.1 154.8,45.0 155.7,46.9 156.7,48.7 157.6,50.5 158.6,52.3 159.5,54.0 160.4,55.7 161.4,57.3 162.3,58.9 163.3,60.5 164.2,62.0 165.2,63.5 166.2,65.0 167.1,66.4 168.1,67.8 169.0,69.2 169.9,70.5 170.9,71.9 171.8,73.1 172.8,74.4 173.8,75.6 174.7,76.8 175.7,78.0 176.6,79.1 177.6,80.3 178.5,81.4 179.4,82.4 180.4,83.5 181.3,84.5 182.3,85.5 183.2,86.5 184.2,87.5 185.2,88.4 186.1,89.3 187.1,90.2 188.0,91.1 188.9,91.9 189.9,92.8 190.8,93.6 191.8,94.4 192.8,95.2 193.7,96.0 194.7,96.7 195.6,97.4 196.6,98.2 197.5,98.9 198.4,99.6 199.4,100.2 200.3,100.9 201.3,101.5 202.2,102.2 203.2,102.8 204.2,103.4 205.1,104.0 206.1,104.5 207.0,105.1 207.9,105.6 208.9,106.2 209.8,106.7 210.8,107.2 211.8,107.7 212.7,108.2 213.7,108.7 214.6,109.2 215.6,109.6 216.5,110.1 217.4,110.5 218.4,110.9 219.3,111.4 220.3,111.8 221.2,112.2 222.2,112.6 223.2,113.0 224.1,113.3 225.1,113.7 226.0,114.1 226.9,114.4 227.9,114.8 228.9,115.1 229.8,115.4 230.8,115.7 231.7,116.1 232.6,116.4 233.6,116.7 234.6,117.0 235.5,117.2 236.4,117.5 237.4,117.8 238.4,118.1 239.3,118.3 240.2,118.6 241.2,118.8 242.1,119.1 243.1,119.3 244.1,119.6 245.0,119.8\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><text x=\"198.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><line x1=\"270.0\" y1=\"130.0\" x2=\"365.0\" y2=\"130.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"270.0\" y1=\"130.0\" x2=\"270.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"270.0,35.0 270.9,35.0 271.9,35.0 272.9,35.1 273.8,35.2 274.8,35.2 275.7,35.3 276.6,35.5 277.6,35.6 278.6,35.8 279.5,36.0 280.4,36.1 281.4,36.4 282.4,36.6 283.3,36.9 284.2,37.1 285.2,37.4 286.1,37.7 287.1,38.1 288.1,38.4 289.0,38.8 289.9,39.2 290.9,39.6 291.9,40.0 292.8,40.5 293.8,40.9 294.7,41.4 295.6,41.9 296.6,42.4 297.6,43.0 298.5,43.5 299.4,44.1 300.4,44.7 301.4,45.3 302.3,46.0 303.2,46.6 304.2,47.3 305.1,48.0 306.1,48.7 307.1,49.4 308.0,50.2 308.9,51.0 309.9,51.8 310.9,52.6 311.8,53.4 312.8,54.2 313.7,55.1 314.6,56.0 315.6,56.9 316.6,57.8 317.5,58.8 318.4,59.7 319.4,60.7 320.4,61.7 321.3,62.7 322.2,63.7 323.2,64.8 324.1,65.9 325.1,67.0 326.1,68.1 327.0,69.2 327.9,70.3 328.9,71.5 329.9,72.7 330.8,73.9 331.8,75.1 332.7,76.4 333.6,77.6 334.6,78.9 335.6,80.2 336.5,81.6 337.4,82.9 338.4,84.2 339.4,85.6 340.3,87.0 341.2,88.4 342.2,89.9 343.1,91.3 344.1,92.8 345.1,94.3 346.0,95.8 346.9,97.3 347.9,98.9 348.9,100.4 349.8,102.0 350.8,103.6 351.7,105.3 352.6,106.9 353.6,108.6 354.6,110.2 355.5,111.9 356.4,113.7 357.4,115.4 358.4,117.2 359.3,118.9 360.2,120.7 361.2,122.6 362.1,124.4 363.1,126.2 364.1,128.1 365.0,130.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.4\"/><text x=\"318.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><text x=\"30.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"start\" fill=\"#5b6773\">skuld</text></svg></span><p>Vilken graf visar ett lån med rak amortering?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid rak amortering minskar skulden med lika mycket varje månad, så grafen är en rät linje.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rak amortering: skulden minskar lika mycket varje gång</p><p>Då blir grafen en rät linje. I B minskar skulden allt mindre och i C allt mer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A</p></div>",
     "familj": "Amortering och skuld",
     "formaga": [
       "begrepp"
@@ -161262,7 +161408,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vad betyder det att amorteringen är lika stor varje gång?</p>",
+    "ledtrad": "<p>Vilken form får grafen om skulden minskar lika mycket varje månad?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -161281,7 +161427,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Där minskar skulden mer och mer."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.666",
@@ -161293,8 +161440,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Ett lån på 24 000 kr amorteras med 4 000 kr per månad. Månadsräntan är 1 %. Hur mycket betalas i ränta totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skulden före betalning: 24 000, 20 000, 16 000, 12 000, 8 000 och 4 000 kr.</p></li><li><div class=\"facit-matte\">\\[0{,}01\\cdot(24\\,000+20\\,000+\\dots+4\\,000)=0{,}01\\cdot84\\,000=840\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 840 kr.</p></div>",
+    "t": "<p>Ett lån till en begagnad moped är på 24 000 kr. Det amorteras med 4 000 kr per månad, och månadsräntan är 1 %. Hur mycket betalas i ränta sammanlagt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skulden före varje betalning</p><p>24 000, 20 000, 16 000, 12 000, 8 000 och 4 000 kr.</p></li><li><p class=\"facit-rubrik\">Summera skulderna och ta 1 %</p><div class=\"facit-matte\">\\[\\begin{aligned}&24\\,000+20\\,000+\\ldots+4\\,000\\\\&=84\\,000\\\\&0{,}01\\cdot84\\,000=840\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 840 kr</p></div>",
     "familj": "Räntekostnad vid amortering",
     "formaga": [
       "problemlösning"
@@ -161305,12 +161452,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Räkna räntan för varje månad, eller summera skulderna först och ta 1 % av summan.</p>",
+    "ledtrad": "<p>Hur många månader tar det att betala av lånet? Vilken skuld gäller varje månad?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 840,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.667",
@@ -161323,7 +161471,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tv kan köpas på två sätt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"110\" viewBox=\"0 0 340 110\" role=\"img\" aria-label=\"Prislapp: kontant 8 990 kr eller avbetalning 12 gånger 820 kr.\"><title>Prislapp: kontant 8 990 kr eller avbetalning 12 gånger 820 kr.</title><rect x=\"1\" y=\"1\" width=\"338\" height=\"108\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M40 20 H310 V90 H40 L18 55.0 Z\" fill=\"#fff3c4\" stroke=\"#c99a06\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"55.0\" r=\"5\" fill=\"#fff\" stroke=\"#c99a06\"/><text x=\"180.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Kontant: 8 990 kr</text><text x=\"180.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">Avbetalning: 12 × 820 kr</text></svg></span><p>Hur mycket dyrare blir tv:n med avbetalning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total kostnad vid avbetalning</p><div class=\"facit-matte\">\\[12\\cdot820=9\\,840\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kontantpriset</p><div class=\"facit-matte\">\\[9\\,840-8\\,990=850\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 850 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avbetalningen totalt</p><div class=\"facit-matte\">\\[12\\cdot820=9\\,840\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kontantpriset</p><div class=\"facit-matte\">\\[9\\,840-8\\,990=850\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 850 kr</p></div>",
     "familj": "Jämföra lån och avbetalning",
     "formaga": [
       "procedur"
@@ -161334,12 +161482,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna ut vad avbetalningen kostar totalt.</p>",
+    "ledtrad": "<p>Hur mycket betalar man sammanlagt med avbetalning?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 850,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.668",
@@ -161352,7 +161501,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett utdrag från banken visar en månadsbetalning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"330\" height=\"162\" viewBox=\"0 0 330 162\" role=\"img\" aria-label=\"Låneavi: skuld 75 000 kr, amortering 2 500 kr och ränta 375 kr.\"><title>Låneavi: skuld 75 000 kr, amortering 2 500 kr och ränta 375 kr.</title><rect x=\"1\" y=\"1\" width=\"328\" height=\"160\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"16\" width=\"290\" height=\"130\" rx=\"10\" fill=\"#f4f8fb\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"165.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Låneavi, mars</text><line x1=\"36.0\" y1=\"54.0\" x2=\"294.0\" y2=\"54.0\" stroke=\"#2f6fca\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Skuld före betalning: 75 000 kr</text><text x=\"40.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Amortering: 2 500 kr</text><text x=\"40.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Ränta: 375 kr</text></svg></span><p>Hur stor är månadsräntan i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Månadsräntan är räntan delad med skulden</p><div class=\"facit-matte\">\\[\\frac{375}{75\\,000}=0{,}005=0{,}5\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av räntan och skulden före betalningen</p><p>Räntan är 375 kr och skulden 75 000 kr.</p></li><li><p class=\"facit-rubrik\">Månadsräntan = ränta / skuld</p><div class=\"facit-matte\">\\[\\frac{375}{75\\,000}=0{,}005=0{,}5\\ \\%\\]</div><p>Amorteringen behövs inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5 %</p></div>",
     "familj": "Räntekostnad vid amortering",
     "formaga": [
       "procedur"
@@ -161363,11 +161512,12 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Jämför räntan med skulden före betalningen.</p>",
+    "ledtrad": "<p>Vilka två belopp på avin hör ihop med räntan?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 0.5,
-    "tolerans": 0.001
+    "tolerans": 0.001,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.669",
@@ -161379,8 +161529,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett lån på 90 000 kr amorteras med 7 500 kr per kvartal. Hur stor är skulden efter två år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två år är 8 kvartal</p><div class=\"facit-matte\">\\[2\\cdot4=8\\]</div></li><li><p class=\"facit-rubrik\">Rak amortering: lika stor amortering varje gång, räntan räknas på den skuld som är kvar</p><div class=\"facit-matte\">\\[90\\,000-8\\cdot7\\,500=30\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 000 kr</p></div>",
+    "t": "<p>En bilverkstad har ett lån på 90 000 kr till en ny lyft. Lånet amorteras med 7 500 kr per kvartal. Hur stor är skulden efter två år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett år har fyra kvartal</p><div class=\"facit-matte\">\\[2\\cdot4=8\\]</div><p>På två år görs alltså åtta amorteringar.</p></li><li><p class=\"facit-rubrik\">Dra bort åtta amorteringar</p><div class=\"facit-matte\">\\[\\begin{aligned}&90\\,000-8\\cdot7\\,500\\\\&=90\\,000-60\\,000=30\\,000\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 000 kr</p></div>",
     "familj": "Amortering och skuld",
     "formaga": [
       "procedur"
@@ -161391,12 +161541,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Ett år har 4 kvartal.</p>",
+    "ledtrad": "<p>Hur många kvartal är två år?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 30000,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.670",
@@ -161409,7 +161560,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/1",
     "t": "<p>Ett lån på 60 000 kr betalas av med rak amortering på 12 månader. Månadsräntan är 1 %. Hur mycket betalas i ränta totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Amorteringen är 5 000 kr per månad. Skulderna före betalning är 60 000, 55 000, …, 5 000 kr.</p></li><li><div class=\"facit-matte\">\\[60\\,000+55\\,000+\\dots+5\\,000=390\\,000\\]</div></li><li><div class=\"facit-matte\">\\[0{,}01\\cdot390\\,000=3\\,900\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 900 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Amorteringen per månad</p><div class=\"facit-matte\">\\[\\frac{60\\,000}{12}=5\\,000\\]</div></li><li><p class=\"facit-rubrik\">Summan av skulderna före betalningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&60\\,000+55\\,000+\\ldots+5\\,000\\\\&=12\\cdot\\frac{60\\,000+5\\,000}{2}=390\\,000\\end{aligned}\\]</div><p>Medelskulden 32 500 kr gånger 12 månader.</p></li><li><p class=\"facit-rubrik\">Räntan är 1 % av summan</p><div class=\"facit-matte\">\\[0{,}01\\cdot390\\,000=3\\,900\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 900 kr</p></div>",
     "familj": "Jämföra lån och avbetalning",
     "formaga": [
       "problemlösning"
@@ -161420,12 +161571,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Summera skulderna före varje betalning och ta 1 % av summan.</p>",
+    "ledtrad": "<p>Räntan varje månad är 1 % av skulden. Kan du lägga ihop skulderna först?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 3900,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1242",

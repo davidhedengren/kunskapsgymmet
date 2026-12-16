@@ -4481,33 +4481,86 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Bestäm gränsvärdet</p><p>\\[\\lim_{x\\to 1}(x+1).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+1\\) är ett polynom – ingen nämnare kan bli noll</p><p>Därför kan man sätta in \\(x=1\\) direkt.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\) i uttrycket</p><div class=\"facit-matte\">\\[\\lim_{x\\to1}(x+1)=1+1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Beräkna gränsvärden",
-    "geogebra": false,
-    "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": 2,
-    "tolerans": null,
-    "självrättning": true,
+    "niva": "E",
+    "poang": "3/0/0",
+    "traningsniva": 1,
+    "arbetsinsats": 3,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
+    "miniräknare": true,
+    "geogebra": false,
+    "spel": true,
+    "självrättning": true,
+    "t": "<p>Beräkna gränsvärdena.</p><p>a) \\(\\displaystyle\\lim_{x\\to1}\\,(x+1)\\)</p><p>b) \\(\\displaystyle\\lim_{x\\to-3}\\,(x-3)\\)</p><p>c) \\(\\displaystyle\\lim_{x\\to4}\\,(x+4)\\)</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+1\\) är ett polynom, så \\(x=1\\) kan sättas in direkt</p><div class=\"facit-matte\">\\[\\lim_{x\\to1}(x+1)=1+1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x-3\\) är ett polynom, så \\(x=-3\\) kan sättas in direkt</p><div class=\"facit-matte\">\\[\\lim_{x\\to-3}(x-3)=-3-3=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −6</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+4\\) är ett polynom, så \\(x=4\\) kan sättas in direkt</p><div class=\"facit-matte\">\\[\\lim_{x\\to4}(x+4)=4+4=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div></div></div></div>",
+    "ledtrad": "<p>Sätt in x-värdet direkt när uttrycket är definierat där.</p>",
+    "rättSvar": [
+      2,
+      -6,
+      8
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
+    "svarstyp": "flera_delar",
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "spelDelning": "deluppgifter",
+    "spelIntro": "<p>Beräkna gränsvärdena.</p>",
+    "spelDelar": [
+      {
+        "etikett": "a",
+        "fraga": "\\(\\displaystyle\\lim_{x\\to1}\\,(x+1)\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+1\\) är ett polynom, så \\(x=1\\) kan sättas in direkt</p><div class=\"facit-matte\">\\[\\lim_{x\\to1}(x+1)=1+1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+        "ledtrad": "<p>Finns det något som hindrar dig från att sätta in x = 1 direkt?</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "b",
+        "fraga": "\\(\\displaystyle\\lim_{x\\to-3}\\,(x-3)\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x-3\\) är ett polynom, så \\(x=-3\\) kan sättas in direkt</p><div class=\"facit-matte\">\\[\\lim_{x\\to-3}(x-3)=-3-3=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −6</p></div>",
+        "ledtrad": "<p>Sätt in x = −3. Var noga med tecknet.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      },
+      {
+        "etikett": "c",
+        "fraga": "\\(\\displaystyle\\lim_{x\\to4}\\,(x+4)\\)",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x+4\\) är ett polynom, så \\(x=4\\) kan sättas in direkt</p><div class=\"facit-matte\">\\[\\lim_{x\\to4}(x+4)=4+4=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
+        "ledtrad": "<p>Uttrycket är definierat för alla x, så du kan sätta in x = 4.</p>",
+        "niva": "E",
+        "poang": "1/0/0",
+        "traningsniva": 1,
+        "arbetsinsats": 2
+      }
+    ],
     "familjTidigare": [
       "Förstå och beräkna gränsvärden",
       "Beräkna och tolka gränsvärden"
     ],
-    "ledtrad": "<p>Finns det något som hindrar dig från att bara sätta in \\(x=1\\)?</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "spel": true,
     "omrTidigare": [
       "gransvarde_kontinuitet"
-    ]
+    ],
+    "ändrad": "ma3 mallkloner 2026-12-16"
   },
   {
     "id": "1.104",
@@ -4591,42 +4644,6 @@ window.BANKMATO1 = [
     ]
   },
   {
-    "id": "1.106",
-    "kap": 1,
-    "omr": "gransvarde",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Beräkna gränsvärdet</p><p>\\[\\lim_{x\\to 2}(x+2).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inget hinder för direkt insättning</p><p>Uttrycket \\(x+2\\) är definierat för alla x och grafen är en obruten linje.</p></li><li><p class=\"facit-rubrik\">Byt x mot 2</p><div class=\"facit-matte\">\\[\\lim_{x\\to2}(x+2)=2+2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
-    "familj": "Beräkna gränsvärden",
-    "geogebra": false,
-    "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": 4,
-    "tolerans": null,
-    "självrättning": true,
-    "formaga": [
-      "procedur",
-      "begrepp"
-    ],
-    "svarFormat": "numeriskt",
-    "familjTidigare": [
-      "Förstå och beräkna gränsvärden",
-      "Beräkna och tolka gränsvärden"
-    ],
-    "ledtrad": "<p>Uttrycket är en rät linje utan hål. Vad händer om du sätter in \\(x=2\\)?</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "gransvarde_kontinuitet"
-    ]
-  },
-  {
     "id": "1.107",
     "kap": 1,
     "omr": "algebra_polynom",
@@ -4705,42 +4722,6 @@ window.BANKMATO1 = [
     "spel": true,
     "omrTidigare": [
       "rationella_uttryck"
-    ]
-  },
-  {
-    "id": "1.109",
-    "kap": 1,
-    "omr": "gransvarde",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Bestäm gränsvärdet</p><p>\\[\\lim_{x\\to -3}(x-3).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjen \\(y=x-3\\) har inga hål</p><p>Gränsvärdet är därför samma som funktionsvärdet, och vi kan sätta in direkt.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=-3\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-3}(x-3)=-3-3=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6\\)</p></div>",
-    "familj": "Beräkna gränsvärden",
-    "geogebra": false,
-    "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": -6,
-    "tolerans": null,
-    "självrättning": true,
-    "formaga": [
-      "procedur",
-      "begrepp"
-    ],
-    "svarFormat": "numeriskt",
-    "familjTidigare": [
-      "Förstå och beräkna gränsvärden",
-      "Beräkna och tolka gränsvärden"
-    ],
-    "ledtrad": "<p>Sätt in \\(x=-3\\). Var noga med minustecknen.</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "gransvarde_kontinuitet"
     ]
   },
   {
@@ -4827,42 +4808,6 @@ window.BANKMATO1 = [
     ]
   },
   {
-    "id": "1.112",
-    "kap": 1,
-    "omr": "gransvarde",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Beräkna gränsvärdet</p><p>\\[\\lim_{x\\to 4}(x+4).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett polynom: sätt in x-värdet direkt</p><p>Ingen nämnare kan bli noll.</p></li><li><p class=\"facit-rubrik\">Byt x mot 4</p><div class=\"facit-matte\">\\[\\lim_{x\\to4}(x+4)=4+4=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
-    "familj": "Beräkna gränsvärden",
-    "geogebra": false,
-    "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": 8,
-    "tolerans": null,
-    "självrättning": true,
-    "formaga": [
-      "procedur",
-      "begrepp"
-    ],
-    "svarFormat": "numeriskt",
-    "familjTidigare": [
-      "Förstå och beräkna gränsvärden",
-      "Beräkna och tolka gränsvärden"
-    ],
-    "ledtrad": "<p>Kan du sätta in \\(x=4\\) direkt?</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "gransvarde_kontinuitet"
-    ]
-  },
-  {
     "id": "1.113",
     "kap": 1,
     "omr": "faktorisera_polynom",
@@ -4944,42 +4889,6 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Förkorta rationella uttryck"
-    ]
-  },
-  {
-    "id": "1.115",
-    "kap": 1,
-    "omr": "gransvarde",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Bestäm gränsvärdet</p><p>\\[\\lim_{x\\to 0}(x+3).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När x närmar sig 0 försvinner termen x</p><p>Uttrycket är kontinuerligt, så vi kan sätta in \\(x=0\\) direkt.</p><div class=\"facit-matte\">\\[x+3\\ \\to\\ 0+3\\]</div></li><li><p class=\"facit-rubrik\">Kvar blir konstanten</p><div class=\"facit-matte\">\\[\\lim_{x\\to0}(x+3)=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
-    "familj": "Beräkna gränsvärden",
-    "geogebra": false,
-    "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": 3,
-    "tolerans": null,
-    "självrättning": true,
-    "formaga": [
-      "procedur",
-      "begrepp"
-    ],
-    "svarFormat": "numeriskt",
-    "familjTidigare": [
-      "Förstå och beräkna gränsvärden",
-      "Beräkna och tolka gränsvärden"
-    ],
-    "ledtrad": "<p>Vad blir kvar av \\(x+3\\) när x är nästan 0?</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "spel": true,
-    "omrTidigare": [
-      "gransvarde_kontinuitet"
     ]
   },
   {
@@ -30898,41 +30807,6 @@ window.BANKMATO1 = [
     "spel": false,
     "omrTidigare": [
       "extremvardesproblem"
-    ]
-  },
-  {
-    "id": "3.03",
-    "kap": 1,
-    "omr": "gransvarde",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Beräkna gränsvärdet</p><p>\\[\\lim_{x\\to2}\\frac{x^2-4}{x-2}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten är odefinierad i \\(x=2\\), men inte nära 2</p><p>Förenkla för \\(x\\ne2\\).</p></li><li><p class=\"facit-rubrik\">Skriv \\(x^2-4\\) som en produkt och förkorta</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x+2)}{x-2}=x+2\\]</div></li><li><p class=\"facit-rubrik\">Grafen är linjen \\(y=x+2\\) med ett hål vid \\(x=2\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to2}(x+2)=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
-    "familj": "Beräkna gränsvärden",
-    "geogebra": false,
-    "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 4,
-    "tolerans": null,
-    "självrättning": true,
-    "formaga": [
-      "procedur",
-      "begrepp"
-    ],
-    "ledtrad": "<p>Faktorisera täljaren och förkorta innan du sätter in gränsvärdet.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 1,
-    "spel": true,
-    "svarFormat": "numeriskt",
-    "omrTidigare": [
-      "gransvarde_kontinuitet"
-    ],
-    "familjTidigare": [
-      "Beräkna gränsvärde genom faktorisering"
     ]
   },
   {
@@ -71675,41 +71549,6 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Tolka och jämföra funktionsgrafer"
-    ]
-  },
-  {
-    "id": "1.488",
-    "kap": 1,
-    "omr": "gransvarde",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "2/0/0",
-    "t": "<p>Bestäm \\(\\lim_{x\\to 3}\\frac{x^2-9}{x-3}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera täljaren med konjugatregeln</p><div class=\"facit-matte\">\\[x^2-9=(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-3)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-3)(x+3)}{x-3}=x+3\\qquad(x\\ne3)\\]</div></li><li><p class=\"facit-rubrik\">Låt x gå mot 3</p><div class=\"facit-matte\">\\[3+3=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
-    "familj": "Beräkna gränsvärden",
-    "geogebra": false,
-    "miniräknare": false,
-    "svarstyp": "numeriskt",
-    "rättSvar": 6,
-    "tolerans": null,
-    "självrättning": true,
-    "formaga": [
-      "procedur",
-      "begrepp"
-    ],
-    "ledtrad": "<p>Faktorisera täljaren och förkorta innan du sätter in gränsvärdet.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
-    "spel": true,
-    "svarFormat": "numeriskt",
-    "omrTidigare": [
-      "gransvarde_kontinuitet"
-    ],
-    "familjTidigare": [
-      "Gränsvärde med faktorisering"
     ]
   },
   {
@@ -126895,196 +126734,6 @@ window.BANKMATO1 = [
     ]
   },
   {
-    "id": "1.1071",
-    "kap": 1,
-    "omr": "tangent_sekant",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "familj": "Sekant, tangent och gränsvärde",
-    "niva": "C",
-    "poang": "2/2/0",
-    "traningsniva": 3,
-    "arbetsinsats": 3,
-    "formaga": [
-      "begrepp",
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "spel": true,
-    "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^2-x\\).</p><p>a) Beräkna lutningen för sekanten genom punkterna på grafen där \\(x=0\\) och \\(x=2\\).</p><p>b) Bestäm lutningen för sekanten mellan \\(x=1\\) och \\(x=1{,}1\\).</p><p>c) Förenkla ändringskvoten \\(\\dfrac{f(1+h)-f(1)}{h}\\), där \\(h\\ne0\\).</p><p>d) Vilken lutning har tangenten i punkten där \\(x=1\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(0)=0\\\\&f(2)=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{6-0}{2-0}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(3\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1)=1\\\\&f(1{,}1)=1{,}32\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{1{,}32-1}{0{,}1}\\\\&=3{,}2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(3{,}2\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(1+h)\\)</p><div class=\"facit-matte\">\\[f(1+h)=2h^2+3h+1\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(1)=1\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{2h^2+3h}{h}=2h+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2h+3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(1+h)-f(1)}{h}\\\\&=2h+3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(2h+3)=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(3\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
-    "rättSvar": [
-      3,
-      3.2,
-      "2h+3",
-      3
-    ],
-    "svarFormat": [
-      "numeriskt",
-      "numeriskt",
-      "uttryck",
-      "numeriskt"
-    ],
-    "tolerans": [
-      1e-09,
-      1e-09,
-      null,
-      1e-09
-    ],
-    "svarstyp": "flera_delar",
-    "svarsstruktur": "ordnad",
-    "svarEtiketter": [
-      "a",
-      "b",
-      "c",
-      "d"
-    ],
-    "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^2-x\\).</p>",
-    "spelDelar": [
-      {
-        "etikett": "a",
-        "fraga": "Beräkna lutningen för sekanten genom punkterna på grafen där \\(x=0\\) och \\(x=2\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(0)=0\\\\&f(2)=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{6-0}{2-0}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(3\\).</p></div>",
-        "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
-        "niva": "E",
-        "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
-      },
-      {
-        "etikett": "b",
-        "fraga": "Bestäm lutningen för sekanten mellan \\(x=1\\) och \\(x=1{,}1\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1)=1\\\\&f(1{,}1)=1{,}32\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{1{,}32-1}{0{,}1}\\\\&=3{,}2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(3{,}2\\).</p></div>",
-        "ledtrad": "<p>Skillnaden i x är bara 0,1. Var noga med decimalerna i f-värdena.</p>",
-        "niva": "E",
-        "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
-      },
-      {
-        "etikett": "c",
-        "fraga": "Förenkla ändringskvoten \\(\\dfrac{f(1+h)-f(1)}{h}\\), där \\(h\\ne0\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(1+h)\\)</p><div class=\"facit-matte\">\\[f(1+h)=2h^2+3h+1\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(1)=1\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{2h^2+3h}{h}=2h+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2h+3\\)</p></div>",
-        "ledtrad": "<p>Sätt in 1 + h i stället för x och utveckla. Varje term i täljaren ska innehålla h innan du delar.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "arbetsinsats": 2
-      },
-      {
-        "etikett": "d",
-        "fraga": "Vilken lutning har tangenten i punkten där \\(x=1\\)?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(1+h)-f(1)}{h}\\\\&=2h+3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(2h+3)=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(3\\).</p></div>",
-        "ledtrad": "<p>Förenkla ändringskvoten och låt h gå mot noll.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "arbetsinsats": 2
-      }
-    ]
-  },
-  {
-    "id": "1.1072",
-    "kap": 1,
-    "omr": "tangent_sekant",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "familj": "Sekant, tangent och gränsvärde",
-    "niva": "C",
-    "poang": "2/2/0",
-    "traningsniva": 3,
-    "arbetsinsats": 3,
-    "formaga": [
-      "begrepp",
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "spel": true,
-    "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-4x+3\\).</p><p>a) Bestäm lutningen för sekanten genom punkterna på grafen där \\(x=1\\) och \\(x=4\\).</p><p>b) Beräkna lutningen för sekanten mellan \\(x=3\\) och \\(x=3{,}1\\).</p><p>c) Förenkla ändringskvoten \\(\\dfrac{f(3+h)-f(3)}{h}\\), där \\(h\\ne0\\).</p><p>d) Använd ändringskvoten och bestäm tangentens lutning i punkten där \\(x=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1)=0\\\\&f(4)=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{3-0}{4-1}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(1\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(3)=0\\\\&f(3{,}1)=0{,}21\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{0{,}21-0}{0{,}1}\\\\&=2{,}1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(2{,}1\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(3+h)\\)</p><div class=\"facit-matte\">\\[f(3+h)=h^2+2h\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(3)=0\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{h^2+2h}{h}=h+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h+2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(3+h)-f(3)}{h}\\\\&=h+2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(h+2)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(2\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
-    "rättSvar": [
-      1,
-      2.1,
-      "h+2",
-      2
-    ],
-    "svarFormat": [
-      "numeriskt",
-      "numeriskt",
-      "uttryck",
-      "numeriskt"
-    ],
-    "tolerans": [
-      1e-09,
-      1e-09,
-      null,
-      1e-09
-    ],
-    "svarstyp": "flera_delar",
-    "svarsstruktur": "ordnad",
-    "svarEtiketter": [
-      "a",
-      "b",
-      "c",
-      "d"
-    ],
-    "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2-4x+3\\).</p>",
-    "spelDelar": [
-      {
-        "etikett": "a",
-        "fraga": "Bestäm lutningen för sekanten genom punkterna på grafen där \\(x=1\\) och \\(x=4\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1)=0\\\\&f(4)=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{3-0}{4-1}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(1\\).</p></div>",
-        "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
-        "niva": "E",
-        "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
-      },
-      {
-        "etikett": "b",
-        "fraga": "Beräkna lutningen för sekanten mellan \\(x=3\\) och \\(x=3{,}1\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(3)=0\\\\&f(3{,}1)=0{,}21\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{0{,}21-0}{0{,}1}\\\\&=2{,}1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(2{,}1\\).</p></div>",
-        "ledtrad": "<p>Skillnaden i x är bara 0,1. Var noga med decimalerna i f-värdena.</p>",
-        "niva": "E",
-        "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
-      },
-      {
-        "etikett": "c",
-        "fraga": "Förenkla ändringskvoten \\(\\dfrac{f(3+h)-f(3)}{h}\\), där \\(h\\ne0\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(3+h)\\)</p><div class=\"facit-matte\">\\[f(3+h)=h^2+2h\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(3)=0\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{h^2+2h}{h}=h+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h+2\\)</p></div>",
-        "ledtrad": "<p>Sätt in 3 + h i stället för x och utveckla. Varje term i täljaren ska innehålla h innan du delar.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "arbetsinsats": 2
-      },
-      {
-        "etikett": "d",
-        "fraga": "Använd ändringskvoten och bestäm tangentens lutning i punkten där \\(x=3\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(3+h)-f(3)}{h}\\\\&=h+2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(h+2)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(2\\).</p></div>",
-        "ledtrad": "<p>Förenkla ändringskvoten och låt h gå mot noll.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "arbetsinsats": 2
-      }
-    ]
-  },
-  {
     "id": "1.1073",
     "kap": 1,
     "omr": "tangent_sekant",
@@ -127092,38 +126741,35 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "familj": "Sekant, tangent och gränsvärde",
-    "niva": "C",
-    "poang": "2/2/0",
-    "traningsniva": 3,
+    "familj": "Läsa av sekanter och tangenter i grafer",
+    "niva": "E",
+    "poang": "3/0/0",
+    "traningsniva": 2,
     "arbetsinsats": 3,
     "formaga": [
       "begrepp",
       "procedur"
     ],
-    "miniräknare": true,
+    "miniräknare": false,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2-2\\).</p><p>a) Beräkna lutningen för sekanten genom punkterna på grafen där \\(x=-1\\) och \\(x=2\\).</p><p>b) Bestäm lutningen för sekanten mellan \\(x=1\\) och \\(x=1{,}1\\).</p><p>c) Förenkla ändringskvoten \\(\\dfrac{f(1+h)-f(1)}{h}\\), där \\(h\\ne0\\).</p><p>d) Bestäm tangentens lutning i punkten där \\(x=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(-1)=1\\\\&f(2)=10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{10-1}{2-(-1)}\\\\&=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(3\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1)=1\\\\&f(1{,}1)=1{,}63\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{1{,}63-1}{0{,}1}\\\\&=6{,}3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(6{,}3\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(1+h)\\)</p><div class=\"facit-matte\">\\[f(1+h)=3h^2+6h+1\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(1)=1\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{3h^2+6h}{h}=3h+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3h+6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(1+h)-f(1)}{h}\\\\&=3h+6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(3h+6)=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(6\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
+    "t": "<p>Figuren visar grafen till funktionen \\(f\\) och tangenten till grafen i punkten \\(P\\). Punkterna \\(A\\), \\(P\\) och \\(B\\) ligger på grafen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 320\" width=\"380\" height=\"320\" role=\"img\" aria-label=\"Grafen till f med punkterna A = (0, 1), P = (2, 2) och B = (4, 5) och den orange tangenten y = x i P\" style=\"max-width:100%;height:auto\"><title>Grafen till f med punkterna A = (0, 1), P = (2, 2) och B = (4, 5) och den orange tangenten y = x i P</title><rect width=\"380\" height=\"320\" fill=\"#fff\"/><line x1=\"68.6\" y1=\"280.0\" x2=\"68.6\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"113.7\" y1=\"280.0\" x2=\"113.7\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"158.9\" y1=\"280.0\" x2=\"158.9\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"204.0\" y1=\"280.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"249.1\" y1=\"280.0\" x2=\"249.1\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"294.3\" y1=\"280.0\" x2=\"294.3\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"339.4\" y1=\"280.0\" x2=\"339.4\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"362.0\" y2=\"280.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"249.2\" x2=\"362.0\" y2=\"249.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"218.4\" x2=\"362.0\" y2=\"218.4\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"187.5\" x2=\"362.0\" y2=\"187.5\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"156.7\" x2=\"362.0\" y2=\"156.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"125.9\" x2=\"362.0\" y2=\"125.9\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"95.1\" x2=\"362.0\" y2=\"95.1\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"64.2\" x2=\"362.0\" y2=\"64.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"33.4\" x2=\"362.0\" y2=\"33.4\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"249.2\" x2=\"363.0\" y2=\"249.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,249.2 363.0,253.2 363.0,245.1\" fill=\"#203746\"/><line x1=\"113.7\" y1=\"280.0\" x2=\"113.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"113.7,8.0 117.8,17.0 109.7,17.0\" fill=\"#203746\"/><line x1=\"68.6\" y1=\"245.2\" x2=\"68.6\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.7\" y1=\"245.2\" x2=\"113.7\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"158.9\" y1=\"245.2\" x2=\"158.9\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"245.2\" x2=\"204.0\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"249.1\" y1=\"245.2\" x2=\"249.1\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"294.3\" y1=\"245.2\" x2=\"294.3\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"339.4\" y1=\"245.2\" x2=\"339.4\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"280.0\" x2=\"117.7\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"249.2\" x2=\"117.7\" y2=\"249.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"218.4\" x2=\"117.7\" y2=\"218.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"187.5\" x2=\"117.7\" y2=\"187.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"156.7\" x2=\"117.7\" y2=\"156.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"125.9\" x2=\"117.7\" y2=\"125.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"95.1\" x2=\"117.7\" y2=\"95.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"64.2\" x2=\"117.7\" y2=\"64.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"33.4\" x2=\"117.7\" y2=\"33.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"88.7\" y=\"272.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"179.5\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"148.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"117.9\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"87.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"56.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"25.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"41.5,198.6 42.8,199.3 44.0,200.0 45.3,200.7 46.6,201.3 47.9,202.0 49.2,202.6 50.4,203.2 51.7,203.8 53.0,204.4 54.3,205.0 55.6,205.6 56.8,206.1 58.1,206.7 59.4,207.2 60.7,207.7 62.0,208.2 63.2,208.7 64.5,209.2 65.8,209.7 67.1,210.1 68.3,210.6 69.6,211.0 70.9,211.4 72.2,211.8 73.5,212.2 74.7,212.6 76.0,213.0 77.3,213.3 78.6,213.7 79.9,214.0 81.1,214.3 82.4,214.6 83.7,214.9 85.0,215.2 86.3,215.5 87.5,215.8 88.8,216.0 90.1,216.2 91.4,216.5 92.6,216.7 93.9,216.9 95.2,217.1 96.5,217.2 97.8,217.4 99.0,217.5 100.3,217.7 101.6,217.8 102.9,217.9 104.2,218.0 105.4,218.1 106.7,218.2 108.0,218.2 109.3,218.3 110.6,218.3 111.8,218.3 113.1,218.4 114.4,218.4 115.7,218.3 116.9,218.3 118.2,218.3 119.5,218.2 120.8,218.2 122.1,218.1 123.3,218.0 124.6,217.9 125.9,217.8 127.2,217.7 128.5,217.5 129.7,217.4 131.0,217.2 132.3,217.0 133.6,216.9 134.9,216.7 136.1,216.5 137.4,216.2 138.7,216.0 140.0,215.7 141.3,215.5 142.5,215.2 143.8,214.9 145.1,214.6 146.4,214.3 147.6,214.0 148.9,213.7 150.2,213.3 151.5,213.0 152.8,212.6 154.0,212.2 155.3,211.8 156.6,211.4 157.9,211.0 159.2,210.5 160.4,210.1 161.7,209.6 163.0,209.2 164.3,208.7 165.6,208.2 166.8,207.7 168.1,207.2 169.4,206.6 170.7,206.1 171.9,205.5 173.2,205.0 174.5,204.4 175.8,203.8 177.1,203.2 178.3,202.6 179.6,201.9 180.9,201.3 182.2,200.6 183.5,200.0 184.7,199.3 186.0,198.6 187.3,197.9 188.6,197.2 189.9,196.4 191.1,195.7 192.4,194.9 193.7,194.2 195.0,193.4 196.3,192.6 197.5,191.8 198.8,191.0 200.1,190.1 201.4,189.3 202.6,188.4 203.9,187.6 205.2,186.7 206.5,185.8 207.8,184.9 209.0,184.0 210.3,183.1 211.6,182.1 212.9,181.2 214.2,180.2 215.4,179.2 216.7,178.2 218.0,177.2 219.3,176.2 220.6,175.2 221.8,174.2 223.1,173.1 224.4,172.0 225.7,171.0 226.9,169.9 228.2,168.8 229.5,167.7 230.8,166.5 232.1,165.4 233.3,164.2 234.6,163.1 235.9,161.9 237.2,160.7 238.5,159.5 239.7,158.3 241.0,157.1 242.3,155.8 243.6,154.6 244.9,153.3 246.1,152.0 247.4,150.8 248.7,149.5 250.0,148.1 251.2,146.8 252.5,145.5 253.8,144.1 255.1,142.8 256.4,141.4 257.6,140.0 258.9,138.6 260.2,137.2 261.5,135.8 262.8,134.4 264.0,132.9 265.3,131.4 266.6,130.0 267.9,128.5 269.2,127.0 270.4,125.5 271.7,124.0 273.0,122.4 274.3,120.9 275.6,119.3 276.8,117.7 278.1,116.2 279.4,114.6 280.7,113.0 281.9,111.3 283.2,109.7 284.5,108.1 285.8,106.4 287.1,104.7 288.3,103.0 289.6,101.3 290.9,99.6 292.2,97.9 293.5,96.2 294.7,94.4 296.0,92.7 297.3,90.9 298.6,89.1 299.9,87.3 301.1,85.5 302.4,83.7 303.7,81.9 305.0,80.0 306.2,78.2 307.5,76.3 308.8,74.4 310.1,72.5 311.4,70.6 312.6,68.7 313.9,66.8 315.2,64.8 316.5,62.9 317.8,60.9 319.0,58.9 320.3,56.9 321.6,54.9 322.9,52.9 324.2,50.9 325.4,48.9 326.7,46.8 328.0,44.7 329.3,42.7 330.6,40.6 331.8,38.5 333.1,36.3 334.4,34.2 335.7,32.1 336.9,29.9 338.2,27.8 339.5,25.6 340.8,23.4 342.1,21.2 343.3,19.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"77.6,273.8 78.8,273.0 80.1,272.1 81.3,271.3 82.6,270.4 83.8,269.6 85.0,268.7 86.3,267.9 87.5,267.1 88.8,266.2 90.0,265.4 91.3,264.5 92.5,263.7 93.7,262.8 95.0,262.0 96.2,261.1 97.5,260.3 98.7,259.4 99.9,258.6 101.2,257.7 102.4,256.9 103.7,256.0 104.9,255.2 106.2,254.3 107.4,253.5 108.6,252.6 109.9,251.8 111.1,250.9 112.4,250.1 113.6,249.3 114.8,248.4 116.1,247.6 117.3,246.7 118.6,245.9 119.8,245.0 121.1,244.2 122.3,243.3 123.5,242.5 124.8,241.6 126.0,240.8 127.3,239.9 128.5,239.1 129.7,238.2 131.0,237.4 132.2,236.5 133.5,235.7 134.7,234.8 135.9,234.0 137.2,233.1 138.4,232.3 139.7,231.5 140.9,230.6 142.2,229.8 143.4,228.9 144.6,228.1 145.9,227.2 147.1,226.4 148.4,225.5 149.6,224.7 150.8,223.8 152.1,223.0 153.3,222.1 154.6,221.3 155.8,220.4 157.1,219.6 158.3,218.7 159.5,217.9 160.8,217.0 162.0,216.2 163.3,215.3 164.5,214.5 165.7,213.7 167.0,212.8 168.2,212.0 169.5,211.1 170.7,210.3 171.9,209.4 173.2,208.6 174.4,207.7 175.7,206.9 176.9,206.0 178.2,205.2 179.4,204.3 180.6,203.5 181.9,202.6 183.1,201.8 184.4,200.9 185.6,200.1 186.8,199.2 188.1,198.4 189.3,197.5 190.6,196.7 191.8,195.9 193.1,195.0 194.3,194.2 195.5,193.3 196.8,192.5 198.0,191.6 199.3,190.8 200.5,189.9 201.7,189.1 203.0,188.2 204.2,187.4 205.5,186.5 206.7,185.7 208.0,184.8 209.2,184.0 210.4,183.1 211.7,182.3 212.9,181.4 214.2,180.6 215.4,179.7 216.6,178.9 217.9,178.1 219.1,177.2 220.4,176.4 221.6,175.5 222.8,174.7 224.1,173.8 225.3,173.0 226.6,172.1 227.8,171.3 229.1,170.4 230.3,169.6 231.5,168.7 232.8,167.9 234.0,167.0 235.3,166.2 236.5,165.3 237.7,164.5 239.0,163.6 240.2,162.8 241.5,161.9 242.7,161.1 244.0,160.3 245.2,159.4 246.4,158.6 247.7,157.7 248.9,156.9 250.2,156.0 251.4,155.2 252.6,154.3 253.9,153.5 255.1,152.6 256.4,151.8 257.6,150.9 258.8,150.1 260.1,149.2 261.3,148.4 262.6,147.5 263.8,146.7 265.1,145.8 266.3,145.0 267.5,144.1 268.8,143.3 270.0,142.4 271.3,141.6 272.5,140.8 273.7,139.9 275.0,139.1 276.2,138.2 277.5,137.4 278.7,136.5 280.0,135.7 281.2,134.8 282.4,134.0 283.7,133.1 284.9,132.3 286.2,131.4 287.4,130.6 288.6,129.7 289.9,128.9 291.1,128.0 292.4,127.2 293.6,126.3 294.9,125.5 296.1,124.6 297.3,123.8 298.6,123.0 299.8,122.1 301.1,121.3 302.3,120.4 303.5,119.6 304.8,118.7 306.0,117.9 307.3,117.0 308.5,116.2 309.7,115.3 311.0,114.5 312.2,113.6 313.5,112.8 314.7,111.9 316.0,111.1 317.2,110.2 318.4,109.4 319.7,108.5 320.9,107.7 322.2,106.8 323.4,106.0 324.6,105.2 325.9,104.3 327.1,103.5 328.4,102.6 329.6,101.8 330.9,100.9 332.1,100.1 333.3,99.2 334.6,98.4 335.8,97.5 337.1,96.7 338.3,95.8 339.5,95.0 340.8,94.1 342.0,93.3 343.3,92.4 344.5,91.6 345.7,90.7 347.0,89.9 348.2,89.0 349.5,88.2 350.7,87.4 352.0,86.5 353.2,85.7 354.4,84.8 355.7,84.0 356.9,83.1 358.2,82.3 359.4,81.4 360.6,80.6 361.9,79.7 363.1,78.9 364.4,78.0 365.6,77.2 366.9,76.3 368.1,75.5 369.3,74.6 370.6,73.8 371.8,72.9 373.1,72.1 374.3,71.2 375.5,70.4\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"113.7\" cy=\"218.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"103.7\" y=\"210.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"204.0\" cy=\"187.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"214.0\" y=\"203.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><circle cx=\"294.3\" cy=\"95.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"284.3\" y=\"89.1\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><rect x=\"58.6\" y=\"228.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"152.9\" y=\"255.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"198.0\" y=\"255.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"243.1\" y=\"255.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"288.3\" y=\"255.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"333.4\" y=\"255.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"68.6\" y=\"240.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"158.9\" y=\"267.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"204.0\" y=\"267.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"249.1\" y=\"267.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"294.3\" y=\"267.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"339.4\" y=\"267.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"105.7\" y=\"284.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"105.7\" y=\"192.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"105.7\" y=\"161.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"105.7\" y=\"130.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"105.7\" y=\"99.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"105.7\" y=\"68.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"105.7\" y=\"37.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"370.0\" y=\"240.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"122.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span><p>a) Bestäm lutningen för sekanten genom \\(A\\) och \\(B\\).</p><p>b) Beräkna lutningen för sekanten genom \\(P\\) och \\(B\\).</p><p>c) Bestäm tangentens lutning i \\(P\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(A\\) och \\(B\\) i rutnätet</p><p>\\(A=(0,\\,1)\\) och \\(B=(4,\\,5)\\)</p></li><li><p class=\"facit-rubrik\">Lutningen genom två punkter: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{5-1}{4-0}=\\frac{4}{4}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 1.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(P\\) och \\(B\\) i rutnätet</p><p>\\(P=(2,\\,2)\\) och \\(B=(4,\\,5)\\)</p></li><li><p class=\"facit-rubrik\">Lutningen genom två punkter: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{5-2}{4-2}=\\frac{3}{2}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 1,5.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj två punkter på tangenten där den går genom rutkryss</p><p>Tangenten går genom \\((0,\\,0)\\) och \\((4,\\,4)\\).</p></li><li><p class=\"facit-rubrik\">Lutningen genom två punkter: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{4-0}{4-0}=1\\]</div></li><li><p class=\"facit-rubrik\">Tangenten i \\(P\\) är parallell med sekanten genom \\(A\\) och \\(B\\)</p><p>Båda har lutningen 1. Sekanten genom \\(P\\) och \\(B\\) är brantare, eftersom grafen blir brantare till höger om \\(P\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är 1.</p></div></div></div></div>",
+    "ledtrad": "<p>Lutningen är ändringen i y delat med ändringen i x mellan två punkter.</p>",
     "rättSvar": [
-      3,
-      6.3,
-      "3h+6",
-      6
+      1,
+      1.5,
+      1
     ],
     "svarFormat": [
       "numeriskt",
       "numeriskt",
-      "uttryck",
       "numeriskt"
     ],
     "tolerans": [
       1e-09,
       1e-09,
-      null,
       1e-09
     ],
     "svarstyp": "flera_delar",
@@ -127131,148 +126777,43 @@ window.BANKMATO1 = [
     "svarEtiketter": [
       "a",
       "b",
-      "c",
-      "d"
+      "c"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=3x^2-2\\).</p>",
+    "spelIntro": "<p>Figuren visar grafen till funktionen \\(f\\) och tangenten till grafen i punkten \\(P\\). Punkterna \\(A\\), \\(P\\) och \\(B\\) ligger på grafen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 320\" width=\"380\" height=\"320\" role=\"img\" aria-label=\"Grafen till f med punkterna A = (0, 1), P = (2, 2) och B = (4, 5) och den orange tangenten y = x i P\" style=\"max-width:100%;height:auto\"><title>Grafen till f med punkterna A = (0, 1), P = (2, 2) och B = (4, 5) och den orange tangenten y = x i P</title><rect width=\"380\" height=\"320\" fill=\"#fff\"/><line x1=\"68.6\" y1=\"280.0\" x2=\"68.6\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"113.7\" y1=\"280.0\" x2=\"113.7\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"158.9\" y1=\"280.0\" x2=\"158.9\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"204.0\" y1=\"280.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"249.1\" y1=\"280.0\" x2=\"249.1\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"294.3\" y1=\"280.0\" x2=\"294.3\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"339.4\" y1=\"280.0\" x2=\"339.4\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"362.0\" y2=\"280.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"249.2\" x2=\"362.0\" y2=\"249.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"218.4\" x2=\"362.0\" y2=\"218.4\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"187.5\" x2=\"362.0\" y2=\"187.5\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"156.7\" x2=\"362.0\" y2=\"156.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"125.9\" x2=\"362.0\" y2=\"125.9\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"95.1\" x2=\"362.0\" y2=\"95.1\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"64.2\" x2=\"362.0\" y2=\"64.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"33.4\" x2=\"362.0\" y2=\"33.4\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"249.2\" x2=\"363.0\" y2=\"249.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,249.2 363.0,253.2 363.0,245.1\" fill=\"#203746\"/><line x1=\"113.7\" y1=\"280.0\" x2=\"113.7\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"113.7,8.0 117.8,17.0 109.7,17.0\" fill=\"#203746\"/><line x1=\"68.6\" y1=\"245.2\" x2=\"68.6\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"113.7\" y1=\"245.2\" x2=\"113.7\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"158.9\" y1=\"245.2\" x2=\"158.9\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"204.0\" y1=\"245.2\" x2=\"204.0\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"249.1\" y1=\"245.2\" x2=\"249.1\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"294.3\" y1=\"245.2\" x2=\"294.3\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"339.4\" y1=\"245.2\" x2=\"339.4\" y2=\"253.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"280.0\" x2=\"117.7\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"249.2\" x2=\"117.7\" y2=\"249.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"218.4\" x2=\"117.7\" y2=\"218.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"187.5\" x2=\"117.7\" y2=\"187.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"156.7\" x2=\"117.7\" y2=\"156.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"125.9\" x2=\"117.7\" y2=\"125.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"95.1\" x2=\"117.7\" y2=\"95.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"64.2\" x2=\"117.7\" y2=\"64.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"109.7\" y1=\"33.4\" x2=\"117.7\" y2=\"33.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"88.7\" y=\"272.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"179.5\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"148.7\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"117.9\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"87.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"56.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"96.2\" y=\"25.4\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"41.5,198.6 42.8,199.3 44.0,200.0 45.3,200.7 46.6,201.3 47.9,202.0 49.2,202.6 50.4,203.2 51.7,203.8 53.0,204.4 54.3,205.0 55.6,205.6 56.8,206.1 58.1,206.7 59.4,207.2 60.7,207.7 62.0,208.2 63.2,208.7 64.5,209.2 65.8,209.7 67.1,210.1 68.3,210.6 69.6,211.0 70.9,211.4 72.2,211.8 73.5,212.2 74.7,212.6 76.0,213.0 77.3,213.3 78.6,213.7 79.9,214.0 81.1,214.3 82.4,214.6 83.7,214.9 85.0,215.2 86.3,215.5 87.5,215.8 88.8,216.0 90.1,216.2 91.4,216.5 92.6,216.7 93.9,216.9 95.2,217.1 96.5,217.2 97.8,217.4 99.0,217.5 100.3,217.7 101.6,217.8 102.9,217.9 104.2,218.0 105.4,218.1 106.7,218.2 108.0,218.2 109.3,218.3 110.6,218.3 111.8,218.3 113.1,218.4 114.4,218.4 115.7,218.3 116.9,218.3 118.2,218.3 119.5,218.2 120.8,218.2 122.1,218.1 123.3,218.0 124.6,217.9 125.9,217.8 127.2,217.7 128.5,217.5 129.7,217.4 131.0,217.2 132.3,217.0 133.6,216.9 134.9,216.7 136.1,216.5 137.4,216.2 138.7,216.0 140.0,215.7 141.3,215.5 142.5,215.2 143.8,214.9 145.1,214.6 146.4,214.3 147.6,214.0 148.9,213.7 150.2,213.3 151.5,213.0 152.8,212.6 154.0,212.2 155.3,211.8 156.6,211.4 157.9,211.0 159.2,210.5 160.4,210.1 161.7,209.6 163.0,209.2 164.3,208.7 165.6,208.2 166.8,207.7 168.1,207.2 169.4,206.6 170.7,206.1 171.9,205.5 173.2,205.0 174.5,204.4 175.8,203.8 177.1,203.2 178.3,202.6 179.6,201.9 180.9,201.3 182.2,200.6 183.5,200.0 184.7,199.3 186.0,198.6 187.3,197.9 188.6,197.2 189.9,196.4 191.1,195.7 192.4,194.9 193.7,194.2 195.0,193.4 196.3,192.6 197.5,191.8 198.8,191.0 200.1,190.1 201.4,189.3 202.6,188.4 203.9,187.6 205.2,186.7 206.5,185.8 207.8,184.9 209.0,184.0 210.3,183.1 211.6,182.1 212.9,181.2 214.2,180.2 215.4,179.2 216.7,178.2 218.0,177.2 219.3,176.2 220.6,175.2 221.8,174.2 223.1,173.1 224.4,172.0 225.7,171.0 226.9,169.9 228.2,168.8 229.5,167.7 230.8,166.5 232.1,165.4 233.3,164.2 234.6,163.1 235.9,161.9 237.2,160.7 238.5,159.5 239.7,158.3 241.0,157.1 242.3,155.8 243.6,154.6 244.9,153.3 246.1,152.0 247.4,150.8 248.7,149.5 250.0,148.1 251.2,146.8 252.5,145.5 253.8,144.1 255.1,142.8 256.4,141.4 257.6,140.0 258.9,138.6 260.2,137.2 261.5,135.8 262.8,134.4 264.0,132.9 265.3,131.4 266.6,130.0 267.9,128.5 269.2,127.0 270.4,125.5 271.7,124.0 273.0,122.4 274.3,120.9 275.6,119.3 276.8,117.7 278.1,116.2 279.4,114.6 280.7,113.0 281.9,111.3 283.2,109.7 284.5,108.1 285.8,106.4 287.1,104.7 288.3,103.0 289.6,101.3 290.9,99.6 292.2,97.9 293.5,96.2 294.7,94.4 296.0,92.7 297.3,90.9 298.6,89.1 299.9,87.3 301.1,85.5 302.4,83.7 303.7,81.9 305.0,80.0 306.2,78.2 307.5,76.3 308.8,74.4 310.1,72.5 311.4,70.6 312.6,68.7 313.9,66.8 315.2,64.8 316.5,62.9 317.8,60.9 319.0,58.9 320.3,56.9 321.6,54.9 322.9,52.9 324.2,50.9 325.4,48.9 326.7,46.8 328.0,44.7 329.3,42.7 330.6,40.6 331.8,38.5 333.1,36.3 334.4,34.2 335.7,32.1 336.9,29.9 338.2,27.8 339.5,25.6 340.8,23.4 342.1,21.2 343.3,19.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"77.6,273.8 78.8,273.0 80.1,272.1 81.3,271.3 82.6,270.4 83.8,269.6 85.0,268.7 86.3,267.9 87.5,267.1 88.8,266.2 90.0,265.4 91.3,264.5 92.5,263.7 93.7,262.8 95.0,262.0 96.2,261.1 97.5,260.3 98.7,259.4 99.9,258.6 101.2,257.7 102.4,256.9 103.7,256.0 104.9,255.2 106.2,254.3 107.4,253.5 108.6,252.6 109.9,251.8 111.1,250.9 112.4,250.1 113.6,249.3 114.8,248.4 116.1,247.6 117.3,246.7 118.6,245.9 119.8,245.0 121.1,244.2 122.3,243.3 123.5,242.5 124.8,241.6 126.0,240.8 127.3,239.9 128.5,239.1 129.7,238.2 131.0,237.4 132.2,236.5 133.5,235.7 134.7,234.8 135.9,234.0 137.2,233.1 138.4,232.3 139.7,231.5 140.9,230.6 142.2,229.8 143.4,228.9 144.6,228.1 145.9,227.2 147.1,226.4 148.4,225.5 149.6,224.7 150.8,223.8 152.1,223.0 153.3,222.1 154.6,221.3 155.8,220.4 157.1,219.6 158.3,218.7 159.5,217.9 160.8,217.0 162.0,216.2 163.3,215.3 164.5,214.5 165.7,213.7 167.0,212.8 168.2,212.0 169.5,211.1 170.7,210.3 171.9,209.4 173.2,208.6 174.4,207.7 175.7,206.9 176.9,206.0 178.2,205.2 179.4,204.3 180.6,203.5 181.9,202.6 183.1,201.8 184.4,200.9 185.6,200.1 186.8,199.2 188.1,198.4 189.3,197.5 190.6,196.7 191.8,195.9 193.1,195.0 194.3,194.2 195.5,193.3 196.8,192.5 198.0,191.6 199.3,190.8 200.5,189.9 201.7,189.1 203.0,188.2 204.2,187.4 205.5,186.5 206.7,185.7 208.0,184.8 209.2,184.0 210.4,183.1 211.7,182.3 212.9,181.4 214.2,180.6 215.4,179.7 216.6,178.9 217.9,178.1 219.1,177.2 220.4,176.4 221.6,175.5 222.8,174.7 224.1,173.8 225.3,173.0 226.6,172.1 227.8,171.3 229.1,170.4 230.3,169.6 231.5,168.7 232.8,167.9 234.0,167.0 235.3,166.2 236.5,165.3 237.7,164.5 239.0,163.6 240.2,162.8 241.5,161.9 242.7,161.1 244.0,160.3 245.2,159.4 246.4,158.6 247.7,157.7 248.9,156.9 250.2,156.0 251.4,155.2 252.6,154.3 253.9,153.5 255.1,152.6 256.4,151.8 257.6,150.9 258.8,150.1 260.1,149.2 261.3,148.4 262.6,147.5 263.8,146.7 265.1,145.8 266.3,145.0 267.5,144.1 268.8,143.3 270.0,142.4 271.3,141.6 272.5,140.8 273.7,139.9 275.0,139.1 276.2,138.2 277.5,137.4 278.7,136.5 280.0,135.7 281.2,134.8 282.4,134.0 283.7,133.1 284.9,132.3 286.2,131.4 287.4,130.6 288.6,129.7 289.9,128.9 291.1,128.0 292.4,127.2 293.6,126.3 294.9,125.5 296.1,124.6 297.3,123.8 298.6,123.0 299.8,122.1 301.1,121.3 302.3,120.4 303.5,119.6 304.8,118.7 306.0,117.9 307.3,117.0 308.5,116.2 309.7,115.3 311.0,114.5 312.2,113.6 313.5,112.8 314.7,111.9 316.0,111.1 317.2,110.2 318.4,109.4 319.7,108.5 320.9,107.7 322.2,106.8 323.4,106.0 324.6,105.2 325.9,104.3 327.1,103.5 328.4,102.6 329.6,101.8 330.9,100.9 332.1,100.1 333.3,99.2 334.6,98.4 335.8,97.5 337.1,96.7 338.3,95.8 339.5,95.0 340.8,94.1 342.0,93.3 343.3,92.4 344.5,91.6 345.7,90.7 347.0,89.9 348.2,89.0 349.5,88.2 350.7,87.4 352.0,86.5 353.2,85.7 354.4,84.8 355.7,84.0 356.9,83.1 358.2,82.3 359.4,81.4 360.6,80.6 361.9,79.7 363.1,78.9 364.4,78.0 365.6,77.2 366.9,76.3 368.1,75.5 369.3,74.6 370.6,73.8 371.8,72.9 373.1,72.1 374.3,71.2 375.5,70.4\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"113.7\" cy=\"218.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"103.7\" y=\"210.4\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">A</text><circle cx=\"204.0\" cy=\"187.5\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"214.0\" y=\"203.5\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">P</text><circle cx=\"294.3\" cy=\"95.1\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"284.3\" y=\"89.1\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">B</text><rect x=\"58.6\" y=\"228.2\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"152.9\" y=\"255.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"198.0\" y=\"255.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"243.1\" y=\"255.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"288.3\" y=\"255.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"333.4\" y=\"255.2\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"68.6\" y=\"240.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"158.9\" y=\"267.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"204.0\" y=\"267.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"249.1\" y=\"267.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"294.3\" y=\"267.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"339.4\" y=\"267.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"105.7\" y=\"284.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"105.7\" y=\"192.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"105.7\" y=\"161.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"105.7\" y=\"130.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"105.7\" y=\"99.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"105.7\" y=\"68.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"105.7\" y=\"37.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><text x=\"370.0\" y=\"240.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"122.7\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text></svg></span>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Beräkna lutningen för sekanten genom punkterna på grafen där \\(x=-1\\) och \\(x=2\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(-1)=1\\\\&f(2)=10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{10-1}{2-(-1)}\\\\&=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(3\\).</p></div>",
-        "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
+        "fraga": "Bestäm lutningen för sekanten genom \\(A\\) och \\(B\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(A\\) och \\(B\\) i rutnätet</p><p>\\(A=(0,\\,1)\\) och \\(B=(4,\\,5)\\)</p></li><li><p class=\"facit-rubrik\">Lutningen genom två punkter: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{5-1}{4-0}=\\frac{4}{4}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 1.</p></div>",
+        "ledtrad": "<p>Hur mycket ökar \\(y\\) när du går från \\(A\\) till \\(B\\), och hur mycket ökar \\(x\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
+        "traningsniva": 1,
+        "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "fraga": "Bestäm lutningen för sekanten mellan \\(x=1\\) och \\(x=1{,}1\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1)=1\\\\&f(1{,}1)=1{,}63\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{1{,}63-1}{0{,}1}\\\\&=6{,}3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(6{,}3\\).</p></div>",
-        "ledtrad": "<p>Skillnaden i x är bara 0,1. Var noga med decimalerna i f-värdena.</p>",
+        "fraga": "Beräkna lutningen för sekanten genom \\(P\\) och \\(B\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(P\\) och \\(B\\) i rutnätet</p><p>\\(P=(2,\\,2)\\) och \\(B=(4,\\,5)\\)</p></li><li><p class=\"facit-rubrik\">Lutningen genom två punkter: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{5-2}{4-2}=\\frac{3}{2}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sekantens lutning är 1,5.</p></div>",
+        "ledtrad": "<p>Punkten \\(P\\) ligger där \\(x=2\\). Vilket \\(y\\)-värde har den?</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
+        "traningsniva": 1,
+        "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "fraga": "Förenkla ändringskvoten \\(\\dfrac{f(1+h)-f(1)}{h}\\), där \\(h\\ne0\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(1+h)\\)</p><div class=\"facit-matte\">\\[f(1+h)=3h^2+6h+1\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(1)=1\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{3h^2+6h}{h}=3h+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3h+6\\)</p></div>",
-        "ledtrad": "<p>Sätt in 1 + h i stället för x och utveckla. Varje term i täljaren ska innehålla h innan du delar.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "arbetsinsats": 2
-      },
-      {
-        "etikett": "d",
-        "fraga": "Bestäm tangentens lutning i punkten där \\(x=1\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(1+h)-f(1)}{h}\\\\&=3h+6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(3h+6)=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(6\\).</p></div>",
-        "ledtrad": "<p>Förenkla ändringskvoten och låt h gå mot noll.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "arbetsinsats": 2
-      }
-    ]
-  },
-  {
-    "id": "1.1074",
-    "kap": 1,
-    "omr": "tangent_sekant",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "familj": "Sekant, tangent och gränsvärde",
-    "niva": "C",
-    "poang": "2/2/0",
-    "traningsniva": 3,
-    "arbetsinsats": 3,
-    "formaga": [
-      "begrepp",
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "spel": true,
-    "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-x^2+6x\\).</p><p>a) Beräkna lutningen för sekanten genom punkterna på grafen där \\(x=1\\) och \\(x=5\\).</p><p>b) Bestäm lutningen för sekanten mellan \\(x=2\\) och \\(x=2{,}1\\).</p><p>c) Förenkla ändringskvoten \\(\\dfrac{f(2+h)-f(2)}{h}\\), där \\(h\\ne0\\).</p><p>d) Vilken lutning har tangenten i punkten där \\(x=2\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1)=5\\\\&f(5)=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{5-5}{5-1}=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(0\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2)=8\\\\&f(2{,}1)=8{,}19\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{8{,}19-8}{0{,}1}\\\\&=1{,}9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(1{,}9\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(2+h)\\)</p><div class=\"facit-matte\">\\[f(2+h)=-h^2+2h+8\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(2)=8\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{-h^2+2h}{h}=-h+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-h+2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(2+h)-f(2)}{h}\\\\&=-h+2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(-h+2)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(2\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
-    "rättSvar": [
-      0,
-      1.9,
-      "-h+2",
-      2
-    ],
-    "svarFormat": [
-      "numeriskt",
-      "numeriskt",
-      "uttryck",
-      "numeriskt"
-    ],
-    "tolerans": [
-      1e-09,
-      1e-09,
-      null,
-      1e-09
-    ],
-    "svarstyp": "flera_delar",
-    "svarsstruktur": "ordnad",
-    "svarEtiketter": [
-      "a",
-      "b",
-      "c",
-      "d"
-    ],
-    "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-x^2+6x\\).</p>",
-    "spelDelar": [
-      {
-        "etikett": "a",
-        "fraga": "Beräkna lutningen för sekanten genom punkterna på grafen där \\(x=1\\) och \\(x=5\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1)=5\\\\&f(5)=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{5-5}{5-1}=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(0\\).</p></div>",
-        "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
+        "fraga": "Bestäm tangentens lutning i \\(P\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj två punkter på tangenten där den går genom rutkryss</p><p>Tangenten går genom \\((0,\\,0)\\) och \\((4,\\,4)\\).</p></li><li><p class=\"facit-rubrik\">Lutningen genom två punkter: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{4-0}{4-0}=1\\]</div></li><li><p class=\"facit-rubrik\">Tangenten i \\(P\\) är parallell med sekanten genom \\(A\\) och \\(B\\)</p><p>Båda har lutningen 1. Sekanten genom \\(P\\) och \\(B\\) är brantare, eftersom grafen blir brantare till höger om \\(P\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är 1.</p></div>",
+        "ledtrad": "<p>Läs inte av på kurvan. Leta upp två rutkryss som tangenten går rakt igenom.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
-      },
-      {
-        "etikett": "b",
-        "fraga": "Bestäm lutningen för sekanten mellan \\(x=2\\) och \\(x=2{,}1\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2)=8\\\\&f(2{,}1)=8{,}19\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{8{,}19-8}{0{,}1}\\\\&=1{,}9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(1{,}9\\).</p></div>",
-        "ledtrad": "<p>Skillnaden i x är bara 0,1. Var noga med decimalerna i f-värdena.</p>",
-        "niva": "E",
-        "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
-      },
-      {
-        "etikett": "c",
-        "fraga": "Förenkla ändringskvoten \\(\\dfrac{f(2+h)-f(2)}{h}\\), där \\(h\\ne0\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(2+h)\\)</p><div class=\"facit-matte\">\\[f(2+h)=-h^2+2h+8\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(2)=8\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{-h^2+2h}{h}=-h+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-h+2\\)</p></div>",
-        "ledtrad": "<p>Sätt in 2 + h i stället för x och utveckla. Varje term i täljaren ska innehålla h innan du delar.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "arbetsinsats": 2
-      },
-      {
-        "etikett": "d",
-        "fraga": "Vilken lutning har tangenten i punkten där \\(x=2\\)?",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(2+h)-f(2)}{h}\\\\&=-h+2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(-h+2)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(2\\).</p></div>",
-        "ledtrad": "<p>Förenkla ändringskvoten och låt h gå mot noll.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "ändrad": "ma3 mallkloner 2026-12-16"
   },
   {
     "id": "1.1075",
@@ -127289,20 +126830,21 @@ window.BANKMATO1 = [
     "arbetsinsats": 3,
     "formaga": [
       "begrepp",
-      "procedur"
+      "procedur",
+      "modellering"
     ],
     "miniräknare": true,
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^2+3x+1\\).</p><p>a) Bestäm lutningen för sekanten genom punkterna på grafen där \\(x=-2\\) och \\(x=1\\).</p><p>b) Beräkna lutningen för sekanten mellan \\(x=1\\) och \\(x=1{,}1\\).</p><p>c) Förenkla ändringskvoten \\(\\dfrac{f(1+h)-f(1)}{h}\\), där \\(h\\ne0\\).</p><p>d) Bestäm tangentens lutning i punkten där \\(x=1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(-2)=3\\\\&f(1)=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{6-3}{1-(-2)}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(1\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1)=6\\\\&f(1{,}1)=6{,}72\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{6{,}72-6}{0{,}1}\\\\&=7{,}2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(7{,}2\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(1+h)\\)</p><div class=\"facit-matte\">\\[f(1+h)=2h^2+7h+6\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(1)=6\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{2h^2+7h}{h}=2h+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2h+7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(1+h)-f(1)}{h}\\\\&=2h+7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(2h+7)=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(7\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
+    "t": "<p>Lina cyklar nedför en lång backe. Efter \\(t\\) sekunder har hon cyklat \\(s(t)=t^2+2t\\) meter, där \\(0\\le t\\le6\\).</p><p>a) Beräkna Linas medelhastighet under de fyra första sekunderna.</p><p>b) Beräkna medelhastigheten mellan \\(t=4\\) och \\(t=4{,}1\\).</p><p>c) Teckna och förenkla ett uttryck för medelhastigheten mellan \\(t=4\\) och \\(t=4+h\\), där \\(h\\ne0\\).</p><p>d) Bestäm Linas hastighet när \\(t=4\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan efter 0 och 4 sekunder</p><div class=\"facit-matte\">\\[s(0)=0\\qquad s(4)=4^2+2\\cdot4=24\\]</div></li><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\bar v=\\dfrac{s(b)-s(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\bar v=\\frac{24-0}{4-0}=6\\text{ m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är 6 m/s.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan efter 4 och 4,1 sekunder</p><div class=\"facit-matte\">\\[s(4)=24\\qquad s(4{,}1)=4{,}1^2+2\\cdot4{,}1=16{,}81+8{,}2=25{,}01\\]</div></li><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\bar v=\\dfrac{s(b)-s(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\bar v=\\frac{25{,}01-24}{0{,}1}=\\frac{1{,}01}{0{,}1}=10{,}1\\text{ m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är 10,1 m/s.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(4+h\\) i \\(s(t)\\)</p><div class=\"facit-matte\">\\[s(4+h)=(4+h)^2+2(4+h)=16+8h+h^2+8+2h=24+10h+h^2\\]</div></li><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\bar v=\\dfrac{s(b)-s(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\bar v=\\frac{s(4+h)-s(4)}{h}=\\frac{10h+h^2}{h}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(h\\) i täljaren och förkorta</p><div class=\"facit-matte\">\\[\\frac{h(10+h)}{h}=h+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är \\(h+10\\) m/s.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är gränsvärdet av medelhastigheten när tidsintervallet krymper</p><div class=\"facit-matte\">\\[v(4)=\\lim_{h\\to0}(h+10)=10\\text{ m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Medelhastigheten mellan 4 och 4,1 sekunder var 10,1 m/s, alltså nära 10 m/s. 10 m/s är 36 km/h, en rimlig fart nedför en backe.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är 10 m/s.</p></div></div></div></div>",
+    "ledtrad": "<p>Medelhastigheten är sträckan delat med tiden. Det är lutningen för en sekant till grafen till s.</p>",
     "rättSvar": [
-      1,
-      7.2,
-      "2h+7",
-      7
+      6,
+      10.1,
+      "h+10",
+      10
     ],
     "svarFormat": [
       "numeriskt",
@@ -127324,129 +126866,40 @@ window.BANKMATO1 = [
       "c",
       "d"
     ],
-    "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x^2+3x+1\\).</p>",
-    "spelDelar": [
-      {
-        "etikett": "a",
-        "fraga": "Bestäm lutningen för sekanten genom punkterna på grafen där \\(x=-2\\) och \\(x=1\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(-2)=3\\\\&f(1)=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{6-3}{1-(-2)}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(1\\).</p></div>",
-        "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
-        "niva": "E",
-        "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
-      },
-      {
-        "etikett": "b",
-        "fraga": "Beräkna lutningen för sekanten mellan \\(x=1\\) och \\(x=1{,}1\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(1)=6\\\\&f(1{,}1)=6{,}72\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{6{,}72-6}{0{,}1}\\\\&=7{,}2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(7{,}2\\).</p></div>",
-        "ledtrad": "<p>Skillnaden i x är bara 0,1. Var noga med decimalerna i f-värdena.</p>",
-        "niva": "E",
-        "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
-      },
-      {
-        "etikett": "c",
-        "fraga": "Förenkla ändringskvoten \\(\\dfrac{f(1+h)-f(1)}{h}\\), där \\(h\\ne0\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(1+h)\\)</p><div class=\"facit-matte\">\\[f(1+h)=2h^2+7h+6\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(1)=6\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{2h^2+7h}{h}=2h+7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2h+7\\)</p></div>",
-        "ledtrad": "<p>Sätt in 1 + h i stället för x och utveckla. Varje term i täljaren ska innehålla h innan du delar.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "arbetsinsats": 2
-      },
-      {
-        "etikett": "d",
-        "fraga": "Bestäm tangentens lutning i punkten där \\(x=1\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(1+h)-f(1)}{h}\\\\&=2h+7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(2h+7)=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(7\\).</p></div>",
-        "ledtrad": "<p>Förenkla ändringskvoten och låt h gå mot noll.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "arbetsinsats": 2
-      }
-    ]
-  },
-  {
-    "id": "1.1076",
-    "kap": 1,
-    "omr": "tangent_sekant",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "familj": "Sekant, tangent och gränsvärde",
-    "niva": "C",
-    "poang": "2/2/0",
-    "traningsniva": 3,
-    "arbetsinsats": 3,
-    "formaga": [
-      "begrepp",
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "spel": true,
-    "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+5\\).</p><p>a) Beräkna lutningen för sekanten genom punkterna på grafen där \\(x=2\\) och \\(x=6\\).</p><p>b) Bestäm lutningen för sekanten mellan \\(x=3\\) och \\(x=3{,}1\\).</p><p>c) Förenkla ändringskvoten \\(\\dfrac{f(3+h)-f(3)}{h}\\), där \\(h\\ne0\\).</p><p>d) Använd ändringskvoten och bestäm tangentens lutning i punkten där \\(x=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2)=9\\\\&f(6)=41\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{41-9}{6-2}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(8\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(3)=14\\\\&f(3{,}1)=14{,}61\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{14{,}61-14}{0{,}1}\\\\&=6{,}1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(6{,}1\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(3+h)\\)</p><div class=\"facit-matte\">\\[f(3+h)=h^2+6h+14\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(3)=14\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{h^2+6h}{h}=h+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h+6\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(3+h)-f(3)}{h}\\\\&=h+6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(h+6)=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(6\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
-    "rättSvar": [
-      8,
-      6.1,
-      "h+6",
-      6
-    ],
-    "svarFormat": [
-      "numeriskt",
-      "numeriskt",
-      "uttryck",
-      "numeriskt"
-    ],
-    "tolerans": [
-      1e-09,
-      1e-09,
+    "svarEnhet": [
+      "m/s",
+      "m/s",
       null,
-      1e-09
-    ],
-    "svarstyp": "flera_delar",
-    "svarsstruktur": "ordnad",
-    "svarEtiketter": [
-      "a",
-      "b",
-      "c",
-      "d"
+      "m/s"
     ],
     "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2+5\\).</p>",
+    "spelIntro": "<p>Lina cyklar nedför en lång backe. Efter \\(t\\) sekunder har hon cyklat \\(s(t)=t^2+2t\\) meter, där \\(0\\le t\\le6\\).</p>",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Beräkna lutningen för sekanten genom punkterna på grafen där \\(x=2\\) och \\(x=6\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2)=9\\\\&f(6)=41\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{41-9}{6-2}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(8\\).</p></div>",
-        "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
+        "fraga": "Beräkna Linas medelhastighet under de fyra första sekunderna.",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan efter 0 och 4 sekunder</p><div class=\"facit-matte\">\\[s(0)=0\\qquad s(4)=4^2+2\\cdot4=24\\]</div></li><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\bar v=\\dfrac{s(b)-s(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\bar v=\\frac{24-0}{4-0}=6\\text{ m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är 6 m/s.</p></div>",
+        "ledtrad": "<p>Hur långt har hon cyklat efter 4 sekunder?</p>",
         "niva": "E",
         "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
+        "traningsniva": 1,
+        "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "fraga": "Bestäm lutningen för sekanten mellan \\(x=3\\) och \\(x=3{,}1\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(3)=14\\\\&f(3{,}1)=14{,}61\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{14{,}61-14}{0{,}1}\\\\&=6{,}1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(6{,}1\\).</p></div>",
-        "ledtrad": "<p>Skillnaden i x är bara 0,1. Var noga med decimalerna i f-värdena.</p>",
+        "fraga": "Beräkna medelhastigheten mellan \\(t=4\\) och \\(t=4{,}1\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan efter 4 och 4,1 sekunder</p><div class=\"facit-matte\">\\[s(4)=24\\qquad s(4{,}1)=4{,}1^2+2\\cdot4{,}1=16{,}81+8{,}2=25{,}01\\]</div></li><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\bar v=\\dfrac{s(b)-s(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\bar v=\\frac{25{,}01-24}{0{,}1}=\\frac{1{,}01}{0{,}1}=10{,}1\\text{ m/s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är 10,1 m/s.</p></div>",
+        "ledtrad": "<p>Hon cyklar bara 0,1 sekunder. Hur långt hinner hon?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 1
+        "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "fraga": "Förenkla ändringskvoten \\(\\dfrac{f(3+h)-f(3)}{h}\\), där \\(h\\ne0\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(3+h)\\)</p><div class=\"facit-matte\">\\[f(3+h)=h^2+6h+14\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(3)=14\\) och dela med h</p><div class=\"facit-matte\">\\[\\dfrac{h^2+6h}{h}=h+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h+6\\)</p></div>",
-        "ledtrad": "<p>Sätt in 3 + h i stället för x och utveckla. Varje term i täljaren ska innehålla h innan du delar.</p>",
+        "fraga": "Teckna och förenkla ett uttryck för medelhastigheten mellan \\(t=4\\) och \\(t=4+h\\), där \\(h\\ne0\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(4+h\\) i \\(s(t)\\)</p><div class=\"facit-matte\">\\[s(4+h)=(4+h)^2+2(4+h)=16+8h+h^2+8+2h=24+10h+h^2\\]</div></li><li><p class=\"facit-rubrik\">Medelhastighet: \\(\\bar v=\\dfrac{s(b)-s(a)}{b-a}\\)</p><div class=\"facit-matte\">\\[\\bar v=\\frac{s(4+h)-s(4)}{h}=\\frac{10h+h^2}{h}\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(h\\) i täljaren och förkorta</p><div class=\"facit-matte\">\\[\\frac{h(10+h)}{h}=h+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelhastigheten är \\(h+10\\) m/s.</p></div>",
+        "ledtrad": "<p>Utveckla \\((4+h)^2\\) och dra bort \\(s(4)=24\\). Då har varje term i täljaren en faktor \\(h\\).</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
@@ -127454,110 +126907,16 @@ window.BANKMATO1 = [
       },
       {
         "etikett": "d",
-        "fraga": "Använd ändringskvoten och bestäm tangentens lutning i punkten där \\(x=3\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(3+h)-f(3)}{h}\\\\&=h+6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(h+6)=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(6\\).</p></div>",
-        "ledtrad": "<p>Förenkla ändringskvoten och låt h gå mot noll.</p>",
+        "fraga": "Bestäm Linas hastighet när \\(t=4\\).",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hastigheten är gränsvärdet av medelhastigheten när tidsintervallet krymper</p><div class=\"facit-matte\">\\[v(4)=\\lim_{h\\to0}(h+10)=10\\text{ m/s}\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Medelhastigheten mellan 4 och 4,1 sekunder var 10,1 m/s, alltså nära 10 m/s. 10 m/s är 36 km/h, en rimlig fart nedför en backe.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hastigheten är 10 m/s.</p></div>",
+        "ledtrad": "<p>Vad händer med \\(h+10\\) när tidsintervallet \\(h\\) blir allt kortare?</p>",
         "niva": "C",
         "poang": "0/1/0",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
-    ]
-  },
-  {
-    "id": "1.1077",
-    "kap": 1,
-    "omr": "tangent_sekant",
-    "kurs": [
-      "1b",
-      "1c"
     ],
-    "familj": "Sekant, tangent och gränsvärde",
-    "niva": "C",
-    "poang": "2/2/0",
-    "traningsniva": 3,
-    "arbetsinsats": 3,
-    "formaga": [
-      "begrepp",
-      "procedur"
-    ],
-    "miniräknare": true,
-    "geogebra": false,
-    "spel": true,
-    "självrättning": true,
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-2x^2+4x+1\\).</p><p>a) Bestäm lutningen för sekanten genom punkterna på grafen där \\(x=0\\) och \\(x=3\\).</p><p>b) Beräkna lutningen för sekanten mellan \\(x=2\\) och \\(x=2{,}1\\).</p><p>c) Förenkla ändringskvoten \\(\\dfrac{f(2+h)-f(2)}{h}\\), där \\(h\\ne0\\).</p><p>d) Bestäm tangentens lutning i punkten där \\(x=2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(0)=1\\\\&f(3)=-5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-5-1}{3-0}=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-2\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2)=1\\\\&f(2{,}1)=0{,}58\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{0{,}58-1}{0{,}1}\\\\&=-4{,}2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-4{,}2\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(2+h)\\)</p><div class=\"facit-matte\">\\[f(2+h)=-2h^2-4h+1\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(2)=1\\) och dela med h</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{-2h^2-4h}{h}\\\\&=-2h-4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2h-4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(2+h)-f(2)}{h}\\\\&=-2h-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(-2h-4)=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(-4\\).</p></div></div></div></div>",
-    "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
-    "rättSvar": [
-      -2,
-      -4.2,
-      "-2h-4",
-      -4
-    ],
-    "svarFormat": [
-      "numeriskt",
-      "numeriskt",
-      "uttryck",
-      "numeriskt"
-    ],
-    "tolerans": [
-      1e-09,
-      1e-09,
-      null,
-      1e-09
-    ],
-    "svarstyp": "flera_delar",
-    "svarsstruktur": "ordnad",
-    "svarEtiketter": [
-      "a",
-      "b",
-      "c",
-      "d"
-    ],
-    "spelDelning": "deluppgifter",
-    "spelIntro": "<p>För funktionen \\(f\\) gäller att \\(f(x)=-2x^2+4x+1\\).</p>",
-    "spelDelar": [
-      {
-        "etikett": "a",
-        "fraga": "Bestäm lutningen för sekanten genom punkterna på grafen där \\(x=0\\) och \\(x=3\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(0)=1\\\\&f(3)=-5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-5-1}{3-0}=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-2\\).</p></div>",
-        "ledtrad": "<p>Beräkna y-värdena i de två punkterna och dela förändringen i y med förändringen i x.</p>",
-        "niva": "E",
-        "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
-      },
-      {
-        "etikett": "b",
-        "fraga": "Beräkna lutningen för sekanten mellan \\(x=2\\) och \\(x=2{,}1\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna funktionsvärdena</p><div class=\"facit-matte\">\\[\\begin{aligned}&f(2)=1\\\\&f(2{,}1)=0{,}58\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sekantens lutning: \\(k=\\dfrac{f(x_2)-f(x_1)}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&k=\\dfrac{0{,}58-1}{0{,}1}\\\\&=-4{,}2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lutningen är \\(-4{,}2\\).</p></div>",
-        "ledtrad": "<p>Skillnaden i x är bara 0,1. Var noga med decimalerna i f-värdena.</p>",
-        "niva": "E",
-        "poang": "1/0/0",
-        "traningsniva": 2,
-        "arbetsinsats": 1
-      },
-      {
-        "etikett": "c",
-        "fraga": "Förenkla ändringskvoten \\(\\dfrac{f(2+h)-f(2)}{h}\\), där \\(h\\ne0\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna \\(f(2+h)\\)</p><div class=\"facit-matte\">\\[f(2+h)=-2h^2-4h+1\\]</div></li><li><p class=\"facit-rubrik\">Dra bort \\(f(2)=1\\) och dela med h</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{-2h^2-4h}{h}\\\\&=-2h-4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2h-4\\)</p></div>",
-        "ledtrad": "<p>Sätt in 2 + h i stället för x och utveckla. Varje term i täljaren ska innehålla h innan du delar.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "arbetsinsats": 2
-      },
-      {
-        "etikett": "d",
-        "fraga": "Bestäm tangentens lutning i punkten där \\(x=2\\).",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangentens lutning är gränsvärdet av ändringskvoten när \\(h\\to0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{f(2+h)-f(2)}{h}\\\\&=-2h-4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Låt h gå mot 0</p><div class=\"facit-matte\">\\[\\lim_{h\\to0}(-2h-4)=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tangentens lutning är \\(-4\\).</p></div>",
-        "ledtrad": "<p>Förenkla ändringskvoten och låt h gå mot noll.</p>",
-        "niva": "C",
-        "poang": "0/1/0",
-        "traningsniva": 3,
-        "arbetsinsats": 2
-      }
-    ]
+    "ändrad": "ma3 mallkloner 2026-12-16"
   },
   {
     "id": "1.1078",

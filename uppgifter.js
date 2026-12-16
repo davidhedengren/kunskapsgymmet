@@ -76941,17 +76941,17 @@ window.BANK = [
       {
         "txt": "Järn leder värme från handen snabbare än trä.",
         "ratt": true,
-        "kommentar": "Detta stämmer."
+        "kommentar": "Båda plattorna har frysens temperatur. Järn leder bort värmen från handen mycket snabbare än trä, och det är värmeflödet från handen som känns som kyla."
       },
       {
         "txt": "Järnet har lägre temperatur än träet.",
         "ratt": false,
-        "kommentar": "Jämför med förklaringen i facit."
+        "kommentar": "Efter lång tid i samma frys har plattorna samma temperatur. Att järnet känns kallare beror på att det leder bort värmen från handen snabbare."
       },
       {
         "txt": "Trä leder värme från handen snabbare än järn.",
         "ratt": false,
-        "kommentar": "Jämför med förklaringen i facit."
+        "kommentar": "Det är järnet som är den goda värmeledaren, trä isolerar. Den platta som leder bort värmen snabbast från handen känns kallast."
       }
     ],
     "familjTidigare": [
@@ -83454,17 +83454,17 @@ window.BANK = [
           {
             "txt": "Kulorna stöter bort varandra.",
             "ratt": true,
-            "kommentar": "Lika tecken ger bortstötning; olika tecken ger attraktion."
+            "kommentar": "Båda kulorna är positivt laddade. Laddningar med samma tecken stöter bort varandra, så kulorna trycks isär."
           },
           {
             "txt": "Kulorna dras mot varandra.",
             "ratt": false,
-            "kommentar": "Kontrollera laddningarnas tecken."
+            "kommentar": "Kulor dras mot varandra bara när laddningarna har olika tecken. Här är både +4,0 nC och +6,0 nC positiva."
           },
           {
             "txt": "Ingen kraft verkar mellan kulorna.",
             "ratt": false,
-            "kommentar": "Laddade kulor påverkar varandra."
+            "kommentar": "Två laddade kulor påverkar alltid varandra med en elektrisk kraft, och 3,0 cm är ett litet avstånd. Kraften blir noll bara om en av kulorna är oladdad."
           }
         ],
         "manuellKomplettering": false,
@@ -83768,17 +83768,17 @@ window.BANK = [
           {
             "txt": "Kulorna dras mot varandra.",
             "ratt": true,
-            "kommentar": "Lika tecken ger bortstötning; olika tecken ger attraktion."
+            "kommentar": "Den vänstra kulan är positiv och den högra negativ. Olika tecken ger attraktion, så kulorna dras mot varandra."
           },
           {
             "txt": "Kulorna stöter bort varandra.",
             "ratt": false,
-            "kommentar": "Kontrollera laddningarnas tecken."
+            "kommentar": "Bortstötning gäller när laddningarna har samma tecken. Den högra kulan har minustecken, −5,0 nC, så laddningarna är olika och attraherar varandra."
           },
           {
             "txt": "Ingen kraft verkar mellan kulorna.",
             "ratt": false,
-            "kommentar": "Laddade kulor påverkar varandra."
+            "kommentar": "Att laddningarna är lika stora med olika tecken betyder inte att krafterna tar ut varandra. Varje kula påverkas av den andra kulans laddning, och de dras mot varandra."
           }
         ],
         "manuellKomplettering": false,
@@ -83975,17 +83975,17 @@ window.BANK = [
           {
             "txt": "Kulorna stöter bort varandra.",
             "ratt": true,
-            "kommentar": "Lika tecken ger bortstötning; olika tecken ger attraktion."
+            "kommentar": "+7,0 nC och +5,0 nC är båda positiva. Lika tecken ger en bortstötande kraft, oavsett att laddningarna är olika stora."
           },
           {
             "txt": "Kulorna dras mot varandra.",
             "ratt": false,
-            "kommentar": "Kontrollera laddningarnas tecken."
+            "kommentar": "Olika storlek på laddningarna avgör inte om kulorna dras ihop. Det är tecknet som avgör, och båda laddningarna är positiva."
           },
           {
             "txt": "Ingen kraft verkar mellan kulorna.",
             "ratt": false,
-            "kommentar": "Laddade kulor påverkar varandra."
+            "kommentar": "Avståndet 6,0 cm gör kraften svagare än om kulorna var närmare, men inte noll. Coulombkraften avtar med avståndet i kvadrat och försvinner aldrig helt."
           }
         ],
         "manuellKomplettering": false,
@@ -88355,17 +88355,17 @@ window.BANK = [
           {
             "txt": "Kulorna stöter bort varandra.",
             "ratt": true,
-            "kommentar": "Lika tecken ger bortstötning; olika tecken ger attraktion."
+            "kommentar": "Kulorna har plusladdning båda två, och laddningar med samma tecken stöter bort varandra."
           },
           {
             "txt": "Kulorna dras mot varandra.",
             "ratt": false,
-            "kommentar": "Kontrollera laddningarnas tecken."
+            "kommentar": "Attraktion kräver en positiv och en negativ laddning. Här saknas minustecken: både +4,0 nC och +6,0 nC är positiva."
           },
           {
             "txt": "Ingen kraft verkar mellan kulorna.",
             "ratt": false,
-            "kommentar": "Laddade kulor påverkar varandra."
+            "kommentar": "Kulorna rör inte varandra, men elektriska krafter verkar på avstånd genom det elektriska fältet. Därför påverkar de varandra trots 5,0 cm mellanrum."
           }
         ],
         "manuellKomplettering": false,
@@ -89730,17 +89730,17 @@ window.BANK = [
           {
             "txt": "Kulorna stöter bort varandra.",
             "ratt": true,
-            "kommentar": "Lika tecken ger bortstötning; olika tecken ger attraktion."
+            "kommentar": "Båda kulorna har +4,0 µC, alltså laddningar med samma tecken. De stöter därför bort varandra."
           },
           {
             "txt": "Kulorna dras mot varandra.",
             "ratt": false,
-            "kommentar": "Kontrollera laddningarnas tecken."
+            "kommentar": "Kulorna har nyss rört vid varandra, men det betyder inte att de dras ihop. Nu är båda positivt laddade, och lika tecken ger bortstötning."
           },
           {
             "txt": "Ingen kraft verkar mellan kulorna.",
             "ratt": false,
-            "kommentar": "Laddade kulor påverkar varandra."
+            "kommentar": "Kontakten har inte gjort kulorna oladdade. Var och en har +4,0 µC, och två laddade kulor påverkar alltid varandra med en elektrisk kraft."
           }
         ],
         "manuellKomplettering": false,
@@ -90636,17 +90636,17 @@ window.BANK = [
           {
             "txt": "Kulorna stöter bort varandra.",
             "ratt": true,
-            "kommentar": "Lika tecken ger bortstötning; olika tecken ger attraktion."
+            "kommentar": "Både +5,0 nC och +8,0 nC är positiva. Med samma tecken på laddningarna blir kraften mellan kulorna bortstötande."
           },
           {
             "txt": "Kulorna dras mot varandra.",
             "ratt": false,
-            "kommentar": "Kontrollera laddningarnas tecken."
+            "kommentar": "Det kan vara lätt att tro att den större laddningen drar till sig den mindre, men det är tecknen som avgör riktningen. Två positiva laddningar stöter bort varandra."
           },
           {
             "txt": "Ingen kraft verkar mellan kulorna.",
             "ratt": false,
-            "kommentar": "Laddade kulor påverkar varandra."
+            "kommentar": "Enligt Coulombs lag är kraften noll bara om någon av laddningarna är noll. Här är båda skilda från noll, så kulorna påverkar varandra."
           }
         ],
         "manuellKomplettering": false,
@@ -99933,22 +99933,22 @@ window.BANK = [
           {
             "txt": "40 mA, från A till B.",
             "ratt": true,
-            "kommentar": "10 V / 250 Ω = 40 mA. A har högre potential än B."
+            "kommentar": "Spänningen över resistorn är 7,5 − (−2,5) = 10 V, så \\(I=U/R=10/250\\) A = 40 mA. Strömmen går från A, som har högre potential, till B."
           },
           {
             "txt": "40 mA, från B till A.",
             "ratt": false,
-            "kommentar": "Följ potentialskillnaden och använd de givna värdena."
+            "kommentar": "Strömstyrkan stämmer, men riktningen är fel. Strömmen genom en resistor går från högre till lägre potential, och A har högre potential (7,5 V) än B (−2,5 V)."
           },
           {
             "txt": "20 mA, från A till B.",
             "ratt": false,
-            "kommentar": "Följ potentialskillnaden och använd de givna värdena."
+            "kommentar": "Riktningen stämmer, men du har nog räknat 7,5 − 2,5 = 5,0 V. B har potentialen −2,5 V, så potentialskillnaden är 7,5 − (−2,5), och då blir strömmen större."
           },
           {
             "txt": "20 mA, från B till A.",
             "ratt": false,
-            "kommentar": "Följ potentialskillnaden och använd de givna värdena."
+            "kommentar": "Här är två saker fel. Minustecknet i B:s potential, −2,5 V, gör potentialskillnaden större än 5,0 V. Och strömmen går från högre potential (A) till lägre (B), inte tvärtom."
           }
         ]
       },
@@ -100778,22 +100778,22 @@ window.BANK = [
           {
             "txt": "20 mA, från A till B.",
             "ratt": true,
-            "kommentar": "Potentialskillnaden är 5 V, inte potentialen i en enda punkt."
+            "kommentar": "Spänningen över resistorn är 12 − 7,0 = 5,0 V, så \\(I=5{,}0/250\\) A = 20 mA. Strömmen går från A, som har högre potential, till B."
           },
           {
             "txt": "20 mA, från B till A.",
             "ratt": false,
-            "kommentar": "Följ potentialskillnaden och använd de givna värdena."
+            "kommentar": "Strömstyrkan stämmer, men strömmen går från högre till lägre potential. A har 12 V och B 7,0 V, så strömmen går från A till B."
           },
           {
             "txt": "48 mA, från A till B.",
             "ratt": false,
-            "kommentar": "Följ potentialskillnaden och använd de givna värdena."
+            "kommentar": "48 mA får man om man delar 12 V med 250 Ω. Men 12 V är A:s potential räknat från jordpunkten, inte spänningen över resistorn. Använd skillnaden mellan A och B."
           },
           {
             "txt": "28 mA, från B till A.",
             "ratt": false,
-            "kommentar": "Följ potentialskillnaden och använd de givna värdena."
+            "kommentar": "28 mA får man med B:s potential, 7,0 V, i stället för spänningen över resistorn. Strömmen beror på potentialskillnaden mellan resistorns ändar, och den går från A till B."
           }
         ],
         "t": "<p>Figuren visar en sluten krets. A har potentialen 12 V och B har potentialen 7,0 V. C är ansluten till batteriets minuspol och är jordad. Mellan A och B sitter en resistor på 250 Ω.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 480 310\" role=\"img\" aria-label=\"Sluten krets. A vid batteriets pluspol har 12 V. En resistor på 250 ohm förbinder A och B med 7,0 V. Från B går en annan resistor R2 till C, som är ansluten till batteriets minuspol och vald som jordpunkt med 0 V.\" style=\"width:100%;max-width:480px\"><rect width=\"480\" height=\"310\" fill=\"white\"/><path d=\"M110 80L210 80\" fill=\"none\" stroke=\"#243447\" stroke-width=\"3\"/><rect x=\"210\" y=\"70\" width=\"70\" height=\"20\" rx=\"0\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M280 80L380 80\" fill=\"none\" stroke=\"#243447\" stroke-width=\"3\"/><path d=\"M380 80L380 130\" fill=\"none\" stroke=\"#243447\" stroke-width=\"3\"/><rect x=\"370\" y=\"130\" width=\"20\" height=\"60\" rx=\"0\" fill=\"#fff\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M380 190L380 230\" fill=\"none\" stroke=\"#243447\" stroke-width=\"3\"/><path d=\"M380 230L110 230\" fill=\"none\" stroke=\"#243447\" stroke-width=\"3\"/><path d=\"M110 80L110 145\" fill=\"none\" stroke=\"#243447\" stroke-width=\"3\"/><path d=\"M90 145L130 145\" fill=\"none\" stroke=\"#243447\" stroke-width=\"3\"/><path d=\"M98 165L122 165\" fill=\"none\" stroke=\"#243447\" stroke-width=\"3\"/><path d=\"M110 165L110 230\" fill=\"none\" stroke=\"#243447\" stroke-width=\"3\"/><text x=\"48\" y=\"162\" font-family=\"Arial,sans-serif\" font-size=\"19\" text-anchor=\"middle\" fill=\"#243447\">12 V</text><text x=\"245\" y=\"53\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">250 Ω</text><text x=\"425\" y=\"165\" font-family=\"Arial,sans-serif\" font-size=\"22\" text-anchor=\"middle\" fill=\"#243447\">R₂</text><circle cx=\"110\" cy=\"80\" r=\"4\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"380\" cy=\"80\" r=\"4\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><circle cx=\"380\" cy=\"230\" r=\"4\" fill=\"#243447\" stroke=\"#243447\" stroke-width=\"2\"/><text x=\"110\" y=\"48\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">A: 12 V</text><text x=\"380\" y=\"48\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">B: 7,0 V</text><text x=\"380\" y=\"289\" font-family=\"Arial,sans-serif\" font-size=\"21\" text-anchor=\"middle\" fill=\"#243447\">C: 0 V</text><path d=\"M380 230L380 247\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M366 247L394 247\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M371 254L389 254\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/><path d=\"M376 261L384 261\" fill=\"none\" stroke=\"#243447\" stroke-width=\"2\"/></svg></span><p>Hur stor ström går genom resistorn mellan A och B, och åt vilket håll?</p>",
@@ -100931,17 +100931,17 @@ window.BANK = [
           {
             "txt": "Den stiger med 9,0 V.",
             "ratt": true,
-            "kommentar": "Batteriets pluspol har 9,0 V högre potential än minuspolen."
+            "kommentar": "Batteriet lyfter laddningarna från minuspolen till pluspolen. Pluspolen ligger därför 9,0 V högre än minuspolen."
           },
           {
             "txt": "Den sjunker med 9,0 V.",
             "ratt": false,
-            "kommentar": "Följ potentialskillnaden och använd de givna värdena."
+            "kommentar": "Så blir det om du går från plus till minus. Från minuspolen till pluspolen stiger potentialen med batteriets ems, 9,0 V."
           },
           {
             "txt": "Den är oförändrad.",
             "ratt": false,
-            "kommentar": "Följ potentialskillnaden och använd de givna värdena."
+            "kommentar": "Potentialen är densamma längs en ledning utan resistans, men inte genom ett batteri. Batteriet ger en potentialskillnad på 9,0 V mellan polerna."
           }
         ]
       },
@@ -100957,17 +100957,17 @@ window.BANK = [
           {
             "txt": "Den sjunker.",
             "ratt": true,
-            "kommentar": "En resistor ger ett spänningsfall i strömmens riktning."
+            "kommentar": "Strömmen går från hög till låg potential genom resistorn. I strömmens riktning sjunker därför potentialen, med \\(U=RI\\)."
           },
           {
             "txt": "Den stiger.",
             "ratt": false,
-            "kommentar": "Följ potentialskillnaden och använd de givna värdena."
+            "kommentar": "Potentialen stiger bara genom batteriet, från minus- till pluspolen. Genom en resistor går strömmen nedför i potential, så den sjunker i strömmens riktning."
           },
           {
             "txt": "Den är oförändrad.",
             "ratt": false,
-            "kommentar": "Följ potentialskillnaden och använd de givna värdena."
+            "kommentar": "Potentialen är oförändrad längs en ledning utan resistans. Över en resistor med ström finns ett spänningsfall \\(U=RI\\), och det är skilt från noll."
           }
         ]
       },
@@ -101861,17 +101861,17 @@ window.BANK = [
           {
             "txt": "Kulorna stöter bort varandra.",
             "ratt": true,
-            "kommentar": "Lika tecken ger bortstötning; olika tecken ger attraktion."
+            "kommentar": "Partiklarna är båda positiva. Lika tecken ger bortstötning, så de trycks ifrån varandra."
           },
           {
             "txt": "Kulorna dras mot varandra.",
             "ratt": false,
-            "kommentar": "Kontrollera laddningarnas tecken."
+            "kommentar": "Partiklarna skulle dras mot varandra om den ena var negativ. +6,0 nC och +5,0 nC har samma tecken."
           },
           {
             "txt": "Ingen kraft verkar mellan kulorna.",
             "ratt": false,
-            "kommentar": "Laddade kulor påverkar varandra."
+            "kommentar": "Även på 8,0 cm avstånd verkar en elektrisk kraft mellan partiklarna. Den är liten, men den är inte noll."
           }
         ],
         "manuellKomplettering": false,
@@ -126542,17 +126542,17 @@ window.BANK = [
       {
         "txt": "Vatten",
         "ratt": false,
-        "kommentar": "Jämför med förklaringen i facit."
+        "kommentar": "Stor specifik värmekapacitet betyder att det krävs mycket energi för varje grad. Vattnet får därför den minsta temperaturökningen, inte den största: \\(\\Delta T=E/(cm)\\)."
       },
       {
         "txt": "Aluminium",
         "ratt": true,
-        "kommentar": "Detta stämmer."
+        "kommentar": "Med samma energi och massa ger \\(\\Delta T=E/(cm)\\) störst temperaturökning för det ämne som har minst \\(c\\). Aluminium har mindre specifik värmekapacitet än vatten."
       },
       {
         "txt": "Båda får lika stor temperaturökning",
         "ratt": false,
-        "kommentar": "Jämför med förklaringen i facit."
+        "kommentar": "Samma energi och massa ger samma temperaturökning bara om ämnena har samma specifika värmekapacitet. Här är \\(c\\) olika, så temperaturökningarna blir olika."
       }
     ]
   },
@@ -126588,17 +126588,17 @@ window.BANK = [
       {
         "txt": "Termisk jämvikt",
         "ratt": true,
-        "kommentar": "Detta stämmer."
+        "kommentar": "När två föremål har samma temperatur går ingen värme mellan dem längre. Det tillståndet kallas termisk jämvikt."
       },
       {
         "txt": "Kokpunkt",
         "ratt": false,
-        "kommentar": "Jämför med förklaringen i facit."
+        "kommentar": "Kokpunkten är den temperatur där en vätska kokar. Här kokar inget vatten; metallen och vattnet har bara fått samma temperatur."
       },
       {
         "txt": "Smältpunkt",
         "ratt": false,
-        "kommentar": "Jämför med förklaringen i facit."
+        "kommentar": "Smältpunkten är den temperatur där ett fast ämne smälter. Metallen smälter inte i vattnet; den och vattnet har bara nått samma temperatur."
       }
     ]
   },
@@ -126663,17 +126663,17 @@ window.BANK = [
       {
         "txt": "Genom värmeledning",
         "ratt": false,
-        "kommentar": "Jämför med förklaringen i facit."
+        "kommentar": "Värmeledning kräver ett ämne där partiklarna stöter i varandra. Mellan solen och jorden är det nästan tomrum, så energin kan inte ledas dit."
       },
       {
         "txt": "Genom strålning",
         "ratt": true,
-        "kommentar": "Detta stämmer."
+        "kommentar": "Strålning består av elektromagnetiska vågor som kan gå genom tomrum. Det är så solens energi når jorden."
       },
       {
         "txt": "Genom strömmande luft",
         "ratt": false,
-        "kommentar": "Jämför med förklaringen i facit."
+        "kommentar": "Strömmande luft kräver luft, och i rymden finns ingen. Energin från solen måste ta sig fram på ett sätt som fungerar i tomrum."
       }
     ]
   },
@@ -180985,7 +180985,7 @@ window.BANK = [
       {
         "txt": "Massan blir mindre, tyngden är densamma.",
         "ratt": false,
-        "kommentar": "Det är tvärtom."
+        "kommentar": "Du har bytt plats på massa och tyngd. Massan är mängden materia och ändras inte av resan. Tyngden \\(F_g=mg\\) beror på \\(g\\), som är mindre på månen."
       },
       {
         "txt": "Båda är oförändrade.",
@@ -213900,7 +213900,7 @@ window.BANK = [
     {
       "txt": "Medelfarten är 0 och medelhastigheten är 5,0 m/s.",
       "ratt": false,
-      "kommentar": "Det är tvärtom."
+      "kommentar": "Du har bytt plats på storheterna. Medelfarten räknas med hela vägsträckan, 400 m, och blir 5,0 m/s. Medelhastigheten räknas med förflyttningen, som är noll efter ett helt varv."
     },
     {
       "txt": "Medelfarten är 5,0 m/s och medelhastigheten är 0.",
@@ -223685,12 +223685,12 @@ window.BANK = [
     {
       "txt": "Gammastrålningen stoppas helt, men betastrålningen ändras inte",
       "ratt": false,
-      "kommentar": "Det är tvärtom."
+      "kommentar": "Du har bytt plats på strålslagen. Betapartiklar stoppas av några millimeter aluminium, medan gammafotoner tar sig igenom 5 mm aluminium nästan utan att påverkas."
     },
     {
       "txt": "Betastrålningen minskar kraftigt, men gammastrålningen nästan inte",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "5 mm aluminium räcker för att stoppa de flesta betapartiklarna. Gammastrålningen är mycket mer genomträngande och påverkas knappt av så tunn metall."
     },
     {
       "txt": "Ingen av dem påverkas",
@@ -230270,12 +230270,12 @@ window.BANK = [
       {
         "txt": "Massan blir mindre men tyngden är densamma",
         "ratt": false,
-        "kommentar": "Det är tvärtom."
+        "kommentar": "Det är tyngden som ändras, inte massan. Astronauten består av lika mycket materia på månen, men månen drar svagare i astronauten eftersom \\(g\\) är mindre där."
       },
       {
         "txt": "Massan är densamma men tyngden blir mindre",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Massan är mängden materia och är densamma överallt. Tyngden \\(F_g=mg\\) blir mindre på månen, eftersom tyngdaccelerationen är mindre där."
       },
       {
         "txt": "Båda är desamma som på jorden",
@@ -237413,12 +237413,12 @@ window.BANK = [
       {
         "txt": "Rörelsemängden bevaras men rörelseenergin minskar",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Utan yttre krafter bevaras rörelsemängden i alla stötar. När vagnarna fastnar blir en del av rörelseenergin värme och deformation, så rörelseenergin minskar."
       },
       {
         "txt": "Rörelseenergin bevaras men rörelsemängden minskar",
         "ratt": false,
-        "kommentar": "Det är tvärtom."
+        "kommentar": "Det är rörelsemängden som alltid bevaras när inga yttre krafter verkar. Rörelseenergin bevaras inte här, eftersom vagnarna fastnar och en del energi blir värme och deformation."
       },
       {
         "txt": "Ingen av dem bevaras",
@@ -257051,19 +257051,23 @@ window.BANK = [
   "alternativ": [
     {
       "txt": "A och D",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "A har +2 V och D −2 V, så potentialskillnaden är 4 V. Lägesenergin ändras med \\(q\\Delta V\\), och den är noll bara om potentialerna är lika."
     },
     {
       "txt": "B och C",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "B har −2 V och C 0 V. Skillnaden är bara 2 V, men lägesenergin ändras ändå. Det krävs två plattor med exakt samma potential."
     },
     {
       "txt": "B och D",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "B och D har samma potential, −2 V. Då är spänningen mellan dem noll, och lägesenergin ändras inte: \\(\\Delta E=q\\Delta V=0\\)."
     },
     {
       "txt": "A och B",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "+2 V och −2 V har samma belopp men olika tecken, så potentialskillnaden är 4 V, inte noll. Jämför potentialerna med tecken."
     }
   ],
   "visaAlternativ": true

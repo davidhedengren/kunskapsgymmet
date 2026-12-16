@@ -44,3 +44,16 @@ test('likadan inledning får vila även när två frågor söker olika storheter
     'En simmare tränar i bassängen. Beräkna farten.'].map((t,i)=>({id:String(i),t}));
   assert.deepEqual(välj(xs.slice(1),xs,{ids:{0:1}}),[xs[2]]);
 });
+
+test('elevvyn använder urvalet: skripten laddas och chooseTask anropar Passvariation utom i provläge (fas 3, 2026-12-16)',()=>{
+  const html=require('fs').readFileSync(require('path').join(__dirname,'..','index.html'),'utf8');
+  const n=html.indexOf('<script src="tools/variantnyckel.js'), p=html.indexOf('<script src="passvariation.js'), u=html.indexOf('<script src="uppdragsbok.js');
+  assert.ok(n>0 && p>n && u>p,'variantnyckel.js och passvariation.js ska laddas i den ordningen före uppdragsbok.js');
+  const start=html.indexOf('function chooseTask(){'), slut=html.indexOf('\nfunction ',start+20);
+  const kropp=html.slice(start,slut);
+  const i=kropp.indexOf('Passvariation.välj(cands,availableTasks(),sedda,state.focusFamily)');
+  assert.ok(i>0,'chooseTask saknar kopplingen');
+  const gren=kropp.lastIndexOf('if(!state.prov){',i);
+  assert.ok(gren>0 && !kropp.slice(gren,i).includes('\n  }'),'kopplingen ska ligga i grenen för träning, inte prov');
+  assert.ok(i<kropp.indexOf('En uppgift med många delkort får en lott'),'urvalet ska ske före lotten per uppgift');
+});

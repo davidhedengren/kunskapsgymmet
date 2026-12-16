@@ -3828,6 +3828,8 @@ details.kgstat-panel summary{cursor:pointer;font-size:13px;font-weight:600}
 <div id="toast" class="toast"></div>
 <div id="cheer" class="cheer" role="dialog" aria-live="polite"></div>
 
+<script src="tools/variantnyckel.js?v=1"></script>
+<script src="passvariation.js?v=20261216"></script>
 <script src="uppdragsbok.js?v=2026-10-14-progress"></script>
 <script>
 
@@ -10047,6 +10049,11 @@ function chooseTask(){
   let cands=hinkar[level].kandidater.length ? hinkar[level].kandidater : buckets[level];
   if(state.prov){ const hogre=provNivaKandidater(pool,area); if(hogre) cands=hogre; }
   if(!state.prov){
+    /* Fas 3 (2026-12-16): undvik samma frågemall, metod och inledning som de tre senaste ursprungsuppgifterna,
+       även över en passgräns (passvariation.js, tools/variantnyckel.js). Urvalet sker inom redan vald nivå. */
+    if(state.course!=="hist" && state.course!=="ai" && globalThis.Passvariation) {
+      cands=Passvariation.välj(cands,availableTasks(),sedda,state.focusFamily);
+    }
     // En uppgift med många delkort får en lott precis som en enskild fråga.
     const perUrsprung=new Map();
     for(const t of cands){

@@ -2486,6 +2486,36 @@ html[data-theme="dark"] .sol svg:not(.katex svg){background:#fff;border-radius:1
 .apart.no input{border-color:rgba(176,74,77,.5);background:var(--badSoft)}
 .apart.ok input,.apart.no input{pointer-events:none}
 .corr{margin-left:30px;font-family:var(--read);font-size:13px;color:var(--ink3);letter-spacing:0}
+/* Kvalitetslyft fas 2 (2026-12-16): enheten en gång direkt efter rutan. Bocken
+   ligger då efter enheten i stället för inne i rutan. */
+.svarsuffix{flex:none;font-family:var(--read);font-size:16px;font-weight:600;color:var(--ink2);white-space:nowrap}
+.aline.med-enhet .mark{position:static;height:auto}
+.aline.med-enhet:has(.mark) input{padding-right:14px}
+/* Svar direkt i värdetabellen (svarITabell). Rutan är minst 16 px så att mobilen inte zoomar. */
+.tbody table.svarstabell{display:block;width:fit-content;max-width:100%;overflow-x:auto}
+.tbody table.svarstabell td,.tbody table.svarstabell th{padding:6px 8px}
+.tbody table.svarstabell td.cellsvar{padding:3px;vertical-align:middle;text-align:center}
+td.cellsvar input{width:3em;max-width:100%;box-sizing:border-box;margin:0;padding:6px 4px;text-align:center;
+  border:1.5px solid var(--acc);border-radius:9px;background:var(--surface);color:var(--ink);
+  font-family:var(--read);font-size:16px;letter-spacing:0}
+td.cellsvar input::placeholder{color:var(--ink3);opacity:1}
+td.cellsvar input:focus{outline:none;box-shadow:0 0 0 3px var(--accSoft)}
+td.cellsvar input:disabled{border-color:var(--hair2);background:var(--surface2);opacity:.55}
+td.cellsvar.ok input{border-color:rgba(15,122,89,.6);background:var(--goodSoft);pointer-events:none}
+td.cellsvar.no input{border-color:rgba(176,74,77,.6);background:var(--badSoft);pointer-events:none}
+td.cellsvar .svarsuffix{display:block;font-size:12.5px;margin-top:2px}
+.apart.icell>.aline{display:none}
+/* Raden under uppgiften syns bara när den har något att säga: rätt svar eller delfacit. */
+.apart.icell:not(.no):not(:has(.delfacit:not([hidden]))){display:none}
+.apart.icell .icell-namn{display:none;font-size:12.5px;font-weight:600;color:var(--ink2)}
+.apart.icell.no .icell-namn{display:block}
+.apart.icell .corr,.apart.icell .delfacit{margin-left:0}
+.cellhint{margin:0}
+/* Teckenraden: övriga tecken bakom ”Fler tecken”. */
+.symrad:not(.oppen) .symextra{display:none}
+.symfler{flex:none;height:34px;padding:0 11px;border-radius:10px;border:1px dashed var(--hair2);background:transparent;
+  color:var(--ink2);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.symfler:hover{border-color:var(--acc);color:var(--accInk)}
 
 .apart.egen .aline input,.apart.egen .aline textarea{border-style:dashed}
 .delfacit{
@@ -3264,8 +3294,18 @@ html[data-theme="dark"] .sol svg:not(.katex svg){background:#fff;border-radius:1
   .ttop .xpmeter{order:9;flex:1 0 100%}
   .ttop .xpmeter .bar{flex:1;width:auto}
   .ttop .xpmeter .gain{right:auto;left:44px}
-  .ttop .train-status{order:9;flex:1 0 100%}
+  /* Kvalitetslyft fas 2: XP-mätaren ligger på samma rad som Avsluta och passets
+     punkter, så uppgiften börjar högre upp. Den bryts till en egen rad bara om
+     raden blir för smal. */
+  .ttop .train-status{order:0;flex:1 1 110px}
   .ttop .train-status .xpmeter{order:0;flex:1 1 auto}
+  /* Första uppgiften i passet: ”← Föregående” är avstängd och raden säger inget
+     som punkterna inte redan visar. */
+  .passnav:has(#pass-back:disabled):not(:has(small)){display:none}
+  .passnav{margin:0 0 10px}
+}
+@media(hover:none){
+  .symfler{height:42px;border-radius:12px;font-size:14px}
 }
 /* ── Plugga inför prov ───────────────────────────────────────────── */
 .provbanner{display:grid;gap:10px;margin:0 0 26px}
@@ -10744,8 +10784,10 @@ function kedjaSpara(t,ok){
     const lista=altLista(t);
     svar=[...(state.altValda||[])].map(i=>lista[i]?.txt).filter(Boolean).join("; ");
   }else{
-    svar=[...document.querySelectorAll('#answer-zone input[id^="ans-"],#answer-zone textarea[id^="ans-"]')]
-      .map(e=>esc(e.value.trim())).filter(Boolean).join("; ");
+    /* I fältens ordning, även när rutorna står i uppgiftens tabell (svarITabell). */
+    const falt=[];
+    for(let i=0,e;(e=document.getElementById("ans-"+i));i++) falt.push(e);
+    svar=falt.map(e=>esc(e.value.trim())).filter(Boolean).join("; ");
   }
   const d=k.delar[k.index];
   const record={etikett:d.etikett,fraga:k.index?d.kort:d.hel,svar,ok};
@@ -13392,21 +13434,67 @@ function symbolrad(t){
   const intervalltecken=amne==="matematik" && /intervall|definitionsmangd_utom/.test(format)
     ? [["≠","≠"],["≤","≤"],["≥","≥"]] : [];
 
-  const enheter=[...new Set((svarsPlan(t)?.delar||[])
-    .flatMap(d=>d.enhet).filter(Boolean).map(String))].slice(0,4);
-  const knappar=[...enheter.map(e=>[e," "+e]), ...SYMBOLER[amne]];
-  const knapp=([txt,tecken],enhet)=>
-      `<button type="button" class="symtgt${enhet?" enhet":""}"
-        title="${esc(enhet?"Skriv enheten "+txt:(SYMBOLNAMN[txt]||("Skriv "+txt)))}"
+  /* Enheten står en gång direkt efter svarsrutan (svarsuffix), så raden har inga
+     enhetsknappar längre. Svar utan enhet godtas i alla fält med svarEnhet
+     (kontrollerat 2026-12-16), och eleven kan fortfarande skriva en enhet. */
+  const {synliga,fler}=symbolUrval(t,amne);
+  const knapp=([txt,tecken],extra)=>
+      `<button type="button" class="symtgt${extra?" symextra":""}"
+        title="${esc(SYMBOLNAMN[txt]||("Skriv "+txt))}"
         onmousedown="event.preventDefault()"
         onclick="${tecken.startsWith("@")?`skrivMall('${tecken.slice(1)}')`:`skrivTecken('${esc(tecken).replace(/'/g,"\\'")}')`}"${tecken.startsWith("@")?' data-mall="'+tecken.slice(1)+'"':""}>${
           txt==="x²"?"x<sup>2</sup>":txt==="xⁿ"?"x<sup>n</sup>":txt==="·10ⁿ"?"·10<sup>n</sup>":esc(txt)}</button>`;
-  const enhetsdel=enheter.length?`<span class="symenheter">
-      <span class="symlbl">Enhet</span>${enheter.map(e=>knapp([e," "+e],true)).join("")}
-    </span><span class="symsep" aria-hidden="true"></span>`:"";
-  return `<div class="symrad" aria-label="Tecken och enheter">
-    ${enhetsdel}${intervalltecken.map(k=>knapp(k,false)).join("")}${SYMBOLER[amne].map(k=>knapp(k,false)).join("")}
+  const flerKnapp=fler.length?`<button type="button" class="symfler" aria-expanded="false"
+      onmousedown="event.preventDefault()" onclick="visaFlerTecken(this)">Fler tecken</button>`:"";
+  return `<div class="symrad" aria-label="Tecken">
+    ${intervalltecken.map(k=>knapp(k,false)).join("")}${synliga.map(k=>knapp(k,false)).join("")}${fler.map(k=>knapp(k,true)).join("")}${flerKnapp}
   </div>`;
+}
+/* Tangentbord efter svarsformat (kvalitetslyft fas 2, 2026-12-16).
+   Talsvar får minus, decimalkomma och (i fysik eller när frågan handlar om
+   tiopotenser) grundpotensform. Uttryck får de vanliga mallarna; π, i, e och
+   mängdtecknen visas direkt bara när facit, format eller frågan behöver dem.
+   Allt annat ligger kvar bakom ”Fler tecken”, så inget tecken försvinner.
+   Knapparna skriver bara text i rutan och påverkar inte rättningen. */
+const TALFORMAT=["numeriskt","heltal","decimalform","omvandling","grader","procent","sannolikhet",
+  "energi_per_nukleon","temperaturandring","grundpotensform","vinkelbelopp","antal_satt"];
+const TEXTFORMAT=["text","kort_text","alternativ","val","vinst_forlust"];
+function symbolUrval(t,amne){
+  const alla=SYMBOLER[amne];
+  if(amne==="ai") return {synliga:alla,fler:[]};
+  const delar=svarsPlan(t)?.delar||[];
+  const svar=delar.flatMap(d=>d.svar);
+  const format=delar.flatMap(d=>d.svar.map((_,k)=>String(d.format?.[k]??"").toLowerCase()));
+  const text=String(t?.t||"")+" "+String(t?.kgInstruktion||"");
+  const facit=svar.map(v=>String(v??"")).join(" ");
+  const arTal=(v,f)=>f ? TALFORMAT.includes(f)
+    : typeof v==="number" || /^[+\-−]?\d+(?:[.,]\d+)?$/.test(String(v??"").trim());
+  const baraTal=svar.length>0 && svar.every((v,k)=>arTal(v,format[k])) && !/\bexakt/i.test(text);
+  const baraText=svar.length>0 && format.every(f=>TEXTFORMAT.includes(f));
+  /* Svar i decimalform (”Skriv 6,02·10⁴ i decimalform”) ska inte erbjuda tiopotensknappen. */
+  const tiopotens=!format.includes("decimalform")
+    && (format.includes("grundpotensform") || /10\^|·\s*10|\\cdot\s*10\^|grundpotens|tiopotens/i.test(text));
+  const pi=/π|\\pi|\bpi\b/.test(facit) || /π|\\pi|radian/i.test(text) || format.some(f=>f.startsWith("polar"));
+  const imag=/(?<![A-Za-zåäöÅÄÖ\\])i(?![A-Za-zåäöÅÄÖ])/.test(facit) || /komplex|imaginär/i.test(text);
+  const euler=/(?<![A-Za-zåäöÅÄÖ\\])e(?![A-Za-zåäöÅÄÖ])/.test(facit) || /e\^|\\mathrm\{e\}|\\ln|\bln\b/.test(text);
+  const mangd=format.some(f=>/m[äa]ngd/.test(f)) || /∅|\{/.test(facit) || /lösningsmängd|tomma mängden/i.test(text);
+  let visa;
+  if(baraText) visa=new Set();
+  else if(baraTal) visa=new Set(amne==="fysik" ? ["−",",","·10ⁿ"] : ["−",",",...(tiopotens?["·10ⁿ"]:[])]);
+  else if(amne==="fysik") visa=new Set(alla.map(k=>k[0]));
+  else visa=new Set(["−","x²","xⁿ","a/b","√","(",")",
+    ...(pi?["π"]:[]),...(imag?["i"]:[]),...(euler?["e"]:[]),...(mangd?["{","}","∅"]:[])]);
+  /* Komma och tiopotens finns inte i matematikens fulla rad; de läggs bara till för talsvar. */
+  const extra=[[",",","],["·10ⁿ","@tiopotens"]].filter(k=>visa.has(k[0]) && !alla.some(a=>a[0]===k[0]));
+  const synliga=[...alla.filter(k=>visa.has(k[0])),...extra];
+  return {synliga,fler:alla.filter(k=>!visa.has(k[0]))};
+}
+function visaFlerTecken(knapp){
+  const rad=knapp.closest(".symrad");
+  if(!rad) return;
+  const oppen=rad.classList.toggle("oppen");
+  knapp.setAttribute("aria-expanded",String(oppen));
+  knapp.textContent=oppen?"Färre tecken":"Fler tecken";
 }
 
 function skrivTecken(tecken){
@@ -14841,7 +14929,8 @@ let skrivRuta=null;
 function hallSvarsrutaSynlig(){
   const vv=window.visualViewport, el=skrivRuta;
   if(!vv || !el || !document.body.contains(el)) return;
-  const r=el.getBoundingClientRect();
+  /* En ruta i en värdetabell: hela tabellen ska synas ovanför tangentbordet. */
+  const r=(el.closest(".svarstabell")||el).getBoundingClientRect();
   const marginal=12;
   const onskadTop=vv.height-r.height-marginal;
   const diff=r.top-onskadTop;
@@ -14849,17 +14938,17 @@ function hallSvarsrutaSynlig(){
 }
 document.addEventListener("focusin",e=>{
   const el=e.target;
-  if(!el || !el.closest?.(".ainputs")) return;
+  if(!el || !el.closest?.(".ainputs,.cellsvar")) return;
   if(el.tagName!=="INPUT" && el.tagName!=="TEXTAREA") return;
   skrivRuta=el;
   document.body.classList.add("skriver");
   setTimeout(hallSvarsrutaSynlig,320);
 });
 document.addEventListener("focusout",e=>{
-  if(!e.target?.closest?.(".ainputs")) return;
+  if(!e.target?.closest?.(".ainputs,.cellsvar")) return;
   setTimeout(()=>{
     const a=document.activeElement;
-    if(a && a.closest?.(".ainputs")) return;
+    if(a && a.closest?.(".ainputs,.cellsvar")) return;
     skrivRuta=null;
     document.body.classList.remove("skriver");
   },80);
@@ -15127,8 +15216,8 @@ function renderTraining(){
     const bred=String(etikett).replace(/<[^>]*>/g,"").trim().length>4;
     return `
     <div class="apart${laasta(i)?" upcoming":""}${bedomsSjalv(i)?" egen":""}${bred?" bred":""}${etikett?"":" utan-etikett"}" id="part-${i}">
-      ${rutEnhet(i)?`<div class="svarsenhet" id="svarsenhet-${i}" style="margin:0 0 6px;font-size:.9rem">Svara i ${esc(rutEnhet(i))}</div>`:""}
-      <div class="aline">
+      ${rutEnhet(i) && (isLongAnswer || bedomsSjalv(i))?`<div class="svarsenhet" id="svarsenhet-${i}" style="margin:0 0 6px;font-size:.9rem">Svara i ${esc(rutEnhet(i))}</div>`:""}
+      <div class="aline${rutEnhet(i) && !(isLongAnswer || bedomsSjalv(i))?" med-enhet":""}">
         ${etikett?`<label for="ans-${i}">${etikett}</label>`:""}
         ${isLongAnswer || bedomsSjalv(i)
           ? `<textarea id="ans-${i}" name="kgsvar${i}"${rutEnhet(i)?` aria-describedby="svarsenhet-${i}"`:""} autocomplete="off" autocorrect="off"
@@ -15139,13 +15228,14 @@ function renderTraining(){
               data-form-type="other" type="text"${etikett?"":` aria-label="Ditt svar"`}
               inputmode="${sifferlage(expectedInfo.answers[i],rutEnhet(i),plan?.delar[plan.rutor[i].del].format[plan.rutor[i].plats],t)?"decimal":"text"}"
               placeholder="${
-                rutEnhet(i) ? "Svar i "+esc(rutEnhet(i))
-                : inputCount<2 ? (arRotLista(expectedInfo.answers[i]) ? "Alla lösningar, t.ex. x = 1, 4" : "Ditt svar")
+                inputCount<2 ? (arRotLista(expectedInfo.answers[i]) ? "Alla lösningar, t.ex. x = 1, 4" : "Ditt svar")
                 : t.svarEtiketter?.[plan?.rutor[i]?.del??i] ? "Ditt svar"
                 : layout.ordnad ? "Svar "+String.fromCharCode(97+i) : "Svar "+(i+1)
               }"${laasta(i)?" disabled":""}
               onfocus="state.aktivRuta=${i}" oninput="uppdateraFormelvisning(${i})"
               onkeydown="if(event.key==='Enter' && ${canAuto})checkAnswer()">${
+              /* Enheten en gång, direkt efter rutan (kvalitetslyft fas 2). */
+              rutEnhet(i)?`<span class="svarsuffix" id="svarsenhet-${i}"><span class="sr-only">Svara i </span>${esc(rutEnhet(i))}</span>`:""}${
               `<button type="button" class="tbvaxel" id="tb-${i}" onmousedown="event.preventDefault()"
                 onclick="vaxlaTangentbord(${i})" ${laasta(i)?"disabled":""}
                 aria-label="${sifferlage(expectedInfo.answers[i],rutEnhet(i),plan?.delar[plan.rutor[i].del].format[plan.rutor[i].plats],t)?"Byt till bokstavstangentbord":"Byt till siffertangentbord"}">${
@@ -15212,11 +15302,126 @@ function renderTraining(){
         </div>
       </article>
     </div>`;
+  svarITabell(t,layout,canAuto,isLongAnswer);
   afterRender();
   // I adminens bläddringsläge ska piltangenterna bläddra, inte flytta markören.
   if(!state.adminBlad) fokuseraSvarNarOrort(document.getElementById("ans-0"),60);
   if(state.samladKomplettering) visaSamladKomplettering(t);
   if(state.solutionShown) showSolution();
+}
+
+/* ===== Svar direkt i värdetabeller (kvalitetslyft fas 2, 2026-12-16) =====
+   När en tabell i uppgiften har lika många frågetecken som svarsfält, och varje
+   fälts etikett (”x när y = −3”, ”y”, ”A: d”) pekar ut exakt en frågeteckencell,
+   flyttas svarsrutan in i cellen. Rutan behåller sitt id ans-i, sitt fält i
+   svarsplanen och sin Enter-rättning, så rättningen är densamma som förut.
+   Ett ensamt fält utan etikett flyttas bara på ett helt kort (inte ett delkort)
+   vars text säger att ett tal saknas. Utan säker koppling visas fälten som förut. */
+function tabellNorm(s){
+  return String(s??"").replace(/\\[()\[\]]/g,"").replace(/\\[,;: !]/g,"")
+    .replace(/[−–]/g,"-").replace(/\s+/g,"").replace(/(\d)\.(\d)/g,"$1,$2").toLowerCase();
+}
+function tabellKoppling(tb,etiketter,ensamTillaten){
+  const rader=[...tb.rows].map(r=>[...r.cells]);
+  if(rader.length<2 || rader.some(r=>r.length!==rader[0].length || r.some(c=>c.colSpan>1||c.rowSpan>1))) return null;
+  const v=rader.map(r=>r.map(c=>tabellNorm(c.textContent)));
+  const fragor=[];
+  v.forEach((r,ri)=>r.forEach((x,ci)=>{ if(x==="?") fragor.push([ri,ci]); }));
+  if(!fragor.length || fragor.length!==etiketter.length) return null;
+  if(etiketter.length===1 && !etiketter[0])
+    return ensamTillaten ? [rader[fragor[0][0]][fragor[0][1]]] : null;
+  const namnLika=(cell,namn)=>!!namn && (cell===namn || cell.replace(/\([^()]*\)$/,"")===namn);
+  const forsok=lodrat=>{
+    /* Linje k är rad k i en vågrät tabell (namnet i första kolumnen) eller
+       kolumn k i en lodrät tabell (namnet i första raden). */
+    const antalLinjer=lodrat?v[0].length:v.length, langd=lodrat?v.length:v[0].length;
+    const cell=(k,j)=>lodrat?[j,k]:[k,j];
+    const varde=(k,j)=>{ const [r,c]=cell(k,j); return v[r][c]; };
+    const linje=namn=>{
+      const hit=[];
+      for(let k=0;k<antalLinjer;k++) if(namnLika(varde(k,0),namn)) hit.push(k);
+      return hit.length===1?hit[0]:-1;
+    };
+    const ut=[];
+    for(const e of etiketter){
+      const traff=[];
+      let m=String(e).match(/^(.+?)\s+när\s+(.+?)\s*=\s*(.+)$/);
+      if(m){
+        const a=linje(tabellNorm(m[1])), b=linje(tabellNorm(m[2])), x=tabellNorm(m[3]);
+        if(a<0 || b<0 || a===b) return null;
+        for(let j=1;j<langd;j++) if(varde(b,j)===x && varde(a,j)==="?") traff.push(cell(a,j));
+      }else if((m=String(e).match(/^([^:]+):\s*(.+)$/))){
+        const R=tabellNorm(m[1]), C=tabellNorm(m[2]);
+        for(let r=1;r<v.length;r++) for(let c=1;c<v[0].length;c++)
+          if(namnLika(v[r][0],R) && namnLika(v[0][c],C) && v[r][c]==="?") traff.push([r,c]);
+      }else{
+        const a=linje(tabellNorm(e));
+        if(a<0) return null;
+        for(let j=1;j<langd;j++) if(varde(a,j)==="?") traff.push(cell(a,j));
+      }
+      if(traff.length!==1) return null;
+      ut.push(traff[0]);
+    }
+    return new Set(ut.map(x=>x.join(","))).size===ut.length ? ut : null;
+  };
+  const a=forsok(false), b=forsok(true);
+  const val=a && b ? (a.every((x,i)=>x.join()===b[i].join()) ? a : null) : (a||b);
+  return val ? val.map(([r,c])=>rader[r][c]) : null;
+}
+function tabellSvarsceller(t,layout,canAuto,isLongAnswer){
+  const n=layout?.n||0;
+  if(!canAuto || isLongAnswer || !n || layout.delAuto?.some(x=>!x)) return null;
+  const falt=Array.from({length:n},(_,i)=>document.getElementById("ans-"+i));
+  if(falt.some(el=>!el || el.tagName!=="INPUT")) return null;
+  const kropp=document.querySelector(".task .tbody");
+  if(!kropp) return null;
+  const tabeller=[...kropp.querySelectorAll("table")].filter(tb=>!tb.closest(".kedja-klar"));
+  const medFragor=tabeller.filter(tb=>[...tb.querySelectorAll("td,th")].some(c=>tabellNorm(c.textContent)==="?"));
+  if(medFragor.length!==1) return null;
+  const etiketter=falt.map(el=>(document.querySelector(`label[for="${el.id}"]`)?.textContent||"")
+    .trim().replace(/^[a-zåäö]\)\s*/i,""));
+  /* Ett ensamt fält: frågan efter tabellen (eller, om inget följer, texten före) ska
+     säga att det är talet i tabellen som söks. ”Hur många personer valde sommar?”
+     efter en tabell med relativa frekvenser (Ma2 4.2070) räknas alltså inte. */
+  let ensam=false;
+  if(n===1 && !t?.ursprungsId){
+    const efter=document.createRange();
+    efter.setStartAfter(medFragor[0]); efter.setEnd(kropp,kropp.childNodes.length);
+    const fraga=efter.toString().trim() || kropp.textContent;
+    ensam=/saknas|saknade|fattas|frågetecknet|tomma rutan|ska stå/i.test(fraga);
+  }
+  const celler=tabellKoppling(medFragor[0],etiketter,ensam);
+  return celler ? {tb:medFragor[0],celler,falt,etiketter} : null;
+}
+function svarITabell(t,layout,canAuto,isLongAnswer){
+  const k=tabellSvarsceller(t,layout,canAuto,isLongAnswer);
+  if(!k) return;
+  const {tb,celler,falt,etiketter}=k;
+  tb.classList.add("svarstabell");
+  const tabelltext=tb.textContent;
+  celler.forEach((td,i)=>{
+    const inp=falt[i], rad=document.getElementById("part-"+i);
+    td.textContent="";
+    td.classList.add("cellsvar");
+    inp.placeholder="?";
+    inp.setAttribute("aria-label",etiketter[i] ? "Svar: "+etiketter[i] : "Talet som saknas i tabellen");
+    td.appendChild(inp);
+    /* Enheten står redan i tabellens rubrik, t.ex. ”Volym (liter)”. Annars följer den med in i cellen. */
+    const enhet=document.getElementById("svarsenhet-"+i);
+    if(enhet){
+      const e=enhet.textContent.replace(/^Svara i /,"").trim();
+      if(tabelltext.includes("("+e+")")) enhet.remove(); else td.appendChild(enhet);
+    }
+    if(!rad) return;
+    rad.classList.add("icell");
+    if(etiketter[i]) rad.insertAdjacentHTML("afterbegin",`<div class="icell-namn">${esc(etiketter[i])}</div>`);
+    /* Cellen visar samma läge som svarsraden: rätt, fel eller ännu låst. */
+    const spegla=()=>["ok","no","upcoming"].forEach(c=>td.classList.toggle(c,rad.classList.contains(c)));
+    new MutationObserver(spegla).observe(rad,{attributes:true,attributeFilter:["class"]});
+    spegla();
+  });
+  document.querySelector(".ainputs")?.insertAdjacentHTML("afterbegin",
+    `<p class="hint cellhint">${falt.length>1?"Skriv svaren direkt i tabellen.":"Skriv svaret direkt i tabellen."}</p>`);
 }
 
 /* =======================================================================

@@ -2470,6 +2470,12 @@ html[data-theme="dark"] .sol svg:not(.katex svg){background:#fff;border-radius:1
 }
 
 .tbody td,.tbody th{border:1px solid var(--hair2);padding:7px 10px}
+/* Tabeller i lösningar och delfacit (188 lösningar 2026-12-16) fick ingen ram och såg ut som lös text. */
+.sol table,.delfacit-txt table{max-width:100%;border-collapse:collapse;margin:10px 0}
+.sol td,.sol th,.delfacit-txt td,.delfacit-txt th{border:1px solid var(--hair2);padding:5px 9px;text-align:center}
+@media(max-width:640px){
+  .sol table,.delfacit-txt table{display:block;width:fit-content;max-width:100%;overflow-x:auto}
+}
 .katex{font-size:1.07em}
 .katex-display{overflow-x:auto;overflow-y:hidden;padding:4px 2px;margin:1em 0}
 .azone{padding:20px;border-top:1px solid var(--hair);background:var(--surface2)}
@@ -2511,6 +2517,13 @@ td.cellsvar .svarsuffix{display:block;font-size:12.5px;margin-top:2px}
 .apart.icell.no .icell-namn{display:block}
 .apart.icell .corr,.apart.icell .delfacit{margin-left:0}
 .cellhint{margin:0}
+/* Alla rutor i tabellen öppna samtidigt, en räknare och rätt svar direkt i den röda cellen (omgång 3). */
+.cellraknare{font-weight:600;color:var(--ink2);white-space:nowrap}
+td.cellsvar .cellfacit{display:block;margin-top:3px;font-size:13px;font-weight:700;color:var(--good);white-space:nowrap}
+.ainputs.i-tabell .apart.icell.no:not(:has(.delfacit:not([hidden]))){display:none}
+/* När uppgiften är rättad behövs varken teckenraden eller skrivhjälpen. */
+.azone.besvarad .symrad,.azone.besvarad .cellhint{display:none}
+.azone.besvarad:has(.ainputs.i-tabell) > h3{display:none}
 /* Svar i träddiagram: svarsrutan ligger på grenen där frågetecknet stod. Diagrammen har vit bakgrund, därför fasta färger. */
 .figursvar-hallare{position:relative}
 svg .figursvar{visibility:hidden}
@@ -15290,7 +15303,7 @@ function renderTraining(){
       <article class="task">
         <div class="tmeta">${meta}${felFlaggaHtml(t)}</div>
         <div class="tbody">${kedjaTbody(t) ?? (t.t||"")}</div>
-        <div class="azone" id="answer-zone">
+        <div class="azone${state.answered?" besvarad":""}" id="answer-zone">
           <div class="notice"><b aria-hidden="true">✎</b><span>Skriv ner fullständiga lösningar med papper och penna innan du skriver in svaren här.</span></div>
           <h3>Ditt svar</h3>
           ${fysikPrecisionHtml(t)}
@@ -15415,6 +15428,7 @@ function svarITabell(t,layout,canAuto,isLongAnswer){
   const {tb,celler,falt,etiketter}=k;
   tb.classList.add("svarstabell");
   const tabelltext=tb.textContent;
+  grafForeTabell(tb);
   celler.forEach((td,i)=>{
     const inp=falt[i], rad=document.getElementById("part-"+i);
     td.textContent="";
@@ -15432,12 +15446,80 @@ function svarITabell(t,layout,canAuto,isLongAnswer){
     rad.classList.add("icell");
     if(etiketter[i]) rad.insertAdjacentHTML("afterbegin",`<div class="icell-namn">${esc(etiketter[i])}</div>`);
     /* Cellen visar samma läge som svarsraden: rätt, fel eller ännu låst. */
-    const spegla=()=>["ok","no","upcoming"].forEach(c=>td.classList.toggle(c,rad.classList.contains(c)));
+    const spegla=()=>{
+      ["ok","no","upcoming"].forEach(c=>td.classList.toggle(c,rad.classList.contains(c)));
+      /* Fel svar: rätt svar står direkt under elevens svar i cellen, inte på en egen rad under uppgiften. */
+      const facit=document.getElementById("corr-"+i)?.querySelector("b");
+      if(rad.classList.contains("no") && facit && !td.querySelector(".cellfacit"))
+        td.insertAdjacentHTML("beforeend",`<span class="cellfacit"><span class="sr-only">Rätt svar: </span>${facit.innerHTML}</span>`);
+    };
     new MutationObserver(spegla).observe(rad,{attributes:true,attributeFilter:["class"]});
     spegla();
   });
-  document.querySelector(".ainputs")?.insertAdjacentHTML("afterbegin",
-    `<p class="hint cellhint">${falt.length>1?"Skriv svaren direkt i tabellen.":"Skriv svaret direkt i tabellen."}</p>`);
+  const ainputs=document.querySelector(".ainputs");
+  if(!ainputs) return;
+  ainputs.classList.add("i-tabell");
+  /* Flera rutor öppnas samtidigt: eleven fyller tabellen i den ordning hen vill och rättar
+     allt med en Kontrollera. Varje ruta rättas som förut, del för del (kontrolleraTabell).
+     Delar som eleven själv ska jämföra med facit behåller den stegvisa ordningen. */
+  const plan=layout?.plan;
+  const samtidigt=falt.length>1 && plan && !plan.delar.some(d=>d.manuell)
+    && falt.every((_,i)=>document.getElementById("part-"+i));
+  let raknare="";
+  if(samtidigt){
+    ainputs.classList.add("tabell-samtidigt");
+    falt.forEach((inp,i)=>{ document.getElementById("part-"+i).classList.remove("upcoming"); inp.disabled=false; });
+    document.getElementById("partline")?.setAttribute("hidden","");
+    raknare=` <span class="cellraknare" id="cellraknare" aria-live="polite">${tabellRaknare(falt)}</span>`;
+    const uppdatera=()=>{ const r=document.getElementById("cellraknare"); if(r) r.textContent=tabellRaknare(falt); };
+    falt.forEach(inp=>inp.addEventListener("input",uppdatera));
+  }
+  ainputs.insertAdjacentHTML("afterbegin",
+    `<p class="hint cellhint">${falt.length>1?"Skriv svaren direkt i tabellen.":"Skriv svaret direkt i tabellen."}${raknare}</p>`);
+}
+function tabellRaknare(falt){
+  return `${falt.filter(el=>el.value.trim()).length} av ${falt.length} ifyllda`;
+}
+/* En Kontrollera för hela tabellen: alla rutor ska vara ifyllda, sedan rättas delarna i tur och
+   ordning med samma kod som när eleven rättar en ruta i taget. Enter i en ruta går vidare till
+   nästa tomma ruta så länge tabellen inte är full. */
+function kontrolleraTabell(){
+  const n=answerLayout(state.currentTask).n;
+  const falt=Array.from({length:n},(_,i)=>document.getElementById("ans-"+i)).filter(Boolean);
+  const tomma=falt.filter(el=>!el.readOnly && !el.value.trim());
+  if(tomma.length){
+    const aktiv=falt.indexOf(document.activeElement);
+    if(aktiv>=0){ (tomma.find(el=>falt.indexOf(el)>aktiv)||tomma[0]).focus(); return; }
+    toast(tomma.length===1?"En ruta i tabellen är tom.":`${tomma.length} rutor i tabellen är tomma.`);
+    return;
+  }
+  kontrolleraTabell.pagar=true;
+  try{
+    for(let k=0;k<n && !state.answered;k++){
+      const fore=state.partIndex;
+      checkAnswer();
+      if(state.partIndex===fore) break;
+    }
+  }finally{ kontrolleraTabell.pagar=false; }
+  /* Rättningen flyttar fokus till nästa ruta; på mobilen ska tangentbordet stängas när allt är rättat. */
+  if(state.answered) setTimeout(()=>{ const a=document.activeElement; if(a?.closest?.(".cellsvar")) a.blur(); },90);
+}
+/* Graf före tabell: eleven läser av grafen och skriver i tabellen. På mobilen hålls tabellen
+   strax ovanför tangentbordet, så grafen ska stå direkt ovanför den och inte under, bakom
+   tangentbordet. Flyttas bara när figuren kommer direkt efter tabellen och texten inte
+   hänvisar till ”ovan” eller ”nedan”. */
+function grafForeTabell(tb){
+  const kropp=tb.closest(".tbody");
+  if(!kropp) return;
+  /* Inom samma del: i en deluppgiftskedja går sökningen aldrig förbi delens egen behållare. */
+  let topp=tb;
+  while(topp.parentElement && topp.parentElement!==kropp && !/(^|\s)kedja/.test(topp.parentElement.className)) topp=topp.parentElement;
+  if(!topp.parentElement) return;
+  const fig=topp.nextElementSibling;
+  const svg=fig && (fig.tagName.toLowerCase()==="svg" ? fig : fig.querySelector("svg"));
+  if(!svg || fig.querySelector("table") || /(^|[^a-zåäö])(ovan|nedan|ovanför|nedanför)([^a-zåäö]|$)/i.test(kropp.textContent)) return;
+  topp.parentElement.insertBefore(fig,topp);
+  fig.classList.add("graf-fore-tabell");
 }
 
 /* ===== Svar i träddiagram (kvalitetslyft fas 2, 2026-12-16) =====
@@ -16031,6 +16113,7 @@ function parentesSaknas(svar,format){
 }
 function checkAnswer(){
   if(state.answered || state.samladKomplettering) return;
+  if(!kontrolleraTabell.pagar && document.querySelector(".ainputs.tabell-samtidigt")) return kontrolleraTabell();
   const t=state.currentTask;
   const info=expectedAnswersForTask(t);
   const expected=info.answers;
@@ -16492,6 +16575,7 @@ function finishAttempt(resultat){
   const andel=ratt/delar.length;
   const correct=ratt===delar.length;
   state.answered=true;
+  document.getElementById("answer-zone")?.classList.add("besvarad");
   if(!blad){
     state.sessionDone++;
     const passEntry=state.passHistory?.[state.passIndex];

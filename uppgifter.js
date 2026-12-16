@@ -81309,17 +81309,17 @@ window.BANK = [
           {
             "txt": "Kylskåpet tillför värme till rummet.",
             "ratt": true,
-            "kommentar": "Kylskåpet flyttar värme från insidan ut genom baksidan, och med öppen dörr ligger båda i samma rum. Dessutom blir elenergin som kompressorn tar från nätet värme i rummet."
+            "kommentar": "Elenergin som driver kompressorn blir till värme i rummet. Därför stiger temperaturen."
           },
           {
             "txt": "Kylskåpet kyler hela rummet.",
             "ratt": false,
-            "kommentar": "Luften som strömmar ut ur skåpet är kall, men vart tar värmen vägen? Kylskåpet lämnar den genom baksidan, alltså i samma rum. Dessutom blir elenergin som kompressorn använder värme. Rummet blir därför varmare."
+            "kommentar": "Luften vid dörren känns kall, men vart tar värmen vägen? Den kommer ut på baksidan, i samma rum."
           },
           {
             "txt": "Rummets energi påverkas inte.",
             "ratt": false,
-            "kommentar": "Det hade stämt om kylskåpet bara flyttade värme inom rummet. Men kompressorn tar också elenergi från nätet, och den energin blir till slut värme i rummet. Rummets energi ökar alltså."
+            "kommentar": "Värmen som flyttas inom rummet ändrar inte rummets totala energi. Men vad kommer in genom sladden?"
           }
         ],
         "manuellKomplettering": false,
@@ -198092,7 +198092,7 @@ window.BANK = [
       {
         "txt": "Större area ger mindre tryck",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Snöskorna fördelar tyngden över en större yta. Då blir kraften på varje kvadratcentimeter snö mindre."
       },
       {
         "txt": "Snöskorna ökar friktionen mot snön",
@@ -209206,7 +209206,7 @@ window.BANK = [
       {
         "txt": "Den ökar lika mycket som den övre bokens tyngd",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Den övre boken trycker nedåt på den undre med sin tyngd. Bordet måste ge en lika stor extra kraft uppåt."
       },
       {
         "txt": "Den minskar",
@@ -211379,17 +211379,17 @@ window.BANK = [
       {
         "txt": "Avståndet fördubblas",
         "ratt": false,
-        "kommentar": "Det ger en fjärdedel av kraften."
+        "kommentar": "Dubbelt avstånd innebär att man delar med ett fyra gånger så stort tal. Kraften blir då mindre."
       },
       {
         "txt": "Avståndet halveras",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "I gravitationslagen delar man med avståndet i kvadrat. Halveras avståndet blir nämnaren en fjärdedel så stor."
       },
       {
         "txt": "Båda massorna halveras",
         "ratt": false,
-        "kommentar": "Det ger en fjärdedel av kraften."
+        "kommentar": "Kraften beror på produkten av massorna. Två halveringar ger en fjärdedel av den ursprungliga kraften."
       }
     ],
     "rättSvar": null,
@@ -212709,7 +212709,7 @@ window.BANK = [
       {
         "txt": "Förlängningen tredubblas",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Enligt Hookes lag är förlängningen proportionell mot kraften. En förlängning på till exempel 2 cm blir då 6 cm."
       },
       {
         "txt": "Förlängningen är densamma",
@@ -212762,7 +212762,7 @@ window.BANK = [
       {
         "txt": "A sträcks 2,5 gånger så mycket som B",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "A är mjukare. En kraft på 10 N skulle förlänga A med 5 cm och B med 2 cm. Kvoten blir 5/2 = 2,5."
       },
       {
         "txt": "Båda sträcks lika mycket",
@@ -214473,7 +214473,7 @@ window.BANK = [
       {
         "txt": "Lika stort i alla tre",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "I alla tre kärlen är det lika långt från vattenytan till botten. På samma djup i samma vätska är trycket lika stort."
       },
       {
         "txt": "Minst i det smalaste kärlet",
@@ -220475,12 +220475,12 @@ window.BANK = [
     {
       "txt": "Gammastrålningen delar nästa kärna",
       "ratt": false,
-      "kommentar": "Det är neutronerna som startar nya klyvningar."
+      "kommentar": "Gammastrålning kan också sändas ut vid klyvningen. Här är det neutronerna som för kedjan vidare."
     },
     {
       "txt": "Varje klyvning frigör nya neutroner som kan klyva fler kärnor",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "En neutron från en klyvning kan få en annan urankärna att klyvas. Då frigörs i sin tur nya neutroner."
     }
   ]
 },
@@ -220518,7 +220518,7 @@ window.BANK = [
     {
       "txt": "Att bromsa neutronerna så att de lättare klyver uran-235",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "När snabba neutroner kolliderar med atomkärnor i vattnet förlorar de rörelseenergi. De långsammare neutronerna fångas lättare in av uran-235."
     },
     {
       "txt": "Att stoppa gammastrålningen från reaktorn",
@@ -220571,7 +220571,7 @@ window.BANK = [
     {
       "txt": "De fångar fler neutroner och antalet klyvningar minskar",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "En neutron som fångas av en styrstav kan inte längre klyva en urankärna. Då frigörs mindre energi per sekund."
     },
     {
       "txt": "Ingenting, de används bara vid underhåll",
@@ -220835,7 +220835,7 @@ window.BANK = [
     {
       "txt": "I stjärnornas inre",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "I solens centrum är temperaturen och trycket så höga att vätekärnor kan komma tillräckligt nära varandra för att fusionera."
     }
   ]
 },
@@ -220873,12 +220873,12 @@ window.BANK = [
     {
       "txt": "Kol",
       "ratt": false,
-      "kommentar": "Kol bildas först i äldre och tyngre stjärnor."
+      "kommentar": "Kol kan bildas senare i en stjärnas liv, när heliumkärnor slås ihop."
     },
     {
       "txt": "Helium",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "I flera steg bildas en kärna med två protoner och två neutroner. Antalet protoner ger atomnumret 2, alltså helium."
     },
     {
       "txt": "Uran",
@@ -220949,9 +220949,9 @@ window.BANK = [
   "niva": "E",
   "typ": "likhet mellan fission och fusion",
   "poang": "(1/0/0)",
-  "t": "<p>Vad har fission och fusion gemensamt?</p>",
+  "t": "<p>Vad har klyvning av uran-235 och fusion av väte till helium gemensamt?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">I båda fallen har produkterna mindre massa än det man började med. Massminskningen motsvarar den energi som frigörs.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Massan minskar och energi frigörs.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">I just de här reaktionerna har produkterna tillsammans mindre massa än partiklarna hade före reaktionen. Masskillnaden motsvarar den energi som frigörs.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Massan minskar och energi frigörs.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "begrepp"
@@ -220976,7 +220976,7 @@ window.BANK = [
     {
       "txt": "Massan minskar och energi frigörs",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "I båda exemplen blir protonerna och neutronerna hårdare bundna. Skillnaden i bindningsenergi frigörs."
     },
     {
       "txt": "Båda använder uran som bränsle",
@@ -220986,7 +220986,7 @@ window.BANK = [
     {
       "txt": "Den totala massan ökar i båda",
       "ratt": false,
-      "kommentar": "Massan minskar. Det är därför energi frigörs."
+      "kommentar": "En ökning av partiklarnas sammanlagda vilomassa skulle kräva att energi tillförs."
     }
   ]
 },
@@ -221085,7 +221085,7 @@ window.BANK = [
     {
       "txt": "Bränslet måste vara extremt varmt och hållas inneslutet",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "De positiva kärnorna stöter bort varandra. I en het gas rör de sig snabbt. Gasen behöver hållas samlad så att tillräckligt många kärnor hinner reagera."
     },
     {
       "txt": "Det finns inget väte på jorden",
@@ -221127,7 +221127,7 @@ window.BANK = [
     {
       "txt": "Ultraviolett strålning",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Strax bortom violett i spektrumet börjar det ultravioletta området. Vid ännu högre frekvenser kommer röntgenstrålningen."
     },
     {
       "txt": "Mikrovågor",
@@ -221137,7 +221137,7 @@ window.BANK = [
     {
       "txt": "Gammastrålning",
       "ratt": false,
-      "kommentar": "Gamma har högre frekvens än röntgen."
+      "kommentar": "I den vanliga bilden av spektrumet ligger gamma på andra sidan röntgenområdet, mot högre frekvenser."
     }
   ]
 },
@@ -221178,7 +221178,7 @@ window.BANK = [
     {
       "txt": "Mikrovågor",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Följ pilen mot högre frekvens. I figuren ligger mikrovågorna efter radiovågorna och före den infraröda strålningen."
     },
     {
       "txt": "Synligt ljus",
@@ -221332,7 +221332,7 @@ window.BANK = [
     {
       "txt": "En foton blått ljus",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Ju högre frekvens ljuset har, desto mer energi bär varje foton. Av de fyra alternativen har blått ljus högst frekvens."
     },
     {
       "txt": "En foton infraröd strålning",
@@ -221384,7 +221384,7 @@ window.BANK = [
     {
       "txt": "Den fördubblas",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Fotonens energi är frekvensen gånger Plancks konstant. När frekvensen fördubblas blir också produkten dubbelt så stor."
     }
   ]
 },
@@ -221577,12 +221577,12 @@ window.BANK = [
     {
       "txt": "Några millimeter aluminium",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Betapartiklar förlorar energi när de passerar genom aluminium. Hur tjock plåt som behövs beror på partiklarnas energi."
     },
     {
       "txt": "Flera decimeter bly",
       "ratt": false,
-      "kommentar": "Så mycket behövs för stark gammastrålning, inte för beta."
+      "kommentar": "Så tjockt bly skulle också stoppa partiklarna. Frågan gäller hur mycket material som behövs."
     },
     {
       "txt": "Inget, betastrålning går igenom allt",
@@ -221629,7 +221629,7 @@ window.BANK = [
     {
       "txt": "Alfastrålning",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Alfapartikeln har två positiva elementarladdningar. Den påverkar elektroner i många atomer på en kort sträcka."
     },
     {
       "txt": "Röntgenstrålning",
@@ -221681,7 +221681,7 @@ window.BANK = [
     {
       "txt": "Gammafotoner saknar laddning och växelverkar sällan med atomerna",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "En gammafoton kan passera många atomer utan att lämna ifrån sig energi. Därför kan den nå långt in i ett material."
     }
   ]
 },
@@ -221719,7 +221719,7 @@ window.BANK = [
     {
       "txt": "Betastrålning",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Betapartiklarna tar sig igenom papperet. I den tätare aluminiumplåten förlorar de resten av sin rörelseenergi."
     },
     {
       "txt": "Gammastrålning",
@@ -221948,7 +221948,7 @@ window.BANK = [
     {
       "txt": "En positron och en neutrino",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "När en proton blir en neutron tar positronen med sig den positiva laddningen. Samtidigt lämnar en neutrino kärnan."
     },
     {
       "txt": "Bara en foton",
@@ -221991,7 +221991,7 @@ window.BANK = [
     {
       "txt": "En proton i kärnan fångar en elektron och blir en neutron",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "En elektron från ett av atomens inre skal fångas in i kärnan. Då minskar atomnumret med ett medan masstalet är oförändrat."
     },
     {
       "txt": "Kärnan sänder ut en heliumkärna",
@@ -222049,7 +222049,7 @@ window.BANK = [
     {
       "txt": "Den sänder ut gammastrålning",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Överskottsenergin kan lämna kärnan som en gammafoton. Kärnan har då kvar samma antal protoner och neutroner."
     }
   ]
 },
@@ -222087,7 +222087,7 @@ window.BANK = [
     {
       "txt": "Beta-minus",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Vid beta-minus-sönderfall omvandlas en neutron till en proton. Då minskar skillnaden mellan antalet neutroner och antalet protoner med två."
     },
     {
       "txt": "Elektroninfångning",
@@ -222140,7 +222140,7 @@ window.BANK = [
     {
       "txt": "Beta-minus",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Följ pilen från start till slut. Antalet neutroner går från 8 till 7 medan antalet protoner går från 6 till 7. En neutron har alltså blivit en proton."
     }
   ]
 },
@@ -222568,17 +222568,17 @@ window.BANK = [
     {
       "txt": "En neutron",
       "ratt": false,
-      "kommentar": "Atomnumret stämmer inte då."
+      "kommentar": "En neutron skulle ge rätt masstal men lämna en positiv elementarladdning för lite på höger sida."
     },
     {
       "txt": "En proton",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "På vänster sida är summan av masstalen 15 och laddningen är +7e. Kolkärnan står för 14 och +6e. Det fattas alltså en partikel med masstalet 1 och laddningen +e."
     },
     {
       "txt": "En elektron",
       "ratt": false,
-      "kommentar": "Masstalet stämmer inte då."
+      "kommentar": "En elektron har masstalet noll. Då skulle summan av masstalen bara bli 14 på höger sida."
     },
     {
       "txt": "En alfapartikel",
@@ -222631,7 +222631,7 @@ window.BANK = [
     {
       "txt": "En alfapartikel",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Före reaktionen finns fyra protoner och fyra neutroner. De fördelas lika mellan de två partiklarna, så varje partikel får två av varje sort."
     }
   ]
 },
@@ -222722,7 +222722,7 @@ window.BANK = [
   "poang": "(1/0/0)",
   "t": "<p>Vad bevaras alltid i en kärnreaktion?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Summan av masstalen och summan av laddningarna (atomnumren) är densamma före och efter. Massan i u minskar däremot lite när energi frigörs.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Både masstalet och laddningen.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Summan av masstalen är densamma före och efter reaktionen. Den totala laddningen bevaras också. Vid beta-minus-sönderfall ökar kärnans laddning med en elementarladdning, samtidigt som en elektron med motsatt laddning sänds ut.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Summan av masstalen och den totala elektriska laddningen.</p></div>",
   "familj": "Reaktionsformler och bevarandelagar",
   "formaga": [
     "begrepp"
@@ -222749,9 +222749,9 @@ window.BANK = [
       "kommentar": "Vid betasönderfall ändras antalet protoner."
     },
     {
-      "txt": "Både masstalet och laddningen (atomnumret)",
+      "txt": "Summan av masstalen och den totala elektriska laddningen",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Summera masstalen och laddningarna på vardera sidan. Räkna också med laddningen hos till exempel en elektron som lämnar kärnan."
     },
     {
       "txt": "Massan i u, exakt",
@@ -222818,7 +222818,7 @@ window.BANK = [
     {
       "txt": "En heliumkärna med två protoner och två neutroner",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "De fyra partiklarna i kärnan ger masstalet 4. Två av dem är protoner, så kärnan har atomnumret 2 och tillhör helium."
     },
     {
       "txt": "En foton med hög energi",
@@ -223103,7 +223103,7 @@ window.BANK = [
     {
       "txt": "Den starka kraften avtar inte med avståndet, och energin bildar nya kvarkpar",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "När man försöker dra isär kvarkarna kan energin bilda en ny kvark och en antikvark. De binder sig till de ursprungliga kvarkarna."
     }
   ]
 },
@@ -223196,7 +223196,7 @@ window.BANK = [
     {
       "txt": "Den starka kraften har kort räckvidd, men den elektriska repulsionen verkar mellan alla protoner",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Varje proton binds främst till sina närmaste grannar. I en stor kärna tillkommer många protoner som stöter bort den på längre avstånd."
     },
     {
       "txt": "Den starka kraften försvinner när kärnan har fler än 200 nukleoner",
@@ -223243,12 +223243,12 @@ window.BANK = [
     {
       "txt": "Den svaga kraften",
       "ratt": false,
-      "kommentar": "Den svaga kraften verkar bara inne i atomkärnor."
+      "kommentar": "Den svaga kraften medverkar till exempel vid betasönderfall. Dess räckvidd är mycket kort."
     },
     {
       "txt": "Den elektromagnetiska kraften",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Kompassnålen är en liten magnet. Jordens magnetfält vrider nålen så att den ställer in sig längs fältet."
     },
     {
       "txt": "Den starka kraften",
@@ -223286,7 +223286,7 @@ window.BANK = [
     {
       "txt": "De flesta neutriner passerar genom hela jorden utan att växelverka",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Neutriner saknar elektrisk laddning. Sannolikheten att en neutrino från solen ska reagera med en partikel i jorden är mycket liten."
     },
     {
       "txt": "Neutriner fastnar direkt i atmosfären",
@@ -223348,7 +223348,7 @@ window.BANK = [
     {
       "txt": "Den elektriska repulsionen och den starka kraften",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Båda protonerna är positivt laddade och stöter bort varandra. Den starka kärnkraften kan dra dem mot varandra först på mycket kort avstånd."
     }
   ]
 },
@@ -224008,7 +224008,7 @@ window.BANK = [
     {
       "txt": "En elektron blir över i atomen och dessutom skapas en positron",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "En neutral dotteratom har en elektron mindre än moderatomen. När man räknar med atommassor måste man därför ta med både den extra elektronens och positronens massa."
     },
     {
       "txt": "Neutrinon har lika stor massa som två elektroner",
@@ -224298,9 +224298,9 @@ window.BANK = [
   "niva": "C",
   "typ": "varför järn inte kan ge fusionsenergi",
   "poang": "(0/1/0)",
-  "t": "<p>I stora stjärnor bildas grundämnen genom fusion ända upp till järn. Varför kan fusion av järnkärnor inte frigöra energi?</p>",
+  "t": "<p>Varför krävs det energi för att slå ihop två järn-56-kärnor till en enda tyngre kärna?</p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Järn-56 har nästan högst bindningsenergi per nukleon av alla kärnor. Om järnkärnor slås ihop till tyngre kärnor minskar bindningsenergin per nukleon, och då krävs energi i stället för att energi frigörs.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Järn har störst bindningsenergi per nukleon, så tyngre kärnor är mindre hårt bundna.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-forklaring\"><div class=\"facit-stycke\"><p class=\"facit-metod\">Järn-56 har nästan högst bindningsenergi per nukleon av alla kärnor. Om järnkärnor slås ihop till tyngre kärnor minskar bindningsenergin per nukleon, och då krävs energi i stället för att energi frigörs.</p></div></div><p class=\"facit-svar\"><strong>Svar:</strong> Nukleonerna är svagare bundna i den nya kärnan än i järn-56.</p></div>",
   "familj": "Fusion och energi",
   "formaga": [
     "begrepp",
@@ -224321,7 +224321,7 @@ window.BANK = [
     {
       "txt": "Järnkärnor är för kalla",
       "ratt": false,
-      "kommentar": "Det handlar om bindningsenergin, inte om temperaturen."
+      "kommentar": "Hög temperatur gör att kärnorna lättare kommer nära varandra. Den avgör inte om reaktionen frigör energi."
     },
     {
       "txt": "Järn är radioaktivt",
@@ -224334,9 +224334,9 @@ window.BANK = [
       "kommentar": "Järnkärnor har 26 protoner."
     },
     {
-      "txt": "Järn har störst bindningsenergi per nukleon, så tyngre kärnor är mindre hårt bundna",
+      "txt": "Nukleonerna är svagare bundna i den nya kärnan än i järn-56",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Järn-56 ligger nära toppen av kurvan för bindningsenergi per nukleon. När bindningsenergin per nukleon minskar krävs ett tillskott av energi."
     }
   ]
 },
@@ -225141,7 +225141,7 @@ window.BANK = [
     {
       "txt": "3 m/s² (0–2 s), 0 (2–5 s), −6 m/s² (5–6 s)",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Läs av hur mycket hastigheten ändras per sekund. Först ökar den med 3 m/s varje sekund, sedan är den konstant och sista sekunden minskar den med 6 m/s."
     },
     {
       "txt": "3 m/s² (0–2 s), 6 m/s² (2–5 s), −6 m/s² (5–6 s)",
@@ -225334,7 +225334,7 @@ window.BANK = [
     {
       "txt": "Balansvågen jämför massor, och g påverkar båda sidor lika",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "På månen drar tyngdkraften svagare i både föremålet och vikterna. Vågen är därför fortfarande i balans."
     }
   ]
 },
@@ -225673,7 +225673,7 @@ window.BANK = [
     {
       "txt": "Strömmen ökar och ersättningsresistansen minskar",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Strömmarna genom lamporna adderas. Vid samma spänning betyder en större totalström att ersättningsresistansen är mindre."
     },
     {
       "txt": "Båda är oförändrade",
@@ -226629,12 +226629,12 @@ window.BANK = [
     {
       "txt": "Sladdens kraft uppåt på lampan och lampans kraft nedåt på sladden",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Lampan och sladden drar i varandra. Den ena kraften verkar på lampan och den andra på sladden."
     },
     {
       "txt": "Tyngdkraften på lampan och takets kraft på sladden",
       "ratt": false,
-      "kommentar": "De verkar på olika föremål men är inte varandras motkrafter."
+      "kommentar": "Här ingår två olika växelverkningar. Jorden drar i lampan och taket håller i sladden."
     },
     {
       "txt": "Tyngdkraften på lampan och tyngdkraften på sladden",
@@ -226726,7 +226726,7 @@ window.BANK = [
     {
       "txt": "Repet drar mindre i A än i B",
       "ratt": false,
-      "kommentar": "Repet drar lika hårt i båda lagen."
+      "kommentar": "Repet är så lätt att det behövs en försumbar kraft för att accelerera själva repet. Därför kan vi räkna med samma spänning i hela repet."
     },
     {
       "txt": "Tredje lagen gäller inte när föremålen rör sig",
@@ -226736,7 +226736,7 @@ window.BANK = [
     {
       "txt": "Lagen drar lika hårt i repet. A vinner för att marken ger A en större friktionskraft än B",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "Se båda lagen och repet som ett enda system. Då är det friktionskrafterna från marken som avgör åt vilket håll systemet accelererar."
     }
   ]
 },
@@ -228185,7 +228185,7 @@ window.BANK = [
     {
       "txt": "Bladen går ännu mer isär, eftersom staven är laddad",
       "ratt": false,
-      "kommentar": "Det händer om staven har samma tecken som elektroskopet."
+      "kommentar": "Bladen skulle först gå mer isär om en negativ stav drev fler elektroner från knappen till bladen."
     },
     {
       "txt": "Ingenting händer förrän staven rör vid knappen",
@@ -228195,7 +228195,7 @@ window.BANK = [
     {
       "txt": "Bladen går ihop, eftersom elektroner dras upp mot knappen",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "När elektroner lämnar bladen minskar deras negativa laddning. Då stöter bladen bort varandra svagare."
     },
     {
       "txt": "Bladen blir positivt laddade direkt, eftersom staven ger dem laddning",
@@ -228278,7 +228278,7 @@ window.BANK = [
     {
       "txt": "A är positivt laddad eller oladdad",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "B stöter bort C och är alltså negativ. Om A är oladdad kan B förskjuta elektronerna i A så att den närmaste sidan blir positiv."
     }
   ]
 },
@@ -228370,7 +228370,7 @@ window.BANK = [
       {
         "txt": "De stöter bort varandra",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Varje kula påverkas av en kraft som är riktad bort från den andra kulan. Det gäller både två positiva och två negativa kulor."
       },
       {
         "txt": "De påverkar inte varandra",
@@ -228418,7 +228418,7 @@ window.BANK = [
       {
         "txt": "Elektroner har flyttats från tröjan till ballongen",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Ballongen har fått ett överskott av elektroner. Tröjan har förlorat lika många elektroner och blir positivt laddad."
       },
       {
         "txt": "Ny negativ laddning har bildats i ballongen",
@@ -228490,12 +228490,12 @@ window.BANK = [
       {
         "txt": "Sidan närmast staven",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Den positiva staven drar till sig fria elektroner i metallen. De samlas på den sida av burken som är närmast staven."
       },
       {
         "txt": "Sidan längst från staven",
         "ratt": false,
-        "kommentar": "Elektronerna dras mot den positiva staven, inte bort från den."
+        "kommentar": "På den bortre sidan uppstår ett underskott av elektroner. Den sidan blir därför positiv."
       },
       {
         "txt": "Ingen sida, burken är oladdad",
@@ -228703,7 +228703,7 @@ window.BANK = [
       {
         "txt": "Elektroner leds till jorden och kulan blir oladdad",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Metalltråden ger de extra elektronerna en väg bort från kulan. När överskottet är borta är kulan neutral."
       },
       {
         "txt": "Kulan blir positivt laddad",
@@ -229049,7 +229049,7 @@ window.BANK = [
     {
       "txt": "Lampa 2 har kortslutits, så att strömmen går förbi den",
       "ratt": true,
-      "kommentar": "Rätt."
+      "kommentar": "När strömmen går förbi lampa 2 minskar kretsens resistans. Då går det mer ström genom lampa 1 och 3, som lyser starkare."
     },
     {
       "txt": "Batteriet har blivit svagare",
@@ -233415,12 +233415,12 @@ window.BANK = [
       {
         "txt": "Handen får bättre grepp, men momentet blir lika stort",
         "ratt": false,
-        "kommentar": "Momentet blir faktiskt större med större momentarm."
+        "kommentar": "Greppet kan bli bättre. Tänk också på hur långt från vridaxeln handen tar i."
       },
       {
         "txt": "Momentarmen för handens kraft blir större",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Med ett tjockare handtag verkar kraften längre från skruvmejselns mittlinje. Samma kraft ger då ett större vridmoment."
       },
       {
         "txt": "Skruvmejseln blir tyngre",
@@ -235976,7 +235976,7 @@ window.BANK = [
       {
         "txt": "Vinkelrätt ut från planet",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Tänk dig att du vrider planet. Normalkraften följer med och bildar hela tiden vinkeln 90° med ytan."
       },
       {
         "txt": "Rakt nedåt",
@@ -236019,7 +236019,7 @@ window.BANK = [
       {
         "txt": "Vilofriktionen från planet",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Vilofriktionen verkar uppför planet och balanserar den del av tyngdkraften som drar lådan nedför."
       },
       {
         "txt": "Tyngdkraften",
@@ -237955,17 +237955,17 @@ window.BANK = [
       {
         "txt": "−100 °C",
         "ratt": false,
-        "kommentar": "Gasens volym är inte noll där."
+        "kommentar": "Vid −100 °C är temperaturen fortfarande ungefär 173 K. Gasen har då en volym kvar enligt gaslagen."
       },
       {
         "txt": "0 K, alltså −273 °C",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Vid konstant tryck är volymen proportionell mot temperaturen i kelvin. I modellen blir båda noll samtidigt."
       },
       {
         "txt": "Volymen kan aldrig bli noll vid någon tänkbar temperatur",
         "ratt": false,
-        "kommentar": "Modellen ger volymen noll vid den absoluta nollpunkten."
+        "kommentar": "En verklig gas kan övergå i vätska när den kyls. Här gäller frågan vad idealgaslagen förutsäger."
       }
     ],
     "rättSvar": null,
@@ -238552,22 +238552,22 @@ window.BANK = [
       {
         "txt": "Den stiger hela tiden",
         "ratt": false,
-        "kommentar": "Energin går till smältningen, inte till att höja temperaturen."
+        "kommentar": "En isbit som är kallare än 0 °C värms först upp. Här har isen redan nått smältpunkten."
       },
       {
         "txt": "Den är oförändrad, 0 °C",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Energin går åt till att lösa upp isens kristallstruktur. Först när all is har smält kan vattnets temperatur stiga."
       },
       {
         "txt": "Den sjunker",
         "ratt": false,
-        "kommentar": "Temperaturen sjunker inte när energi tillförs."
+        "kommentar": "För att kyla blandningen av is och vatten skulle man behöva föra bort energi."
       },
       {
         "txt": "Den stiger först och sjunker sedan",
         "ratt": false,
-        "kommentar": "Temperaturen är konstant under hela smältningen."
+        "kommentar": "Så länge is och vatten är i jämvikt vid samma tryck har de en gemensam smälttemperatur."
       }
     ],
     "rättSvar": null,
@@ -238686,7 +238686,7 @@ window.BANK = [
       {
         "txt": "Vattnet avdunstar och tar energi från huden",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Vinden för bort fuktig luft så att mer vatten kan avdunsta. Ju snabbare vattnet avdunstar, desto snabbare kyls huden."
       },
       {
         "txt": "Vinden är alltid kallare än vattnet",
@@ -241546,7 +241546,7 @@ window.BANK = [
       {
         "txt": "Den beror på normalkraften och på materialen i ytorna",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Ju hårdare lådan pressas mot golvet, desto större blir glidfriktionen. Hur mycket den ökar beror på vilka ytor som glider mot varandra."
       },
       {
         "txt": "Den blir större ju fortare lådan glider",
@@ -242268,12 +242268,12 @@ window.BANK = [
       {
         "txt": "Den fördubblas",
         "ratt": false,
-        "kommentar": "Farten står i kvadrat i formeln."
+        "kommentar": "Dubbel fart ger dubbel rörelsemängd. I formeln för rörelseenergi ingår farten två gånger."
       },
       {
         "txt": "Den blir fyra gånger så stor",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Rörelseenergin beror på farten i kvadrat. När farten fördubblas blir faktorn 2 · 2 = 4."
       },
       {
         "txt": "Den är densamma",
@@ -242372,7 +242372,7 @@ window.BANK = [
       {
         "txt": "Bil A har dubbelt så stor rörelseenergi",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Vid samma fart är rörelseenergin proportionell mot massan. Därför ger dubbla massan dubbel rörelseenergi."
       },
       {
         "txt": "Bil A har fyra gånger så stor rörelseenergi",
@@ -244276,7 +244276,7 @@ window.BANK = [
       {
         "txt": "A har halva farten jämfört med B",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Massan gånger farten ska ge samma värde för båda föremålen. Dubbel massa och halv fart ger samma produkt."
       },
       {
         "txt": "De har samma fart",
@@ -254740,7 +254740,7 @@ window.BANK = [
       {
         "txt": "Den halveras",
         "ratt": false,
-        "kommentar": "Det gäller om massan fördubblas."
+        "kommentar": "För att halvera accelerationen med samma vagn behöver man halvera den resulterande kraften."
       },
       {
         "txt": "Den är densamma",
@@ -254750,7 +254750,7 @@ window.BANK = [
       {
         "txt": "Den fördubblas",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Accelerationen är den resulterande kraften delad med vagnens massa. Här fördubblas täljaren medan nämnaren är oförändrad."
       },
       {
         "txt": "Den blir fyra gånger så stor",
@@ -254788,7 +254788,7 @@ window.BANK = [
       {
         "txt": "A:s acceleration är hälften så stor som B:s",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Kraften är lika stor på båda slädarna. För A delar man den med en dubbelt så stor massa."
       },
       {
         "txt": "A:s acceleration är dubbelt så stor som B:s",
@@ -256502,7 +256502,7 @@ window.BANK = [
       {
         "txt": "Lika stor som tyngden",
         "ratt": true,
-        "kommentar": "Rätt."
+        "kommentar": "Klossen ligger stilla. Vattnet måste därför trycka klossen uppåt lika mycket som jorden drar den nedåt."
       },
       {
         "txt": "Mindre än tyngden",

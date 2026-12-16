@@ -64794,7 +64794,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett kapital på 10 000 kr har vuxit till 10 500 kr efter ett år. Vilken var årsräntan i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kapitalet har ökat med \\(10\\,500-10\\,000=500\\) kr.</p></li><li><div class=\"facit-berakning\"><p>Räntesatsen är därför</p><div class=\"facit-matte\">\\[500/10\\,000=0{,}05=5\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan i kronor är ökningen</p><div class=\"facit-matte\">\\[10\\,500-10\\,000=500\\]</div></li><li><p class=\"facit-rubrik\">Räntesatsen är räntan i procent av startkapitalet</p><div class=\"facit-matte\">\\[\\frac{500}{10\\,000}=0{,}05=5\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 %</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": false,
@@ -64811,7 +64811,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "%",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.09",
@@ -66211,7 +66212,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>Efter tre år med 5,5 % årlig ränta finns 16 439,38 kr på ett konto. Inga insättningar eller uttag har gjorts. Hur stort var startkapitalet?</p>",
     "kgInstruktion": "Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kapitalet har multiplicerats med 1,055 tre gånger. Dividera därför slutbeloppet med samma faktor.</p>\\[K=\\frac{16439{,}38}{1{,}055^3}\\approx14000{,}0006\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 14 000 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startkapitalet har multiplicerats med 1,055 tre gånger</p><div class=\"facit-matte\">\\[K\\cdot1{,}055^3=16\\,439{,}38\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,055³</p><div class=\"facit-matte\">\\[K=\\frac{16\\,439{,}38}{1{,}055^3}\\approx14\\,000\\]</div><p>Kontroll: 14 000 · 1,055³ ≈ 16 439,38.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 000 kr</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -66223,12 +66224,13 @@ window.BANKMA1 = [
       "procedur"
     ],
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>Arbeta baklänges: slutkapitalet har multiplicerats med 1,055 tre gånger.</p>",
+    "ledtrad": "<p>Vilket startkapital gånger 1,055³ blir 16 439,38 kr?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "svarFormat": "numeriskt",
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.40",
@@ -66240,9 +66242,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Du sätter in 12 000 kr på ett sparkonto med 2,4 % ränta per år. Räntan läggs till kapitalet varje år. Inga andra insättningar eller uttag görs.</p><p>a) Skriv förändringsfaktorn för ett år.</p><p>b) Skriv ett uttryck för kapitalet efter 5 år.</p><p>c) Beräkna kapitalet efter 5 år.</p>",
+    "t": "<p>Du sätter in 12 000 kr på ett sparkonto med 2,4 % ränta per år. Räntan läggs till kapitalet varje år. Inga andra insättningar eller uttag görs.</p><p>a) Skriv förändringsfaktorn för ett år.<br>b) Skriv ett uttryck för kapitalet efter 5 år.<br>c) Beräkna kapitalet efter 5 år.</p>",
     "kgInstruktion": "Avrunda svaret i c) till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\">\\[1+2{,}4/100=1{,}024.\\]<p><strong>Svar:</strong> 1,024.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Varje år multipliceras kapitalet med 1,024. Efter fem år blir uttrycket</p>\\[12000\\cdot1{,}024^5.\\]<p><strong>Svar:</strong> 12 000·1,024⁵ kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Multiplicera startkapitalet med förändringsfaktorn för fem år.</p>\\[12000\\cdot1{,}024^5\\approx13510{,}798882\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 13 510,80 kr.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot ökar med 2,4 % varje år</p><div class=\"facit-matte\">\\[1+0{,}024=1{,}024\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,024</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot multipliceras med 1,024 en gång per år</p><div class=\"facit-matte\">\\[12\\,000\\cdot1{,}024^5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\,000\\cdot1{,}024^5\\) kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna uttrycket</p><div class=\"facit-matte\">\\[12\\,000\\cdot1{,}024^5\\approx13\\,510{,}80\\]</div><p>Kontroll: utan ränta på ränta hade räntan blivit 5 · 288 = 1 440 kr. Nu är den 1 510,80 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 510,80 kr</p></div></div></div></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -66265,7 +66267,7 @@ window.BANKMA1 = [
     ],
     "svarsstruktur": "ordnad",
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>2,4 % ränta motsvarar en faktor strax över 1. Samma faktor används en gång per år under fem år.</p>",
+    "ledtrad": "<p>Samma förändringsfaktor används en gång per år.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -66273,32 +66275,32 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett sparkonto har räntan 2,4 % per år.</p><p>Skriv förändringsfaktorn för ett år.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\">\\[1+2{,}4/100=1{,}024.\\]<p><strong>Svar:</strong> 1,024.</p></div>",
+        "t": "<p>Du sätter in 12 000 kr på ett sparkonto med 2,4 % ränta per år. Räntan läggs till kapitalet varje år. Inga andra insättningar eller uttag görs.</p><p>Skriv förändringsfaktorn för ett år.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot ökar med 2,4 % varje år</p><div class=\"facit-matte\">\\[1+0{,}024=1{,}024\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,024</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Lägg räntan i decimalform till 1.</p>",
+        "ledtrad": "<p>Hur många procent av saldot finns efter ett år?</p>",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
         "etikett": "b",
-        "t": "<p>Du sätter in 12 000 kr på ett sparkonto med 2,4 % ränta per år. Räntan läggs till kapitalet varje år. Inga andra insättningar eller uttag görs.</p><p>Skriv ett uttryck för kapitalet efter 5 år.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Varje år multipliceras kapitalet med 1,024. Efter fem år blir uttrycket</p>\\[12000\\cdot1{,}024^5.\\]<p><strong>Svar:</strong> 12 000·1,024⁵ kr.</p></div>",
+        "t": "<p>Du sätter in 12 000 kr på ett sparkonto med 2,4 % ränta per år. Räntan läggs till kapitalet varje år. Inga andra insättningar eller uttag görs.</p><p>Skriv ett uttryck för kapitalet efter 5 år.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot multipliceras med 1,024 en gång per år</p><div class=\"facit-matte\">\\[12\\,000\\cdot1{,}024^5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\,000\\cdot1{,}024^5\\) kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Multiplicera startkapitalet med årets förändringsfaktor fem gånger.</p>",
+        "ledtrad": "<p>Förändringsfaktorn är 1,024. Hur många gånger ska den användas?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Du sätter in 12 000 kr på ett sparkonto med 2,4 % ränta per år. Räntan läggs till kapitalet varje år. Inga andra insättningar eller uttag görs.</p><p>Beräkna kapitalet efter 5 år.</p>",
+        "t": "<p>Du sätter in 12 000 kr på ett sparkonto med 2,4 % ränta per år. Räntan läggs till kapitalet varje år. Inga andra insättningar eller uttag görs.</p><p>Beräkna kapitalet efter 5 år.</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Multiplicera startkapitalet med förändringsfaktorn för fem år.</p>\\[12000\\cdot1{,}024^5\\approx13510{,}798882\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 13 510,80 kr.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna uttrycket</p><div class=\"facit-matte\">\\[12\\,000\\cdot1{,}024^5\\approx13\\,510{,}80\\]</div><p>Kontroll: utan ränta på ränta hade räntan blivit 5 · 288 = 1 440 kr. Nu är den 1 510,80 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 510,80 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Multiplicera startkapitalet med årets förändringsfaktor fem gånger.</p>",
+        "ledtrad": "<p>Uttrycket för kapitalet efter 5 år är \\(12\\,000\\cdot1{,}024^5\\).</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
@@ -66312,7 +66314,8 @@ window.BANKMA1 = [
       "numeriskt",
       "uttryck",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.41",
@@ -67975,36 +67978,37 @@ window.BANKMA1 = [
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "3.80",
-  "kap": 3,
-  "omr": "ranta",
-  "kurs": [
-    "1a",
-    "1b"
-  ],
-  "niva": "A",
-  "poang": "0/0/2",
-  "t": "<p>20 000 kr sätts in på ett konto. Första året är räntan 2,0 %. Direkt efter första årets ränta sätts ytterligare 5 000 kr in. Det andra året är räntan okänd. Tredje året är räntan 4,0 %. Efter tre år finns 27 208,48 kr. Hur hög var räntan i procent under det andra året?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter första årets ränta och den extra insättningen finns:</p><div class=\"facit-matte\">\\[20000\\cdot1{,}02+5000=25400\\]</div></li><li><p>Ta först bort tredje årets ränta ur slutbeloppet:</p><div class=\"facit-matte\">\\[\\frac{27208{,}48}{1{,}04}=26162\\]</div></li><li><p>Jämför med beloppet före andra året. Förändringsfaktorn är 26162/25400 = 1,03, alltså en ökning med 3 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 3,0 %.</strong></p></div>",
-  "familj": "Ränta på ränta",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "numeriskt",
-  "rättSvar": 3.0000000000000027,
-  "tolerans": 0.05,
-  "självrättning": true,
-  "formaga": [
-    "procedur",
-    "problemlösning"
-  ],
-  "familjTidigare": "Ränta och ränta på ränta",
-  "ledtrad": "<p>Följ tidslinjen: år 1-ränta, därefter insättningen 5 000 kr, sedan den okända faktorn och sist faktorn 1,04.</p>",
-  "traningsniva": 5,
-  "arbetsinsats": 3,
-  "spel": true,
-  "svarEnhet": "%",
-  "svarFormat": "numeriskt"
-},
+    "id": "3.80",
+    "kap": 3,
+    "omr": "ranta",
+    "kurs": [
+      "1a",
+      "1b"
+    ],
+    "niva": "A",
+    "poang": "0/0/2",
+    "t": "<p>20 000 kr sätts in på ett konto. Första året är räntan 2,0 %. Direkt efter första årets ränta sätts ytterligare 5 000 kr in. Det andra året är räntan okänd. Tredje året är räntan 4,0 %. Efter tre år finns 27 208,48 kr. Hur hög var räntan i procent under det andra året?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot efter första året och insättningen</p><div class=\"facit-matte\">\\[20\\,000\\cdot1{,}02+5\\,000=25\\,400\\]</div></li><li><p class=\"facit-rubrik\">Räkna baklänges genom tredje året</p><div class=\"facit-matte\">\\[\\frac{27\\,208{,}48}{1{,}04}=26\\,162\\]</div><p>Så mycket fanns efter andra året.</p></li><li><p class=\"facit-rubrik\">Andra årets förändringsfaktor</p><div class=\"facit-matte\">\\[\\frac{26\\,162}{25\\,400}=1{,}03\\]</div><p>Faktorn 1,03 betyder 3 % ränta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 %</p></div>",
+    "familj": "Ränta på ränta",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.0000000000000027,
+    "tolerans": 0.05,
+    "självrättning": true,
+    "formaga": [
+      "procedur",
+      "problemlösning"
+    ],
+    "familjTidigare": "Ränta och ränta på ränta",
+    "ledtrad": "<p>Följ pengarna år för år. Vad fanns på kontot när det andra året började, och när det slutade?</p>",
+    "traningsniva": 5,
+    "arbetsinsats": 3,
+    "spel": true,
+    "svarEnhet": "%",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "3.81",
     "kap": 3,
@@ -68016,7 +68020,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du sätter in 5 000 kr på ett konto med 4 % ränta. Hur stor blir räntan första året?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}04\\cdot5\\,000=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan är 4 % av beloppet på kontot</p><div class=\"facit-matte\">\\[0{,}04\\cdot5\\,000=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 kr</p></div>",
     "familj": "Ränta under ett år",
     "geogebra": false,
     "miniräknare": false,
@@ -68031,12 +68035,13 @@ window.BANKMA1 = [
       "Ränta på ränta",
       "Ränta och ränta på ränta"
     ],
-    "ledtrad": "<p>Första årets ränta är 4 % av de 5 000 kr som står på kontot.</p>",
+    "ledtrad": "<p>Skriv 4 % i decimalform.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.82",
@@ -68050,7 +68055,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>Ett kapital ökar med 5 % första året. Under de följande två åren är den årliga räntan samma procentsats. Efter tre år har kapitalet totalt ökat med 21,275 %.</p><p>Hur hög var årsräntan under vart och ett av de två sista åren?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den totala faktorn är 1,21275. Ta bort första årets faktor 1,05.</p>\\[q^2=1{,}21275/1{,}05=1{,}155.\\]<p>De två sista åren har samma faktor.</p>\\[q=\\sqrt{1{,}155}\\approx1{,}07471.\\]\\[(q-1)\\cdot100\\approx7{,}47\\%.\\]<p><strong>Svar:</strong> 7,47 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela ökningen som förändringsfaktor</p><div class=\"facit-matte\">\\[1{,}05\\cdot q\\cdot q=1{,}21275\\]</div></li><li><p class=\"facit-rubrik\">Dela med första årets faktor</p><div class=\"facit-matte\">\\[q^2=\\frac{1{,}21275}{1{,}05}=1{,}155\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}155}\\approx1{,}0747\\]</div><p>Faktorn 1,0747 betyder cirka 7,47 % ränta per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,47 %</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -68062,12 +68067,13 @@ window.BANKMA1 = [
       "procedur"
     ],
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>Efter första året återstår två år med samma okända faktor \\(q\\). Sätt \\(1{,}05q^2=1{,}21275\\).</p>",
+    "ledtrad": "<p>De två sista åren har samma okända faktor q. Skriv hela ökningen som en produkt av faktorer.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "%",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.83",
@@ -68079,13 +68085,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilket konto ger störst ränta första året på 8 000 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}024\\cdot8\\,000=192,\\qquad0{,}021\\cdot8\\,000=168\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontot med 2,4 % ränta</p></div>",
+    "t": "<p>Mira ska sätta in 8 000 kr och jämför två sparkonton. Det ena ger 2,4 % ränta per år och det andra 2,1 %. Hur många kronor mer ränta ger det bättre kontot första året?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan på de två kontona</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}024\\cdot8\\,000=192\\\\&0{,}021\\cdot8\\,000=168\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[192-168=24\\]</div><p>Snabbare: skillnaden i ränta är 0,3 procentenheter, och 0,003 · 8 000 = 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 kr</p></div>",
     "familj": "Jämföra sparformer",
     "geogebra": false,
     "miniräknare": true,
-    "svarstyp": "alternativ",
-    "rättSvar": null,
+    "svarstyp": "numeriskt",
+    "rättSvar": 24,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
@@ -68096,11 +68102,13 @@ window.BANKMA1 = [
       "Ränta på ränta",
       "Ränta och ränta på ränta"
     ],
-    "ledtrad": "<p>Startbeloppet är samma på båda kontona och inga avgifter finns. Jämför därför räntesatserna.</p>",
-    "traningsniva": 1,
+    "ledtrad": "<p>Räkna räntan i kronor på båda kontona.</p>",
+    "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "2,4 % ränta", "ratt": true}, {"txt": "2,1 % ränta", "ratt": false, "kommentar": "2,1 % ger mindre ränta än 2,4 % på samma belopp."}]
+    "svarEnhet": "kr",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.84",
@@ -68113,7 +68121,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Konto A ger 2,5 % ränta utan avgift. Konto B ger 3,2 % ränta men tar en årsavgift på 120 kr efter att räntan lagts till.</p><p>Vilket är det minsta hela startkapitalet i kronor som gör att konto B ger mer pengar efter ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A ger \\(1{,}025K\\).</p></li><li><p>B ger \\(1{,}032K-120\\).</p></li><li><p>För B bättre än A krävs \\(1{,}032K-120&gt;1{,}025K\\), alltså \\(0{,}007K&gt;120\\) och \\(K&gt;17142{,}857\\ldots\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: minsta hela startkapital är 17 143 kr.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot efter ett år med startkapitalet \\(K\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A:\\ 1{,}025K\\\\&B:\\ 1{,}032K-120\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">B ska ge mer än A</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}032K-120>1{,}025K\\\\&0{,}007K>120\\\\&K>17\\,142{,}9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minsta hela antalet kronor</p><p>17 142 kr räcker inte, eftersom 17 142 < 17 142,9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 143 kr</p></div>",
     "familj": "Jämföra sparformer",
     "geogebra": false,
     "miniräknare": true,
@@ -68128,12 +68136,13 @@ window.BANKMA1 = [
       "Ränta på ränta",
       "Ränta och ränta på ränta"
     ],
-    "ledtrad": "<p>Skriv saldot efter ett år för båda kontona som uttryck i startkapitalet \\(K\\) och jämför dem.</p>",
+    "ledtrad": "<p>Skriv saldot efter ett år för båda kontona med startkapitalet \\(K\\).</p>",
     "traningsniva": 4,
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "kr",
-    "svarFormat": "heltal"
+    "svarFormat": "heltal",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.85",
@@ -68145,8 +68154,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett sparkapital på 18 000 kr får 3 % ränta under ett år. Hur stor är räntan i kronor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}03\\cdot18\\,000=540\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 540 kr</p></div>",
+    "t": "<p>Mormor har 18 000 kr på ett sparkonto med 3 % ränta per år. Hur många kronor ränta får hon första året?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan för ett år är 3 % av 18 000 kr</p><div class=\"facit-matte\">\\[0{,}03\\cdot18\\,000=540\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 540 kr</p></div>",
     "familj": "Ränta under ett år",
     "geogebra": false,
     "miniräknare": true,
@@ -68161,12 +68170,13 @@ window.BANKMA1 = [
       "Ränta på ränta",
       "Ränta och ränta på ränta"
     ],
-    "ledtrad": "<p>Beräkna 3 % av 18 000 kr.</p>",
+    "ledtrad": "<p>Hur mycket är 1 % av 18 000 kr?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.86",
@@ -68179,7 +68189,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Två femåriga sparkonton jämförs.</p><p><strong>A:</strong> 3,0 % ränta varje år, ingen avgift.<br><strong>B:</strong> 300 kr startavgift dras direkt, därefter 4,5 % ränta de två första åren och 2,2 % de tre sista.</p><p>För vilka startkapital ger konto B mer pengar efter fem år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A ger \\(K\\cdot1{,}03^5\\).</p></li><li><p>B ger \\((K-300)\\cdot1{,}045^2\\cdot1{,}022^3\\).</p></li><li><p>Villkoret B &gt; A ger \\(K&gt;54\\,456,30\\ldots\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konto B ger mer för \\(K&gt;54\\,456,30\\) kr, alltså från 54 457 kr om kapitalet anges i hela kronor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot efter fem år med startkapitalet \\(K\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A:\\ K\\cdot1{,}03^5\\approx1{,}159274K\\\\&B:\\ (K-300)\\cdot1{,}045^2\\cdot1{,}022^3\\\\&\\quad\\approx1{,}165696(K-300)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">B ska ge mer än A</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}165696(K-300)>1{,}159274K\\\\&1{,}165696K-349{,}71>1{,}159274K\\\\&0{,}006422K>349{,}71\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,006422</p><div class=\"facit-matte\">\\[K>54\\,456\\]</div><p>Räkna med alla decimaler i faktorerna: små avrundningar ändrar gränsen mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konto B ger mer när startkapitalet är större än cirka 54 456 kr.</p></div>",
     "familj": "Jämföra sparformer",
     "geogebra": false,
     "miniräknare": true,
@@ -68198,7 +68208,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Ställ upp slutvärdet efter fem år för båda kontona. Glöm inte att avgiften dras från kapitalet innan B börjar växa.</p>",
     "traningsniva": 5,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.87",
@@ -68211,7 +68222,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>20 000 kr står på ett konto med 2 % ränta. Hur stor är räntan under det andra året om inga pengar sätts in eller tas ut?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kapitalet efter första året</p><div class=\"facit-matte\">\\[20\\,000\\cdot1{,}02=20\\,400\\]</div></li><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}02\\cdot20\\,400=408\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 408 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot efter första året</p><div class=\"facit-matte\">\\[20\\,000\\cdot1{,}02=20\\,400\\]</div></li><li><p class=\"facit-rubrik\">Andra årets ränta räknas på 20 400 kr</p><div class=\"facit-matte\">\\[0{,}02\\cdot20\\,400=408\\]</div><p>Räntan blir 8 kr större än första årets 400 kr, eftersom den räknas på ett större belopp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 408 kr</p></div>",
     "familj": "Ränta under ett år",
     "geogebra": false,
     "miniräknare": true,
@@ -68226,12 +68237,13 @@ window.BANKMA1 = [
       "Ränta på ränta",
       "Ränta och ränta på ränta"
     ],
-    "ledtrad": "<p>Efter första året finns 20 400 kr. Det är det beloppet som ger ränta under år två.</p>",
+    "ledtrad": "<p>Hur mycket står på kontot när det andra året börjar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.88",
@@ -68243,9 +68255,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>En hyra är 8 200 kr i månaden. Hyran höjs med 2,8 % varje år.</p><p>a) Skriv förändringsfaktorn för ett år.<br>b) Vad blir hyran efter 3 år?<br>c) Hur mycket mer betalar man per månad efter 3 år jämfört med i dag?</p>",
+    "t": "<p>En hyra är 8 200 kr i månaden. Hyran höjs med 2,8 % varje år.</p><p>a) Skriv förändringsfaktorn för ett år.<br>b) Vad blir hyran efter 3 år?<br>c) Hur mycket mer betalar man per månad efter 3 år jämfört med i dag?</p>",
     "kgInstruktion": "Avrunda b) och c) till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En höjning med 2,8 % ger förändringsfaktorn <strong>1,028</strong>.</p></li></ol></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Hyran multipliceras med 1,028 tre gånger.</p>\\[8200\\cdot1{,}028^3=8908{,}2656128\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 8 908,27 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Räkna först den nya hyran och dra sedan bort dagens hyra.</p>\\[\\begin{aligned}\\Delta H&=8200\\cdot1{,}028^3-8200\\\\ &=708{,}2656128\\,\\mathrm{kr}.\\end{aligned}\\]<p><strong>Svar:</strong> 708,27 kr.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En höjning med 2,8 %</p><div class=\"facit-matte\">\\[1+0{,}028=1{,}028\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,028</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hyran höjs tre gånger</p><div class=\"facit-matte\">\\[8\\,200\\cdot1{,}028^3\\approx8\\,908{,}27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 908,27 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hyran efter tre år minus dagens hyra</p><div class=\"facit-matte\">\\[8\\,908{,}27-8\\,200=708{,}27\\]</div><p>Det är mer än 3 · 2,8 % · 8 200 = 688,80 kr, eftersom varje höjning räknas på den redan höjda hyran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 708,27 kr</p></div></div></div></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -68266,7 +68278,7 @@ window.BANKMA1 = [
     ],
     "svarsstruktur": "ordnad",
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>Samma höjning sker tre gånger. Använd därför faktorn 1,028 tre gånger och jämför sedan slutvärdet med 8 200 kr.</p>",
+    "ledtrad": "<p>Samma höjning sker tre gånger.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -68279,33 +68291,33 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En hyra är 8 200 kr i månaden. Hyran höjs med 2,8 % varje år.</p><p>Skriv förändringsfaktorn för ett år.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En höjning med 2,8 % ger förändringsfaktorn <strong>1,028</strong>.</p></li></ol></div>",
+        "t": "<p>En hyra är 8 200 kr i månaden. Hyran höjs med 2,8 % varje år.</p><p>Skriv förändringsfaktorn för ett år.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En höjning med 2,8 %</p><div class=\"facit-matte\">\\[1+0{,}028=1{,}028\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,028</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Lägg höjningen i decimalform till 1.</p>",
+        "ledtrad": "<p>Skriv 2,8 % i decimalform.</p>",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
         "etikett": "b",
-        "t": "<p>En hyra är 8 200 kr i månaden. Hyran höjs med 2,8 % varje år.</p><p>Vad blir hyran efter 3 år?</p>",
+        "t": "<p>En hyra är 8 200 kr i månaden. Hyran höjs med 2,8 % varje år.</p><p>Vad blir hyran efter 3 år?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Hyran multipliceras med 1,028 tre gånger.</p>\\[8200\\cdot1{,}028^3=8908{,}2656128\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 8 908,27 kr.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hyran höjs tre gånger</p><div class=\"facit-matte\">\\[8\\,200\\cdot1{,}028^3\\approx8\\,908{,}27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 908,27 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Multiplicera hyran med förändringsfaktorn tre gånger.</p>",
+        "ledtrad": "<p>Hur många gånger används faktorn 1,028?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>En hyra är 8 200 kr i månaden och höjs med 2,8 % varje år.</p><p>Hur mycket mer betalar man per månad efter 3 år jämfört med i dag?</p>",
+        "t": "<p>En hyra är 8 200 kr i månaden. Hyran höjs med 2,8 % varje år.</p><p>Hur mycket mer betalar man per månad efter 3 år jämfört med i dag?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räkna först den nya hyran och dra sedan bort dagens hyra.</p>\\[\\begin{aligned}\\Delta H&=8200\\cdot1{,}028^3-8200\\\\ &=708{,}2656128\\,\\mathrm{kr}.\\end{aligned}\\]<p><strong>Svar:</strong> 708,27 kr.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hyran efter tre år minus dagens hyra</p><div class=\"facit-matte\">\\[8\\,908{,}27-8\\,200=708{,}27\\]</div><p>Det är mer än 3 · 2,8 % · 8 200 = 688,80 kr, eftersom varje höjning räknas på den redan höjda hyran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 708,27 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna hyran efter tre år och dra bort dagens hyra.</p>",
+        "ledtrad": "<p>Hyran efter 3 år är \\(8\\,200\\cdot1{,}028^3\\) kr.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
@@ -68314,7 +68326,8 @@ window.BANKMA1 = [
       null,
       "kr",
       "kr"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.89",
@@ -68327,7 +68340,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du sätter in 12 000 kr på ett konto. Efter det första året får du 384 kr i ränta. Vilken var årsräntan i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntesatsen är räntan delad med kapitalet</p><div class=\"facit-matte\">\\[\\frac{384}{12\\,000}=0{,}032=3{,}2\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,2 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntesats = ränta / kapital</p><div class=\"facit-matte\">\\[\\frac{384}{12\\,000}=0{,}032\\]</div></li><li><p class=\"facit-rubrik\">Skriv decimaltalet i procent</p><div class=\"facit-matte\">\\[0{,}032=3{,}2\\ \\%\\]</div><p>Kontroll: 0,032 · 12 000 = 384.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,2 %</p></div>",
     "familj": "Ränta under ett år",
     "geogebra": false,
     "miniräknare": true,
@@ -68347,7 +68360,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "%",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.90",
@@ -69191,7 +69205,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två sparformer erbjuds för en insättning på 20 000 kr som ska stå i 8 år.</p><p><strong>Alternativ A:</strong> 3,5 % ränta per år, där räntan läggs till kapitalet varje år.<br><strong>Alternativ B:</strong> banken garanterar att kapitalet har vuxit med totalt 30 % efter de 8 åren.</p><p>Vilket alternativ ger mest, och hur stor blir skillnaden? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Alternativ A</strong> ger ränta på ränta:</p></li><li><p>\\[20\\,000\\cdot1{,}035^8\\approx26\\,336\\text{ kr}.\\]</p></li><li><p><strong>Alternativ B</strong> ger</p></li><li><p>\\[20\\,000\\cdot1{,}30=26\\,000\\text{ kr}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Alternativ A ger mest, ungefär 336 kr mer.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Att alternativen ligger så nära varandra beror på att \\(1{,}035^8\\approx1{,}317\\), alltså en total ökning på ungefär 31,7 % — bara knappt två procentenheter mer än B:s 30 %.</p></li><li><p>Observera att \\(8\\cdot3{,}5=28\\) % vore fel svar för alternativ A.</p></li><li><p>Ränta på ränta ger mer än så, eftersom räntan varje år beräknas på ett kapital som redan vuxit.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alternativ A: ränta på ränta i åtta år</p><div class=\"facit-matte\">\\[20\\,000\\cdot1{,}035^8\\approx26\\,336\\]</div></li><li><p class=\"facit-rubrik\">Alternativ B: en ökning med 30 %</p><div class=\"facit-matte\">\\[20\\,000\\cdot1{,}30=26\\,000\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><div class=\"facit-matte\">\\[26\\,336-26\\,000=336\\]</div><p>A ger en total ökning på cirka 31,7 %. Det är mer än 8 · 3,5 % = 28 %, eftersom räntan ger ränta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alternativ A ger mest, cirka 336 kr mer.</p></div>",
     "familj": "Jämföra sparformer",
     "geogebra": false,
     "miniräknare": true,
@@ -69221,7 +69235,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "bäst alternativ",
       "skillnad i kr"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.112",
@@ -69234,7 +69249,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett amorteringsfritt lån är 900 000 kr och årsräntan 4,0 %. Hur mycket betalas i ränta per månad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}040\\cdot900\\,000=36\\,000\\ \\text{per år}\\]</div></li><li><p class=\"facit-rubrik\">Dela på 12 månader</p><div class=\"facit-matte\">\\[\\frac{36\\,000}{12}=3\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 000 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan för ett helt år</p><div class=\"facit-matte\">\\[0{,}040\\cdot900\\,000=36\\,000\\]</div></li><li><p class=\"facit-rubrik\">Fördela årsräntan på tolv månader</p><div class=\"facit-matte\">\\[\\frac{36\\,000}{12}=3\\,000\\]</div><p>Lånet amorteras inte, så skulden och räntan är lika stora varje månad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 000 kr per månad</p></div>",
     "familj": "Ränta under ett år",
     "geogebra": false,
     "miniräknare": true,
@@ -69249,12 +69264,13 @@ window.BANKMA1 = [
       "Ränta på ränta",
       "Ränta och ränta på ränta"
     ],
-    "ledtrad": "<p>Beräkna först 4 % av 900 000 kr för ett helt år och fördela sedan årsräntan på tolv månader.</p>",
+    "ledtrad": "<p>Räkna först räntan för ett helt år.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.113",
@@ -69770,7 +69786,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>10 000 kr växer till 11 255,09 kr på fyra år med samma ränta varje år. Hur hög är årsräntan i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Samma förändringsfaktor används under fyra år. Den årliga faktorn är därför fjärde roten ur den totala faktorn.</p>\\[q=\\sqrt[4]{\\frac{11255{,}09}{10000}}\\approx1{,}03.\\]<p>Faktorn 1,03 innebär en ökning med 0,03 = 3 % per år.</p><p><strong>Svar:</strong> 3,0 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra år med samma förändringsfaktor \\(q\\)</p><div class=\"facit-matte\">\\[10\\,000\\cdot q^4=11\\,255{,}09\\]</div></li><li><p class=\"facit-rubrik\">Dela med 10 000 och dra fjärde roten</p><div class=\"facit-matte\">\\[\\begin{aligned}&q^4=1{,}125509\\\\&q=\\sqrt[4]{1{,}125509}\\approx1{,}03\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 1,03 betyder 3 % ränta</p><p>Kontroll: 10 000 · 1,03⁴ ≈ 11 255,09.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 %</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -69782,12 +69798,13 @@ window.BANKMA1 = [
       "procedur"
     ],
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>Låt den årliga faktorn vara q. Fyra lika ränteår ger q upphöjt till 4 gånger startkapitalet.</p>",
+    "ledtrad": "<p>Skriv sambandet med en okänd faktor q. Vilken potens av q får du?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "%",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.127",
@@ -69799,9 +69816,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Ett lån på 120 000 kr återbetalas med 1 350 kr per månad i 10 år.</p><p>a) Hur mycket betalas totalt?</p><p>b) Hur mycket mer betalas än lånebeloppet?</p><p>c) Första månadens ränta är 780 kr. Hur många procent av första betalningen är ränta?</p>",
+    "t": "<p>Ett lån på 120 000 kr betalas tillbaka med 1 350 kr per månad i 10 år.</p><p>a) Hur mycket betalas totalt?<br>b) Hur mycket mer betalas än lånebeloppet?<br>c) Första månadens ränta är 780 kr. Hur många procent av första betalningen är ränta?</p>",
     "kgInstruktion": "Avrunda svaret i c) till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Tio år ger 10·12 = 120 månadsbetalningar.</p>\\[120\\cdot1350=162000\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 162 000 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Totalbetalningen är 120·1 350 = 162 000 kr. Dra bort det lånade beloppet.</p>\\[162000-120000=42000\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 42 000 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Dividera räntan med hela betalningen och multiplicera med 100.</p>\\[\\frac{780}{1350}\\cdot100\\approx57{,}7778\\%.\\]<p><strong>Svar:</strong> 57,8 %.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tio år har 120 månader</p><div class=\"facit-matte\">\\[10\\cdot12=120\\]</div></li><li><p class=\"facit-rubrik\">Alla betalningar tillsammans</p><div class=\"facit-matte\">\\[120\\cdot1\\,350=162\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 162 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som betalas utöver lånet är ränta och avgifter</p><div class=\"facit-matte\">\\[162\\,000-120\\,000=42\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntans andel av första betalningen</p><div class=\"facit-matte\">\\[\\frac{780}{1\\,350}\\approx0{,}578=57{,}8\\ \\%\\]</div><p>I början är skulden stor, så en stor del av betalningen är ränta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 57,8 %</p></div></div></div></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -69822,7 +69839,7 @@ window.BANKMA1 = [
     ],
     "svarsstruktur": "ordnad",
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>Tio år med månadsbetalning innebär 120 betalningar. I c jämför du första månadens ränta med hela månadsbetalningen.</p>",
+    "ledtrad": "<p>Tio år med en betalning varje månad. I c) jämför du räntan med hela betalningen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -69830,32 +69847,32 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett lån återbetalas med 1 350 kr per månad i 10 år.</p><p>Hur mycket betalas totalt?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Tio år ger 10·12 = 120 månadsbetalningar.</p>\\[120\\cdot1350=162000\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 162 000 kr.</p></div>",
+        "t": "<p>Ett lån på 120 000 kr betalas tillbaka med 1 350 kr per månad i 10 år.</p><p>Hur mycket betalas totalt?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tio år har 120 månader</p><div class=\"facit-matte\">\\[10\\cdot12=120\\]</div></li><li><p class=\"facit-rubrik\">Alla betalningar tillsammans</p><div class=\"facit-matte\">\\[120\\cdot1\\,350=162\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 162 000 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna antalet månadsbetalningar under tio år.</p>",
+        "ledtrad": "<p>Hur många månadsbetalningar blir det?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Ett lån på 120 000 kr återbetalas med 1 350 kr per månad i 10 år.</p><p>Hur mycket mer betalas än lånebeloppet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Totalbetalningen är 120·1 350 = 162 000 kr. Dra bort det lånade beloppet.</p>\\[162000-120000=42000\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 42 000 kr.</p></div>",
+        "t": "<p>Ett lån på 120 000 kr betalas tillbaka med 1 350 kr per månad i 10 år.</p><p>Hur mycket mer betalas än lånebeloppet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som betalas utöver lånet är ränta och avgifter</p><div class=\"facit-matte\">\\[162\\,000-120\\,000=42\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 000 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna först totalbetalningen och dra bort lånebeloppet.</p>",
+        "ledtrad": "<p>Totalt betalas 162 000 kr. Jämför med lånet.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Den första månadsbetalningen på ett lån är 1 350 kr. Av den är 780 kr ränta.</p><p>Hur många procent av betalningen är ränta?</p>",
+        "t": "<p>Ett lån på 120 000 kr betalas tillbaka med 1 350 kr per månad i 10 år.</p><p>Första månadens ränta är 780 kr. Hur många procent av första betalningen är ränta?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dividera räntan med hela betalningen och multiplicera med 100.</p>\\[\\frac{780}{1350}\\cdot100\\approx57{,}7778\\%.\\]<p><strong>Svar:</strong> 57,8 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntans andel av första betalningen</p><div class=\"facit-matte\">\\[\\frac{780}{1\\,350}\\approx0{,}578=57{,}8\\ \\%\\]</div><p>I början är skulden stor, så en stor del av betalningen är ränta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 57,8 %</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför räntan 780 kr med hela betalningen 1 350 kr.</p>",
+        "ledtrad": "<p>Vilken andel av 1 350 kr är 780 kr?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
@@ -69869,7 +69886,8 @@ window.BANKMA1 = [
       "numeriskt",
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.128",
@@ -72439,8 +72457,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Ett sparkonto har räntan 4,2 % per år, och räntan läggs till kapitalet varje år. Insättningen är 15 000 kr.</p><p>a) Skriv en modell för kapitalet \\(K(n)\\) i kronor efter \\(n\\) år.<br>b) Efter hur många hela år har kapitalet för första gången mer än fördubblats?<br>c) En sparare gissar att det borde ta ungefär 24 år, eftersom \\(\\frac{100}{4}{,}2\\approx24\\). Förklara varför det blir fel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\(K(n)=15\\,000\\cdot1{,}042^n\\)</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kapitalet ska överstiga 30 000 kr.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(K(16)=15\\,000\\cdot1{,}042^{16}\\approx28\\,972\\) kr, alltså ännu inte fördubblat.</p></li><li><p>\\(K(17)=15\\,000\\cdot1{,}042^{17}\\approx30\\,189\\) kr, alltså över gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Det tar 17 år.</strong></p><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beräkningen \\(\\frac{100}{4}{,}2\\) förutsätter att man varje år får 4,2 % av det <em>ursprungliga</em> beloppet, alltså 630 kr per år.</p></li><li><p>Men räntan beräknas på ett kapital som växer, så räntan i kronor blir större för varje år.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Ränta på ränta gör att fördubblingen sker snabbare än gissningen 24 år.</strong></p></div></div>",
+    "t": "<p>Ett sparkonto har räntan 4,2 % per år, och räntan läggs till kapitalet varje år. Insättningen är 15 000 kr.</p><p>a) Skriv en modell för kapitalet \\(K(n)\\) i kronor efter \\(n\\) år.<br>b) Efter hur många hela år har kapitalet för första gången mer än fördubblats?<br>c) En sparare gissar att det borde ta ungefär 24 år, eftersom \\(\\frac{100}{4{,}2}\\approx24\\). Förklara varför det blir fel.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje år multipliceras kapitalet med 1,042</p><div class=\"facit-matte\">\\[K(n)=15\\,000\\cdot1{,}042^n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K(n)=15\\,000\\cdot1{,}042^n\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördubblat betyder mer än 30 000 kr</p><p>Pröva antal år nära gränsen.</p></li><li><p class=\"facit-rubrik\">Efter 16 år</p><div class=\"facit-matte\">\\[K(16)=15\\,000\\cdot1{,}042^{16}\\approx28\\,972\\]</div><p>Ännu inte fördubblat.</p></li><li><p class=\"facit-rubrik\">Efter 17 år</p><div class=\"facit-matte\">\\[K(17)=15\\,000\\cdot1{,}042^{17}\\approx30\\,189\\]</div><p>Nu är kapitalet över 30 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 år</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gissningen räknar med samma ränta i kronor varje år</p><p>4,2 % av 15 000 kr är 630 kr. 24 år · 630 kr ≈ 15 000 kr. Det gäller om räntan bara räknas på insättningen.</p></li><li><p class=\"facit-rubrik\">Med ränta på ränta växer räntan i kronor</p><p>Räntan räknas varje år på ett kapital som har vuxit. Därför fördubblas kapitalet redan efter 17 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gissningen glömmer att räntan också ger ränta.</p></div></div></div></div>",
     "familj": "Ränta på ränta",
     "geogebra": true,
     "miniräknare": true,
@@ -72472,7 +72490,7 @@ window.BANKMA1 = [
       null
     ],
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>Modellen använder faktorn 1,042. För b söker du det första heltal \\(n\\) som gör \\(1{,}042^n&gt;2\\). Fundera sedan på varför räntan i kronor inte är konstant.</p>",
+    "ledtrad": "<p>Modellen använder faktorn 1,042. Pröva olika antal år i b). Är räntan i kronor lika stor varje år?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -72480,37 +72498,38 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett sparkonto har räntan 4,2 % per år, och räntan läggs till kapitalet varje år. Insättningen är 15 000 kr.</p><p>Skriv en modell för kapitalet efter \\(n\\) år.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>\\(K(n)=15\\,000\\cdot1{,}042^n\\)</strong></p></div>",
+        "t": "<p>Ett sparkonto har räntan 4,2 % per år, och räntan läggs till kapitalet varje år. Insättningen är 15 000 kr.</p><p>Skriv en modell för kapitalet efter \\(n\\) år.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje år multipliceras kapitalet med 1,042</p><div class=\"facit-matte\">\\[K(n)=15\\,000\\cdot1{,}042^n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K(n)=15\\,000\\cdot1{,}042^n\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Modellen använder faktorn 1,042. För b söker du det första heltal \\(n\\) som gör \\(1{,}042^n&gt;2\\). Fundera sedan på varför räntan i kronor inte är konstant.</p>",
+        "ledtrad": "<p>Vilken förändringsfaktor hör till 4,2 % ränta?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "geogebra": false
       },
       {
         "etikett": "b",
-        "t": "<p>Ett sparkonto har räntan 4,2 % per år, och räntan läggs till kapitalet varje år. Insättningen är 15 000 kr.</p><p>Efter hur många hela år har kapitalet för första gången mer än fördubblats?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kapitalet ska överstiga 30 000 kr.</p></li><li><p>\\(K(16)=15\\,000\\cdot1{,}042^{16}\\approx28\\,972\\) kr, alltså ännu inte fördubblat.</p></li><li><p>\\(K(17)=15\\,000\\cdot1{,}042^{17}\\approx30\\,189\\) kr, alltså över gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Det tar 17 år.</strong></p></div>",
+        "t": "<p>Ett sparkonto har räntan 4,2 % per år, och räntan läggs till kapitalet varje år. Insättningen är 15 000 kr.</p><p>Efter hur många hela år har kapitalet för första gången mer än fördubblats?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördubblat betyder mer än 30 000 kr</p><p>Pröva antal år nära gränsen.</p></li><li><p class=\"facit-rubrik\">Efter 16 år</p><div class=\"facit-matte\">\\[K(16)=15\\,000\\cdot1{,}042^{16}\\approx28\\,972\\]</div><p>Ännu inte fördubblat.</p></li><li><p class=\"facit-rubrik\">Efter 17 år</p><div class=\"facit-matte\">\\[K(17)=15\\,000\\cdot1{,}042^{17}\\approx30\\,189\\]</div><p>Nu är kapitalet över 30 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 år</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Modellen använder faktorn 1,042. För b söker du det första heltal \\(n\\) som gör \\(1{,}042^n&gt;2\\). Fundera sedan på varför räntan i kronor inte är konstant.</p>",
+        "ledtrad": "<p>Modellen är \\(K(n)=15\\,000\\cdot1{,}042^n\\). När blir \\(K(n)\\) större än 30 000?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Ett sparkonto har räntan 4,2 % per år, och räntan läggs till kapitalet varje år. Insättningen är 15 000 kr.</p><p>En sparare gissar att det borde ta ungefär 24 år, eftersom \\(\\frac{100}{4}{,}2\\approx24\\). Förklara varför det blir fel.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beräkningen \\(\\frac{100}{4}{,}2\\) förutsätter att man varje år får 4,2 % av det <em>ursprungliga</em> beloppet, alltså 630 kr per år.</p></li><li><p>Men räntan beräknas på ett kapital som växer, så räntan i kronor blir större för varje år.</p></li></ol></div>",
+        "t": "<p>Ett sparkonto har räntan 4,2 % per år, och räntan läggs till kapitalet varje år. Insättningen är 15 000 kr.</p><p>En sparare gissar att det borde ta ungefär 24 år, eftersom \\(\\frac{100}{4{,}2}\\approx24\\). Förklara varför det blir fel.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gissningen räknar med samma ränta i kronor varje år</p><p>4,2 % av 15 000 kr är 630 kr. 24 år · 630 kr ≈ 15 000 kr. Det gäller om räntan bara räknas på insättningen.</p></li><li><p class=\"facit-rubrik\">Med ränta på ränta växer räntan i kronor</p><p>Räntan räknas varje år på ett kapital som har vuxit. Därför fördubblas kapitalet redan efter 17 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gissningen glömmer att räntan också ger ränta.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Modellen använder faktorn 1,042. För b söker du det första heltal \\(n\\) som gör \\(1{,}042^n&gt;2\\). Fundera sedan på varför räntan i kronor inte är konstant.</p>",
+        "ledtrad": "<p>Hur stor är räntan i kronor första året? Blir den lika stor varje år?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "geogebra": false
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.187",
@@ -73239,7 +73258,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>10 000 kr växer med 2,5 % ränta per år. Hur mycket finns efter 5 år?</p>",
     "kgInstruktion": "Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räntan läggs till kapitalet varje år. Multiplicera med årets förändringsfaktor 5 gånger.</p>\\[10000\\cdot1{,}025^{5}\\approx11314{,}082129\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 11 314 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje år multipliceras saldot med 1,025</p><p>Efter fem år har faktorn använts fem gånger.</p><div class=\"facit-matte\">\\[10\\,000\\cdot1{,}025^5\\approx11\\,314{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 11 314 kr</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -73251,12 +73270,13 @@ window.BANKMA1 = [
       "procedur"
     ],
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>2,5 % ränta motsvarar faktorn 1,025. Hur många gånger ska den faktorn användas på fem år?</p>",
+    "ledtrad": "<p>Hur många gånger ska faktorn 1,025 användas på fem år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.204",
@@ -73753,7 +73773,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>8 000 kr sätts in på ett konto med 3 % årlig ränta. Hur mycket finns på kontot efter två år om inga uttag görs?</p>",
     "kgInstruktion": "Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räntan läggs till kapitalet varje år. Multiplicera med årets förändringsfaktor 2 gånger.</p>\\[8000\\cdot1{,}03^{2}\\approx8487{,}2\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 8 487 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två år ger faktorn 1,03 två gånger</p><div class=\"facit-matte\">\\[8\\,000\\cdot1{,}03^2=8\\,487{,}20\\]</div><p>Andra årets ränta, 247,20 kr, är större än första årets 240 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 487,20 kr ≈ 8 487 kr</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -73765,12 +73785,13 @@ window.BANKMA1 = [
       "procedur"
     ],
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>Efter två år har faktorn 1,03 använts två gånger.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till 3 % ränta?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.218",
@@ -74002,7 +74023,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>7 500 kr står på ett konto med 1,8 % årlig ränta. Hur mycket finns efter två år om räntan läggs till kapitalet varje år?</p>",
     "kgInstruktion": "Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räntan läggs till kapitalet varje år. Multiplicera med årets förändringsfaktor 2 gånger.</p>\\[7500\\cdot1{,}018^{2}\\approx7772{,}43\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 7 772 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn för ett år är 1,018</p><div class=\"facit-matte\">\\[7\\,500\\cdot1{,}018^2\\approx7\\,772{,}43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7 772 kr</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -74014,12 +74035,13 @@ window.BANKMA1 = [
       "procedur"
     ],
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>1,8 % ränta motsvarar faktorn 1,018. Använd den för båda åren.</p>",
+    "ledtrad": "<p>Hur många gånger ska faktorn 1,018 användas?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.224",
@@ -75030,7 +75052,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Konto A ger 2,0 % ränta och konto B 2,4 %. Samma belopp sätts in på båda och inga avgifter finns. Vilket ger störst saldo efter ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med samma startbelopp och inga andra skillnader ger den högre räntan större saldo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konto B.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma belopp och inga avgifter</p><p>Då är det bara räntesatsen som skiljer. Med beloppet 1 000 kr ger A 20 kr och B 24 kr i ränta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konto B</p></div>",
     "familj": "Jämföra sparformer",
     "geogebra": false,
     "miniräknare": true,
@@ -75045,11 +75067,27 @@ window.BANKMA1 = [
       "Ränta på ränta",
       "Ränta och ränta på ränta"
     ],
-    "ledtrad": "<p>Beloppet och villkoren är annars samma. Vilken räntesats ger störst ökning på ett år?</p>",
+    "ledtrad": "<p>Vad är det enda som skiljer kontona åt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Konto A", "ratt": false, "kommentar": "2,0 % ger mindre ränta än 2,4 % på samma belopp."}, {"txt": "Konto B", "ratt": true}, {"txt": "Lika stort saldo", "ratt": false, "kommentar": "Räntorna är olika, så saldona blir olika."}]
+    "alternativ": [
+      {
+        "txt": "Konto A",
+        "ratt": false,
+        "kommentar": "2,0 % ger mindre ränta än 2,4 % på samma belopp."
+      },
+      {
+        "txt": "Konto B",
+        "ratt": true
+      },
+      {
+        "txt": "Lika stort saldo",
+        "ratt": false,
+        "kommentar": "Räntorna är olika, så saldona blir olika."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.256",
@@ -75062,7 +75100,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Du sparar 10 000 kr i ett år. Konto A ger 3 % ränta utan avgift. Konto B ger 3,5 % ränta men tar en årsavgift på 100 kr efter att räntan lagts till. Vilket ger högst saldo efter ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Konto A ger \\(10000\\cdot1{,}03=10300\\) kr.</p></li><li><p>Konto B ger \\(10000\\cdot1{,}035-100=10250\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konto A ger högst saldo.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot på konto A</p><div class=\"facit-matte\">\\[10\\,000\\cdot1{,}03=10\\,300\\]</div></li><li><p class=\"facit-rubrik\">Saldot på konto B efter avgiften</p><div class=\"facit-matte\">\\[10\\,000\\cdot1{,}035-100=10\\,250\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Den högre räntan på B ger 50 kr mer, men avgiften är 100 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konto A</p></div>",
     "familj": "Jämföra sparformer",
     "geogebra": false,
     "miniräknare": true,
@@ -75077,11 +75115,27 @@ window.BANKMA1 = [
       "Ränta på ränta",
       "Ränta och ränta på ränta"
     ],
-    "ledtrad": "<p>Beräkna saldot efter ränta för båda kontona och dra sedan av 100 kr från konto B.</p>",
+    "ledtrad": "<p>Räkna saldot på båda kontona. Glöm inte avgiften på B.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Konto A", "ratt": true}, {"txt": "Konto B", "ratt": false, "kommentar": "B ger 10 350 − 100 = 10 250 kr, mindre än A:s 10 300 kr."}, {"txt": "Samma saldo", "ratt": false, "kommentar": "A ger 10 300 kr och B ger 10 350 − 100 = 10 250 kr."}]
+    "alternativ": [
+      {
+        "txt": "Konto A",
+        "ratt": true
+      },
+      {
+        "txt": "Konto B",
+        "ratt": false,
+        "kommentar": "B ger 10 350 − 100 = 10 250 kr, mindre än A:s 10 300 kr."
+      },
+      {
+        "txt": "Samma saldo",
+        "ratt": false,
+        "kommentar": "A ger 10 300 kr och B ger 10 350 − 100 = 10 250 kr."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.257",
@@ -75094,7 +75148,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett sparkonto ger 4 % årlig ränta. Ett annat ger 2 % per halvår, med ränta även på den första halvårsräntan. Vilket ger högst förändringsfaktor efter ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Årsräntan 4 % ger faktorn 1,04.</p></li><li><p>Två halvår ger \\(1{,}02^2=1{,}0404\\), som är något större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 % per halvår.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Årsräntan 4 %</p><div class=\"facit-matte\">\\[q=1{,}04\\]</div></li><li><p class=\"facit-rubrik\">Två halvår med 2 %</p><div class=\"facit-matte\">\\[1{,}02\\cdot1{,}02=1{,}0404\\]</div><p>Andra halvåret ger ränta även på första halvårets ränta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 % per halvår</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -75107,11 +75161,27 @@ window.BANKMA1 = [
       "procedur"
     ],
     "familjTidigare": "Ränta och ränta på ränta",
-    "ledtrad": "<p>Jämför faktorn 1,04 med två halvårsfaktorer: 1,02 gånger 1,02.</p>",
+    "ledtrad": "<p>Jämför faktorn 1,04 med två halvårsfaktorer.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "4 % per år", "ratt": false, "kommentar": "1,02 · 1,02 = 1,0404, alltså lite mer än 4 %."}, {"txt": "2 % per halvår", "ratt": true}, {"txt": "Exakt samma", "ratt": false, "kommentar": "1,02 · 1,02 = 1,0404, alltså lite mer än 4 %. Räntan på räntan gör skillnaden."}]
+    "alternativ": [
+      {
+        "txt": "4 % per år",
+        "ratt": false,
+        "kommentar": "1,02 · 1,02 = 1,0404, alltså lite mer än 4 %."
+      },
+      {
+        "txt": "2 % per halvår",
+        "ratt": true
+      },
+      {
+        "txt": "Exakt samma",
+        "ratt": false,
+        "kommentar": "1,02 · 1,02 = 1,0404, alltså lite mer än 4 %. Räntan på räntan gör skillnaden."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.258",
@@ -75124,7 +75194,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Konto A har 1,8 % ränta och konto B har 1,6 % ränta. Konto A tar dessutom 50 kr i årsavgift efter att räntan lagts till. Du sätter in 2 000 kr. Vilket konto har högst saldo efter ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A ger \\(2000\\cdot1{,}018-50=1986\\) kr.</p></li><li><p>B ger \\(2000\\cdot1{,}016=2032\\) kr.</p></li><li><p>B ger högre saldo.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot på konto A efter avgiften</p><div class=\"facit-matte\">\\[2\\,000\\cdot1{,}018-50=1\\,986\\]</div></li><li><p class=\"facit-rubrik\">Saldot på konto B</p><div class=\"facit-matte\">\\[2\\,000\\cdot1{,}016=2\\,032\\]</div><p>På A är saldot till och med lägre än insättningen, eftersom avgiften är större än räntan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konto B</p></div>",
     "familj": "Jämföra sparformer",
     "geogebra": false,
     "miniräknare": true,
@@ -75139,11 +75209,27 @@ window.BANKMA1 = [
       "Ränta på ränta",
       "Ränta och ränta på ränta"
     ],
-    "ledtrad": "<p>Räkna ett års saldo för båda kontona. Glöm inte att konto A också belastas med 50 kr.</p>",
+    "ledtrad": "<p>Hur många kronor ränta ger A? Är räntan större än avgiften?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "A", "ratt": false, "kommentar": "A ger 2 036 − 50 = 1 986 kr, men B ger 2 032 kr."}, {"txt": "B", "ratt": true}, {"txt": "Samma", "ratt": false, "kommentar": "A ger 2 036 − 50 = 1 986 kr, men B ger 2 032 kr."}]
+    "alternativ": [
+      {
+        "txt": "A",
+        "ratt": false,
+        "kommentar": "A ger 2 036 − 50 = 1 986 kr, men B ger 2 032 kr."
+      },
+      {
+        "txt": "B",
+        "ratt": true
+      },
+      {
+        "txt": "Samma",
+        "ratt": false,
+        "kommentar": "A ger 2 036 − 50 = 1 986 kr, men B ger 2 032 kr."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.259",
@@ -75156,7 +75242,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två konton har samma ränta. På konto A sätts 5 000 kr in idag. På konto B sätts samma belopp in ett år senare. Vilket konto har störst saldo två år från idag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Pengarna på konto A hinner få ränta under två år, medan pengarna på B bara får ränta under ett år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konto A.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna antalet år med ränta</p><p>Pengarna på A står inne i två år, pengarna på B bara i ett år. Båda börjar med 5 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konto A</p></div>",
     "familj": "Jämföra sparformer",
     "geogebra": false,
     "miniräknare": true,
@@ -75171,11 +75257,27 @@ window.BANKMA1 = [
       "Ränta på ränta",
       "Ränta och ränta på ränta"
     ],
-    "ledtrad": "<p>Jämför hur många hela år de två insättningarna hinner få ränta fram till samma slutdatum.</p>",
+    "ledtrad": "<p>Hur länge hinner pengarna på varje konto få ränta?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Konto A", "ratt": true}, {"txt": "Konto B", "ratt": false, "kommentar": "Pengarna på B står inne ett år kortare och får därför mindre ränta."}, {"txt": "Lika stort saldo", "ratt": false, "kommentar": "Pengarna på A står inne ett år längre och får mer ränta."}]
+    "alternativ": [
+      {
+        "txt": "Konto A",
+        "ratt": true
+      },
+      {
+        "txt": "Konto B",
+        "ratt": false,
+        "kommentar": "Pengarna på B står inne ett år kortare och får därför mindre ränta."
+      },
+      {
+        "txt": "Lika stort saldo",
+        "ratt": false,
+        "kommentar": "Pengarna på A står inne ett år längre och får mer ränta."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.401",
@@ -79307,8 +79409,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du sätter in 12 000 kr på ett konto med räntan 2,5 % per år. Hur mycket ränta får du efter ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}025\\cdot12\\,000=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 kr</p></div>",
+    "t": "<p>Lisa sparar till körkortet och har 12 000 kr på ett sparkonto. Räntan är 2,5 % per år. Hur mycket ränta får hon första året?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan är 2,5 % av de 12 000 kr som står på kontot</p><div class=\"facit-matte\">\\[0{,}025\\cdot12\\,000=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 kr</p></div>",
     "familj": "Ränta under ett år",
     "geogebra": false,
     "miniräknare": true,
@@ -79321,13 +79423,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Räntan är en procentandel av insatt belopp.</p>",
+    "ledtrad": "<p>Vilket decimaltal är 2,5 %?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Ränta på ränta"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.515",
@@ -79339,8 +79442,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du sätter in 8000 kr på ett konto med räntan 1,75 % per år. Hur mycket ränta får du efter ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}0175\\cdot8\\,000=140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 kr</p></div>",
+    "t": "<p>En schackklubb har 8 000 kr i kassan på ett konto med räntan 1,75 % per år. Hur mycket ränta får klubben efter ett år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1,75 % i decimalform är 0,0175</p><div class=\"facit-matte\">\\[0{,}0175\\cdot8\\,000=140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 kr</p></div>",
     "familj": "Ränta under ett år",
     "geogebra": false,
     "miniräknare": true,
@@ -79353,13 +79456,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Räntan är en procentandel av insatt belopp.</p>",
+    "ledtrad": "<p>Flytta decimalkommat två steg åt vänster i 1,75.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Ränta på ränta"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.516",
@@ -79371,8 +79475,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du sätter in 45 000 kr på ett konto med räntan 3,2 % per år. Hur mycket ränta får du efter ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><div class=\"facit-matte\">\\[0{,}032\\cdot45\\,000=1\\,440\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 440 kr</p></div>",
+    "t": "<p>Arvid sätter in ett arv på 45 000 kr på ett konto med fast ränta, 3,2 % per år. Hur många kronor ränta får han efter ett år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan för ett år är 3,2 % av 45 000 kr</p><div class=\"facit-matte\">\\[0{,}032\\cdot45\\,000=1\\,440\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 440 kr</p></div>",
     "familj": "Ränta under ett år",
     "geogebra": false,
     "miniräknare": true,
@@ -79385,13 +79489,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Räntan är en procentandel av insatt belopp.</p>",
+    "ledtrad": "<p>Vilken andel av beloppet är räntan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Ränta på ränta"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.517",
@@ -79404,7 +79509,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken förändringsfaktor används för ett sparkonto med räntan 3,2 % per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(1+p\\) vid ökning och \\(1-p\\) vid minskning, med \\(p\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}032=1{,}032\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,032</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot ökar varje år med 3,2 %</p><p>Efter ett år finns 100 % + 3,2 % = 103,2 % av saldot.</p><div class=\"facit-matte\">\\[1+0{,}032=1{,}032\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,032</p></div>",
     "familj": "Ränta under ett år",
     "geogebra": false,
     "miniräknare": false,
@@ -79416,13 +79521,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räntan är en procentuell ökning av saldot varje år.</p>",
+    "ledtrad": "<p>Hur många procent av saldot finns efter ett år?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Ränta på ränta"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.518",
@@ -79434,9 +79540,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>10 000 kr sätts in på ett konto med räntan 3 % per år. Räntan läggs till kapitalet varje år. Hur mycket finns på kontot efter 5 år?</p>",
+    "t": "<p>När Noah föds sätter hans föräldrar in 10 000 kr på ett barnsparkonto med räntan 3 % per år. Räntan läggs till kapitalet varje år. Hur mycket finns på kontot när Noah fyller fem år?</p>",
     "kgInstruktion": "Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räntan läggs till kapitalet varje år. Multiplicera med årets förändringsfaktor 5 gånger.</p>\\[10000\\cdot1{,}03^{5}\\approx11592{,}740743\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 11 593 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot multipliceras med 1,03 varje år</p><div class=\"facit-matte\">\\[10\\,000\\cdot1{,}03^5\\approx11\\,592{,}74\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 11 593 kr</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -79449,10 +79555,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Ränta på ränta: multiplicera med förändringsfaktorn en gång per år.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor används varje år, och hur många gånger?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.519",
@@ -79464,9 +79571,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>25 000 kr sätts in på ett konto med räntan 2 % per år. Räntan läggs till kapitalet varje år. Hur mycket finns på kontot efter 10 år?</p>",
+    "t": "<p>En idrottsförening sätter in 25 000 kr från ett lotteri på ett konto med räntan 2 % per år. Pengarna ska användas till ett nytt klubbhus om tio år. Hur mycket finns då på kontot?</p>",
     "kgInstruktion": "Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räntan läggs till kapitalet varje år. Multiplicera med årets förändringsfaktor 10 gånger.</p>\\[25000\\cdot1{,}02^{10}\\approx30474{,}8605\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 30 475 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tio år med 2 % ränta ger faktorn 1,02 tio gånger</p><div class=\"facit-matte\">\\[1{,}02^{10}\\approx1{,}219\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera insättningen med faktorn</p><div class=\"facit-matte\">\\[25\\,000\\cdot1{,}02^{10}\\approx30\\,474{,}86\\]</div><p>Ökningen är cirka 22 %, mer än 10 · 2 % = 20 %, eftersom räntan ger ränta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 30 475 kr</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -79479,10 +79586,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Ränta på ränta: multiplicera med förändringsfaktorn en gång per år.</p>",
+    "ledtrad": "<p>Skriv saldot som insättningen gånger en potens.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.520",
@@ -79494,9 +79602,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>4000 kr sätts in på ett konto med räntan 4,5 % per år. Räntan läggs till kapitalet varje år. Hur mycket finns på kontot efter 3 år?</p>",
+    "t": "<p>Sam sätter in 4 000 kr av sin sommarlön på ett konto med räntan 4,5 % per år. Hur mycket finns på kontot efter tre år, om Sam inte tar ut något?</p>",
     "kgInstruktion": "Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Räntan läggs till kapitalet varje år. Multiplicera med årets förändringsfaktor 3 gånger.</p>\\[4000\\cdot1{,}045^{3}\\approx4564{,}6645\\,\\mathrm{kr}.\\]<p><strong>Svar:</strong> 4 565 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre år med faktorn 1,045</p><div class=\"facit-matte\">\\[4\\,000\\cdot1{,}045^3\\approx4\\,564{,}66\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4 565 kr</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
@@ -79509,10 +79617,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Ränta på ränta: multiplicera med förändringsfaktorn en gång per år.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor motsvarar 4,5 % ränta?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.521",
@@ -79524,13 +79633,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>60 000 kr sätts in på ett konto med räntan 1,5 % per år. Räntan läggs till kapitalet varje år. Hur mycket finns på kontot efter 8 år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma förändring \\(n\\) gånger: \\(\\text{nytt}=\\text{startvärde}\\cdot q^n\\)</p><div class=\"facit-matte\">\\[60\\,000\\cdot1{,}015^8\\approx67\\,590\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 67 590 kr</p></div>",
+    "t": "<p>Ett litet företag placerar 60 000 kr på ett konto med räntan 1,5 % per år. Räntan läggs till kapitalet varje år. Hur mycket finns på kontot efter åtta år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Åtta år med faktorn 1,015</p><div class=\"facit-matte\">\\[60\\,000\\cdot1{,}015^8\\approx67\\,589{,}56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 67 590 kr</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 67590,
+    "rättSvar": 67589.55519571836,
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
@@ -79538,10 +79647,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Ränta på ränta: multiplicera med förändringsfaktorn en gång per år.</p>",
+    "ledtrad": "<p>Hur många gånger ska faktorn användas?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.522",
@@ -79553,13 +79663,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>20 000 kr sätts in till räntan 4 % per år. Hur mycket ränta har insättningen gett totalt efter 3 år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slutvärde: 20 000 · 1,04<sup>3</sup> ≈ 22 497 kr.</p></li><li><p>Räntan är slutvärdet minus insättningen: 2497 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>2497 kr</strong></p></div></div>",
+    "t": "<p>Elsa sätter in 20 000 kr på ett konto med räntan 4 % per år. Hur mycket ränta har hon fått sammanlagt efter tre år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot efter tre år</p><div class=\"facit-matte\">\\[20\\,000\\cdot1{,}04^3=22\\,497{,}28\\]</div></li><li><p class=\"facit-rubrik\">Räntan är det som tillkommit</p><div class=\"facit-matte\">\\[22\\,497{,}28-20\\,000=2\\,497{,}28\\]</div><p>Det är mer än 3 · 800 = 2 400 kr, eftersom räntan också ger ränta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 497,28 kr</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 2497,
+    "rättSvar": 2497.2800000000025,
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
@@ -79567,10 +79677,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Beräkna först slutvärdet och dra sedan bort det insatta beloppet.</p>",
+    "ledtrad": "<p>Räkna först ut saldot efter tre år.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.523",
@@ -79582,13 +79693,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>7500 kr sätts in till räntan 2 % per år. Hur mycket ränta har insättningen gett totalt efter 6 år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slutvärde: 7500 · 1,02<sup>6</sup> ≈ 8446 kr.</p></li><li><p>Räntan är slutvärdet minus insättningen: 946 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>946 kr</strong></p></div></div>",
+    "t": "<p>Omar har 7 500 kr på ett konto med räntan 2 % per år. Hur mycket ränta har pengarna gett sammanlagt efter sex år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot efter sex år</p><div class=\"facit-matte\">\\[7\\,500\\cdot1{,}02^6\\approx8\\,446{,}22\\]</div></li><li><p class=\"facit-rubrik\">Dra bort insättningen</p><div class=\"facit-matte\">\\[8\\,446{,}22-7\\,500=946{,}22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 946 kr</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 946,
+    "rättSvar": 946.2181444800008,
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
@@ -79596,10 +79707,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Beräkna först slutvärdet och dra sedan bort det insatta beloppet.</p>",
+    "ledtrad": "<p>Hur mycket finns på kontot efter sex år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.524",
@@ -79611,13 +79723,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>150 000 kr sätts in till räntan 3,5 % per år. Hur mycket ränta har insättningen gett totalt efter 4 år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slutvärde: 150 000 · 1,035<sup>4</sup> ≈ 172 128 kr.</p></li><li><p>Räntan är slutvärdet minus insättningen: 22 128 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>22 128 kr</strong></p></div></div>",
+    "t": "<p>En familj säljer sin sommarstuga och sätter in 150 000 kr på ett konto med räntan 3,5 % per år. Hur mycket ränta har pengarna gett sammanlagt efter fyra år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot efter fyra år</p><div class=\"facit-matte\">\\[150\\,000\\cdot1{,}035^4\\approx172\\,128{,}45\\]</div></li><li><p class=\"facit-rubrik\">Räntan är skillnaden mot insättningen</p><div class=\"facit-matte\">\\[172\\,128{,}45-150\\,000=22\\,128{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 22 128 kr</p></div>",
     "familj": "Ränta på ränta",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 22128,
+    "rättSvar": 22128.45009374994,
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
@@ -79625,10 +79737,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Beräkna först slutvärdet och dra sedan bort det insatta beloppet.</p>",
+    "ledtrad": "<p>Börja med saldot efter fyra år.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.525",
@@ -79641,7 +79754,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du har 10 000 kr på ett konto med 5 % ränta per år. Varför får du mer ränta år 2 än år 1?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ränta på ränta: år 2 räknas räntan på 10 500 kr i stället för 10 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Räntan år 2 beräknas även på räntan från år 1.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan år 1 läggs till på kontot</p><div class=\"facit-matte\">\\[0{,}05\\cdot10\\,000=500\\]</div><p>År 2 står det 10 500 kr på kontot.</p></li><li><p class=\"facit-rubrik\">Räntan år 2 räknas på det större beloppet</p><div class=\"facit-matte\">\\[0{,}05\\cdot10\\,500=525\\]</div><p>Räntesatsen är densamma, men räntan räknas också på förra årets ränta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Räntan år 2 beräknas även på räntan från år 1.</p></div>",
     "familj": "Ränta under ett år",
     "geogebra": false,
     "miniräknare": true,
@@ -79653,14 +79766,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad multipliceras varje år, och vad beräknas räntan på?</p>",
+    "ledtrad": "<p>Hur mycket står på kontot när år 2 börjar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Ränta på ränta"
     ],
-    "alternativ": [{"txt": "Räntesatsen höjs automatiskt år 2", "ratt": false, "kommentar": "Räntesatsen är densamma, 5 % båda åren."}, {"txt": "Räntan år 2 beräknas även på räntan från år 1", "ratt": true}, {"txt": "Banken ger en bonus år 2", "ratt": false, "kommentar": "Det handlar inte om någon bonus."}, {"txt": "Du får inte mer ränta år 2", "ratt": false, "kommentar": "Saldot har ökat, så 5 % av det nya saldot blir mer än år 1."}]
+    "alternativ": [
+      {
+        "txt": "Räntesatsen höjs automatiskt år 2",
+        "ratt": false,
+        "kommentar": "Räntesatsen är densamma, 5 % båda åren."
+      },
+      {
+        "txt": "Räntan år 2 beräknas även på räntan från år 1",
+        "ratt": true
+      },
+      {
+        "txt": "Banken ger en bonus år 2",
+        "ratt": false,
+        "kommentar": "Det handlar inte om någon bonus."
+      },
+      {
+        "txt": "Du får inte mer ränta år 2",
+        "ratt": false,
+        "kommentar": "Saldot har ökat, så 5 % av det nya saldot blir mer än år 1."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.526",
@@ -79674,7 +79808,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Två konton har samma positiva räntesats. Räntan läggs till kontona varje år. Konto A har 5 000 kr och konto B har 10 000 kr. Vilket påstående stämmer efter 10 år utan insättningar eller uttag?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Båda kontona får samma förändringsfaktor</strong></p><p>Låt r vara den årliga räntan i decimalform. Efter tio år är beloppen</p>\\[A=5\\,000(1+r)^{10},\\qquad B=10\\,000(1+r)^{10}.\\]<p>Båda har multiplicerats med samma faktor, och B hade dubbelt så stort startbelopp. B har därför dubbelt så mycket även efter tio år.</p><p class=\"facit-svar\"><strong>Svar:</strong> B har dubbelt så mycket som A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma räntesats ger samma förändringsfaktor</p><p>Kalla räntan \\(r\\) i decimalform.</p><div class=\"facit-matte\">\\[\\begin{aligned}&A=5\\,000(1+r)^{10}\\\\&B=10\\,000(1+r)^{10}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">B började med dubbelt så mycket</p><p>Båda beloppen multipliceras med samma faktor, så B är dubbelt så stort även efter tio år. Skillnaden i kronor växer, men kvoten är kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B har dubbelt så mycket som A.</p></div>",
     "familj": "Jämföra sparformer",
     "geogebra": false,
     "miniräknare": true,
@@ -79686,14 +79820,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad multipliceras varje år, och vad beräknas räntan på?</p>",
+    "ledtrad": "<p>Skriv båda beloppen efter tio år med samma faktor.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Ränta på ränta"
     ],
-    "alternativ": [{"txt": "A har ökat med fler procent än B", "ratt": false, "kommentar": "Samma räntesats ger samma procentuella ökning för båda kontona."}, {"txt": "B har 5 000 kr mer än A", "ratt": false, "kommentar": "Med positiv ränta växer också skillnaden mellan kontona; den blir större än 5 000 kr."}, {"txt": "B har dubbelt så mycket som A", "ratt": true}, {"txt": "A och B har lika mycket ränta", "ratt": false, "kommentar": "Samma räntesats ger dubbelt så stor ränteökning i kronor på det dubbelt så stora beloppet."}]
+    "alternativ": [
+      {
+        "txt": "A har ökat med fler procent än B",
+        "ratt": false,
+        "kommentar": "Samma räntesats ger samma procentuella ökning för båda kontona."
+      },
+      {
+        "txt": "B har 5 000 kr mer än A",
+        "ratt": false,
+        "kommentar": "Med positiv ränta växer också skillnaden mellan kontona; den blir större än 5 000 kr."
+      },
+      {
+        "txt": "B har dubbelt så mycket som A",
+        "ratt": true
+      },
+      {
+        "txt": "A och B har lika mycket ränta",
+        "ratt": false,
+        "kommentar": "Samma räntesats ger dubbelt så stor ränteökning i kronor på det dubbelt så stora beloppet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.542",
@@ -79706,7 +79861,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Du sätter in 50 000 kr i 5 år.</p><ul><li>Bank A ger 3,6 % ränta per år, med ränta på ränta en gång per år.</li><li>Bank B ger 0,3 % ränta per månad, med ränta på ränta varje månad.</li></ul><p>Hur många kronor mer får du i den bättre banken efter 5 år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bank A: \\(50\\,000\\cdot1{,}036^5\\approx59\\,672\\) kr.</p></li><li><p>Bank B: 5 år är 60 månader: \\(50\\,000\\cdot1{,}003^{60}\\approx59\\,845\\) kr.</p></li><li><p>Bank B ger cirka 173 kr mer.</p></li><li><p>Båda räntorna motsvarar 3,6 % ”per år” räknat enkelt, men i bank B växer räntan på ränta varje månad.</p></li><li><p>Därför blir den effektiva årsräntan \\(1{,}003^{12}-1\\approx3{,}66\\) %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> bank B ger cirka 173 kr mer</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bank A: fem år med faktorn 1,036</p><div class=\"facit-matte\">\\[50\\,000\\cdot1{,}036^5\\approx59\\,672\\]</div></li><li><p class=\"facit-rubrik\">Bank B: 60 månader med faktorn 1,003</p><div class=\"facit-matte\">\\[50\\,000\\cdot1{,}003^{60}\\approx59\\,845\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[59\\,845-59\\,672=173\\]</div><p>Båda motsvarar 12 · 0,3 % = 3,6 % per år räknat enkelt. I bank B ger räntan ränta varje månad, så räntan blir i själva verket \\(1{,}003^{12}-1\\approx3{,}66\\ \\%\\) per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bank B ger cirka 173 kr mer.</p></div>",
     "familj": "Jämföra sparformer",
     "formaga": [
       "problemlösning",
@@ -79722,7 +79877,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 173,
     "tolerans": 2,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.527",
@@ -161628,7 +161784,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett utdrag från ett sparkonto.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"136\" viewBox=\"0 0 320 136\" role=\"img\" aria-label=\"Kontoutdrag: saldo 15 000 kr och räntesats 2,4 % per år.\"><title>Kontoutdrag: saldo 15 000 kr och räntesats 2,4 % per år.</title><rect x=\"1\" y=\"1\" width=\"318\" height=\"134\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"16\" width=\"280\" height=\"104\" rx=\"10\" fill=\"#eef6ff\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"160.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Sparkonto</text><line x1=\"36.0\" y1=\"54.0\" x2=\"284.0\" y2=\"54.0\" stroke=\"#2f6fca\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Saldo 1 januari: 15 000 kr</text><text x=\"40.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Räntesats: 2,4 % per år</text></svg></span><p>Hur mycket ränta får man efter ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta: \\(\\text{räntan}=\\text{räntesats}\\cdot\\text{kapital}\\)</p><p>Läs av kapital och räntesats i utdraget.</p><div class=\"facit-matte\">\\[0{,}024\\cdot15\\,000=360\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av utdraget</p><p>Saldot är 15 000 kr och räntesatsen 2,4 % per år.</p></li><li><p class=\"facit-rubrik\">Räntan är 2,4 % av saldot</p><div class=\"facit-matte\">\\[0{,}024\\cdot15\\,000=360\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 kr</p></div>",
     "familj": "Ränta under ett år",
     "formaga": [
       "procedur"
@@ -161639,12 +161795,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>2,4 % = 0,024.</p>",
+    "ledtrad": "<p>Vilka två uppgifter i utdraget behövs? Skriv 2,4 % i decimalform.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 360,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.672",
@@ -161657,7 +161814,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Diagrammet visar saldot på ett konto vid start och efter ett år. Inga pengar har satts in eller tagits ut.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"230\" height=\"250\" viewBox=\"0 0 230 250\" role=\"img\" aria-label=\"Två staplar: 20 000 kr vid start och 20 700 kr efter ett år.\"><title>Två staplar: 20 000 kr vid start och 20 700 kr efter ett år.</title><rect x=\"1\" y=\"1\" width=\"228\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">saldo (kr)</text><rect x=\"85\" y=\"62.2\" width=\"40\" height=\"147.8\" rx=\"3\" fill=\"#2f7d4a\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">start</text><rect x=\"77.6\" y=\"42.2\" width=\"54.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"54.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">20 000</text><rect x=\"155\" y=\"57.0\" width=\"40\" height=\"153.0\" rx=\"3\" fill=\"#2f7d4a\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">efter 1 år</text><rect x=\"147.6\" y=\"37.0\" width=\"54.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"49.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">20 700</text></svg></span><p>Vilken var räntesatsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntesatsen är räntan delad med kapitalet</p><p>Räntan är ökningen i diagrammet, 700 kr.</p><div class=\"facit-matte\">\\[\\frac{700}{20\\,000}=0{,}035=3{,}5\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan är ökningen i diagrammet</p><div class=\"facit-matte\">\\[20\\,700-20\\,000=700\\]</div></li><li><p class=\"facit-rubrik\">Räntesats = ränta / startbelopp</p><div class=\"facit-matte\">\\[\\frac{700}{20\\,000}=0{,}035=3{,}5\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 %</p></div>",
     "familj": "Ränta under ett år",
     "formaga": [
       "procedur"
@@ -161672,7 +161829,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 3.5,
-    "tolerans": 0.01
+    "tolerans": 0.01,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.673",
@@ -161686,7 +161844,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Tabellen visar ett konto med ränta på ränta.</p><table class=\"data\"><tbody><tr><th>År</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th>Saldo (kr)</th><td>10 000</td><td>10 400</td><td>10 816</td><td>?</td></tr></tbody></table><p>Vilket saldo ska stå efter år 3?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räntan är 4 %, eftersom \\(\\frac{10\\,400}{10\\,000}=1{,}04\\).</p></li><li><div class=\"facit-matte\">\\[10\\,816\\cdot1{,}04=11\\,248{,}64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 248,64 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn mellan två år</p><div class=\"facit-matte\">\\[\\frac{10\\,400}{10\\,000}=1{,}04\\]</div><p>Kontroll: 10 400 · 1,04 = 10 816, så räntan är 4 % varje år.</p></li><li><p class=\"facit-rubrik\">Saldot efter år 3</p><div class=\"facit-matte\">\\[10\\,816\\cdot1{,}04=11\\,248{,}64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 248,64 kr</p></div>",
     "familj": "Ränta på ränta",
     "formaga": [
       "procedur"
@@ -161697,12 +161855,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bestäm förändringsfaktorn mellan två år.</p>",
+    "ledtrad": "<p>Med vilken faktor ändras saldot från ett år till nästa?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 11248.64,
     "tolerans": 0.006,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.674",
@@ -161715,7 +161874,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>8 000 kr sätts in på ett konto med 5 % ränta per år. Grafen visar hur saldot växer.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Uppåtböjd kurva som börjar på 8 000 kr och växer under tio år.\"><title>Uppåtböjd kurva som börjar på 8 000 kr och växer under tio år.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"52.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"108.0\" y1=\"248.0\" x2=\"108.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"108.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"164.0\" y1=\"248.0\" x2=\"164.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"164.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"220.0\" y1=\"248.0\" x2=\"220.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"220.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"276.0\" y1=\"248.0\" x2=\"276.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"276.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"332.0\" y1=\"248.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"332.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">10</text><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"248.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">6000</text><line x1=\"52.0\" y1=\"196.0\" x2=\"332.0\" y2=\"196.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">8000</text><line x1=\"52.0\" y1=\"144.0\" x2=\"332.0\" y2=\"144.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">10000</text><line x1=\"52.0\" y1=\"92.0\" x2=\"332.0\" y2=\"92.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">12000</text><line x1=\"52.0\" y1=\"40.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"43.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">14000</text><line x1=\"52.0\" y1=\"248.0\" x2=\"342.0\" y2=\"248.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polyline points=\"52.0,196.0 53.4,195.5 54.8,195.0 56.2,194.5 57.6,194.0 59.0,193.4 60.4,192.9 61.8,192.4 63.2,191.9 64.6,191.4 66.0,190.9 67.4,190.3 68.8,189.8 70.2,189.3 71.6,188.8 73.0,188.2 74.4,187.7 75.8,187.2 77.2,186.7 78.6,186.1 80.0,185.6 81.4,185.1 82.8,184.5 84.2,184.0 85.6,183.5 87.0,182.9 88.4,182.4 89.8,181.8 91.2,181.3 92.6,180.8 94.0,180.2 95.4,179.7 96.8,179.1 98.2,178.6 99.6,178.0 101.0,177.5 102.4,176.9 103.8,176.4 105.2,175.8 106.6,175.2 108.0,174.7 109.4,174.1 110.8,173.6 112.2,173.0 113.6,172.4 115.0,171.9 116.4,171.3 117.8,170.7 119.2,170.2 120.6,169.6 122.0,169.0 123.4,168.4 124.8,167.9 126.2,167.3 127.6,166.7 129.0,166.1 130.4,165.6 131.8,165.0 133.2,164.4 134.6,163.8 136.0,163.2 137.4,162.6 138.8,162.0 140.2,161.4 141.6,160.9 143.0,160.3 144.4,159.7 145.8,159.1 147.2,158.5 148.6,157.9 150.0,157.3 151.4,156.7 152.8,156.1 154.2,155.5 155.6,154.8 157.0,154.2 158.4,153.6 159.8,153.0 161.2,152.4 162.6,151.8 164.0,151.2 165.4,150.6 166.8,149.9 168.2,149.3 169.6,148.7 171.0,148.1 172.4,147.4 173.8,146.8 175.2,146.2 176.6,145.6 178.0,144.9 179.4,144.3 180.8,143.7 182.2,143.0 183.6,142.4 185.0,141.8 186.4,141.1 187.8,140.5 189.2,139.8 190.6,139.2 192.0,138.5 193.4,137.9 194.8,137.2 196.2,136.6 197.6,135.9 199.0,135.3 200.4,134.6 201.8,134.0 203.2,133.3 204.6,132.6 206.0,132.0 207.4,131.3 208.8,130.6 210.2,130.0 211.6,129.3 213.0,128.6 214.4,128.0 215.8,127.3 217.2,126.6 218.6,125.9 220.0,125.3 221.4,124.6 222.8,123.9 224.2,123.2 225.6,122.5 227.0,121.8 228.4,121.2 229.8,120.5 231.2,119.8 232.6,119.1 234.0,118.4 235.4,117.7 236.8,117.0 238.2,116.3 239.6,115.6 241.0,114.9 242.4,114.2 243.8,113.5 245.2,112.7 246.6,112.0 248.0,111.3 249.4,110.6 250.8,109.9 252.2,109.2 253.6,108.5 255.0,107.7 256.4,107.0 257.8,106.3 259.2,105.6 260.6,104.8 262.0,104.1 263.4,103.4 264.8,102.6 266.2,101.9 267.6,101.2 269.0,100.4 270.4,99.7 271.8,98.9 273.2,98.2 274.6,97.4 276.0,96.7 277.4,95.9 278.8,95.2 280.2,94.4 281.6,93.7 283.0,92.9 284.4,92.2 285.8,91.4 287.2,90.6 288.6,89.9 290.0,89.1 291.4,88.3 292.8,87.6 294.2,86.8 295.6,86.0 297.0,85.2 298.4,84.5 299.8,83.7 301.2,82.9 302.6,82.1 304.0,81.3 305.4,80.5 306.8,79.7 308.2,79.0 309.6,78.2 311.0,77.4 312.4,76.6 313.8,75.8 315.2,75.0 316.6,74.2 318.0,73.4 319.4,72.5 320.8,71.7 322.2,70.9 323.6,70.1 325.0,69.3 326.4,68.5 327.8,67.7 329.2,66.8 330.6,66.0 332.0,65.2\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\"/><circle cx=\"52.0\" cy=\"196.0\" r=\"4.5\" fill=\"#c2410c\"/><text x=\"342.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-style=\"italic\">år</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\" font-style=\"italic\">saldo (kr)</text></svg></span><p>Hur mycket finns på kontot efter 10 år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma förändring \\(n\\) gånger: \\(\\text{nytt}=\\text{startvärde}\\cdot q^n\\)</p><div class=\"facit-matte\">\\[8\\,000\\cdot1{,}05^{10}\\approx13\\,031\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 13 031 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tio år med faktorn 1,05</p><div class=\"facit-matte\">\\[8\\,000\\cdot1{,}05^{10}\\approx13\\,031{,}16\\]</div><p>Det stämmer med grafen, som är strax över 13 000 kr vid 10 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13 031 kr</p></div>",
     "familj": "Ränta på ränta",
     "formaga": [
       "procedur"
@@ -161726,12 +161885,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Förändringsfaktorn 1,05 används tio gånger.</p>",
+    "ledtrad": "<p>Grafen ger en uppskattning. Beräkna med förändringsfaktorn.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 13031.157,
     "tolerans": 0.6,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.675",
@@ -161744,7 +161904,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Graferna visar saldot på två konton som startar med samma belopp.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"200\" viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Två grafer över saldo mot tid: A är en rät linje uppåt, B är en kurva som blir allt brantare.\"><title>Två grafer över saldo mot tid: A är en rät linje uppåt, B är en kurva som blir allt brantare.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"50.0\" y1=\"170.0\" x2=\"320.0\" y2=\"170.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"50.0\" y1=\"170.0\" x2=\"50.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"50.0,130.0 75.0,124.0 100.0,118.0 125.0,112.0 150.0,106.0 175.0,100.0 200.0,94.0 225.0,88.0 250.0,82.0 275.0,76.0 300.0,70.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><polyline points=\"50.0,130.0 75.0,125.2 100.0,119.8 125.0,113.8 150.0,107.1 175.0,99.5 200.0,91.0 225.0,81.6 250.0,71.0 275.0,59.1 300.0,45.8\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><rect x=\"308.0\" y=\"61.0\" width=\"16.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"312.0\" y=\"74.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><rect x=\"308.0\" y=\"33.0\" width=\"16.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"312.0\" y=\"46.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">B</text><text x=\"320.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">tid</text><text x=\"54.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">saldo</text></svg></span><p>Vilket konto har ränta på ränta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med ränta på ränta växer saldot med samma procent varje år, så ökningen i kronor blir större och större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ränta på ränta ger allt större ökning i kronor</p><p>Räntan räknas varje år på ett saldo som redan har vuxit. Därför böjer grafen uppåt.</p></li><li><p class=\"facit-rubrik\">Jämför graferna</p><p>A är en rät linje: saldot ökar lika många kronor varje år. B böjer uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
     "familj": "Ränta på ränta",
     "formaga": [
       "begrepp"
@@ -161774,7 +161934,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Bara den böjda grafen visar ränta på ränta."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.676",
@@ -161787,7 +161948,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett bolån på 300 000 kr har årsräntan 4,2 %. Hur stor är räntan per månad om skulden är oförändrad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}042\\cdot300\\,000=12\\,600\\ \\text{kr per år}\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{12\\,600}{12}=1\\,050\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 050 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan för ett år är 4,2 % av skulden</p><div class=\"facit-matte\">\\[0{,}042\\cdot300\\,000=12\\,600\\]</div></li><li><p class=\"facit-rubrik\">Ett år har tolv månader</p><div class=\"facit-matte\">\\[\\frac{12\\,600}{12}=1\\,050\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 050 kr per månad</p></div>",
     "familj": "Ränta under ett år",
     "formaga": [
       "procedur"
@@ -161798,12 +161959,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Räkna först räntan för ett helt år.</p>",
+    "ledtrad": "<p>Hur stor är räntan för ett helt år?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 1050,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.677",
@@ -161816,7 +161978,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Du ska spara 10 000 kr i ett år och jämför två konton.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"330\" height=\"136\" viewBox=\"0 0 330 136\" role=\"img\" aria-label=\"Konto A ger 3,1 % ränta utan avgift. Konto B ger 3,6 % ränta men har en avgift på 60 kr per år.\"><title>Konto A ger 3,1 % ränta utan avgift. Konto B ger 3,6 % ränta men har en avgift på 60 kr per år.</title><rect x=\"1\" y=\"1\" width=\"328\" height=\"134\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"16\" width=\"290\" height=\"104\" rx=\"10\" fill=\"#fff7e6\" stroke=\"#d4a017\" stroke-width=\"2\"/><text x=\"165.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Två sparkonton</text><line x1=\"36.0\" y1=\"54.0\" x2=\"294.0\" y2=\"54.0\" stroke=\"#d4a017\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">A: 3,1 % ränta, ingen avgift</text><text x=\"40.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">B: 3,6 % ränta, avgift 60 kr/år</text></svg></span><p>Vilket konto ger mest efter ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A:\\ 0{,}031\\cdot10\\,000=310\\ \\text{kr}\\]</div></li><li><div class=\"facit-matte\">\\[B:\\ 0{,}036\\cdot10\\,000-60=300\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konto A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan på konto A</p><div class=\"facit-matte\">\\[0{,}031\\cdot10\\,000=310\\]</div></li><li><p class=\"facit-rubrik\">Räntan på konto B minus avgiften</p><div class=\"facit-matte\">\\[0{,}036\\cdot10\\,000-60=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Konto A</p></div>",
     "familj": "Jämföra sparformer",
     "formaga": [
       "problemlösning"
@@ -161827,7 +161989,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Räkna ut vad varje konto ger i kronor efter avgiften.</p>",
+    "ledtrad": "<p>Räkna vad varje konto ger i kronor. Dra av avgiften på B.</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -161847,7 +162009,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Räkna med avgiften."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.678",
@@ -161860,7 +162023,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>25 000 kr sätts in på ett konto med 4 % ränta per år. Efter hur många hela år har saldot för första gången passerat 32 000 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[25\\,000\\cdot1{,}04^6\\approx31\\,633\\]</div></li><li><div class=\"facit-matte\">\\[25\\,000\\cdot1{,}04^7\\approx32\\,898\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 7 år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saldot efter n år</p><div class=\"facit-matte\">\\[25\\,000\\cdot1{,}04^n\\]</div></li><li><p class=\"facit-rubrik\">Pröva antal år nära gränsen</p><div class=\"facit-matte\">\\[\\begin{aligned}&25\\,000\\cdot1{,}04^6\\approx31\\,633\\\\&25\\,000\\cdot1{,}04^7\\approx32\\,898\\end{aligned}\\]</div><p>Efter 6 år är saldot under 32 000 kr, efter 7 år över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 7 år</p></div>",
     "familj": "Ränta på ränta",
     "formaga": [
       "procedur"
@@ -161871,12 +162034,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Räkna år för år, eller pröva olika antal år.</p>",
+    "ledtrad": "<p>Skriv saldot efter n år och pröva olika n.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 7,
     "tolerans": 0,
-    "svarEnhet": "år"
+    "svarEnhet": "år",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.679",
@@ -161889,7 +162053,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Efter ett år med 2,5 % ränta finns 8 200 kr på ett konto. Inga insättningar eller uttag har gjorts. Hur mycket sattes in?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nytt värde: \\(\\text{nytt}=\\text{förändringsfaktor}\\cdot\\text{gammalt}\\)</p><div class=\"facit-matte\">\\[x=\\frac{8\\,200}{1{,}025}=8\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 000 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det insatta beloppet gånger 1,025 blev 8 200 kr</p><div class=\"facit-matte\">\\[x\\cdot1{,}025=8\\,200\\]</div></li><li><p class=\"facit-rubrik\">Dela med förändringsfaktorn</p><div class=\"facit-matte\">\\[x=\\frac{8\\,200}{1{,}025}=8\\,000\\]</div><p>Kontroll: 2,5 % av 8 000 kr är 200 kr, och 8 000 + 200 = 8 200.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 000 kr</p></div>",
     "familj": "Ränta under ett år",
     "formaga": [
       "procedur"
@@ -161900,12 +162064,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Dela med förändringsfaktorn.</p>",
+    "ledtrad": "<p>Vilket belopp gånger 1,025 blir 8 200 kr?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 8000,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.680",
@@ -161918,7 +162083,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Förändringsfaktorn för ett sparkonto är 1,045. Vilken är räntesatsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1{,}045-1=0{,}045=4{,}5\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som ligger över 1 är räntan</p><div class=\"facit-matte\">\\[1{,}045-1=0{,}045=4{,}5\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 %</p></div>",
     "familj": "Ränta under ett år",
     "formaga": [
       "begrepp"
@@ -161929,11 +162094,12 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Det som står efter ettan är räntan i decimalform.</p>",
+    "ledtrad": "<p>Förändringsfaktorn 1 betyder att saldot är oförändrat. Hur mycket över 1 ligger 1,045?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 4.5,
-    "tolerans": 0.01
+    "tolerans": 0.01,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.681",
@@ -161946,7 +162112,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/1",
     "t": "<p>Du sätter in 10 000 kr på ett konto i början av år 1 och ytterligare 10 000 kr i början av år 2. Räntan är 3 % per år med ränta på ränta. Hur mycket finns på kontot i slutet av år 2?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[10\\,000\\cdot1{,}03^2=10\\,609\\]</div></li><li><div class=\"facit-matte\">\\[10\\,000\\cdot1{,}03=10\\,300\\]</div></li><li><div class=\"facit-matte\">\\[10\\,609+10\\,300=20\\,909\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 909 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första insättningen får ränta i två år</p><div class=\"facit-matte\">\\[10\\,000\\cdot1{,}03^2=10\\,609\\]</div></li><li><p class=\"facit-rubrik\">Den andra insättningen får ränta i ett år</p><div class=\"facit-matte\">\\[10\\,000\\cdot1{,}03=10\\,300\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[10\\,609+10\\,300=20\\,909\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 909 kr</p></div>",
     "familj": "Ränta på ränta",
     "formaga": [
       "problemlösning"
@@ -161957,12 +162123,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Räkna varje insättning för sig. Den första får ränta i två år, den andra i ett år.</p>",
+    "ledtrad": "<p>Räkna med varje insättning för sig. Hur många år får var och en ränta?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 20909,
     "tolerans": 0.5,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.630",

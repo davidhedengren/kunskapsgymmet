@@ -82306,8 +82306,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Vattennivån i en damm under ett dygn beskrivs av \\(h(t)\\), där \\(t\\) är tiden i timmar. Nivåns förändringshastighet är \\(h'(t)=(t-3)(t-4)\\) cm/h.</p><p>Vid vilken tidpunkt har vattennivån ett lokalt minimum?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheten \\(h'(t)\\) är 0 vid \\(t=3\\) och \\(t=4\\)</p><div class=\"facit-matte\">\\[(t-3)(t-4)=0\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell: \\(h'\\) är negativ mellan 3 och 4</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}t &  & 3 &  & 4 & \\\\ \\hline h'(t) & + & 0 & - & 0 & +\\\\ h(t) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Nivån slutar sjunka och börjar stiga vid \\(t=4\\)</p><p>Där har vattennivån ett lokalt minimum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=4\\) h</p></div>",
+    "t": "<p>Vattennivån i en damm mäts under sex timmar. Efter \\(t\\) timmar ändras nivån med \\((t-3)(t-4)\\) cm/h.</p><p>Efter hur lång tid går vattennivån från att sjunka till att stiga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheten är \\(h'(t)=(t-3)(t-4)\\) cm/h</p><p>Nivån sjunker när \\(h'(t)\\lt 0\\) och stiger när \\(h'(t)\\gt 0\\). Den byter riktning där \\(h'(t)=0\\).</p></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\((t-3)(t-4)=0\\)</p><div class=\"facit-matte\">\\[t=3\\quad\\text{eller}\\quad t=4\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(h'(t)\\) när \\(0\\le t\\le6\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccccc}t & 0 & & 3 & & 4 & & 6\\\\ \\hline h'(t) & & + & 0 & - & 0 & + & \\\\ h(t) & & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow &\\end{array}\\]</div><p>Till exempel är \\(h'(3{,}5)=0{,}5\\cdot(-0{,}5)=-0{,}25\\lt 0\\).</p></li><li><p class=\"facit-rubrik\">Vid \\(t=4\\) byter \\(h'(t)\\) tecken från − till +</p><p>Där slutar nivån sjunka och börjar stiga. Vid \\(t=3\\) är det tvärtom: nivån slutar stiga och börjar sjunka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 4 timmar.</p></div>",
     "familj": "Teckenstudium",
     "geogebra": false,
     "miniräknare": true,
@@ -82315,9 +82315,9 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Var går förändringshastigheten från negativ till positiv?</p>",
-    "traningsniva": 3,
-    "arbetsinsats": 2,
+    "ledtrad": "<p>När är förändringshastigheten negativ, och när blir den positiv igen?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "grafanalys_derivata"
@@ -82329,7 +82329,8 @@ window.BANKMATO1 = [
     "rättSvar": 4,
     "tolerans": null,
     "svarFormat": "numeriskt",
-    "svarEnhet": "h"
+    "svarEnhet": "h",
+    "ändrad": "kvalitetslyft pilot 2026-12-16"
   },
   {
     "id": "3.878",
@@ -82697,9 +82698,9 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Vattennivån i en damm under ett dygn beskrivs av \\(h(t)\\), där \\(t\\) är tiden i timmar. Nivåns förändringshastighet är \\(h'(t)=(t-6)(t-9)\\) cm/h.</p><p>Vid vilken tidpunkt har vattennivån ett lokalt minimum?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheten \\(h'(t)\\) är 0 vid \\(t=6\\) och \\(t=9\\)</p><div class=\"facit-matte\">\\[(t-6)(t-9)=0\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell: \\(h'\\) är negativ mellan 6 och 9</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}t &  & 6 &  & 9 & \\\\ \\hline h'(t) & + & 0 & - & 0 & +\\\\ h(t) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Nivån slutar sjunka och börjar stiga vid \\(t=9\\)</p><p>Där har vattennivån ett lokalt minimum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=9\\) h</p></div>",
+    "poang": "2/0/0",
+    "t": "<p>En damm används för att reglera ett vattendrag. Under tolv timmar ändras vattennivån i dammen med \\((t-6)(t-9)\\) mm/h, där \\(t\\) är tiden i timmar från mätningens början.</p><p>Under vilken del av mätningen sjunker vattennivån?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nivån sjunker när förändringshastigheten \\(h'(t)=(t-6)(t-9)\\) är negativ</p><p>Tecknet kan bara byta där \\(h'(t)=0\\).</p></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\((t-6)(t-9)=0\\)</p><div class=\"facit-matte\">\\[t=6\\quad\\text{eller}\\quad t=9\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell för \\(h'(t)\\) när \\(0\\le t\\le12\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccccc}t & 0 & & 6 & & 9 & & 12\\\\ \\hline h'(t) & & + & 0 & - & 0 & + & \\\\ h(t) & & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow &\\end{array}\\]</div><p>Mellan nollställena har faktorerna olika tecken, till exempel \\(h'(7)=1\\cdot(-2)=-2\\lt 0\\).</p></li><li><p class=\"facit-rubrik\">\\(h'(t)\\lt 0\\) mellan \\(t=6\\) och \\(t=9\\)</p><p>Där sjunker nivån. Före och efter stiger den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan \\(t=6\\) och \\(t=9\\), alltså från 6 till 9 timmar efter mätningens början.</p></div>",
     "familj": "Teckenstudium",
     "geogebra": false,
     "miniräknare": true,
@@ -82707,8 +82708,8 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Var går förändringshastigheten från negativ till positiv?</p>",
-    "traningsniva": 3,
+    "ledtrad": "<p>När är \\((t-6)(t-9)\\) negativ? Börja med att ta reda på när den är noll.</p>",
+    "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
@@ -82717,11 +82718,29 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Avgör om en terrasspunkt finns"
     ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 9,
-    "tolerans": null,
-    "svarFormat": "numeriskt",
-    "svarEnhet": "h"
+    "svarstyp": "flera_delar",
+    "rättSvar": [
+      6,
+      9
+    ],
+    "tolerans": [
+      0,
+      0
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "h",
+      "h"
+    ],
+    "svarsstruktur": "ordnad",
+    "svarEtiketter": [
+      "Från t =",
+      "Till t ="
+    ],
+    "ändrad": "kvalitetslyft pilot 2026-12-16"
   },
   {
     "id": "3.889",
@@ -85659,17 +85678,18 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vattennivån i en damm under ett dygn beskrivs av \\(h(t)\\), där \\(t\\) är tiden i timmar. Nivåns förändringshastighet är \\(h'(t)=(t-3)(t-9)\\) cm/h.</p><p>Vid vilken tidpunkt har vattennivån ett lokalt minimum?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheten \\(h'(t)\\) är 0 vid \\(t=3\\) och \\(t=9\\)</p><div class=\"facit-matte\">\\[(t-3)(t-9)=0\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell: \\(h'\\) är negativ mellan 3 och 9</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}t &  & 3 &  & 9 & \\\\ \\hline h'(t) & + & 0 & - & 0 & +\\\\ h(t) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Nivån slutar sjunka och börjar stiga vid \\(t=9\\)</p><p>Vid \\(t=3\\) har nivån i stället ett lokalt maximum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=9\\) h</p></div>",
+    "t": "<p>Figuren visar hur snabbt vattennivån i en damm ändras under tolv timmar. Förändringshastigheten är \\(h'(t)\\) mm/h, där \\(t\\) är tiden i timmar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 300\" width=\"420\" height=\"300\" role=\"img\" aria-label=\"Grafen till h′(t) för 0 ≤ t ≤ 12. Den är 27 vid t = 0, skär t-axeln vid t = 3 och t = 9, är som lägst −9 vid t = 6 och är 27 igen vid t = 12.\" style=\"max-width:100%;height:auto\"><title>Grafen till h′(t) för 0 ≤ t ≤ 12. Den är 27 vid t = 0, skär t-axeln vid t = 3 och t = 9, är som lägst −9 vid t = 6 och är 27 igen vid t = 12.</title><rect width=\"420\" height=\"300\" fill=\"#fff\"/><line x1=\"48.0\" y1=\"249.7\" x2=\"48.0\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"73.2\" y1=\"249.7\" x2=\"73.2\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"98.4\" y1=\"249.7\" x2=\"98.4\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"123.7\" y1=\"249.7\" x2=\"123.7\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"148.9\" y1=\"249.7\" x2=\"148.9\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"174.1\" y1=\"249.7\" x2=\"174.1\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"199.3\" y1=\"249.7\" x2=\"199.3\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"224.6\" y1=\"249.7\" x2=\"224.6\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"249.8\" y1=\"249.7\" x2=\"249.8\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"275.0\" y1=\"249.7\" x2=\"275.0\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"300.2\" y1=\"249.7\" x2=\"300.2\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"325.5\" y1=\"249.7\" x2=\"325.5\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"350.7\" y1=\"249.7\" x2=\"350.7\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"249.7\" x2=\"350.7\" y2=\"249.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"224.0\" x2=\"350.7\" y2=\"224.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"198.2\" x2=\"350.7\" y2=\"198.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"172.5\" x2=\"350.7\" y2=\"172.5\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"146.7\" x2=\"350.7\" y2=\"146.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"121.0\" x2=\"350.7\" y2=\"121.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"95.2\" x2=\"350.7\" y2=\"95.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"69.5\" x2=\"350.7\" y2=\"69.5\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"43.7\" x2=\"350.7\" y2=\"43.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"198.2\" x2=\"387.0\" y2=\"198.2\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"396.0,198.2 387.0,202.3 387.0,194.2\" fill=\"#203746\"/><line x1=\"48.0\" y1=\"260.0\" x2=\"48.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"48.0,8.0 52.0,17.0 44.0,17.0\" fill=\"#203746\"/><line x1=\"48.0\" y1=\"194.2\" x2=\"48.0\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"73.2\" y1=\"194.2\" x2=\"73.2\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"73.2\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"98.4\" y1=\"194.2\" x2=\"98.4\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"98.4\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"123.7\" y1=\"194.2\" x2=\"123.7\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"123.7\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"148.9\" y1=\"194.2\" x2=\"148.9\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"148.9\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"174.1\" y1=\"194.2\" x2=\"174.1\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"174.1\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"199.3\" y1=\"194.2\" x2=\"199.3\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"199.3\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><line x1=\"224.6\" y1=\"194.2\" x2=\"224.6\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"224.6\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">7</text><line x1=\"249.8\" y1=\"194.2\" x2=\"249.8\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"249.8\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">8</text><line x1=\"275.0\" y1=\"194.2\" x2=\"275.0\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"275.0\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">9</text><line x1=\"300.2\" y1=\"194.2\" x2=\"300.2\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"300.2\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"325.5\" y1=\"194.2\" x2=\"325.5\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"325.5\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">11</text><line x1=\"350.7\" y1=\"194.2\" x2=\"350.7\" y2=\"202.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"350.7\" y=\"216.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">12</text><line x1=\"44.0\" y1=\"249.7\" x2=\"52.0\" y2=\"249.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"254.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−10</text><line x1=\"44.0\" y1=\"224.0\" x2=\"52.0\" y2=\"224.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"228.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><line x1=\"44.0\" y1=\"198.2\" x2=\"52.0\" y2=\"198.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"44.0\" y1=\"172.5\" x2=\"52.0\" y2=\"172.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"177.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"44.0\" y1=\"146.7\" x2=\"52.0\" y2=\"146.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"151.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"44.0\" y1=\"121.0\" x2=\"52.0\" y2=\"121.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"125.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"44.0\" y1=\"95.2\" x2=\"52.0\" y2=\"95.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"99.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"44.0\" y1=\"69.5\" x2=\"52.0\" y2=\"69.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"74.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"44.0\" y1=\"43.7\" x2=\"52.0\" y2=\"43.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"40.0\" y=\"48.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><text x=\"394.0\" y=\"189.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\">t (h)</text><text x=\"57.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\">h′(t) (mm/h)</text><polyline points=\"48.0,59.2 49.3,62.3 50.5,65.3 51.8,68.3 53.0,71.3 54.3,74.3 55.6,77.3 56.8,80.2 58.1,83.1 59.4,86.0 60.6,88.8 61.9,91.6 63.1,94.4 64.4,97.2 65.7,99.9 66.9,102.6 68.2,105.3 69.4,108.0 70.7,110.6 72.0,113.2 73.2,115.8 74.5,118.4 75.7,120.9 77.0,123.4 78.3,125.9 79.5,128.4 80.8,130.8 82.1,133.2 83.3,135.6 84.6,138.0 85.8,140.3 87.1,142.6 88.4,144.9 89.6,147.1 90.9,149.3 92.1,151.6 93.4,153.7 94.7,155.9 95.9,158.0 97.2,160.1 98.4,162.2 99.7,164.2 101.0,166.2 102.2,168.2 103.5,170.2 104.8,172.1 106.0,174.1 107.3,176.0 108.5,177.8 109.8,179.7 111.1,181.5 112.3,183.3 113.6,185.0 114.8,186.8 116.1,188.5 117.4,190.2 118.6,191.8 119.9,193.5 121.1,195.1 122.4,196.7 123.7,198.2 124.9,199.7 126.2,201.3 127.5,202.7 128.7,204.2 130.0,205.6 131.2,207.0 132.5,208.4 133.8,209.7 135.0,211.1 136.3,212.4 137.5,213.6 138.8,214.9 140.1,216.1 141.3,217.3 142.6,218.5 143.9,219.6 145.1,220.8 146.4,221.8 147.6,222.9 148.9,224.0 150.2,225.0 151.4,226.0 152.7,226.9 153.9,227.9 155.2,228.8 156.5,229.7 157.7,230.5 159.0,231.4 160.2,232.2 161.5,233.0 162.8,233.7 164.0,234.5 165.3,235.2 166.6,235.9 167.8,236.5 169.1,237.1 170.3,237.7 171.6,238.3 172.9,238.9 174.1,239.4 175.4,239.9 176.6,240.4 177.9,240.8 179.2,241.3 180.4,241.7 181.7,242.0 182.9,242.4 184.2,242.7 185.5,243.0 186.7,243.3 188.0,243.5 189.3,243.7 190.5,243.9 191.8,244.1 193.0,244.2 194.3,244.3 195.6,244.4 196.8,244.5 198.1,244.5 199.3,244.6 200.6,244.5 201.9,244.5 203.1,244.4 204.4,244.3 205.6,244.2 206.9,244.1 208.2,243.9 209.4,243.7 210.7,243.5 212.0,243.3 213.2,243.0 214.5,242.7 215.7,242.4 217.0,242.0 218.3,241.7 219.5,241.3 220.8,240.8 222.0,240.4 223.3,239.9 224.6,239.4 225.8,238.9 227.1,238.3 228.4,237.7 229.6,237.1 230.9,236.5 232.1,235.9 233.4,235.2 234.7,234.5 235.9,233.7 237.2,233.0 238.4,232.2 239.7,231.4 241.0,230.5 242.2,229.7 243.5,228.8 244.7,227.9 246.0,226.9 247.3,226.0 248.5,225.0 249.8,224.0 251.1,222.9 252.3,221.8 253.6,220.8 254.8,219.6 256.1,218.5 257.4,217.3 258.6,216.1 259.9,214.9 261.1,213.6 262.4,212.4 263.7,211.1 264.9,209.7 266.2,208.4 267.4,207.0 268.7,205.6 270.0,204.2 271.2,202.7 272.5,201.3 273.8,199.7 275.0,198.2 276.3,196.7 277.5,195.1 278.8,193.5 280.1,191.8 281.3,190.2 282.6,188.5 283.8,186.8 285.1,185.0 286.4,183.3 287.6,181.5 288.9,179.7 290.1,177.8 291.4,176.0 292.7,174.1 293.9,172.1 295.2,170.2 296.5,168.2 297.7,166.2 299.0,164.2 300.2,162.2 301.5,160.1 302.8,158.0 304.0,155.9 305.3,153.7 306.5,151.6 307.8,149.3 309.1,147.1 310.3,144.9 311.6,142.6 312.9,140.3 314.1,138.0 315.4,135.6 316.6,133.2 317.9,130.8 319.2,128.4 320.4,125.9 321.7,123.4 322.9,120.9 324.2,118.4 325.5,115.8 326.7,113.2 328.0,110.6 329.2,108.0 330.5,105.3 331.8,102.6 333.0,99.9 334.3,97.2 335.6,94.4 336.8,91.6 338.1,88.8 339.3,86.0 340.6,83.1 341.9,80.2 343.1,77.3 344.4,74.3 345.6,71.3 346.9,68.3 348.2,65.3 349.4,62.3 350.7,59.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Efter hur lång tid slutar vattennivån att stiga och börjar sjunka?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av var grafen till \\(h'(t)\\) skär \\(t\\)-axeln</p><p>\\(h'(t)=0\\) när \\(t=3\\) och när \\(t=9\\).</p></li><li><p class=\"facit-rubrik\">Tecknet på \\(h'(t)\\) avgör om nivån stiger eller sjunker</p><p>Före \\(t=3\\) ligger grafen över \\(t\\)-axeln, så nivån stiger. Mellan \\(t=3\\) och \\(t=9\\) ligger den under, så nivån sjunker.</p></li><li><p class=\"facit-rubrik\">Teckentabell</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccccc}t & 0 & & 3 & & 9 & & 12\\\\ \\hline h'(t) & & + & 0 & - & 0 & + & \\\\ h(t) & & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow &\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Vid \\(t=3\\) byter \\(h'(t)\\) tecken från + till −</p><p>Där har nivån ett lokalt maximum. Vid \\(t=9\\) går nivån i stället från att sjunka till att stiga.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 3 timmar.</p></div>",
     "familj": "Teckenstudium",
     "geogebra": false,
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
-    "ledtrad": "<p>Var går förändringshastigheten från negativ till positiv?</p>",
-    "traningsniva": 3,
+    "ledtrad": "<p>Var går grafen från att ligga över \\(t\\)-axeln till att ligga under den?</p>",
+    "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
@@ -85679,10 +85699,11 @@ window.BANKMATO1 = [
       "Bygga teckenschema från graf"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 9,
+    "rättSvar": 3,
     "tolerans": null,
     "svarFormat": "numeriskt",
-    "svarEnhet": "h"
+    "svarEnhet": "h",
+    "ändrad": "kvalitetslyft pilot 2026-12-16"
   },
   {
     "id": "3.972",
@@ -86011,8 +86032,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Vattennivån i en damm under ett dygn beskrivs av \\(h(t)\\), där \\(t\\) är tiden i timmar. Nivåns förändringshastighet är \\(h'(t)=(t-8)(t-9)\\) cm/h.</p><p>Vid vilken tidpunkt har vattennivån ett lokalt minimum?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheten \\(h'(t)\\) är 0 vid \\(t=8\\) och \\(t=9\\)</p><div class=\"facit-matte\">\\[(t-8)(t-9)=0\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell: \\(h'\\) är negativ mellan 8 och 9</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}t &  & 8 &  & 9 & \\\\ \\hline h'(t) & + & 0 & - & 0 & +\\\\ h(t) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Nivån slutar sjunka och börjar stiga vid \\(t=9\\)</p><p>Där har vattennivån ett lokalt minimum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=9\\) h</p></div>",
+    "t": "<p>Vid ett kraftverk regleras vattennivån i en damm. Från klockan 12.00 ändras nivån med \\((t-8)(t-9)\\) mm/h, där \\(t\\) är antalet timmar efter klockan 12.00. Mätningen pågår till midnatt.</p><p>Vilken tid på dygnet har vattennivån ett lokalt minimum?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lokalt minimum där \\(h'(t)\\) byter tecken från − till +</p><p>Förändringshastigheten är \\(h'(t)=(t-8)(t-9)\\). Den är noll när \\(t=8\\) eller \\(t=9\\).</p></li><li><p class=\"facit-rubrik\">Teckentabell för \\(h'(t)\\) när \\(0\\le t\\le12\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccccc}t & 0 & & 8 & & 9 & & 12\\\\ \\hline h'(t) & & + & 0 & - & 0 & + & \\\\ h(t) & & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow &\\end{array}\\]</div><p>Till exempel är \\(h'(8{,}5)=0{,}5\\cdot(-0{,}5)=-0{,}25\\lt 0\\).</p></li><li><p class=\"facit-rubrik\">Lokalt minimum när \\(t=9\\)</p><p>Där slutar nivån sjunka och börjar stiga.</p></li><li><p class=\"facit-rubrik\">Räkna om till klockslag</p><div class=\"facit-matte\">\\[12.00+9\\ \\text{h}=21.00\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan 21.00.</p></div>",
     "familj": "Teckenstudium",
     "geogebra": false,
     "miniräknare": true,
@@ -86020,9 +86041,9 @@ window.BANKMATO1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Var går förändringshastigheten från negativ till positiv?</p>",
-    "traningsniva": 3,
-    "arbetsinsats": 2,
+    "ledtrad": "<p>Bestäm först \\(t\\), och räkna sedan fram klockslaget.</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "grafanalys_derivata"
@@ -86031,10 +86052,10 @@ window.BANKMATO1 = [
       "Avgöra om derivatan kan vara noll från graf"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 9,
+    "rättSvar": "21.00",
     "tolerans": null,
-    "svarFormat": "numeriskt",
-    "svarEnhet": "h"
+    "svarFormat": "kort_text",
+    "ändrad": "kvalitetslyft pilot 2026-12-16"
   },
   {
     "id": "3.981",
@@ -88638,18 +88659,19 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Vattennivån i en damm under ett dygn beskrivs av \\(h(t)\\), där \\(t\\) är tiden i timmar. Nivåns förändringshastighet är \\(h'(t)=(t-5)(t-8)\\) cm/h.</p><p>Vid vilken tidpunkt har vattennivån ett lokalt minimum?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringshastigheten \\(h'(t)\\) är 0 vid \\(t=5\\) och \\(t=8\\)</p><div class=\"facit-matte\">\\[(t-5)(t-8)=0\\]</div></li><li><p class=\"facit-rubrik\">Teckentabell: \\(h'\\) är negativ mellan 5 och 8</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccc}t &  & 5 &  & 8 & \\\\ \\hline h'(t) & + & 0 & - & 0 & +\\\\ h(t) & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow\\end{array}\\]</div></li><li><p class=\"facit-rubrik\">Nivån slutar sjunka och börjar stiga vid \\(t=8\\)</p><p>Där har vattennivån ett lokalt minimum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t=8\\) h</p></div>",
+    "poang": "2/0/0",
+    "t": "<p>Under tio timmar ändras vattennivån i en damm med \\(h'(t)=(t-5)(t-8)\\) mm/h, där \\(t\\) är tiden i timmar.</p><p>Kalle säger: ”Eftersom \\(h'(5)=0\\) har vattennivån ett lokalt minimum efter fem timmar.”</p><p>Har Kalle rätt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\((t-5)(t-8)=0\\)</p><div class=\"facit-matte\">\\[t=5\\quad\\text{eller}\\quad t=8\\]</div><p>Att \\(h'(5)=0\\) räcker inte. Det kan vara ett maximum, ett minimum eller en terrasspunkt.</p></li><li><p class=\"facit-rubrik\">Teckentabell för \\(h'(t)\\) när \\(0\\le t\\le10\\)</p><div class=\"facit-matte\">\\[\\begin{array}{c|ccccccc}t & 0 & & 5 & & 8 & & 10\\\\ \\hline h'(t) & & + & 0 & - & 0 & + & \\\\ h(t) & & \\nearrow & \\text{max} & \\searrow & \\text{min} & \\nearrow &\\end{array}\\]</div><p>Till exempel är \\(h'(6)=1\\cdot(-2)=-2\\lt 0\\) och \\(h'(4)=(-1)\\cdot(-4)=4\\gt 0\\).</p></li><li><p class=\"facit-rubrik\">Vid \\(t=5\\) byter \\(h'(t)\\) tecken från + till −</p><p>Nivån slutar stiga och börjar sjunka. Det är ett lokalt maximum. Det lokala minimet är vid \\(t=8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Vid \\(t=5\\) har vattennivån ett lokalt maximum, inte ett minimum. Det lokala minimet är efter 8 timmar.</p></div>",
     "familj": "Teckenstudium",
     "geogebra": false,
     "miniräknare": true,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "procedur",
+      "resonemang"
     ],
-    "ledtrad": "<p>Var går förändringshastigheten från negativ till positiv?</p>",
-    "traningsniva": 3,
+    "ledtrad": "<p>Gör en teckentabell för \\(h'(t)\\). Vad händer med nivån strax före och strax efter \\(t=5\\)?</p>",
+    "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
@@ -88658,11 +88680,32 @@ window.BANKMATO1 = [
     "familjTidigare": [
       "Extrempunkter med derivata"
     ],
-    "svarstyp": "numeriskt",
-    "rättSvar": 8,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
     "tolerans": null,
-    "svarFormat": "numeriskt",
-    "svarEnhet": "h"
+    "alternativ": [
+      {
+        "txt": "Nej. Vid t = 5 går nivån från att stiga till att sjunka, så där är ett lokalt maximum. Det lokala minimet är vid t = 8.",
+        "ratt": true,
+        "kommentar": "Ja. Att h′(5) = 0 räcker inte. Man måste se hur tecknet på h′(t) ändras."
+      },
+      {
+        "txt": "Ja. Där derivatan är noll har funktionen ett lokalt minimum.",
+        "ratt": false,
+        "kommentar": "Derivatan är noll både i maximi- och minimipunkter. Före t = 5 är h′(t) positiv och efter negativ, så nivån slutar stiga där. Det är ett maximum."
+      },
+      {
+        "txt": "Nej. Eftersom h′(5) = 0 står nivån still hela tiden runt t = 5.",
+        "ratt": false,
+        "kommentar": "h′(5) = 0 betyder bara att nivån står still precis i det ögonblicket. Strax före stiger den och strax efter sjunker den."
+      },
+      {
+        "txt": "Ja, eftersom nivån sjunker efter t = 5.",
+        "ratt": false,
+        "kommentar": "Om nivån stiger före t = 5 och sjunker efter, är t = 5 en topp, alltså ett lokalt maximum."
+      }
+    ],
+    "ändrad": "kvalitetslyft pilot 2026-12-16"
   },
   {
     "id": "3.1056",

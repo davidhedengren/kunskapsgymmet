@@ -77161,26 +77161,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vara kostade 250 kr när KPI var 100. Nu är KPI 118. Vad borde varan kosta nu om priset har följt KPI?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Priset ska förändras i samma proportion som indexet:</p><div class=\"facit-matte\">\\[\\frac{x}{250}=\\frac{118}{100}\\].</div></div></li><li><div class=\"facit-matte\">\\[x=250\\cdot\\frac{118}{100}=295\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>295 kr</strong></p></div></div>",
+    "t": "<p>Ett par vinterskor kostade 250 kr när KPI var 100. Vad skulle de kosta när KPI är 118, om priset har följt KPI?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor = nytt värde / gammalt värde för KPI</p><div class=\"facit-matte\">\\[\\frac{118}{100}=1{,}18\\]</div><p>KPI har ökat med 18 %. Priset ska ha ökat lika mycket.</p></li><li><p class=\"facit-rubrik\">Multiplicera det gamla priset med förändringsfaktorn</p><div class=\"facit-matte\">\\[250\\cdot1{,}18=295\\ \\text{kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 295 kr</p></div>",
     "familj": "Index och priser",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 295,
-    "tolerans": 0.5,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvoten mellan priserna ska vara lika med kvoten mellan indexen.</p>",
+    "ledtrad": "<p>Med vilken faktor har KPI ökat från 100 till 118?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft pilot 2026-12-16"
   },
   {
     "id": "3.460",
@@ -77192,26 +77194,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vara kostade 480 kr när KPI var 160. Nu är KPI 200. Vad borde varan kosta nu om priset har följt KPI?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Priset ska förändras i samma proportion som indexet:</p><div class=\"facit-matte\">\\[\\frac{x}{480}=\\frac{200}{160}\\].</div></div></li><li><div class=\"facit-matte\">\\[x=480\\cdot\\frac{200}{160}=600\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>600 kr</strong></p></div></div>",
+    "t": "<p>Ett årskort till simhallen kostar nu 2 500 kr. Priset har följt KPI, som har stigit från 160 till 200.</p><p>Vad kostade årskortet innan priset höjdes?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor = nytt värde / gammalt värde för KPI</p><div class=\"facit-matte\">\\[\\frac{200}{160}=1{,}25\\]</div><p>Priset på årskortet har ökat med samma faktor.</p></li><li><p class=\"facit-rubrik\">Räkna baklänges: det gamla priset \\(x\\) gånger 1,25 ska bli 2 500 kr</p><div class=\"facit-matte\">\\[\\begin{aligned}&x\\cdot1{,}25=2\\,500\\\\&x=\\frac{2\\,500}{1{,}25}=2\\,000\\ \\text{kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>2 000 kr · 1,25 = 2 500 kr. Kortet var billigare förut, som det ska vara när KPI har stigit.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 000 kr</p></div>",
     "familj": "Index och priser",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 600,
-    "tolerans": 0.5,
+    "rättSvar": 2000,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvoten mellan priserna ska vara lika med kvoten mellan indexen.</p>",
+    "ledtrad": "<p>Det gamla priset gånger KPI:s förändringsfaktor ska bli 2 500 kr.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft pilot 2026-12-16"
   },
   {
     "id": "3.461",
@@ -77222,27 +77226,50 @@ window.BANKMA1 = [
       "1b"
     ],
     "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>En vara kostade 36 kr när KPI var 120. Nu är KPI 150. Vad borde varan kosta nu om priset har följt KPI?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Priset ska förändras i samma proportion som indexet:</p><div class=\"facit-matte\">\\[\\frac{x}{36}=\\frac{150}{120}\\].</div></div></li><li><div class=\"facit-matte\">\\[x=36\\cdot\\frac{150}{120}=45\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>45 kr</strong></p></div></div>",
+    "poang": "2/0/0",
+    "t": "<p>Priset på en dagens lunch har stigit från 96 kr till 120 kr. Under samma tid har KPI gått från 120 till 150.</p><p>”Lunchen har blivit dyrare även om man tar hänsyn till inflationen”, säger Ali.</p><p>Har Ali rätt? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor = nytt värde / gammalt värde för lunchpriset</p><div class=\"facit-matte\">\\[\\frac{120}{96}=1{,}25\\]</div><p>Lunchen har blivit 25 % dyrare.</p></li><li><p class=\"facit-rubrik\">Förändringsfaktor = nytt värde / gammalt värde för KPI</p><div class=\"facit-matte\">\\[\\frac{150}{120}=1{,}25\\]</div><p>Prisnivån i stort har också stigit med 25 %.</p></li><li><p class=\"facit-rubrik\">Faktorerna är lika stora</p><p>Lunchpriset har ökat precis lika mycket som priserna i allmänhet. När man tar hänsyn till inflationen kostar lunchen alltså lika mycket som förut.</p></li><li><p class=\"facit-rubrik\">Kontroll: lunchpriset om det hade följt KPI</p><div class=\"facit-matte\">\\[96\\cdot1{,}25=120\\ \\text{kr}\\]</div><p>Det är precis dagens pris.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, Ali har fel. Lunchen och KPI har båda ökat med 25 %, så lunchen har inte blivit dyrare när man tar hänsyn till inflationen.</p></div>",
     "familj": "Index och priser",
     "geogebra": false,
     "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": 45,
-    "tolerans": 0.5,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "begrepp",
+      "resonemang"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvoten mellan priserna ska vara lika med kvoten mellan indexen.</p>",
+    "ledtrad": "<p>Jämför lunchprisets ökning i procent med KPI:s ökning i procent.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "alternativ": [
+      {
+        "txt": "Nej. Lunchpriset och KPI har båda ökat med 25 %, så lunchen har inte blivit dyrare när man tar hänsyn till inflationen.",
+        "ratt": true,
+        "kommentar": "Ja. Förändringsfaktorerna är lika: 120/96 = 1,25 och 150/120 = 1,25."
+      },
+      {
+        "txt": "Ja. Lunchen kostar 24 kr mer än förut.",
+        "ratt": false,
+        "kommentar": "24 kr är ökningen i kronor, men inflationen gör att nästan allt kostar mer. Jämför lunchens ökning i procent med KPI:s: 24/96 = 25 % och 30/120 = 25 %."
+      },
+      {
+        "txt": "Ja. Lunchen har ökat med 25 %, men KPI bara med 20 %.",
+        "ratt": false,
+        "kommentar": "KPI:s ökning ska räknas från startvärdet 120: 30/120 = 25 %. Du har delat med slutvärdet 150."
+      },
+      {
+        "txt": "Nej. Lunchen har blivit billigare, eftersom KPI har ökat med 30 men lunchen bara med 24 kr.",
+        "ratt": false,
+        "kommentar": "KPI-enheter och kronor går inte att jämföra direkt. Jämför ökningen i procent: båda har ökat med 25 %, så lunchen har följt inflationen."
+      }
+    ],
+    "ändrad": "kvalitetslyft pilot 2026-12-16"
   },
   {
     "id": "3.462",
@@ -77254,26 +77281,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vara kostade 1200 kr när KPI var 300. Nu är KPI 325. Vad borde varan kosta nu om priset har följt KPI?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Priset ska förändras i samma proportion som indexet:</p><div class=\"facit-matte\">\\[\\frac{x}{1200}=\\frac{325}{300}\\].</div></div></li><li><div class=\"facit-matte\">\\[x=1200\\cdot\\frac{325}{300}=1300\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>1300 kr</strong></p></div></div>",
+    "t": "<p>En månadsbiljett för bussen kostade 600 kr när KPI var 300. Nu är KPI 325, och biljetten kostar 680 kr.</p><p>Hur mycket dyrare är biljetten än om priset hade följt KPI?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset om det hade följt KPI: gamla priset · nytt KPI / gammalt KPI</p><div class=\"facit-matte\">\\[600\\cdot\\frac{325}{300}=650\\ \\text{kr}\\]</div><p>600/300 = 2, så priset är 2 kr per KPI-enhet och 2 · 325 = 650.</p></li><li><p class=\"facit-rubrik\">Jämför med det verkliga priset</p><div class=\"facit-matte\">\\[680-650=30\\ \\text{kr}\\]</div><p>Biljetten har blivit dyrare än prisnivån i stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 kr dyrare</p></div>",
     "familj": "Index och priser",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 1300,
-    "tolerans": 0.5,
+    "rättSvar": 30,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvoten mellan priserna ska vara lika med kvoten mellan indexen.</p>",
+    "ledtrad": "<p>Vad skulle biljetten kosta nu om priset hade ökat lika mycket som KPI?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft pilot 2026-12-16"
   },
   {
     "id": "3.463",
@@ -77285,26 +77315,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vara kostade 75 kr när KPI var 250. Nu är KPI 330. Vad borde varan kosta nu om priset har följt KPI?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Priset ska förändras i samma proportion som indexet:</p><div class=\"facit-matte\">\\[\\frac{x}{75}=\\frac{330}{250}\\].</div></div></li><li><div class=\"facit-matte\">\\[x=75\\cdot\\frac{330}{250}=99\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>99 kr</strong></p></div></div>",
+    "t": "<p>När Moa fyllde tio år fick hon 5 000 kr av sin mormor. Pengarna har legat i en spargris sedan dess. Då var KPI 250, och nu är KPI 330.</p><p>Hur mycket pengar skulle Moa behöva i dag för att kunna köpa lika mycket som hon kunde för 5 000 kr då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor = nytt värde / gammalt värde för KPI</p><div class=\"facit-matte\">\\[\\frac{330}{250}=1{,}32\\]</div><p>Priserna har i genomsnitt stigit med 32 %.</p></li><li><p class=\"facit-rubrik\">Samma varor kostar 32 % mer i dag</p><div class=\"facit-matte\">\\[5\\,000\\cdot1{,}32=6\\,600\\ \\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Vad är pengarna i spargrisen värda?</p><p>Moa har fortfarande 5 000 kr, men de räcker bara till lika mycket som ungefär 3 800 kr gjorde då, eftersom 5 000/1,32 ≈ 3 788.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 600 kr</p></div>",
     "familj": "Index och priser",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 99,
-    "tolerans": 0.5,
+    "rättSvar": 6600,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
-      "procedur"
+      "procedur",
+      "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvoten mellan priserna ska vara lika med kvoten mellan indexen.</p>",
+    "ledtrad": "<p>Hur många procent har priserna stigit sedan Moa fick pengarna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft pilot 2026-12-16"
   },
   {
     "id": "3.464",

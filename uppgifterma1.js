@@ -191851,15 +191851,18 @@ window.BANKMA1 = [
   "alternativ": [
     {
       "txt": "Ek",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Priset ökar med 50 kr från 2 kg till 5 kg, men det räcker inte. Kilopriset är 30/2 = 15 kr/kg och 80/5 = 16 kr/kg, och vid proportionalitet ska kvoten vara densamma."
     },
     {
       "txt": "Bok",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Proportionellt betyder samma pris per kilogram. Bok tar 34/2 = 17 kr/kg och 85/5 = 17 kr/kg, alltså samma kilopris för båda vikterna."
     },
     {
       "txt": "Al",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Al ökar också priset med 50 kr, men proportionalitet handlar om kvoten, inte skillnaden. 40/2 = 20 kr/kg och 90/5 = 18 kr/kg är olika kilopriser."
     }
   ]
 },
@@ -192073,19 +192076,23 @@ window.BANKMA1 = [
   "alternativ": [
     {
       "txt": "Provbit B",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "B har dubbla massan och dubbla volymen jämfört med A, så B följer sambandet. Räkna kvoten volym/massa för varje rad: 4/8 = 0,5, samma som för A."
     },
     {
       "txt": "Provbit D",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "D har samma volym som C, och det kan se ut som att D avviker. Men kvoten 8/16 = 0,5 cm³ per gram är densamma som för A och B. Det är C som inte passar."
     },
     {
       "txt": "Provbit C",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "A, B och D har alla volymen 0,5 cm³ per gram. C har 8/12 cm³ per gram, ungefär 0,67, och följer inte samma samband."
     },
     {
       "txt": "Provbit A",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "A har volymen 2/4 = 0,5 cm³ per gram, samma kvot som B och D. Den provbit som avviker har en annan kvot."
     }
   ]
 },
@@ -192147,19 +192154,23 @@ window.BANKMA1 = [
   "alternativ": [
     {
       "txt": "\\(L=80\\cdot(1/2)^{t/2}\\)",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Halveringen var annan timme stämmer, men startvärdet är fel. Sätt in t = 0: modellen ger 80, medan tabellen visar 160 lediga platser när bokningen öppnar."
     },
     {
       "txt": "\\(L=160\\cdot(1/2)^{t/2}\\)",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Antalet lediga platser halveras på varje tvåtimmarsperiod. Efter t timmar har det gått t/2 perioder, och vid t = 0 är det 160 platser."
     },
     {
       "txt": "\\(L=160-40t\\)",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "En linjär modell minskar lika mycket varje timme. Den passar de två första avläsningarna, men vid t = 4 ger den 0 platser i stället för 40. Här är det kvoten som är konstant, inte skillnaden."
     },
     {
       "txt": "\\(L=160\\cdot(1/2)^t\\)",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Här halveras antalet varje timme. Då skulle det vara 40 platser kvar redan vid t = 2, men tabellen visar 80. Halveringen sker på två timmar."
     }
   ],
   "visaAlternativ": true
@@ -192306,19 +192317,23 @@ window.BANKMA1 = [
   "alternativ": [
     {
       "txt": "2:1",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Skillnaden 54 − 18 = 36 mm är dubbelt så lång som 18 mm, men skalan bygger på kvoten mellan längderna, inte skillnaden. Hur många gånger större är 54 mm än 18 mm?"
     },
     {
       "txt": "1:2",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Skalan 1:2 betyder att ritningen är hälften så stor som verkligheten. Här är beslaget förstorat, så det första talet i skalan ska vara störst."
     },
     {
       "txt": "3:1",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Skalan är längden på ritningen mot den verkliga längden: 54:18. Dela båda talen med 18, så blir skalan 3:1, en förstoring."
     },
     {
       "txt": "1:3",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Talen har bytt plats. 1:3 betyder att ritningen är förminskad tre gånger, men 54 mm på ritningen är längre än 18 mm på beslaget. Skriv längden på ritningen först."
     }
   ],
   "visaAlternativ": true
@@ -192351,19 +192366,23 @@ window.BANKMA1 = [
   "alternativ": [
     {
       "txt": "1:200",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "I skala 1:200 blir scenen 1 200/200 = 6 cm bred. Den får plats, men ritningen blir onödigt liten. En annan skala ger en större ritning som ändå får plats."
     },
     {
       "txt": "1:80",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "I skala 1:80 blir scenen 1 200/80 = 15 cm bred, och det får plats på 16 cm. Det är den största ritningen bland de skalor som får plats."
     },
     {
       "txt": "1:50",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Skala 1:50 ger den största ritningen, men scenen blir då 1 200/50 = 24 cm bred. Det är mer än de 16 cm som finns på bladet."
     },
     {
       "txt": "1:100",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "I skala 1:100 blir scenen 12 cm bred och får plats. Men en skala med mindre tal efter kolonet ger en större ritning, och den får också plats på 16 cm."
     }
   ],
   "visaAlternativ": true
@@ -192513,19 +192532,23 @@ window.BANKMA1 = [
   "alternativ": [
     {
       "txt": "s = 8,4 − 0,08t",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Lutningen stämmer, men 8,4 km är sträckan vid den första avläsningen. Här räknas t från den andra avläsningen, så när t = 0 är det 6,0 km kvar."
     },
     {
       "txt": "s = 6,0 + 0,08t",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Sträckan som är kvar blir kortare ju längre vandraren går. Då ska lutningen vara negativ, inte positiv."
     },
     {
       "txt": "s = 6,0 − 0,8t",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Här har decimalen hamnat fel. 2,4 km på 30 minuter blir 2,4/30 = 0,08 km per minut. Med 0,8 km per minut skulle hela sträckan vara gången på under 8 minuter."
     },
     {
       "txt": "s = 6,0 − 0,08t",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Sträckan minskar med 2,4 km på 30 minuter, alltså 0,08 km per minut. När t = 0 är vandraren vid den andra avläsningen och har 6,0 km kvar."
     }
   ],
   "visaAlternativ": true
@@ -192619,19 +192642,23 @@ window.BANKMA1 = [
   "alternativ": [
     {
       "txt": "2,35 ≤ m < 2,45",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Exakt 2,35 kg avrundas uppåt till 2,4 och ska vara med. Exakt 2,45 kg avrundas uppåt till 2,5 och ska inte vara med."
     },
     {
       "txt": "2,35 < m ≤ 2,45",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Gränserna har bytt plats. Pröva ändpunkterna: 2,35 kg avrundas uppåt till 2,4 och hör hit, medan 2,45 kg avrundas uppåt till 2,5 och hör till nästa visning."
     },
     {
       "txt": "2,35 ≤ m ≤ 2,45",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "En massa kan bara visas på ett sätt. Exakt 2,45 kg avrundas uppåt och visas som 2,5 kg, så den gränsen ska inte vara med."
     },
     {
       "txt": "2,30 ≤ m < 2,50",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Det här är avståndet mellan grannvisningarna, inte de massor som visas som 2,4. Till exempel visas 2,32 kg som 2,3 kg. Gränserna ligger mitt emellan visningarna."
     }
   ],
   "visaAlternativ": true
@@ -192665,19 +192692,23 @@ window.BANKMA1 = [
   "alternativ": [
     {
       "txt": "0,81 cm²",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "0,81 cm² är 81 mm², vilket kräver sidan 9 mm. Det är ett heltal, men maskinen kan inte ställas in på mindre än 10 mm."
     },
     {
       "txt": "146,41 cm²",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "146,41 cm² är 14 641 mm², som ger sidan 121 mm. Remsan är bara 12 cm = 120 mm bred, så kvadraten får inte plats."
     },
     {
       "txt": "10,00 cm²",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Ett runt tal är inte samma sak som en tillåten area. 10,00 cm² är 1 000 mm², och sidan blir då √1 000 mm, ungefär 31,6 mm. Det är inget helt antal millimeter."
     },
     {
       "txt": "12,25 cm²",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "12,25 cm² är 1 225 mm², och det är 35², så sidan är 35 mm. Det är ett helt antal millimeter mellan 10 och 120 mm."
     }
   ],
   "visaAlternativ": true
@@ -192739,19 +192770,23 @@ window.BANKMA1 = [
   "alternativ": [
     {
       "txt": "4,5 ≤ x ≤ 9",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Med x = 9 blir den andra sidan 9 − 9 = 0 m. Den andra sidan ska vara minst 2 m, och det ger den övre gränsen 9 − x ≥ 2."
     },
     {
       "txt": "4,5 ≤ x ≤ 7",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den andra sidan är 9 − x. Villkoret 9 − x ≥ 2 ger x ≤ 7, och x ≥ 9 − x ger x ≥ 4,5. Båda gränserna är tillåtna eftersom det står ”minst”."
     },
     {
       "txt": "2 ≤ x ≤ 7",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Kravet på minst 2 m gäller den andra sidan, inte x. Dessutom ska x vara minst lika lång som den andra sidan, och det ger en högre undre gräns än 2."
     },
     {
       "txt": "4,5 < x < 7",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Gränserna är rätt, men ”minst 2 m” och ”minst lika lång” betyder att likhet är tillåten. Både x = 4,5 och x = 7 ska därför vara med."
     }
   ],
   "visaAlternativ": true

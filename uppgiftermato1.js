@@ -6619,15 +6619,18 @@ window.BANKMATO1 = [
     "alternativ": [
       {
         "txt": "Den måste vara 20,3 mm.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "20,3 mm ger visserligen 0,3, men absolutbeloppet tar bort tecknet. Även 19,7 mm ligger 0,3 mm från 20 mm och ger samma visning."
       },
       {
         "txt": "Den kan vara 19,7 mm eller 20,3 mm.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Absolutbeloppet \\(|x-20|\\) är avståndet mellan \\(x\\) och 20 på tallinjen. Både 19,7 och 20,3 ligger 0,3 från 20."
       },
       {
         "txt": "Den kan vara vilket värde som helst mellan 19,7 mm och 20,3 mm.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "Det skulle gälla om skärmen visade högst 0,3. Den visar exakt 0,3, och då ligger diametern exakt 0,3 mm från 20 mm, åt ena eller andra hållet."
       }
     ],
     "visaAlternativ": true
@@ -28869,15 +28872,18 @@ window.BANKMATO1 = [
         "alternativ": [
           {
             "txt": "Efter två timmar, eftersom antalet då har fördubblats.",
-            "ratt": false
+            "ratt": false,
+            "kommentar": "Att antalet fördubblas är precis vad modellen säger, och 160 biljetter ryms gott i salongen. Ett antal blir omöjligt först när det är större än antalet platser."
           },
           {
             "txt": "Efter tre timmar, eftersom 320 biljetter är fler än hälften av platserna.",
-            "ratt": false
+            "ratt": false,
+            "kommentar": "Att mer än hälften av platserna är sålda är fullt möjligt. Modellen ger ett omöjligt antal först när den ger fler biljetter än de 500 platserna."
           },
           {
             "txt": "Efter fyra timmar, eftersom 640 biljetter är fler än antalet platser.",
-            "ratt": true
+            "ratt": true,
+            "kommentar": "Modellen ger 80, 160, 320 och 640 biljetter efter en, två, tre och fyra timmar. 640 är det första värdet som är större än 500, och fler biljetter än platser kan inte säljas."
           }
         ],
         "poang": "1/0/0"
@@ -83588,19 +83594,23 @@ window.BANKMATO1 = [
     "alternativ": [
       {
         "txt": "Klockan 05.00.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "Effekten är störst när \\(t=5\\), men \\(t\\) räknas i timmar efter klockan 07.00. \\(t=5\\) betyder fem timmar efter 07.00, inte klockan 5."
       },
       {
         "txt": "Klockan 07.00.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "Klockan 07.00 motsvarar \\(t=0\\), som inte ens ingår i intervallet \\(1\\le t\\le9\\). Effekten är störst när det som dras bort, \\(15(t-5)^2\\), är noll."
       },
       {
         "txt": "Klockan 12.00.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Termen \\(15(t-5)^2\\) är noll när \\(t=5\\), och då är effekten störst, 420 W. Fem timmar efter 07.00 är klockan 12.00."
       },
       {
         "txt": "Klockan 16.00.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "Klockan 16.00 är \\(t=9\\), intervallets slut. Där är \\((t-5)^2=16\\) och effekten \\(420-240=180\\) W, långt under det största värdet."
       }
     ],
     "visaAlternativ": true
@@ -87685,15 +87695,18 @@ window.BANKMATO1 = [
     "alternativ": [
       {
         "txt": "Att temperaturen har varit konstant under mätningen.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "Temperaturen steg med 2 °C per minut när mätningen avslutades, så den var inte konstant. Veras prognos gäller dessutom tiden efter mätningen."
       },
       {
         "txt": "Att temperaturen fortsätter att öka med 2 °C per minut.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Vera räknar \\(180+2\\cdot10=200\\) °C. Det förutsätter att ökningstakten 2 °C per minut gäller även de tio minuterna efter mätningen, och det vet man inte."
       },
       {
         "txt": "Att temperaturen ökar med 2 % varje minut.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "En ökning med 2 % per minut vore exponentiell och skulle ge \\(180\\cdot1{,}02^{10}\\approx219\\) °C. Vera lägger i stället till samma antal grader varje minut."
       }
     ],
     "visaAlternativ": true
@@ -87728,15 +87741,18 @@ window.BANKMATO1 = [
     "alternativ": [
       {
         "txt": "Effekten precis efter två timmar.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "Effekten vid \\(t=2\\) är \\(P(2)\\), ett enda funktionsvärde. Integralen summerar effekten över hela tiden från 0 till 2 timmar."
       },
       {
         "txt": "Den energi som laddstolpen levererar under de två första timmarna.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Integralen av effekten över tiden blir effekt gånger tid, med enheten kWh. Den mäter energin som levereras från \\(t=0\\) till \\(t=2\\)."
       },
       {
         "txt": "Laddstolpens medeleffekt under de två första timmarna.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "Medeleffekten får man först när integralen delas med tiden, 2 h. Integralen själv har enheten kWh och är alltså en energi."
       }
     ],
     "visaAlternativ": true
@@ -92542,15 +92558,18 @@ window.BANKMATO1 = [
     "alternativ": [
       {
         "txt": "Modellen ger samma temperatur varje minut.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "Faktorn 0,95 gör att temperaturen i modellen minskar med 5 % varje minut, så \\(T(t)\\) ändras hela tiden. Problemet gäller vad modellen ger efter lång tid."
       },
       {
         "txt": "Teet når 0 °C redan efter 20 minuter enligt modellen.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "Efter 20 minuter ger modellen \\(80\\cdot0{,}95^{20}\\approx29\\) °C. En exponentiellt avtagande modell blir aldrig exakt noll, men den närmar sig noll."
       },
       {
         "txt": "Modellen ger till slut en temperatur under rumstemperaturen.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "När \\(t\\) blir stort närmar sig \\(0{,}95^t\\) noll, så modellen ger temperaturer nära 0 °C. Teet kan inte bli kallare än rummet, 20 °C."
       }
     ],
     "visaAlternativ": true
@@ -95705,15 +95724,18 @@ window.BANKMATO1 = [
     "alternativ": [
       {
         "txt": "Klockan 10.06.",
-        "ratt": true
+        "ratt": true,
+        "kommentar": "Mängden är \\(18-3t\\) liter och blir noll efter \\(18/3=6\\) minuter. Efter klockan 10.06 finns inget vatten kvar som kan rinna ut."
       },
       {
         "txt": "Klockan 10.08.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "Klockan 10.08 ger modellen −6 liter, och en negativ vattenmängd är omöjlig. Modellen slutar alltså gälla tidigare, när dunken är tom."
       },
       {
         "txt": "Klockan 10.18.",
-        "ratt": false
+        "ratt": false,
+        "kommentar": "18 är antalet liter, inte antalet minuter. När 3 liter rinner ut varje minut räcker 18 liter bara en tredjedel så länge."
       }
     ],
     "visaAlternativ": true

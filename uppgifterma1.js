@@ -64610,8 +64610,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>I en triangel är \\(B\\) 65 % mindre än \\(A\\), och \\(C\\) är 50 % större än \\(A\\). Bestäm triangelns tre vinklar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[B=0{,}35A\\],</div></li><li><div class=\"facit-matte\">\\[C=1{,}5A\\].</div></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[A+0{,}35A+1{,}5A=180\\Rightarrow2{,}85A=180\\].</div></div></li><li><p><strong>\\(A\\approx63{,}2°\\), \\(B\\approx22{,}1°\\), \\(C\\approx94{,}7°\\)</strong>.</p></li></ol></div>",
+    "t": "<p>I en triangel är vinkeln \\(B\\) 65 % mindre än vinkeln \\(A\\), och vinkeln \\(C\\) är 50 % större än \\(A\\). Bestäm triangelns tre vinklar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln \\(B\\) är 65 % mindre än \\(A\\), alltså 35 % av \\(A\\)</p><div class=\"facit-matte\">\\[B=0{,}35A\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln \\(C\\) är 50 % större än \\(A\\)</p><div class=\"facit-matte\">\\[C=1{,}5A\\]</div></li><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[\\begin{aligned}&A+0{,}35A+1{,}5A=180\\\\&2{,}85A=180\\\\&A=\\frac{180}{2{,}85}\\approx63{,}2^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna de andra vinklarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&B=0{,}35\\cdot63{,}16\\approx22{,}1^\\circ\\\\&C=1{,}5\\cdot63{,}16\\approx94{,}7^\\circ\\end{aligned}\\]</div><p>Kontroll: 63,2 + 22,1 + 94,7 = 180,0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\approx63{,}2^\\circ\\), \\(B\\approx22{,}1^\\circ\\) och \\(C\\approx94{,}7^\\circ\\)</p></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": true,
@@ -64647,7 +64647,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.04",
@@ -67384,7 +67385,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Tre personer ska dela 285 000 kr. Den andra ska få 50 % mer än den första. Den tredje ska få 50 % mer än den andra. Hur mycket får var och en?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Låt den första få \\(x\\).</p></li><li><p>Då får den andra \\(1{,}5x\\) och den tredje \\(2{,}25x\\).</p></li><li><div class=\"facit-matte\">\\[x+1{,}5x+2{,}25x=4{,}75x=285000\\Rightarrow x=60000\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>60 000 kr, 90 000 kr och 135 000 kr.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt den första få \\(x\\) kr</p><p>Den andra får 50 % mer, alltså \\(1{,}5x\\). Den tredje får 50 % mer än den andra, alltså \\(1{,}5\\cdot1{,}5x=2{,}25x\\).</p></li><li><p class=\"facit-rubrik\">Tillsammans är det 285 000 kr</p><div class=\"facit-matte\">\\[\\begin{aligned}&x+1{,}5x+2{,}25x=285\\,000\\\\&4{,}75x=285\\,000\\\\&x=60\\,000\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna de andras delar</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}5\\cdot60\\,000=90\\,000\\\\&2{,}25\\cdot60\\,000=135\\,000\\end{aligned}\\]</div><p>Kontroll: 60 000 + 90 000 + 135 000 = 285 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 000 kr, 90 000 kr och 135 000 kr</p></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": true,
@@ -67411,7 +67412,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.67",
@@ -69932,7 +69934,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Ett tal \\(x\\) ligger mellan 18 och 30. Talet är \\(p\\) % större än 18 och samtidigt \\(p\\) % mindre än 30. Bestäm \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong></p><div class=\"facit-matte\">\\[x=18(1+r)=30(1-r)\\].</div></div></li><li><div class=\"facit-matte\">\\[18+18r=30-30r\\Rightarrow48r=12\\Rightarrow r=0{,}25\\].</div></li><li><p><strong>\\(x=22,5\\)</strong>.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(p\\) % som decimaltalet \\(r\\)</p><p>”\\(p\\) % större än 18” är \\(18(1+r)\\) och ”\\(p\\) % mindre än 30” är \\(30(1-r)\\).</p></li><li><p class=\"facit-rubrik\">Båda uttrycken är samma tal \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&18(1+r)=30(1-r)\\\\&18+18r=30-30r\\\\&48r=12\\\\&r=0{,}25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(x\\)</p><div class=\"facit-matte\">\\[x=18\\cdot1{,}25=22{,}5\\]</div><p>Kontroll: 30 · 0,75 = 22,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=22{,}5\\)</p></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": true,
@@ -69944,13 +69946,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv \\(p\\)% som samma decimal \\(r\\) i båda jämförelserna: \\(x=18(1+r)\\) och \\(x=30(1-r)\\).</p>",
+    "ledtrad": "<p>Skriv \\(p\\) % som decimaltalet \\(r\\). Uttryck sedan \\(x\\) på två sätt: ett med 18 och ett med 30.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.130",
@@ -72510,7 +72513,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>Lisa får 2,5 % löneökning och Amir får 4 % löneökning. De får exakt lika många kronor i löneökning. Hur förhåller sig deras löner till varandra före höjningen, och vem hade högst lön?</p>",
     "kgInstruktion": "Skriv förhållandet mellan Lisas och Amirs löner, till exempel 3:2, och sedan namnet.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}025L=0{,}04A\\Rightarrow L/A=\\frac{0{,}04}{0{,}025}=1,6\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Förhållandet Lisa:Amir var 8:5. Lisa hade 60 % högre lön.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla Lisas lön \\(L\\) och Amirs lön \\(A\\)</p><p>Löneökningarna i kronor är lika stora:</p><div class=\"facit-matte\">\\[0{,}025L=0{,}04A\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(0{,}025A\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{L}{A}=\\frac{0{,}04}{0{,}025}\\\\&=1{,}6=\\frac85\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka kvoten</p><p>Lisas lön var 1,6 gånger Amirs, alltså i förhållandet 8 : 5. En lägre procentsats på en högre lön kan ge lika många kronor. Exempel: 2,5 % av 40 000 kr och 4 % av 25 000 kr är båda 1 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förhållandet Lisa : Amir var 8 : 5, och Lisa hade högst lön.</p></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": true,
@@ -72533,13 +72536,14 @@ window.BANKMA1 = [
       "förhållande Lisa:Amir",
       "högst lön"
     ],
-    "ledtrad": "<p>De får lika många kronor i ökning. Sätt därför \\(0{,}025L=0{,}04A\\) och jämför lönerna.</p>",
+    "ledtrad": "<p>Kalla lönerna \\(L\\) och \\(A\\). Ökningarna i kronor är lika stora. Vilken ekvation ger det, och vad blir kvoten \\(\\frac{L}{A}\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna procent och procentuell förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.188",
@@ -73686,7 +73690,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En butik vill efter en rea höja priserna tillbaka till exakt den ursprungliga nivån. Under rean var rabatten 20 %.</p><p>a) Med hur många procent måste priset höjas efter rean?<br>b) Förklara varför svaret inte är 20 %.<br>c) Skriv ett uttryck för hur många procent priset måste höjas efter en rabatt på \\(p\\) procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rean ger förändringsfaktorn 0,80.</p></li><li><p>För att komma tillbaka krävs en faktor \\(k\\) med</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[0{,}80\\cdot k=1\\quad\\Rightarrow\\quad k=\\frac{1}{0{,}80}=1{,}25.\\]</p></li></ol><p class=\"facit-svar\"><strong>Priset måste höjas med 25 %.</strong></p><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rabatten på 20 % räknas på det <em>ursprungliga</em>, högre priset, medan höjningen räknas på det <em>lägre</em> reapriset.</p></li><li><p>Samma procenttal ger därför olika många kronor.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Med 100 kr som exempel: \\(100\\to80\\).</p></li><li><p>En höjning med 20 % ger \\(80\\cdot1{,}2=96\\) kr, alltså 4 kr för lite.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med rabatten \\(p\\) procent är faktorn \\(1-\\frac{p}{100}\\), så den höjande faktorn blir</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[k=\\frac{1}{1-\\frac{p}{100}}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Den procentuella höjningen är alltså \\(\\left(\\frac{1}{1-\\frac{p}{100}}-1\\right)\\cdot100\\) procent.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontroll med \\(p=20\\): \\(\\frac{1}{0{,}8}-1=0{,}25\\), alltså 25 % ✓</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rean ger förändringsfaktorn 0,80</p><p>Höjningen behöver en faktor \\(k\\) så att priset blir som från början:</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}80\\cdot k=1\\\\&k=\\frac{1}{0{,}80}=1{,}25\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset måste höjas med 25 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procenten räknas på olika priser</p><p>Rabatten räknas på det ursprungliga, högre priset, men höjningen räknas på det lägre reapriset. Samma procentsats ger därför färre kronor.</p></li><li><p class=\"facit-rubrik\">Exempel med 100 kr</p><p>100 kr blir 80 kr på rean. En höjning med 20 % ger 80 · 1,2 = 96 kr, alltså 4 kr för lite.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Höjningen räknas på ett lägre pris än rabatten.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rabatten \\(p\\) % ger faktorn \\(1-\\frac{p}{100}\\)</p><p>Faktorn som tar priset tillbaka blir</p><div class=\"facit-matte\">\\[k=\\frac{1}{1-\\frac{p}{100}}\\]</div></li><li><p class=\"facit-rubrik\">Skriv faktorn som en höjning i procent</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{1-\\frac{p}{100}}-1\\right)\\cdot100\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(p=20\\)</p><p>\\(\\frac{1}{0{,}8}-1=0{,}25\\), alltså 25 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\left(\\frac{1}{1-\\frac{p}{100}}-1\\right)\\cdot100\\) procent</p></div></div></div></div>",
     "familj": "Procentuell ökning och minskning",
     "geogebra": false,
     "miniräknare": true,
@@ -73722,7 +73726,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Jämföra procent, procentenheter och procentuell skillnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.217",

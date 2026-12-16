@@ -76946,7 +76946,7 @@ window.BANK = [
       {
         "txt": "Järnet har lägre temperatur än träet.",
         "ratt": false,
-        "kommentar": "Efter lång tid i samma frys har plattorna samma temperatur. Att järnet känns kallare beror på att det leder bort värmen från handen snabbare."
+        "kommentar": "Efter lång tid i samma frys har plattorna samma temperatur. Känslan av kyla mäter inte plattans temperatur."
       },
       {
         "txt": "Trä leder värme från handen snabbare än järn.",
@@ -85226,12 +85226,12 @@ window.BANK = [
       {
         "txt": "Kulorna stöter bort varandra.",
         "ratt": true,
-        "kommentar": "Kulor med samma tecken på laddningen stöter bort varandra."
+        "kommentar": "Båda kulorna är positiva, och laddningar med samma tecken stöter bort varandra."
       },
       {
         "txt": "Kulorna dras mot varandra.",
         "ratt": false,
-        "kommentar": "Kulor med olika tecken på laddningen dras mot varandra."
+        "kommentar": "Kulor dras mot varandra bara när laddningarna har olika tecken."
       },
       {
         "txt": "Ingen kraft verkar.",
@@ -85386,12 +85386,12 @@ window.BANK = [
       {
         "txt": "Kulorna dras mot varandra.",
         "ratt": true,
-        "kommentar": "Kulor med olika tecken på laddningen dras mot varandra."
+        "kommentar": "Den ena kulan är positiv och den andra negativ, och laddningar med olika tecken drar i varandra."
       },
       {
         "txt": "Kulorna stöter bort varandra.",
         "ratt": false,
-        "kommentar": "Kulor med samma tecken på laddningen stöter bort varandra."
+        "kommentar": "Kulor stöter bort varandra bara när laddningarna har samma tecken."
       },
       {
         "txt": "Kraften är noll eftersom beloppen är lika.",
@@ -86878,7 +86878,7 @@ window.BANK = [
           {
             "txt": "Spänningen avgör ensam hur mycket energi kroppen får.",
             "ratt": false,
-            "kommentar": "Energin beror också på strömmen och tiden: \\(E=UIt\\). En puls på 5,0 kV överför bara 0,20 J, eftersom den varar en mycket kort stund."
+            "kommentar": "Energin beror också på strömmen och tiden, \\(E=UIt\\). Samma spänning kan ge mycket eller lite energi beroende på hur länge strömmen går."
           }
         ],
         "manuellKomplettering": false,
@@ -90958,12 +90958,12 @@ window.BANK = [
           {
             "txt": "Våt hud har lägre resistans.",
             "ratt": true,
-            "kommentar": "Vatten med salter från svett leder ström, så våt hud har lägre resistans. Vid samma spänning ger mindre resistans större ström, \\(I=U/R\\)."
+            "kommentar": "Med 1,0 kΩ i stället för 100 kΩ blir strömmen 100 gånger större vid samma spänning, \\(I=U/R\\). Vatten med salter från svett leder ström bra."
           },
           {
             "txt": "Våt hud har högre resistans.",
             "ratt": false,
-            "kommentar": "Högre resistans skulle ge mindre ström, inte större, eftersom \\(I=U/R\\). Vatten med salter från svett leder ström bra, så våt hud har lägre resistans."
+            "kommentar": "Titta på värdena: våt hud har 1,0 kΩ och torr hud 100 kΩ. Högre resistans skulle dessutom ge mindre ström, inte större."
           },
           {
             "txt": "Spänningen blir alltid högre när huden är våt.",
@@ -97847,12 +97847,12 @@ window.BANK = [
           {
             "txt": "Krets A, med seriekopplade lampor.",
             "ratt": false,
-            "kommentar": "I seriekopplingen delar de tre lamporna på batteriets spänning, så varje lampa får bara en tredjedel. I parallellkopplingen får varje lampa hela spänningen och därmed större effekt."
+            "kommentar": "Seriekopplingen har större total resistans, så batteriet ger mindre ström. Varje lampa får då mindre effekt, inte mer."
           },
           {
             "txt": "Lamporna lyser lika starkt i båda kretsarna.",
             "ratt": false,
-            "kommentar": "Lamporna är likadana, men de får olika spänning. I serie delar de på batteriets spänning, medan varje lampa i parallellkopplingen får hela spänningen. Större spänning ger större effekt i samma lampa."
+            "kommentar": "Lamporna är likadana, men det är spänningen över varje lampa som avgör hur starkt den lyser. Den är inte lika stor i de två kretsarna."
           }
         ],
         "manuellKomplettering": false,
@@ -108786,12 +108786,12 @@ window.BANK = [
           {
             "txt": "Den skapas ur ingenting.",
             "ratt": false,
-            "kommentar": "Energi kan inte skapas ur ingenting. Energin fanns redan i de två kärnorna. När nukleonerna binds hårdare får produkten lägre energi, och skillnaden avges."
+            "kommentar": "Energi kan inte skapas ur ingenting. Den fanns redan i de två kärnorna innan de slogs ihop."
           },
           {
             "txt": "Den måste alltid tillföras.",
             "ratt": false,
-            "kommentar": "Energi måste tillföras för att bryta bindningar, inte när de bildas. Här blir nukleonerna hårdare bundna, så systemet får lägre energi och skillnaden avges."
+            "kommentar": "Energi måste tillföras för att ta isär en kärna, inte när nukleonerna binds hårdare."
           }
         ],
         "manuellKomplettering": false,
@@ -111887,17 +111887,17 @@ window.BANK = [
       {
         "txt": "En neutron.",
         "ratt": true,
-        "kommentar": "Jämför A och Z i reaktionen."
+        "kommentar": "Masstalen: 27 + 4 = 31, så X har masstalet 31 − 30 = 1. Atomnumren: 13 + 2 = 15, så X har atomnumret 15 − 15 = 0. Masstal 1 och ingen laddning är en neutron."
       },
       {
         "txt": "En proton.",
         "ratt": false,
-        "kommentar": "Jämför A och Z i reaktionen."
+        "kommentar": "Masstalet stämmer, men en proton har atomnumret 1. Då skulle höger sida få summan 16, och vänster sida har bara 13 + 2 = 15."
       },
       {
         "txt": "En alfapartikel.",
         "ratt": false,
-        "kommentar": "Jämför A och Z i reaktionen."
+        "kommentar": "En alfapartikel har masstalet 4. Då skulle höger sida få masstalet 34, men vänster sida har bara 27 + 4 = 31."
       }
     ],
     "svarFormat": null,
@@ -112346,12 +112346,12 @@ window.BANK = [
           {
             "txt": "Transporten blir svårare och aktiviteten minskar snabbare i patienten.",
             "ratt": false,
-            "kommentar": "Du har vänt på effekten. En längre halveringstid gör att aktiviteten minskar långsammare, både under transporten och i patienten."
+            "kommentar": "Du har vänt på effekten: 10 dygn är mycket längre än 110 minuter, så ämnet sönderfaller långsammare."
           },
           {
             "txt": "Halveringstiden påverkar varken transport eller aktivitet efteråt.",
             "ratt": false,
-            "kommentar": "Halveringstiden avgör hur fort aktiviteten minskar. Den påverkar därför både hur mycket som finns kvar efter transporten och hur länge patienten bestrålas."
+            "kommentar": "Halveringstiden avgör hur fort aktiviteten minskar, både på vägen till sjukhuset och i patienten."
           }
         ],
         "manuellKomplettering": false,
@@ -187511,7 +187511,7 @@ window.BANK = [
       {
         "txt": "Alfapartiklar får högre energi inne i kroppen.",
         "ratt": false,
-        "kommentar": "Alfapartiklarna får samma energi var källan än finns. Skillnaden är var energin avges: inne i kroppen i levande celler, utanför i döda hudceller."
+        "kommentar": "Varje alfapartikel har samma rörelseenergi, vare sig ämnet sitter i lungan eller på huden. Det är något annat som skiljer."
       },
       {
         "txt": "Lungorna gör automatiskt källan mer radioaktiv.",
@@ -203899,7 +203899,7 @@ window.BANK = [
     {
       "txt": "Lampan lyser inte, och mätaren visar ungefär batteriets spänning.",
       "ratt": true,
-      "kommentar": "Voltmeterns stora resistans gör strömmen nästan noll."
+      "kommentar": "Voltmeterns stora resistans gör strömmen nästan noll, så lampan lyser inte. Nästan hela batteriets spänning ligger då över voltmetern."
     },
     {
       "txt": "Lampan lyser som vanligt, och mätaren visar spänningen över lampan.",
@@ -203909,7 +203909,7 @@ window.BANK = [
     {
       "txt": "Mätaren går sönder eftersom strömmen blir mycket stor.",
       "ratt": false,
-      "kommentar": "Voltmeterns stora resistans gör att strömmen blir liten, inte stor."
+      "kommentar": "Det kan hända med en amperemeter, som har liten resistans. En voltmeter i serie gör tvärtom strömmen mycket liten."
     }
   ],
   "självrättning": true,
@@ -215564,17 +215564,17 @@ window.BANK = [
     {
       "txt": "Starkare",
       "ratt": false,
-      "kommentar": "Spänningen över L₁ är densamma, så strömmen genom den ändras inte."
+      "kommentar": "Strömmen som gick genom L₂ flyttar inte över till L₁. Batteriet ger i stället mindre ström totalt."
     },
     {
       "txt": "Svagare",
       "ratt": false,
-      "kommentar": "L₁ har kvar hela batterispänningen."
+      "kommentar": "Ingenting i L₁:s gren har ändrats. Att L₂ går sönder tar bara bort en av vägarna för strömmen från batteriet."
     },
     {
       "txt": "Lika starkt som innan",
       "ratt": true,
-      "kommentar": "L₁ har kvar hela batterispänningen."
+      "kommentar": "L₁ sitter i en egen gren direkt mellan batteriets poler. Spänningen över den är densamma som innan, så strömmen genom den och ljusstyrkan ändras inte."
     }
   ]
 },
@@ -230271,7 +230271,7 @@ window.BANK = [
       {
         "txt": "Massan blir mindre men tyngden är densamma",
         "ratt": false,
-        "kommentar": "Det är tyngden som ändras, inte massan. Astronauten består av lika mycket materia på månen, men månen drar svagare i astronauten eftersom \\(g\\) är mindre där."
+        "kommentar": "Du har bytt plats på massa och tyngd. Det är tyngden som beror på var astronauten befinner sig."
       },
       {
         "txt": "Massan är densamma men tyngden blir mindre",
@@ -237409,7 +237409,7 @@ window.BANK = [
       {
         "txt": "Både rörelsemängden och rörelseenergin bevaras",
         "ratt": false,
-        "kommentar": "Det gäller bara vid elastiska stötar."
+        "kommentar": "Det gäller bara vid elastiska stötar, där kropparna studsar isär utan att deformeras. Här fastnar vagnarna."
       },
       {
         "txt": "Rörelsemängden bevaras men rörelseenergin minskar",
@@ -237419,12 +237419,12 @@ window.BANK = [
       {
         "txt": "Rörelseenergin bevaras men rörelsemängden minskar",
         "ratt": false,
-        "kommentar": "Det är rörelsemängden som alltid bevaras när inga yttre krafter verkar. Rörelseenergin bevaras inte här, eftersom vagnarna fastnar och en del energi blir värme och deformation."
+        "kommentar": "Du har bytt plats på de två storheterna. Tänk på vad som händer med energin när vagnarna bucklas och blir varma."
       },
       {
         "txt": "Ingen av dem bevaras",
         "ratt": false,
-        "kommentar": "Rörelsemängden bevaras."
+        "kommentar": "Att en del av energin blir värme ändrar inte rörelsemängden. Den kan bara ändras av en yttre kraft."
       }
     ],
     "rättSvar": null,
@@ -260061,7 +260061,7 @@ window.BANK = [
       {
         "txt": "Nedåt, i fältets riktning",
         "ratt": false,
-        "kommentar": "Kraften på en negativ laddning är motsatt fältets riktning."
+        "kommentar": "Fältet pekar nedåt, men fältets riktning är riktningen för kraften på en positiv laddning."
       },
       {
         "txt": "Kraften är noll mitt mellan plattorna",
@@ -260120,7 +260120,7 @@ window.BANK = [
       {
         "txt": "Lika stor och lika riktad",
         "ratt": false,
-        "kommentar": "Laddningarna har olika tecken, så krafterna är motsatt riktade."
+        "kommentar": "Storleken stämmer, men det är laddningens tecken som avgör åt vilket håll kraften pekar."
       },
       {
         "txt": "Mycket större, eftersom elektronen är lättare",
@@ -273622,7 +273622,7 @@ window.BANK = [
       {
         "txt": "Åt vänster",
         "ratt": false,
-        "kommentar": "+Q stöter bort q åt höger, och −Q drar q åt höger. Ingen av krafterna pekar åt vänster."
+        "kommentar": "Åt vänster skulle det bli om q var negativ. Med positiv q pekar båda krafterna åt andra hållet."
       },
       {
         "txt": "Kraften är noll",
@@ -276785,17 +276785,17 @@ window.BANK = [
       {
         "txt": "Genom resistorn på 10 Ω",
         "ratt": true,
-        "kommentar": "Alla grenar har samma spänning, och minst resistans ger störst ström."
+        "kommentar": "Alla grenar har samma spänning, så \\(I=U/R\\) blir störst där resistansen är minst."
       },
       {
         "txt": "Genom resistorn på 20 Ω",
         "ratt": false,
-        "kommentar": "Spänningen är lika stor över alla tre. Då avgör resistansen strömmen."
+        "kommentar": "20 Ω är varken den största eller den minsta resistansen. Jämför strömmen genom de tre resistorerna vid samma spänning."
       },
       {
         "txt": "Genom resistorn på 30 Ω",
         "ratt": false,
-        "kommentar": "Störst resistans ger minst ström när spänningen är lika stor."
+        "kommentar": "Du har valt den största resistansen. Där har strömmen svårast att gå, så där blir den minst."
       },
       {
         "txt": "Strömmen är lika stor genom alla tre",
@@ -277328,7 +277328,7 @@ window.BANK = [
       {
         "txt": "Den minskar",
         "ratt": true,
-        "kommentar": "Batteriets spänning delas nu lika mellan fyra lampor i stället för tre."
+        "kommentar": "Lamporna är likadana och delar lika på batteriets spänning. Före fick varje lampa en tredjedel, nu får den en fjärdedel, och det är mindre."
       },
       {
         "txt": "Den är oförändrad",

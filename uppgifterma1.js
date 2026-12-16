@@ -98650,12 +98650,12 @@ window.BANKMA1 = [
           {
             "txt": "Sant",
             "ratt": false,
-            "kommentar": "Inte signifikant betyder inte att grupperna måste vara exakt lika; undersökningen kan vara för osäker för att påvisa en verklig skillnad."
+            "kommentar": "”Inte signifikant” betyder att skillnaden inte kunde säkerställas, inte att den är noll."
           },
           {
             "txt": "Falskt",
             "ratt": true,
-            "kommentar": "Inte signifikant betyder inte att grupperna måste vara exakt lika; undersökningen kan vara för osäker för att påvisa en verklig skillnad."
+            "kommentar": "En verklig skillnad kan finnas fast undersökningen är för liten eller för osäker för att påvisa den. Grupperna behöver alltså inte vara exakt lika."
           }
         ]
       },
@@ -98672,12 +98672,12 @@ window.BANKMA1 = [
           {
             "txt": "Sant",
             "ratt": true,
-            "kommentar": "En skillnad kan vara liten men ändå statistiskt signifikant om den statistiska osäkerheten är tillräckligt liten."
+            "kommentar": "I en stor undersökning blir osäkerheten liten, och då kan även en liten skillnad bli statistiskt signifikant."
           },
           {
             "txt": "Falskt",
             "ratt": false,
-            "kommentar": "En skillnad kan vara liten men ändå statistiskt signifikant om den statistiska osäkerheten är tillräckligt liten."
+            "kommentar": "Signifikant betyder att skillnaden troligen inte beror på slumpen. Det betyder inte att den är stor."
           }
         ]
       }
@@ -192648,12 +192648,12 @@ window.BANKMA1 = [
     {
       "txt": "2,35 < m ≤ 2,45",
       "ratt": false,
-      "kommentar": "Gränserna har bytt plats. Pröva ändpunkterna: 2,35 kg avrundas uppåt till 2,4 och hör hit, medan 2,45 kg avrundas uppåt till 2,5 och hör till nästa visning."
+      "kommentar": "Gränserna har bytt plats. Pröva vad vågen visar för exakt 2,35 kg och för exakt 2,45 kg."
     },
     {
       "txt": "2,35 ≤ m ≤ 2,45",
       "ratt": false,
-      "kommentar": "En massa kan bara visas på ett sätt. Exakt 2,45 kg avrundas uppåt och visas som 2,5 kg, så den gränsen ska inte vara med."
+      "kommentar": "En massa kan bara visas på ett sätt. Exakt 2,45 kg kan inte visas både som 2,4 kg och som 2,5 kg."
     },
     {
       "txt": "2,30 ≤ m < 2,50",

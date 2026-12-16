@@ -6620,7 +6620,7 @@ window.BANKMATO1 = [
       {
         "txt": "Den måste vara 20,3 mm.",
         "ratt": false,
-        "kommentar": "20,3 mm ger visserligen 0,3, men absolutbeloppet tar bort tecknet. Även 19,7 mm ligger 0,3 mm från 20 mm och ger samma visning."
+        "kommentar": "20,3 mm ger visserligen 0,3, men absolutbeloppet tar bort tecknet. Det finns ett värde till som ger samma visning."
       },
       {
         "txt": "Den kan vara 19,7 mm eller 20,3 mm.",

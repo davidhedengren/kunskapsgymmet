@@ -6599,7 +6599,7 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En maskin slipar axlar som ska vara 20 mm i diameter. På skärmen visas \\(d=</p><p>x-20</p><p>\\), där \\(x\\) är den uppmätta diametern i millimeter. Skärmen visar 0,3. Vad kan operatören säga om diametern? Välj ett alternativ.</p>",
+    "t": "<p>En maskin slipar axlar som ska vara 20 mm i diameter. På skärmen visas \\(d=|x-20|\\), där \\(x\\) är den uppmätta diametern i millimeter. Skärmen visar 0,3. Vad kan operatören säga om diametern? Välj ett alternativ.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till 20 mm</p><p>Både 19,7 och 20,3 ligger 0,3 från 20 på tallinjen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diametern kan vara 19,7 mm eller 20,3 mm.</p></div>",
     "familj": "Absolutbelopp och funktioner med absolutbelopp",
     "geogebra": false,

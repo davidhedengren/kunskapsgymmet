@@ -81308,17 +81308,17 @@ window.BANK = [
           {
             "txt": "Kylskåpet tillför värme till rummet.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Kylskåpet flyttar värme från insidan ut genom baksidan, och med öppen dörr ligger båda i samma rum. Dessutom blir elenergin som kompressorn tar från nätet värme i rummet."
           },
           {
             "txt": "Kylskåpet kyler hela rummet.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Luften som strömmar ut ur skåpet är kall, men vart tar värmen vägen? Kylskåpet lämnar den genom baksidan, alltså i samma rum. Dessutom blir elenergin som kompressorn använder värme. Rummet blir därför varmare."
           },
           {
             "txt": "Rummets energi påverkas inte.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Det hade stämt om kylskåpet bara flyttade värme inom rummet. Men kompressorn tar också elenergi från nätet, och den energin blir till slut värme i rummet. Rummets energi ökar alltså."
           }
         ],
         "manuellKomplettering": false,
@@ -81761,17 +81761,17 @@ window.BANK = [
           {
             "txt": "Den hoprullade kabeln avger värmen sämre.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Värmen som utvecklas i ledarna måste lämna kabeln genom ytan. I en hoprullad kabel värmer varven varandra och luften kommer inte åt, så temperaturen stiger mer."
           },
           {
             "txt": "Strömmen slutar gå tillbaka till spänningskällan.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Strömmen går fortfarande fram i den ena ledaren och tillbaka i den andra, hoprullad eller inte. Det som ändras är hur lätt värmen kan lämna kabeln."
           },
           {
             "txt": "Kabelns material får lägre resistivitet när den rullas ihop.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Resistiviteten är en egenskap hos kopparn och ändras inte när kabeln rullas ihop. Lägre resistans skulle dessutom ge mindre värme, inte mer. Tänk i stället på vart värmen tar vägen."
           }
         ],
         "manuellKomplettering": false,
@@ -85702,17 +85702,17 @@ window.BANK = [
           {
             "txt": "Skillnaden är för liten för en säker slutsats med dessa avrundade uppgifter.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "0,1 Wh är mindre än osäkerheten i de avrundade märkvärdena. Batteriet kan inte lagra mer energi än laddaren ger, och vid en verklig laddning blir en del av energin värme."
           },
           {
             "txt": "Batteriet skapar extra energi när det laddas.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Energi kan inte skapas, bara omvandlas. Att märkvärdena ger 0,1 Wh mer beror på avrundning, inte på att batteriet tillför energi. Batteriet kan som mest lagra den energi laddaren ger."
           },
           {
             "txt": "Ingen energi kan bli värme under laddning.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Både laddare och batteri blir ofta varma när en mobil laddas. En del av elenergin blir alltså värme, så batteriet lagrar mindre energi än laddaren ger, inte mer."
           }
         ],
         "manuellKomplettering": false,
@@ -86867,17 +86867,17 @@ window.BANK = [
           {
             "txt": "Strömmen, tiden och energin spelar också roll.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Det är strömmen genom kroppen som skadar, och hur länge den går. Stängslets puls har hög spänning men varar en mycket kort stund och överför bara 0,20 J."
           },
           {
             "txt": "Hög spänning är alltid ofarlig om den anges i kV.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Enheten ändrar inte storleken: 5,0 kV är 5 000 V. Hög spänning kan vara mycket farlig. Elstängslet är ganska ofarligt för att pulsen är kort och överför lite energi, inte för att spänningen anges i kV."
           },
           {
             "txt": "Spänningen avgör ensam hur mycket energi kroppen får.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Energin beror också på strömmen och tiden: \\(E=UIt\\). En puls på 5,0 kV överför bara 0,20 J, eftersom den varar en mycket kort stund."
           }
         ],
         "manuellKomplettering": false,
@@ -88042,17 +88042,17 @@ window.BANK = [
           {
             "txt": "Summan av strömmarna in är lika stor som summan ut.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Laddning kan inte samlas i knutpunkten. Varje sekund måste därför lika mycket laddning lämna knutpunkten som kommer in."
           },
           {
             "txt": "Varje utgående ström är lika stor som hela den inkommande.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Strömmen delar upp sig mellan grenarna, ungefär som vatten i ett grenrör. Om varje gren fick hela strömmen skulle det gå ut tre gånger så mycket laddning som det kommer in. Titta i figuren: 180 mA och 120 mA är båda mindre än 450 mA."
           },
           {
             "txt": "Summan ut är alltid hälften av summan in.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Då skulle hälften av laddningen samlas i knutpunkten varje sekund. Laddning bevaras, så allt som kommer in måste gå ut genom någon av grenarna."
           }
         ],
         "manuellKomplettering": false,
@@ -88113,17 +88113,17 @@ window.BANK = [
           {
             "txt": "De är oförändrade.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Varje kvarvarande gren har samma spänning och samma resistans som förut, så \\(I=U/R\\) ger samma ström. Det är bara totalströmmen som minskar."
           },
           {
             "txt": "De blir alltid dubbelt så stora.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Strömmen från den brutna grenen flyttar inte över till de andra. Strömmen i en gren bestäms av spänningen över den och dess resistans, \\(I=U/R\\), och båda är oförändrade."
           },
           {
             "txt": "De blir noll eftersom en annan gren har brutits.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Så blir det i en seriekoppling, där all ström går samma väg. I en parallellkoppling har varje gren en egen sluten väg till spänningskällan, så de andra grenarna påverkas inte av avbrottet."
           }
         ],
         "manuellKomplettering": false,
@@ -90917,22 +90917,22 @@ window.BANK = [
           {
             "txt": "Fallet med våt hud.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "230 mA är större än 100 mA, men 2,3 mA är det inte. Även strömmar under 100 mA kan vara farliga, så gränsen säger inte att det andra fallet är ofarligt."
           },
           {
             "txt": "Fallet med torr hud.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Torr hud har den största resistansen och ger därför den minsta strömmen, 2,3 mA. Jämför båda strömmarna med 100 mA."
           },
           {
             "txt": "Båda fallen.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "2,3 mA är mycket mindre än 100 mA. Jämför varje ström med gränsen för sig: bara en av dem är större."
           },
           {
             "txt": "Inget av fallen.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "230 mA är mer än dubbelt så mycket som 100 mA. Kontrollera att du jämför i samma enhet: 230 mA är 0,230 A och 100 mA är 0,100 A."
           }
         ],
         "manuellKomplettering": false,
@@ -90957,17 +90957,17 @@ window.BANK = [
           {
             "txt": "Våt hud har lägre resistans.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Vatten med salter från svett leder ström, så våt hud har lägre resistans. Vid samma spänning ger mindre resistans större ström, \\(I=U/R\\)."
           },
           {
             "txt": "Våt hud har högre resistans.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Högre resistans skulle ge mindre ström, inte större, eftersom \\(I=U/R\\). Vatten med salter från svett leder ström bra, så våt hud har lägre resistans."
           },
           {
             "txt": "Spänningen blir alltid högre när huden är våt.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Spänningen bestäms av eluttaget och är 230 V i båda fallen. Det som ändras är kroppens resistans, och det är den som gör att strömmen blir olika."
           }
         ],
         "manuellKomplettering": false,
@@ -91599,27 +91599,27 @@ window.BANK = [
           {
             "txt": "Halvera längden.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Längden står i täljaren i \\(R=\\rho L/A\\). Halva längden ger halva resistansen när material och area är desamma."
           },
           {
             "txt": "Dubbla arean.",
             "ratt": true,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Arean står i nämnaren i \\(R=\\rho L/A\\). En tråd med dubbelt så stor tvärsnittsarea har halva resistansen när längden och materialet är desamma."
           },
           {
             "txt": "Välj ett material med halva resistiviteten.",
             "ratt": true,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Resistansen är proportionell mot resistiviteten \\(\\rho\\). Med samma längd och area ger halva resistiviteten halva resistansen."
           },
           {
             "txt": "Dubbla längden.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "En längre tråd har större resistans, eftersom strömmen ska gå en längre väg genom materialet. Resistansen ökar alltså i stället för att halveras."
           },
           {
             "txt": "Halvera arean.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "En smalare tråd har större resistans, eftersom arean står i nämnaren i \\(R=\\rho L/A\\). Resistansen ökar alltså i stället för att halveras."
           }
         ],
         "manuellKomplettering": false,
@@ -93067,17 +93067,17 @@ window.BANK = [
           {
             "txt": "Den stora strömmen utvecklar värme i batteriets inre resistans.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Vid kortslutning begränsas strömmen nästan bara av den lilla inre resistansen. Värmeeffekten \\(P=I^2r\\) växer med strömmen i kvadrat och utvecklas inne i batteriet."
           },
           {
             "txt": "All laddning försvinner utan energiöverföring.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Laddningen försvinner inte, den strömmar runt i kretsen. Batteriets kemiska energi omvandlas, och när kretsen saknar en lampa eller annan komponent blir energin värme inne i batteriet."
           },
           {
             "txt": "Ingen ström går vid kortslutning.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "En kortslutning är en ledning nästan utan resistans mellan polerna. Då blir strömmen i stället mycket stor, och bara batteriets inre resistans begränsar den."
           }
         ],
         "manuellKomplettering": false,
@@ -93428,17 +93428,17 @@ window.BANK = [
           {
             "txt": "De är lika stora.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Resistorn sitter direkt mellan batteriets poler. Polspänningen och spänningen över resistorn är då potentialskillnaden mellan samma två punkter."
           },
           {
             "txt": "Spänningen över resistorn är alltid noll.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Det går ström genom resistorn, och då finns det en spänning över den, \\(U=RI\\). Spänningen vore noll bara om strömmen eller resistansen var noll."
           },
           {
             "txt": "Resistorns spänning är ems plus batteriets inre spänningsfall.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Det inre spänningsfallet ska dras ifrån, inte läggas till. En del av emsen går åt inne i batteriet, så resistorn får polspänningen \\(U=\\mathcal E-rI\\), som är mindre än emsen."
           }
         ],
         "manuellKomplettering": false,
@@ -93589,17 +93589,17 @@ window.BANK = [
           {
             "txt": "Ja, totalströmmen är cirka 12,2 A.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Apparaterna är parallellkopplade, så deras strömmar adderas. Totaleffekten 2 800 W vid 230 V ger \\(I=P/U\\approx12{,}2\\) A, vilket är mer än 10 A."
           },
           {
             "txt": "Nej, totalströmmen är cirka 2,8 A.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "2,8 är totaleffekten i kilowatt, inte strömmen i ampere. Strömmen får du ur \\(P=UI\\): dela totaleffekten i watt med spänningen 230 V."
           },
           {
             "txt": "Nej, varje apparat får räknas för sig utan att strömmarna adderas.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Alla apparater i gruppen får ström genom samma säkring. Grenströmmarna adderas därför, som i en knutpunkt, och det är summan som går genom säkringen."
           }
         ],
         "manuellKomplettering": false,
@@ -93624,17 +93624,17 @@ window.BANK = [
           {
             "txt": "Den skyddar ledningarna mot överhettning genom att bryta vid överström.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Ju större ström, desto mer värme utvecklas i ledningarna. Säkringen bryter innan ledningarna blir så varma att isoleringen skadas eller att det börjar brinna."
           },
           {
             "txt": "Den gör att ström aldrig kan värma en ledning.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "All ström värmer ledningen lite, eftersom ledningen har resistans. Det hindrar inte säkringen. Den bryter först när strömmen blir så stor att ledningen riskerar att bli farligt varm."
           },
           {
             "txt": "Den höjer spänningen när fler apparater ansluts.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Spänningen i uttaget är 230 V och ändras inte av säkringen. Säkringen kan bara släppa igenom strömmen eller bryta den, och den bryter när strömmen blir för stor."
           }
         ],
         "manuellKomplettering": false,
@@ -94028,17 +94028,17 @@ window.BANK = [
           {
             "txt": "Nej, värmeeffekten kan inte överstiga den tillförda effekten.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Ledningen kan inte avge mer energi per sekund än den får in. Att beräkningen ger 250 MW visar att modellens värden inte kan gälla samtidigt i verkligheten."
           },
           {
             "txt": "Ja, ledningen skapar extra energi.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "En ledning kan inte skapa energi, bara omvandla elenergi till värme. Mer än 100 MW värme är därför omöjligt när 100 MW tillförs. Resultatet visar att något i modellen inte stämmer med verkligheten."
           },
           {
             "txt": "Ja, eftersom hög ström gör energibevarande ogiltigt.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Energin bevaras alltid, hur stor strömmen än är. När en beräkning bryter mot det är det modellen som är fel, inte energiprincipen. Här kan inte alla antagna värden gälla samtidigt."
           }
         ],
         "manuellKomplettering": false,
@@ -94233,17 +94233,17 @@ window.BANK = [
           {
             "txt": "Seriekopplingen.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Resistorn är densamma i båda fallen, så effekten \\(P=I^2R\\) blir störst där strömmen är störst. 0,625 A är större än 0,245 A."
           },
           {
             "txt": "Parallellkopplingen.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Parallellkopplade batterier ger mindre inre resistans, men emsen är fortfarande bara 1,5 V. I serie adderas emsen till 4,5 V. Jämför strömmarna: med samma resistor blir effekten \\(P=I^2R\\) störst där strömmen är störst."
           },
           {
             "txt": "Effekterna är lika eftersom resistorn är samma.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Samma resistans betyder inte samma effekt. Effekten beror också på strömmen, \\(P=I^2R\\), och strömmen genom resistorn är olika i de två kopplingarna."
           }
         ],
         "manuellKomplettering": false,
@@ -97841,17 +97841,17 @@ window.BANK = [
           {
             "txt": "Krets B, med parallellkopplade lampor.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "I parallellkopplingen får varje lampa hela batteriets spänning. I serie delar de tre lamporna på spänningen, så varje lampa får bara en tredjedel och lyser svagare."
           },
           {
             "txt": "Krets A, med seriekopplade lampor.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "I seriekopplingen delar de tre lamporna på batteriets spänning, så varje lampa får bara en tredjedel. I parallellkopplingen får varje lampa hela spänningen och därmed större effekt."
           },
           {
             "txt": "Lamporna lyser lika starkt i båda kretsarna.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Lamporna är likadana, men de får olika spänning. I serie delar de på batteriets spänning, medan varje lampa i parallellkopplingen får hela spänningen. Större spänning ger större effekt i samma lampa."
           }
         ],
         "manuellKomplettering": false,
@@ -97876,17 +97876,17 @@ window.BANK = [
           {
             "txt": "Parallellkopplingen.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Varje lampa i parallellkopplingen drar mer ström än en lampa i serien, och de tre grenströmmarna adderas. Batteriet ger då större effekt och tar slut fortare."
           },
           {
             "txt": "Seriekopplingen.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Tre lampor i serie ger stor total resistans, så strömmen från batteriet blir liten. I parallellkopplingen har strömmen tre vägar och totalströmmen blir större. Det är effekten \\(P=UI\\) som avgör hur fort batteriet töms."
           },
           {
             "txt": "Båda tömmer batteriet lika snabbt.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Lamporna och batteriet är desamma, men totalströmmen är det inte. Jämför den totala resistansen i kopplingarna: vid samma spänning töms batteriet fortast där strömmen och effekten \\(P=UI\\) är störst."
           }
         ],
         "manuellKomplettering": false,
@@ -97911,17 +97911,17 @@ window.BANK = [
           {
             "txt": "I serie slocknar alla. I parallellkopplingen lyser de andra vidare.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "I serie finns bara en strömväg, så ett avbrott stoppar strömmen genom alla lampor. I parallellkopplingen har varje lampa en egen sluten väg till batteriet."
           },
           {
             "txt": "I serie lyser de andra vidare. I parallellkopplingen slocknar alla.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Du har bytt plats på kopplingarna. I serie går all ström samma väg genom alla lampor, så ett avbrott stoppar den överallt. I parallellkopplingen finns andra slutna vägar kvar."
           },
           {
             "txt": "Alla lampor slocknar alltid i båda kopplingarna.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Det stämmer för seriekopplingen, där all ström går samma väg. I parallellkopplingen är varje lampa kopplad direkt till batteriet, så de andra grenarna är fortfarande slutna och lamporna lyser vidare."
           }
         ],
         "manuellKomplettering": false,
@@ -102373,17 +102373,17 @@ window.BANK = [
           {
             "txt": "Startmotorn får mindre ström och mindre effekt.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Den större inre resistansen gör strömmen mindre, \\(I=\\mathcal E/(R+r)\\). Startmotorns resistans är densamma, så den får mindre effekt, \\(P=I^2R\\)."
           },
           {
             "txt": "Startmotorn får alltid större ström.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Den inre resistansen sitter i serie med startmotorn. När den ökar blir den totala resistansen större och strömmen mindre, \\(I=\\mathcal E/(R+r)\\)."
           },
           {
             "txt": "Batteriets inre resistans påverkar inte startmotorn.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Hela strömmen går genom batteriets inre resistans, och spänningsfallet där, \\(rI\\), blir inte kvar åt motorn. Här är den inre resistansen ungefär lika stor som motorns, så den spelar stor roll."
           }
         ],
         "manuellKomplettering": false,
@@ -102764,17 +102764,17 @@ window.BANK = [
           {
             "txt": "Större totalström ger större inre spänningsfall och lägre polspänning.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Varje ny lampa ger strömmen en väg till, så totalströmmen ökar. Då blir spänningsfallet \\(rI\\) inne i batteriet större, och lamporna får lägre spänning."
           },
           {
             "txt": "Polspänningen ökar alltid med antalet lampor.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Fler parallella lampor ger mindre total resistans och större ström. Då går mer av emsen åt inne i batteriet, så polspänningen \\(U=\\mathcal E-rI\\) minskar, inte ökar."
           },
           {
             "txt": "Det går ingen ström genom parallella lampor.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Varje lampa sitter i en egen gren mellan batteriets poler, och ström går genom alla grenar, annars skulle lamporna inte lysa. Grenströmmarna adderas till en större ström genom batteriet."
           }
         ],
         "manuellKomplettering": false,
@@ -107113,17 +107113,17 @@ window.BANK = [
           {
             "txt": "Den är oförändrad.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Elektronerna finns utanför kärnan. Att atomen blir en jon ändrar inte antalet protoner eller neutroner, så den är fortfarande syre-16."
           },
           {
             "txt": "Den förlorar två protoner.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Det är elektroner som lämnar atomen, och de finns utanför kärnan. Om kärnan förlorade två protoner skulle atomnumret ändras, och atomen skulle inte längre vara syre."
           },
           {
             "txt": "Den förlorar två neutroner.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Neutronerna sitter i kärnan och påverkas inte när atomen avger elektroner. Det är elektronhöljet som ändras när en jon bildas."
           }
         ],
         "manuellKomplettering": false,
@@ -108744,17 +108744,17 @@ window.BANK = [
           {
             "txt": "Mycket energi krävs per partikel för att dela kärnan helt i fria protoner och neutroner.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Bindningsenergin är den energi som måste tillföras för att ta isär kärnan. Hög bindningsenergi per nukleon betyder att varje nukleon sitter hårt bunden."
           },
           {
             "txt": "Kärnan delar sig alltid utan energiöverföring.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Hög bindningsenergi betyder att kärnan sitter hårt ihop. Det krävs mycket energi för att dela den, så den delar sig inte av sig själv."
           },
           {
             "txt": "Kärnan måste innehålla fler elektroner.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Elektroner finns inte i kärnan, och bindningsenergin handlar inte om dem. Den gäller protonerna och neutronerna och hur mycket energi som krävs för att skilja dem åt."
           }
         ],
         "manuellKomplettering": false,
@@ -108780,17 +108780,17 @@ window.BANK = [
           {
             "txt": "Den frigörs.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "När de lätta kärnorna slås ihop blir nukleonerna hårdare bundna, och produkten får lägre energi än kärnorna hade tillsammans. Skillnaden avges, till exempel som rörelseenergi."
           },
           {
             "txt": "Den skapas ur ingenting.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Energi kan inte skapas ur ingenting. Energin fanns redan i de två kärnorna. När nukleonerna binds hårdare får produkten lägre energi, och skillnaden avges."
           },
           {
             "txt": "Den måste alltid tillföras.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Energi måste tillföras för att bryta bindningar, inte när de bildas. Här blir nukleonerna hårdare bundna, så systemet får lägre energi och skillnaden avges."
           }
         ],
         "manuellKomplettering": false,
@@ -108816,17 +108816,17 @@ window.BANK = [
           {
             "txt": "Den frigörs.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Klyvningsprodukterna är hårdare bundna än den tunga kärnan var, så systemet får lägre energi. Skillnaden avges, främst som rörelseenergi hos produkterna."
           },
           {
             "txt": "Den måste alltid tillföras.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Det skulle gälla om produkterna hade mindre total bindningsenergi. Här har de större, alltså är de hårdare bundna, och då avges energiskillnaden i stället."
           },
           {
             "txt": "Den avgörs bara av antalet elektroner.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Klyvningen sker i kärnan, och elektronerna påverkar inte bindningsenergin. Det som avgör är hur hårt protonerna och neutronerna är bundna före och efter."
           }
         ],
         "manuellKomplettering": false,
@@ -109560,17 +109560,17 @@ window.BANK = [
           {
             "txt": "De har samma protonantal men olika neutronantal.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Alla tre är syre och har därför samma atomnummer, alltså samma protonantal. Masstalen skiljer sig, och det beror på olika antal neutroner."
           },
           {
             "txt": "De har samma neutronantal men olika protonantal.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Du har bytt plats på protoner och neutroner. Olika protonantal skulle betyda olika grundämnen, men alla tre är syre."
           },
           {
             "txt": "De har samma masstal men olika grundämnen.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Talen 16, 17 och 18 i namnen är masstalen, och de är olika. Alla tre är syre, alltså samma grundämne."
           }
         ],
         "manuellKomplettering": false,
@@ -109596,17 +109596,17 @@ window.BANK = [
           {
             "txt": "De har samma antal och fördelning av elektroner.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Kemiska reaktioner handlar om elektronerna i atomens yttre del. Neutrala atomer av samma grundämne har lika många elektroner, oavsett hur många neutroner kärnan har."
           },
           {
             "txt": "De har exakt samma massa.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Syre-16, syre-17 och syre-18 har olika masstal och därför olika massa. Det är inte massan som styr kemin, utan elektronerna."
           },
           {
             "txt": "De har olika antal protoner.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Då hade de inte varit samma grundämne. Alla tre är syre, och det är protonantalet som bestämmer hur många elektroner en neutral atom har."
           }
         ],
         "manuellKomplettering": false,
@@ -110342,17 +110342,17 @@ window.BANK = [
           {
             "txt": "Isotoper.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Isotoper av ett grundämne har samma antal protoner men olika antal neutroner. ¹H, ²H och ³H är tre isotoper av väte."
           },
           {
             "txt": "Joner.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "En jon har fått eller förlorat elektroner och är därför laddad. Här skiljer sig kärnorna åt, inte elektronerna."
           },
           {
             "txt": "Elektroner.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Elektroner är partiklar i atomens yttre del, inte varianter av ett grundämne. Ordet som söks beskriver atomer med samma protonantal men olika neutronantal."
           }
         ],
         "manuellKomplettering": false,
@@ -110415,17 +110415,17 @@ window.BANK = [
           {
             "txt": "Alla har en elektron.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Kemiska egenskaper styrs av elektronerna. En neutral väteatom har lika många elektroner som protoner, alltså en, oavsett hur många neutroner kärnan har."
           },
           {
             "txt": "Alla har samma massa.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Masstalen i ¹H, ²H och ³H är olika, så massorna skiljer sig. Det är inte massan som styr kemin, utan elektronerna."
           },
           {
             "txt": "Alla har samma neutronantal.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Masstalen är olika fast protonantalet är detsamma, så neutronantalen skiljer sig. Det är elektronerna, inte neutronerna, som styr kemin."
           }
         ],
         "manuellKomplettering": false,
@@ -112712,17 +112712,17 @@ window.BANK = [
           {
             "txt": "Den ger hanterliga tal som är lättare att jämföra.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "I kilogram blir atommassor tal med en stor negativ tiopotens. I u blir de tal nära masstalet, till exempel 12,000 u för kol-12, och då är de lätta att jämföra."
           },
           {
             "txt": "Den betyder att atomers massor ändras.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Att byta enhet ändrar inte massan, bara talet man skriver. Precis som 1 km och 1 000 m är samma sträcka är massan densamma i u och i kg."
           },
           {
             "txt": "Den betyder att alla atomer har samma massa.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Atomer av olika slag har olika massa även i u, till exempel ungefär 1 u för väte och 12 u för kol. Enheten u gör bara talen lättare att hantera."
           }
         ],
         "manuellKomplettering": false,
@@ -113622,17 +113622,17 @@ window.BANK = [
           {
             "txt": "Antalet protoner och neutroner tillsammans.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Det övre talet är masstalet, antalet nukleoner i kärnan. Det nedre talet är atomnumret, antalet protoner."
           },
           {
             "txt": "Antalet elektroner och neutroner tillsammans.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Elektronerna finns utanför kärnan och räknas inte i masstalet. Masstalet räknar partiklarna i kärnan: protoner och neutroner."
           },
           {
             "txt": "Enbart antalet neutroner.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Masstalet räknar alla partiklar i kärnan, inte bara neutronerna. Protonerna ingår också, och deras antal är det nedre talet."
           }
         ],
         "manuellKomplettering": false,
@@ -113869,17 +113869,17 @@ window.BANK = [
           {
             "txt": "Båda kan ge produkter med större total bindningsenergi.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Kärnor nära järn är hårdast bundna. Lätta kärnor som slås ihop och tunga kärnor som klyvs hamnar båda närmare järn, så den totala bindningsenergin ökar och skillnaden frigörs."
           },
           {
             "txt": "Alla reaktioner frigör energi oavsett produkter.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Om produkterna har mindre total bindningsenergi måste energi tillföras i stället. Att slå ihop två järnkärnor skulle till exempel kräva energi. Det är produkternas bindningsenergi som avgör."
           },
           {
             "txt": "Bindningsenergin beror bara på antalet elektroner.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Bindningsenergin gäller kärnan, alltså protonerna och neutronerna. Elektronerna finns utanför kärnan och påverkar inte energin vid fusion eller fission."
           }
         ],
         "manuellKomplettering": false,
@@ -114219,17 +114219,17 @@ window.BANK = [
           {
             "txt": "Den starka kärnkraften.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Den starka kärnkraften verkar mellan alla nukleoner, men bara på mycket korta avstånd. Där är den mycket starkare än den elektriska bortstötningen mellan protonerna."
           },
           {
             "txt": "Enbart tyngdkraften.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Tyngdkraften mellan partiklarna i en kärna är alldeles för svag, mycket svagare än den elektriska bortstötningen. Det behövs en annan kraft som verkar på korta avstånd."
           },
           {
             "txt": "Det är elektronernas friktion.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Elektronerna finns utanför kärnan, och friktion verkar inte mellan partiklar i en kärna. Det är en av naturens grundläggande krafter som håller ihop protoner och neutroner."
           }
         ],
         "manuellKomplettering": false,
@@ -114255,17 +114255,17 @@ window.BANK = [
           {
             "txt": "De bidrar till bindningen utan att öka protonernas elektriska bortstötning.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Neutroner dras till de andra nukleonerna av den starka kärnkraften men har ingen laddning. Fler neutroner ger alltså mer bindning utan mer elektrisk bortstötning."
           },
           {
             "txt": "Varje neutron tar bort en proton.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Antalet protoner är detsamma, 82 i bly. Neutronerna tar inte bort protoner. De finns i kärnan bredvid protonerna och bidrar till bindningen."
           },
           {
             "txt": "Neutronerna gör alla protoner elektriskt neutrala.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Protonerna är fortfarande positiva och stöter bort varandra. Neutronerna är oladdade och ändrar inte protonernas laddning, men de bidrar till bindningen genom den starka kärnkraften."
           }
         ],
         "manuellKomplettering": false,

@@ -2511,6 +2511,19 @@ td.cellsvar .svarsuffix{display:block;font-size:12.5px;margin-top:2px}
 .apart.icell.no .icell-namn{display:block}
 .apart.icell .corr,.apart.icell .delfacit{margin-left:0}
 .cellhint{margin:0}
+/* Svar i träddiagram: svarsrutan ligger på grenen där frågetecknet stod. Diagrammen har vit bakgrund, därför fasta färger. */
+.figursvar-hallare{position:relative}
+svg .figursvar{visibility:hidden}
+.figurruta{position:absolute;z-index:2;display:inline-flex;align-items:center;gap:3px;padding:2px;border-radius:9px;
+  background:rgba(255,255,255,.94);box-shadow:0 1px 5px rgba(15,23,42,.28)}
+.figurruta input{box-sizing:border-box;height:32px;min-width:2.6em;max-width:9em;padding:0 5px;border:2px solid #2563eb;border-radius:7px;
+  background:#fff;color:#0f172a;font-family:var(--read);font-size:16px;font-weight:600;text-align:center;letter-spacing:0}
+.figurruta input::placeholder{color:#2563eb;opacity:1;font-weight:700}
+.figurruta input:focus{outline:none;box-shadow:0 0 0 3px rgba(37,99,235,.3)}
+.figurruta input:disabled{opacity:1}
+.figurruta .svarsuffix{color:#334155;font-size:13px;padding-right:3px}
+.figurruta.ok input{border-color:#0f7a59;background:#e3f5ec;color:#0b4f3a;-webkit-text-fill-color:#0b4f3a}
+.figurruta.no input{border-color:#b04a4d;background:#fbeaea;color:#7a2a2c;-webkit-text-fill-color:#7a2a2c}
 /* Teckenraden: övriga tecken bakom ”Fler tecken”. */
 .symrad:not(.oppen) .symextra{display:none}
 .symfler{flex:none;height:34px;padding:0 11px;border-radius:10px;border:1px dashed var(--hair2);background:transparent;
@@ -14930,7 +14943,9 @@ function hallSvarsrutaSynlig(){
   const vv=window.visualViewport, el=skrivRuta;
   if(!vv || !el || !document.body.contains(el)) return;
   /* En ruta i en värdetabell: hela tabellen ska synas ovanför tangentbordet. */
-  const r=(el.closest(".svarstabell")||el).getBoundingClientRect();
+  let r=(el.closest(".svarstabell")||el._synligDel||el).getBoundingClientRect();
+  /* En ruta i en figur: hela figuren ska synas, om den får plats ovanför tangentbordet. */
+  if(el._synligDel && r.height>vv.height*0.75) r=el.getBoundingClientRect();
   const marginal=12;
   const onskadTop=vv.height-r.height-marginal;
   const diff=r.top-onskadTop;
@@ -14938,17 +14953,17 @@ function hallSvarsrutaSynlig(){
 }
 document.addEventListener("focusin",e=>{
   const el=e.target;
-  if(!el || !el.closest?.(".ainputs,.cellsvar")) return;
+  if(!el || !el.closest?.(".ainputs,.cellsvar,.figurruta")) return;
   if(el.tagName!=="INPUT" && el.tagName!=="TEXTAREA") return;
   skrivRuta=el;
   document.body.classList.add("skriver");
   setTimeout(hallSvarsrutaSynlig,320);
 });
 document.addEventListener("focusout",e=>{
-  if(!e.target?.closest?.(".ainputs,.cellsvar")) return;
+  if(!e.target?.closest?.(".ainputs,.cellsvar,.figurruta")) return;
   setTimeout(()=>{
     const a=document.activeElement;
-    if(a && a.closest?.(".ainputs,.cellsvar")) return;
+    if(a && a.closest?.(".ainputs,.cellsvar,.figurruta")) return;
     skrivRuta=null;
     document.body.classList.remove("skriver");
   },80);
@@ -15303,6 +15318,7 @@ function renderTraining(){
       </article>
     </div>`;
   svarITabell(t,layout,canAuto,isLongAnswer);
+  svarIFigur(t,layout,canAuto,isLongAnswer);
   afterRender();
   // I adminens bläddringsläge ska piltangenterna bläddra, inte flytta markören.
   if(!state.adminBlad) fokuseraSvarNarOrort(document.getElementById("ans-0"),60);
@@ -15422,6 +15438,124 @@ function svarITabell(t,layout,canAuto,isLongAnswer){
   });
   document.querySelector(".ainputs")?.insertAdjacentHTML("afterbegin",
     `<p class="hint cellhint">${falt.length>1?"Skriv svaren direkt i tabellen.":"Skriv svaret direkt i tabellen."}</p>`);
+}
+
+/* ===== Svar i träddiagram (kvalitetslyft fas 2, 2026-12-16) =====
+   Som i värdetabellerna: i ett träddiagram där en gren saknar sin sannolikhet (”?”)
+   skrivs svaret direkt på grenen. Bara träddiagram, inte vanliga figurer som
+   trianglar, kretsar och grafer: där tillför en ruta i figuren inget (användarens
+   beslut 2026-12-16). Villkor: helt kort (inte delkort), exakt ett ”?” i figurerna,
+   figuren märkt som träddiagram (aria-label eller title), exakt ett talsvar som rättas
+   automatiskt. Rutan behåller sitt id ans-0 och sin rättning; täcker den någon annan
+   text i diagrammet står den kvar under uppgiften som förut. */
+const FIGURSVAR_FORMAT=["bråk","uttryck","förenklat_polynom"];
+function figurSvarFragetecken(t,layout,canAuto,isLongAnswer){
+  if(!canAuto || isLongAnswer || layout?.n!==1 || layout.delAuto?.some(x=>!x) || t?.ursprungsId) return null;
+  const inp=document.getElementById("ans-0");
+  if(!inp || inp.tagName!=="INPUT" || inp.closest(".svarstabell")) return null;
+  const plan=svarsPlan(t);
+  if(!plan || plan.delar.length!==1 || plan.delar[0].svar.length!==1) return null;
+  const d=plan.delar[0], svar=d.svar[0], format=Array.isArray(d.format)?d.format[0]:d.format;
+  if(TEXTFORMAT.includes(format) || format==="intervall" || format==="punkt") return null;
+  if(!(typeof svar==="number" || Number.isFinite(talAv(svar)) || FIGURSVAR_FORMAT.includes(format))) return null;
+  const kropp=document.querySelector(".task .tbody");
+  if(!kropp) return null;
+  const fragor=[...kropp.querySelectorAll("svg text, svg tspan")]
+    .filter(el=>!el.closest(".kedja-klar") && el.textContent.trim()==="?"
+      && ![...el.querySelectorAll("tspan")].some(s=>s.textContent.trim()==="?"));
+  if(fragor.length!==1) return null;
+  const el=fragor[0];
+  const fig=el.closest("svg");
+  const namn=(fig?.getAttribute("aria-label")||"")+" "+(fig?.querySelector("title")?.textContent||"");
+  if(!/(^|\s)träddiagram/i.test(namn.trim())) return null;
+  let b; try{ b=el.getBBox(); }catch(e){ return null; }
+  if(!b || !b.width) return null;
+  /* Facitets längd styr rutans bredd: tal avrundas till fyra värdesiffror, som eleven brukar svara. */
+  const facit=typeof svar==="number" ? String(+svar.toPrecision(4)) : String(svar??"");
+  return {el,inp,svar:facit};
+}
+/* Rutans läge: mitt på frågetecknet, annars förskjuten en bit, så att den inte täcker någon
+   annan text i figuren och håller sig inom figuren. Ger null om inget läge är fritt. */
+function figurRutansLage(svg,el,ruta){
+  const hr=ruta.offsetParent?.getBoundingClientRect(), sr0=svg.getBoundingClientRect(), er=el.getBoundingClientRect();
+  if(!hr || !er.width || !sr0.width) return null;
+  /* Synlig del av figuren: svg-ytan, beskuren av hållaren (som kan vara smalare än en bred figur). */
+  const sr={left:Math.max(sr0.left,hr.left),right:Math.min(sr0.right,hr.right),top:sr0.top,bottom:sr0.bottom};
+  const w=ruta.offsetWidth, h=ruta.offsetHeight;
+  const hinder=[...svg.querySelectorAll("text")].filter(x=>!x.contains(el) && x.textContent.trim())
+    .map(x=>x.getBoundingClientRect()).filter(r=>r.width && r.height);
+  const cx=er.left+er.width/2, cy=er.top+er.height/2;
+  /* Lägen i ett rutnät runt frågetecknet, närmast först, så att rutan flyttas så lite som möjligt. */
+  const steg=[];
+  for(const a of [0,-0.5,0.5,-1,1,-1.5,1.5]) for(const b of [0,-0.5,0.5,-1,1,-1.5,1.5])
+    steg.push([a*w*0.55,b*h*0.8]);
+  steg.sort((p,q)=>Math.hypot(p[0],p[1])-Math.hypot(q[0],q[1]));
+  for(const [dx,dy] of steg){
+    const left=cx-w/2+dx, top=cy-h/2+dy;
+    if(left<sr.left-2 || left+w>sr.right+2 || top<sr.top-2 || top+h>sr.bottom+2) continue;
+    const krock=hinder.some(r=>left<r.right-1 && left+w>r.left+1 && top<r.bottom-1 && top+h>r.top+1);
+    if(!krock) return {left:left-hr.left, top:top-hr.top};
+  }
+  return null;
+}
+function svarIFigur(t,layout,canAuto,isLongAnswer){
+  const k=figurSvarFragetecken(t,layout,canAuto,isLongAnswer);
+  if(!k) return;
+  const {el,inp}=k;
+  const text=el.closest("text")||el;
+  const svg=text.ownerSVGElement, hallare=svg?.parentElement;
+  if(!svg || !hallare || getComputedStyle(hallare).display==="inline") return;
+  const enhetEl=document.getElementById("svarsenhet-0");
+  /* Märke där rutan stod, så att den kan läggas tillbaka om figuren saknar plats. */
+  const markor=document.createComment("svarsruta");
+  inp.parentNode.insertBefore(markor,inp);
+  /* Rutans bredd efter facit och elevens svar, så att den sällan behöver växa medan eleven skriver. */
+  const facitLangd=String(k.svar??"").replace(/^\(|\)$/g,"").length;
+  const bredd=()=>{
+    const n=Math.min(Math.max(facitLangd+1,String(inp.value||"").length,2),12);
+    const ny=(n*0.62+1.1)+"em";
+    if(inp.style.width===ny) return false;
+    inp.style.width=ny;
+    return true;
+  };
+  const placera=()=>{
+    const l=figurRutansLage(svg,el,ruta);
+    if(l){ ruta.style.left=l.left+"px"; ruta.style.top=l.top+"px"; }
+  };
+  const ruta=document.createElement("span");
+  ruta.className="figurruta";
+  hallare.classList.add("figursvar-hallare");
+  ruta.appendChild(inp);
+  if(enhetEl) ruta.appendChild(enhetEl);
+  hallare.appendChild(ruta);
+  bredd();
+  const lage=figurRutansLage(svg,el,ruta);
+  if(!lage){
+    /* Rutan skulle täcka en etikett i figuren: allt tillbaka som förut. */
+    markor.replaceWith(...[inp,enhetEl].filter(Boolean));
+    inp.style.width="";
+    ruta.remove();
+    hallare.classList.remove("figursvar-hallare");
+    return;
+  }
+  markor.remove();
+  ruta.style.left=lage.left+"px"; ruta.style.top=lage.top+"px";
+  el.classList.add("figursvar");
+  inp.placeholder="?";
+  inp.setAttribute("aria-label","Svar: talet vid frågetecknet i träddiagrammet");
+  inp._synligDel=svg;
+  /* Växer rutan medan eleven skriver, söks ett nytt fritt läge, så att den inte täcker någon text. */
+  inp.addEventListener("input",()=>{ if(bredd()) placera(); });
+  /* Figuren kan byta storlek (vridning, sidopanel): flytta rutan med. */
+  if(typeof ResizeObserver==="function") new ResizeObserver(placera).observe(svg);
+  const rad=document.getElementById("part-0");
+  if(rad){
+    rad.classList.add("icell");
+    rad.insertAdjacentHTML("afterbegin",`<div class="icell-namn">Talet vid frågetecknet</div>`);
+    const spegla=()=>["ok","no"].forEach(c=>ruta.classList.toggle(c,rad.classList.contains(c)));
+    new MutationObserver(spegla).observe(rad,{attributes:true,attributeFilter:["class"]});
+    spegla();
+  }
 }
 
 /* =======================================================================

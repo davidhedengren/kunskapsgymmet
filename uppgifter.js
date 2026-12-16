@@ -81257,6 +81257,7 @@ window.BANK = [
     "ledtrad": "<p>Beräkna antalet arbetstimmar under året.</p>",
     "spelDelning": "deluppgifter",
     "spelIntro": "<p>Ett kylskåp har effekten 120 W när kompressorn arbetar. Den arbetar 30 % av tiden. Elpriset är 2,5 kr/kWh.</p>",
+    "kgFristaendeDelar": true,
     "spelDelar": [
       {
         "etikett": "a",
@@ -81273,7 +81274,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Beräkna antalet arbetstimmar under året.</p>",
-        "t": "<p>Ett kylskåp har effekten 120 W när kompressorn arbetar. Den arbetar 30 % av tiden. Elpriset är 2,5 kr/kWh.</p><p>Hur mycket elenergi används under 365 dagar?</p>",
+        "t": "<p>Ett kylskåp har effekten 120 W när kompressorn arbetar. Den arbetar 30 % av tiden.</p><p>Hur mycket elenergi används under 365 dagar?</p>",
         "arbetsinsats": 1
       },
       {
@@ -81291,7 +81292,7 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Multiplicera energin med priset per kWh.</p>",
-        "t": "<p>Ett kylskåp har effekten 120 W när kompressorn arbetar. Den arbetar 30 % av tiden. Elpriset är 2,5 kr/kWh.</p><p>Ett kylskåp använder 315,4 kWh under ett år. Vad kostar elen?</p>",
+        "t": "<p>Ett kylskåp använder 315,4 kWh under ett år. Elpriset är 2,5 kr/kWh.</p><p>Vad kostar elen?</p>",
         "arbetsinsats": 1
       },
       {
@@ -81326,7 +81327,7 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vart tar värmen från kylskåpet och dess elenergi vägen?</p>",
-        "t": "<p>Ett kylskåp har effekten 120 W när kompressorn arbetar. Den arbetar 30 % av tiden. Elpriset är 2,5 kr/kWh.</p><p>Vad händer med rummets temperatur om ett kylskåp lämnas igång med dörren öppen?</p>",
+        "t": "<p>Ett kylskåp står igång i ett rum, och dörren har lämnats öppen. Anta att ingen värme går ut genom rummets väggar eller fönster.</p><p>Vad händer med rummets temperatur?</p>",
         "arbetsinsats": 1
       }
     ],

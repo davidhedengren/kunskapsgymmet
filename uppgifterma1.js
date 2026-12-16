@@ -65568,58 +65568,59 @@ window.BANKMA1 = [
     "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "3.27",
-  "kap": 3,
-  "omr": "index",
-  "kurs": [
-    "1b"
-  ],
-  "niva": "E",
-  "poang": "1/0/0",
-  "t": "<p>Du känner till priset på en vara år 2008 och vill beräkna motsvarande pris år 2024 med hjälp av en indextabell.</p><p>Vilka indextal behöver du känna till?</p>",
-  "visaAlternativ": true,
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar:</strong> Du behöver indextalet för 2008 och indextalet för 2024. När båda är kända räcker kvoten mellan dem; basåret behöver inte användas separat.</p></div>",
-  "familj": "Tolka och beräkna index",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "procedur",
-    "begrepp"
-  ],
-  "ledtrad": "<p>Vilka två år behöver jämföras för att flytta ett känt pris från 2008 till 2024?</p>",
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "alternativ": [
-    {
-      "txt": "Indextalet för 2008 och indextalet för 2024.",
-      "ratt": true,
-      "kommentar": "Ja. Kvoten mellan dessa två indextal ger förändringsfaktorn mellan åren."
-    },
-    {
-      "txt": "Bara indextalet för 2024 och vilket år som är basår.",
-      "ratt": false,
-      "kommentar": "Nej. Det räcker inte när priset du känner till gäller 2008."
-    },
-    {
-      "txt": "Indextalet för basåret och indextalet för 2024.",
-      "ratt": false,
-      "kommentar": "Nej. Du behöver knyta 2024 till året för det kända priset, alltså 2008."
-    },
-    {
-      "txt": "Indextalet för 2008 och indextalet för basåret.",
-      "ratt": false,
-      "kommentar": "Nej. Då saknas förändringen fram till 2024."
-    }
-  ],
-  "familjTidigare": [
-    "Beräkna och tolka index"
-  ]
-},
+    "id": "3.27",
+    "kap": 3,
+    "omr": "index",
+    "kurs": [
+      "1b"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Du känner till priset på en vara år 2008 och vill beräkna motsvarande pris år 2024 med hjälp av en indextabell.</p><p>Vilka indextal behöver du känna till?</p>",
+    "visaAlternativ": true,
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset ändras lika mycket som indexet mellan 2008 och 2024</p><div class=\"facit-matte\">\\[\\text{pris 2024}=\\text{pris 2008}\\cdot\\frac{\\text{index 2024}}{\\text{index 2008}}\\]</div><p>Basårets index behövs inte, eftersom bara kvoten mellan de två åren används.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Indextalen för 2008 och 2024.</p></div>",
+    "familj": "Tolka och beräkna index",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "ledtrad": "<p>Vilka två år behöver jämföras för att flytta ett känt pris från 2008 till 2024?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "spel": true,
+    "alternativ": [
+      {
+        "txt": "Indextalet för 2008 och indextalet för 2024.",
+        "ratt": true,
+        "kommentar": "Ja. Kvoten mellan dessa två indextal ger förändringsfaktorn mellan åren."
+      },
+      {
+        "txt": "Bara indextalet för 2024 och vilket år som är basår.",
+        "ratt": false,
+        "kommentar": "Nej. Det räcker inte när priset du känner till gäller 2008."
+      },
+      {
+        "txt": "Indextalet för basåret och indextalet för 2024.",
+        "ratt": false,
+        "kommentar": "Nej. Du behöver knyta 2024 till året för det kända priset, alltså 2008."
+      },
+      {
+        "txt": "Indextalet för 2008 och indextalet för basåret.",
+        "ratt": false,
+        "kommentar": "Nej. Då saknas förändringen fram till 2024."
+      }
+    ],
+    "familjTidigare": [
+      "Beräkna och tolka index"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "3.28",
     "kap": 3,
@@ -74346,8 +74347,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En vara kostar 240 kr ett år och har då index 120. Ett senare år kostar samma vara 204 kr. Vilket index får det senare året i samma indexserie?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index ändras i samma proportion som värdet</p><div class=\"facit-matte\">\\[120\\cdot\\frac{204}{240}=102\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 102</p></div>",
+    "t": "<p>Ett paket blöjor kostar 240 kr ett år, och ett prisindex för paketet är då 120. Ett senare år kostar paketet 204 kr. Vilket index har paketet det året?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset har ändrats med faktorn 204/240</p><div class=\"facit-matte\">\\[\\frac{204}{240}=0{,}85\\]</div></li><li><p class=\"facit-rubrik\">Indexet ändras med samma faktor</p><div class=\"facit-matte\">\\[120\\cdot0{,}85=102\\]</div><p>Basårets pris behövs inte. Priset sjönk med 15 %, och då sjunker indexet också med 15 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Index 102</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
@@ -74359,13 +74360,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du behöver inte känna till basvärdet. Hur förändras index när priset multipliceras med \\(204/240\\)?</p>",
+    "ledtrad": "<p>Med vilken faktor har priset ändrats? Indexet ändras lika mycket.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.235",

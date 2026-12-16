@@ -80982,17 +80982,17 @@ window.BANK = [
           {
             "txt": "Batteriets inre resistans begränsar också strömmen.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Ett verkligt batteri har en inre resistans som ligger i samma strömväg som resistorn. Med bara 0,10 Ω yttre resistans spelar den stor roll, så strömmen blir mindre än 90 A."
           },
           {
             "txt": "Resistorn ändrar alltid batteriets ems till noll.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Emsen är batteriets egenskap och blir inte noll av att en resistor ansluts. Det som saknas i Mats beräkning är batteriets egen inre resistans."
           },
           {
             "txt": "Ohms lag gäller aldrig för resistorer.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Ohms lag gäller för resistorn, men Mats har bara räknat med resistorns resistans. Strömmen bestäms av hela kretsens resistans, och i den ingår batteriets inre resistans."
           }
         ],
         "manuellKomplettering": false,
@@ -103777,17 +103777,17 @@ window.BANK = [
           {
             "txt": "Nytt radon kan fyllas på samtidigt som det gamla sönderfaller.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Radon sönderfaller hela tiden, men marken släpper in nytt radon lika länge. Halten blir därför inte låg av att man väntar, utan man måste minska inflödet eller ventilera bort radonet."
           },
           {
             "txt": "Halveringstiden slutar gälla i ett stängt rum.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Halveringstiden beror på kärnan, inte på rummet, och gäller även i en stängd källare. Problemet är att nytt radon hela tiden tränger in från marken."
           },
           {
             "txt": "Radon kan inte sönderfalla utan ventilation.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Radioaktivt sönderfall sker i kärnan och påverkas inte av luften runt omkring. Ventilation hjälper för att den för bort radonet, inte för att den startar sönderfallet."
           }
         ],
         "manuellKomplettering": false,
@@ -103956,17 +103956,17 @@ window.BANK = [
           {
             "txt": "Andelen blir mindre men inte exakt noll.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Varje nytt skikt släpper igenom hälften av det som når fram, och hälften av något positivt är fortfarande positivt. Andelen blir allt mindre men når aldrig exakt noll i modellen."
           },
           {
             "txt": "Andelen blir exakt noll efter tre skikt.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Tre skikt tar inte bort tre tredjedelar. Varje skikt halverar det som är kvar efter de föregående, så det finns alltid en del kvar."
           },
           {
             "txt": "Andelen är lika stor oavsett antalet skikt.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Varje skikt halverar den strålning som når fram till det, så fler skikt ger mindre strålning. Det är så blyskärmar skyddar."
           }
         ],
         "manuellKomplettering": false,
@@ -104185,17 +104185,17 @@ window.BANK = [
           {
             "txt": "De radioaktiva kärnorna fortsätter att sönderfalla.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Varje radioaktiv kärna sönderfaller förr eller senare. När kärnorna blir färre sker färre sönderfall per sekund, och aktiviteten minskar även om inget nytt jod tillförs."
           },
           {
             "txt": "Strålning måste fyllas på för att aktiviteten ska vara kvar.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Strålningen kommer från kärnorna i preparatet. Ingen påfyllning behövs för att de ska sönderfalla, men utan påfyllning blir de färre och aktiviteten minskar."
           },
           {
             "txt": "Alla kärnor slutar sönderfalla på samma gång.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Kärnorna sönderfaller slumpmässigt, en i taget, inte alla samtidigt. Därför minskar aktiviteten gradvis, med hälften per halveringstid."
           }
         ],
         "manuellKomplettering": false,
@@ -104703,17 +104703,17 @@ window.BANK = [
           {
             "txt": "Alfa.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Alfapartiklar har mycket kort räckvidd, bara några centimeter i luft. Redan ett papper eller hudens yttersta lager stoppar dem."
           },
           {
             "txt": "Beta.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Betapartiklar är elektroner med mycket mindre massa och laddning än alfapartiklar. De tränger igenom papper och stoppas först av några millimeter metall."
           },
           {
             "txt": "Gamma.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Gammastrålning består av fotoner utan laddning, som sällan växelverkar med atomerna. Ett tunt papper släpper igenom nästan all gammastrålning."
           }
         ],
         "manuellKomplettering": false,
@@ -104738,17 +104738,17 @@ window.BANK = [
           {
             "txt": "Gamma.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Gammafotoner har ingen laddning och växelverkar sällan med atomerna, så de tränger djupt in i materia. Tjocka skikt av bly eller betong behövs för att dämpa dem kraftigt."
           },
           {
             "txt": "Alfa.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Alfapartiklar har mycket kort räckvidd och stoppas av tunna skikt. Tjockt bly behövs för det strålslag som tränger igenom mest."
           },
           {
             "txt": "Beta.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Betapartiklar stoppas av några millimeter aluminium eller plast. Tjockt bly behövs för det strålslag som saknar laddning och tränger igenom mest."
           }
         ],
         "manuellKomplettering": false,
@@ -104773,17 +104773,17 @@ window.BANK = [
           {
             "txt": "Den avger mycket energi på en kort sträcka.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Alfapartiklar joniserar tätt och avger all sin energi på några hundradels millimeter i vävnad. Inne i kroppen hamnar den energin direkt i levande celler."
           },
           {
             "txt": "Den får längre räckvidd i kroppen.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Alfastrålningen har lika kort räckvidd inne i kroppen. Det farliga är att källan ligger precis intill levande celler, och då behöver strålningen inte gå långt."
           },
           {
             "txt": "Den ändras till gamma i kroppen.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Alfapartiklar är heliumkärnor och förblir partiklar. De blir inte gammastrålning, utan förlorar sin energi genom att jonisera atomerna i vävnaden nära källan."
           }
         ],
         "manuellKomplettering": false,
@@ -104990,17 +104990,17 @@ window.BANK = [
           {
             "txt": "Energi som frigörs vid sönderfallet.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Den saknade vilomassan har blivit energi enligt \\(E=\\Delta m\\,c^2\\). Den energin får produkterna som rörelseenergi och strålning."
           },
           {
             "txt": "Massa som försvinner utan att motsvara energi.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Massa kan inte bara försvinna. Enligt \\(E=mc^2\\) motsvarar varje massminskning en bestämd energi, och den energin frigörs vid sönderfallet."
           },
           {
             "txt": "En ökning av antalet protoner.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Masskillnaden säger ingenting om antalet protoner. Den visar hur mycket energi som har frigjorts, \\(E=\\Delta m\\,c^2\\)."
           }
         ],
         "manuellKomplettering": false,
@@ -105246,17 +105246,17 @@ window.BANK = [
           {
             "txt": "Radon-222, atomnummer 86.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Alfapartikeln är en heliumkärna med 2 protoner och 2 neutroner. Masstalet minskar därför med 4 och atomnumret med 2: 226 − 4 = 222 och 88 − 2 = 86, som är radon."
           },
           {
             "txt": "Radon-226, atomnummer 86.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Atomnumret 86 stämmer, men masstalet måste också ändras. Alfapartikeln tar med sig 4 nukleoner, så masstalet blir lägre än 226."
           },
           {
             "txt": "Radium-222, atomnummer 88.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Masstalet har minskat med 4, men atomnumret är kvar. Alfapartikeln tar med sig 2 protoner, så atomnumret minskar och kärnan blir ett annat grundämne."
           }
         ],
         "manuellKomplettering": false,
@@ -105464,17 +105464,17 @@ window.BANK = [
           {
             "txt": "Varje halvering lämnar hälften av det som fortfarande återstår.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Efter varje halveringstid finns hälften kvar av det som återstod, och hälften av ett positivt tal är aldrig noll. Ett verkligt prov har ett ändligt antal kärnor, så där har till slut alla sönderfallit."
           },
           {
             "txt": "Modellen låter inga kärnor sönderfalla.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Kärnor sönderfaller hela tiden, det är därför aktiviteten minskar. Men varje halveringstid tar bara bort hälften av dem som finns kvar, så kurvan närmar sig noll utan att nå dit."
           },
           {
             "txt": "Aktiviteten börjar öka efter några halveringstider.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Aktiviteten beror på hur många radioaktiva kärnor som finns kvar, och de blir bara färre. Därför kan aktiviteten inte öka. Den minskar allt långsammare."
           }
         ],
         "manuellKomplettering": false,
@@ -105611,17 +105611,17 @@ window.BANK = [
           {
             "txt": "Energin bevaras.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Fotonen får sin energi från elektronens rörelseenergi, och elektronen kan som mest ge bort allt den har. Mer energi än så skulle bryta mot energiprincipen."
           },
           {
             "txt": "Fotoner har alltid samma energi.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Röntgenfotoner får olika energi beroende på hur mycket av elektronens rörelseenergi som omvandlas. Spektrumet är kontinuerligt upp till en högsta energi."
           },
           {
             "txt": "Elektronen kan skapa obegränsat med energi.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "En elektron kan inte skapa energi. Den har en bestämd rörelseenergi från accelerationen i röntgenröret, och mer än så kan den inte lämna ifrån sig."
           }
         ],
         "manuellKomplettering": false,
@@ -106212,17 +106212,17 @@ window.BANK = [
           {
             "txt": "Strålningen avger energi på en kort sträcka inne i lungvävnaden.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Inne i lungan ligger det alfastrålande ämnet intill levande celler. Alfapartiklarna avger sin energi tätt på en mycket kort sträcka, och det ger stor skada i de cellerna."
           },
           {
             "txt": "Alfastrålningen blir gammastrålning när den andas in.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Strålslaget ändras inte av att ämnet andas in. Det är fortfarande alfapartiklar, men nu når de lungvävnaden direkt utan att stoppas av huden."
           },
           {
             "txt": "Inuti kroppen har alfapartiklar ingen laddning.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "En alfapartikel är en heliumkärna med två protoner och har alltid laddningen +2e. Det är laddningen som gör att den joniserar tätt och stannar på en kort sträcka."
           }
         ],
         "manuellKomplettering": false,
@@ -106427,17 +106427,17 @@ window.BANK = [
           {
             "txt": "En mindre massa uran-235 behövs.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Ett gram uran-235 ger \\(8{,}20\\cdot10^{10}\\) J, mycket mer än ett gram bensin. Samma energi kräver därför en mycket mindre massa uran."
           },
           {
             "txt": "En större massa uran-235 behövs.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Mer energi per gram betyder att varje gram räcker längre. Då behövs färre gram, inte fler, för samma energi."
           },
           {
             "txt": "Bränslemassan måste vara lika stor.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Bränslen ger olika mycket energi per gram. Ett bränsle som ger mer energi per gram behöver mindre massa för samma energimängd."
           }
         ],
         "manuellKomplettering": false,
@@ -107608,17 +107608,17 @@ window.BANK = [
           {
             "txt": "De kan orsaka nya klyvningar av andra urankärnor.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Klyvningen här frigör två neutroner. Om minst en av dem tas upp av en ny urankärna och klyver den, fortsätter reaktionen av sig själv."
           },
           {
             "txt": "De gör andra kärnor elektriskt neutrala.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Neutronen är oladdad men ändrar inte laddningen hos andra kärnor. Det viktiga är att en neutron kan tas upp av en urankärna och få den att klyvas."
           },
           {
             "txt": "De stoppar alltid alla följande klyvningar.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Neutroner som bromsas eller fångas upp leder inte till nya klyvningar, men alla gör inte det. Varje klyvning ger fler neutroner än den förbrukar, så några kan klyva nya kärnor."
           }
         ],
         "manuellKomplettering": false,
@@ -107785,17 +107785,17 @@ window.BANK = [
           {
             "txt": "Den infångade elektronen ingår redan i moderatomens massa.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Elektronen som fångas in kommer från moderatomens eget elektronhölje och finns redan med i den neutrala atommassan. Dotteratomen har en elektron mindre, precis som det blir efter infångningen."
           },
           {
             "txt": "Elektroner har ingen massa.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Elektroner har massa, ungefär 0,00055 u, vilket är mer än masskillnaden mellan atomerna här. Skälet är i stället att den infångade elektronen redan räknas i moderatomens massa."
           },
           {
             "txt": "En positron bildas och dess massa måste läggas till.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Vid elektroninfångning bildas ingen positron. En elektron fångas in av kärnan och en neutrino sänds ut. Det är vid beta-plus som en positron bildas."
           }
         ],
         "manuellKomplettering": false,
@@ -108048,17 +108048,17 @@ window.BANK = [
           {
             "txt": "Två processer minskar mängden samtidigt.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Både sönderfallet och utsöndringen tar bort jod hela tiden. Med två vägar ut försvinner mängden fortare, så den effektiva halveringstiden blir kortare än var och en av de två."
           },
           {
             "txt": "Utsöndringen stoppar radioaktivt sönderfall.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Utsöndringen påverkar inte kärnorna, som fortsätter att sönderfalla. Båda processerna pågår samtidigt och minskar mängden tillsammans."
           },
           {
             "txt": "Radioaktiva kärnor nybildas.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Inga nya jod-131-kärnor bildas i kroppen. Om de gjorde det skulle halveringstiden bli längre, inte kortare."
           }
         ],
         "manuellKomplettering": false,
@@ -110850,17 +110850,17 @@ window.BANK = [
           {
             "txt": "I genomsnitt sker 15 radioaktiva sönderfall per sekund.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Becquerel betyder sönderfall per sekund. 15 Bq innebär alltså att i genomsnitt 15 kaliumkärnor sönderfaller varje sekund."
           },
           {
             "txt": "Det finns bara 15 radioaktiva kärnor i bananen.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Aktiviteten säger hur många kärnor som sönderfaller per sekund, inte hur många som finns. Med bara 15 kärnor skulle aktiviteten ta slut nästan direkt, men den ändras knappt på ett år."
           },
           {
             "txt": "Halveringstiden är 15 sekunder.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Becquerel är en enhet för sönderfall per sekund, inte för tid. Aktiviteten ändras knappt på ett år, så halveringstiden måste vara mycket lång."
           }
         ],
         "manuellKomplettering": false,
@@ -111353,17 +111353,17 @@ window.BANK = [
           {
             "txt": "Beta-plus.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Kol-11 har fler protoner än neutroner. Vid beta-plus blir en proton en neutron, och kärnan får 5 protoner och 6 neutroner. Det är bor-11, som är stabil."
           },
           {
             "txt": "Beta-minus.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Vid beta-minus blir en neutron en proton. Kol-11 har redan färre neutroner än protoner, så skillnaden skulle bli ännu större."
           },
           {
             "txt": "Gammasönderfall.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Gammastrålning ändrar inte antalet protoner eller neutroner, bara kärnans energi. För att närma sig lika många av båda måste en partikel omvandlas."
           }
         ],
         "manuellKomplettering": false,
@@ -111388,17 +111388,17 @@ window.BANK = [
           {
             "txt": "Beta-minus.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Kol-14 har två neutroner fler än protoner. Vid beta-minus blir en neutron en proton, och kärnan får 7 protoner och 7 neutroner."
           },
           {
             "txt": "Beta-plus.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Beta-plus gör en proton till en neutron. Kol-14 har redan fler neutroner än protoner, så det skulle ge 5 protoner och 9 neutroner, ännu mer obalans."
           },
           {
             "txt": "Gammasönderfall.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Gamma ändrar bara kärnans energi, inte vilka partiklar den består av. Kol-14 behöver bli av med ett överskott av neutroner."
           }
         ],
         "manuellKomplettering": false,
@@ -111423,17 +111423,17 @@ window.BANK = [
           {
             "txt": "Beta-minus.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Fosfor-32 har 17 neutroner men bara 15 protoner. Beta-minus gör en neutron till en proton, och kärnan får 16 av varje."
           },
           {
             "txt": "Beta-plus.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Med beta-plus skulle en proton bli en neutron, och fosfor-32 skulle få 14 protoner och 18 neutroner. Skillnaden skulle öka i stället för att minska."
           },
           {
             "txt": "Gammasönderfall.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "En gammafoton har varken laddning eller massa, så antalet protoner och neutroner är detsamma efteråt. Överskottet av neutroner i fosfor-32 finns kvar."
           }
         ],
         "manuellKomplettering": false,
@@ -111458,17 +111458,17 @@ window.BANK = [
           {
             "txt": "Beta-plus.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Syre-15 har fler protoner än neutroner, och lätta kärnor med protonöverskott sönderfaller med beta-plus. En proton blir en neutron, och dotterkärnan kväve-15 med 7 protoner och 8 neutroner är stabil."
           },
           {
             "txt": "Beta-minus.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Beta-minus gör en neutron till en proton. Syre-15 har redan fler protoner än neutroner, så kärnan skulle få 9 protoner och 6 neutroner och komma ännu längre ifrån lika många."
           },
           {
             "txt": "Gammasönderfall.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Vid gammasönderfall avger kärnan bara energi och behåller sina 8 protoner och 7 neutroner. Protonöverskottet finns kvar."
           }
         ],
         "manuellKomplettering": false,
@@ -111655,17 +111655,17 @@ window.BANK = [
           {
             "txt": "Produkterna har lika stora rörelsemängder och Eₖ = p²/(2m).",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Kärnan var i vila, så produkterna får lika stora rörelsemängder åt motsatta håll. Med samma \\(p\\) ger \\(E_k=p^2/(2m)\\) störst rörelseenergi åt den minsta massan."
           },
           {
             "txt": "Produkterna får alltid lika stor fart.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Med lika stor fart skulle den tunga blykärnan få mycket större rörelsemängd, och den sammanlagda rörelsemängden vore inte noll. Det är rörelsemängderna som blir lika stora, så alfapartikeln får mycket större fart."
           },
           {
             "txt": "Den tyngre partikeln får ingen rörelsemängd.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Då skulle alfapartikeln ensam ha rörelsemängd, och den sammanlagda rörelsemängden vore inte noll som före sönderfallet. Blykärnan får lika stor rörelsemängd åt motsatt håll, en rekyl."
           }
         ],
         "manuellKomplettering": false,
@@ -112161,22 +112161,22 @@ window.BANK = [
           {
             "txt": "En träskål från 1600-talet.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Träskålen är gjord av trä som tog upp kol medan trädet levde, och cirka 400 år är en liten del av en halveringstid. Det finns alltså gott om kol-14 kvar att mäta."
           },
           {
             "txt": "En järngryta från medeltiden.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Metoden mäter kol-14 i kol som kommer från något levande. Järn är inte kol från en organism, så det finns inget kol-14 att mäta i grytan."
           },
           {
             "txt": "Ett miljontals år gammalt dinosauriefossil.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Efter miljontals år har det gått hundratals halveringstider, och nästan inget kol-14 finns kvar. Metoden räcker bara till ungefär 50 000 år."
           },
           {
             "txt": "En levande människa.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "En levande människa tar hela tiden upp nytt kol, så halten kol-14 minskar inte. Klockan börjar gå först när organismen dör."
           }
         ],
         "manuellKomplettering": false,
@@ -112305,17 +112305,17 @@ window.BANK = [
           {
             "txt": "Aktiviteten hinner minska mycket.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Efter 110 minuter är halva aktiviteten borta, och efter några timmar finns bara en liten del kvar. Under en lång transport försvinner mycket av aktiviteten innan patienten får ämnet."
           },
           {
             "txt": "Halveringstiden blir längre under transport.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Halveringstiden är en egenskap hos fluor-18 och ändras inte av en transport. Aktiviteten halveras var 110:e minut även i bilen."
           },
           {
             "txt": "Ämnet blir mer radioaktivt under transport.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Inga nya radioaktiva kärnor bildas under transporten. Kärnorna sönderfaller, så aktiviteten minskar hela tiden."
           }
         ],
         "manuellKomplettering": false,
@@ -112340,17 +112340,17 @@ window.BANK = [
           {
             "txt": "Transporten blir enklare, men aktiviteten finns kvar längre i patienten.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Längre halveringstid betyder att aktiviteten minskar långsammare. Det är en fördel under transporten men en nackdel efteråt, eftersom patienten då bestrålas längre."
           },
           {
             "txt": "Transporten blir svårare och aktiviteten minskar snabbare i patienten.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Du har vänt på effekten. En längre halveringstid gör att aktiviteten minskar långsammare, både under transporten och i patienten."
           },
           {
             "txt": "Halveringstiden påverkar varken transport eller aktivitet efteråt.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Halveringstiden avgör hur fort aktiviteten minskar. Den påverkar därför både hur mycket som finns kvar efter transporten och hur länge patienten bestrålas."
           }
         ],
         "manuellKomplettering": false,
@@ -114545,17 +114545,17 @@ window.BANK = [
           {
             "txt": "Till rörelseenergi hos produkterna och eventuell foton- eller neutrinoenergi.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Energin bevaras. Den massa som försvinner motsvarar energi som produkterna får som rörelseenergi, och ibland bär en gammafoton eller en neutrino iväg en del."
           },
           {
             "txt": "Den försvinner utan att överföras till något.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Energi kan inte försvinna. Massminskningen motsvarar energi enligt \\(E=mc^2\\), och den energin finns kvar hos partiklarna som bildas."
           },
           {
             "txt": "Den blir alltid bara värme i moderkärnan.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Moderkärnan finns inte kvar efter sönderfallet. Energin följer med de partiklar som bildas, främst som rörelseenergi. Först när de bromsas i materialet runt omkring blir den värme."
           }
         ],
         "manuellKomplettering": false,
@@ -114878,17 +114878,17 @@ window.BANK = [
           {
             "txt": "När masskillnaden är mindre än två elektronmassor.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Vid elektroninfångning räcker det att moderatomen är tyngre än dotteratomen. Beta-plus kräver dessutom energi motsvarande två elektronmassor, så är masskillnaden mindre än så kan bara elektroninfångning ske."
           },
           {
             "txt": "När masskillnaden är större än två elektronmassor.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Då räcker energin till båda processerna, så beta-plus är också möjligt. Frågan gäller fallet där elektroninfångning fungerar men beta-plus inte gör det."
           },
           {
             "txt": "När dotteratomen är tyngre än moderatomen.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Om dotteratomen är tyngre finns ingen energi att frigöra, varken vid elektroninfångning eller beta-plus. Moderatomen måste vara tyngre för att något ska frigöras."
           }
         ],
         "manuellKomplettering": false,
@@ -115017,17 +115017,17 @@ window.BANK = [
           {
             "txt": "Nej, de bestämmer bara den sammanlagda ändringen.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Start- och slutkärnan visar hur mycket masstalet och atomnumret har ändrats totalt, och därmed hur många sönderfall av varje slag som behövs. Ordningen kräver kunskap om mellanstegen."
           },
           {
             "txt": "Ja, alfa måste alltid komma först.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Masstal och atomnummer säger bara hur många sönderfall av varje slag det blir sammanlagt, inte i vilken ordning. Den verkliga kedjan växlar mellan alfa och beta-minus beroende på vilka mellankärnor som bildas."
           },
           {
             "txt": "Ja, beta-minus måste alltid komma först.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Det finns ingen regel om att beta-minus kommer först. Slutresultatet blir detsamma oavsett ordning, och därför kan start och slut inte avslöja ordningen."
           }
         ],
         "manuellKomplettering": false,
@@ -115283,17 +115283,17 @@ window.BANK = [
           {
             "txt": "Bly-206.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "När en heliumkärna lämnar kärnan minskar masstalet med 4 och atomnumret med 2: 210 − 4 = 206 och 84 − 2 = 82, som är bly."
           },
           {
             "txt": "Bly-210.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Grundämnet stämmer, men masstalet har inte ändrats. Alfapartikeln har 4 nukleoner, så dotterkärnans masstal blir 4 lägre än 210."
           },
           {
             "txt": "Polonium-206.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Masstalet stämmer, men en kärna som förlorar 2 protoner byter grundämne. Atomnumret blir 84 − 2 = 82, och då är det inte längre polonium."
           }
         ],
         "manuellKomplettering": false,
@@ -115519,17 +115519,17 @@ window.BANK = [
           {
             "txt": "Aktiviteten minskar bara lite under brandvarnarens brukstid.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Brandvarnaren används i några år, vilket är en liten del av 432 år. Aktiviteten är därför nästan densamma hela tiden, och mätningen i varnaren blir stabil."
           },
           {
             "txt": "Strålningen försvinner efter ett år.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Ett år är mycket kortare än halveringstiden 432 år. Efter ett år finns nästan hela aktiviteten kvar."
           },
           {
             "txt": "Preparatet behöver aldrig bytas eftersom inga kärnor sönderfaller.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Kärnor sönderfaller hela tiden, annars skulle preparatet inte stråla alls. Det är den långa halveringstiden som gör att aktiviteten minskar långsamt."
           }
         ],
         "manuellKomplettering": false,
@@ -115687,17 +115687,17 @@ window.BANK = [
           {
             "txt": "Man måste känna till startmängden argon och hur mycket argon som har stannat kvar.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Åldern räknas ut från hur mycket argon som har bildats. Då måste man veta hur mycket argon som fanns från början och att inget har läckt ut eller tillkommit sedan dess."
           },
           {
             "txt": "Argonet får ha läckt ut utan att man känner till det.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Om argon har läckt ut ser det ut som att färre kärnor har sönderfallit, och provet verkar yngre än det är. Man måste kunna lita på att argonet har stannat kvar."
           },
           {
             "txt": "Allt argon får antas vara äldre än bergarten.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Argon som fanns innan bergarten bildades kommer inte från sönderfall i provet. Räknas det med blir åldern för hög, så startargonet måste kunna skiljas från det bildade."
           }
         ],
         "manuellKomplettering": false,
@@ -116134,17 +116134,17 @@ window.BANK = [
           {
             "txt": "Det finns så lite kol-14 kvar att bakgrund och små föroreningar får stor betydelse.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Efter många halveringstider finns mycket lite kol-14 kvar, och aktiviteten blir knappt större än bakgrundsstrålningen. Lite förorening med yngre kol ger då ett stort fel i åldern."
           },
           {
             "txt": "Halveringstiden ändras när kolet blir gammalt.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Halveringstiden är en egenskap hos kol-14-kärnan och är densamma oavsett hur gammalt provet är. Osäkerheten kommer från att så lite kol-14 finns kvar."
           },
           {
             "txt": "Kol-14 börjar bildas snabbare igen efter 50 000 år.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "I ett dött prov bildas inget nytt kol-14, eftersom det inte längre tas upp från luften. Mängden fortsätter att minska, och till slut är den för liten att mäta säkert."
           }
         ],
         "manuellKomplettering": false,
@@ -116935,17 +116935,17 @@ window.BANK = [
           {
             "txt": "Alfastrålning.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Med samma absorberade dos avgör viktfaktorn, \\(H=wD\\). Alfa har störst viktfaktor av de tre, större än neutronernas 10."
           },
           {
             "txt": "Gammastrålning.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Gammastrålning har viktfaktorn 1, den minsta av de tre. Samma absorberade dos ger då minst ekvivalent dos."
           },
           {
             "txt": "Neutronstrålning.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Neutronernas viktfaktor 10 är stor, men slå upp alfastrålningens viktfaktor i formelsamlingen. Den är ännu större, och med samma absorberade dos ger den största viktfaktorn störst ekvivalent dos."
           }
         ],
         "manuellKomplettering": false,
@@ -117372,17 +117372,17 @@ window.BANK = [
           {
             "txt": "Kortare tid, större avstånd och lämplig skyddsskärm.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Ju kortare tid, desto mindre dos. Dosen per timme avtar med avståndet i kvadrat, och en skärm tar upp en del av strålningen. Alla tre minskar dosen."
           },
           {
             "txt": "Längre tid, mindre avstånd och ingen skyddsskärm.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Alla tre ändringarna ökar dosen. Mer tid ger mer dos, mindre avstånd ger mycket högre dos per timme och utan skärm når all strålning fram. Vänd på varje åtgärd."
           },
           {
             "txt": "Endast att byta dosenhet från mSv till µSv.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Att byta enhet ändrar bara siffrorna, inte hur mycket strålning kroppen tar emot. 1 mSv och 1 000 µSv är samma dos."
           }
         ],
         "manuellKomplettering": false,
@@ -117568,17 +117568,17 @@ window.BANK = [
           {
             "txt": "Strålningen koncentreras till tumören och frisk vävnad kan återhämta sig mellan behandlingarna.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Strålningen riktas från olika håll så att dosen samlas i tumören. Frisk vävnad får mindre dos och hinner reparera en del skador mellan behandlingarna."
           },
           {
             "txt": "Strålningen kan inte jonisera frisk vävnad.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Joniserande strålning joniserar all vävnad den passerar, frisk som sjuk. Frisk vävnad skonas för att den får lägre dos och hinner återhämta sig mellan behandlingarna."
           },
           {
             "txt": "Tumören behandlas främst genom att värmas upp.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Den absorberade energin är för liten för att värma tumören märkbart. Strålningen skadar cellerna genom jonisation, till exempel genom att bryta DNA."
           }
         ],
         "manuellKomplettering": false,
@@ -118090,17 +118090,17 @@ window.BANK = [
           {
             "txt": "Alfapartiklarna avger sin energi tätt på en kort sträcka.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Samma absorberade dos betyder samma energi per kilogram. Alfapartiklarna lägger energin tätt längs korta spår, så enskilda celler träffas hårt och skadorna blir svårare att reparera."
           },
           {
             "txt": "Alfapartiklar har ingen laddning.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Alfapartiklar är laddade, +2e, och det är därför de joniserar så tätt. Det är den täta joniseringen som gör skadan större."
           },
           {
             "txt": "Samma absorberade dos betyder att alfa avger mer total energi per kg.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Absorberad dos i gray är just energi per kilogram, och här är den 4,0 mGy för båda. Skillnaden är hur tätt energin avges, inte hur mycket."
           }
         ],
         "manuellKomplettering": false,
@@ -140206,17 +140206,17 @@ window.BANK = [
           {
             "txt": "Uran-234, atomnummer 92.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Plutonium-238 avger en heliumkärna, \\({}^4_2\\mathrm{He}\\). Masstalet blir 238 − 4 = 234 och atomnumret 94 − 2 = 92, som är uran."
           },
           {
             "txt": "Uran-238, atomnummer 92.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Atomnumret 92 stämmer, men masstalet ändras också. Alfapartikeln tar med sig 2 protoner och 2 neutroner, alltså 4 nukleoner."
           },
           {
             "txt": "Plutonium-234, atomnummer 94.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Masstalet stämmer, men atomnumret måste minska med 2 eftersom alfapartikeln tar med sig 2 protoner. Med ett annat atomnummer är det ett annat grundämne."
           }
         ],
         "manuellKomplettering": false,
@@ -140349,17 +140349,17 @@ window.BANK = [
           {
             "txt": "Uran-235, atomnummer 92.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Kontrollera med bevarandelagarna: 239 = 235 + 4 och 94 = 92 + 2. Både masstal och laddning stämmer, och atomnummer 92 är uran."
           },
           {
             "txt": "Uran-239, atomnummer 92.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Uran är rätt grundämne, men masstalen måste ha samma summa före och efter. Med heliumkärnans 4 nukleoner blir det 239 + 4 nukleoner efter sönderfallet, vilket är 4 för mycket."
           },
           {
             "txt": "Plutonium-235, atomnummer 94.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Laddningen måste också stämma. Plutonium har 94 protoner, och 2 av dem följer med alfapartikeln. Dotterkärnan har alltså färre protoner och är inte plutonium."
           }
         ],
         "manuellKomplettering": false,
@@ -140403,17 +140403,17 @@ window.BANK = [
           {
             "txt": "Deras sammanlagda rörelsemängd måste vara noll.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Före sönderfallet är rörelsemängden noll, och den bevaras. Två rörelsemängder kan bara ha summan noll om de är lika stora och motsatt riktade."
           },
           {
             "txt": "De får alltid samma fart.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Partiklarna har olika massa. Med samma fart skulle urankärnan få mycket större rörelsemängd än alfapartikeln, och summan skulle inte bli noll. Det är rörelsemängden, inte farten, som är lika stor åt båda håll."
           },
           {
             "txt": "Endast den ena partikeln har rörelsemängd.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Om bara alfapartikeln fick rörelsemängd skulle systemets rörelsemängd ha ökat från noll. Urankärnan måste få lika stor rörelsemängd bakåt, som en rekyl."
           }
         ],
         "manuellKomplettering": false,
@@ -141608,17 +141608,17 @@ window.BANK = [
           {
             "txt": "Radon-222, atomnummer 86.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "När radium avger en alfapartikel går 2 protoner och 2 neutroner bort. Kvar blir en kärna med masstalet 222 och atomnumret 86, alltså radon."
           },
           {
             "txt": "Radon-226, atomnummer 86.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Du har bytt grundämne rätt men behållit masstalet. Alfapartikelns 4 nukleoner finns inte längre i dotterkärnan."
           },
           {
             "txt": "Radium-222, atomnummer 88.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Om bara masstalet minskar skulle kärnan ha förlorat 4 neutroner. En alfapartikel innehåller också 2 protoner, så atomnumret blir lägre och grundämnet ett annat."
           }
         ],
         "manuellKomplettering": false,
@@ -160498,17 +160498,17 @@ window.BANK = [
           {
             "txt": "En positron bildas och atomernas elektronantal skiljer sig med ett.",
             "ratt": true,
-            "kommentar": "Se förklaringen i facit."
+            "kommentar": "Positronen har en elektronmassa, och dotteratomen har en elektron mindre än moderatomen. Båda måste räknas bort när man jämför neutrala atomer."
           },
           {
             "txt": "Två positroner bildas alltid.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "Vid beta-plus bildas en enda positron. Den andra elektronmassan kommer från att dotteratomen har en elektron mindre än moderatomen."
           },
           {
             "txt": "Elektronens massa är dubbelt så stor i dotteratomen.",
             "ratt": false,
-            "kommentar": "Pröva sambandet för de givna villkoren."
+            "kommentar": "En elektron har alltid samma massa, i vilken atom den än finns. Det som skiljer är antalet: dotteratomen har en elektron färre, och dessutom bildas en positron."
           }
         ],
         "manuellKomplettering": false,
@@ -187505,22 +187505,22 @@ window.BANK = [
       {
         "txt": "Energin avges i en liten mängd levande vävnad nära källan.",
         "ratt": true,
-        "kommentar": "Se förklaringen i facit."
+        "kommentar": "Utanför kroppen stoppas alfapartiklarna av döda hudceller. Inne i kroppen hamnar de direkt i levande vävnad, och all energi avges i några få celler nära källan."
       },
       {
         "txt": "Alfapartiklar får högre energi inne i kroppen.",
         "ratt": false,
-        "kommentar": "Pröva sambandet för de givna villkoren."
+        "kommentar": "Alfapartiklarna får samma energi var källan än finns. Skillnaden är var energin avges: inne i kroppen i levande celler, utanför i döda hudceller."
       },
       {
         "txt": "Lungorna gör automatiskt källan mer radioaktiv.",
         "ratt": false,
-        "kommentar": "Pröva sambandet för de givna villkoren."
+        "kommentar": "Aktiviteten bestäms av kärnorna i ämnet och påverkas inte av var ämnet finns. Det är läget nära levande celler som gör strålningen farligare."
       },
       {
         "txt": "Alfastrålningen omvandlas till gamma.",
         "ratt": false,
-        "kommentar": "Pröva sambandet för de givna villkoren."
+        "kommentar": "Strålslaget ändras inte i kroppen. Alfapartiklar är farliga just för att de stannar på en kort sträcka, medan gamma skulle sprida energin över en större volym."
       }
     ],
     "ledtrad": "<p>Jämför vilka celler strålningen når utanför och inne i kroppen.</p>",

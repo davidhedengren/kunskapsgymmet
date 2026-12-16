@@ -64660,8 +64660,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett prisindex är 100 basåret och 124 ett senare år. Hur stor är prisökningen jämfört med basåret?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><div class=\"facit-matte\">\\[\\frac{124}{100}=1{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 %</p></div>",
+    "t": "<p>Ett index för priset på kaffe var 100 basåret och 124 ett senare år. Hur många procent hade kaffet blivit dyrare?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basåret har index 100, alltså 100 %</p><p>Index 124 betyder att priserna är 124 % av priserna basåret.</p><div class=\"facit-matte\">\\[124\\ \\%-100\\ \\%=24\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priserna har ökat med 24 %.</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
@@ -64673,13 +64673,14 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Basåret är 100. Hur många indexenheter över 100 ligger index 124?</p>",
+    "ledtrad": "<p>Hur många procent av basårets priser är index 124?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.05",
@@ -65425,7 +65426,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En indextabell visar:</p><table class='data'><tr><th>År</th><th>2000</th><th>2010</th><th>2020</th><th>2025</th></tr><tr><th>Index</th><td>100</td><td>118</td><td>136</td><td>150</td></tr></table><p>En biobiljett kostade 75 kr år 2000.</p><p>a) Vad skulle den kosta 2025 om priset följt index?<br>b) Det verkliga priset 2025 är 135 kr. Hur många procent högre är det än det indexjusterade priset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(75\\cdot150/100=\\)<strong>112,50 kr</strong>.</p></li></ol></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Jämför prisskillnaden med det indexjusterade priset.</p>\\[\\frac{135-112{,}50}{112{,}50}\\cdot100=20\\%.\\]<p><strong>Svar:</strong> 20 %.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">År 2000 har index 100, och år 2025 har index 150</p><p>Förändringsfaktorn är 1,50.</p></li><li><p class=\"facit-rubrik\">Priset ska ändras med samma faktor</p><div class=\"facit-matte\">\\[75\\cdot1{,}50=112{,}50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 112,50 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med det indexjusterade priset 112,50 kr</p><div class=\"facit-matte\">\\[135-112{,}50=22{,}50\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i procent av 112,50 kr</p><div class=\"facit-matte\">\\[\\frac{22{,}50}{112{,}50}=0{,}20=20\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det verkliga priset är 20 % högre.</p></div></div></div></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": true,
@@ -65443,7 +65444,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Använd index 150 som faktorn 1,50 i a. I b ska den verkliga skillnaden jämföras med det indexjusterade priset, inte med ursprungspriset.</p>",
+    "ledtrad": "<p>Index 150 betyder 150 % av priset år 2000. I b) är det indexjusterade priset jämförelsebas.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -65452,20 +65453,20 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En indextabell visar:</p><table class='data'><tr><th>År</th><th>2000</th><th>2010</th><th>2020</th><th>2025</th></tr><tr><th>Index</th><td>100</td><td>118</td><td>136</td><td>150</td></tr></table><p>En biobiljett kostade 75 kr år 2000.</p><p>Vad skulle den kosta 2025 om priset följt index?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(75\\cdot150/100=\\)<strong>112,50 kr</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">År 2000 har index 100, och år 2025 har index 150</p><p>Förändringsfaktorn är 1,50.</p></li><li><p class=\"facit-rubrik\">Priset ska ändras med samma faktor</p><div class=\"facit-matte\">\\[75\\cdot1{,}50=112{,}50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 112,50 kr</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Använd index 150 som faktorn 1,50 i a. I b ska den verkliga skillnaden jämföras med det indexjusterade priset, inte med ursprungspriset.</p>",
+        "ledtrad": "<p>Vilken förändringsfaktor ger index 150 jämfört med index 100?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En biobiljett kostar 135 kr. Om priset följt index skulle den ha kostat 112,50 kr.</p><p>Hur många procent högre är det verkliga priset?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Jämför prisskillnaden med det indexjusterade priset.</p>\\[\\frac{135-112{,}50}{112{,}50}\\cdot100=20\\%.\\]<p><strong>Svar:</strong> 20 %.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med det indexjusterade priset 112,50 kr</p><div class=\"facit-matte\">\\[135-112{,}50=22{,}50\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i procent av 112,50 kr</p><div class=\"facit-matte\">\\[\\frac{22{,}50}{112{,}50}=0{,}20=20\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det verkliga priset är 20 % högre.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Jämför skillnaden med 112,50 kr, inte med 135 kr.</p>",
+        "ledtrad": "<p>Jämför skillnaden med priset som följer index, inte med 135 kr.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -65480,7 +65481,8 @@ window.BANKMA1 = [
     "svarFormat": [
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.26",
@@ -65493,7 +65495,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Ett prisindex har basåret 2015 med index 100. År 2025 är index 143.</p><p>a) Hur många procent har prisnivån stigit sedan basåret?<br>b) En vara kostade 250 kr år 2015. Vad motsvarar det år 2025 om priset följt index?<br>c) En annan vara kostar 480 kr när index är 160. Vad kostade den vid basåret?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(143-100=43\\), alltså <strong>43 %</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(250\\cdot1{,}43=\\)<strong>357,50 kr</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{480}{1{,}60}=\\)<strong>300 kr</strong></p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index 143 betyder 143 % av prisnivån 2015</p><div class=\"facit-matte\">\\[143\\ \\%-100\\ \\%=43\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Prisnivån har stigit med 43 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn från 2015 till 2025 är 1,43</p><div class=\"facit-matte\">\\[250\\cdot1{,}43=357{,}50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 357,50 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset vid index 160 är 160 % av baspriset</p><div class=\"facit-matte\">\\[x\\cdot1{,}60=480\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,60 för att gå tillbaka till basåret</p><div class=\"facit-matte\">\\[x=\\frac{480}{1{,}60}=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 kr</p></div></div></div></div>",
     "familj": "Index och priser",
     "geogebra": false,
     "miniräknare": true,
@@ -65513,7 +65515,7 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Tolka 143 som 143 % av basnivån. I c behöver du arbeta baklänges från faktor 1,60.</p>",
+    "ledtrad": "<p>Index 143 betyder 143 % av basårets prisnivå. I c) går du baklänges.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -65522,30 +65524,30 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett prisindex har basåret 2015 med index 100. År 2025 är index 143.</p><p>Hur många procent har prisnivån stigit sedan basåret?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(143-100=43\\), alltså <strong>43 %</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index 143 betyder 143 % av prisnivån 2015</p><div class=\"facit-matte\">\\[143\\ \\%-100\\ \\%=43\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Prisnivån har stigit med 43 %.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Tolka 143 som 143 % av basnivån. I c behöver du arbeta baklänges från faktor 1,60.</p>",
+        "ledtrad": "<p>Jämför index 143 med basårets 100.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Ett prisindex har basåret 2015 med index 100. År 2025 är index 143.</p><p>En vara kostade 250 kr år 2015. Vad motsvarar det år 2025 om priset följt index?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(250\\cdot1{,}43=\\)<strong>357,50 kr</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn från 2015 till 2025 är 1,43</p><div class=\"facit-matte\">\\[250\\cdot1{,}43=357{,}50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 357,50 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Tolka 143 som 143 % av basnivån. I c behöver du arbeta baklänges från faktor 1,60.</p>",
+        "ledtrad": "<p>Vilken förändringsfaktor motsvarar index 143?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Ett prisindex har basåret 2015 med index 100. År 2025 är index 143.</p><p>En annan vara kostar 480 kr när index är 160. Vad kostade den vid basåret?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{480}{1{,}60}=\\)<strong>300 kr</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset vid index 160 är 160 % av baspriset</p><div class=\"facit-matte\">\\[x\\cdot1{,}60=480\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,60 för att gå tillbaka till basåret</p><div class=\"facit-matte\">\\[x=\\frac{480}{1{,}60}=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Tolka 143 som 143 % av basnivån. I c behöver du arbeta baklänges från faktor 1,60.</p>",
+        "ledtrad": "<p>Vilket pris gånger 1,60 blir 480 kr?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
@@ -65562,7 +65564,8 @@ window.BANKMA1 = [
       "numeriskt",
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "3.27",
@@ -67643,7 +67646,7 @@ window.BANKMA1 = [
     "poang": "0/3/0",
     "t": "<p>Mellan två år steg konsumentprisindex från 100 till 137, medan ett löneindex för samma period steg från 100 till 119.</p><p>a) En lön på 24 000 kr följde löneindex. Vad blev den nya lönen?<br>b) Har lönen ökat eller minskat i köpkraft? Motivera med en beräkning.<br>c) Hur många procent har köpkraften förändrats?</p>",
     "kgInstruktion": "Avrunda svaret i c) till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(24\\,000\\cdot1{,}19=\\)<strong>28 560 kr</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lönen steg med 19 % medan priserna steg med 37 %.</p></li><li><p>Priserna har alltså stigit snabbare än lönen, så <strong>köpkraften har minskat</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Köpkraften ges av kvoten mellan löneindex och prisindex:</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\frac{119}{137}\\approx0{,}869\\]</p></li></ol><p class=\"facit-svar\"><strong>Köpkraften har minskat med ungefär 13,1 %.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>En vanlig felräkning är att svara \\(37-19=18\\) procentenheter.</p></li><li><p>Det är skillnaden i index, inte den procentuella förändringen av köpkraften — den senare kräver att man dividerar indextalen.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Löneindex 119 ger förändringsfaktorn 1,19</p><div class=\"facit-matte\">\\[24\\,000\\cdot1{,}19=28\\,560\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 560 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lönerna steg med 19 %, men priserna med 37 %</p><p>För att köpa lika mycket som förut skulle lönen ha behövt öka med 37 %.</p></li><li><p class=\"facit-rubrik\">Jämför faktorerna</p><div class=\"facit-matte\">\\[\\frac{1{,}19}{1{,}37}\\approx0{,}87<1\\]</div><p>Lönen räcker till mindre än förut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Köpkraften har minskat.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Köpkraftens förändringsfaktor är löneindex delat med prisindex</p><div class=\"facit-matte\">\\[\\frac{119}{137}\\approx0{,}8686\\]</div></li><li><p class=\"facit-rubrik\">Det som saknas till 1 är minskningen</p><div class=\"facit-matte\">\\[1-0{,}8686=0{,}1314\\approx13{,}1\\ \\%\\]</div><p>Svaret är inte 37 − 19 = 18. Det är en skillnad i procentenheter, inte en förändring av köpkraften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Köpkraften har minskat med cirka 13,1 %.</p></div></div></div></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": true,
@@ -67684,7 +67687,7 @@ window.BANKMA1 = [
       true,
       false
     ],
-    "ledtrad": "<p>Köpkraft kan jämföras genom kvoten löneindex/prisindex. En skillnad i procentenheter mellan indexen är inte samma sak som procentuell förändring i köpkraft.</p>",
+    "ledtrad": "<p>Köpkraften jämförs genom att dela löneindex med prisindex. Skillnaden mellan indexen i procentenheter är inte förändringen av köpkraften.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -67693,38 +67696,39 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Mellan två år steg konsumentprisindex från 100 till 137, medan ett löneindex för samma period steg från 100 till 119.</p><p>En lön på 24 000 kr följde löneindex. Vad blev den nya lönen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(24\\,000\\cdot1{,}19=\\)<strong>28 560 kr</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Löneindex 119 ger förändringsfaktorn 1,19</p><div class=\"facit-matte\">\\[24\\,000\\cdot1{,}19=28\\,560\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 560 kr</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Köpkraft kan jämföras genom kvoten löneindex/prisindex. En skillnad i procentenheter mellan indexen är inte samma sak som procentuell förändring i köpkraft.</p>",
+        "ledtrad": "<p>Vilken förändringsfaktor motsvarar ett löneindex på 119?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Mellan två år steg konsumentprisindex från 100 till 137, medan ett löneindex för samma period steg från 100 till 119.</p><p>Har lönen ökat eller minskat i köpkraft? Motivera med en beräkning.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lönen steg med 19 % medan priserna steg med 37 %.</p></li><li><p>Priserna har alltså stigit snabbare än lönen, så <strong>köpkraften har minskat</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lönerna steg med 19 %, men priserna med 37 %</p><p>För att köpa lika mycket som förut skulle lönen ha behövt öka med 37 %.</p></li><li><p class=\"facit-rubrik\">Jämför faktorerna</p><div class=\"facit-matte\">\\[\\frac{1{,}19}{1{,}37}\\approx0{,}87<1\\]</div><p>Lönen räcker till mindre än förut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Köpkraften har minskat.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Köpkraft kan jämföras genom kvoten löneindex/prisindex. En skillnad i procentenheter mellan indexen är inte samma sak som procentuell förändring i köpkraft.</p>",
+        "ledtrad": "<p>Vilket index har ökat mest, lönen eller priserna?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Mellan två år steg konsumentprisindex från 100 till 137, medan ett löneindex för samma period steg från 100 till 119.</p><p>Hur många procent har köpkraften förändrats?</p>",
+        "t": "<p>Mellan två år steg konsumentprisindex från 100 till 137, medan ett löneindex för samma period steg från 100 till 119.</p><p>Med hur många procent har köpkraften minskat?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Köpkraften ges av kvoten mellan löneindex och prisindex:</p></li><li><p>\\[\\frac{119}{137}\\approx0{,}869\\]</p></li></ol><p class=\"facit-svar\"><strong>Köpkraften har minskat med ungefär 13,1 %.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>En vanlig felräkning är att svara \\(37-19=18\\) procentenheter.</p></li><li><p>Det är skillnaden i index, inte den procentuella förändringen av köpkraften — den senare kräver att man dividerar indextalen.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Köpkraftens förändringsfaktor är löneindex delat med prisindex</p><div class=\"facit-matte\">\\[\\frac{119}{137}\\approx0{,}8686\\]</div></li><li><p class=\"facit-rubrik\">Det som saknas till 1 är minskningen</p><div class=\"facit-matte\">\\[1-0{,}8686=0{,}1314\\approx13{,}1\\ \\%\\]</div><p>Svaret är inte 37 − 19 = 18. Det är en skillnad i procentenheter, inte en förändring av köpkraften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Köpkraften har minskat med cirka 13,1 %.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Köpkraft kan jämföras genom kvoten löneindex/prisindex. En skillnad i procentenheter mellan indexen är inte samma sak som procentuell förändring i köpkraft.</p>",
+        "ledtrad": "<p>Dela lönens förändringsfaktor med prisernas.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.74",
@@ -67736,8 +67740,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett index är 100 år 2020 och 115 år 2025. Hur många procent högre är nivån 2025 än basåret?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><div class=\"facit-matte\">\\[\\frac{115}{100}=1{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
+    "t": "<p>Ett index för antalet resenärer med stadens bussar var 100 år 2020 och 115 år 2025. Hur många procent fler resenärer var det år 2025 än år 2020?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">År 2020 är basår med index 100</p><p>Index 115 år 2025 betyder 115 % av antalet resenärer år 2020.</p><div class=\"facit-matte\">\\[115\\ \\%-100\\ \\%=15\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det var 15 % fler resenärer år 2025.</p></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": false,
@@ -67748,13 +67752,14 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>När basåret är 100 visar skillnaden mellan 115 och 100 direkt förändringen i procent.</p>",
+    "ledtrad": "<p>Vilket år är basår? Hur många procent över 100 ligger index 115?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.75",
@@ -67766,7 +67771,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett kulturpris var 40 000 kr när ett prisindex var 120. Flera år senare är priset 108 000 kr och index 330. Har prissumman ungefär följt index? Motivera med beräkning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Indexets förändringsfaktor är</p><div class=\"facit-matte\">\\[330/120=2{,}75\\].</div></div></li><li><p>Om prissumman följt index exakt skulle den blivit \\(40\\,000\\cdot2{,}75=110\\,000\\) kr.</p></li><li><p>Det faktiska beloppet 108 000 kr är ungefär \\(1{,}8\\%\\) lägre än 110 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, prissumman har följt index ganska nära, men inte exakt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Indexets förändringsfaktor</p><div class=\"facit-matte\">\\[\\frac{330}{120}=2{,}75\\]</div></li><li><p class=\"facit-rubrik\">Prissumman om den hade följt index</p><div class=\"facit-matte\">\\[40\\,000\\cdot2{,}75=110\\,000\\]</div></li><li><p class=\"facit-rubrik\">Jämför med den verkliga prissumman</p><div class=\"facit-matte\">\\[\\begin{aligned}&110\\,000-108\\,000=2\\,000\\\\&\\frac{2\\,000}{110\\,000}\\approx0{,}018=1{,}8\\ \\%\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, ungefär. Prissumman är cirka 1,8 % lägre än om den hade följt index.</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
@@ -67785,7 +67790,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.76",
@@ -67797,25 +67803,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En vara kostade 240 kr när index var 100. Vad motsvarar priset vid index 128 om priset följer index?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><div class=\"facit-matte\">\\[240\\cdot\\frac{128}{100}=307{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 307,20 kr</p></div>",
+    "t": "<p>En hockeyklubba kostade 240 kr när ett prisindex för sportartiklar var 100. Vad kostar klubban när indexet är 128, om priset har följt indexet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index 128 ger förändringsfaktorn 1,28</p><p>Priset ska bli 128 % av priset vid index 100.</p></li><li><p class=\"facit-rubrik\">Multiplicera det gamla priset med faktorn</p><div class=\"facit-matte\">\\[240\\cdot1{,}28=307{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 307,20 kr</p></div>",
     "familj": "Index och priser",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "307.20",
+    "rättSvar": 307.2,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Index 128 betyder 128 % av basårets pris, alltså en faktor 1,28.</p>",
+    "ledtrad": "<p>Hur många procent av det gamla priset ska det nya priset vara?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.77",
@@ -69120,7 +69128,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Två indextabeller använder olika basår.</p><table class='data'><tr><th>Basår 1990</th><th>1990</th><th>2000</th><th>2010</th></tr><tr><th>Index</th><td>100</td><td>132</td><td>165</td></tr></table><table class='data'><tr><th>Basår 2010</th><th>2010</th><th>2020</th><th>2025</th></tr><tr><th>Index</th><td>100</td><td>118</td><td>126</td></tr></table><p>En lön är 42 000 kr år 2025. Vilken lön år 2000 motsvarar samma köpkraft enligt tabellerna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Först tillbaka till 2010: \\(\\frac{42000}{1{,}26}\\approx33333{,}33\\) kr.</p></li><li><div class=\"facit-berakning\"><p>I första tabellen är faktorn 2000→2010</p><div class=\"facit-matte\">\\[\\frac{165}{132}=1{,}25\\].</div></div></li><li><p>\\(\\frac{33333{,}33}{1{,}25}\\approx\\)<strong>26 667 kr</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå tillbaka från 2025 till 2010 med den andra tabellen</p><p>År 2010 har index 100 och 2025 index 126.</p><div class=\"facit-matte\">\\[\\frac{42\\,000}{1{,}26}\\approx33\\,333\\]</div></li><li><p class=\"facit-rubrik\">Gå från 2010 till 2000 med den första tabellen</p><div class=\"facit-matte\">\\[\\frac{165}{132}=1{,}25\\]</div><p>Lönen år 2000 gånger 1,25 ska bli lönen år 2010.</p></li><li><p class=\"facit-rubrik\">Dela med 1,25</p><div class=\"facit-matte\">\\[\\frac{33\\,333}{1{,}25}\\approx26\\,667\\]</div><p>Räkna med hela kvoten 42 000/1,26 och avrunda först på slutet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 26 667 kr</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
@@ -69137,7 +69145,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.110",
@@ -69149,8 +69158,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett pris är 540 kr när index är 120. Vad skulle priset vara vid index 100 om priset följer index exakt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><div class=\"facit-matte\">\\[\\frac{540}{1{,}20}=450\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 kr</p></div>",
+    "t": "<p>En hotellnatt kostar 540 kr. Prisindex för hotell är då 120, med index 100 basåret. Vad kostade natten basåret, om priset har följt indexet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset i dag är 120 % av priset basåret</p><div class=\"facit-matte\">\\[x\\cdot1{,}20=540\\]</div></li><li><p class=\"facit-rubrik\">Dela med förändringsfaktorn för att gå baklänges</p><div class=\"facit-matte\">\\[x=\\frac{540}{1{,}20}=450\\]</div><p>Kontroll: 450 · 1,20 = 540.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 kr</p></div>",
     "familj": "Index och priser",
     "geogebra": false,
     "miniräknare": true,
@@ -69161,13 +69170,15 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>540 kr motsvarar 120 % av baspriset. Vilket pris motsvarar då 100 %?</p>",
+    "ledtrad": "<p>Vilket pris gånger 1,20 blir 540 kr?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.111",
@@ -74049,8 +74060,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Basårets värde är 200 och årets värde är 230. Beräkna index när basåret har index 100.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Basåret ska motsvara index 100.</p></li><li><p>Därför jämförs det aktuella värdet med basvärdet:</p></li><li><p>\\[\\text{index}=\\frac{230}{200}\\cdot100=115.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(115\\).</p></div></div>",
+    "t": "<p>Ett busskort kostade 200 kr basåret och kostar 230 kr i år. Beräkna ett prisindex för busskortet i år, när basåret har index 100.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index är priset i procent av priset basåret</p><div class=\"facit-matte\">\\[\\text{index}=\\frac{\\text{pris i år}}{\\text{pris basåret}}\\cdot100\\]</div></li><li><p class=\"facit-rubrik\">Sätt in priserna för busskortet</p><div class=\"facit-matte\">\\[\\frac{230}{200}\\cdot100=1{,}15\\cdot100=115\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Indexet är 115.</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
@@ -74062,13 +74073,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Index jämför årets värde med basvärdet. Bilda kvoten 230/200 och skala den till basindex 100.</p>",
+    "ledtrad": "<p>Hur många procent av priset basåret är 230 kr?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.226",
@@ -74080,8 +74092,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Basårets värde är 400 och årets värde är 360. Beräkna index när basåret har index 100.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Basåret ska motsvara index 100.</p></li><li><p>Därför jämförs det aktuella värdet med basvärdet:</p></li><li><p>\\[\\text{index}=\\frac{360}{400}\\cdot100=90.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(90\\).</p></div></div>",
+    "t": "<p>En skola hade 400 elever basåret och har 360 elever i år. Beräkna ett index för antalet elever i år, när basåret har index 100.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför antalet elever i år med antalet basåret</p><div class=\"facit-matte\">\\[\\frac{360}{400}=0{,}90\\]</div></li><li><p class=\"facit-rubrik\">Basåret ska ha index 100, så multiplicera med 100</p><div class=\"facit-matte\">\\[0{,}90\\cdot100=90\\]</div><p>Index under 100 visar att antalet elever har minskat, med 10 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Indexet är 90.</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
@@ -74093,13 +74105,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bilda kvoten mellan årets värde 360 och basvärdet 400 och uttryck den med basindex 100.</p>",
+    "ledtrad": "<p>Vilken andel av antalet elever basåret är 360 elever?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.227",
@@ -74111,8 +74124,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Basårets värde är 80. Ett senare år är index 125. Vilket är värdet det senare året?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><div class=\"facit-matte\">\\[80\\cdot\\frac{125}{100}=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
+    "t": "<p>En pizza kostade 80 kr basåret. Ett senare år är prisindex för restaurangmat 125. Vad kostar pizzan då, om priset har följt indexet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index 125 betyder 125 % av priset basåret</p><div class=\"facit-matte\">\\[80\\cdot1{,}25=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 kr</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
@@ -74124,13 +74137,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Index 125 betyder 125 % av basvärdet.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor motsvarar index 125?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.228",
@@ -74142,8 +74157,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Ett index är 110 ett år och 121 fem år senare. Hur många procent har nivån ökat mellan dessa två år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två index med en kvot: \\(\\frac{\\text{index}_2}{\\text{index}_1}\\)</p><div class=\"facit-matte\">\\[\\frac{121}{110}=1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 %</p></div>",
+    "t": "<p>Ett index för vattenavgiften i en kommun var 110 år 2019 och 121 år 2024. Hur många procent ökade vattenavgiften mellan 2019 och 2024?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med indexet år 2019, inte med 100</p><div class=\"facit-matte\">\\[\\frac{121}{110}=1{,}10\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,10 betyder en ökning med 10 %</p><p>Skillnaden 11 indexenheter är inte 11 %, eftersom 2019 inte har index 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avgiften ökade med 10 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": true,
@@ -74155,13 +74170,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skillnaden 11 indexenheter är inte automatiskt 11 %. Vilket av indextalen är jämförelsebas?</p>",
+    "ledtrad": "<p>Vilket år är jämförelsebas i frågan, och vilket index har det året?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.229",
@@ -74173,26 +74189,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde är 102 när index är 85. Vilket var värdet vid basåret, då index var 100?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><div class=\"facit-matte\">\\[\\frac{102}{0{,}85}=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120</p></div>",
+    "t": "<p>I en älv räknades 1 020 laxar år 2024. Ett index för antalet laxar har 2015 som basår, och år 2024 var indexet 85. Hur många laxar räknades år 2015?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index 85 betyder att antalet är 85 % av antalet 2015</p><div class=\"facit-matte\">\\[x\\cdot0{,}85=1\\,020\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,85</p><div class=\"facit-matte\">\\[x=\\frac{1\\,020}{0{,}85}=1\\,200\\]</div><p>Antalet laxar har minskat med 15 % sedan 2015.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 laxar</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 120,
+    "rättSvar": 1200,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Det kända värdet 102 motsvarar 85 % av basvärdet.</p>",
+    "ledtrad": "<p>Är antalet år 2024 större eller mindre än antalet 2015? Hur många procent av antalet 2015 är det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.230",
@@ -74204,26 +74221,27 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>I en indexserie har år A index 100 och år B index 115. Serien baseras om så att år B i stället får index 100. Vilket index får år A?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nytt basår: dela med det nya basårets index</p><div class=\"facit-matte\">\\[\\frac{100}{115}\\cdot100\\approx87{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 87,0</p></div>",
+    "t": "<p>Ett index för bensinpriset har basåret 2015, med index 100. År 2022 var indexet 115. Man byter basår till 2022, som då får index 100. Vilket index får år 2015?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet mellan åren ändras inte när basåret byts</p><p>Alla index delas med 115 och multipliceras med 100, så att 2022 får index 100.</p></li><li><p class=\"facit-rubrik\">Nytt index för 2015</p><div class=\"facit-matte\">\\[\\frac{100}{115}\\cdot100\\approx87{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Index cirka 87</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 87,
+    "rättSvar": 86.95652173913044,
     "tolerans": 0.1,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Basbyte ändrar alla indextal men inte förhållandet mellan de verkliga värdena. Jämför A med B.</p>",
+    "ledtrad": "<p>Vilket år har det högsta priset? Ska 2015 få ett index över eller under 100?</p>",
     "traningsniva": 4,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.231",
@@ -74234,26 +74252,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Basårets värde är 60. Ett senare år är index 120. Bestäm det senare årets värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><div class=\"facit-matte\">\\[60\\cdot\\frac{120}{100}=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72</p></div>",
+    "t": "<p>Ett museum hade 60 000 besökare år 2015. Ett index för antalet besökare har 2015 som basår. År 2025 är indexet 120. Hur många besökare hade museet år 2025?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index 120 betyder 20 % fler besökare än basåret</p><div class=\"facit-matte\">\\[60\\,000\\cdot1{,}20=72\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 000 besökare</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 72,
+    "rättSvar": 72000,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Översätt index 120 till förändringsfaktorn 1,20.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor motsvarar index 120?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.232",
@@ -74264,8 +74283,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde är 304 när index är 95. Bestäm basårets värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><div class=\"facit-matte\">\\[\\frac{304}{0{,}95}=320\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 320</p></div>",
+    "t": "<p>Ett datorspel kostar 304 kr när ett prisindex för spel är 95. Vad kostade spelet basåret, då indexet var 100, om priset har följt indexet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index 95 betyder att spelet kostar 95 % av priset basåret</p><div class=\"facit-matte\">\\[x\\cdot0{,}95=304\\]</div></li><li><p class=\"facit-rubrik\">Dela med förändringsfaktorn</p><div class=\"facit-matte\">\\[x=\\frac{304}{0{,}95}=320\\]</div><p>Spelet var dyrare basåret, vilket stämmer med att indexet är lägre än 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 320 kr</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
@@ -74277,13 +74296,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Index 95 betyder att det aktuella värdet är 95 % av basvärdet.</p>",
+    "ledtrad": "<p>Vilket pris gånger 0,95 blir 304 kr?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.233",
@@ -74294,8 +74315,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Ett index är 120 år 2018 och 150 år 2024. Hur många procent högre är nivån 2024 än 2018?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två index med en kvot: \\(\\frac{\\text{index}_2}{\\text{index}_1}\\)</p><div class=\"facit-matte\">\\[\\frac{150}{120}=1{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 % högre</p></div>",
+    "t": "<p>Ett index för priset på konsertbiljetter var 120 år 2018 och 150 år 2024. Hur många procent dyrare var biljetterna år 2024 än år 2018?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela indexet 2024 med indexet 2018</p><div class=\"facit-matte\">\\[\\frac{150}{120}=1{,}25\\]</div></li><li><p class=\"facit-rubrik\">Tolka förändringsfaktorn</p><p>Faktorn 1,25 betyder att biljetterna var 25 % dyrare. Skillnaden 30 indexenheter är inte 30 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Biljetterna var 25 % dyrare år 2024.</p></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": true,
@@ -74307,13 +74328,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Jämför 150 med 120 genom division, inte genom att bara ta skillnaden 30.</p>",
+    "ledtrad": "<p>Vilket år jämför du med? Dividera, subtrahera inte.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.234",
@@ -77124,8 +77146,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett prisindex har basåret 2010, där indexet är 100. År 2024 är indexet 118. Hur många procent har priserna ökat sedan basåret?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Basåret har värdet 100, så indexet 118 betyder 118 % av priserna basåret.</p></li><li><p>Förändringen är 18 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>18 %</strong></p></div></div>",
+    "t": "<p>Ett index för livsmedelspriser har basåret 2010, med index 100. År 2024 är indexet 118. Hur många procent har livsmedelspriserna ökat sedan 2010?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index 118 betyder 118 % av priserna år 2010</p><div class=\"facit-matte\">\\[118\\ \\%-100\\ \\%=18\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Livsmedelspriserna har ökat med 18 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": false,
@@ -77137,13 +77159,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Jämför indexet med 100. Hur många procent är skillnaden?</p>",
+    "ledtrad": "<p>Vilket index har basåret?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.456",
@@ -77155,8 +77178,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett prisindex har basåret 2010, där indexet är 100. År 2023 är indexet 135. Hur många procent har priserna ökat sedan basåret?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Basåret har värdet 100, så indexet 135 betyder 135 % av priserna basåret.</p></li><li><p>Förändringen är 35 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>35 %</strong></p></div></div>",
+    "t": "<p>Ett index för hyror i en stad har basåret 2010, med index 100. År 2023 är indexet 135. Med hur många procent har hyrorna stigit sedan 2010?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför index 135 med basårets 100</p><p>Hyrorna år 2023 är 135 % av hyrorna år 2010.</p><div class=\"facit-matte\">\\[135-100=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hyrorna har stigit med 35 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": false,
@@ -77168,13 +77191,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Jämför indexet med 100. Hur många procent är skillnaden?</p>",
+    "ledtrad": "<p>Hur långt över 100 ligger indexet år 2023?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.457",
@@ -77186,8 +77210,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett prisindex har basåret 2010, där indexet är 100. År 2021 är indexet 96. Hur många procent har priserna minskat sedan basåret?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Basåret har värdet 100, så indexet 96 betyder 96 % av priserna basåret.</p></li><li><p>Förändringen är 4 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4 %</strong></p></div></div>",
+    "t": "<p>Ett index för priset på tv-apparater har basåret 2010, med index 100. År 2021 är indexet 96. Hur många procent har priserna sjunkit sedan 2010?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index under 100 betyder att priserna har sjunkit</p><p>Index 96 betyder att tv-apparaterna kostar 96 % av vad de kostade 2010.</p><div class=\"facit-matte\">\\[100\\ \\%-96\\ \\%=4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priserna har sjunkit med 4 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": false,
@@ -77199,13 +77223,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Jämför indexet med 100. Hur många procent är skillnaden?</p>",
+    "ledtrad": "<p>Indexet är lägre än 100. Hur många procent saknas till 100?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.458",
@@ -77217,8 +77242,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett prisindex har basåret 2010, där indexet är 100. År 2025 är indexet 152. Hur många procent har priserna ökat sedan basåret?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Basåret har värdet 100, så indexet 152 betyder 152 % av priserna basåret.</p></li><li><p>Förändringen är 52 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>52 %</strong></p></div></div>",
+    "t": "<p>Ett byggkostnadsindex visar vad det kostar att bygga ett hus. Basåret är 2010, med index 100. År 2025 är indexet 152. Hur många procent har byggkostnaderna ökat sedan 2010?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen är det som ligger över 100</p><div class=\"facit-matte\">\\[152-100=52\\]</div><p>Att bygga ett hus kostar alltså 152 % av vad det kostade 2010.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Byggkostnaderna har ökat med 52 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": false,
@@ -77230,13 +77255,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Jämför indexet med 100. Hur många procent är skillnaden?</p>",
+    "ledtrad": "<p>Vad betyder index 152 jämfört med basårets 100?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.459",
@@ -77436,8 +77462,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett index ökade från 120 till 132. Hur många procent var ökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringen är 12 indexenheter.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Jämför med startvärdet:</p><div class=\"facit-matte\">\\[\\frac{12}{120}=0{,}1=10\\, \\%\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>10 %</strong></p></div></div>",
+    "t": "<p>Ett index för elpriset ökade från 120 till 132 under ett år. Hur många procent ökade elpriset?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elpriset ökade med 12 indexenheter</p><div class=\"facit-matte\">\\[132-120=12\\]</div></li><li><p class=\"facit-rubrik\">Jämför ökningen med startindexet 120</p><div class=\"facit-matte\">\\[\\frac{12}{120}=0{,}10=10\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elpriset ökade med 10 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": true,
@@ -77449,13 +77475,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Förändringen i indexenheter ska jämföras med startindexet, inte med 100.</p>",
+    "ledtrad": "<p>Vilket index ska ökningen jämföras med?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.465",
@@ -77467,8 +77494,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett index minskade från 250 till 240. Hur många procent var minskningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringen är 10 indexenheter.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Jämför med startvärdet:</p><div class=\"facit-matte\">\\[\\frac{10}{250}=0{,}04=4\\, \\%\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4 %</strong></p></div></div>",
+    "t": "<p>Ett index för priset på begagnade bilar minskade från 250 till 240 under ett halvår. Hur många procent minskade priserna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Indexet minskade med 10 enheter</p><div class=\"facit-matte\">\\[250-240=10\\]</div></li><li><p class=\"facit-rubrik\">Jämför minskningen med indexet före</p><div class=\"facit-matte\">\\[\\frac{10}{250}=0{,}04=4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priserna minskade med 4 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": false,
@@ -77480,13 +77507,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Förändringen i indexenheter ska jämföras med startindexet, inte med 100.</p>",
+    "ledtrad": "<p>Är 10 indexenheter samma sak som 10 % här?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.466",
@@ -77498,8 +77526,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett index ökade från 180 till 207. Hur många procent var ökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringen är 27 indexenheter.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Jämför med startvärdet:</p><div class=\"facit-matte\">\\[\\frac{27}{180}=0{,}15=15\\, \\%\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>15 %</strong></p></div></div>",
+    "t": "<p>Ett löneindex för undersköterskor ökade från 180 till 207 på sex år. Hur många procent ökade lönerna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor = nytt index / gammalt index</p><div class=\"facit-matte\">\\[\\frac{207}{180}=1{,}15\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 1,15 betyder en ökning med 15 %</p><p>Kontroll: ökningen 27 är 15 % av 180, eftersom 0,15 · 180 = 27.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lönerna ökade med 15 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": true,
@@ -77511,13 +77539,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Förändringen i indexenheter ska jämföras med startindexet, inte med 100.</p>",
+    "ledtrad": "<p>Dela det nya indexet med det gamla. Vad betyder faktorn?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.467",
@@ -77529,8 +77558,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett index ökade från 140 till 175. Hur många procent var ökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringen är 35 indexenheter.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Jämför med startvärdet:</p><div class=\"facit-matte\">\\[\\frac{35}{140}=0{,}25=25\\, \\%\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>25 %</strong></p></div></div>",
+    "t": "<p>Ett index för hyror i en kommun steg från 140 till 175 på tio år. Hur många procent steg hyrorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hyrorna steg med 35 indexenheter</p><div class=\"facit-matte\">\\[175-140=35\\]</div></li><li><p class=\"facit-rubrik\">Ökningen i procent av startindexet</p><div class=\"facit-matte\">\\[\\frac{35}{140}=0{,}25=25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hyrorna steg med 25 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "geogebra": false,
     "miniräknare": true,
@@ -77542,13 +77571,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Förändringen i indexenheter ska jämföras med startindexet, inte med 100.</p>",
+    "ledtrad": "<p>Hur stor del av 140 är ökningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.468",
@@ -77561,7 +77591,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad betyder det att ett prisindex är 100 ett visst år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Basåret får indexvärdet 100 och används som jämförelse.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Året är basår som andra år jämförs med.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Basåret är jämförelseåret</p><p>Priserna andra år anges i procent av priserna det året. Index 110 ett annat år betyder till exempel att priserna är 10 % högre än basåret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Året är basår, som andra år jämförs med.</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
@@ -77572,14 +77602,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Ett index jämför med ett basår som har värdet 100.</p>",
+    "ledtrad": "<p>Vad skulle index 110 ett annat år betyda jämfört med det året?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
     ],
-    "alternativ": [{"txt": "Året är basår som andra år jämförs med", "ratt": true}, {"txt": "Indexet kan inte förändras", "ratt": false, "kommentar": "Indexet kan ändras andra år."}, {"txt": "Priserna ökade med 100 % det året", "ratt": false, "kommentar": "Index 100 betyder inte en ökning med 100 %."}, {"txt": "Priserna var 100 kr det året", "ratt": false, "kommentar": "Ett index är inget pris i kronor."}]
+    "alternativ": [
+      {
+        "txt": "Året är basår som andra år jämförs med",
+        "ratt": true
+      },
+      {
+        "txt": "Indexet kan inte förändras",
+        "ratt": false,
+        "kommentar": "Indexet kan ändras andra år."
+      },
+      {
+        "txt": "Priserna ökade med 100 % det året",
+        "ratt": false,
+        "kommentar": "Index 100 betyder inte en ökning med 100 %."
+      },
+      {
+        "txt": "Priserna var 100 kr det året",
+        "ratt": false,
+        "kommentar": "Ett index är inget pris i kronor."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.469",
@@ -77592,7 +77643,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>KPI steg från 300 till 330. Vad betyder det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ökningen 30 jämförs med 300:</p><div class=\"facit-matte\">\\[\\frac{30}{300}=10\\, \\%\\]</div></div></li><li><p>KPI mäter en genomsnittlig prisutveckling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priserna har i genomsnitt ökat med 10 %.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">KPI mäter hur priserna i genomsnitt förändras</p><p>KPI står för konsumentprisindex.</p></li><li><p class=\"facit-rubrik\">Ökningen i procent av startvärdet 300</p><div class=\"facit-matte\">\\[\\frac{330-300}{300}=\\frac{30}{300}=0{,}10=10\\ \\%\\]</div><p>Ökningen är inte 30 %. 300 är inte basårets index 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priserna har i genomsnitt ökat med 10 %.</p></div>",
     "familj": "Index och priser",
     "geogebra": false,
     "miniräknare": true,
@@ -77603,14 +77654,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Ett index jämför med ett basår som har värdet 100.</p>",
+    "ledtrad": "<p>Jämför ökningen med 300, inte med 100.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
     ],
-    "alternativ": [{"txt": "Priserna har ökat med 30 %", "ratt": false, "kommentar": "Ökningen är 30 indexenheter, men 30/300 = 10 %."}, {"txt": "Alla varor har blivit 30 kr dyrare", "ratt": false, "kommentar": "Ett index är inga kronor. Det visar en genomsnittlig procentuell ökning."}, {"txt": "Priserna har i genomsnitt ökat med 10 %", "ratt": true}, {"txt": "Lönerna har ökat med 10 %", "ratt": false, "kommentar": "KPI mäter priser, inte löner."}]
+    "alternativ": [
+      {
+        "txt": "Priserna har ökat med 30 %",
+        "ratt": false,
+        "kommentar": "Ökningen är 30 indexenheter, men 30/300 = 10 %."
+      },
+      {
+        "txt": "Alla varor har blivit 30 kr dyrare",
+        "ratt": false,
+        "kommentar": "Ett index är inga kronor. Det visar en genomsnittlig procentuell ökning."
+      },
+      {
+        "txt": "Priserna har i genomsnitt ökat med 10 %",
+        "ratt": true
+      },
+      {
+        "txt": "Lönerna har ökat med 10 %",
+        "ratt": false,
+        "kommentar": "KPI mäter priser, inte löner."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.470",
@@ -77623,7 +77695,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett index för bostadspriser är 250 år 2024 med basåret 2000. Vad betyder det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Index 250 jämfört med 100 betyder 250 % av basårets nivå, alltså 2,5 gånger så höga priser (en ökning med 150 %).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bostadspriserna är 2,5 gånger så höga som år 2000.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index 250 betyder 250 % av bostadspriserna år 2000</p><div class=\"facit-matte\">\\[\\frac{250}{100}=2{,}5\\]</div><p>Priserna är 2,5 gånger så höga. Det är en ökning med 150 %, inte 250 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bostadspriserna är 2,5 gånger så höga som år 2000.</p></div>",
     "familj": "Tolka och beräkna index",
     "geogebra": false,
     "miniräknare": true,
@@ -77634,14 +77706,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Ett index jämför med ett basår som har värdet 100.</p>",
+    "ledtrad": "<p>Hur många gånger större än 100 är 250?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna och tolka index"
     ],
-    "alternativ": [{"txt": "En bostad kostar 250 000 kr", "ratt": false, "kommentar": "Ett index är inget pris i kronor."}, {"txt": "Bostadspriserna är 2,5 gånger så höga som år 2000", "ratt": true}, {"txt": "Bostadspriserna har ökat med 250 %", "ratt": false, "kommentar": "Index 250 betyder att priserna är 250 % av basårets, alltså en ökning med 150 %."}, {"txt": "Priserna har ökat med 2,5 %", "ratt": false, "kommentar": "Index 250 betyder att priserna är 2,5 gånger så höga, alltså en ökning med 150 %."}]
+    "alternativ": [
+      {
+        "txt": "En bostad kostar 250 000 kr",
+        "ratt": false,
+        "kommentar": "Ett index är inget pris i kronor."
+      },
+      {
+        "txt": "Bostadspriserna är 2,5 gånger så höga som år 2000",
+        "ratt": true
+      },
+      {
+        "txt": "Bostadspriserna har ökat med 250 %",
+        "ratt": false,
+        "kommentar": "Index 250 betyder att priserna är 250 % av basårets, alltså en ökning med 150 %."
+      },
+      {
+        "txt": "Priserna har ökat med 2,5 %",
+        "ratt": false,
+        "kommentar": "Index 250 betyder att priserna är 2,5 gånger så höga, alltså en ökning med 150 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.535",
@@ -77655,7 +77748,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Konsumentprisindex (KPI) var 106,5 år 2020 och 125,6 år 2023. En persons månadslön var 32 000 kr år 2020 och 35 500 kr år 2023.</p><p>Med hur många procent har reallönen förändrats?</p>",
     "kgInstruktion": "Avrunda till en decimal. En minskning skrivs som ett negativt tal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lönen har ökat med faktorn \\(\\frac{35\\,500}{32\\,000}\\approx1{,}1094\\), alltså cirka 10,9 %.</p></li><li><p>Priserna har ökat med faktorn \\(\\frac{125{,}6}{106{,}5}\\approx1{,}1793\\), alltså cirka 17,9 %.</p></li><li><p>Reallönen, alltså vad lönen räcker till, har förändrats med faktorn</p></li><li><p>\\[\\frac{1{,}1094}{1{,}1793}\\approx0{,}941,\\]</p></li><li><p>alltså en minskning med cirka 5,9 %.</p></li><li><p>Det är fel att bara subtrahera 10,9 % − 17,9 % \\(=-7{,}0\\) %.</p></li><li><p>Förändringsfaktorerna ska divideras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(-5{,}9\\) %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lönens förändringsfaktor</p><div class=\"facit-matte\">\\[\\frac{35\\,500}{32\\,000}\\approx1{,}1094\\]</div></li><li><p class=\"facit-rubrik\">Prisernas förändringsfaktor enligt KPI</p><div class=\"facit-matte\">\\[\\frac{125{,}6}{106{,}5}\\approx1{,}1793\\]</div></li><li><p class=\"facit-rubrik\">Reallönens förändringsfaktor: dela lönens faktor med prisernas</p><div class=\"facit-matte\">\\[\\frac{1{,}1094}{1{,}1793}\\approx0{,}941\\]</div></li><li><p class=\"facit-rubrik\">Det som saknas till 1 är minskningen</p><div class=\"facit-matte\">\\[1-0{,}941=0{,}059\\approx5{,}9\\ \\%\\]</div><p>Lönen räcker till cirka 5,9 % mindre. Det är fel att subtrahera 10,9 % − 17,9 % = −7,0 %, eftersom förändringsfaktorerna ska delas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reallönen har förändrats med cirka \\(-5{,}9\\) %, alltså minskat med 5,9 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "formaga": [
       "problemlösning",
@@ -77672,7 +77765,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "rättSvar": -5.9,
     "tolerans": 0.1,
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.536",
@@ -77684,8 +77778,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Ett prisindex för en varugrupp har basåret 2010 (index 100). År 2024 är indexet 138.</p><p>En vara i gruppen kostade 45 kr år 2010 och har följt indexet. Vad kostar den år 2024?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Index 138 betyder att priserna är \\(\\frac{138}{100}=1{,}38\\) gånger så höga som basåret.</p></li><li><p>\\(45\\cdot1{,}38=62{,}10\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62,10 kr</p></div>",
+    "t": "<p>Ett prisindex för glass har basåret 2010, med index 100. År 2024 är indexet 138. En strut kostade 45 kr år 2010 och har följt indexet. Vad kostar struten år 2024?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index 138 betyder 138 % av priset 2010</p><p>Förändringsfaktorn är 1,38.</p></li><li><p class=\"facit-rubrik\">Multiplicera priset 2010 med faktorn</p><div class=\"facit-matte\">\\[45\\cdot1{,}38=62{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62,10 kr</p></div>",
     "familj": "Tolka och beräkna index",
     "formaga": [
       "procedur"
@@ -77693,14 +77787,15 @@ window.BANKMA1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Hur många gånger högre än basårets priser är priserna när indexet är 138?</p>",
+    "ledtrad": "<p>Hur många gånger högre är priserna när indexet är 138?</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 62.1,
     "tolerans": 0.01,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.545",
@@ -77713,7 +77808,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ett prisindex har basåret 2015 (index 100). År 2020 var indexet 112 och år 2024 var det 140.</p><p>Statistikmyndigheten byter basår till 2020, som då får index 100. Vilket index får år 2024 med det nya basåret?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Det som ska bevaras är förhållandet mellan priserna åren 2024 och 2020:</p><div class=\"facit-matte\">\\[\\frac{140}{112}=1{,}25\\].</div></div></li><li><div class=\"facit-berakning\"><p>Med 2020 som 100 blir 2024</p><div class=\"facit-matte\">\\[1{,}25\\cdot100=125\\].</div></div></li><li><div class=\"facit-berakning\"><p>Fel svar vore</p><div class=\"facit-matte\">\\[140-12=128\\].</div></div></li><li><p>Indexenheter kan inte subtraheras rakt av när basen byts.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 125</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet mellan priserna 2024 och 2020 ska vara kvar</p><div class=\"facit-matte\">\\[\\frac{140}{112}=1{,}25\\]</div></li><li><p class=\"facit-rubrik\">Med 2020 som 100 blir indexet för 2024</p><div class=\"facit-matte\">\\[1{,}25\\cdot100=125\\]</div></li><li><p class=\"facit-rubrik\">Vanligt fel: att flytta alla index lika många enheter</p><p>Indexet 2020 sjunker 12 enheter, från 112 till 100. Att dra 12 från 140 ger 128, vilket är fel. Indexen ska delas med 1,12, inte minskas med 12.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Index 125</p></div>",
     "familj": "Index och priser",
     "formaga": [
       "begrepp",
@@ -77728,7 +77823,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 125,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.471",
@@ -152054,8 +152150,8 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>Tabellen visar ett prisindex. Hur många procent steg priset från 2023 till 2025?</p><table style=\"border-collapse:collapse;width:100%;max-width:420px\"><thead><tr><th style=\"padding:7px;border:1px solid #8192a3\">År</th><th style=\"padding:7px;border:1px solid #8192a3\">Index</th></tr></thead><tbody><tr><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">2023</td><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">160</td></tr><tr><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">2025</td><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">178</td></tr></tbody></table>",
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Jämför ökningen med startårets index.</strong></p><div class=\"facit-matte\">\\[\\frac{178-160}{160}\\cdot100=11{,}25\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 11,25 %.</p></div>",
-    "ledtrad": "<p>År 2023 är jämförelseåret i just den här frågan.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset steg med 18 indexenheter</p><div class=\"facit-matte\">\\[178-160=18\\]</div></li><li><p class=\"facit-rubrik\">Jämför med indexet år 2023</p><div class=\"facit-matte\">\\[\\frac{18}{160}=0{,}1125=11{,}25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset steg med 11,25 %.</p></div>",
+    "ledtrad": "<p>Vilket års index är 100 % i den här jämförelsen?</p>",
     "rättSvar": 11.25,
     "svarFormat": "numeriskt",
     "svarstyp": "numeriskt",
@@ -152068,7 +152164,8 @@ window.BANKMA1 = [
     },
     "svarEnhet": "%",
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Procent och modeller"
+    "familjTidigare": "Procent och modeller",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "8.12",
@@ -157557,7 +157654,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Diagrammet visar ett prisindex med basåret 2020.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"280\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Linjediagram över ett prisindex: 100 år 2020 och 116 år 2024.\"><title>Linjediagram över ett prisindex: 100 år 2020 och 116 år 2024.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"372.0\" y2=\"225.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">90</text><line x1=\"62.0\" y1=\"194.2\" x2=\"372.0\" y2=\"194.2\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"198.2\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">95</text><line x1=\"62.0\" y1=\"163.3\" x2=\"372.0\" y2=\"163.3\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"167.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">100</text><line x1=\"62.0\" y1=\"132.5\" x2=\"372.0\" y2=\"132.5\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"136.5\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">105</text><line x1=\"62.0\" y1=\"101.7\" x2=\"372.0\" y2=\"101.7\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"105.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">110</text><line x1=\"62.0\" y1=\"70.8\" x2=\"372.0\" y2=\"70.8\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"74.8\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">115</text><line x1=\"62.0\" y1=\"40.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">120</text><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"62.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2020</text><line x1=\"139.5\" y1=\"225.0\" x2=\"139.5\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"139.5\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2021</text><line x1=\"217.0\" y1=\"225.0\" x2=\"217.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"217.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2022</text><line x1=\"294.5\" y1=\"225.0\" x2=\"294.5\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"294.5\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2023</text><line x1=\"372.0\" y1=\"225.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"372.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2024</text><line x1=\"62.0\" y1=\"225.0\" x2=\"380.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"62.0,163.3 139.5,151.0 217.0,114.0 294.5,83.2 372.0,64.7\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\"/><circle cx=\"62.0\" cy=\"163.3\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"66.0\" y=\"174.3\" width=\"29.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"70.0\" y=\"185.3\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">100</text><circle cx=\"139.5\" cy=\"151.0\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"217.0\" cy=\"114.0\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"294.5\" cy=\"83.2\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"372.0\" cy=\"64.7\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"338.4\" y=\"43.7\" width=\"29.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"364.0\" y=\"54.7\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">116</text><text x=\"372.0\" y=\"261.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">år</text><text x=\"58.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">index</text></svg></span><p>Hur många procent har priserna ökat från 2020 till 2024?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><p>Läs av index 2024 i diagrammet.</p><div class=\"facit-matte\">\\[\\frac{116}{100}=1{,}16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av index för 2024 i diagrammet</p><p>Stapeln för 2024 når 116. År 2020 har index 100.</p></li><li><p class=\"facit-rubrik\">Ökningen är det som ligger över 100</p><div class=\"facit-matte\">\\[116-100=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priserna har ökat med 16 %.</p></div>",
     "familj": "Tolka och beräkna index",
     "formaga": [
       "begrepp"
@@ -157568,11 +157665,12 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Basåret har index 100.</p>",
+    "ledtrad": "<p>Vilket index har 2024? Jämför med basårets 100.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 16,
-    "tolerans": 0.05
+    "tolerans": 0.05,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.633",
@@ -157585,7 +157683,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Diagrammet visar ett index för bostadspriser med basåret 2015.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"250\" viewBox=\"0 0 370 250\" role=\"img\" aria-label=\"Stapeldiagram över bostadsprisindex: 100 år 2015, 128 år 2019, 158 år 2022 och 165 år 2025.\"><title>Stapeldiagram över bostadsprisindex: 100 år 2015, 128 år 2019, 158 år 2022 och 165 år 2025.</title><rect x=\"1\" y=\"1\" width=\"368\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"350.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">index</text><rect x=\"85\" y=\"120.4\" width=\"40\" height=\"89.6\" rx=\"3\" fill=\"#2f7d4a\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2015</text><rect x=\"89.3\" y=\"100.4\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"112.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">100</text><rect x=\"155\" y=\"95.3\" width=\"40\" height=\"114.7\" rx=\"3\" fill=\"#2f7d4a\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2019</text><rect x=\"159.3\" y=\"75.3\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"87.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">128</text><rect x=\"225\" y=\"68.4\" width=\"40\" height=\"141.6\" rx=\"3\" fill=\"#2f7d4a\" opacity=\"0.85\"/><text x=\"245.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2022</text><rect x=\"229.3\" y=\"48.4\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"245.0\" y=\"60.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">158</text><rect x=\"295\" y=\"62.2\" width=\"40\" height=\"147.8\" rx=\"3\" fill=\"#2f7d4a\" opacity=\"0.85\"/><text x=\"315.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2025</text><rect x=\"299.3\" y=\"42.2\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"315.0\" y=\"54.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">165</text></svg></span><p>Hur många procent dyrare var bostäderna 2025 än 2015?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><p>Läs av index 2025 i diagrammet.</p><div class=\"facit-matte\">\\[\\frac{165}{100}=1{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av index för 2025</p><p>Index 2025 är 165, och basåret 2015 har index 100.</p></li><li><p class=\"facit-rubrik\">Index 165 betyder 165 % av priset 2015</p><div class=\"facit-matte\">\\[165\\ \\%-100\\ \\%=65\\ \\%\\]</div><p>Värdena för 2019 och 2022 behövs inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bostäderna var 65 % dyrare 2025.</p></div>",
     "familj": "Tolka och beräkna index",
     "formaga": [
       "begrepp"
@@ -157596,11 +157694,12 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Jämför med basårets index 100.</p>",
+    "ledtrad": "<p>Vilka två år jämför frågan? Vilket av dem är basår?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 65,
-    "tolerans": 0.05
+    "tolerans": 0.05,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.634",
@@ -157613,7 +157712,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En biobiljett kostade 110 kr år 2018. Tabellen visar ett prisindex.</p><table class=\"data\"><tbody><tr><th>År</th><td>2018</td><td>2025</td></tr><tr><th>Index</th><td>105</td><td>126</td></tr></tbody></table><p>Vad borde biljetten kosta år 2025 om priset har följt indexet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset ändras i samma proportion som indexet</p><div class=\"facit-matte\">\\[110\\cdot\\frac{126}{105}=132\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 132 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Indexets förändringsfaktor från 2018 till 2025</p><div class=\"facit-matte\">\\[\\frac{126}{105}=1{,}2\\]</div></li><li><p class=\"facit-rubrik\">Priset ska ändras med samma faktor</p><div class=\"facit-matte\">\\[110\\cdot1{,}2=132\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 132 kr</p></div>",
     "familj": "Index och priser",
     "formaga": [
       "procedur"
@@ -157624,12 +157723,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Priset ska förändras med samma faktor som indexet.</p>",
+    "ledtrad": "<p>Med vilken faktor har indexet ändrats? År 2018 har inte index 100.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 132,
     "tolerans": 0.5,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.635",
@@ -157642,7 +157742,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Diagrammet visar ett löneindex och konsumentprisindex (KPI) med basåret 2020.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"250\" viewBox=\"0 0 370 250\" role=\"img\" aria-label=\"Stapeldiagram: löneindex 100 år 2020 och 118 år 2025, KPI 100 år 2020 och 123 år 2025.\"><title>Stapeldiagram: löneindex 100 år 2020 och 118 år 2025, KPI 100 år 2020 och 123 år 2025.</title><rect x=\"1\" y=\"1\" width=\"368\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"350.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">index</text><rect x=\"85\" y=\"89.8\" width=\"40\" height=\"120.2\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">lön 2020</text><rect x=\"89.3\" y=\"69.8\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"81.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">100</text><rect x=\"155\" y=\"68.2\" width=\"40\" height=\"141.8\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">lön 2025</text><rect x=\"159.3\" y=\"48.2\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"60.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">118</text><rect x=\"225\" y=\"89.8\" width=\"40\" height=\"120.2\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"245.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">KPI 2020</text><rect x=\"229.3\" y=\"69.8\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"245.0\" y=\"81.8\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">100</text><rect x=\"295\" y=\"62.2\" width=\"40\" height=\"147.8\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"315.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">KPI 2025</text><rect x=\"299.3\" y=\"42.2\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"315.0\" y=\"54.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">123</text></svg></span><p>Vad har hänt med vad lönen räcker till, alltså reallönen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{1{,}18}{1{,}23}\\approx0{,}96\\]</div></li><li><p>Priserna har stigit mer än lönerna, så reallönen har minskat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reallönen har minskat.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av indexen för 2025</p><p>Löneindex 118 och KPI 123. Lönerna har ökat med 18 % och priserna med 23 %.</p></li><li><p class=\"facit-rubrik\">Reallönen: dela lönens faktor med prisernas</p><div class=\"facit-matte\">\\[\\frac{1{,}18}{1{,}23}\\approx0{,}96<1\\]</div><p>Priserna har stigit mer än lönerna. Lönen räcker till ungefär 4 % mindre än 2020.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reallönen har minskat.</p></div>",
     "familj": "Procentuell förändring av index",
     "formaga": [
       "begrepp"
@@ -157653,7 +157753,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Jämför hur mycket lönerna och priserna har ökat.</p>",
+    "ledtrad": "<p>Vilket har ökat mest sedan 2020, lönerna eller priserna?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -157678,7 +157778,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Indexen räcker för en jämförelse."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.636",
@@ -157691,7 +157792,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En liter mjölk kostade 12,50 kr basåret och kostar nu 16,25 kr. Beräkna mjölkens prisindex i dag om basåret har index 100.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><div class=\"facit-matte\">\\[\\frac{16{,}25}{12{,}50}\\cdot100=130\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 130</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela dagens pris med priset basåret</p><div class=\"facit-matte\">\\[\\frac{16{,}25}{12{,}50}=1{,}30\\]</div></li><li><p class=\"facit-rubrik\">Index är kvoten gånger 100</p><div class=\"facit-matte\">\\[1{,}30\\cdot100=130\\]</div><p>Mjölken kostar alltså 130 % av vad den kostade basåret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Prisindex är 130.</p></div>",
     "familj": "Tolka och beräkna index",
     "formaga": [
       "procedur"
@@ -157706,7 +157807,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 130,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.637",
@@ -157719,7 +157821,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Diagrammet visar ett prisindex.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"280\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Linjediagram över ett prisindex: 125 år 2022 och 140 år 2024.\"><title>Linjediagram över ett prisindex: 125 år 2022 och 140 år 2024.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"372.0\" y2=\"225.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">90</text><line x1=\"62.0\" y1=\"194.2\" x2=\"372.0\" y2=\"194.2\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"198.2\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">100</text><line x1=\"62.0\" y1=\"163.3\" x2=\"372.0\" y2=\"163.3\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"167.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">110</text><line x1=\"62.0\" y1=\"132.5\" x2=\"372.0\" y2=\"132.5\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"136.5\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">120</text><line x1=\"62.0\" y1=\"101.7\" x2=\"372.0\" y2=\"101.7\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"105.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">130</text><line x1=\"62.0\" y1=\"70.8\" x2=\"372.0\" y2=\"70.8\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"74.8\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">140</text><line x1=\"62.0\" y1=\"40.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">150</text><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"62.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2019</text><line x1=\"124.0\" y1=\"225.0\" x2=\"124.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"124.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2020</text><line x1=\"186.0\" y1=\"225.0\" x2=\"186.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"186.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2021</text><line x1=\"248.0\" y1=\"225.0\" x2=\"248.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"248.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2022</text><line x1=\"310.0\" y1=\"225.0\" x2=\"310.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"310.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2023</text><line x1=\"372.0\" y1=\"225.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"372.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2024</text><line x1=\"62.0\" y1=\"225.0\" x2=\"380.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"62.0,194.2 124.0,181.8 186.0,157.2 248.0,117.1 310.0,92.4 372.0,70.8\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\"/><circle cx=\"62.0\" cy=\"194.2\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"124.0\" cy=\"181.8\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"186.0\" cy=\"157.2\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"248.0\" cy=\"117.1\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"233.2\" y=\"96.1\" width=\"29.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"248.0\" y=\"107.1\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">125</text><circle cx=\"310.0\" cy=\"92.4\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"372.0\" cy=\"70.8\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"338.4\" y=\"49.8\" width=\"29.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"364.0\" y=\"60.8\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">140</text><text x=\"372.0\" y=\"261.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">år</text><text x=\"58.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">index</text></svg></span><p>Hur många procent steg priserna från 2022 till 2024?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför två index med en kvot: \\(\\frac{\\text{index}_2}{\\text{index}_1}\\)</p><p>Läs av index 2022 och 2024 i diagrammet.</p><div class=\"facit-matte\">\\[\\frac{140}{125}=1{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av index för 2022 och 2024</p><p>År 2022: 125. År 2024: 140.</p></li><li><p class=\"facit-rubrik\">Förändringsfaktor = index 2024 / index 2022</p><div class=\"facit-matte\">\\[\\frac{140}{125}=1{,}12\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 1,12 betyder en ökning med 12 %</p><p>Indexet steg 15 enheter, men 15 är 12 % av 125.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priserna steg med 12 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "formaga": [
       "procedur"
@@ -157730,11 +157832,12 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Indexet steg med 15 enheter, men procenten ska räknas från 2022 års index.</p>",
+    "ledtrad": "<p>Vilket år är jämförelseåret? Är dess index 100?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 12,
-    "tolerans": 0.05
+    "tolerans": 0.05,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.638",
@@ -157747,7 +157850,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En jacka kostar i dag 455 kr när prisindex är 130. Vad kostade den basåret, då index var 100, om priset har följt indexet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><div class=\"facit-matte\">\\[\\frac{455}{1{,}30}=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset i dag är 130 % av priset basåret</p><div class=\"facit-matte\">\\[x\\cdot1{,}30=455\\]</div></li><li><p class=\"facit-rubrik\">Räkna baklänges</p><div class=\"facit-matte\">\\[x=\\frac{455}{1{,}30}=350\\]</div><p>Kontroll: 350 · 1,30 = 455.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 kr</p></div>",
     "familj": "Index och priser",
     "formaga": [
       "procedur"
@@ -157758,12 +157861,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Dela med förändringsfaktorn 1,30.</p>",
+    "ledtrad": "<p>Ska priset basåret vara högre eller lägre än 455 kr? Med vilken faktor har priset ändrats?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 350,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.639",
@@ -157776,7 +157880,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Diagrammet visar ett prisindex för el.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"250\" viewBox=\"0 0 370 250\" role=\"img\" aria-label=\"Stapeldiagram över elprisindex: 100 år 2021, 162 år 2022, 138 år 2023 och 121 år 2024.\"><title>Stapeldiagram över elprisindex: 100 år 2021, 162 år 2022, 138 år 2023 och 121 år 2024.</title><rect x=\"1\" y=\"1\" width=\"368\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"350.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">index</text><rect x=\"85\" y=\"118.7\" width=\"40\" height=\"91.3\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2021</text><rect x=\"89.3\" y=\"98.7\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"110.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">100</text><rect x=\"155\" y=\"62.2\" width=\"40\" height=\"147.8\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2022</text><rect x=\"159.3\" y=\"42.2\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"54.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">162</text><rect x=\"225\" y=\"84.1\" width=\"40\" height=\"125.9\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"245.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2023</text><rect x=\"229.3\" y=\"64.1\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"245.0\" y=\"76.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">138</text><rect x=\"295\" y=\"99.6\" width=\"40\" height=\"110.4\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"315.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2024</text><rect x=\"299.3\" y=\"79.6\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"315.0\" y=\"91.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">121</text></svg></span><p>Vilket år var elpriset högst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av i diagrammet</p><p>Högst index har 2022.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2022</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högst index betyder högst pris</p><p>Indexen är 100 (2021), 162 (2022), 138 (2023) och 121 (2024). År 2022 har högst index.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> År 2022</p></div>",
     "familj": "Tolka och beräkna index",
     "formaga": [
       "begrepp"
@@ -157787,7 +157891,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Leta efter den högsta stapeln.</p>",
+    "ledtrad": "<p>Vilket år har det högsta indexet?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -157811,7 +157915,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Basåret har det lägsta indexet."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.640",
@@ -157823,8 +157928,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Ett index har basåret 2020 (index 100). År 2024 är indexet 125. Man vill i stället använda 2024 som basår, med index 100.</p><p>Vilket index får år 2020 med det nya basåret?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nytt basår: dela med det nya basårets index</p><div class=\"facit-matte\">\\[\\frac{100}{125}\\cdot100=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80</p></div>",
+    "t": "<p>Ett index för hyror har basåret 2020, med index 100. År 2024 är indexet 125. Man vill i stället ha 2024 som basår, med index 100. Vilket index får år 2020 med det nya basåret?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela alla index med 125 och multiplicera med 100</p><p>Då får 2024 index 100.</p></li><li><p class=\"facit-rubrik\">Nytt index för 2020</p><div class=\"facit-matte\">\\[\\frac{100}{125}\\cdot100=80\\]</div><p>Kontroll: 80 · 1,25 = 100, så förhållandet mellan åren är detsamma som förut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Index 80</p></div>",
     "familj": "Procentuell förändring av index",
     "formaga": [
       "procedur"
@@ -157835,11 +157940,12 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Alla index ska delas med samma tal så att 2024 får 100.</p>",
+    "ledtrad": "<p>Priserna 2020 var lägre än 2024. Ska 2020 få ett index över eller under 100?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 80,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.641",
@@ -157852,7 +157958,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En hyra följer ett hyresindex.</p><table class=\"data\"><tbody><tr><th></th><td>Hyra (kr)</td><td>Index</td></tr><tr><th>Förra året</th><td>6 400</td><td>112</td></tr><tr><th>I år</th><td>?</td><td>128</td></tr></tbody></table><p>Hur stor är hyran i år om den har följt indexet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hyran ändras i samma proportion som indexet</p><div class=\"facit-matte\">\\[6\\,400\\cdot\\frac{128}{112}\\approx7\\,314\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 7 314 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Indexets förändringsfaktor</p><div class=\"facit-matte\">\\[\\frac{128}{112}\\approx1{,}143\\]</div></li><li><p class=\"facit-rubrik\">Hyran ska ändras med samma faktor</p><div class=\"facit-matte\">\\[6\\,400\\cdot\\frac{128}{112}\\approx7\\,314\\]</div><p>Räkna med hela kvoten och avrunda först på slutet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hyran är cirka 7 314 kr.</p></div>",
     "familj": "Index och priser",
     "formaga": [
       "procedur"
@@ -157863,12 +157969,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Multiplicera hyran med kvoten mellan indexen.</p>",
+    "ledtrad": "<p>Indexet har ändrats från 112 till 128. Hur ska hyran ändras?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 7314.2857,
     "tolerans": 0.6,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.642",
@@ -157882,7 +157989,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Saras lön ökade från 28 000 kr till 31 500 kr. Under samma tid steg KPI från 100 till 110.</p><p>Med hur många procent ökade hennes reallön?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{31\\,500}{28\\,000}=1{,}125\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{1{,}125}{1{,}10}\\approx1{,}0227\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,3 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lönens förändringsfaktor</p><div class=\"facit-matte\">\\[\\frac{31\\,500}{28\\,000}=1{,}125\\]</div></li><li><p class=\"facit-rubrik\">Reallönens förändringsfaktor: dela med prisernas faktor 1,10</p><div class=\"facit-matte\">\\[\\frac{1{,}125}{1{,}10}\\approx1{,}0227\\]</div></li><li><p class=\"facit-rubrik\">Det som ligger över 1 är ökningen</p><p>Faktorn 1,0227 betyder en ökning med cirka 2,3 %. Det är inte 12,5 % − 10 % = 2,5 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Reallönen ökade med cirka 2,3 %.</p></div>",
     "familj": "Procentuell förändring av index",
     "formaga": [
       "problemlösning",
@@ -157894,11 +158001,12 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Dela lönens förändringsfaktor med prisernas förändringsfaktor.</p>",
+    "ledtrad": "<p>Med hur många procent ökade lönen? Och priserna?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 2.2727,
-    "tolerans": 0.06
+    "tolerans": 0.06,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.643",
@@ -157911,7 +158019,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Kvittona visar vad en familjs veckohandling kostade år 2019 och år 2025.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"190\" viewBox=\"0 0 370 190\" role=\"img\" aria-label=\"Två kvitton: veckohandlingen kostade 850 kr år 2019 och 1 088 kr år 2025.\"><title>Två kvitton: veckohandlingen kostade 850 kr år 2019 och 1 088 kr år 2025.</title><rect x=\"1\" y=\"1\" width=\"368\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"20\" width=\"140\" height=\"150\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.5\"/><text x=\"100.0\" y=\"46.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">KVITTO 2019</text><line x1=\"45.0\" y1=\"64.0\" x2=\"155.0\" y2=\"64.0\" stroke=\"#d7dee6\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"45.0\" y1=\"80.0\" x2=\"155.0\" y2=\"80.0\" stroke=\"#d7dee6\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"45.0\" y1=\"96.0\" x2=\"155.0\" y2=\"96.0\" stroke=\"#d7dee6\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"45.0\" y1=\"112.0\" x2=\"155.0\" y2=\"112.0\" stroke=\"#d7dee6\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"100.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Summa 850 kr</text><rect x=\"200\" y=\"20\" width=\"140\" height=\"150\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"1.5\"/><text x=\"270.0\" y=\"46.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">KVITTO 2025</text><line x1=\"215.0\" y1=\"64.0\" x2=\"325.0\" y2=\"64.0\" stroke=\"#d7dee6\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"215.0\" y1=\"80.0\" x2=\"325.0\" y2=\"80.0\" stroke=\"#d7dee6\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"215.0\" y1=\"96.0\" x2=\"325.0\" y2=\"96.0\" stroke=\"#d7dee6\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"215.0\" y1=\"112.0\" x2=\"325.0\" y2=\"112.0\" stroke=\"#d7dee6\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><text x=\"270.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Summa 1 088 kr</text></svg></span><p>Beräkna ett index för veckohandlingen år 2025 med 2019 som basår.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Index: \\(\\frac{\\text{värde}}{\\text{basvärde}}=\\frac{\\text{index}}{100}\\)</p><p>Läs av beloppen på kvittona.</p><div class=\"facit-matte\">\\[\\frac{1\\,088}{850}\\cdot100=128\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 128</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av summorna på kvittona</p><p>År 2019: 850 kr. År 2025: 1 088 kr.</p></li><li><p class=\"facit-rubrik\">År 2019 är basår och får index 100</p><div class=\"facit-matte\">\\[\\frac{1\\,088}{850}\\cdot100=1{,}28\\cdot100=128\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Index för veckohandlingen år 2025 är 128.</p></div>",
     "familj": "Tolka och beräkna index",
     "formaga": [
       "procedur"
@@ -157922,11 +158030,12 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Basåret får index 100.</p>",
+    "ledtrad": "<p>Hur många procent av beloppet 2019 är beloppet 2025?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 128,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.644",

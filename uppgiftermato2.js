@@ -106810,19 +106810,23 @@ window.BANKMATO2 = [
   "alternativ": [
     {
       "txt": "z² − 6z + 10 = 0",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Den ekvationen har rötterna 3 + i och 3 − i. Det är punkternas ursprungliga lägen."
     },
     {
       "txt": "z² − 2z + 2 = 0",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Efter flytten är rötterna 1 + i och 1 − i. Produkten av rotfaktorerna blir (z − 1)² + 1."
     },
     {
       "txt": "z² + 2z + 2 = 0",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Här är rötternas realdel −1. Då har punkterna flyttats fyra steg åt vänster."
     },
     {
       "txt": "z² − 2z = 0",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Ekvationen kan skrivas z(z − 2) = 0. Båda rötterna ligger då på den reella axeln, trots att punkterna bara flyttas i sidled."
     }
   ],
   "visaAlternativ": true
@@ -106882,19 +106886,23 @@ window.BANKMATO2 = [
   "alternativ": [
     {
       "txt": "\\(-31\\pi/36\\)",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "En vridning på 155° medurs för knappen från +110° till −45°. Då återstår 50°."
     },
     {
       "txt": "\\(41\\pi/36\\)",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Storleken stämmer, men en positiv vinkel betyder moturs. Då tar det stopp redan efter 25°."
     },
     {
       "txt": "\\(-41\\pi/36\\)",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Medurs till noll är det 110° och sedan ytterligare 95°. Vridningen blir −205°, alltså −205π/180 rad."
     },
     {
       "txt": "\\(31\\pi/36\\)",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Utan stoppen hade den kortare vägen moturs fungerat. Här hindrar stoppet vid +135° knappen från att nå målet den vägen."
     }
   ],
   "visaAlternativ": true
@@ -106982,19 +106990,23 @@ window.BANKMATO2 = [
   "alternativ": [
     {
       "txt": "\\(\\pi/12+\\pi t/6\\)",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Sätt t = 0. Då ger uttrycket π/12 rad, alltså 15°, redan från början."
     },
     {
       "txt": "\\(30+\\pi t/12\\)",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Här är startvinkeln i grader och resten i radianer. Båda vinklarna behöver samma enhet."
     },
     {
       "txt": "\\(\\pi/6+24t\\)",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Talet 24 anger hur många sekunder ett varv tar. Koefficienten framför t ska ange hur många radianer ljuskäglan vrids varje sekund."
     },
     {
       "txt": "\\(\\pi/6+\\pi t/12\\)",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Startvinkeln är π/6 rad. På en sekund tillkommer en tjugofjärdedels varv, alltså 2π/24 rad."
     }
   ],
   "visaAlternativ": true
@@ -107055,19 +107067,23 @@ window.BANKMATO2 = [
   "alternativ": [
     {
       "txt": "Talet 72 ska användas direkt, men resultatet ska delas med 360.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Då får du en femtedel av radien. Vinkelns andel av ett varv ska tas av hela cirkelns omkrets."
     },
     {
       "txt": "Formeln kräver radianer. Bågen är en femtedel av omkretsen och är 8π cm.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "72° är 2π/5 rad. I formeln för båglängd ger det 20 · 2π/5 cm."
     },
     {
       "txt": "Formeln kräver radianer. Bågen är en femtedel av diametern och är 8 cm.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Diametern är en rak sträcka genom cirkeln. Bågen följer cirkelns kant."
     },
     {
       "txt": "Talet 72 ska användas direkt, men radien ska ersättas med diametern.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Att byta till diametern fördubblar det redan för stora svaret. Hela cirkelns omkrets är bara ungefär 126 cm."
     }
   ],
   "visaAlternativ": true
@@ -108355,19 +108371,23 @@ window.BANKMATO2 = [
   "alternativ": [
     {
       "txt": "Produkten kan väljas till 6 eller −6 även när huvudvärdena är bestämda.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Ekvationen z² = −4 har två lösningar, men huvudvärdet av roten är redan bestämt till 2i. Samma princip gäller för roten ur −9."
     },
     {
       "txt": "Produkten är −6. De två faktorerna i ger tillsammans −1.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Huvudvärdena är 2i och 3i. Produkten blir 6i², och i² är −1."
     },
     {
       "txt": "Produkten är 6. Två huvudvärden ger alltid en positiv produkt.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Regeln för att samla två kvadratrötter under ett rottecken ger fel tecken här eftersom båda talen under rottecknen är negativa."
     },
     {
       "txt": "Produkten är 6i. Vid multiplikationen behålls bara ett i.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Varje rot bidrar med en faktor i. När rötterna multipliceras måste båda faktorerna vara med."
     }
   ],
   "visaAlternativ": true

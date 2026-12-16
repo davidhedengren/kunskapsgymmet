@@ -57054,19 +57054,23 @@ window.BANKMATF1 = [
   "alternativ": [
     {
       "txt": "y = 5",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Vid y = 5 är båda faktorerna positiva. Lutningen blir 5 · 1 = 5."
     },
     {
       "txt": "y = 2",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "När y är 2 blir derivatan 2 · (−2) = −4. Den negativa lutningen visar att kurvan är avtagande."
     },
     {
       "txt": "y = −1",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Vid y = −1 blir även den andra faktorn negativ. Produkten (−1) · (−5) är positiv."
     },
     {
       "txt": "y = 4",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Vid y = 4 försvinner faktorn y − 4. Då är lutningen noll."
     }
   ]
 },
@@ -57264,19 +57268,23 @@ window.BANKMATF1 = [
   "alternativ": [
     {
       "txt": "Kurvan är den konstanta lösningen y = 2.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "För att y = 2 ska vara en konstant lösning måste t − 2 vara noll för alla t. Det stämmer bara vid t = 2."
     },
     {
       "txt": "Kurvan har lutningen 1 vid t = 2.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Att punkten ligger på linjen y = t betyder inte att lösningskurvan har samma lutning som linjen."
     },
     {
       "txt": "Kurvan går genom origo eftersom t − y är noll där.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "I origo skulle lutningen vara noll. Det säger inte att just den här kurvan går genom origo."
     },
     {
       "txt": "Kurvan har en vågrät tangent vid t = 2.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "I punkten (2, 2) ger differentialekvationen y′ = 2 − 2 = 0. Därför är tangenten vågrät där."
     }
   ],
   "visaAlternativ": true
@@ -57355,19 +57363,23 @@ window.BANKMATF1 = [
   "alternativ": [
     {
       "txt": "Båda rör sig bort från jämviktslinjen.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Till höger lutar strecken uppåt ovanför linjen och nedåt under den. Avståndet till linjen ökar på båda sidor."
     },
     {
       "txt": "Båda närmar sig jämviktslinjen.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "För att närma sig linjen från ovan skulle den övre kurvan behöva luta nedåt åt höger."
     },
     {
       "txt": "Båda växer.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Följ ett streck under jämviktslinjen åt höger. Där blir lösningens värde mindre."
     },
     {
       "txt": "Båda avtar.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Titta på den övre kurvan. Ovanför jämviktslinjen har fältstrecken positiv lutning."
     }
   ],
   "visaAlternativ": true
@@ -57397,19 +57409,23 @@ window.BANKMATF1 = [
   "alternativ": [
     {
       "txt": "22/5 = 4,4, och det är mindre än 5.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Medelvärdet 4,4 ligger under 5. Det är förenligt med antagandet och ger därför ingen motsägelse."
     },
     {
       "txt": "22 − 5 = 17, och 17 är udda.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Det avgörande är hur stor summan kan bli. Även fyra olika tal från 1 till 5 kan ha udda summa, till exempel 1 + 2 + 3 + 5."
     },
     {
       "txt": "1 + 2 + 3 + 4 + 5 = 15, men summan ska vara 22.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Det finns bara fem olika positiva heltal upp till och med 5. Alla måste användas, och då blir summan för liten."
     },
     {
       "txt": "5 · 5 = 25, och 22 är mindre än 25.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Gränsen 25 tar inte hänsyn till att talen ska vara olika. Att summan 22 ligger under gränsen ger ingen motsägelse."
     }
   ],
   "visaAlternativ": true
@@ -57439,19 +57455,23 @@ window.BANKMATF1 = [
   "alternativ": [
     {
       "txt": "Cleo och Dani.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Varken Cleo eller Dani finns i det första laget. Redan villkoret om varje par av lag faller."
     },
     {
       "txt": "Ada och Cleo.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Det tredje laget delar Ada med det första och Cleo med det andra. Bo är med i de två första lagen men saknas i det tredje."
     },
     {
       "txt": "Bo och Cleo.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Bo skulle ingå i alla tre lagen. Då stämmer elevens slutsats även i det här exemplet."
     },
     {
       "txt": "Ada och Dani.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Det andra laget består av Bo och Cleo. Ingen av dem ingår i det föreslagna laget."
     }
   ],
   "visaAlternativ": true
@@ -57481,19 +57501,23 @@ window.BANKMATF1 = [
   "alternativ": [
     {
       "txt": "Anta att a − b är jämnt. Då är a + b = (a − b) + 2b också jämnt.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Kontraposition börjar med att förneka slutsatsen. Om differensen är jämn kan tillägget 2b inte göra summan udda."
     },
     {
       "txt": "Anta att a − b är udda. Då är a + b också udda, vilket är kontrapositionen.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Påståendet är sant, men här har villkor och slutsats bara bytt plats. I en kontraposition ska båda också negeras."
     },
     {
       "txt": "Anta att båda talen är jämna. Då blir både summan och differensen jämna, vilket täcker alla fall.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Två udda tal kan också ha jämn differens. Det fallet saknas i resonemanget."
     },
     {
       "txt": "Anta att a + b är udda. Då måste båda talen vara udda.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Två udda tal har jämn summa. För att summan ska bli udda måste det ena talet vara jämnt och det andra udda."
     }
   ],
   "visaAlternativ": true
@@ -57523,19 +57547,23 @@ window.BANKMATF1 = [
   "alternativ": [
     {
       "txt": "Minst ett är jämnt. Då måste summan vara jämn.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Ett jämnt tal utesluter inte att ett annat är udda. Exempelvis är 2 + 2 + 1 udda."
     },
     {
       "txt": "Exakt ett är udda. Då måste summan vara jämn.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Exakt ett udda tal uppfyller slutsatsen. Tillsammans med två jämna tal ger det en udda summa."
     },
     {
-      "txt": "Två är jämna och ett är udda. Då måste summan vara jämn.",
-      "ratt": false
+      "txt": "Minst två är udda. Då måste summan vara jämn.",
+      "ratt": false,
+      "kommentar": "Minst två udda tal kan betyda att alla tre är udda. Då är också summan udda."
     },
     {
       "txt": "Alla tre är jämna. Då måste summan vara jämn.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Om inget av heltalen är udda måste alla tre vara jämna. Deras summa kan då inte vara udda som uppgiften kräver."
     }
   ],
   "visaAlternativ": true
@@ -57969,19 +57997,23 @@ window.BANKMATF1 = [
   "alternativ": [
     {
       "txt": "Rad B.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Varje minut återstår tre fjärdedelar av tryckskillnaden. Från 48 kPa blir det först 36 kPa och sedan 27 kPa."
     },
     {
       "txt": "Rad A.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Första minuten minskar tryckskillnaden med en fjärdedel. Från 48 till 32 kPa på två minuter följer den inte samma förändringsfaktor per minut."
     },
     {
       "txt": "Rad C.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "En halvering per minut ger 16 kPa efter två minuter. Den sista kolumnen gäller tre minuter."
     },
     {
       "txt": "Rad D.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Här minskar tryckskillnaden med 8 kPa per minut. Ekvationen kräver samma procentuella minskning under lika långa tidsintervall."
     }
   ],
   "visaAlternativ": true
@@ -58060,19 +58092,23 @@ window.BANKMATF1 = [
   "alternativ": [
     {
       "txt": "{{1, 2}, 3}",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "De två elementen är mängden {1, 2} och talet 3. Båda finns som egna element i A."
     },
     {
       "txt": "{1, 2, 3}",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Talen 1 och 2 ingår i mängder som finns i A. De står inte som egna element i A."
     },
     {
       "txt": "{2, {2, 3}}",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Mängden {2, 3} finns i A. Det första elementet i förslaget är däremot talet 2, som saknas i A."
     },
     {
       "txt": "{{3}}",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Det enda elementet i {{3}} är mängden {3}. I A finns talet 3, vilket är ett annat objekt."
     }
   ],
   "visaAlternativ": true
@@ -58102,19 +58138,23 @@ window.BANKMATF1 = [
   "alternativ": [
     {
       "txt": "9a + 7 för heltal 0 ≤ a ≤ 7.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "När a är 0 får du talet 7. Det har bara en siffra."
     },
     {
       "txt": "11a + 7 för heltal 1 ≤ a ≤ 7.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Pröva a = 1. Då får du 18, vars siffror har summan 9."
     },
     {
       "txt": "9a + 7 för heltal 1 ≤ a ≤ 6.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Talet 70 har också siffersumman 7. För att få med det behöver tiotalssiffran kunna vara 7."
     },
     {
       "txt": "9a + 7 för heltal 1 ≤ a ≤ 7.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Entalssiffran är 7 − a. Då blir talet 10a + 7 − a, där a kan vara allt från 1 till 7."
     }
   ],
   "visaAlternativ": true

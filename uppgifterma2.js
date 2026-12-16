@@ -10570,19 +10570,23 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "alternativ": [
           {
             "txt": "Man bör först kontrollera mätningen. Är det ett skrivfel rättas värdet. Att ta bort en punkt bara för att r blir högre ger en missvisande bild.",
-            "ratt": true
+            "ratt": true,
+            "kommentar": "En avvikelse kan vara verklig. Om mätningen stämmer behöver den vara med när sambandet för hela gruppen beskrivs."
           },
           {
             "txt": "Man ska alltid ta bort punkter som sänker r, eftersom r då visar det verkliga sambandet.",
-            "ratt": false
+            "ratt": false,
+            "kommentar": "Om bara punkter nära linjen får vara kvar ser sambandet starkare ut än det är."
           },
           {
             "txt": "Man får aldrig ändra eller ta bort ett mätvärde, även om det är ett tydligt skrivfel.",
-            "ratt": false
+            "ratt": false,
+            "kommentar": "Ett bekräftat skrivfel kan rättas med hjälp av den ursprungliga mätningen."
           },
           {
             "txt": "Eftersom r utan elev 7 är nästan 1 är armspannet exakt lika med längden för alla människor.",
-            "ratt": false
+            "ratt": false,
+            "kommentar": "Även om alla armspann var 5 cm längre än kroppslängderna skulle r vara 1. Korrelationen säger hur nära en rät linje punkterna ligger."
           }
         ]
       }]
@@ -55610,19 +55614,23 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "alternativ": [
     {
       "txt": "Ersätt 4 och 8 med 2 och 10.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Båda tiderna hamnar längre från 6 dagar. Det ökar spridningen."
     },
     {
       "txt": "Lägg till 1 dag på varje leveranstid.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Medelvärdet ökar till 7 dagar. Alla avstånd till det nya medelvärdet är lika stora som tidigare."
     },
     {
       "txt": "Ersätt enbart 10 med 8.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Summan minskar med 2 dagar. Fördelat på fem leveranser sänker det medelvärdet med 0,4 dagar."
     },
     {
       "txt": "Ersätt 2 och 10 med 4 och 8.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "Den kortaste tiden ökar lika mycket som den längsta minskar. Båda kommer närmare medelvärdet 6 dagar."
     }
   ],
   "visaAlternativ": true
@@ -55805,19 +55813,23 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "alternativ": [
     {
       "txt": "Den är med säkerhet 13 poäng.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Det kan saknas elever med 13 poäng. Vi vet inget om hur poängen över 12 är fördelade."
     },
     {
       "txt": "Den är högre än 12 poäng.",
-      "ratt": true
+      "ratt": true,
+      "kommentar": "I storleksordning avgör elev nummer 80 gränsen. Bara 78 elever fick högst 12 poäng."
     },
     {
       "txt": "Den är precis 12 poäng.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "Vid 12 poäng har vi räknat in 18 + 60 elever. Det fattas två för att nå 80 %."
     },
     {
       "txt": "Den är lägre än 12 poäng.",
-      "ratt": false
+      "ratt": false,
+      "kommentar": "En lägre gräns kan bara ge lika många eller färre elever än de 78 som fick högst 12 poäng."
     }
   ],
   "visaAlternativ": true

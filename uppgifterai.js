@@ -14673,7 +14673,7 @@ window.BANKAI = [
         "etikett": "a"
       },
       {
-        "fraga": "<p>Vilken nod står först i kön då?</p>",
+        "fraga": "<p>Vilken nod står först i kön direkt efter att A har tagits ut och dess barn lagts in?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön är B, C, D, E</p><p>B lades in före C, D och E.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden B.</p><ul><li><strong>Noden B:</strong> B står först. Den lades in när S togs ut.</li><li><strong>Noden D:</strong> D är A:s barn och hamnar längst bak, efter C.</li><li><strong>Noden C:</strong> C lades in efter B och står bakom B i kön.</li><li><strong>Noden E:</strong> E lades in sist.</li></ul></div>",
         "ledtrad": "<p>Nya noder läggs längst bak i kön.</p>",
         "alternativ": [
@@ -28632,7 +28632,7 @@ window.BANKAI = [
         "etikett": "a"
       },
       {
-        "fraga": "<p>Vilket f(n)-värde har den rutan?</p>",
+        "fraga": "<p>Vilket f(n)-värde har ruta Q?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) = g(n) + h(n)</p><p>Q: 6 + 3 = 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9.</p></div>",
         "ledtrad": "<p>Lägg ihop g(n) och h(n).</p>",
         "alternativ": [],
@@ -29986,7 +29986,7 @@ window.BANKAI = [
         "etikett": "a"
       },
       {
-        "fraga": "<p>Vilket h(n)-värde har den rutan? (h(n) är Manhattanavståndet till målet)</p>",
+        "fraga": "<p>Vilket h(n)-värde har ruta E2? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">h(n) = radskillnad + kolumnskillnad</p><p>E2 till målet F6: 1 + 4 = 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5.</p></div>",
         "ledtrad": "<p>Räkna rader och kolumner till målet.</p>",
         "alternativ": [],
@@ -33220,7 +33220,7 @@ window.BANKAI = [
         "etikett": "b"
       },
       {
-        "fraga": "<p>Vilket h(n)-värde har den rutan? (h(n) är Manhattanavståndet till målet)</p>",
+        "fraga": "<p>Vilket h(n)-värde har ruta D4? (h(n) är Manhattanavståndet till målet)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">h(n) = radskillnad + kolumnskillnad</p><p>D4 till målet A7: 3 + 3 = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>",
         "ledtrad": "<p>Räkna rader och kolumner till målet.</p>",
         "alternativ": [],
@@ -77544,7 +77544,7 @@ window.BANKAI = [
         "etikett": "a"
       },
       {
-        "fraga": "<p>Den dagen såldes 9 tiotal glassar. Beräkna modellens fel den dagen (verkligt minus förutsagt värde).</p>",
+        "fraga": "<p>En dag med 4 soltimmar såldes 9 tiotal glassar. Beräkna modellens fel i tiotal glassar (verkligt minus förutsagt värde).</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fel = verkligt − förutsagt</p><p>9 − 8 = 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
         "ledtrad": "<p>Jämför det verkliga värdet med modellens förutsägelse.</p>",
         "alternativ": [],
@@ -82541,7 +82541,7 @@ window.BANKAI = [
         "etikett": "a"
       },
       {
-        "fraga": "<p>Vad blir z för samma mejl?</p>",
+        "fraga": "<p>Ett mejl har 3 länkar och ordet ”gratis” förekommer 2 gånger. Beräkna z.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">z = viktad summa + b</p><p>7 + (−5) = 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div>",
         "ledtrad": "<p>Lägg till bias.</p>",
         "alternativ": [],
@@ -82792,7 +82792,7 @@ window.BANKAI = [
         "etikett": "a"
       },
       {
-        "fraga": "<p>Nu är batteriet också nästan slut. Beräkna z.</p>",
+        "fraga": "<p>Golvet är smutsigt, batteriet är nästan slut och någon är hemma. Beräkna z.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Indata (x₁, x₂, x₃) = (1, 1, 1)</p><p>z = 4 − 5 − 2 − 1 = −4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −4.</p></div>",
         "ledtrad": "<p>Nu är alla tre indata 1.</p>",
         "alternativ": [],
@@ -82927,7 +82927,7 @@ window.BANKAI = [
         "etikett": "a"
       },
       {
-        "fraga": "<p>Beräkna z för boken.</p>",
+        "fraga": "<p>Sex elever har önskat en bok som kostar 3 hundralappar. Beräkna z.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">z = w₁x₁ + w₂x₂ + b</p><p>0,5 · 6 + (−1) · 3 + 1 = 3 − 3 + 1 = 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1.</p></div>",
         "ledtrad": "<p>Lägg ihop båda bidragen och bias.</p>",
         "alternativ": [],
@@ -84166,7 +84166,7 @@ window.BANKAI = [
         "etikett": "a"
       },
       {
-        "fraga": "<p>Vad skickar neuronen ut i den situationen?</p>",
+        "fraga": "<p>Det är molnigt men prognosen säger inte regn. Vad skickar neuronen ut?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegfunktionen</p><p>z = −1 < 0, så utdata är 0. Appen säger inget om paraply.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0.</p></div>",
         "ledtrad": "<p>Är z minst 0?</p>",
         "alternativ": [],

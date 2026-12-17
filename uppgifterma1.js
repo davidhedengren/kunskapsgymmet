@@ -81101,7 +81101,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>\\(\\vec v=(3,-2)\\). Bestäm \\(2\\vec v\\).</p><div class=\"fig smal\"><svg width=\"260\" height=\"218\" viewBox=\"0 0 260 218\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"193.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"193.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"193.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"235.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"235.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"235.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"235.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"243.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M249.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"239.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"183.0\" y2=\"144.3\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M193.0 151.0 L179.7 149.3 L186.3 139.4 Z\" fill=\"#c0392b\"/><text x=\"121.1\" y=\"127.3\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#c0392b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M115.1 111.3 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.4\"/></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[2(3,\\ -2)=(6,\\ -4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ -4)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec v=2(3,\\ -2)\\\\&=(2\\cdot3,\\ 2\\cdot(-2))\\\\&=(6,\\ -4)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka i figuren</p><p>\\(2\\vec v\\) pekar åt samma håll som \\(\\vec v\\) och är dubbelt så lång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ −4)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -81130,7 +81130,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.10",
@@ -81837,7 +81838,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>\\(\\vec u=(3,-2)\\) och \\(\\vec w=(-12,8)\\).</p><div class=\"fig smal\"><svg width=\"400\" height=\"297\" viewBox=\"0 0 400 297\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"295\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"272.1\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"45.6\" y1=\"272.1\" x2=\"45.6\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"66.2\" y1=\"272.1\" x2=\"66.2\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"86.8\" y1=\"272.1\" x2=\"86.8\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"107.4\" y1=\"272.1\" x2=\"107.4\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"127.9\" y1=\"272.1\" x2=\"127.9\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"148.5\" y1=\"272.1\" x2=\"148.5\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"169.1\" y1=\"272.1\" x2=\"169.1\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"189.7\" y1=\"272.1\" x2=\"189.7\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"210.3\" y1=\"272.1\" x2=\"210.3\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"230.9\" y1=\"272.1\" x2=\"230.9\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"251.5\" y1=\"272.1\" x2=\"251.5\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"272.1\" y1=\"272.1\" x2=\"272.1\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"292.6\" y1=\"272.1\" x2=\"292.6\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"313.2\" y1=\"272.1\" x2=\"313.2\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"333.8\" y1=\"272.1\" x2=\"333.8\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"354.4\" y1=\"272.1\" x2=\"354.4\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"375.0\" y1=\"272.1\" x2=\"375.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"272.1\" x2=\"375.0\" y2=\"272.1\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"251.5\" x2=\"375.0\" y2=\"251.5\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"230.9\" x2=\"375.0\" y2=\"230.9\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"210.3\" x2=\"375.0\" y2=\"210.3\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"189.7\" x2=\"375.0\" y2=\"189.7\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"169.1\" x2=\"375.0\" y2=\"169.1\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"148.5\" x2=\"375.0\" y2=\"148.5\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"127.9\" x2=\"375.0\" y2=\"127.9\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"107.4\" x2=\"375.0\" y2=\"107.4\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"86.8\" x2=\"375.0\" y2=\"86.8\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"66.2\" x2=\"375.0\" y2=\"66.2\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"45.6\" x2=\"375.0\" y2=\"45.6\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"375.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"210.3\" x2=\"383.0\" y2=\"210.3\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M389.0 210.3 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"292.6\" y1=\"272.1\" x2=\"292.6\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M292.6 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"290.6\" y=\"0\" font-size=\"0\"></text><text x=\"379.0\" y=\"201.3\" font-family=\"Arial\" font-size=\"16.7\" font-style=\"italic\">x</text><text x=\"301.6\" y=\"23.0\" font-family=\"Arial\" font-size=\"16.7\" font-style=\"italic\">y</text><line x1=\"45.6\" y1=\"207.3\" x2=\"45.6\" y2=\"213.3\" stroke=\"#24262b\"/><text x=\"45.6\" y=\"225.3\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">−12</text><line x1=\"86.8\" y1=\"207.3\" x2=\"86.8\" y2=\"213.3\" stroke=\"#24262b\"/><text x=\"86.8\" y=\"225.3\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">−10</text><line x1=\"127.9\" y1=\"207.3\" x2=\"127.9\" y2=\"213.3\" stroke=\"#24262b\"/><text x=\"127.9\" y=\"225.3\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">−8</text><line x1=\"169.1\" y1=\"207.3\" x2=\"169.1\" y2=\"213.3\" stroke=\"#24262b\"/><text x=\"169.1\" y=\"225.3\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">−6</text><line x1=\"210.3\" y1=\"207.3\" x2=\"210.3\" y2=\"213.3\" stroke=\"#24262b\"/><text x=\"210.3\" y=\"225.3\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">−4</text><line x1=\"251.5\" y1=\"207.3\" x2=\"251.5\" y2=\"213.3\" stroke=\"#24262b\"/><text x=\"251.5\" y=\"225.3\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">−2</text><line x1=\"333.8\" y1=\"207.3\" x2=\"333.8\" y2=\"213.3\" stroke=\"#24262b\"/><text x=\"333.8\" y=\"225.3\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">2</text><line x1=\"289.6\" y1=\"251.5\" x2=\"295.6\" y2=\"251.5\" stroke=\"#24262b\"/><text x=\"286.6\" y=\"255.5\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">−2</text><line x1=\"289.6\" y1=\"169.1\" x2=\"295.6\" y2=\"169.1\" stroke=\"#24262b\"/><text x=\"286.6\" y=\"173.1\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">2</text><line x1=\"289.6\" y1=\"127.9\" x2=\"295.6\" y2=\"127.9\" stroke=\"#24262b\"/><text x=\"286.6\" y=\"131.9\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">4</text><line x1=\"289.6\" y1=\"86.8\" x2=\"295.6\" y2=\"86.8\" stroke=\"#24262b\"/><text x=\"286.6\" y=\"90.8\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">6</text><line x1=\"289.6\" y1=\"45.6\" x2=\"295.6\" y2=\"45.6\" stroke=\"#24262b\"/><text x=\"286.6\" y=\"49.6\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.13\" fill=\"#5b6270\">8</text><line x1=\"292.6\" y1=\"210.3\" x2=\"55.6\" y2=\"52.2\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M45.6 45.6 L58.9 47.3 L52.2 57.2 Z\" fill=\"#d9822b\"/><text x=\"178.0\" y=\"119.6\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"20.28\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">w</text><path d=\"M172.0 103.6 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/><line x1=\"292.6\" y1=\"210.3\" x2=\"344.4\" y2=\"244.8\" stroke=\"#8a63c9\" stroke-width=\"3\"/><path d=\"M354.4 251.5 L341.1 249.8 L347.8 239.8 Z\" fill=\"#8a63c9\"/><text x=\"314.7\" y=\"249.2\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"20.28\" font-style=\"italic\" font-weight=\"600\" fill=\"#8a63c9\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M308.7 233.2 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#8a63c9\" stroke-width=\"1.4\"/></svg></div><p>Bestäm talet \\(k\\) så att \\(\\vec w=k\\vec u\\), och beskriv riktningen hos \\(\\vec w\\) jämfört med \\(\\vec u\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\((-12,8)=-4(3,-2)\\), alltså \\(k=-4\\).</p></li><li><p>En negativ skalär gör att vektorn får motsatt riktning.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför x-komponenterna</p><div class=\"facit-matte\">\\[k\\cdot3=-12\\ \\Rightarrow\\ k=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med y-komponenterna</p><div class=\"facit-matte\">\\[-4\\cdot(-2)=8\\]</div></li><li><p class=\"facit-rubrik\">Tecknet på \\(k\\) avgör riktningen</p><p>\\(k\\) är negativt, så \\(\\vec w\\) har motsatt riktning mot \\(\\vec u\\). Den är också fyra gånger så lång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-4\\), och \\(\\vec w\\) har motsatt riktning mot \\(\\vec u\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -81870,7 +81871,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.29",
@@ -81881,15 +81883,15 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>\\(\\vec v=(5,-2)\\). Vilken vektor har samma riktning och dubbla längden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><p>Dubbla längden och samma riktning: multiplicera med 2.</p><div class=\"facit-matte\">\\[2(5,\\ -2)=(10,\\ -4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((10,\\ -4)\\)</p></div>",
+    "t": "<p>\\(\\vec v=(6,-1)\\). Vilken vektor har samma riktning som \\(\\vec v\\) men är dubbelt så lång?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma riktning och dubbla längden</p><p>Talet ska vara positivt, så att riktningen behålls, och 2, så att längden fördubblas.</p></li><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec v=2(6,\\ -1)\\\\&=(12,\\ -2)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((12,\\ −2)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      10,
-      -4
+      12,
+      -2
     ],
     "tolerans": [
       0,
@@ -81900,7 +81902,7 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "vektor",
-    "ledtrad": "<p>Samma riktning och dubbla längden betyder multiplikation med den positiva skalären 2.</p>",
+    "ledtrad": "<p>Med vilket tal ska du multiplicera för att längden ska fördubblas utan att riktningen ändras?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -81911,7 +81913,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.30",
@@ -85422,7 +85425,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vektorn \\(\\vec v=(a,6)\\) har längden 10. Du får \\(\\vec v\\) genom att multiplicera \\((4,3)\\) med ett positivt tal.</p><p>Vilket värde har \\(a\\), och vilket tal multiplicerar du med?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Om \\(\\vec v=k(4,3)\\) ger y-komponenten \\(3k=6\\Rightarrow k=2\\).</p></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[a=4k=8\\].</div></div></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[\\sqrt{8^2+6^2}=10\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(a=8\\), \\(k=2\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella vektorer: \\(\\vec v=k\\vec u\\) för ett tal \\(k\\)</p><p>\\(\\vec v\\) är \\((4,\\ 3)\\) gånger ett positivt tal \\(k\\):</p><div class=\"facit-matte\">\\[(a,\\ 6)=k(4,\\ 3)=(4k,\\ 3k)\\]</div></li><li><p class=\"facit-rubrik\">y-komponenten ger talet</p><div class=\"facit-matte\">\\[3k=6\\ \\Rightarrow\\ k=2\\]</div></li><li><p class=\"facit-rubrik\">x-komponenten ger \\(a\\)</p><div class=\"facit-matte\">\\[a=4k=4\\cdot2=8\\]</div></li><li><p class=\"facit-rubrik\">Vektorns längd: \\(|(x,\\ y)|=\\sqrt{x^2+y^2}\\) (kontroll)</p><div class=\"facit-matte\">\\[|(8,\\ 6)|=\\sqrt{8^2+6^2}=\\sqrt{100}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=8\\), och talet är 2</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": true,
@@ -85442,13 +85445,14 @@ window.BANKMA1 = [
       "skalärfaktor"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Positiv parallellitet med \\((4,3)\\) betyder \\((a,6)=k(4,3)\\). Börja med y-komponenten.</p>",
+    "ledtrad": "<p>Skriv \\((a,6)=k(4,3)\\) och börja med y-komponenten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.113",
@@ -85460,7 +85464,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>\\(\\vec u=(-2,5)\\). Bestäm \\(-3\\vec u\\).</p><div class=\"fig smal\"><svg width=\"210\" height=\"330\" viewBox=\"0 0 210 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"208\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"65.0\" y1=\"305.0\" x2=\"65.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"105.0\" y1=\"305.0\" x2=\"105.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"145.0\" y1=\"305.0\" x2=\"145.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"185.0\" y1=\"305.0\" x2=\"185.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"185.0\" y2=\"305.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"265.0\" x2=\"185.0\" y2=\"265.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"225.0\" x2=\"185.0\" y2=\"225.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"185.0\" x2=\"185.0\" y2=\"185.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"145.0\" x2=\"185.0\" y2=\"145.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"105.0\" x2=\"185.0\" y2=\"105.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"65.0\" x2=\"185.0\" y2=\"65.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"185.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"265.0\" x2=\"193.0\" y2=\"265.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M199.0 265.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"145.0\" y1=\"305.0\" x2=\"145.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M145.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"143.0\" y=\"0\" font-size=\"0\"></text><text x=\"189.0\" y=\"256.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"154.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"65.0\" y1=\"262.0\" x2=\"65.0\" y2=\"268.0\" stroke=\"#24262b\"/><text x=\"65.0\" y=\"280.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"105.0\" y1=\"262.0\" x2=\"105.0\" y2=\"268.0\" stroke=\"#24262b\"/><text x=\"105.0\" y=\"280.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"142.0\" y1=\"225.0\" x2=\"148.0\" y2=\"225.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"229.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"142.0\" y1=\"185.0\" x2=\"148.0\" y2=\"185.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"189.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"142.0\" y1=\"145.0\" x2=\"148.0\" y2=\"145.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"149.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"142.0\" y1=\"105.0\" x2=\"148.0\" y2=\"105.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"109.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"142.0\" y1=\"65.0\" x2=\"148.0\" y2=\"65.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"69.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"145.0\" y1=\"265.0\" x2=\"69.5\" y2=\"76.1\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M65.0 65.0 L75.0 73.9 L63.9 78.4 Z\" fill=\"#d9822b\"/><text x=\"90.1\" y=\"175.9\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M84.1 159.9 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[-3(-2,\\ 5)=(6,\\ -15)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ -15)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-3\\vec u=-3(-2,\\ 5)\\\\&=(-3\\cdot(-2),\\ -3\\cdot5)\\\\&=(6,\\ -15)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka i figuren</p><p>\\(-3\\vec u\\) är tre gånger så lång som \\(\\vec u\\) och pekar åt motsatt håll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ −15)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -85489,7 +85493,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.114",
@@ -85501,7 +85506,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Vektorerna är \\(\\vec u=(4,-2)\\) och \\(\\vec v=(-1,3)\\).</p><p>a) Bestäm \\(2\\vec u\\).<br>b) Bestäm \\(2\\vec u+3\\vec v\\).<br>c) Bestäm talet \\(k\\) så att \\(k\\vec u=(10,-5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\((8,-4)\\)</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(3\\vec v=(-3,9)\\), alltså \\((8-3,\\ -4+9)=\\)<strong>\\((5,5)\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Från x-koordinaten:</p><div class=\"facit-matte\">\\[4k=10\\Rightarrow k=2{,}5\\].</div></div></li><li><p>Kontroll med y-koordinaten: \\(2{,}5\\cdot(-2)=-5\\) ✓.</p></li><li><p>Alltså <strong>\\(k=2{,}5\\)</strong></p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[2\\vec u=2(4,\\ -2)=(8,\\ -4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((8,\\ −4)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec u=(8,\\ -4)\\\\&3\\vec v=3(-1,\\ 3)=(-3,\\ 9)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Addera komponent för komponent: \\((x_1,\\ y_1)+(x_2,\\ y_2)=(x_1+x_2,\\ y_1+y_2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec u+3\\vec v=(8+(-3),\\ -4+9)\\\\&=(5,\\ 5)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 5)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför x-komponenterna</p><div class=\"facit-matte\">\\[k\\cdot4=10\\ \\Rightarrow\\ k=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med y-komponenterna</p><div class=\"facit-matte\">\\[2{,}5\\cdot(-2)=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2{,}5\\)</p></div></div></div></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -85528,24 +85533,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Vektorerna är \\(\\vec u=(4,-2)\\) och \\(\\vec v=(-1,3)\\).</p><div class=\"spel-en-del\">Bestäm \\(2\\vec u\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> På formelbladet finns regeln för multiplikation med en skalär.</p></li><li><p>Multiplicera båda komponenterna med talet.</p></li><li><p>Om talet är negativt får vektorn motsatt riktning.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\((8,-4)\\)</strong></p></div></div>",
-        "ledtrad": "<p>På formelbladet finns regeln för multiplikation med en skalär. Multiplicera båda komponenterna med talet. Om talet är negativt får vektorn motsatt riktning.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[2\\vec u=2(4,\\ -2)=(8,\\ -4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((8,\\ −4)\\)</p></div>",
+        "ledtrad": "<p>Multiplicera både x- och y-komponenten i \\(\\vec u\\) med 2.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Vektorerna är \\(\\vec u=(4,-2)\\) och \\(\\vec v=(-1,3)\\).</p><div class=\"spel-en-del\">Bestäm \\(2\\vec u+3\\vec v\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> På formelbladet finns regeln för multiplikation med en skalär.</p></li><li><p>Multiplicera båda komponenterna med talet.</p></li><li><p>Om talet är negativt får vektorn motsatt riktning.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(3\\vec v=(-3,9)\\), alltså \\((8-3,\\ -4+9)=\\)<strong>\\((5,5)\\)</strong></p></div></div>",
-        "ledtrad": "<p>På formelbladet finns regeln för multiplikation med en skalär. Multiplicera båda komponenterna med talet. Om talet är negativt får vektorn motsatt riktning.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec u=(8,\\ -4)\\\\&3\\vec v=3(-1,\\ 3)=(-3,\\ 9)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Addera komponent för komponent: \\((x_1,\\ y_1)+(x_2,\\ y_2)=(x_1+x_2,\\ y_1+y_2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec u+3\\vec v=(8+(-3),\\ -4+9)\\\\&=(5,\\ 5)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 5)\\)</p></div>",
+        "ledtrad": "<p>Beräkna \\(3\\vec v\\) och lägg ihop med \\(2\\vec u\\) komponent för komponent.</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "c",
         "t": "<p>Vektorerna är \\(\\vec u=(4,-2)\\) och \\(\\vec v=(-1,3)\\).</p><div class=\"spel-en-del\">Bestäm talet \\(k\\) så att \\(k\\vec u=(10,-5)\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> På formelbladet finns regeln för multiplikation med en skalär.</p></li><li><p>Multiplicera båda komponenterna med talet.</p></li><li><p>Om talet är negativt får vektorn motsatt riktning.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> Från x-koordinaten: \\(4k=10\\Rightarrow k=2{,}5\\). Kontroll med y-koordinaten: \\(2{,}5\\cdot(-2)=-5\\) ✓. Alltså <strong>\\(k=2{,}5\\)</strong></p></div></div>",
-        "ledtrad": "<p>På formelbladet finns regeln för multiplikation med en skalär. Multiplicera båda komponenterna med talet. Om talet är negativt får vektorn motsatt riktning.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför x-komponenterna</p><div class=\"facit-matte\">\\[k\\cdot4=10\\ \\Rightarrow\\ k=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med y-komponenterna</p><div class=\"facit-matte\">\\[2{,}5\\cdot(-2)=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2{,}5\\)</p></div>",
+        "ledtrad": "<p>Vilket tal gånger 4 ger 10? Stämmer samma tal för y-komponenten?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -85556,7 +85561,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.115",
@@ -86936,7 +86942,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>\\(\\vec v=(3,-4)\\). Skriv svaren i koordinatform.</p><div class=\"fig smal\"><svg width=\"260\" height=\"302\" viewBox=\"0 0 260 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"277.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"235.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"235.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"235.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"235.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"235.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"235.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"243.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M249.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"239.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"235.0\" x2=\"70.0\" y2=\"235.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"239.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−4</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"185.8\" y2=\"225.4\" stroke=\"#1f9aa3\" stroke-width=\"3\"/><path d=\"M193.0 235.0 L181.0 229.0 L190.6 221.8 Z\" fill=\"#1f9aa3\"/><text x=\"142.8\" y=\"146.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M136.8 130.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"1.4\"/></svg></div><p>a) \\(2\\vec v\\)<br>b) \\(-\\vec v\\)<br>c) \\(\\frac12\\vec v\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplicera båda komponenterna med skalären i varje del.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(2(3,-4)=(6,-8)\\)<br>b) \\(-(3,-4)=(-3,4)\\)<br>c) \\(\\frac12(3,-4)=(\\frac32,-2)\\)</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[2\\vec v=2(3,\\ -4)=(6,\\ -8)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ −8)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatta vektorn: byt tecken på båda komponenterna, \\(-(x,\\ y)=(-x,\\ -y)\\)</p><div class=\"facit-matte\">\\[-\\vec v=-(3,\\ -4)=(-3,\\ 4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−3,\\ 4)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\tfrac12\\vec v=\\tfrac12(3,\\ -4)\\\\&=\\left(\\tfrac32,\\ -2\\right)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\left(\\tfrac32,\\ -2\\right)\\), alltså \\((1{,}5;\\ -2)\\)</p></div></div></div></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -86962,24 +86968,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>\\(\\vec v=(3,-4)\\). Skriv svaren i koordinatform.</p><div class=\"fig smal\"><svg width=\"260\" height=\"302\" viewBox=\"0 0 260 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"277.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"235.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"235.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"235.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"235.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"235.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"235.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"243.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M249.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"239.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"235.0\" x2=\"70.0\" y2=\"235.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"239.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−4</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"185.8\" y2=\"225.4\" stroke=\"#1f9aa3\" stroke-width=\"3\"/><path d=\"M193.0 235.0 L181.0 229.0 L190.6 221.8 Z\" fill=\"#1f9aa3\"/><text x=\"142.8\" y=\"146.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M136.8 130.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"1.4\"/></svg></div><div class=\"spel-en-del\">\\(2\\vec v\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> På formelbladet finns regeln för multiplikation med en skalär.</p></li><li><p>Multiplicera båda komponenterna med talet.</p></li><li><p>Om talet är negativt får vektorn motsatt riktning.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\((6,-8)\\)</strong></p></div></div>",
-        "ledtrad": "<p>På formelbladet finns regeln för multiplikation med en skalär. Multiplicera båda komponenterna med talet. Om talet är negativt får vektorn motsatt riktning.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[2\\vec v=2(3,\\ -4)=(6,\\ -8)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ −8)\\)</p></div>",
+        "ledtrad": "<p>Multiplicera båda komponenterna med 2.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>\\(\\vec v=(3,-4)\\). Skriv svaren i koordinatform.</p><div class=\"fig smal\"><svg width=\"260\" height=\"302\" viewBox=\"0 0 260 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"277.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"235.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"235.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"235.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"235.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"235.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"235.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"243.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M249.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"239.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"235.0\" x2=\"70.0\" y2=\"235.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"239.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−4</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"185.8\" y2=\"225.4\" stroke=\"#1f9aa3\" stroke-width=\"3\"/><path d=\"M193.0 235.0 L181.0 229.0 L190.6 221.8 Z\" fill=\"#1f9aa3\"/><text x=\"142.8\" y=\"146.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M136.8 130.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"1.4\"/></svg></div><div class=\"spel-en-del\">\\(-\\vec v\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> På formelbladet finns regeln för multiplikation med en skalär.</p></li><li><p>Multiplicera båda komponenterna med talet.</p></li><li><p>Om talet är negativt får vektorn motsatt riktning.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\((-3,4)\\)</strong></p></div></div>",
-        "ledtrad": "<p>På formelbladet finns regeln för multiplikation med en skalär. Multiplicera båda komponenterna med talet. Om talet är negativt får vektorn motsatt riktning.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatta vektorn: byt tecken på båda komponenterna, \\(-(x,\\ y)=(-x,\\ -y)\\)</p><div class=\"facit-matte\">\\[-\\vec v=-(3,\\ -4)=(-3,\\ 4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−3,\\ 4)\\)</p></div>",
+        "ledtrad": "<p>\\(-\\vec v\\) är samma sak som \\(-1\\cdot\\vec v\\).</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>\\(\\vec v=(3,-4)\\). Skriv svaren i koordinatform.</p><div class=\"fig smal\"><svg width=\"260\" height=\"302\" viewBox=\"0 0 260 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"277.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"235.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"235.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"235.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"235.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"235.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"235.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"243.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M249.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"239.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"235.0\" x2=\"70.0\" y2=\"235.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"239.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−4</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"185.8\" y2=\"225.4\" stroke=\"#1f9aa3\" stroke-width=\"3\"/><path d=\"M193.0 235.0 L181.0 229.0 L190.6 221.8 Z\" fill=\"#1f9aa3\"/><text x=\"142.8\" y=\"146.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M136.8 130.4 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"1.4\"/></svg></div><div class=\"spel-en-del\">\\(\\frac12\\vec v\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> På formelbladet finns regeln för multiplikation med en skalär.</p></li><li><p>Multiplicera båda komponenterna med talet.</p></li><li><p>Om talet är negativt får vektorn motsatt riktning.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\((\\frac32,-2)\\)</strong>.</p></div></div>",
-        "ledtrad": "<p>På formelbladet finns regeln för multiplikation med en skalär. Multiplicera båda komponenterna med talet. Om talet är negativt får vektorn motsatt riktning.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\tfrac12\\vec v=\\tfrac12(3,\\ -4)\\\\&=\\left(\\tfrac32,\\ -2\\right)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\left(\\tfrac32,\\ -2\\right)\\), alltså \\((1{,}5;\\ -2)\\)</p></div>",
+        "ledtrad": "<p>Ta hälften av varje komponent.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -86990,7 +86996,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.144",
@@ -87002,7 +87009,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>\\(\\vec u=(3,-5)\\) och \\(\\vec v=(-12,20)\\).</p>\n<p>a) Bestäm skalären \\(k\\) så att \\(\\vec v=k\\vec u\\).<br>b) En tredje vektor \\(\\vec w=(6,a)\\) ska vara parallell med \\(\\vec u\\) men peka i motsatt riktning mot \\(\\vec v\\). Bestäm \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{-12}{3}=-4\\) och \\(20/(-5)=-4\\), alltså \\(k=-4\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(\\vec v\\) är motsatt riktad mot \\(\\vec u\\), ska \\(\\vec w\\) ha samma riktning som \\(\\vec u\\).</p></li><li><p>Första komponenten ger skalärfaktorn \\(\\frac{6}{3}=2\\), så \\(a=2(-5)=-10\\).</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(k=-4\\), \\(a=-10\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför x-komponenterna</p><div class=\"facit-matte\">\\[k\\cdot3=-12\\ \\Rightarrow\\ k=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med y-komponenterna</p><div class=\"facit-matte\">\\[-4\\cdot(-5)=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm riktningen</p><p>\\(k=-4\\lt0\\), så \\(\\vec v\\) pekar motsatt mot \\(\\vec u\\). Om \\(\\vec w\\) ska peka motsatt mot \\(\\vec v\\) har den samma riktning som \\(\\vec u\\), alltså \\(\\vec w=t\\vec u\\) med \\(t\\gt0\\).</p></li><li><p class=\"facit-rubrik\">x-komponenten ger talet</p><div class=\"facit-matte\">\\[t\\cdot3=6\\ \\Rightarrow\\ t=2\\]</div></li><li><p class=\"facit-rubrik\">y-komponenten ger \\(a\\)</p><div class=\"facit-matte\">\\[a=2\\cdot(-5)=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-10\\)</p></div></div></div></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -87028,7 +87035,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.145",
@@ -87040,7 +87048,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vektorn \\(\\vec a\\) har koordinaterna \\((8,6)\\). Beräkna \\(0{,}25\\vec a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(0{,}25=1/4\\) tas en fjärdedel av varje komponent:</p><div class=\"facit-matte\">\\[0{,}25(8,6)=(2,\\frac32)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,\\frac32)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><p>0,25 är en fjärdedel, så ta en fjärdedel av varje komponent.</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}25\\vec a=0{,}25(8,\\ 6)\\\\&=(2;\\ 1{,}5)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2;\\ 1{,}5)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -87069,7 +87077,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.146",
@@ -87081,7 +87090,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Punkterna är \\(A=(1,2)\\) och \\(B=(7,5)\\). Punkten C ligger på linjen genom A och B och uppfyller</p>\n<p>\\[|AC|=2|BC|.\\]</p>\n<p>Bestäm alla möjliga koordinater för C och förklara varför två lösningar finns.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Skriv</p><div class=\"facit-matte\">\\[C=A+t(B-A)\\].</div></div></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[B-A=(6,3)\\].</div></div></li><li><p>Avstånden längs samma linje är \\(|AC|=|t||AB|\\) och \\(|BC|=|t-1||AB|\\).</p></li><li><div class=\"facit-berakning\"><p>Villkoret ger</p><div class=\"facit-matte\">\\[|t|=2|t-1|\\].</div></div></li><li><p>Kvadrering ger \\(t^2=4(t-1)^2\\), alltså \\(3t^2-8t+4=0\\).</p></li><li><p>\\(t=\\frac{2}{3}\\) eller \\(t=2\\).</p></li><li><p>För \\(t=\\frac{2}{3}\\): \\(C=(5,4)\\).</p></li><li><p>För \\(t=2\\): \\(C=(13,8)\\).</p></li><li><p><strong>\\(C=(5,4)\\) eller \\(C=(13,8)\\).</strong> Den ena ligger mellan A och B, den andra utanför B.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B</p><div class=\"facit-matte\">\\[\\overrightarrow{AB}=(7-1,\\ 5-2)=(6,\\ 3)\\]</div></li><li><p class=\"facit-rubrik\">Fall 1: C ligger mellan A och B</p><p>Då är \\(|AC|+|BC|=|AB|\\). Med \\(|AC|=2|BC|\\) delas \\(AB\\) i tre lika delar, och \\(|AC|=\\tfrac23|AB|\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&C=A+\\tfrac23\\overrightarrow{AB}\\\\&=(1,\\ 2)+(4,\\ 2)=(5,\\ 4)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fall 2: C ligger bortom B</p><p>Då är \\(|AC|=|AB|+|BC|\\). Med \\(|AC|=2|BC|\\) blir \\(|BC|=|AB|\\), så B är mittpunkt på \\(AC\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&C=A+2\\overrightarrow{AB}\\\\&=(1,\\ 2)+(12,\\ 6)=(13,\\ 8)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">C kan inte ligga bortom A</p><p>Där är C närmare A än B, alltså \\(|AC|\\lt|BC|\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\begin{aligned}&C=(5,\\ 4):\\ \\overrightarrow{AC}=(4,\\ 2),\\\\&\\overrightarrow{CB}=(2,\\ 1)\\\\&C=(13,\\ 8):\\ \\overrightarrow{AC}=(12,\\ 6),\\\\&\\overrightarrow{BC}=(6,\\ 3)\\end{aligned}\\]</div><p>I båda fallen är AC dubbelt så lång som BC.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=(5,\\ 4)\\) eller \\(C=(13,\\ 8)\\), eftersom C kan ligga både mellan A och B och bortom B</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -87093,13 +87102,14 @@ window.BANKMA1 = [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Parametrisera linjen som \\(C=A+t(B-A)\\). Då kan båda avstånden skrivas som multiplar av \\(|AB|\\).</p>",
+    "ledtrad": "<p>Rita linjen genom A och B. Var kan en punkt ligga som är dubbelt så långt från A som från B? Pröva ett läge mellan punkterna och ett läge utanför.</p>",
     "traningsniva": 5,
     "arbetsinsats": 2,
     "spel": false,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.147",
@@ -87110,8 +87120,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Vektorn är \\(\\vec v=(5,-2)\\).</p><div class=\"fig smal\"><svg width=\"344\" height=\"218\" viewBox=\"0 0 344 218\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"193.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"193.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"193.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"193.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"193.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"327.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"64.0\" x2=\"235.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"64.0\" x2=\"277.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"265.9\" y2=\"146.5\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M277.0 151.0 L263.6 152.1 L268.1 141.0 Z\" fill=\"#2b6cb0\"/><text x=\"177.9\" y=\"99.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M171.9 83.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/></svg></div><p>a) Bestäm \\(4\\vec v\\).<br>b) Bestäm \\(-2\\vec v\\).<br>c) Bestäm \\(\\tfrac12\\vec v\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Varje koordinat multipliceras med talet.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\((20,-8)\\)</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\((-10,4)\\)</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\(\\left(2{,}5;\\ -1\\right)\\)</strong></p></div></div></div>",
+    "t": "<p>En leksaksrobot på ett rutat golv flyttar sig enligt vektorn \\(\\vec v=(5,-2)\\) varje sekund.</p><div class=\"fig smal\"><svg width=\"344\" height=\"218\" viewBox=\"0 0 344 218\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"193.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"193.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"193.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"193.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"193.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"327.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"64.0\" x2=\"235.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"64.0\" x2=\"277.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"265.9\" y2=\"146.5\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M277.0 151.0 L263.6 152.1 L268.1 141.0 Z\" fill=\"#2b6cb0\"/><text x=\"177.9\" y=\"99.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M171.9 83.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/></svg></div><p>a) Vilken vektor beskriver robotens förflyttning på 4 sekunder?<br>b) Sedan backar den i 2 sekunder med samma fart längs samma linje. Vilken vektor beskriver den förflyttningen?<br>c) Vilken vektor beskriver förflyttningen på en halv sekund?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><p>Fyra sekunder ger fyra gånger så lång förflyttning åt samma håll.</p><div class=\"facit-matte\">\\[4\\vec v=4(5,\\ -2)=(20,\\ -8)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((20,\\ −8)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><p>Att backa i 2 sekunder är förflyttningen \\(-2\\vec v\\): dubbelt så lång och åt motsatt håll.</p><div class=\"facit-matte\">\\[\\begin{aligned}&-2\\vec v=-2(5,\\ -2)\\\\&=(-10,\\ 4)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−10,\\ 4)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><p>En halv sekund ger halva förflyttningen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\tfrac12\\vec v=\\tfrac12(5,\\ -2)\\\\&=(2{,}5;\\ -1)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2{,}5;\\ -1)\\)</p></div></div></div></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -87137,36 +87147,37 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Vektorn är \\(\\vec v=(5,-2)\\).</p><div class=\"fig smal\"><svg width=\"344\" height=\"218\" viewBox=\"0 0 344 218\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"193.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"193.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"193.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"193.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"193.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"327.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"64.0\" x2=\"235.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"64.0\" x2=\"277.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"265.9\" y2=\"146.5\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M277.0 151.0 L263.6 152.1 L268.1 141.0 Z\" fill=\"#2b6cb0\"/><text x=\"177.9\" y=\"99.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M171.9 83.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/></svg></div><div class=\"spel-en-del\">Bestäm \\(4\\vec v\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> På formelbladet finns regeln för multiplikation med en skalär.</p></li><li><p>Multiplicera båda komponenterna med talet.</p></li><li><p>Om talet är negativt får vektorn motsatt riktning.</p></li><li><p>Varje koordinat multipliceras med talet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\((20,-8)\\)</strong></p></div></div>",
-        "ledtrad": "<p>På formelbladet finns regeln för multiplikation med en skalär. Multiplicera båda komponenterna med talet. Om talet är negativt får vektorn motsatt riktning.</p>",
+        "t": "<p>En leksaksrobot på ett rutat golv flyttar sig enligt vektorn \\(\\vec v=(5,-2)\\) varje sekund.</p><div class=\"fig smal\"><svg width=\"344\" height=\"218\" viewBox=\"0 0 344 218\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"193.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"193.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"193.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"193.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"193.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"327.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"64.0\" x2=\"235.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"64.0\" x2=\"277.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"265.9\" y2=\"146.5\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M277.0 151.0 L263.6 152.1 L268.1 141.0 Z\" fill=\"#2b6cb0\"/><text x=\"177.9\" y=\"99.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M171.9 83.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/></svg></div><div class=\"spel-en-del\">Vilken vektor beskriver robotens förflyttning på 4 sekunder?</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><p>Fyra sekunder ger fyra gånger så lång förflyttning åt samma håll.</p><div class=\"facit-matte\">\\[4\\vec v=4(5,\\ -2)=(20,\\ -8)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((20,\\ −8)\\)</p></div>",
+        "ledtrad": "<p>Hur många gånger förflyttningen per sekund blir det på 4 sekunder?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>Vektorn är \\(\\vec v=(5,-2)\\).</p><div class=\"fig smal\"><svg width=\"344\" height=\"218\" viewBox=\"0 0 344 218\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"193.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"193.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"193.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"193.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"193.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"327.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"64.0\" x2=\"235.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"64.0\" x2=\"277.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"265.9\" y2=\"146.5\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M277.0 151.0 L263.6 152.1 L268.1 141.0 Z\" fill=\"#2b6cb0\"/><text x=\"177.9\" y=\"99.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M171.9 83.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/></svg></div><div class=\"spel-en-del\">Bestäm \\(-2\\vec v\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> På formelbladet finns regeln för multiplikation med en skalär.</p></li><li><p>Multiplicera båda komponenterna med talet.</p></li><li><p>Om talet är negativt får vektorn motsatt riktning.</p></li><li><p>Varje koordinat multipliceras med talet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\((-10,4)\\)</strong></p></div></div>",
-        "ledtrad": "<p>På formelbladet finns regeln för multiplikation med en skalär. Multiplicera båda komponenterna med talet. Om talet är negativt får vektorn motsatt riktning.</p>",
+        "t": "<p>En leksaksrobot på ett rutat golv flyttar sig enligt vektorn \\(\\vec v=(5,-2)\\) varje sekund.</p><div class=\"fig smal\"><svg width=\"344\" height=\"218\" viewBox=\"0 0 344 218\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"193.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"193.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"193.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"193.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"193.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"327.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"64.0\" x2=\"235.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"64.0\" x2=\"277.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"265.9\" y2=\"146.5\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M277.0 151.0 L263.6 152.1 L268.1 141.0 Z\" fill=\"#2b6cb0\"/><text x=\"177.9\" y=\"99.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M171.9 83.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/></svg></div><div class=\"spel-en-del\">Sedan backar den i 2 sekunder med samma fart längs samma linje. Vilken vektor beskriver den förflyttningen?</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><p>Att backa i 2 sekunder är förflyttningen \\(-2\\vec v\\): dubbelt så lång och åt motsatt håll.</p><div class=\"facit-matte\">\\[\\begin{aligned}&-2\\vec v=-2(5,\\ -2)\\\\&=(-10,\\ 4)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−10,\\ 4)\\)</p></div>",
+        "ledtrad": "<p>Att backa betyder motsatt riktning. Vilket tal ska \\(\\vec v\\) multipliceras med?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>Vektorn är \\(\\vec v=(5,-2)\\).</p><div class=\"fig smal\"><svg width=\"344\" height=\"218\" viewBox=\"0 0 344 218\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"193.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"193.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"193.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"193.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"193.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"327.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"64.0\" x2=\"235.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"64.0\" x2=\"277.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"265.9\" y2=\"146.5\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M277.0 151.0 L263.6 152.1 L268.1 141.0 Z\" fill=\"#2b6cb0\"/><text x=\"177.9\" y=\"99.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M171.9 83.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/></svg></div><div class=\"spel-en-del\">Bestäm \\(\\tfrac12\\vec v\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> På formelbladet finns regeln för multiplikation med en skalär.</p></li><li><p>Multiplicera båda komponenterna med talet.</p></li><li><p>Om talet är negativt får vektorn motsatt riktning.</p></li><li><p>Varje koordinat multipliceras med talet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\left(2{,}5;\\ -1\\right)\\)</strong></p></div></div>",
-        "ledtrad": "<p>På formelbladet finns regeln för multiplikation med en skalär. Multiplicera båda komponenterna med talet. Om talet är negativt får vektorn motsatt riktning.</p>",
+        "t": "<p>En leksaksrobot på ett rutat golv flyttar sig enligt vektorn \\(\\vec v=(5,-2)\\) varje sekund.</p><div class=\"fig smal\"><svg width=\"344\" height=\"218\" viewBox=\"0 0 344 218\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"193.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"193.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"193.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"193.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"193.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"327.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"64.0\" x2=\"193.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"64.0\" x2=\"235.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"64.0\" x2=\"277.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"265.9\" y2=\"146.5\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M277.0 151.0 L263.6 152.1 L268.1 141.0 Z\" fill=\"#2b6cb0\"/><text x=\"177.9\" y=\"99.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M171.9 83.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/></svg></div><div class=\"spel-en-del\">Vilken vektor beskriver förflyttningen på en halv sekund?</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><p>En halv sekund ger halva förflyttningen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\tfrac12\\vec v=\\tfrac12(5,\\ -2)\\\\&=(2{,}5;\\ -1)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2{,}5;\\ -1)\\)</p></div>",
+        "ledtrad": "<p>Ta hälften av varje komponent.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Multiplicera båda komponenterna med 4, −2 respektive \\(1/2\\).</p>",
+    "ledtrad": "<p>Varje sekund flyttar sig roboten \\(\\vec v\\). Att backa betyder motsatt riktning, alltså ett negativt tal.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.148",
@@ -87178,7 +87189,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En vektor \\(\\vec v\\) har längden 5. Hur lång är vektorn \\(-3\\vec v\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skalärens belopp multiplicerar vektorns längd:</p><div class=\"facit-matte\">\\[|-3\\vec v|=3|\\vec v|=15\\].</div></div></li><li><p>Minustecknet vänder bara riktningen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden multipliceras med talets belopp: \\(|k\\vec v|=|k|\\cdot|\\vec v|\\)</p><div class=\"facit-matte\">\\[|-3\\vec v|=|-3|\\cdot|\\vec v|=3\\cdot5=15\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet påverkar bara riktningen</p><p>\\(-3\\vec v\\) pekar åt motsatt håll mot \\(\\vec v\\), men längden blir inte negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -87195,7 +87206,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.149",
@@ -87206,8 +87218,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>\\(\\vec u\\neq0\\) och \\(\\vec v=k\\vec u\\), där \\(k&gt;0\\). Bestäm alla möjliga \\(k\\) om \\(|\\vec u+\\vec v|=3|\\vec u-\\vec v|\\). Motivera varför två fall måste undersökas.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Villkoret blir</p><div class=\"facit-matte\">\\[|1+k|=3|1-k|\\].</div></div></li><li><p>För \\(0&lt;k&lt;1\\): \\(1+k=3(1-k)\\Rightarrow k=\\frac{1}{2}\\).</p></li><li><p>För \\(k\\ge1\\): \\(1+k=3(k-1)\\Rightarrow k=2\\).</p></li><li><p><strong>\\(k=\\frac{1}{2}\\) eller \\(k=2\\)</strong>.</p></li></ol></div>",
+    "t": "<p>\\(\\vec u\\neq\\vec 0\\) och \\(\\vec v=k\\vec u\\), där \\(k&gt;0\\). Bestäm alla möjliga \\(k\\) om \\(|\\vec u+\\vec v|=3|\\vec u-\\vec v|\\). Motivera varför två fall måste undersökas.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda vektorerna som tal gånger \\(\\vec u\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec u+\\vec v=\\vec u+k\\vec u=(1+k)\\vec u\\\\&\\vec u-\\vec v=(1-k)\\vec u\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Längden multipliceras med talets belopp: \\(|k\\vec v|=|k|\\cdot|\\vec v|\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&|\\vec u+\\vec v|=(1+k)|\\vec u|\\\\&|\\vec u-\\vec v|=|1-k|\\cdot|\\vec u|\\end{aligned}\\]</div><p>\\(1+k\\gt0\\) eftersom \\(k\\gt0\\), men \\(1-k\\) kan vara både positivt och negativt.</p></li><li><p class=\"facit-rubrik\">Dela med \\(|\\vec u|\\), som inte är 0</p><div class=\"facit-matte\">\\[1+k=3|1-k|\\]</div></li><li><p class=\"facit-rubrik\">Fall 1: \\(0\\lt k\\lt1\\), då är \\(|1-k|=1-k\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1+k=3-3k\\\\&4k=2\\ \\Rightarrow\\ k=\\tfrac12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fall 2: \\(k\\ge1\\), då är \\(|1-k|=k-1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1+k=3k-3\\\\&2k=4\\ \\Rightarrow\\ k=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Varför två fall?</p><p>\\(|1-k|\\) skrivs olika beroende på om \\(\\vec v\\) är kortare eller längre än \\(\\vec u\\). Båda lägena ger en lösning, och varje lösning ligger i sitt fall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\tfrac12\\) eller \\(k=2\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -87225,7 +87237,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.150",
@@ -87237,7 +87250,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>\\(\\vec u=(2,-3)\\). Du startar i \\(A=(5,1)\\) och går i motsatt riktning mot \\(\\vec u\\). Sträckan du går är tre gånger så lång som \\(\\vec u\\).</p><div class=\"fig smal\"><svg width=\"218\" height=\"260\" viewBox=\"0 0 218 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"216\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"235.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"235.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"235.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"193.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"193.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"193.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"193.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"193.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"201.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M207.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"197.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"144.3\" y2=\"183.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M151.0 193.0 L139.4 186.3 L149.3 179.7 Z\" fill=\"#c0392b\"/><text x=\"122.3\" y=\"126.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#c0392b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M116.3 110.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.4\"/></svg></div>\n<p>a) Vilken vektor beskriver din förflyttning?<br>b) Bestäm slutpunkten \\(B\\).<br>c) Bestäm avståndet \\(AB\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Förflyttningen är</p><div class=\"facit-matte\">\\[-3\\vec u=(-6,9)\\].</div></div></li><li><div class=\"facit-matte\">\\[B=(5,1)+(-6,9)=(-1,10)\\].</div></li><li><div class=\"facit-berakning\"><p>Avståndet är</p><div class=\"facit-matte\">\\[|-3\\vec u|=3|\\vec u|=3\\sqrt{13}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Förflyttning \\((-6,9)\\), \\(B=(-1,10)\\), \\(AB=3\\sqrt{13}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatt riktning och tre gånger så lång ger talet \\(-3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-3\\vec u=-3(2,\\ -3)\\\\&=(-6,\\ 9)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−6,\\ 9)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkten är startpunkten plus förflyttningen</p><div class=\"facit-matte\">\\[\\begin{aligned}&B=(5,\\ 1)+(-6,\\ 9)\\\\&=(-1,\\ 10)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=(-1,\\ 10)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorns längd: \\(|(x,\\ y)|=\\sqrt{x^2+y^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&AB=|(-6,\\ 9)|=\\sqrt{(-6)^2+9^2}\\\\&=\\sqrt{117}=3\\sqrt{13}\\approx10{,}8\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(AB=3\\sqrt{13}\\approx10{,}8\\)</p></div></div></div></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -87257,7 +87270,7 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Motsatt riktning och tre gånger så lång betyder skalären −3. Använd sedan startpunkt + förflyttning.</p>",
+    "ledtrad": "<p>Motsatt riktning betyder ett negativt tal. Slutpunkten får du genom att lägga förflyttningen till A.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -87270,44 +87283,45 @@ window.BANKMA1 = [
     "svarFormat": [
       "vektor",
       "punkt",
-      "uttryck"
+      "numeriskt"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>\\(\\vec u=(2,-3)\\). Du startar i \\(A=(5,1)\\) och går i motsatt riktning mot \\(\\vec u\\). Sträckan du går är tre gånger så lång som \\(\\vec u\\).</p><div class=\"fig smal\"><svg width=\"218\" height=\"260\" viewBox=\"0 0 218 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"216\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"235.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"235.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"235.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"193.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"193.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"193.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"193.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"193.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"201.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M207.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"197.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"144.3\" y2=\"183.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M151.0 193.0 L139.4 186.3 L149.3 179.7 Z\" fill=\"#c0392b\"/><text x=\"122.3\" y=\"126.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#c0392b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M116.3 110.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.4\"/></svg></div><p>Vilken vektor beskriver din förflyttning?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förflyttningen är motsatt riktad och tre gånger så lång som \\(\\vec u\\), alltså \\(-3\\vec u=-3(2,-3)=(-6,9)\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatt riktning och tre gånger så lång ger talet \\(-3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-3\\vec u=-3(2,\\ -3)\\\\&=(-6,\\ 9)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−6,\\ 9)\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Motsatt riktning och tre gånger så lång betyder skalären −3. Använd sedan startpunkt + förflyttning.</p>",
+        "ledtrad": "<p>Ska talet framför \\(\\vec u\\) vara positivt eller negativt? Hur stort ska det vara?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>\\(\\vec u=(2,-3)\\). Du startar i \\(A=(5,1)\\) och går i motsatt riktning mot \\(\\vec u\\). Sträckan du går är tre gånger så lång som \\(\\vec u\\).</p><div class=\"fig smal\"><svg width=\"218\" height=\"260\" viewBox=\"0 0 218 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"216\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"235.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"235.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"235.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"193.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"193.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"193.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"193.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"193.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"201.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M207.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"197.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"144.3\" y2=\"183.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M151.0 193.0 L139.4 186.3 L149.3 179.7 Z\" fill=\"#c0392b\"/><text x=\"122.3\" y=\"126.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#c0392b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M116.3 110.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.4\"/></svg></div><p>Bestäm slutpunkten \\(B\\).</p><p><em>Du kan använda förflyttningsvektorn \\((-6,9)\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Addera förflyttningen till startpunkten:</p><div class=\"facit-matte\">\\[B=(5,1)+(-6,9)=(-1,10)\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkten är startpunkten plus förflyttningen</p><div class=\"facit-matte\">\\[\\begin{aligned}&B=(5,\\ 1)+(-6,\\ 9)\\\\&=(-1,\\ 10)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=(-1,\\ 10)\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Motsatt riktning och tre gånger så lång betyder skalären −3. Använd sedan startpunkt + förflyttning.</p>",
+        "ledtrad": "<p>Lägg förflyttningen till startpunkten A.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>\\(\\vec u=(2,-3)\\). Du startar i \\(A=(5,1)\\) och går i motsatt riktning mot \\(\\vec u\\). Sträckan du går är tre gånger så lång som \\(\\vec u\\).</p><div class=\"fig smal\"><svg width=\"218\" height=\"260\" viewBox=\"0 0 218 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"216\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"235.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"235.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"235.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"193.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"193.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"193.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"193.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"193.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"201.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M207.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"197.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"144.3\" y2=\"183.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M151.0 193.0 L139.4 186.3 L149.3 179.7 Z\" fill=\"#c0392b\"/><text x=\"122.3\" y=\"126.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#c0392b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M116.3 110.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.4\"/></svg></div><p>Bestäm avståndet \\(AB\\).</p><p><em>Du kan använda förflyttningsvektorn \\((-6,9)\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Avståndet är förflyttningsvektorns längd:</p><div class=\"facit-matte\">\\[AB=|(-6,9)|=\\sqrt{36+81}=3\\sqrt{13}\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorns längd: \\(|(x,\\ y)|=\\sqrt{x^2+y^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&AB=|(-6,\\ 9)|=\\sqrt{(-6)^2+9^2}\\\\&=\\sqrt{117}=3\\sqrt{13}\\approx10{,}8\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(AB=3\\sqrt{13}\\approx10{,}8\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Motsatt riktning och tre gånger så lång betyder skalären −3. Använd sedan startpunkt + förflyttning.</p>",
+        "ledtrad": "<p>Avståndet AB är längden av förflyttningsvektorn.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.151",
@@ -87318,8 +87332,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>\\(\\vec v=(2,-3)\\). Bestäm \\(4\\vec v\\).</p><div class=\"fig smal\"><svg width=\"218\" height=\"260\" viewBox=\"0 0 218 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"216\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"235.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"235.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"235.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"193.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"193.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"193.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"193.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"193.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"201.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M207.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"197.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"144.3\" y2=\"183.0\" stroke=\"#2e7d52\" stroke-width=\"3\"/><path d=\"M151.0 193.0 L139.4 186.3 L149.3 179.7 Z\" fill=\"#2e7d52\"/><text x=\"122.3\" y=\"126.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2e7d52\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M116.3 110.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2e7d52\" stroke-width=\"1.4\"/></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[4(2,\\ -3)=(8,\\ -12)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((8,\\ -12)\\)</p></div>",
+    "t": "<p>Figuren visar \\(\\vec v=(2,-3)\\). Vilken vektor har samma riktning som \\(\\vec v\\) men är fyra gånger så lång?</p><div class=\"fig smal\"><svg width=\"218\" height=\"260\" viewBox=\"0 0 218 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"216\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"235.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"235.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"235.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"193.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"193.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"193.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"193.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"193.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"201.0\" y2=\"67.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M207.0 67.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"197.0\" y=\"58.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"64.0\" x2=\"109.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"64.0\" x2=\"151.0\" y2=\"70.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"82.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"67.0\" y1=\"67.0\" x2=\"144.3\" y2=\"183.0\" stroke=\"#2e7d52\" stroke-width=\"3\"/><path d=\"M151.0 193.0 L139.4 186.3 L149.3 179.7 Z\" fill=\"#2e7d52\"/><text x=\"122.3\" y=\"126.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2e7d52\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M116.3 110.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2e7d52\" stroke-width=\"1.4\"/></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma riktning och fyra gånger så lång</p><p>Talet är 4, eftersom det är positivt och fyrdubblar längden.</p></li><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4\\vec v=4(2,\\ -3)\\\\&=(8,\\ -12)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((8,\\ −12)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -87337,7 +87351,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "vektor",
-    "ledtrad": "<p>Multiplicera båda komponenterna med 4.</p>",
+    "ledtrad": "<p>Vilket tal ska du multiplicera vektorn med?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -87348,7 +87362,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.152",
@@ -87360,7 +87375,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En vektor \\(\\vec v\\) multipliceras med talet \\(k\\).</p><p>Beskriv vad som händer med vektorns <em>längd</em> och <em>riktning</em> i vart och ett av fallen \\(k&gt;1\\), \\(0&lt;k&lt;1\\) och \\(k&lt;0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(k&gt;1\\):</strong> vektorn blir längre, riktningen är oförändrad.</p></li><li><p>Längden multipliceras med \\(k\\).</p></li><li><p><strong>\\(0&lt;k&lt;1\\):</strong> vektorn blir kortare, riktningen är fortfarande oförändrad.</p></li><li><p><strong>\\(k&lt;0\\):</strong> vektorn byter riktning till den motsatta.</p></li><li><p>Längden multipliceras med \\(|k|\\), alltså med talets belopp utan tecken.</p></li><li><p>Sammanfattat gäller \\(|k\\vec v|=|k|\\cdot|\\vec v|\\), och tecknet på \\(k\\) avgör riktningen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden multipliceras med talets belopp: \\(|k\\vec v|=|k|\\cdot|\\vec v|\\)</p><p>Beloppet \\(|k|\\) avgör längden och tecknet på \\(k\\) avgör riktningen.</p></li><li><p class=\"facit-rubrik\">\\(k\\gt1\\): längre vektor, samma riktning</p><p>Till exempel är \\(3\\vec v\\) tre gånger så lång som \\(\\vec v\\).</p></li><li><p class=\"facit-rubrik\">\\(0\\lt k\\lt1\\): kortare vektor, samma riktning</p><p>Till exempel är \\(\\tfrac12\\vec v\\) hälften så lång som \\(\\vec v\\).</p></li><li><p class=\"facit-rubrik\">\\(k\\lt0\\): motsatt riktning</p><p>Längden multipliceras med \\(|k|\\). Till exempel är \\(-2\\vec v\\) dubbelt så lång som \\(\\vec v\\) och pekar åt motsatt håll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k\\gt1\\) ger en längre och \\(0\\lt k\\lt1\\) en kortare vektor med samma riktning. \\(k\\lt0\\) ger motsatt riktning, och längden multipliceras med \\(|k|\\).</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -87378,7 +87393,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.153",
@@ -87830,7 +87846,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>\\(\\vec u=(2,1)\\) och \\(\\vec w=(6,-2)\\). Bestäm \\(\\vec v\\) om</p><div class=\"fig smal\"><svg width=\"386\" height=\"260\" viewBox=\"0 0 386 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"384\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"235.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"235.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"235.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"235.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"235.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"235.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"361.0\" y1=\"235.0\" x2=\"361.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"361.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"361.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"361.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"361.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"361.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"361.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"369.0\" y2=\"109.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M375.0 109.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"365.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"16.12\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"16.12\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"106.0\" x2=\"109.0\" y2=\"112.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12.67\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"106.0\" x2=\"151.0\" y2=\"112.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12.67\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"106.0\" x2=\"193.0\" y2=\"112.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12.67\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"106.0\" x2=\"235.0\" y2=\"112.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12.67\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"106.0\" x2=\"277.0\" y2=\"112.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12.67\" fill=\"#5b6270\">5</text><line x1=\"319.0\" y1=\"106.0\" x2=\"319.0\" y2=\"112.0\" stroke=\"#24262b\"/><text x=\"319.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"12.67\" fill=\"#5b6270\">6</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"12.67\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"12.67\" fill=\"#5b6270\">−1</text><line x1=\"64.0\" y1=\"67.0\" x2=\"70.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"12.67\" fill=\"#5b6270\">1</text><line x1=\"67.0\" y1=\"109.0\" x2=\"307.6\" y2=\"189.2\" stroke=\"#1f9aa3\" stroke-width=\"3\"/><path d=\"M319.0 193.0 L305.7 194.9 L309.5 183.5 Z\" fill=\"#1f9aa3\"/><text x=\"187.9\" y=\"171.2\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19.58\" font-style=\"italic\" font-weight=\"600\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">w</text><path d=\"M181.9 155.2 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"1.4\"/><line x1=\"67.0\" y1=\"109.0\" x2=\"140.3\" y2=\"72.4\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M151.0 67.0 L143.0 77.7 L137.6 67.0 Z\" fill=\"#d9822b\"/><text x=\"101.8\" y=\"78.7\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"19.58\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M95.8 62.7 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div><p>\\[3\\vec u-2\\vec v=\\vec w.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[3\\vec u=(6,\\ 3)\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[2\\vec v=3\\vec u-\\vec w=(6-6,\\ 3-(-2))=(0,\\ 5)\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[\\vec v=(0;\\ 2{,}5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((0;\\ 2{,}5)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[3\\vec u=3(2,\\ 1)=(6,\\ 3)\\]</div></li><li><p class=\"facit-rubrik\">Flytta termerna så att \\(2\\vec v\\) står ensam</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec v=3\\vec u-\\vec w\\\\&=(6-6,\\ 3-(-2))\\\\&=(0,\\ 5)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dela båda komponenterna med 2</p><div class=\"facit-matte\">\\[\\vec v=(0;\\ 2{,}5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\begin{aligned}&3\\vec u-2\\vec v=(6,\\ 3)-(0,\\ 5)\\\\&=(6,\\ -2)=\\vec w\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec v=(0;\\ 2{,}5)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": true,
@@ -87848,7 +87864,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "vektor",
-    "ledtrad": "<p>Beräkna först \\(3\\vec u\\) och isolera sedan \\(-2\\vec v\\).</p>",
+    "ledtrad": "<p>Beräkna \\(3\\vec u\\) först. Lös sedan ut \\(2\\vec v\\) som i en vanlig ekvation.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -87859,7 +87875,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.165",
@@ -89013,25 +89030,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vektor har längden 7. Hur lång blir vektorn om du multiplicerar den med 4?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När en vektor multipliceras med 4 multipliceras också dess längd med \\(|4|\\).</p></li><li><div class=\"facit-matte\">\\[|4\\vec v|=4|\\vec v|=4\\cdot7=28\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28.</p></div>",
+    "t": "<p>En sparkcykel rullar 7 m enligt förflyttningsvektorn \\(\\vec s\\). Hur lång är förflyttningen \\(4\\vec s\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden multipliceras med talets belopp: \\(|k\\vec v|=|k|\\cdot|\\vec v|\\)</p><div class=\"facit-matte\">\\[|4\\vec s|=4\\cdot|\\vec s|=4\\cdot7\\text{ m}=28\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>Talet 4 är positivt, så \\(4\\vec s\\) har samma riktning och är fyra gånger så lång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 m</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "28",
+    "rättSvar": 28,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Hur förändras en vektors längd när hela vektorn multipliceras med 4?</p>",
+    "ledtrad": "<p>Talet 4 är positivt. Vad händer då med längden?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "svarEnhet": "m",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.192",
@@ -95092,7 +95112,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(3\\cdot(2,-1)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[3(2,\\ -1)=(6,\\ -3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ -3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3\\cdot(2,\\ -1)=(3\\cdot2,\\ 3\\cdot(-1))\\\\&=(6,\\ -3)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ −3)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95115,13 +95135,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Skalären multipliceras med varje komponent.</p>",
+    "ledtrad": "<p>Multiplicera 2 och −1 med 3 var för sig.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.510",
@@ -95132,8 +95153,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(-2\\cdot(4,3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[-2(4,\\ 3)=(-8,\\ -6)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-8,\\ -6)\\)</p></div>",
+    "t": "<p>Vilken vektor får du om du multiplicerar \\((4,3)\\) med \\(-2\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-2\\cdot(4,\\ 3)=(-2\\cdot4,\\ -2\\cdot3)\\\\&=(-8,\\ -6)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−8,\\ −6)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95156,13 +95177,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Skalären multipliceras med varje komponent.</p>",
+    "ledtrad": "<p>Båda komponenterna blir negativa när de multipliceras med −2.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.511",
@@ -95173,8 +95195,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(0{,}5\\cdot(6,-8)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[0{,}5(6,\\ -8)=(3,\\ -4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ -4)\\)</p></div>",
+    "t": "<p>Vektorn \\((6,-8)\\) halveras. Vilken vektor får du?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><p>Att halvera betyder att multiplicera med 0,5.</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}5\\cdot(6,\\ -8)\\\\&=(3,\\ -4)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ −4)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95197,13 +95219,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Skalären multipliceras med varje komponent.</p>",
+    "ledtrad": "<p>Ta hälften av varje komponent.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.512",
@@ -95214,8 +95237,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(-1\\cdot(-5,2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[-1(-5,\\ 2)=(5,\\ -2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ -2)\\)</p></div>",
+    "t": "<p>Bestäm den motsatta vektorn till \\((-5,2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatta vektorn: byt tecken på båda komponenterna, \\(-(x,\\ y)=(-x,\\ -y)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-1\\cdot(-5,\\ 2)\\\\&=(5,\\ -2)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ −2)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95238,13 +95261,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Skalären multipliceras med varje komponent.</p>",
+    "ledtrad": "<p>Den motsatta vektorn är lika lång men pekar åt andra hållet.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.513",
@@ -95255,8 +95279,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(4\\cdot(-1,3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[4(-1,\\ 3)=(-4,\\ 12)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-4,\\ 12)\\)</p></div>",
+    "t": "<p>En humla flyger enligt vektorn \\((-1,3)\\) varje sekund. Vilken vektor beskriver humlans förflyttning på 4 sekunder?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><p>Fyra sekunder ger fyra gånger förflyttningen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&4\\cdot(-1,\\ 3)\\\\&=(-4,\\ 12)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−4,\\ 12)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95279,13 +95303,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Skalären multipliceras med varje komponent.</p>",
+    "ledtrad": "<p>Samma förflyttning upprepas fyra gånger.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.514",
@@ -95297,7 +95322,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna vektorn \\(-3\\cdot(-2,-4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Multiplicera varje komponent med \\(-3\\). Produkten av två negativa tal är positiv:</p>\\[\\begin{aligned}(-3)\\cdot(-2)&=6,\\\\(-3)\\cdot(-4)&=12.\\end{aligned}\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\((6,12)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-3\\cdot(-2,\\ -4)\\\\&=\\bigl((-3)\\cdot(-2),\\ (-3)\\cdot(-4)\\bigr)\\\\&=(6,\\ 12)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ 12)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95320,13 +95345,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Multiplicera varje komponent med \\(-3\\).</p>",
+    "ledtrad": "<p>Minus gånger minus blir plus.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.515",
@@ -95337,8 +95363,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>\\(\\vec u=(1,2)\\) och \\(\\vec v=(3,-1)\\). Beräkna \\(2\\vec u-3\\vec v\\).</p><div class=\"fig smal\"><svg width=\"260\" height=\"260\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"235.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"235.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"235.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"235.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"235.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"235.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"235.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"235.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"235.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"243.0\" y2=\"151.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M249.0 151.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"239.0\" y=\"142.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"148.0\" x2=\"109.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"148.0\" x2=\"151.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"148.0\" x2=\"193.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"64.0\" y1=\"67.0\" x2=\"70.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"67.0\" y1=\"151.0\" x2=\"181.6\" y2=\"189.2\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M193.0 193.0 L179.7 194.9 L183.5 183.5 Z\" fill=\"#2b6cb0\"/><text x=\"135.1\" y=\"161.8\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M129.1 145.8 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/><line x1=\"67.0\" y1=\"151.0\" x2=\"103.6\" y2=\"77.7\" stroke=\"#1f9aa3\" stroke-width=\"3\"/><path d=\"M109.0 67.0 L109.0 80.4 L98.3 75.0 Z\" fill=\"#1f9aa3\"/><text x=\"73.7\" y=\"106.8\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M67.7 90.8 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"1.4\"/></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[2\\vec u=(2,\\ 4),\\qquad3\\vec v=(9,\\ -3)\\]</div></li><li><p class=\"facit-rubrik\">Addera eller subtrahera vektorer komponent för komponent</p><div class=\"facit-matte\">\\[(2-9,\\ 4-(-3))=(-7,\\ 7)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-7,\\ 7)\\)</p></div>",
+    "t": "<p>Figuren visar \\(\\vec u=(1,2)\\) och \\(\\vec v=(3,-1)\\). Beräkna \\(2\\vec u-3\\vec v\\).</p><div class=\"fig smal\"><svg width=\"260\" height=\"260\" viewBox=\"0 0 260 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"258\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"235.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"235.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"235.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"235.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"235.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"235.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"235.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"235.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"235.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"243.0\" y2=\"151.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M249.0 151.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"235.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"239.0\" y=\"142.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"148.0\" x2=\"109.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"148.0\" x2=\"151.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"148.0\" x2=\"193.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"64.0\" y1=\"67.0\" x2=\"70.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"67.0\" y1=\"151.0\" x2=\"181.6\" y2=\"189.2\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M193.0 193.0 L179.7 194.9 L183.5 183.5 Z\" fill=\"#2b6cb0\"/><text x=\"135.1\" y=\"161.8\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M129.1 145.8 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/><line x1=\"67.0\" y1=\"151.0\" x2=\"103.6\" y2=\"77.7\" stroke=\"#1f9aa3\" stroke-width=\"3\"/><path d=\"M109.0 67.0 L109.0 80.4 L98.3 75.0 Z\" fill=\"#1f9aa3\"/><text x=\"73.7\" y=\"106.8\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M67.7 90.8 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"1.4\"/></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec u=(2,\\ 4)\\\\&3\\vec v=(9,\\ -3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera komponent för komponent: \\((x_1,\\ y_1)-(x_2,\\ y_2)=(x_1-x_2,\\ y_1-y_2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec u-3\\vec v=(2-9,\\ 4-(-3))\\\\&=(-7,\\ 7)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−7,\\ 7)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95361,13 +95387,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Multiplicera varje vektor med sin skalär och addera sedan komponentvis.</p>",
+    "ledtrad": "<p>Beräkna \\(2\\vec u\\) och \\(3\\vec v\\) var för sig. Var noga med tecknet när du drar bort \\(-3\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.516",
@@ -95378,8 +95405,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>\\(\\vec u=(4,0)\\) och \\(\\vec v=(-1,2)\\). Beräkna \\(-\\vec u+2\\vec v\\).</p><div class=\"fig smal\"><svg width=\"344\" height=\"218\" viewBox=\"0 0 344 218\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"193.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"193.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"193.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"193.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"193.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"327.0\" y2=\"151.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 151.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M109.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"107.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"142.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"118.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"67.0\" y1=\"148.0\" x2=\"67.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"67.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"151.0\" y1=\"148.0\" x2=\"151.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"193.0\" y1=\"148.0\" x2=\"193.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"235.0\" y1=\"148.0\" x2=\"235.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"277.0\" y1=\"148.0\" x2=\"277.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"106.0\" y1=\"109.0\" x2=\"112.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"103.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"106.0\" y1=\"67.0\" x2=\"112.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"103.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"109.0\" y1=\"151.0\" x2=\"265.0\" y2=\"151.0\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M277.0 151.0 L265.0 157.0 L265.0 145.0 Z\" fill=\"#2b6cb0\"/><text x=\"193.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M187.0 124.0 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/><line x1=\"109.0\" y1=\"151.0\" x2=\"72.4\" y2=\"77.7\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M67.0 67.0 L77.7 75.0 L67.0 80.4 Z\" fill=\"#c0392b\"/><text x=\"102.3\" y=\"106.8\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#c0392b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M96.3 90.8 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.4\"/></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[-\\vec u=(-4,\\ 0),\\qquad2\\vec v=(-2,\\ 4)\\]</div></li><li><p class=\"facit-rubrik\">Addera eller subtrahera vektorer komponent för komponent</p><div class=\"facit-matte\">\\[(-4-2,\\ 0+4)=(-6,\\ 4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-6,\\ 4)\\)</p></div>",
+    "t": "<p>Bestäm \\(-\\vec u+2\\vec v\\) för vektorerna \\(\\vec u=(4,0)\\) och \\(\\vec v=(-1,2)\\) i figuren.</p><div class=\"fig smal\"><svg width=\"344\" height=\"218\" viewBox=\"0 0 344 218\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"216\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"193.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"193.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"193.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"193.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"193.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"193.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"327.0\" y2=\"151.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 151.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"109.0\" y1=\"193.0\" x2=\"109.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M109.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"107.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"142.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"118.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"67.0\" y1=\"148.0\" x2=\"67.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"67.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"151.0\" y1=\"148.0\" x2=\"151.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"193.0\" y1=\"148.0\" x2=\"193.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"235.0\" y1=\"148.0\" x2=\"235.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"277.0\" y1=\"148.0\" x2=\"277.0\" y2=\"154.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"166.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"106.0\" y1=\"109.0\" x2=\"112.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"103.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"106.0\" y1=\"67.0\" x2=\"112.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"103.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"109.0\" y1=\"151.0\" x2=\"265.0\" y2=\"151.0\" stroke=\"#2b6cb0\" stroke-width=\"3\"/><path d=\"M277.0 151.0 L265.0 157.0 L265.0 145.0 Z\" fill=\"#2b6cb0\"/><text x=\"193.0\" y=\"140.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M187.0 124.0 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"1.4\"/><line x1=\"109.0\" y1=\"151.0\" x2=\"72.4\" y2=\"77.7\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M67.0 67.0 L77.7 75.0 L67.0 80.4 Z\" fill=\"#c0392b\"/><text x=\"102.3\" y=\"106.8\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#c0392b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M96.3 90.8 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.4\"/></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-\\vec u=(-4,\\ 0)\\\\&2\\vec v=(-2,\\ 4)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Addera komponent för komponent: \\((x_1,\\ y_1)+(x_2,\\ y_2)=(x_1+x_2,\\ y_1+y_2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-\\vec u+2\\vec v=(-4+(-2),\\ 0+4)\\\\&=(-6,\\ 4)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−6,\\ 4)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95402,13 +95429,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Multiplicera varje vektor med sin skalär och addera sedan komponentvis.</p>",
+    "ledtrad": "<p>\\(-\\vec u\\) är den motsatta vektorn till \\(\\vec u\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.517",
@@ -95419,8 +95447,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>\\(\\vec u=(2,-3)\\) och \\(\\vec v=(1,1)\\). Beräkna \\(3\\vec u+4\\vec v\\).</p><div class=\"fig smal\"><svg width=\"218\" height=\"302\" viewBox=\"0 0 218 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"216\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"193.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"193.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"193.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"193.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"193.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"193.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"201.0\" y2=\"109.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M207.0 109.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"197.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"106.0\" x2=\"109.0\" y2=\"112.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"106.0\" x2=\"151.0\" y2=\"112.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"235.0\" x2=\"70.0\" y2=\"235.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"239.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"64.0\" y1=\"67.0\" x2=\"70.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"67.0\" y1=\"109.0\" x2=\"144.3\" y2=\"225.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M151.0 235.0 L139.4 228.3 L149.3 221.7 Z\" fill=\"#c0392b\"/><text x=\"122.3\" y=\"168.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#c0392b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M116.3 152.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.4\"/><line x1=\"67.0\" y1=\"109.0\" x2=\"100.5\" y2=\"75.5\" stroke=\"#2e7d52\" stroke-width=\"3\"/><path d=\"M109.0 67.0 L104.8 79.7 L96.3 71.2 Z\" fill=\"#2e7d52\"/><text x=\"76.7\" y=\"81.7\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2e7d52\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M70.7 65.7 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2e7d52\" stroke-width=\"1.4\"/></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[3\\vec u=(6,\\ -9),\\qquad4\\vec v=(4,\\ 4)\\]</div></li><li><p class=\"facit-rubrik\">Addera eller subtrahera vektorer komponent för komponent</p><div class=\"facit-matte\">\\[(6+4,\\ -9+4)=(10,\\ -5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((10,\\ -5)\\)</p></div>",
+    "t": "<p>\\(\\vec u=(2,-3)\\) och \\(\\vec v=(1,1)\\) är ritade i figuren. Vad blir \\(3\\vec u+4\\vec v\\)?</p><div class=\"fig smal\"><svg width=\"218\" height=\"302\" viewBox=\"0 0 218 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"216\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"193.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"193.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"193.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"193.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"193.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"193.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"201.0\" y2=\"109.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M207.0 109.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"197.0\" y=\"100.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"106.0\" x2=\"109.0\" y2=\"112.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"106.0\" x2=\"151.0\" y2=\"112.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"124.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"235.0\" x2=\"70.0\" y2=\"235.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"239.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−3</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"64.0\" y1=\"67.0\" x2=\"70.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"67.0\" y1=\"109.0\" x2=\"144.3\" y2=\"225.0\" stroke=\"#c0392b\" stroke-width=\"3\"/><path d=\"M151.0 235.0 L139.4 228.3 L149.3 221.7 Z\" fill=\"#c0392b\"/><text x=\"122.3\" y=\"168.1\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#c0392b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M116.3 152.1 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#c0392b\" stroke-width=\"1.4\"/><line x1=\"67.0\" y1=\"109.0\" x2=\"100.5\" y2=\"75.5\" stroke=\"#2e7d52\" stroke-width=\"3\"/><path d=\"M109.0 67.0 L104.8 79.7 L96.3 71.2 Z\" fill=\"#2e7d52\"/><text x=\"76.7\" y=\"81.7\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2e7d52\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M70.7 65.7 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2e7d52\" stroke-width=\"1.4\"/></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3\\vec u=(6,\\ -9)\\\\&4\\vec v=(4,\\ 4)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Addera komponent för komponent: \\((x_1,\\ y_1)+(x_2,\\ y_2)=(x_1+x_2,\\ y_1+y_2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3\\vec u+4\\vec v=(6+4,\\ -9+4)\\\\&=(10,\\ -5)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((10,\\ −5)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95443,13 +95471,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Multiplicera varje vektor med sin skalär och addera sedan komponentvis.</p>",
+    "ledtrad": "<p>Räkna ut de två vektorerna först. Lägg sedan ihop x-komponenterna för sig och y-komponenterna för sig.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.518",
@@ -95460,8 +95489,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>\\(\\vec u=(-2,1)\\) och \\(\\vec v=(0,5)\\). Beräkna \\(2\\vec u-\\vec v\\).</p><div class=\"fig smal\"><svg width=\"210\" height=\"330\" viewBox=\"0 0 210 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"208\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"65.0\" y1=\"305.0\" x2=\"65.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"105.0\" y1=\"305.0\" x2=\"105.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"145.0\" y1=\"305.0\" x2=\"145.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"185.0\" y1=\"305.0\" x2=\"185.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"185.0\" y2=\"305.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"265.0\" x2=\"185.0\" y2=\"265.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"225.0\" x2=\"185.0\" y2=\"225.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"185.0\" x2=\"185.0\" y2=\"185.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"145.0\" x2=\"185.0\" y2=\"145.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"105.0\" x2=\"185.0\" y2=\"105.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"65.0\" x2=\"185.0\" y2=\"65.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"185.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"265.0\" x2=\"193.0\" y2=\"265.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M199.0 265.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"145.0\" y1=\"305.0\" x2=\"145.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M145.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"143.0\" y=\"0\" font-size=\"0\"></text><text x=\"189.0\" y=\"256.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"154.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"65.0\" y1=\"262.0\" x2=\"65.0\" y2=\"268.0\" stroke=\"#24262b\"/><text x=\"65.0\" y=\"280.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"105.0\" y1=\"262.0\" x2=\"105.0\" y2=\"268.0\" stroke=\"#24262b\"/><text x=\"105.0\" y=\"280.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"142.0\" y1=\"225.0\" x2=\"148.0\" y2=\"225.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"229.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"142.0\" y1=\"185.0\" x2=\"148.0\" y2=\"185.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"189.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"142.0\" y1=\"145.0\" x2=\"148.0\" y2=\"145.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"149.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"142.0\" y1=\"105.0\" x2=\"148.0\" y2=\"105.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"109.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"142.0\" y1=\"65.0\" x2=\"148.0\" y2=\"65.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"69.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"145.0\" y1=\"265.0\" x2=\"145.0\" y2=\"77.0\" stroke=\"#8a63c9\" stroke-width=\"3\"/><path d=\"M145.0 65.0 L151.0 77.0 L139.0 77.0 Z\" fill=\"#8a63c9\"/><text x=\"161.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#8a63c9\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M155.0 154.0 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#8a63c9\" stroke-width=\"1.4\"/><line x1=\"145.0\" y1=\"265.0\" x2=\"75.7\" y2=\"230.4\" stroke=\"#2e7d52\" stroke-width=\"3\"/><path d=\"M65.0 225.0 L78.4 225.0 L73.0 235.7 Z\" fill=\"#2e7d52\"/><text x=\"112.2\" y=\"235.7\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2e7d52\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M106.2 219.7 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2e7d52\" stroke-width=\"1.4\"/></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[2\\vec u=(-4,\\ 2)\\]</div></li><li><p class=\"facit-rubrik\">Addera eller subtrahera vektorer komponent för komponent</p><div class=\"facit-matte\">\\[(-4-0,\\ 2-5)=(-4,\\ -3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-4,\\ -3)\\)</p></div>",
+    "t": "<p>Vilken vektor är \\(2\\vec u-\\vec v\\) om \\(\\vec u=(-2,1)\\) och \\(\\vec v=(0,5)\\)?</p><div class=\"fig smal\"><svg width=\"210\" height=\"330\" viewBox=\"0 0 210 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"208\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"65.0\" y1=\"305.0\" x2=\"65.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"105.0\" y1=\"305.0\" x2=\"105.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"145.0\" y1=\"305.0\" x2=\"145.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"185.0\" y1=\"305.0\" x2=\"185.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"305.0\" x2=\"185.0\" y2=\"305.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"265.0\" x2=\"185.0\" y2=\"265.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"225.0\" x2=\"185.0\" y2=\"225.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"185.0\" x2=\"185.0\" y2=\"185.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"145.0\" x2=\"185.0\" y2=\"145.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"105.0\" x2=\"185.0\" y2=\"105.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"65.0\" x2=\"185.0\" y2=\"65.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"185.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"265.0\" x2=\"193.0\" y2=\"265.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M199.0 265.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"145.0\" y1=\"305.0\" x2=\"145.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M145.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"143.0\" y=\"0\" font-size=\"0\"></text><text x=\"189.0\" y=\"256.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"154.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"65.0\" y1=\"262.0\" x2=\"65.0\" y2=\"268.0\" stroke=\"#24262b\"/><text x=\"65.0\" y=\"280.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−2</text><line x1=\"105.0\" y1=\"262.0\" x2=\"105.0\" y2=\"268.0\" stroke=\"#24262b\"/><text x=\"105.0\" y=\"280.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">−1</text><line x1=\"142.0\" y1=\"225.0\" x2=\"148.0\" y2=\"225.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"229.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"142.0\" y1=\"185.0\" x2=\"148.0\" y2=\"185.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"189.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"142.0\" y1=\"145.0\" x2=\"148.0\" y2=\"145.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"149.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"142.0\" y1=\"105.0\" x2=\"148.0\" y2=\"105.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"109.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"142.0\" y1=\"65.0\" x2=\"148.0\" y2=\"65.0\" stroke=\"#24262b\"/><text x=\"139.0\" y=\"69.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"145.0\" y1=\"265.0\" x2=\"145.0\" y2=\"77.0\" stroke=\"#8a63c9\" stroke-width=\"3\"/><path d=\"M145.0 65.0 L151.0 77.0 L139.0 77.0 Z\" fill=\"#8a63c9\"/><text x=\"161.0\" y=\"170.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#8a63c9\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">v</text><path d=\"M155.0 154.0 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#8a63c9\" stroke-width=\"1.4\"/><line x1=\"145.0\" y1=\"265.0\" x2=\"75.7\" y2=\"230.4\" stroke=\"#2e7d52\" stroke-width=\"3\"/><path d=\"M65.0 225.0 L78.4 225.0 L73.0 235.7 Z\" fill=\"#2e7d52\"/><text x=\"112.2\" y=\"235.7\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#2e7d52\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M106.2 219.7 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#2e7d52\" stroke-width=\"1.4\"/></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[2\\vec u=(-4,\\ 2)\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera komponent för komponent: \\((x_1,\\ y_1)-(x_2,\\ y_2)=(x_1-x_2,\\ y_1-y_2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec u-\\vec v=(-4-0,\\ 2-5)\\\\&=(-4,\\ -3)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−4,\\ −3)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95484,13 +95513,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Multiplicera varje vektor med sin skalär och addera sedan komponentvis.</p>",
+    "ledtrad": "<p>\\(\\vec v\\) har x-komponenten 0. Vilken komponent ändras när du drar bort \\(\\vec v\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.519",
@@ -95502,7 +95532,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm talet k så att \\(k\\cdot(2,3)=(8,12)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>x-komponenterna ger \\(2k=8\\), alltså \\(k=4\\). y-komponenterna ger samma värde: 3 · 4 = 12.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(k=4\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför x-komponenterna</p><div class=\"facit-matte\">\\[k\\cdot2=8\\ \\Rightarrow\\ k=4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med y-komponenterna</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95514,13 +95544,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Jämför x-komponenterna. Kontrollera sedan med y-komponenterna.</p>",
+    "ledtrad": "<p>Vilket tal gånger 2 ger 8? Kontrollera att samma tal fungerar för y-komponenten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.520",
@@ -95531,8 +95562,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm talet k så att \\(k\\cdot(-5,1)=(10,-2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>x-komponenterna ger \\(-5k=10\\), alltså \\(k=-2\\). y-komponenterna ger samma värde: 1 · −2 = −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(k=-2\\)</strong></p></div></div>",
+    "t": "<p>Vektorn \\((10,-2)\\) är \\(k\\) gånger vektorn \\((-5,1)\\). Bestäm \\(k\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför x-komponenterna</p><div class=\"facit-matte\">\\[k\\cdot(-5)=10\\ \\Rightarrow\\ k=-2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med y-komponenterna</p><div class=\"facit-matte\">\\[-2\\cdot1=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95544,13 +95575,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Jämför x-komponenterna. Kontrollera sedan med y-komponenterna.</p>",
+    "ledtrad": "<p>Båda komponenterna har bytt tecken. Vad säger det om \\(k\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.521",
@@ -95561,8 +95593,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm talet k så att \\(k\\cdot(6,-4)=(3,-2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>x-komponenterna ger \\(6k=3\\), alltså \\(k=0{,}5\\). y-komponenterna ger samma värde: −4 · 0,5 = −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(k=0{,}5\\)</strong></p></div></div>",
+    "t": "<p>Vektorn \\((6,-4)\\) krymper till \\((3,-2)\\) utan att byta riktning. Med vilket tal har den multiplicerats?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför x-komponenterna</p><div class=\"facit-matte\">\\[k\\cdot6=3\\ \\Rightarrow\\ k=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med y-komponenterna</p><div class=\"facit-matte\">\\[0{,}5\\cdot(-4)=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95574,13 +95606,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Jämför x-komponenterna. Kontrollera sedan med y-komponenterna.</p>",
+    "ledtrad": "<p>Vektorn blir kortare men behåller riktningen. Då ligger talet mellan 0 och 1.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.522",
@@ -95593,7 +95626,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilken av vektorerna är parallell med \\((2,-3)\\)?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>(−4, 6) = −2 · (2, −3).</p></li><li><p>De andra kan inte skrivas som en skalär gånger (2, −3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-4,6)\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella vektorer: \\(\\vec v=k\\vec u\\) för ett tal \\(k\\)</p><p>Undersök om samma tal \\(k\\) fungerar för båda komponenterna.</p></li><li><p class=\"facit-rubrik\">Pröva \\((-4,\\ 6)\\)</p><div class=\"facit-matte\">\\[(-4,\\ 6)=-2\\cdot(2,\\ -3)\\]</div></li><li><p class=\"facit-rubrik\">De andra alternativen</p><p>För \\((4,-5)\\) ger x-komponenten \\(k=2\\), men \\(2\\cdot(-3)=-6\\ne-5\\). \\((2,3)\\) och \\((3,-2)\\) går inte heller att skriva som ett tal gånger \\((2,-3)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-4,6)\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -95604,14 +95637,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vad gör en skalär med vektorns längd, och vad gör ett minustecken med riktningen?</p>",
+    "ledtrad": "<p>Två vektorer är parallella om den ena är ett tal gånger den andra. Samma tal måste fungera för båda komponenterna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
     ],
-    "alternativ": [{"txt": "\\((2,3)\\)", "ratt": false, "kommentar": "(2, 3) är inte en multipel av (2, −3), eftersom bara den ena koordinaten är densamma."}, {"txt": "\\((3,-2)\\)", "ratt": false, "kommentar": "(3, −2) är inte en multipel av (2, −3)."}, {"txt": "\\((4,-5)\\)", "ratt": false, "kommentar": "4 = 2 · 2, men −5 är inte 2 · (−3)."}, {"txt": "\\((-4,6)\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\((2,3)\\)",
+        "ratt": false,
+        "kommentar": "(2, 3) är inte en multipel av (2, −3), eftersom bara den ena koordinaten är densamma."
+      },
+      {
+        "txt": "\\((3,-2)\\)",
+        "ratt": false,
+        "kommentar": "(3, −2) är inte en multipel av (2, −3)."
+      },
+      {
+        "txt": "\\((4,-5)\\)",
+        "ratt": false,
+        "kommentar": "4 = 2 · 2, men −5 är inte 2 · (−3)."
+      },
+      {
+        "txt": "\\((-4,6)\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.523",
@@ -95623,7 +95677,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vektorn \\(\\vec v\\) multipliceras med −2. Hur förändras vektorns längd och riktning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Talet 2 fördubblar längden och minustecknet vänder riktningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den blir dubbelt så lång och får motsatt riktning.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden multipliceras med talets belopp: \\(|k\\vec v|=|k|\\cdot|\\vec v|\\)</p><div class=\"facit-matte\">\\[|-2\\vec v|=|-2|\\cdot|\\vec v|=2|\\vec v|\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet vänder riktningen</p><p>\\(-2\\vec v\\) pekar åt motsatt håll mot \\(\\vec v\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den blir dubbelt så lång och får motsatt riktning.</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": true,
@@ -95634,14 +95688,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vad gör en skalär med vektorns längd, och vad gör ett minustecken med riktningen?</p>",
+    "ledtrad": "<p>Dela upp −2 i talet 2 och minustecknet. Vad gör var och en av dem?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
     ],
-    "alternativ": [{"txt": "Den blir hälften så lång", "ratt": false, "kommentar": "Längden multipliceras med 2, inte med 1/2."}, {"txt": "Den blir vinkelrät mot \\(\\vec v\\)", "ratt": false, "kommentar": "Vektorn ligger längs samma linje men pekar åt andra hållet."}, {"txt": "Den blir dubbelt så lång och får motsatt riktning", "ratt": true}, {"txt": "Den blir dubbelt så lång med samma riktning", "ratt": false, "kommentar": "Minuset gör att riktningen blir motsatt."}]
+    "alternativ": [
+      {
+        "txt": "Den blir hälften så lång",
+        "ratt": false,
+        "kommentar": "Längden multipliceras med 2, inte med 1/2."
+      },
+      {
+        "txt": "Den blir vinkelrät mot \\(\\vec v\\)",
+        "ratt": false,
+        "kommentar": "Vektorn ligger längs samma linje men pekar åt andra hållet."
+      },
+      {
+        "txt": "Den blir dubbelt så lång och får motsatt riktning",
+        "ratt": true
+      },
+      {
+        "txt": "Den blir dubbelt så lång med samma riktning",
+        "ratt": false,
+        "kommentar": "Minuset gör att riktningen blir motsatt."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.524",
@@ -95653,7 +95728,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vektorn \\(\\vec v\\) har längden 6. Hur lång är \\(\\frac{1}{3}\\vec v\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden multipliceras med samma tal: \\(|k\\vec v|=|k|\\cdot|\\vec v|\\)</p><div class=\"facit-matte\">\\[\\frac13\\cdot6=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden multipliceras med talets belopp: \\(|k\\vec v|=|k|\\cdot|\\vec v|\\)</p><div class=\"facit-matte\">\\[\\left|\\tfrac13\\vec v\\right|=\\tfrac13\\cdot6=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "geogebra": false,
     "miniräknare": false,
@@ -95664,14 +95739,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vad gör en skalär med vektorns längd, och vad gör ett minustecken med riktningen?</p>",
+    "ledtrad": "<p>Vad händer med längden när du tar en tredjedel av vektorn?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skalärmultiplikation av vektorer"
     ],
-    "alternativ": [{"txt": "3", "ratt": false, "kommentar": "6/3 = 2, inte 3."}, {"txt": "2", "ratt": true}, {"txt": "18", "ratt": false, "kommentar": "Längden ska delas med 3, inte multipliceras."}, {"txt": "6", "ratt": false, "kommentar": "Längden ändras när vektorn multipliceras med 1/3."}]
+    "alternativ": [
+      {
+        "txt": "3",
+        "ratt": false,
+        "kommentar": "6/3 = 2, inte 3."
+      },
+      {
+        "txt": "2",
+        "ratt": true
+      },
+      {
+        "txt": "18",
+        "ratt": false,
+        "kommentar": "Längden ska delas med 3, inte multipliceras."
+      },
+      {
+        "txt": "6",
+        "ratt": false,
+        "kommentar": "Längden ändras när vektorn multipliceras med 1/3."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.525",
@@ -97212,8 +97308,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Det gäller att \\(\\vec u=(1,2)\\) och \\(\\vec v=(3,-1)\\). Vilken vektor är \\(2\\vec u+\\vec v\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[2\\vec u=(2,\\ 4)\\]</div></li><li><p class=\"facit-rubrik\">Addera eller subtrahera vektorer komponent för komponent</p><div class=\"facit-matte\">\\[(2+3,\\ 4-1)=(5,\\ 3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 3)\\)</p></div>",
+    "t": "<p>\\(\\vec u=(2,-1)\\) och \\(\\vec v=(-3,4)\\). Vilken vektor är \\(2\\vec u+\\vec v\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[2\\vec u=2(2,\\ -1)=(4,\\ -2)\\]</div></li><li><p class=\"facit-rubrik\">Addera komponent för komponent: \\((x_1,\\ y_1)+(x_2,\\ y_2)=(x_1+x_2,\\ y_1+y_2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec u+\\vec v=(4+(-3),\\ -2+4)\\\\&=(1,\\ 2)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((1,\\ 2)\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "geogebra": false,
     "miniräknare": false,
@@ -97224,11 +97320,32 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Multiplicera u med 2 först och addera sedan koordinatvis.</p>",
+    "ledtrad": "<p>Multiplicera \\(\\vec u\\) med 2 först och addera sedan \\(\\vec v\\) komponent för komponent.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "\\((7,0)\\)", "ratt": false, "kommentar": "(7, 0) är \\(\\vec u+2\\vec v\\). Det är \\(\\vec u\\) som ska fördubblas."}, {"txt": "\\((4,1)\\)", "ratt": false, "kommentar": "(4, 1) är \\(\\vec u+\\vec v\\). \\(\\vec u\\) ska fördubblas."}, {"txt": "\\((5,1)\\)", "ratt": false, "kommentar": "Även y-koordinaten i \\(\\vec u\\) ska fördubblas: 2 · 2 + (−1) = 3."}, {"txt": "\\((5,3)\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\((-4,7)\\)",
+        "ratt": false,
+        "kommentar": "(−4, 7) är \\(\\vec u+2\\vec v\\). Det är \\(\\vec u\\) som ska fördubblas."
+      },
+      {
+        "txt": "\\((-1,3)\\)",
+        "ratt": false,
+        "kommentar": "(−1, 3) är \\(\\vec u+\\vec v\\). \\(\\vec u\\) ska fördubblas."
+      },
+      {
+        "txt": "\\((1,3)\\)",
+        "ratt": false,
+        "kommentar": "Även y-komponenten i \\(\\vec u\\) ska fördubblas: 2 · (−1) + 4 = 2."
+      },
+      {
+        "txt": "\\((1,2)\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.563",
@@ -97239,9 +97356,9 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Vilken av vektorerna är parallell med \\(\\vec u=(2,-3)\\)?</p>",
+    "t": "<p>Vilken av vektorerna är parallell med \\(\\vec u=(-6,4)\\)?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>(4, −6) = 2 · (2, −3), så den är parallell med u.</p></li><li><p>De andra kan inte skrivas som ett tal gånger u.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,-6)\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella vektorer: \\(\\vec v=k\\vec u\\) för ett tal \\(k\\)</p><p>Dela komponenterna i alternativet med komponenterna i \\(\\vec u\\). Samma kvot båda gångerna betyder parallella vektorer.</p></li><li><p class=\"facit-rubrik\">Pröva \\((9,\\ -6)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\dfrac{9}{-6}=-1{,}5\\quad\\text{och}\\quad\\dfrac{-6}{4}=-1{,}5\\\\&(9,\\ -6)=-1{,}5\\cdot(-6,\\ 4)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">De andra ger olika kvoter</p><p>\\((-3,-2)\\): \\(0{,}5\\) och \\(-0{,}5\\). \\((6,4)\\): \\(-1\\) och \\(1\\). \\((4,-6)\\): \\(-\\tfrac23\\) och \\(-1{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((9,-6)\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -97253,11 +97370,32 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Två vektorer är parallella om den ena är ett tal gånger den andra.</p>",
+    "ledtrad": "<p>Dela komponenterna i varje alternativ med komponenterna i \\(\\vec u\\). Får du samma tal båda gångerna?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
-    "alternativ": [{"txt": "\\((3,2)\\)", "ratt": false, "kommentar": "(3, 2) är inte en multipel av (2, −3)."}, {"txt": "\\((4,-6)\\)", "ratt": true}, {"txt": "\\((-2,-3)\\)", "ratt": false, "kommentar": "−2 = −1 · 2, men −3 är inte −1 · (−3)."}, {"txt": "\\((6,9)\\)", "ratt": false, "kommentar": "6 = 3 · 2, men 9 är inte 3 · (−3)."}]
+    "alternativ": [
+      {
+        "txt": "\\((6,4)\\)",
+        "ratt": false,
+        "kommentar": "Bara x-komponenten har bytt tecken. Kvoterna blir −1 och 1."
+      },
+      {
+        "txt": "\\((9,-6)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\((-3,-2)\\)",
+        "ratt": false,
+        "kommentar": "−3 = 0,5 · (−6), men −2 är inte 0,5 · 4."
+      },
+      {
+        "txt": "\\((4,-6)\\)",
+        "ratt": false,
+        "kommentar": "Komponenterna har bytt plats. Kvoterna blir \\(-\\tfrac23\\) och −1,5."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.564",
@@ -97269,7 +97407,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Vektorn \\(\\vec u=(4,k)\\) är parallell med \\(\\vec v=(2,5)\\). Bestäm k.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella vektorer är multiplar av varandra</p><div class=\"facit-matte\">\\[(4,\\ k)=2(2,\\ 5)\\]</div></li><li><p class=\"facit-rubrik\">y-komponenten</p><div class=\"facit-matte\">\\[k=2\\cdot5=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella vektorer: \\(\\vec v=k\\vec u\\) för ett tal \\(k\\)</p><div class=\"facit-matte\">\\[(4,\\ k)=t(2,\\ 5)\\]</div></li><li><p class=\"facit-rubrik\">x-komponenten ger talet</p><div class=\"facit-matte\">\\[2t=4\\ \\Rightarrow\\ t=2\\]</div></li><li><p class=\"facit-rubrik\">y-komponenten ger \\(k\\)</p><div class=\"facit-matte\">\\[k=2\\cdot5=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=10\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "geogebra": false,
     "miniräknare": false,
@@ -97285,7 +97423,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.578",
@@ -97297,7 +97436,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Punkterna \\(A=(2,\\,1)\\) och \\(B=(10,\\,9)\\) är givna. Punkten \\(P\\) ligger på sträckan \\(AB\\) så att \\(AP\\) är \\(\\frac34\\) av \\(AB\\).</p><p>Bestäm koordinaterna för \\(P\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\overrightarrow{AB}=(10-2,\\ 9-1)=(8,\\,8)\\].</div></li><li><div class=\"facit-matte\">\\[\\overrightarrow{AP}=\\frac34\\overrightarrow{AB}=(6,\\,6)\\].</div></li><li><div class=\"facit-matte\">\\[P=A+\\overrightarrow{AP}=(2+6,\\ 1+6)=(8,\\,7)\\].</div></li><li><p>Kontroll: \\(\\overrightarrow{PB}=(2,\\,2)\\), alltså \\(\\frac14\\) av \\(\\overrightarrow{AB}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P=(8,\\,7)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B</p><div class=\"facit-matte\">\\[\\overrightarrow{AB}=(10-2,\\ 9-1)=(8,\\ 8)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\overrightarrow{AP}=\\tfrac34(8,\\ 8)=(6,\\ 6)\\]</div></li><li><p class=\"facit-rubrik\">Gå från A</p><div class=\"facit-matte\">\\[P=(2+6,\\ 1+6)=(8,\\ 7)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(\\overrightarrow{PB}=(2,\\ 2)\\), alltså en fjärdedel av \\(\\overrightarrow{AB}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P=(8,\\ 7)\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "formaga": [
       "procedur",
@@ -97320,7 +97459,8 @@ window.BANKMA1 = [
       "x",
       "y"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.01",
@@ -165702,7 +165842,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar \\(\\vec u=(2,\\ 1)\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"312\" height=\"210\" viewBox=\"0 0 312 210\" role=\"img\" aria-label=\"Rutnät med vektorn u = (2, 1) ritad från punkten (1, 1) till (3, 2).\"><title>Rutnät med vektorn u = (2, 1) ritad från punkten (1, 1) till (3, 2).</title><rect x=\"1\" y=\"1\" width=\"310\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"190.0\" x2=\"20.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"190.0\" x2=\"54.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"88.0\" y1=\"190.0\" x2=\"88.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"122.0\" y1=\"190.0\" x2=\"122.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"156.0\" y1=\"190.0\" x2=\"156.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"190.0\" x2=\"190.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"190.0\" x2=\"224.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"258.0\" y1=\"190.0\" x2=\"258.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"292.0\" y1=\"190.0\" x2=\"292.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"190.0\" x2=\"292.0\" y2=\"190.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"156.0\" x2=\"292.0\" y2=\"156.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"122.0\" x2=\"292.0\" y2=\"122.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"88.0\" x2=\"292.0\" y2=\"88.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"54.0\" x2=\"292.0\" y2=\"54.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"292.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"190.0\" x2=\"54.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"20.0\" y1=\"156.0\" x2=\"292.0\" y2=\"156.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"49.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text x=\"88.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><text x=\"49.0\" y=\"126.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">1</text><line x1=\"88.0\" y1=\"122.0\" x2=\"147.1\" y2=\"92.5\" stroke=\"#2f6fca\" stroke-width=\"3\"/><polygon points=\"156.0,88.0 147.1,99.2 141.7,88.4\" fill=\"#2f6fca\"/><rect x=\"119.8\" y=\"108.5\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"128.3\" y=\"122.5\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">u</text></svg></span><p>Bestäm \\(3\\vec u\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[3(2,\\ 1)=(6,\\ 3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ 3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3\\vec u=3(2,\\ 1)\\\\&=(6,\\ 3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka i figuren</p><p>\\(3\\vec u\\) pekar åt samma håll som \\(\\vec u\\) och är tre gånger så lång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ 3)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "formaga": [
       "procedur"
@@ -165728,7 +165868,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.781",
@@ -165740,7 +165881,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>\\(\\vec u=(-4,\\ 7)\\). Bestäm \\(-\\vec u\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[-1(-4,\\ 7)=(4,\\ -7)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,\\ -7)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatta vektorn: byt tecken på båda komponenterna, \\(-(x,\\ y)=(-x,\\ -y)\\)</p><div class=\"facit-matte\">\\[-\\vec u=-(-4,\\ 7)=(4,\\ -7)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,\\ −7)\\)</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "formaga": [
       "procedur"
@@ -165766,7 +165907,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.782",
@@ -165778,7 +165920,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Varje timme förflyttar sig en båt med vektorn \\((6,\\ 2)\\) km. Vilken vektor beskriver båtens förflyttning på 3 timmar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[3(6,\\ 2)=(18,\\ 6)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((18,\\ 6)\\) km</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><p>Tre timmar ger tre gånger förflyttningen.</p><div class=\"facit-matte\">\\[\\begin{aligned}&3(6,\\ 2)\\\\&=(18,\\ 6)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((18,\\ 6)\\) km</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "formaga": [
       "begrepp"
@@ -165804,7 +165946,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.783",
@@ -165816,7 +165959,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vektorn \\((-12,\\ 4)\\) är en multipel av \\((3,\\ -1)\\). Med vilket tal har \\((3,\\ -1)\\) multiplicerats?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[k\\cdot3=-12\\quad\\Rightarrow\\quad k=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera y-komponenten</p><div class=\"facit-matte\">\\[-4\\cdot(-1)=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför x-komponenterna</p><div class=\"facit-matte\">\\[k\\cdot3=-12\\ \\Rightarrow\\ k=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med y-komponenterna</p><div class=\"facit-matte\">\\[-4\\cdot(-1)=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "formaga": [
       "procedur"
@@ -165831,7 +165974,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": -4,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.784",
@@ -165843,7 +165987,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>\\(\\vec u=(1,\\ -2)\\) och \\(\\vec v=(3,\\ 5)\\). Beräkna \\(2\\vec u+\\vec v\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[2\\vec u=(2,\\ -4)\\]</div></li><li><p class=\"facit-rubrik\">Addera eller subtrahera vektorer komponent för komponent</p><div class=\"facit-matte\">\\[(2+3,\\ -4+5)=(5,\\ 1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[2\\vec u=2(1,\\ -2)=(2,\\ -4)\\]</div></li><li><p class=\"facit-rubrik\">Addera komponent för komponent: \\((x_1,\\ y_1)+(x_2,\\ y_2)=(x_1+x_2,\\ y_1+y_2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec u+\\vec v=(2+3,\\ -4+5)\\\\&=(5,\\ 1)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 1)\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "formaga": [
       "procedur"
@@ -165869,7 +166013,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.785",
@@ -165881,7 +166026,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>\\(\\vec u=(4,\\ 3)\\) och \\(\\vec v=(1,\\ -1)\\). Beräkna \\(\\vec u-2\\vec v\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><div class=\"facit-matte\">\\[2\\vec v=(2,\\ -2)\\]</div></li><li><p class=\"facit-rubrik\">Addera eller subtrahera vektorer komponent för komponent</p><div class=\"facit-matte\">\\[(4-2,\\ 3-(-2))=(2,\\ 5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,\\ 5)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda komponenterna med talet: \\(k(x,\\ y)=(kx,\\ ky)\\)</p><div class=\"facit-matte\">\\[2\\vec v=2(1,\\ -1)=(2,\\ -2)\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera komponent för komponent: \\((x_1,\\ y_1)-(x_2,\\ y_2)=(x_1-x_2,\\ y_1-y_2)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec u-2\\vec v=(4-2,\\ 3-(-2))\\\\&=(2,\\ 5)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,\\ 5)\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "formaga": [
       "procedur"
@@ -165907,7 +166052,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.786",
@@ -165919,7 +166065,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Bestäm vektorn \\(\\vec v\\) om \\(2\\vec v+(1,\\ 3)=(9,\\ -5)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[2\\vec v=(9,\\ -5)-(1,\\ 3)=(8,\\ -8)\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2</p><div class=\"facit-matte\">\\[\\vec v=(4,\\ -4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,\\ -4)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra \\((1,\\ 3)\\) från båda leden</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\vec v=(9,\\ -5)-(1,\\ 3)\\\\&=(8,\\ -8)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dela båda komponenterna med 2</p><div class=\"facit-matte\">\\[\\vec v=(4,\\ -4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[2(4,\\ -4)+(1,\\ 3)=(9,\\ -5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,\\ −4)\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "formaga": [
       "procedur"
@@ -165945,7 +166091,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.787",
@@ -165956,9 +166103,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilken av vektorerna pekar åt exakt samma håll som \\((4,\\ 6)\\) men är kortare?</p>",
+    "t": "<p>Vilken av vektorerna pekar åt samma håll som \\((4,\\ 6)\\) men är kortare?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><p>En faktor mellan 0 och 1 ger samma riktning men kortare vektor.</p><div class=\"facit-matte\">\\[(4,\\ 6)=2\\cdot(2,\\ 3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,\\ 3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella vektorer: \\(\\vec v=k\\vec u\\) för ett tal \\(k\\)</p><p>Samma riktning betyder ett positivt tal gånger \\((4,\\ 6)\\). Är talet mindre än 1 blir vektorn kortare.</p></li><li><p class=\"facit-rubrik\">Pröva \\((2,\\ 3)\\)</p><div class=\"facit-matte\">\\[(2,\\ 3)=0{,}5\\cdot(4,\\ 6)\\]</div></li><li><p class=\"facit-rubrik\">De andra alternativen</p><p>\\((6,\\ 4)\\) är inte ett tal gånger \\((4,\\ 6)\\). I \\((-4,\\ 6)\\) och \\((4,\\ -6)\\) har bara en komponent bytt tecken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,\\ 3)\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "formaga": [
       "begrepp"
@@ -165969,7 +166116,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Parallella vektorer är multipler av varandra.</p>",
+    "ledtrad": "<p>Samma riktning betyder ett positivt tal gånger \\((4,6)\\). Kortare betyder att talet är mindre än 1.</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -165993,7 +166140,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Bara ena komponenten har bytt tecken."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.788",
@@ -166005,7 +166153,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På en låda verkar kraften \\(\\vec F\\), som är 18 N stor. Kraften ändras till \\(0{,}5\\vec F\\). Hur stor blir kraften?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden multipliceras med samma tal: \\(|k\\vec v|=|k|\\cdot|\\vec v|\\)</p><div class=\"facit-matte\">\\[0{,}5\\cdot18=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 N</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden multipliceras med talets belopp: \\(|k\\vec v|=|k|\\cdot|\\vec v|\\)</p><div class=\"facit-matte\">\\[|0{,}5\\vec F|=0{,}5\\cdot18\\text{ N}=9\\text{ N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 N</p></div>",
     "familj": "Multiplicera vektor med skalär",
     "formaga": [
       "begrepp"
@@ -166021,7 +166169,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 9,
     "tolerans": 0,
-    "svarEnhet": "N"
+    "svarEnhet": "N",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.789",
@@ -166033,7 +166182,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Vektorn \\((m,\\ 9)\\) är parallell med \\((2,\\ -3)\\). Bestäm \\(m\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella vektorer är multiplar av varandra</p><div class=\"facit-matte\">\\[(m,\\ 9)=k(2,\\ -3)\\quad\\Rightarrow\\quad-3k=9,\\ k=-3\\]</div></li><li><p class=\"facit-rubrik\">x-komponenten</p><div class=\"facit-matte\">\\[m=2\\cdot(-3)=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=-6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella vektorer: \\(\\vec v=k\\vec u\\) för ett tal \\(k\\)</p><div class=\"facit-matte\">\\[(m,\\ 9)=k(2,\\ -3)\\]</div></li><li><p class=\"facit-rubrik\">y-komponenten ger talet</p><div class=\"facit-matte\">\\[-3k=9\\ \\Rightarrow\\ k=-3\\]</div></li><li><p class=\"facit-rubrik\">x-komponenten ger \\(m\\)</p><div class=\"facit-matte\">\\[m=2\\cdot(-3)=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=-6\\)</p></div>",
     "familj": "Linjärkombinationer och parallella vektorer",
     "formaga": [
       "procedur"
@@ -166048,7 +166197,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": -6,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.790",

@@ -125507,8 +125507,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett recept för 12 portioner kräver 1,8 kg råvara.</p><p>a) Hur mycket råvara behövs till en portion? Svara i kg.</p><p>b) Hur mycket råvara behövs till 30 portioner? Svara i kg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Fördela råvaran på 12 lika stora portioner.</p>\\[1{,}8/12=0{,}15\\,\\mathrm{kg}.\\]<p><strong>Svar:</strong> 0,15 kg.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Varje portion kräver 0,15 kg. För 30 portioner blir mängden</p>\\[30\\cdot(1{,}8/12)=4{,}5\\,\\mathrm{kg}.\\]<p><strong>Svar:</strong> 4,5 kg.</p></div></div></div></div>",
+    "t": "<p>I ett storkök går det åt 1,8 kg fisk till 12 portioner.</p><p>a) Hur mycket fisk går det åt till en portion?<br>b) Hur mycket fisk behövs till 30 portioner?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängd per portion = total mängd / antal portioner</p><div class=\"facit-matte\">\\[\\frac{1{,}8}{12}=0{,}15\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,15 kg per portion.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängd per portion</p><div class=\"facit-matte\">\\[\\frac{1{,}8}{12}=0{,}15\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet portioner</p><div class=\"facit-matte\">\\[30\\cdot0{,}15=4{,}5\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 kg.</p></div></div></div></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -125530,26 +125530,28 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett recept för 12 portioner kräver 1,8 kg råvara.</p><p>Hur mycket råvara behövs till en portion? Svara i kg.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Fördela råvaran på 12 lika stora portioner.</p>\\[1{,}8/12=0{,}15\\,\\mathrm{kg}.\\]<p><strong>Svar:</strong> 0,15 kg.</p></div>",
-        "ledtrad": "<p>Fördela 1,8 kg på 12 lika stora portioner.</p>",
+        "t": "<p>I ett storkök går det åt 1,8 kg fisk till 12 portioner.</p><p>Hur mycket fisk går det åt till en portion?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängd per portion = total mängd / antal portioner</p><div class=\"facit-matte\">\\[\\frac{1{,}8}{12}=0{,}15\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,15 kg per portion.</p></div>",
+        "ledtrad": "<p>Dela 1,8 kg på 12 lika stora portioner.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1,
-        "arbetsinsats": 1
+        "arbetsinsats": 1,
+        "kgInstruktion": "Svara i kg."
       },
       {
         "etikett": "b",
-        "t": "<p>Ett recept för 12 portioner kräver 1,8 kg råvara.</p><p>Hur mycket råvara behövs till 30 portioner? Svara i kg.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Varje portion kräver 0,15 kg. För 30 portioner blir mängden</p>\\[30\\cdot(1{,}8/12)=4{,}5\\,\\mathrm{kg}.\\]<p><strong>Svar:</strong> 4,5 kg.</p></div>",
-        "ledtrad": "<p>Bestäm mängden för en portion och multiplicera med 30.</p>",
+        "t": "<p>I ett storkök går det åt 1,8 kg fisk till 12 portioner.</p><p>Hur mycket fisk behövs till 30 portioner?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängd per portion</p><div class=\"facit-matte\">\\[\\frac{1{,}8}{12}=0{,}15\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet portioner</p><div class=\"facit-matte\">\\[30\\cdot0{,}15=4{,}5\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 kg.</p></div>",
+        "ledtrad": "<p>Räkna ut mängden till en portion och multiplicera med 30.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Svara i kg."
       }
     ],
-    "ledtrad": "<p>Bestäm först mängden för en portion. Använd sedan samma mängd per portion för 30 portioner.</p>",
+    "ledtrad": "<p>Bestäm först mängden till en portion. Använd sedan samma mängd per portion för 30 portioner.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -125560,7 +125562,9 @@ window.BANKMA1 = [
     "svarFormat": [
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "kgInstruktion": "Svara i kg.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.02",
@@ -125878,19 +125882,19 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Efter en process ska en färdig blandning vara 31,5 liter och ha förhållandet koncentrat : vatten = 2 : 7.</p>\n<p>Under processen försvinner 5 % av koncentratet och 10 % av vattnet.</p>\n<p>Hur många liter koncentrat och vatten måste vägas/mätas upp före processen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I den färdiga blandningen ska 2/9 vara koncentrat och 7/9 vatten: 7,0 L respektive 24,5 L.</p></li><li><p>Före processen behövs därför 7,0 / 0,95 ≈ <strong>7,37 L koncentrat</strong> och 24,5 / 0,90 ≈ <strong>27,22 L vatten</strong>.</p></li></ol></div>",
+    "t": "<p>Ett företag tillverkar saft. Den färdiga saften ska vara 31,5 liter och ha förhållandet koncentrat : vatten = 2 : 7.</p><p>Under tillverkningen försvinner 5 % av koncentratet och 10 % av vattnet.</p><p>Hur många liter koncentrat och vatten måste mätas upp från början?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 2 : 7 ger 9 delar</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{en del}=\\frac{31{,}5}{9}=3{,}5\\text{ L}\\\\&\\text{koncentrat: }2\\cdot3{,}5=7{,}0\\text{ L}\\\\&\\text{vatten: }7\\cdot3{,}5=24{,}5\\text{ L}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Räkna baklänges: 95 % av koncentratet finns kvar</p><div class=\"facit-matte\">\\[\\frac{7{,}0}{0{,}95}\\approx7{,}37\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">90 % av vattnet finns kvar</p><div class=\"facit-matte\">\\[\\frac{24{,}5}{0{,}90}\\approx27{,}22\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[\\begin{aligned}&7{,}368\\cdot0{,}95\\approx7{,}0\\\\&27{,}22\\cdot0{,}90\\approx24{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 7,37 L koncentrat och 27,22 L vatten.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      7.37,
-      27.22
+      7.36842105263158,
+      27.22222222222222
     ],
     "tolerans": [
-      0.01,
-      0.01
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -125904,7 +125908,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Räkna baklänges från mängderna som ska finnas kvar efter processen. Om 95 % återstår delar du slutmängden med 0,95.</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.10",
@@ -125915,8 +125920,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En blandning kräver 2,5 liter vätska till 10 kg material. Hur mycket vätska behövs till 18 kg om mängderna är proportionella? Svara i liter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mängden per kilogram är \\(2{,}5/10=0{,}25\\) liter/kg.</p></li><li><p>Till 18 kg behövs \\(18\\cdot0{,}25=4,5\\) liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 liter.</p></div>",
+    "t": "<p>Till 10 kg fogbruk behövs 2,5 liter vatten. Hur mycket vatten behövs till 18 kg fogbruk?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vatten per kg fogbruk</p><div class=\"facit-matte\">\\[\\frac{2{,}5}{10}=0{,}25\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 18 kg</p><div class=\"facit-matte\">\\[18\\cdot0{,}25=4{,}5\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 liter vatten.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -125927,12 +125932,14 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Beräkna först hur många liter som behövs per kilogram material.</p>",
+    "ledtrad": "<p>Hur mycket vatten går det åt till 1 kg fogbruk?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "svarEnhet": "l",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "kgInstruktion": "Svara i liter.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.11",
@@ -127521,14 +127528,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>200 ml koncentrat späds till totalt 1 000 ml. Hur många procent av den färdiga blandningen är koncentrat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{200}{1\\,000}=0{,}20=20\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 %</p></div>",
+    "t": "<p>200 ml saftkoncentrat späds med vatten till totalt 1 000 ml saft. Hur många procent av saften är koncentrat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{200}{1\\,000}=0{,}20=20\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 % av saften är koncentrat.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "20",
-    "tolerans": null,
+    "rättSvar": 20,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -127536,7 +127543,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Dividera koncentratets volym med blandningens totala volym.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.43",
@@ -127548,14 +127558,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En lösning på 8,0 L innehåller 10 volymprocent löst ämne. 2,0 L vatten avdunstar, men inget av det lösta ämnet försvinner. Vilken blir den nya koncentrationen i volymprocent?</p>",
-    "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från början finns 0,10 · 8,0 = 0,8 L löst ämne.</p></li><li><p>Efter avdunstningen är totalvolymen 6,0 L.</p></li><li><p>0,8 / 6,0 ≈ 0,133, alltså <strong>13,3 %</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden löst ämne ändras inte</p><div class=\"facit-matte\">\\[0{,}10\\cdot8{,}0=0{,}8\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">Ny volym</p><div class=\"facit-matte\">\\[8{,}0-2{,}0=6{,}0\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{0{,}8}{6{,}0}\\approx0{,}133=13{,}3\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Koncentrationen blir cirka 13,3 %.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "13.3",
-    "tolerans": 0.1,
+    "rättSvar": 13.333333333333334,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -127563,7 +127572,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Mängden löst ämne är oförändrad. Det är bara totalvolymen som minskar.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.44",
@@ -128030,16 +128042,16 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>En procentlösning anger hur många gram som finns i 100 ml. Natriumklorid 0,9 % innehåller alltså 0,9 g per 100 ml.</p><p>a) Hur många gram natriumklorid finns i 500 ml av en 0,9-procentig lösning?<br>b) Hur många gram finns i 1 000 ml?<br>c) Hur många gram glukos finns i 250 ml av en 5-procentig lösning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>500 ml är fem gånger 100 ml, så mängden blir \\(5\\cdot0{,}9=4,5\\) g.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1 000 ml är tio gånger 100 ml: \\(10\\cdot0{,}9=9\\) g.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>5 % (m/V) betyder 5 g per 100 ml.</p></li><li><p>För 250 ml blir det \\(2{,}5\\cdot5=12,5\\) g.</p></li></ol></div></div></div>",
+    "t": "<p>En procentlösning i sjukvården anger hur många gram som finns i 100 ml. Natriumklorid 0,9 % innehåller alltså 0,9 g per 100 ml.</p><p>a) Hur många gram natriumklorid finns i 500 ml av en 0,9-procentig lösning?<br>b) Hur många gram natriumklorid finns i 1 000 ml av samma lösning?<br>c) Hur många gram glukos finns i 250 ml av en 5-procentig glukoslösning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">500 ml är fem gånger 100 ml</p><div class=\"facit-matte\">\\[\\frac{500}{100}=5\\]</div></li><li><p class=\"facit-rubrik\">Fem gånger så mycket natriumklorid</p><div class=\"facit-matte\">\\[5\\cdot0{,}9=4{,}5\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 g.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 ml är tio gånger 100 ml</p><div class=\"facit-matte\">\\[10\\cdot0{,}9=9\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 g.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 g per 100 ml</p><p>Glukoslösningen har 5 g glukos i varje 100 ml.</p></li><li><p class=\"facit-rubrik\">250 ml är 2,5 gånger 100 ml</p><div class=\"facit-matte\">\\[2{,}5\\cdot5=12{,}5\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 g.</p></div></div></div></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "4.5",
-      "9",
-      "12.5"
+      4.5,
+      9,
+      12.5
     ],
     "tolerans": null,
     "självrättning": true,
@@ -128051,33 +128063,39 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En procentlösning anger hur många gram som finns i 100 ml. Natriumklorid 0,9 % innehåller alltså 0,9 g per 100 ml.</p><div class=\"spel-en-del\">Hur många gram natriumklorid finns i 500 ml av en 0,9-procentig lösning?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{500}{100}\\cdot0{,}9=5\\cdot0{,}9=\\)<strong>4,5 g</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp sambandet mellan storheterna och håll enheterna konsekventa. Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p>",
+        "t": "<p>En procentlösning i sjukvården anger hur många gram som finns i 100 ml. Natriumklorid 0,9 % innehåller alltså 0,9 g per 100 ml.</p><p>Hur många gram natriumklorid finns i 500 ml av en 0,9-procentig lösning?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">500 ml är fem gånger 100 ml</p><div class=\"facit-matte\">\\[\\frac{500}{100}=5\\]</div></li><li><p class=\"facit-rubrik\">Fem gånger så mycket natriumklorid</p><div class=\"facit-matte\">\\[5\\cdot0{,}9=4{,}5\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 g.</p></div>",
+        "ledtrad": "<p>Hur många gånger 100 ml är 500 ml?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>En procentlösning anger hur många gram som finns i 100 ml. Natriumklorid 0,9 % innehåller alltså 0,9 g per 100 ml.</p><div class=\"spel-en-del\">Hur många gram finns i 1 000 ml?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\cdot0{,}9=\\)<strong>9 g</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp sambandet mellan storheterna och håll enheterna konsekventa. Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p>",
+        "t": "<p>En procentlösning i sjukvården anger hur många gram som finns i 100 ml. Natriumklorid 0,9 % innehåller alltså 0,9 g per 100 ml.</p><p>Hur många gram natriumklorid finns i 1 000 ml av samma lösning?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 ml är tio gånger 100 ml</p><div class=\"facit-matte\">\\[10\\cdot0{,}9=9\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 g.</p></div>",
+        "ledtrad": "<p>Hur många gånger 100 ml är 1 000 ml?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>En procentlösning anger hur många gram som finns i 100 ml. Natriumklorid 0,9 % innehåller alltså 0,9 g per 100 ml.</p><div class=\"spel-en-del\">Hur många gram glukos finns i 250 ml av en 5-procentig lösning?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{250}{100}\\cdot5=2{,}5\\cdot5=\\)<strong>12,5 g</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp sambandet mellan storheterna och håll enheterna konsekventa. Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p>",
+        "t": "<p>En procentlösning i sjukvården anger hur många gram som finns i 100 ml. Natriumklorid 0,9 % innehåller alltså 0,9 g per 100 ml.</p><p>Hur många gram glukos finns i 250 ml av en 5-procentig glukoslösning?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 g per 100 ml</p><p>Glukoslösningen har 5 g glukos i varje 100 ml.</p></li><li><p class=\"facit-rubrik\">250 ml är 2,5 gånger 100 ml</p><div class=\"facit-matte\">\\[2{,}5\\cdot5=12{,}5\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 g.</p></div>",
+        "ledtrad": "<p>Hur många gram glukos finns i 100 ml? Hur många gånger 100 ml är 250 ml?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
     ],
-    "ledtrad": "<p>0,9 % (m/V) betyder 0,9 g per 100 ml. Skala samma förhållande till den volym som frågan anger.</p>",
+    "ledtrad": "<p>0,9 % betyder 0,9 g per 100 ml. Jämför varje volym med 100 ml.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": [
+      "g",
+      "g",
+      "g"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.58",
@@ -128089,13 +128107,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>2,0 L av en 30-procentig lösning späds med vatten till 12 %. Hur stor blir slutvolymen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mängden löst ämne är oförändrad.</p></li><li><p>Från början motsvarar den 0,30 · 2,0 = 0,60 L av lösningen.</p></li><li><p>Vid 12 % ska 0,60 vara 12 % av slutvolymen V:</p></li><li><p>0,12V = 0,60 ⇒ V = <strong>5,0 L</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden löst ämne ändras inte vid spädning</p><div class=\"facit-matte\">\\[0{,}30\\cdot2{,}0=0{,}60\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">Efter spädningen är 0,60 L 12 % av slutvolymen \\(V\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}12V=0{,}60\\\\&V=\\frac{0{,}60}{0{,}12}=5{,}0\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutvolymen blir 5,0 L.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "5.0",
-    "tolerans": null,
+    "rättSvar": 5,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -128103,7 +128121,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Vid spädning med vatten ändras inte mängden löst ämne. Sätt därför mängden löst ämne före och efter lika.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "L",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.59",
@@ -128359,22 +128380,25 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>En maskin använder 14 kWh för 350 enheter. Maskinen ska nu producera 1 200 enheter med samma energianvändning per enhet. Elpriset är 1,35 kr/kWh. Beräkna energikostnaden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Energianvändning per enhet: 14 / 350 = 0,04 kWh.</p></li><li><p>För 1 200 enheter behövs 48 kWh.</p></li><li><p>Kostnaden blir 48 · 1,35 = <strong>64,80 kr</strong>.</p></li></ol></div>",
+    "t": "<p>En förpackningsmaskin använder 14 kWh för att tillverka 350 kartonger. Nu ska den tillverka 1 200 kartonger med samma energiåtgång per kartong. Elpriset är 1,35 kr/kWh. Hur stor blir energikostnaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi per kartong</p><div class=\"facit-matte\">\\[\\frac{14}{350}=0{,}04\\text{ kWh}\\]</div></li><li><p class=\"facit-rubrik\">Energi för 1 200 kartonger</p><div class=\"facit-matte\">\\[1\\,200\\cdot0{,}04=48\\text{ kWh}\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = energi · elpris</p><div class=\"facit-matte\">\\[48\\cdot1{,}35=64{,}80\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Energikostnaden blir 64,80 kr.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "64.80",
-    "tolerans": null,
+    "rättSvar": 64.8,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Bestäm först kWh per producerad enhet och skala sedan upp till 1 200 enheter. Multiplicera sist med elpriset.</p>",
+    "ledtrad": "<p>Bestäm först hur många kWh en kartong kräver. Skala sedan upp till 1 200 kartonger och multiplicera med elpriset.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.67",
@@ -128385,14 +128409,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>4 liter färg räcker till 32 m². Hur stor yta räcker 7 liter till om åtgången är proportionell?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>4 liter räcker till 32 m², alltså räcker 1 liter till \\(32/4=8\\) m².</p></li><li><p>7 liter räcker därför till \\(7\\cdot8=56\\) m².</p></li></ol><p class=\"facit-svar\"><strong>Svar: 56 m².</strong></p></div>",
+    "t": "<p>4 liter väggfärg räcker till 32 m². Hur stor yta räcker 7 liter till?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yta per liter</p><div class=\"facit-matte\">\\[\\frac{32}{4}=8\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 7 liter</p><div class=\"facit-matte\">\\[7\\cdot8=56\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 liter räcker till 56 m².</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "56",
-    "tolerans": null,
+    "rättSvar": 56,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp"
@@ -128400,7 +128424,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Bestäm hur många kvadratmeter en liter räcker till.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.68",
@@ -128932,7 +128959,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Från början blandas råvara A och B i massförhållandet 3:2. Under processen försvinner 8 % av A och \\(p\\) % av B.</p>\n<p>Efter processen väger produkten 456 kg och förhållandet mellan de kvarvarande mängderna A och B är 23:15.</p>\n<p>Bestäm \\(p\\) och hur många kilogram A respektive B som vägdes upp från början.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt startmängderna till 3k och 2k.</p></li><li><p>Efter processen återstår 0,92·3k = 2,76k av A och (1−p/100)·2k av B.</p></li><li><p>Villkoren ger totalt 456 kg och kvarvarande förhållande 23:15.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Lösningen blir</p><div class=\"facit-matte\">\\[k=100\\]</div></div></li><li><p>Alltså vägdes <strong>300 kg A</strong> och <strong>200 kg B</strong> upp.</p></li><li><p>Av B återstår då 180 kg, alltså 90 % av 200 kg.</p></li><li><p>Därför är <strong>p=10 %</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv startmängderna med förhållandet 3 : 2</p><p>A väger \\(3k\\) kg och B \\(2k\\) kg från början.</p></li><li><p class=\"facit-rubrik\">Fördela 456 kg i förhållandet 23 : 15</p><div class=\"facit-matte\">\\[\\begin{aligned}&23+15=38\\text{ delar}\\\\&\\text{A kvar: }\\frac{23}{38}\\cdot456=276\\\\&\\text{B kvar: }\\frac{15}{38}\\cdot456=180\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">92 % av A finns kvar</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}92\\cdot3k=276\\\\&k=100\\end{aligned}\\]</div><p>Alltså vägdes 300 kg A och 200 kg B upp.</p></li><li><p class=\"facit-rubrik\">Andel av B som finns kvar</p><div class=\"facit-matte\">\\[\\frac{180}{200}=0{,}90\\]</div><p>10 % av B har försvunnit.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=10\\), och 300 kg A och 200 kg B vägdes upp.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -128961,7 +128988,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Utnyttja startförhållandet 3:2 genom att skriva mängderna som 3k och 2k. Jämför sedan de kvarvarande mängderna med förhållandet 23:15.</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.80",
@@ -129003,16 +129031,16 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>I den här uppgiften betyder \\(p\\,\\%\\) (m/V) att det finns \\(p\\) gram löst ämne per 100 ml lösning.</p><p>Bestäm massan löst ämne.</p><p>a) 100 ml natriumkloridlösning, 0,9 % (m/V)<br>b) 250 ml natriumkloridlösning, 0,9 % (m/V)<br>c) 500 ml lösning, 10 % (m/V)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,9 % (m/V) betyder direkt 0,9 g per 100 ml: <strong>0,9 g</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>250 ml är 2,5 gånger 100 ml: \\(2{,}5\\cdot0{,}9=2{,}25\\) g.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>10 % (m/V) betyder 10 g per 100 ml.</p></li><li><p>För 500 ml blir det \\(5\\cdot10=50\\) g.</p></li></ol></div></div></div>",
+    "t": "<p>I sjukvården betyder \\(p\\,\\%\\) (m/V) att det finns \\(p\\) gram löst ämne per 100 ml lösning.</p><p>a) Hur många gram glukos finns i 100 ml glukoslösning med koncentrationen 5 % (m/V)?<br>b) En patient ska få 2,25 g natriumklorid ur en lösning med koncentrationen 0,9 % (m/V). Hur många milliliter lösning är det?<br>c) 500 ml lösning innehåller 50 g glukos. Vilken koncentration har lösningen i % (m/V)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % (m/V) betyder 5 g per 100 ml</p><p>Volymen är precis 100 ml, så det finns 5 g glukos.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 g.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det finns 0,9 g natriumklorid i varje 100 ml</p></li><li><p class=\"facit-rubrik\">Hur många gånger 0,9 g är 2,25 g?</p><div class=\"facit-matte\">\\[\\frac{2{,}25}{0{,}9}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lika många gånger 100 ml</p><div class=\"facit-matte\">\\[2{,}5\\cdot100=250\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 ml.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gram per 100 ml</p><p>500 ml är fem gånger 100 ml.</p><div class=\"facit-matte\">\\[\\frac{50}{5}=10\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">Gram per 100 ml är koncentrationen i % (m/V)</p><p>10 g per 100 ml betyder 10 % (m/V).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 % (m/V).</p></div></div></div></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "0.9",
-      "2.25",
-      "50"
+      5,
+      250,
+      10
     ],
     "tolerans": null,
     "självrättning": true,
@@ -129024,33 +129052,39 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>\\(p\\,\\%\\) (m/V) betyder \\(p\\) gram löst ämne per 100 ml lösning.</p><p>Bestäm massan löst ämne i 100 ml natriumkloridlösning med koncentrationen 0,9 % (m/V).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>0,9 g</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp sambandet mellan storheterna och håll enheterna konsekventa. Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p>",
+        "t": "<p>I sjukvården betyder \\(p\\,\\%\\) (m/V) att det finns \\(p\\) gram löst ämne per 100 ml lösning.</p><p>Hur många gram glukos finns i 100 ml glukoslösning med koncentrationen 5 % (m/V)?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % (m/V) betyder 5 g per 100 ml</p><p>Volymen är precis 100 ml, så det finns 5 g glukos.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 g.</p></div>",
+        "ledtrad": "<p>Läs definitionen: hur många gram finns i 100 ml?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>\\(p\\,\\%\\) (m/V) betyder \\(p\\) gram löst ämne per 100 ml lösning.</p><p>Bestäm massan löst ämne i 250 ml natriumkloridlösning med koncentrationen 0,9 % (m/V).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}5\\cdot0{,}9=\\)<strong>2,25 g</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp sambandet mellan storheterna och håll enheterna konsekventa. Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p>",
+        "t": "<p>I sjukvården betyder \\(p\\,\\%\\) (m/V) att det finns \\(p\\) gram löst ämne per 100 ml lösning.</p><p>En patient ska få 2,25 g natriumklorid ur en lösning med koncentrationen 0,9 % (m/V). Hur många milliliter lösning är det?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det finns 0,9 g natriumklorid i varje 100 ml</p></li><li><p class=\"facit-rubrik\">Hur många gånger 0,9 g är 2,25 g?</p><div class=\"facit-matte\">\\[\\frac{2{,}25}{0{,}9}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lika många gånger 100 ml</p><div class=\"facit-matte\">\\[2{,}5\\cdot100=250\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 ml.</p></div>",
+        "ledtrad": "<p>Hur många gånger 0,9 g är 2,25 g? Så många gånger 100 ml behövs.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>\\(p\\,\\%\\) (m/V) betyder \\(p\\) gram löst ämne per 100 ml lösning.</p><p>Bestäm massan löst ämne i 500 ml lösning med koncentrationen 10 % (m/V).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\cdot10=\\)<strong>50 g</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp sambandet mellan storheterna och håll enheterna konsekventa. Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p>",
+        "t": "<p>I sjukvården betyder \\(p\\,\\%\\) (m/V) att det finns \\(p\\) gram löst ämne per 100 ml lösning.</p><p>500 ml lösning innehåller 50 g glukos. Vilken koncentration har lösningen i % (m/V)?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gram per 100 ml</p><p>500 ml är fem gånger 100 ml.</p><div class=\"facit-matte\">\\[\\frac{50}{5}=10\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">Gram per 100 ml är koncentrationen i % (m/V)</p><p>10 g per 100 ml betyder 10 % (m/V).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 % (m/V).</p></div>",
+        "ledtrad": "<p>Hur många gram glukos finns i 100 ml av lösningen?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Här betyder procenttalet gram per 100 ml. Jämför därför varje volym med 100 ml.</p>",
+    "ledtrad": "<p>Procenttalet betyder gram per 100 ml. Jämför därför varje volym med 100 ml.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": [
+      "g",
+      "ml",
+      "%"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.82",
@@ -129062,7 +129096,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En behållare innehåller 10 L 20-procentig lösning. Man tappar ut \\(x\\) L av den väl blandade lösningen och fyller på \\(x\\) L vatten. Samma procedur upprepas en gång till. Efter två omgångar är koncentrationen 12,8 %. Bestäm \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter att \\(x\\) liter tappats ur och ersatts med vatten återstår andelen \\(1-x/10\\) av det lösta ämnet.</p></li><li><p>Samma procedur görs två gånger:</p></li><li><p>\\[0{,}20\\cdot\\left(1-\\frac{x}{10}\\right)^2=0{,}128.\\]</p></li><li><div class=\"facit-berakning\"><p>Då är</p><div class=\"facit-matte\">\\[\\left(1-\\frac{x}{10}\\right)^2=0{,}64\\].</div></div></li><li><p>Eftersom \\(0\\le x\\le10\\) väljs den positiva roten: \\(1-x/10=0{,}8\\).</p></li><li><p>Alltså <strong>\\(x=2\\) L</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje omgång finns andelen \\(1-\\frac{x}{10}\\) av ämnet kvar</p><p>Av 10 liter tappas \\(x\\) liter ut, och med dem samma andel av det lösta ämnet.</p></li><li><p class=\"facit-rubrik\">Två omgångar</p><div class=\"facit-matte\">\\[0{,}20\\cdot\\left(1-\\frac{x}{10}\\right)^2=0{,}128\\]</div></li><li><p class=\"facit-rubrik\">Lös ut parentesen</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\left(1-\\frac{x}{10}\\right)^2=0{,}64\\\\&1-\\frac{x}{10}=0{,}8\\end{aligned}\\]</div><p>Den negativa roten är orimlig eftersom \\(0\\le x\\le10\\).</p></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{x}{10}=0{,}2\\\\&x=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\), alltså 2 liter.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
@@ -129078,7 +129112,9 @@ window.BANKMA1 = [
     "ledtrad": "<p>Efter varje avtappning försvinner samma andel av både lösning och löst ämne eftersom blandningen är väl blandad.</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.83",
@@ -131478,8 +131514,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Ett recept i ett storkök kräver 900 g potatis till 6 portioner. Mängderna är proportionella. Svara i gram.</p><p>a) Hur mycket potatis går det åt per portion?<br>b) Hur mycket behövs till 15 portioner?<br>c) Hur mycket behövs till 10 portioner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Per portion behövs \\(900/6=150\\) g.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Till 15 portioner behövs \\(150\\cdot15=2250\\) g = <strong>2,25 kg</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Till 10 portioner behövs \\(150\\cdot10=1500\\) g.</p></li></ol></div></div></div>",
+    "t": "<p>Ett recept i ett storkök kräver 900 g potatis till 6 portioner. Mängderna är proportionella.</p><p>a) Hur mycket potatis går det åt per portion?<br>b) Hur mycket behövs till 15 portioner?<br>c) Hur mycket behövs till 10 portioner?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängd per portion = total mängd / antal portioner</p><div class=\"facit-matte\">\\[\\frac{900}{6}=150\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 g.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gram per portion</p><div class=\"facit-matte\">\\[\\frac{900}{6}=150\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 15 portioner</p><div class=\"facit-matte\">\\[15\\cdot150=2\\,250\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 250 g.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gram per portion gånger 10 portioner</p><div class=\"facit-matte\">\\[10\\cdot150=1\\,500\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med proportionen</p><div class=\"facit-matte\">\\[\\frac{10}{6}\\cdot900=1\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 g.</p></div></div></div></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -131499,27 +131535,30 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett recept i ett storkök kräver 900 g potatis till 6 portioner. Mängderna är proportionella. Svara i gram.</p><div class=\"spel-en-del\">Hur mycket potatis går det åt per portion?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>En portion kräver \\(900/6=150\\) g.</p><p class=\"facit-svar\"><strong>Svar:</strong> 150 g.</p></div>",
-        "ledtrad": "<p>Beräkna först hur många gram som behövs till en portion.</p>",
+        "t": "<p>Ett recept i ett storkök kräver 900 g potatis till 6 portioner. Mängderna är proportionella.</p><div class=\"spel-en-del\">Hur mycket potatis går det åt per portion?</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängd per portion = total mängd / antal portioner</p><div class=\"facit-matte\">\\[\\frac{900}{6}=150\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 150 g.</p></div>",
+        "ledtrad": "<p>Dela 900 g på 6 portioner.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "kgInstruktion": "Svara i gram."
       },
       {
         "etikett": "b",
-        "t": "<p>Ett recept i ett storkök kräver 900 g potatis till 6 portioner. Mängderna är proportionella. Svara i gram.</p><div class=\"spel-en-del\">Hur mycket behövs till 15 portioner?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>En portion kräver \\(900/6=150\\) g. Till 15 portioner behövs \\(150\\cdot15=2250\\) g.</p><p class=\"facit-svar\"><strong>Svar:</strong> 2250 g.</p></div>",
-        "ledtrad": "<p>Beräkna först hur många gram som behövs till en portion.</p>",
+        "t": "<p>Ett recept i ett storkök kräver 900 g potatis till 6 portioner. Mängderna är proportionella.</p><div class=\"spel-en-del\">Hur mycket behövs till 15 portioner?</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gram per portion</p><div class=\"facit-matte\">\\[\\frac{900}{6}=150\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 15 portioner</p><div class=\"facit-matte\">\\[15\\cdot150=2\\,250\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 250 g.</p></div>",
+        "ledtrad": "<p>Räkna ut mängden till en portion och multiplicera med 15.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "kgInstruktion": "Svara i gram."
       },
       {
         "etikett": "c",
-        "t": "<p>Ett recept i ett storkök kräver 900 g potatis till 6 portioner. Mängderna är proportionella. Svara i gram.</p><div class=\"spel-en-del\">Hur mycket behövs till 10 portioner?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>En portion kräver \\(900/6=150\\) g. Till 10 portioner behövs \\(150\\cdot10=1500\\) g.</p><p class=\"facit-svar\"><strong>Svar:</strong> 1500 g.</p></div>",
-        "ledtrad": "<p>Beräkna först hur många gram som behövs till en portion.</p>",
+        "t": "<p>Ett recept i ett storkök kräver 900 g potatis till 6 portioner. Mängderna är proportionella.</p><div class=\"spel-en-del\">Hur mycket behövs till 10 portioner?</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gram per portion gånger 10 portioner</p><div class=\"facit-matte\">\\[10\\cdot150=1\\,500\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med proportionen</p><div class=\"facit-matte\">\\[\\frac{10}{6}\\cdot900=1\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 g.</p></div>",
+        "ledtrad": "<p>Använd mängden per portion, eller jämför 10 portioner med 6 portioner.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "kgInstruktion": "Svara i gram."
       }
     ],
     "ledtrad": "<p>Börja med 900/6 gram per portion. Skala sedan till 15 respektive 10 portioner.</p>",
@@ -131530,7 +131569,9 @@ window.BANKMA1 = [
       "g",
       "g",
       "g"
-    ]
+    ],
+    "kgInstruktion": "Svara i gram.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.143",
@@ -131542,7 +131583,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 personal per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>a) Hur många personal behövs dagtid?<br>b) Hur många behövs kvällstid respektive nattetid?<br>c) Dygnet delas i tre pass om 8 timmar. Hur många personaltimmar går åt per dygn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dagtid: 24/6 = <strong>4 personer</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kväll: 24/8 = <strong>3 personer</strong>.</p></li><li><p>Natt: 24/12 = <strong>2 personer</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tre 8-timmarspass ger (4+3+2)·8 = <strong>72 personaltimmar</strong>.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal personal = antal boende / boende per personal</p><div class=\"facit-matte\">\\[\\frac{24}{6}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 personal.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma beräkning för kväll och natt</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Kväll: }\\frac{24}{8}=3\\\\&\\text{Natt: }\\frac{24}{12}=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 personal på kvällen och 2 på natten.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Personal under dygnets tre pass</p><div class=\"facit-matte\">\\[4+3+2=9\\]</div></li><li><p class=\"facit-rubrik\">Personaltimmar = antal personal · passets längd</p><div class=\"facit-matte\">\\[9\\cdot8=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 personaltimmar per dygn.</p></div></div></div></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -131578,36 +131619,40 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 personal per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>Hur många personal behövs dagtid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dagtid: 24/6 = <strong>4 personer</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal personal = antal boende / boende per personal</p><div class=\"facit-matte\">\\[\\frac{24}{6}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 personal.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna bemanningen för varje pass var för sig. Personaltimmar är antal personer multiplicerat med passets längd.</p>",
+        "ledtrad": "<p>Hur många grupper om 6 boende finns det bland 24 boende?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 personal per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>Hur många behövs kvällstid respektive nattetid?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kväll: 24/8 = <strong>3 personer</strong>.</p></li><li><p>Natt: 24/12 = <strong>2 personer</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma beräkning för kväll och natt</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Kväll: }\\frac{24}{8}=3\\\\&\\text{Natt: }\\frac{24}{12}=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 personal på kvällen och 2 på natten.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna bemanningen för varje pass var för sig. Personaltimmar är antal personer multiplicerat med passets längd.</p>",
+        "ledtrad": "<p>Dela 24 boende med 8 respektive 12.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Kvällstid", "Nattetid"]
+        "svarEtiketter": [
+          "Kvällstid",
+          "Nattetid"
+        ]
       },
       {
         "etikett": "c",
         "t": "<p>Ett äldreboende har 24 boende. Bemanningen följer normen 1 personal per 6 boende dagtid, 1 per 8 boende kvällstid och 1 per 12 boende nattetid.</p><p>Dygnet delas i tre pass om 8 timmar. Hur många personaltimmar går åt per dygn?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tre 8-timmarspass ger (4+3+2)·8 = <strong>72 personaltimmar</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Personal under dygnets tre pass</p><div class=\"facit-matte\">\\[4+3+2=9\\]</div></li><li><p class=\"facit-rubrik\">Personaltimmar = antal personal · passets längd</p><div class=\"facit-matte\">\\[9\\cdot8=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 personaltimmar per dygn.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna bemanningen för varje pass var för sig. Personaltimmar är antal personer multiplicerat med passets längd.</p>",
+        "ledtrad": "<p>Lägg ihop personalen i de tre passen och multiplicera med 8 timmar.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.144",
@@ -131618,16 +131663,16 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Tre liter färg räcker till 24 m².</p><p>a) Hur stor yta räcker en liter till?<br>b) Hur stor yta räcker 5 liter till?<br>c) Hur mycket färg behövs till 60 m²?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(24/3=8\\) m² per liter.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>5 liter räcker till \\(5\\cdot8=40\\) m².</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Till 60 m² behövs \\(60/8=7,5\\) liter.</p></li></ol></div></div></div>",
+    "t": "<p>2,5 liter golvlack räcker till 30 m².</p><p>a) Hur stor yta räcker en liter till?<br>b) Hur stor yta räcker 5 liter till?<br>c) Hur mycket lack behövs till 90 m²?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yta per liter = yta / antal liter</p><div class=\"facit-matte\">\\[\\frac{30}{2{,}5}=12\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 m².</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yta per liter</p><div class=\"facit-matte\">\\[\\frac{30}{2{,}5}=12\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 5 liter</p><div class=\"facit-matte\">\\[5\\cdot12=60\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 m².</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela ytan med det som en liter räcker till</p><div class=\"facit-matte\">\\[\\frac{90}{12}=7{,}5\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 liter.</p></div></div></div></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "8",
-      "40",
-      "7.5"
+      12,
+      60,
+      7.5
     ],
     "tolerans": null,
     "självrättning": true,
@@ -131639,25 +131684,25 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Tre liter färg räcker till 24 m².</p><div class=\"spel-en-del\">Hur stor yta räcker en liter till?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>8 m²</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp sambandet mellan storheterna och håll enheterna konsekventa. Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p>",
+        "t": "<p>2,5 liter golvlack räcker till 30 m².</p><p>Hur stor yta räcker en liter till?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yta per liter = yta / antal liter</p><div class=\"facit-matte\">\\[\\frac{30}{2{,}5}=12\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 m².</p></div>",
+        "ledtrad": "<p>Dela ytan med antalet liter.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>Tre liter färg räcker till 24 m².</p><div class=\"spel-en-del\">Hur stor yta räcker 5 liter till?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>40 m²</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp sambandet mellan storheterna och håll enheterna konsekventa. Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p>",
+        "t": "<p>2,5 liter golvlack räcker till 30 m².</p><p>Hur stor yta räcker 5 liter till?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yta per liter</p><div class=\"facit-matte\">\\[\\frac{30}{2{,}5}=12\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 5 liter</p><div class=\"facit-matte\">\\[5\\cdot12=60\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 m².</p></div>",
+        "ledtrad": "<p>Hur stor yta räcker en liter till? Hur långt räcker då 5 liter?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>Tre liter färg räcker till 24 m².</p><div class=\"spel-en-del\">Hur mycket färg behövs till 60 m²?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>7,5 L</strong>.</p></div></div>",
-        "ledtrad": "<p>Skriv först upp sambandet mellan storheterna och håll enheterna konsekventa. Bestäm sedan den okända storheten genom proportionalitet eller genom att lösa den aktuella formeln.</p>",
+        "t": "<p>2,5 liter golvlack räcker till 30 m².</p><p>Hur mycket lack behövs till 90 m²?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela ytan med det som en liter räcker till</p><div class=\"facit-matte\">\\[\\frac{90}{12}=7{,}5\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 liter.</p></div>",
+        "ledtrad": "<p>Hur många gånger 12 m² är 90 m²?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -131665,7 +131710,18 @@ window.BANKMA1 = [
     "ledtrad": "<p>Ta först reda på hur stor yta en liter räcker till.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": [
+      "m²",
+      "m²",
+      "liter"
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.145",
@@ -131676,23 +131732,26 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Fyra likadana pumpar fyller 1800 L på 15 min. Hur lång tid tar sex pumpar att fylla 2700 L?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fyra pumpar fyller 1 800 L på 15 min, alltså är totalflödet 120 L/min och en pump ger 30 L/min.</p></li><li><p>Sex pumpar ger 180 L/min.</p></li><li><p>För 2 700 L behövs 2700/180 = <strong>15 min</strong>.</p></li></ol></div>",
+    "t": "<p>Fyra likadana pumpar fyller en bassäng med 1 800 liter på 15 minuter. Hur lång tid tar det för sex pumpar att fylla 2 700 liter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flöde för en pump</p><p>Fyra pumpar ger tillsammans</p><div class=\"facit-matte\">\\[\\frac{1\\,800}{15}=120\\text{ L/min}\\]</div><p>En pump ger då</p><div class=\"facit-matte\">\\[\\frac{120}{4}=30\\text{ L/min}\\]</div></li><li><p class=\"facit-rubrik\">Flöde för sex pumpar</p><div class=\"facit-matte\">\\[6\\cdot30=180\\text{ L/min}\\]</div></li><li><p class=\"facit-rubrik\">Tid = volym / flöde</p><div class=\"facit-matte\">\\[\\frac{2\\,700}{180}=15\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det tar 15 minuter.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "15",
-    "tolerans": null,
+    "rättSvar": 15,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "problemlösning"
     ],
-    "ledtrad": "<p>Här förändras både antalet pumpar och volymen. Bestäm gärna flödet för en pump först.</p>",
+    "ledtrad": "<p>Här ändras både antalet pumpar och volymen. Bestäm först hur många liter en pump ger per minut.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.146",
@@ -131703,22 +131762,25 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En maskin producerar 420 enheter på 6 timmar med konstant takt. Hur många enheter producerar den på 9 timmar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>420 enheter på 6 timmar motsvarar <strong>70 enheter per timme</strong>.</p></li><li><p>På 9 timmar blir det 70·9 = <strong>630 enheter</strong>.</p></li></ol></div>",
+    "t": "<p>Ett bageri bakar 420 bullar på 6 timmar i jämn takt. Hur många bullar bakar det på 9 timmar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bullar per timme</p><div class=\"facit-matte\">\\[\\frac{420}{6}=70\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 9 timmar</p><div class=\"facit-matte\">\\[9\\cdot70=630\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bageriet bakar 630 bullar.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "630",
-    "tolerans": null,
+    "rättSvar": 630,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Bestäm först hur många enheter maskinen producerar på en timme.</p>",
+    "ledtrad": "<p>Hur många bullar bakar bageriet på en timme?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "bullar",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.147",
@@ -131730,13 +131792,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Fem maskiner producerar 2400 delar på 8 timmar vid 100 % aktiv tid. En ny körning ska ge 3150 delar. Sju maskiner startar och är i genomsnitt aktiva 85 % av schemalagd tid. Efter 5 schemalagda timmar går en maskin sönder och resten görs med sex maskiner, fortfarande 85 % aktiv tid.</p><p>Hur lång schemalagd tid tar hela körningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Grundtakten är 2400/(5·8) = 60 delar per maskin och aktiv timme.</p></li><li><p>Under de första 5 schemalagda timmarna produceras 7·0,85·60·5 = 1 785 delar.</p></li><li><p>Kvar: 1 365 delar.</p></li><li><p>Sex maskiner vid 85 % aktivitet producerar 6·0,85·60 = 306 delar per schemalagd timme.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Resten tar</p><div class=\"facit-matte\">\\[\\frac{1365}{306}\\approx 4{,}46\\, \\mathrm{h}\\]</div></div></li><li><p>Total tid: 5 + 4,46 = <strong>9,46 h</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delar per maskin och aktiv timme</p><div class=\"facit-matte\">\\[\\frac{2\\,400}{5\\cdot8}=60\\]</div></li><li><p class=\"facit-rubrik\">De första 5 schemalagda timmarna</p><div class=\"facit-matte\">\\[7\\cdot0{,}85\\cdot60\\cdot5=1\\,785\\text{ delar}\\]</div></li><li><p class=\"facit-rubrik\">Delar som återstår</p><div class=\"facit-matte\">\\[3\\,150-1\\,785=1\\,365\\]</div></li><li><p class=\"facit-rubrik\">Sex maskiner per schemalagd timme</p><div class=\"facit-matte\">\\[6\\cdot0{,}85\\cdot60=306\\]</div></li><li><p class=\"facit-rubrik\">Tid för resten = antal delar / takt</p><div class=\"facit-matte\">\\[\\frac{1\\,365}{306}\\approx4{,}46\\text{ h}\\]</div></li><li><p class=\"facit-rubrik\">Total schemalagd tid</p><div class=\"facit-matte\">\\[5+4{,}46\\approx9{,}46\\text{ h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 9,46 timmar.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 9.46078431372549,
-    "tolerans": 0.01,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "modellering",
@@ -131747,7 +131809,8 @@ window.BANKMA1 = [
     "arbetsinsats": 3,
     "spel": true,
     "svarEnhet": "h",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.148",
@@ -131759,15 +131822,15 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>12 meter kopparrör kostar 540 kr. Priset är proportionellt mot längden.</p><p>a) Vad kostar 1 meter?<br>b) Vad kostar 20 meter?<br>c) Hur många hela meter räcker 1 500 kr till?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Priset per meter är 540/12 = <strong>45 kr/m</strong>.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1 meter kostar <strong>45 kr</strong>.<br>b) 20 meter kostar 20·45 = <strong>900 kr</strong>.<br>c) 1 500/45 ≈ 33,3, så pengarna räcker till <strong>33 hela meter</strong>.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris per meter = pris / längd</p><div class=\"facit-matte\">\\[\\frac{540}{12}=45\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera meterpriset med 20</p><div class=\"facit-matte\">\\[20\\cdot45=900\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 900 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela pengarna med meterpriset</p><div class=\"facit-matte\">\\[\\frac{1\\,500}{45}\\approx33{,}3\\]</div></li><li><p class=\"facit-rubrik\">Bara hela meter</p><p>33 meter kostar 1 485 kr, men 34 meter kostar 1 530 kr, vilket är för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33 meter.</p></div></div></div></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "45",
-      "900",
-      "33"
+      45,
+      900,
+      33
     ],
     "tolerans": null,
     "självrättning": true,
@@ -131780,7 +131843,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>12 meter kopparrör kostar 540 kr. Priset är proportionellt mot längden.</p><div class=\"spel-en-del\">Vad kostar 1 meter?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>540/12 = <strong>45 kr per meter</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris per meter = pris / längd</p><div class=\"facit-matte\">\\[\\frac{540}{12}=45\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 kr.</p></div>",
         "ledtrad": "<p>Dela priset för 12 meter med 12.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -131788,7 +131851,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>12 meter kopparrör kostar 540 kr. Priset är proportionellt mot längden.</p><div class=\"spel-en-del\">Vad kostar 20 meter?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Priset per meter är 45 kr, så 20·45 = <strong>900 kr</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera meterpriset med 20</p><div class=\"facit-matte\">\\[20\\cdot45=900\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 900 kr.</p></div>",
         "ledtrad": "<p>Använd meterpriset 45 kr och multiplicera med 20.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -131796,7 +131859,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>12 meter kopparrör kostar 540 kr. Priset är proportionellt mot längden.</p><div class=\"spel-en-del\">Hur många hela meter räcker 1 500 kr till?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[\\frac{1\\,500}{45}\\approx 33{,}3\\]</div></div></li><li><p>Eftersom endast hela meter kan köpas räcker pengarna till <strong>33 meter</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela pengarna med meterpriset</p><div class=\"facit-matte\">\\[\\frac{1\\,500}{45}\\approx33{,}3\\]</div></li><li><p class=\"facit-rubrik\">Bara hela meter</p><p>33 meter kostar 1 485 kr, men 34 meter kostar 1 530 kr, vilket är för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33 meter.</p></div>",
         "ledtrad": "<p>Dela budgeten med priset per meter och tänk på att svaret måste vara ett helt antal meter.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -131805,7 +131868,13 @@ window.BANKMA1 = [
     "ledtrad": "<p>Börja med att bestämma priset för 1 meter. Samma meterpris används sedan i alla delarna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": [
+      "kr",
+      "kr",
+      "m"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.149",
@@ -131816,22 +131885,25 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett recept för 6 portioner kräver 900 g potatis. Hur mycket behövs till 14 portioner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{900}{6}=150\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet portioner</p><div class=\"facit-matte\">\\[14\\cdot150=2\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 100 g</p></div>",
+    "t": "<p>Till 8 portioner soppa går det åt 2,4 liter buljong. Hur mycket buljong behövs till 25 portioner?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Buljong per portion</p><div class=\"facit-matte\">\\[\\frac{2{,}4}{8}=0{,}3\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 25 portioner</p><div class=\"facit-matte\">\\[25\\cdot0{,}3=7{,}5\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs 7,5 liter buljong.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "2100",
-    "tolerans": null,
+    "rättSvar": 7.5,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Ta reda på hur mycket potatis som går åt till en portion först.</p>",
+    "ledtrad": "<p>Hur mycket buljong går det åt till en portion?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.150",
@@ -131842,15 +131914,15 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Åtta likadana delar väger tillsammans 3,2 kg.</p><p>a) Vad väger en del?<br>b) Vad väger 25 delar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{3{,}2}{8}=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">b) Multiplicera med antalet</p><div class=\"facit-matte\">\\[25\\cdot0{,}4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 0,4 kg b) 10 kg</p></div>",
+    "t": "<p>Åtta likadana kakelplattor väger tillsammans 3,2 kg.</p><p>a) Vad väger en platta?<br>b) Vad väger 25 plattor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikt per platta = total vikt / antal plattor</p><div class=\"facit-matte\">\\[\\frac{3{,}2}{8}=0{,}4\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,4 kg.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera med 25 plattor</p><div class=\"facit-matte\">\\[25\\cdot0{,}4=10\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 kg.</p></div></div></div></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "0.4",
-      "10"
+      0.4,
+      10
     ],
     "tolerans": null,
     "självrättning": true,
@@ -131862,25 +131934,30 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Åtta likadana delar väger tillsammans 3,2 kg.</p><div class=\"spel-en-del\">Vad väger en del?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{3{,}2}{8}=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,4 kg</p></div>",
-        "ledtrad": "<p>Dela totalvikten med antalet delar.</p>",
+        "t": "<p>Åtta likadana kakelplattor väger tillsammans 3,2 kg.</p><p>Vad väger en platta?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikt per platta = total vikt / antal plattor</p><div class=\"facit-matte\">\\[\\frac{3{,}2}{8}=0{,}4\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,4 kg.</p></div>",
+        "ledtrad": "<p>Dela totalvikten med antalet plattor.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>Åtta likadana delar väger tillsammans 3,2 kg.</p><div class=\"spel-en-del\">Vad väger 25 delar?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera med antalet</p><div class=\"facit-matte\">\\[25\\cdot0{,}4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 kg</p></div>",
-        "ledtrad": "<p>Använd vikten för en del och multiplicera med 25.</p>",
+        "t": "<p>Åtta likadana kakelplattor väger tillsammans 3,2 kg.</p><p>Vad väger 25 plattor?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera med 25 plattor</p><div class=\"facit-matte\">\\[25\\cdot0{,}4=10\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 kg.</p></div>",
+        "ledtrad": "<p>Använd vikten för en platta och multiplicera med 25.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Bestäm vikten av en del först. Använd sedan den vikten för 25 delar.</p>",
+    "ledtrad": "<p>Bestäm vikten av en platta först. Använd sedan den vikten för 25 plattor.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": [
+      "kg",
+      "kg"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.151",
@@ -131891,22 +131968,25 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Till 2,5 kg material behövs 0,75 liter tillsats. Hur mycket tillsats behövs till 8 kg material?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{0{,}75}{2{,}5}=0{,}30\\ \\text{liter per kg}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med mängden</p><div class=\"facit-matte\">\\[8\\cdot0{,}30=2{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 liter</p></div>",
+    "t": "<p>En trädgårdsmästare blandar 0,75 dl växtnäring i 2,5 liter vatten. Hur mycket växtnäring behövs till en vattenkanna med 8 liter vatten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Växtnäring per liter vatten</p><div class=\"facit-matte\">\\[\\frac{0{,}75}{2{,}5}=0{,}3\\text{ dl}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 8 liter</p><div class=\"facit-matte\">\\[8\\cdot0{,}3=2{,}4\\text{ dl}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,4 dl växtnäring.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "2.4",
-    "tolerans": null,
+    "rättSvar": 2.4,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Bestäm först hur många liter tillsats som behövs per kilogram material.</p>",
+    "ledtrad": "<p>Hur mycket växtnäring går det åt till en liter vatten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "dl",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.152",
@@ -131917,15 +131997,15 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En lösning är 12 volymprocent av ett ämne och har totalvolymen 750 ml. a) Hur många milliliter av ämnet finns i lösningen? b) Hur många milliliter utgör resten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Procent av ett tal: \\(\\text{andel i decimalform}\\cdot\\text{det hela}\\)</p><div class=\"facit-matte\">\\[0{,}12\\cdot750=90\\]</div></li><li><p class=\"facit-rubrik\">b) Resten</p><div class=\"facit-matte\">\\[750-90=660\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 90 ml b) 660 ml</p></div>",
+    "t": "<p>En flaska fönsterputs på 750 ml innehåller 12 volymprocent alkohol.</p><p>a) Hur många milliliter alkohol finns i flaskan?<br>b) Hur många milliliter är resten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del = andel · det hela</p><div class=\"facit-matte\">\\[0{,}12\\cdot750=90\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 ml.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resten = hela volymen − alkoholen</p><div class=\"facit-matte\">\\[750-90=660\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera: resten är 88 %</p><div class=\"facit-matte\">\\[0{,}88\\cdot750=660\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 660 ml.</p></div></div></div></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "90",
-      "660"
+      90,
+      660
     ],
     "tolerans": null,
     "självrättning": true,
@@ -131937,25 +132017,30 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En 12-procentig lösning har volymen 750 ml.</p><div class=\"spel-en-del\">Hur många milliliter av ämnet finns i lösningen?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent av ett tal: \\(\\text{andel i decimalform}\\cdot\\text{det hela}\\)</p><div class=\"facit-matte\">\\[0{,}12\\cdot750=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 ml</p></div>",
-        "ledtrad": "<p>Beräkna 12 % av 750 ml.</p>",
+        "t": "<p>En flaska fönsterputs på 750 ml innehåller 12 volymprocent alkohol.</p><p>Hur många milliliter alkohol finns i flaskan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del = andel · det hela</p><div class=\"facit-matte\">\\[0{,}12\\cdot750=90\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 ml.</p></div>",
+        "ledtrad": "<p>Beräkna 12 % av 750 ml.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>En 12-procentig lösning har volymen 750 ml.</p><div class=\"spel-en-del\">Hur många milliliter utgör resten?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resten</p><div class=\"facit-matte\">\\[750-90=660\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 660 ml</p></div>",
-        "ledtrad": "<p>Subtrahera ämnesmängden från totalvolymen.</p>",
+        "t": "<p>En flaska fönsterputs på 750 ml innehåller 12 volymprocent alkohol.</p><p>Hur många milliliter är resten?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resten = hela volymen − alkoholen</p><div class=\"facit-matte\">\\[750-90=660\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera: resten är 88 %</p><div class=\"facit-matte\">\\[0{,}88\\cdot750=660\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 660 ml.</p></div>",
+        "ledtrad": "<p>Subtrahera alkoholen från hela volymen.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>12 volymprocent betyder 12 ml av ämnet per 100 ml färdig lösning.</p>",
+    "ledtrad": "<p>12 volymprocent betyder 12 ml alkohol i varje 100 ml.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": [
+      "ml",
+      "ml"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.153",
@@ -131966,16 +132051,16 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>En spädningsanvisning anger 1 del koncentrat per 20 delar färdig lösning.</p><p>a) Du använder 150 ml koncentrat. Hur mycket färdig lösning blir det?<br>b) Hur mycket vatten ska tillsättas?<br>c) Du behöver 5 liter färdig lösning. Hur mycket koncentrat behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>150 ml är 1/20 av slutvolymen: 150·20 = <strong>3 000 ml = 3 L</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vatten: 3 000−150 = <strong>2 850 ml</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>5 000/20 = <strong>250 ml koncentrat</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>En desinfektionslösning blandas så att koncentratet blir en tjugondel av den färdiga lösningen, alltså 1 del koncentrat per 20 delar färdig lösning.</p><p>a) Du häller upp 150 ml koncentrat. Hur många liter färdig lösning blir det?<br>b) Hur mycket vatten ska du tillsätta till 150 ml koncentrat?<br>c) Du behöver 5 liter färdig lösning. Hur mycket koncentrat behövs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koncentratet är en tjugondel av den färdiga lösningen</p><div class=\"facit-matte\">\\[20\\cdot150=3\\,000\\text{ ml}=3\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 liter.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färdig lösning med 150 ml koncentrat</p><div class=\"facit-matte\">\\[20\\cdot150=3\\,000\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Vatten = färdig lösning − koncentrat</p><div class=\"facit-matte\">\\[3\\,000-150=2\\,850\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 850 ml.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till milliliter</p><div class=\"facit-matte\">\\[5\\text{ liter}=5\\,000\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">En tjugondel är koncentrat</p><div class=\"facit-matte\">\\[\\frac{5\\,000}{20}=250\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 ml.</p></div></div></div></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "3",
-      "2850",
-      "250"
+      3,
+      2850,
+      250
     ],
     "tolerans": null,
     "självrättning": true,
@@ -131987,33 +132072,39 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett desinfektionsmedel ska blandas i förhållandet 1:20. Det betyder en del koncentrat på 20 delar färdig lösning.</p><div class=\"spel-en-del\">Du häller upp 150 ml koncentrat. Hur mycket färdig lösning blir det?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>150 ml är 1/20 av slutvolymen, så 150·20 = 3 000 ml = <strong>3,0 L</strong>.</p></li></ol></div>",
+        "t": "<p>En desinfektionslösning blandas så att koncentratet blir en tjugondel av den färdiga lösningen, alltså 1 del koncentrat per 20 delar färdig lösning.</p><p>Du häller upp 150 ml koncentrat. Hur många liter färdig lösning blir det?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koncentratet är en tjugondel av den färdiga lösningen</p><div class=\"facit-matte\">\\[20\\cdot150=3\\,000\\text{ ml}=3\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 liter.</p></div>",
         "ledtrad": "<p>Om 150 ml är en tjugondel, hur stor är hela volymen?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>Ett desinfektionsmedel ska blandas i förhållandet 1:20. Det betyder en del koncentrat på 20 delar färdig lösning.</p><div class=\"spel-en-del\">Hur mycket vatten ska tillsättas?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den färdiga lösningen är 3 000 ml och 150 ml är koncentrat.</p></li><li><p>Vattenmängden är 3 000−150 = <strong>2 850 ml</strong>.</p></li></ol></div>",
-        "ledtrad": "<p>Vattnet är slutvolymen minus koncentratets volym.</p>",
+        "t": "<p>En desinfektionslösning blandas så att koncentratet blir en tjugondel av den färdiga lösningen, alltså 1 del koncentrat per 20 delar färdig lösning.</p><p>Hur mycket vatten ska du tillsätta till 150 ml koncentrat?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färdig lösning med 150 ml koncentrat</p><div class=\"facit-matte\">\\[20\\cdot150=3\\,000\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Vatten = färdig lösning − koncentrat</p><div class=\"facit-matte\">\\[3\\,000-150=2\\,850\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 850 ml.</p></div>",
+        "ledtrad": "<p>Vattnet är den färdiga lösningen minus koncentratet.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>Ett desinfektionsmedel ska blandas i förhållandet 1:20. Det betyder en del koncentrat på 20 delar färdig lösning.</p><div class=\"spel-en-del\">Du behöver 5 liter färdig lösning. Hur mycket koncentrat behövs?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[5{,}0 L=5\\,000\\, \\mathrm{ml}\\]</div></div></li><li><p>Koncentratet ska vara 1/20: 5 000/20 = <strong>250 ml</strong>.</p></li></ol></div>",
-        "ledtrad": "<p>Ta en tjugondel av 5 000 ml.</p>",
+        "t": "<p>En desinfektionslösning blandas så att koncentratet blir en tjugondel av den färdiga lösningen, alltså 1 del koncentrat per 20 delar färdig lösning.</p><p>Du behöver 5 liter färdig lösning. Hur mycket koncentrat behövs?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till milliliter</p><div class=\"facit-matte\">\\[5\\text{ liter}=5\\,000\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">En tjugondel är koncentrat</p><div class=\"facit-matte\">\\[\\frac{5\\,000}{20}=250\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 ml.</p></div>",
+        "ledtrad": "<p>Ta en tjugondel av 5 000 ml.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Koncentratet är 1/20 av den färdiga lösningen. Använd det sambandet i båda riktningarna.</p>",
+    "ledtrad": "<p>Koncentratet är 1/20 av den färdiga lösningen. Använd det sambandet åt båda hållen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": [
+      "liter",
+      "ml",
+      "ml"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.154",
@@ -132024,15 +132115,15 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En lösning är 8 volymprocent av ett ämne och har totalvolymen 500 ml. a) Hur många milliliter av ämnet finns i lösningen? b) Hur många milliliter utgör resten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Procent av ett tal: \\(\\text{andel i decimalform}\\cdot\\text{det hela}\\)</p><div class=\"facit-matte\">\\[0{,}08\\cdot500=40\\]</div></li><li><p class=\"facit-rubrik\">b) Resten</p><div class=\"facit-matte\">\\[500-40=460\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 40 ml b) 460 ml</p></div>",
+    "t": "<p>En burk sylt väger 400 g, och 45 % av sylten är socker.</p><p>a) Hur många gram socker finns i burken?<br>b) Hur många gram väger resten av sylten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del = andel · det hela</p><div class=\"facit-matte\">\\[0{,}45\\cdot400=180\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 180 g.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resten = hela vikten − sockret</p><div class=\"facit-matte\">\\[400-180=220\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 220 g.</p></div></div></div></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "40",
-      "460"
+      180,
+      220
     ],
     "tolerans": null,
     "självrättning": true,
@@ -132044,25 +132135,30 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En lösning är 8 % och volymen 500 ml.</p><div class=\"spel-en-del\">Hur många milliliter av ämnet finns i lösningen?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent av ett tal: \\(\\text{andel i decimalform}\\cdot\\text{det hela}\\)</p><div class=\"facit-matte\">\\[0{,}08\\cdot500=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 ml</p></div>",
-        "ledtrad": "<p>Beräkna 8 % av 500 ml.</p>",
+        "t": "<p>En burk sylt väger 400 g, och 45 % av sylten är socker.</p><p>Hur många gram socker finns i burken?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del = andel · det hela</p><div class=\"facit-matte\">\\[0{,}45\\cdot400=180\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 180 g.</p></div>",
+        "ledtrad": "<p>Beräkna 45 % av 400 g.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>En lösning är 8 % och volymen 500 ml.</p><div class=\"spel-en-del\">Hur många milliliter utgör resten?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resten</p><div class=\"facit-matte\">\\[500-40=460\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 460 ml</p></div>",
-        "ledtrad": "<p>Subtrahera ämnesmängden från totalvolymen.</p>",
+        "t": "<p>En burk sylt väger 400 g, och 45 % av sylten är socker.</p><p>Hur många gram väger resten av sylten?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resten = hela vikten − sockret</p><div class=\"facit-matte\">\\[400-180=220\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 220 g.</p></div>",
+        "ledtrad": "<p>Subtrahera sockret från hela vikten.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>8 volymprocent betyder att ämnet utgör 0,08 av totalvolymen.</p>",
+    "ledtrad": "<p>45 % betyder 45 g socker i varje 100 g sylt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": [
+      "g",
+      "g"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.155",
@@ -132074,13 +132170,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Ett värmesystem rymmer 300 liter och innehåller 25 % glykol. Halten ska höjas till 40 %. Montören tappar ur x liter av den väl blandade vätskan och fyller på med lika många liter ren glykol. Hur många liter ska tappas ur?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från början finns 75 L glykol.</p></li><li><p>När x liter av 25 %-blandningen tappas ur försvinner 0,25x L glykol.</p></li><li><p>När x liter ren glykol fylls på blir glykolmängden 75−0,25x+x.</p></li><li><p>Målet är 0,40·300 = 120 L glykol:</p></li><li><p>75+0,75x=120 ⇒ x=<strong>60 L</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Glykol från början</p><div class=\"facit-matte\">\\[0{,}25\\cdot300=75\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">När \\(x\\) liter byts ut</p><p>Ut går \\(0{,}25x\\) liter glykol, och in kommer \\(x\\) liter ren glykol.</p><div class=\"facit-matte\">\\[75-0{,}25x+x=75+0{,}75x\\]</div></li><li><p class=\"facit-rubrik\">Målet: 40 % av 300 liter</p><div class=\"facit-matte\">\\[0{,}40\\cdot300=120\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&75+0{,}75x=120\\\\&0{,}75x=45\\\\&x=60\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Montören ska tappa ur 60 liter.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 60,
-    "tolerans": null,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -132089,7 +132185,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>När x liter av den gamla blandningen tappas ur försvinner bara 25 % av x som glykol. Påfyllningen är däremot ren glykol.</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.156",
@@ -132100,14 +132199,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>50 ml koncentrat ska utgöra 5 % av färdig lösning. Hur stor ska slutvolymen vara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela: \\(\\frac{\\text{delen}}{\\text{andelen}}\\)</p><div class=\"facit-matte\">\\[\\frac{50}{0{,}05}=1\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 000 ml</p></div>",
+    "t": "<p>Till fönsterputs blandas 50 ml koncentrat med vatten, så att koncentratet blir 5 % av den färdiga lösningen. Hur stor blir den färdiga lösningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela: \\(\\dfrac{\\text{delen}}{\\text{andelen}}\\)</p><div class=\"facit-matte\">\\[\\frac{50}{0{,}05}=1\\,000\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[0{,}05\\cdot1\\,000=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den färdiga lösningen blir 1 000 ml.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "1000",
-    "tolerans": null,
+    "rättSvar": 1000,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -132115,7 +132214,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>50 ml motsvarar 5 % av hela lösningen. Vilken volym motsvarar då 100 %?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "ml",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.157",
@@ -132127,53 +132229,63 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Ett värmesystem rymmer 240 liter vätska. För frostskydd ska blandningen innehålla 30 % glykol.</p><p>a) Hur många liter glykol behövs?<br>b) Hur många liter vatten behövs?<br>c) Montören har bara 50 liter glykol i bilen. Vilken glykolhalt får systemet då?</p>",
-    "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(0{,}30\\cdot240=\\)<strong>72 liter</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(240-72=\\)<strong>168 liter</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{50}{240}=0{,}2083\\ldots\\approx\\)<strong>20,8 %</strong>, alltså för lite för det önskade frostskyddet</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del = andel · det hela</p><div class=\"facit-matte\">\\[0{,}30\\cdot240=72\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 liter glykol.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resten är vatten</p><div class=\"facit-matte\">\\[240-72=168\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 168 liter vatten.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{50}{240}\\approx0{,}208=20{,}8\\,\\%\\]</div><p>Det är mindre än 30 %, så frostskyddet blir sämre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Glykolhalten blir cirka 20,8 %.</p></div></div></div></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "72",
-      "168",
-      "20.8"
+      72,
+      168,
+      20.833333333333336
     ],
-    "tolerans": null,
+    "tolerans": [
+      null,
+      null,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarsstruktur": "ordnad",
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Ett värmesystem rymmer 240 liter vätska. För frostskydd ska blandningen innehålla 30 % glykol.</p><div class=\"spel-en-del\">Hur många liter glykol behövs?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,30·240 = <strong>72 L glykol</strong>.</p></li></ol></div>",
-        "ledtrad": "<p>Beräkna 30 % av 240 L.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del = andel · det hela</p><div class=\"facit-matte\">\\[0{,}30\\cdot240=72\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 liter glykol.</p></div>",
+        "ledtrad": "<p>Beräkna 30 % av 240 liter.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Ett värmesystem rymmer 240 liter vätska. För frostskydd ska blandningen innehålla 30 % glykol.</p><div class=\"spel-en-del\">Hur många liter vatten behövs?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Resten är vatten: 240−72 = <strong>168 L</strong>.</p></li></ol></div>",
-        "ledtrad": "<p>Ta totalvolymen minus glykolmängden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Resten är vatten</p><div class=\"facit-matte\">\\[240-72=168\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 168 liter vatten.</p></div>",
+        "ledtrad": "<p>Ta hela volymen minus glykolen.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Ett värmesystem rymmer 240 liter vätska. För frostskydd ska blandningen innehålla 30 % glykol.</p><div class=\"spel-en-del\">Montören har bara 50 liter glykol i bilen. Vilken glykolhalt får systemet då?</div>",
-        "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>50/240·100 ≈ <strong>20,8 %</strong>.</p></li></ol></div>",
-        "ledtrad": "<p>Dividera de 50 litrarna glykol med systemets totala 240 liter.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{50}{240}\\approx0{,}208=20{,}8\\,\\%\\]</div><p>Det är mindre än 30 %, så frostskyddet blir sämre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Glykolhalten blir cirka 20,8 %.</p></div>",
+        "ledtrad": "<p>Dela de 50 litrarna glykol med systemets 240 liter.</p>",
         "niva": "E",
         "poang": "1/0/0"
-      }],
+      }
+    ],
     "ledtrad": "<p>I a och b utgår du från 30 % av 240 L. I c är procenthalten mängden glykol dividerad med hela systemvolymen.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": [
+      "liter",
+      "liter",
+      "%"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.158",
@@ -132184,16 +132296,16 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>En spädningsanvisning anger 1 del koncentrat per 10 delar färdig lösning. a) Du använder 100 ml koncentrat. Hur mycket färdig lösning blir det? b) Hur mycket vatten ska tillsättas? c) Du behöver 2 liter färdig lösning. Hur mycket koncentrat behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Koncentratet är en tiondel av den färdiga lösningen.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>100·10 = <strong>1 000 ml</strong> färdig lösning.<br>b) Vattenmängden är 1 000−100 = <strong>900 ml</strong>.<br>c) 2,0 L = 2 000 ml och 2 000/10 = <strong>200 ml</strong> koncentrat.</p></li></ol></div></div></div>",
+    "t": "<p>På en flaska golvrengöring står det: ”Dosering: 40 ml medel per 5 liter vatten.”</p><p>a) Hur mycket medel behövs till 8 liter vatten?<br>b) En hink rymmer 12 liter vatten. Hur mycket medel ska du hälla i?<br>c) Det finns 100 ml medel kvar i flaskan. Hur många liter vatten räcker det till?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medel per liter vatten</p><div class=\"facit-matte\">\\[\\frac{40}{5}=8\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 8 liter</p><div class=\"facit-matte\">\\[8\\cdot8=64\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64 ml.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medel per liter vatten</p><div class=\"facit-matte\">\\[\\frac{40}{5}=8\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 12 liter</p><div class=\"facit-matte\">\\[12\\cdot8=96\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96 ml.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje liter vatten behöver 8 ml medel</p><div class=\"facit-matte\">\\[\\frac{40}{5}=8\\]</div></li><li><p class=\"facit-rubrik\">Dela medlet med 8 ml</p><div class=\"facit-matte\">\\[\\frac{100}{8}=12{,}5\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 liter.</p></div></div></div></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "1000",
-      "900",
-      "200"
+      64,
+      96,
+      12.5
     ],
     "tolerans": null,
     "självrättning": true,
@@ -132205,33 +132317,39 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett rengöringsmedel blandas i förhållandet 1:10, alltså en del koncentrat på 10 delar färdig lösning.</p><div class=\"spel-en-del\">Du häller upp 100 ml koncentrat. Hur mycket färdig lösning blir det?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>100 ml är 1/10 av slutvolymen, så 100·10 = <strong>1 000 ml</strong>.</p></li></ol></div>",
-        "ledtrad": "<p>100 ml motsvarar en tiondel av hela lösningen.</p>",
+        "t": "<p>På en flaska golvrengöring står det: ”Dosering: 40 ml medel per 5 liter vatten.”</p><p>Hur mycket medel behövs till 8 liter vatten?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medel per liter vatten</p><div class=\"facit-matte\">\\[\\frac{40}{5}=8\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 8 liter</p><div class=\"facit-matte\">\\[8\\cdot8=64\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64 ml.</p></div>",
+        "ledtrad": "<p>Hur många milliliter medel går det åt till 1 liter vatten?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>Ett rengöringsmedel blandas i förhållandet 1:10, alltså en del koncentrat på 10 delar färdig lösning.</p><div class=\"spel-en-del\">Hur mycket vatten ska tillsättas?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vattenmängden är 1 000−100 = <strong>900 ml</strong>.</p></li></ol></div>",
-        "ledtrad": "<p>Subtrahera koncentratet från slutvolymen.</p>",
+        "t": "<p>På en flaska golvrengöring står det: ”Dosering: 40 ml medel per 5 liter vatten.”</p><p>En hink rymmer 12 liter vatten. Hur mycket medel ska du hälla i?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medel per liter vatten</p><div class=\"facit-matte\">\\[\\frac{40}{5}=8\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 12 liter</p><div class=\"facit-matte\">\\[12\\cdot8=96\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96 ml.</p></div>",
+        "ledtrad": "<p>Använd mängden medel per liter vatten och multiplicera med 12.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>Ett rengöringsmedel blandas i förhållandet 1:10, alltså en del koncentrat på 10 delar färdig lösning.</p><div class=\"spel-en-del\">Du behöver 2 liter färdig lösning. Hur mycket koncentrat behövs?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[2{,}0 L=2\\,000\\, \\mathrm{ml}\\]</div></div></li><li><p>En tiondel är 2 000/10 = <strong>200 ml</strong>.</p></li></ol></div>",
-        "ledtrad": "<p>Koncentratet ska utgöra en tiondel av 2 000 ml.</p>",
+        "t": "<p>På en flaska golvrengöring står det: ”Dosering: 40 ml medel per 5 liter vatten.”</p><p>Det finns 100 ml medel kvar i flaskan. Hur många liter vatten räcker det till?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje liter vatten behöver 8 ml medel</p><div class=\"facit-matte\">\\[\\frac{40}{5}=8\\]</div></li><li><p class=\"facit-rubrik\">Dela medlet med 8 ml</p><div class=\"facit-matte\">\\[\\frac{100}{8}=12{,}5\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 liter.</p></div>",
+        "ledtrad": "<p>Hur många gånger 8 ml är 100 ml?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>”1 del per 10 delar färdig lösning” betyder att koncentratet är 1/10 av slutvolymen.</p>",
+    "ledtrad": "<p>Räkna först ut hur mycket medel som går åt till en liter vatten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": [
+      "ml",
+      "ml",
+      "liter"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.159",
@@ -132243,7 +132361,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Du har 30-procentig och 5-procentig lösning. Tillsammans blandar du 10,0 L. Därefter avdunstar exakt 2,0 L vatten, men inget löst ämne. Efter avdunstningen ska koncentrationen vara 18 %.</p><p>Hur mycket av varje lösning används från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt x liter vara 30 %-lösning.</p></li><li><p>Då används 10−x liter av 5 %-lösningen.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Mängden löst ämne före avdunstningen är</p><div class=\"facit-matte\">\\[0{,}30 x+0{,}05 \\left(10-x\\right)=0{,}25 x+0{,}50\\]</div></div></li><li><p>Efter att 2,0 L vatten avdunstat är volymen 8,0 L.</p></li><li><p>För 18 % behövs 0,18·8,0 = 1,44 L löst ämne.</p></li><li><p>0,25x+0,50=1,44 ⇒ x=<strong>3,76 L</strong>.</p></li><li><p>Den andra lösningen blir <strong>6,24 L</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt \\(x\\) liter vara 30 %-lösningen</p><p>Då är \\(10-x\\) liter 5 %-lösningen.</p></li><li><p class=\"facit-rubrik\">Mängden löst ämne</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}30x+0{,}05(10-x)\\\\&=0{,}25x+0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Efter avdunstningen: 18 % av 8,0 liter</p><div class=\"facit-matte\">\\[0{,}18\\cdot8{,}0=1{,}44\\text{ L}\\]</div></li><li><p class=\"facit-rubrik\">Avdunstningen tar bara vatten, så mängderna löst ämne är lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}25x+0{,}5=1{,}44\\\\&0{,}25x=0{,}94\\\\&x=3{,}76\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Den andra lösningen</p><div class=\"facit-matte\">\\[10-3{,}76=6{,}24\\text{ L}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,76 L av 30 %-lösningen och 6,24 L av 5 %-lösningen.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
@@ -132253,8 +132371,8 @@ window.BANKMA1 = [
       6.24
     ],
     "tolerans": [
-      0.01,
-      0.01
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -132273,7 +132391,8 @@ window.BANKMA1 = [
     "svarFormat": [
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.160",
@@ -132284,14 +132403,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En blandning ska vara 25 % koncentrat och ha volymen 4,0 L. Hur mycket koncentrat behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent av ett tal: \\(\\text{andel i decimalform}\\cdot\\text{det hela}\\)</p><div class=\"facit-matte\">\\[0{,}25\\cdot4{,}0=1{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,0 liter</p></div>",
+    "t": "<p>En kanna med 4,0 liter spolarvätska ska innehålla 25 % koncentrat. Hur mycket koncentrat behövs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del = andel · det hela</p><p>25 % är en fjärdedel.</p><div class=\"facit-matte\">\\[0{,}25\\cdot4{,}0=1{,}0\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,0 liter koncentrat.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "1.0",
-    "tolerans": null,
+    "rättSvar": 1,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -132299,7 +132418,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Beräkna en fjärdedel av 4,0 liter.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.161",
@@ -132311,14 +132433,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>3,0 L 20-procentig lösning blandas med 2,0 L 5-procentig. Bestäm blandningens koncentration.</p>",
-    "kgInstruktion": "Svara i procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Mängden löst ämne är</p><div class=\"facit-matte\">\\[3{,}0\\cdot 0{,}20+2{,}0\\cdot 0{,}05=0{,}70 L\\]</div></div></li><li><p>Totalvolymen är 5,0 L.</p></li><li><p>0,70/5,0 = 0,14 = <strong>14 %</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Löst ämne i varje lösning</p><div class=\"facit-matte\">\\[\\begin{aligned}&3{,}0\\cdot0{,}20=0{,}60\\text{ L}\\\\&2{,}0\\cdot0{,}05=0{,}10\\text{ L}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Totalt löst ämne och total volym</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}60+0{,}10=0{,}70\\text{ L}\\\\&3{,}0+2{,}0=5{,}0\\text{ L}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{0{,}70}{5{,}0}=0{,}14=14\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Blandningens koncentration är 14 %.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": "14",
-    "tolerans": null,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -132327,7 +132448,9 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.162",
@@ -134774,7 +134897,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett recept för 4 portioner kräver 300 g pasta. Hur mycket pasta behövs för 10 portioner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{300}{4}=75\\ \\mathrm g\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet portioner</p><div class=\"facit-matte\">\\[10\\cdot75=750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pasta per portion</p><div class=\"facit-matte\">\\[\\frac{300}{4}=75\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 10 portioner</p><div class=\"facit-matte\">\\[10\\cdot75=750\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 750 g pasta.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -134787,10 +134910,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "g",
-    "ledtrad": "<p>Beräkna först hur mycket som går åt för en enhet. Multiplicera sedan med det antal du behöver.</p>",
+    "ledtrad": "<p>Hur mycket pasta går det åt till en portion?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.403",
@@ -134801,8 +134925,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En målare använder 2 liter färg till 16 m² vägg. Hur mycket färg behövs till 40 m²?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{16}{2}=8\\ \\mathrm{m^2}\\ \\text{per liter}\\]</div></li><li><p class=\"facit-rubrik\">Dela ytan</p><div class=\"facit-matte\">\\[\\frac{40}{8}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 liter</p></div>",
+    "t": "<p>En målare använder 3 liter takfärg till 21 m² tak. Hur mycket färg behövs till 35 m²?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yta per liter</p><div class=\"facit-matte\">\\[\\frac{21}{3}=7\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Dela ytan med det som en liter räcker till</p><div class=\"facit-matte\">\\[\\frac{35}{7}=5\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 liter takfärg.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -134815,10 +134939,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "liter",
-    "ledtrad": "<p>Beräkna först hur mycket som går åt för en enhet. Multiplicera sedan med det antal du behöver.</p>",
+    "ledtrad": "<p>Hur stor yta räcker en liter till?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.404",
@@ -134830,7 +134955,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En lärling tjänar 1 140 kr på 6 timmar. Hur mycket tjänar hen på 8 timmar med samma timlön?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{1\\,140}{6}=190\\ \\text{kr per timme}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet timmar</p><div class=\"facit-matte\">\\[8\\cdot190=1\\,520\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 520 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timlön = lön / antal timmar</p><div class=\"facit-matte\">\\[\\frac{1\\,140}{6}=190\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 8 timmar</p><div class=\"facit-matte\">\\[8\\cdot190=1\\,520\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 520 kr.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -134843,10 +134968,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Beräkna först hur mycket som går åt för en enhet. Multiplicera sedan med det antal du behöver.</p>",
+    "ledtrad": "<p>Räkna ut lärlingens timlön.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.405",
@@ -134858,7 +134984,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En maskin tillverkar 450 detaljer på 3 timmar. Hur många detaljer tillverkar den på 7,5 timmar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{450}{3}=150\\ \\text{per timme}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med tiden</p><div class=\"facit-matte\">\\[7{,}5\\cdot150=1\\,125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 125</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Detaljer per timme</p><div class=\"facit-matte\">\\[\\frac{450}{3}=150\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 7,5 timmar</p><div class=\"facit-matte\">\\[7{,}5\\cdot150=1\\,125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 125 detaljer.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -134870,10 +134996,12 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna först hur mycket som går åt för en enhet. Multiplicera sedan med det antal du behöver.</p>",
+    "ledtrad": "<p>Hur många detaljer tillverkar maskinen på en timme?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarEnhet": "detaljer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.406",
@@ -134885,7 +135013,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett recept för 6 personer kräver 1,2 dl grädde. Hur mycket grädde behövs för 15 personer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{6}=0{,}2\\ \\mathrm{dl}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet personer</p><div class=\"facit-matte\">\\[15\\cdot0{,}2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 dl</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grädde per person</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{6}=0{,}2\\text{ dl}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 15 personer</p><div class=\"facit-matte\">\\[15\\cdot0{,}2=3\\text{ dl}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 dl grädde.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -134898,10 +135026,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "dl",
-    "ledtrad": "<p>Beräkna först hur mycket som går åt för en enhet. Multiplicera sedan med det antal du behöver.</p>",
+    "ledtrad": "<p>Hur mycket grädde går det åt till en person?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.407",
@@ -134913,7 +135042,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En bil drar 0,65 liter per mil. Hur mycket bränsle behövs för 38 mil?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[38\\cdot0{,}65=24{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24,7 liter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bränsle = förbrukning per mil · antal mil</p><div class=\"facit-matte\">\\[38\\cdot0{,}65=24{,}7\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24,7 liter.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "geogebra": false,
     "miniräknare": true,
@@ -134926,10 +135055,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "liter",
-    "ledtrad": "<p>Beräkna först hur mycket som går åt för en enhet. Multiplicera sedan med det antal du behöver.</p>",
+    "ledtrad": "<p>Hur mycket bränsle går det åt på en mil, och hur många mil ska bilen köra?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.408",
@@ -134941,7 +135071,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett rengöringsmedel ska blandas 1:40, alltså 1 del medel på 40 delar vatten. Hur många ml medel behövs till 8 liter vatten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[8\\ \\text{liter}=8\\,000\\ \\mathrm{ml}\\]</div></li><li><p class=\"facit-rubrik\">1 del medel på 40 delar vatten</p><div class=\"facit-matte\">\\[\\frac{8\\,000}{40}=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 ml</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla till milliliter: 1 liter = 1 000 ml</p><div class=\"facit-matte\">\\[8\\text{ liter}=8\\,000\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">1 del medel på 40 delar vatten</p><div class=\"facit-matte\">\\[\\frac{8\\,000}{40}=200\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 ml medel.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": false,
@@ -134954,10 +135084,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "ml",
-    "ledtrad": "<p>Beräkna först hur mycket som går åt för en enhet. Multiplicera sedan med det antal du behöver.</p>",
+    "ledtrad": "<p>Medlet ska vara en fyrtiondel av vattnets mängd. Räkna i milliliter.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.409",
@@ -134969,7 +135100,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En lösning innehåller 5 g salt per liter. Hur många gram salt finns i 3,5 liter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[3{,}5\\cdot5=17{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17,5 g</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Salt = salt per liter · antal liter</p><div class=\"facit-matte\">\\[3{,}5\\cdot5=17{,}5\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17,5 g salt.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
@@ -134982,10 +135113,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "g",
-    "ledtrad": "<p>Beräkna först hur mycket som går åt för en enhet. Multiplicera sedan med det antal du behöver.</p>",
+    "ledtrad": "<p>Hur många gram salt finns i en liter, och hur många liter är det?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.410",
@@ -134997,7 +135129,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett koncentrat ska spädas 1:9 (1 del koncentrat, 9 delar vatten). Hur mycket koncentrat går åt till 5 liter färdig blandning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet \\(a:b\\): helheten består av \\(a+b\\) lika stora delar</p><div class=\"facit-matte\">\\[1+9=10\\ \\text{delar}\\]</div></li><li><p class=\"facit-rubrik\">En del är koncentrat</p><div class=\"facit-matte\">\\[\\frac{5}{10}=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5 liter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 : 9 betyder 1 + 9 = 10 lika stora delar</p><div class=\"facit-matte\">\\[1+9=10\\]</div></li><li><p class=\"facit-rubrik\">En del av tio är koncentrat</p><div class=\"facit-matte\">\\[\\frac{5}{10}=0{,}5\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5 liter koncentrat.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "geogebra": false,
     "miniräknare": true,
@@ -135010,10 +135142,11 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "liter",
-    "ledtrad": "<p>Beräkna först hur mycket som går åt för en enhet. Multiplicera sedan med det antal du behöver.</p>",
+    "ledtrad": "<p>Hur många delar består den färdiga blandningen av, och hur många av dem är koncentrat?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.411",
@@ -162957,7 +163090,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Receptkortet visar ingredienser till pannkakor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"188\" viewBox=\"0 0 300 188\" role=\"img\" aria-label=\"Receptkort för 4 portioner pannkakor: 2,5 dl vetemjöl, 6 dl mjölk, 3 ägg och 1 krm salt.\"><title>Receptkort för 4 portioner pannkakor: 2,5 dl vetemjöl, 6 dl mjölk, 3 ägg och 1 krm salt.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"186\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"16\" width=\"260\" height=\"156\" rx=\"10\" fill=\"#fff7e6\" stroke=\"#d4a017\" stroke-width=\"2\"/><text x=\"150.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Pannkakor, 4 portioner</text><line x1=\"36.0\" y1=\"54.0\" x2=\"264.0\" y2=\"54.0\" stroke=\"#d4a017\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">2,5 dl vetemjöl</text><text x=\"40.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">6 dl mjölk</text><text x=\"40.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">3 ägg</text><text x=\"40.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">1 krm salt</text></svg></span><p>Hur mycket vetemjöl behövs till 10 portioner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En portion kräver \\(\\frac{2{,}5}4=0{,}625\\) dl vetemjöl.</p></li><li><div class=\"facit-matte\">\\[10\\cdot0{,}625=6{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,25 dl.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mjöl per portion</p><div class=\"facit-matte\">\\[\\frac{2{,}5}{4}=0{,}625\\text{ dl}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 10 portioner</p><div class=\"facit-matte\">\\[10\\cdot0{,}625=6{,}25\\text{ dl}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,25 dl vetemjöl.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "formaga": [
       "procedur"
@@ -162973,7 +163106,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 6.25,
     "tolerans": 0.01,
-    "svarEnhet": "dl"
+    "svarEnhet": "dl",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.721",
@@ -162985,7 +163119,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Grafen visar priset för kaffebönor i en butik. Priset är proportionellt mot vikten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Rät linje genom origo som visar pris mot vikt. Punkten (2, 180) är markerad.\"><title>Rät linje genom origo som visar pris mot vikt. Punkten (2, 180) är markerad.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"52.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"98.7\" y1=\"248.0\" x2=\"98.7\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"98.7\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"145.3\" y1=\"248.0\" x2=\"145.3\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"145.3\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"192.0\" y1=\"248.0\" x2=\"192.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"192.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"238.7\" y1=\"248.0\" x2=\"238.7\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"238.7\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"285.3\" y1=\"248.0\" x2=\"285.3\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"285.3\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"332.0\" y1=\"248.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"332.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"248.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"52.0\" y1=\"213.3\" x2=\"332.0\" y2=\"213.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"217.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">90</text><line x1=\"52.0\" y1=\"178.7\" x2=\"332.0\" y2=\"178.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"182.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">180</text><line x1=\"52.0\" y1=\"144.0\" x2=\"332.0\" y2=\"144.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">270</text><line x1=\"52.0\" y1=\"109.3\" x2=\"332.0\" y2=\"109.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"113.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">360</text><line x1=\"52.0\" y1=\"74.7\" x2=\"332.0\" y2=\"74.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"78.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">450</text><line x1=\"52.0\" y1=\"40.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">540</text><line x1=\"52.0\" y1=\"248.0\" x2=\"342.0\" y2=\"248.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polyline points=\"52.0,248.0 53.4,247.0 54.8,245.9 56.2,244.9 57.6,243.8 59.0,242.8 60.4,241.8 61.8,240.7 63.2,239.7 64.6,238.6 66.0,237.6 67.4,236.6 68.8,235.5 70.2,234.5 71.6,233.4 73.0,232.4 74.4,231.4 75.8,230.3 77.2,229.3 78.6,228.2 80.0,227.2 81.4,226.2 82.8,225.1 84.2,224.1 85.6,223.0 87.0,222.0 88.4,221.0 89.8,219.9 91.2,218.9 92.6,217.8 94.0,216.8 95.4,215.8 96.8,214.7 98.2,213.7 99.6,212.6 101.0,211.6 102.4,210.6 103.8,209.5 105.2,208.5 106.6,207.4 108.0,206.4 109.4,205.4 110.8,204.3 112.2,203.3 113.6,202.2 115.0,201.2 116.4,200.2 117.8,199.1 119.2,198.1 120.6,197.0 122.0,196.0 123.4,195.0 124.8,193.9 126.2,192.9 127.6,191.8 129.0,190.8 130.4,189.8 131.8,188.7 133.2,187.7 134.6,186.6 136.0,185.6 137.4,184.6 138.8,183.5 140.2,182.5 141.6,181.4 143.0,180.4 144.4,179.4 145.8,178.3 147.2,177.3 148.6,176.2 150.0,175.2 151.4,174.2 152.8,173.1 154.2,172.1 155.6,171.0 157.0,170.0 158.4,169.0 159.8,167.9 161.2,166.9 162.6,165.8 164.0,164.8 165.4,163.8 166.8,162.7 168.2,161.7 169.6,160.6 171.0,159.6 172.4,158.6 173.8,157.5 175.2,156.5 176.6,155.4 178.0,154.4 179.4,153.4 180.8,152.3 182.2,151.3 183.6,150.2 185.0,149.2 186.4,148.2 187.8,147.1 189.2,146.1 190.6,145.0 192.0,144.0 193.4,143.0 194.8,141.9 196.2,140.9 197.6,139.8 199.0,138.8 200.4,137.8 201.8,136.7 203.2,135.7 204.6,134.6 206.0,133.6 207.4,132.6 208.8,131.5 210.2,130.5 211.6,129.4 213.0,128.4 214.4,127.4 215.8,126.3 217.2,125.3 218.6,124.2 220.0,123.2 221.4,122.2 222.8,121.1 224.2,120.1 225.6,119.0 227.0,118.0 228.4,117.0 229.8,115.9 231.2,114.9 232.6,113.8 234.0,112.8 235.4,111.8 236.8,110.7 238.2,109.7 239.6,108.6 241.0,107.6 242.4,106.6 243.8,105.5 245.2,104.5 246.6,103.4 248.0,102.4 249.4,101.4 250.8,100.3 252.2,99.3 253.6,98.2 255.0,97.2 256.4,96.2 257.8,95.1 259.2,94.1 260.6,93.0 262.0,92.0 263.4,91.0 264.8,89.9 266.2,88.9 267.6,87.8 269.0,86.8 270.4,85.8 271.8,84.7 273.2,83.7 274.6,82.6 276.0,81.6 277.4,80.6 278.8,79.5 280.2,78.5 281.6,77.4 283.0,76.4 284.4,75.4 285.8,74.3 287.2,73.3 288.6,72.2 290.0,71.2 291.4,70.2 292.8,69.1 294.2,68.1 295.6,67.0 297.0,66.0 298.4,65.0 299.8,63.9 301.2,62.9 302.6,61.8 304.0,60.8 305.4,59.8 306.8,58.7 308.2,57.7 309.6,56.6 311.0,55.6 312.4,54.6 313.8,53.5 315.2,52.5 316.6,51.4 318.0,50.4 319.4,49.4 320.8,48.3 322.2,47.3 323.6,46.2 325.0,45.2 326.4,44.2 327.8,43.1 329.2,42.1 330.6,41.0 332.0,40.0\" fill=\"none\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><circle cx=\"145.3\" cy=\"178.7\" r=\"4.5\" fill=\"#c2410c\"/><text x=\"342.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-style=\"italic\">vikt (kg)</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\" font-style=\"italic\">pris (kr)</text></svg></span><p>Vad kostar 5 kg kaffebönor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><p>Grafen går genom (2, 180).</p><div class=\"facit-matte\">\\[\\frac{180}{2}=90\\ \\text{kr per kg}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med vikten</p><div class=\"facit-matte\">\\[5\\cdot90=450\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av en punkt på grafen</p><p>Grafen går genom (2, 180), alltså kostar 2 kg 180 kr.</p></li><li><p class=\"facit-rubrik\">Pris per kilogram</p><div class=\"facit-matte\">\\[\\frac{180}{2}=90\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 5 kg</p><div class=\"facit-matte\">\\[5\\cdot90=450\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 kg kostar 450 kr.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "formaga": [
       "begrepp",
@@ -163002,7 +163136,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 450,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.722",
@@ -163042,7 +163177,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tabellen visar lönen för en lärling. Lönen är proportionell mot antalet timmar.</p><table class=\"data\"><tbody><tr><th>Timmar</th><td>2</td><td>5</td><td>8</td></tr><tr><th>Lön (kr)</th><td>360</td><td>900</td><td>?</td></tr></tbody></table><p>Vilket tal ska stå i stället för frågetecknet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{360}{2}=180\\ \\text{kr per timme}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med antalet timmar</p><div class=\"facit-matte\">\\[8\\cdot180=1\\,440\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 440 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timlön från en känd kolumn</p><div class=\"facit-matte\">\\[\\frac{360}{2}=180\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 8 timmar</p><div class=\"facit-matte\">\\[8\\cdot180=1\\,440\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med 5 timmar</p><div class=\"facit-matte\">\\[5\\cdot180=900\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 440 kr.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "formaga": [
       "procedur"
@@ -163058,7 +163193,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 1440,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.724",
@@ -163098,7 +163234,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett rengöringsmedel ska spädas 1:4, alltså 1 del medel och 4 delar vatten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"160\" viewBox=\"0 0 320 160\" role=\"img\" aria-label=\"Fem lika stora delar: en del medel och fyra delar vatten.\"><title>Fem lika stora delar: en del medel och fyra delar vatten.</title><rect x=\"1\" y=\"1\" width=\"318\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"40\" width=\"44\" height=\"80\" rx=\"6\" fill=\"#f6c9b0\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"92\" y=\"40\" width=\"44\" height=\"80\" rx=\"6\" fill=\"#cfe6f7\" stroke=\"#5a9bd0\" stroke-width=\"2\"/><rect x=\"144\" y=\"40\" width=\"44\" height=\"80\" rx=\"6\" fill=\"#cfe6f7\" stroke=\"#5a9bd0\" stroke-width=\"2\"/><rect x=\"196\" y=\"40\" width=\"44\" height=\"80\" rx=\"6\" fill=\"#cfe6f7\" stroke=\"#5a9bd0\" stroke-width=\"2\"/><rect x=\"248\" y=\"40\" width=\"44\" height=\"80\" rx=\"6\" fill=\"#cfe6f7\" stroke=\"#5a9bd0\" stroke-width=\"2\"/><text x=\"62.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#c2410c\">medel</text><text x=\"180.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#2f6fa0\">vatten</text></svg></span><p>Hur mycket medel går åt till 3 liter färdig blandning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Blandningen består av 5 lika stora delar, och 1 av dem är medel.</p></li><li><div class=\"facit-matte\">\\[\\frac35=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,6 liter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 : 4 betyder 1 + 4 = 5 lika stora delar</p><div class=\"facit-matte\">\\[1+4=5\\]</div></li><li><p class=\"facit-rubrik\">En del av fem är medel</p><div class=\"facit-matte\">\\[\\frac{3}{5}=0{,}6\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,6 liter medel.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "formaga": [
       "procedur"
@@ -163114,7 +163250,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 0.6,
     "tolerans": 1e-09,
-    "svarEnhet": "liter"
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.726",
@@ -163173,7 +163310,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tyg kostar 216 kr för 2,4 m. Priset är proportionellt mot längden. Vad kostar 3,5 m?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{216}{2{,}4}=90\\ \\text{kr per meter}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med längden</p><div class=\"facit-matte\">\\[3{,}5\\cdot90=315\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 315 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris per meter</p><div class=\"facit-matte\">\\[\\frac{216}{2{,}4}=90\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 3,5 m</p><div class=\"facit-matte\">\\[3{,}5\\cdot90=315\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 m kostar 315 kr.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "formaga": [
       "procedur"
@@ -163189,7 +163326,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 315,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.728",
@@ -163201,7 +163339,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Grafen visar hur mycket två personer, A och B, tjänar beroende på antal arbetade timmar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"322\" viewBox=\"0 0 360 322\" role=\"img\" aria-label=\"Två räta linjer genom origo: A når 1 200 kr vid 8 timmar och B når 1 000 kr vid 8 timmar.\"><title>Två räta linjer genom origo: A når 1 200 kr vid 8 timmar och B når 1 000 kr vid 8 timmar.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"320\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"56.0\" y1=\"260.0\" x2=\"56.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"56.0\" y=\"277.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"91.0\" y1=\"260.0\" x2=\"91.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"91.0\" y=\"277.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"126.0\" y1=\"260.0\" x2=\"126.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"126.0\" y=\"277.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"161.0\" y1=\"260.0\" x2=\"161.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"161.0\" y=\"277.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"196.0\" y1=\"260.0\" x2=\"196.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"196.0\" y=\"277.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"231.0\" y1=\"260.0\" x2=\"231.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"231.0\" y=\"277.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"266.0\" y1=\"260.0\" x2=\"266.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"266.0\" y=\"277.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"301.0\" y1=\"260.0\" x2=\"301.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"301.0\" y=\"277.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><line x1=\"336.0\" y1=\"260.0\" x2=\"336.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"336.0\" y=\"277.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"56.0\" y1=\"260.0\" x2=\"336.0\" y2=\"260.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"50.0\" y=\"264.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"56.0\" y1=\"228.6\" x2=\"336.0\" y2=\"228.6\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"50.0\" y=\"232.6\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">200</text><line x1=\"56.0\" y1=\"197.1\" x2=\"336.0\" y2=\"197.1\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"50.0\" y=\"201.1\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">400</text><line x1=\"56.0\" y1=\"165.7\" x2=\"336.0\" y2=\"165.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"50.0\" y=\"169.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">600</text><line x1=\"56.0\" y1=\"134.3\" x2=\"336.0\" y2=\"134.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"50.0\" y=\"138.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">800</text><line x1=\"56.0\" y1=\"102.9\" x2=\"336.0\" y2=\"102.9\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"50.0\" y=\"106.9\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">1000</text><line x1=\"56.0\" y1=\"71.4\" x2=\"336.0\" y2=\"71.4\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"50.0\" y=\"75.4\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">1200</text><line x1=\"56.0\" y1=\"40.0\" x2=\"336.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"50.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">1400</text><line x1=\"56.0\" y1=\"260.0\" x2=\"346.0\" y2=\"260.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"56.0\" y1=\"260.0\" x2=\"56.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"56.0\" y1=\"260.0\" x2=\"336.0\" y2=\"71.4\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><line x1=\"56.0\" y1=\"260.0\" x2=\"336.0\" y2=\"102.9\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><rect x=\"317.6\" y=\"50.4\" width=\"16.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"330.0\" y=\"63.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><rect x=\"317.6\" y=\"111.9\" width=\"16.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"330.0\" y=\"124.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">B</text><text x=\"346.0\" y=\"296.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">timmar</text><text x=\"50.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">lön (kr)</text></svg></span><p>Hur mycket mer tjänar A än B på en arbetsvecka med 35 timmar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A tjänar \\(\\frac{1\\,200}8=150\\) kr/h och B \\(\\frac{1\\,000}8=125\\) kr/h.</p></li><li><div class=\"facit-matte\">\\[35\\cdot(150-125)=875\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 875 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timlön = lön / timmar, avläst vid 8 timmar</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{A: }\\frac{1\\,200}{8}=150\\text{ kr}\\\\&\\text{B: }\\frac{1\\,000}{8}=125\\text{ kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden per timme gånger 35 timmar</p><div class=\"facit-matte\">\\[35\\cdot(150-125)=35\\cdot25=875\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A tjänar 875 kr mer än B.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "formaga": [
       "problemlösning",
@@ -163218,7 +163356,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 875,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.729",
@@ -163230,7 +163369,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Betong blandas av cement, sand och grus i förhållandet 1 : 2 : 3, räknat i vikt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"330\" height=\"125\" viewBox=\"0 0 330 125\" role=\"img\" aria-label=\"Sex lika stora rutor: en ruta cement, två rutor sand och tre rutor grus.\"><title>Sex lika stora rutor: en ruta cement, två rutor sand och tre rutor grus.</title><rect x=\"1\" y=\"1\" width=\"328\" height=\"123\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"40\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#b8bec6\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"84\" y=\"40\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#ecd9a6\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"128\" y=\"40\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#ecd9a6\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"172\" y=\"40\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#c9a77a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"216\" y=\"40\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#c9a77a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><rect x=\"260\" y=\"40\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#c9a77a\" stroke=\"#172b3a\" stroke-width=\"1.2\"/><text x=\"60.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">cement</text><text x=\"126.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">sand</text><text x=\"214.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#172b3a\">grus</text></svg></span><p>Hur många kilogram sand behövs till 90 kg betongblandning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Blandningen har \\(1+2+3=6\\) delar. En del är \\(\\frac{90}6=15\\) kg.</p></li><li><div class=\"facit-matte\">\\[2\\cdot15=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 kg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förhållandet 1 : 2 : 3 ger 6 delar</p><div class=\"facit-matte\">\\[1+2+3=6\\]</div></li><li><p class=\"facit-rubrik\">En del</p><div class=\"facit-matte\">\\[\\frac{90}{6}=15\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Sand är 2 delar</p><div class=\"facit-matte\">\\[2\\cdot15=30\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 kg sand.</p></div>",
     "familj": "Koncentration, spädning och blandningar",
     "formaga": [
       "procedur"
@@ -163246,7 +163385,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 30,
     "tolerans": 0,
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.730",
@@ -163258,7 +163398,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett golv ska kaklas. En säck fix räcker till 5 m². Rummet är 4,5 m långt och 4,0 m brett.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"230\" viewBox=\"0 0 300 230\" role=\"img\" aria-label=\"Rektangulärt golv 4,0 m gånger 4,5 m med kakelrutor.\"><title>Rektangulärt golv 4,0 m gånger 4,5 m med kakelrutor.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"30\" width=\"200\" height=\"160\" fill=\"#f3ead8\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"80.0\" y1=\"30.0\" x2=\"80.0\" y2=\"190.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"30.0\" x2=\"100.0\" y2=\"190.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"30.0\" x2=\"120.0\" y2=\"190.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"30.0\" x2=\"140.0\" y2=\"190.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"30.0\" x2=\"160.0\" y2=\"190.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"180.0\" y1=\"30.0\" x2=\"180.0\" y2=\"190.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"200.0\" y1=\"30.0\" x2=\"200.0\" y2=\"190.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"30.0\" x2=\"220.0\" y2=\"190.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"240.0\" y1=\"30.0\" x2=\"240.0\" y2=\"190.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"50.0\" x2=\"260.0\" y2=\"50.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"70.0\" x2=\"260.0\" y2=\"70.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"90.0\" x2=\"260.0\" y2=\"90.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"110.0\" x2=\"260.0\" y2=\"110.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"260.0\" y2=\"130.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"150.0\" x2=\"260.0\" y2=\"150.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"170.0\" x2=\"260.0\" y2=\"170.0\" stroke=\"#d8c9a8\" stroke-width=\"1\"/><rect x=\"136.5\" y=\"202.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"160.0\" y=\"214.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4,0 m</text><rect x=\"9.0\" y=\"103.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"52.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-weight=\"bold\">4,5 m</text></svg></span><p>Hur många säckar fix måste köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=4{,}5\\cdot4{,}0=18\\ \\mathrm{m^2}\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{18}5=3{,}6\\]</div></li><li><p>Man köper hela säckar, alltså 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 säckar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Golvets area = längd · bredd</p><div class=\"facit-matte\">\\[4{,}5\\cdot4{,}0=18\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal säckar = area / yta per säck</p><div class=\"facit-matte\">\\[\\frac{18}{5}=3{,}6\\]</div></li><li><p class=\"facit-rubrik\">Avrunda uppåt till hela säckar</p><p>3 säckar räcker till 15 m², vilket är för lite. Det behövs 4 säckar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 säckar.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "formaga": [
       "procedur"
@@ -163274,7 +163414,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 4,
     "tolerans": 0,
-    "svarEnhet": "säckar"
+    "svarEnhet": "säckar",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.731",
@@ -163286,7 +163427,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En maskin fyller 45 burkar per minut. Hur många burkar fyller den på en timme?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[60\\cdot45=2\\,700\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 700 burkar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En timme är 60 minuter</p><div class=\"facit-matte\">\\[60\\cdot45=2\\,700\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 700 burkar.</p></div>",
     "familj": "Proportionalitet i praktiska problem",
     "formaga": [
       "procedur"
@@ -163301,7 +163442,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 2700,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.732",

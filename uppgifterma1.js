@@ -10130,7 +10130,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Tove skriver (14 − 6) · 3 + 2 = 8 · 5 = 40. Var gör hon det första felet?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter parentesen återstår 8 · 3 + 2</p><div class=\"facit-matte\">\\[14-6=8\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationen ska göras före additionen</p><div class=\"facit-matte\">\\[8\\cdot3+2=24+2=26\\]</div></li><li><p class=\"facit-rubrik\">Elevens första fel</p><p>Eleven räknar 3 + 2 = 5 före multiplikationen och får därför 8 · 5 = 40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eleven räknar 3 + 2 först, trots att multiplikationen måste beräknas före additionen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter parentesen återstår 8 · 3 + 2</p><div class=\"facit-matte\">\\[14-6=8\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationen ska göras före additionen</p><div class=\"facit-matte\">\\[8\\cdot3+2=24+2=26\\]</div></li><li><p class=\"facit-rubrik\">Toves första fel</p><p>Tove räknar 3 + 2 = 5 före multiplikationen och får därför 8 · 5 = 40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tove räknar 3 + 2 först, trots att multiplikationen måste beräknas före additionen.</p></div>",
     "familj": "Prioriteringsregler",
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -10147,22 +10147,26 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Eleven räknar 14 − 6 först, trots att multiplikationen måste beräknas före parentesen.",
-        "ratt": false, "kommentar": "Parentesen ska räknas först. Felet kommer när 3 och 2 adderas före multiplikationen."
+        "txt": "Tove räknar 14 − 6 först, trots att multiplikationen måste beräknas före parentesen.",
+        "ratt": false,
+        "kommentar": "Parentesen ska räknas först. Felet kommer när 3 och 2 adderas före multiplikationen."
       },
       {
-        "txt": "Eleven räknar 8 · 5 sist, trots att multiplikationen måste beräknas före parentesen.",
-        "ratt": false, "kommentar": "Parentesen räknas först. Efter den ska 8 multipliceras med 3 före additionen."
+        "txt": "Tove räknar 8 · 5 sist, trots att multiplikationen måste beräknas före parentesen.",
+        "ratt": false,
+        "kommentar": "Parentesen räknas först. Efter den ska 8 multipliceras med 3 före additionen."
       },
       {
-        "txt": "Eleven räknar 3 + 2 först, trots att multiplikationen måste beräknas före additionen.",
+        "txt": "Tove räknar 3 + 2 först, trots att multiplikationen måste beräknas före additionen.",
         "ratt": true
       },
       {
-        "txt": "Eleven räknar 14 − 6 först, trots att additionen måste beräknas före subtraktionen.",
-        "ratt": false, "kommentar": "Uttrycket i parentesen ska beräknas först; det första felet kommer därefter."
+        "txt": "Tove räknar 14 − 6 först, trots att additionen måste beräknas före subtraktionen.",
+        "ratt": false,
+        "kommentar": "Uttrycket i parentesen ska beräknas först; det första felet kommer därefter."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.257",
@@ -10647,7 +10651,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Nadia räknar \\(12-4\\cdot2=(12-4)\\cdot2=16\\). Vilket fel gör hon?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den riktiga räkneordningen</p><div class=\"facit-matte\">\\[12-4\\cdot2=12-8=4\\]</div></li><li><p class=\"facit-rubrik\">Elevens parentes ändrar uttrycket</p><div class=\"facit-matte\">\\[(12-4)\\cdot2=8\\cdot2=16\\]</div><p>Eleven räknar subtraktionen först, men det finns ingen parentes i uppgiften som säger det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eleven gör subtraktionen före multiplikationen utan stöd av en parentes.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den riktiga räkneordningen</p><div class=\"facit-matte\">\\[12-4\\cdot2=12-8=4\\]</div></li><li><p class=\"facit-rubrik\">Nadias parentes ändrar uttrycket</p><div class=\"facit-matte\">\\[(12-4)\\cdot2=8\\cdot2=16\\]</div><p>Nadia räknar subtraktionen först, men det finns ingen parentes i uppgiften som säger det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nadia gör subtraktionen före multiplikationen utan stöd av en parentes.</p></div>",
     "familj": "Prioriteringsregler",
     "svarstyp": "alternativ",
     "rättSvar": null,
@@ -10664,20 +10668,21 @@ window.BANKMA1 = [
     ],
     "alternativ": [
       {
-        "txt": "Eleven gör subtraktionen före multiplikationen utan stöd av en parentes.",
+        "txt": "Nadia gör subtraktionen före multiplikationen utan stöd av en parentes.",
         "ratt": true
       },
       {
-        "txt": "Eleven gör multiplikationen före subtraktionen utan stöd av en parentes.",
+        "txt": "Nadia gör multiplikationen före subtraktionen utan stöd av en parentes.",
         "ratt": false,
         "kommentar": "Multiplikation före subtraktion är rätt ordning. Felet är att subtraktionen görs först."
       },
       {
-        "txt": "Eleven gör om faktorn 4 till −4 utan stöd av ett minustecken.",
+        "txt": "Nadia gör om faktorn 4 till −4 utan stöd av ett minustecken.",
         "ratt": false,
         "kommentar": "4 är fortfarande positivt i Nadias uträkning. Felet är att subtraktionen görs först."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.270",
@@ -10840,7 +10845,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Sätt in ett enda par parenteser i 18 − 6 ÷ 3 + 1 så att värdet blir 5. Ändra inte talens eller operationernas ordning. Visa att ditt uttryck fungerar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett fungerande uttryck är (18 − 6) ÷ 3 + 1.</p></li><li><p>Parentesen ger 12, därefter 12 ÷ 3 = 4 och slutligen 4 + 1 = <strong>5</strong>.</p></li><li><p>Det är parentesplaceringen och kontrollen av hela uttrycket som ska bedömas, inte bara svaret 5.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentes runt 18 − 6 gör att subtraktionen görs först</p><div class=\"facit-matte\">\\[(18-6)\\div3+1=12\\div3+1\\]</div></li><li><p class=\"facit-rubrik\">Dividera och lägg till 1</p><div class=\"facit-matte\">\\[12\\div3+1=4+1=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((18-6)\\div3+1=5\\)</p></div>",
     "familj": "Parenteser och räknetecken",
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -10856,7 +10861,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Beräkna uttryck med parenteser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.275",
@@ -10874,7 +10880,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Kevin säger att a + b · c alltid är lika med (a + b) · c. Visa med ett exempel att det inte stämmer. Vilka villkor måste a och c uppfylla för att uttrycken ska bli lika, vilket värde b än har?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Motexempel: 2 + 3 · 4 = 14, medan</p><div class=\"facit-matte\">\\[\\left(2+3\\right)\\cdot 4=20\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Distributiva lagen ger</p><div class=\"facit-matte\">\\[\\left(a+b\\right) c=a c+b c\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Likhet gäller precis när a + bc = ac + bc, alltså när</p><div class=\"facit-matte\">\\[a=a c\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Det kan skrivas</p><div class=\"facit-matte\">\\[a \\left(c-1\\right)=0\\]</div></div></li><li><p><strong>Uttrycken är lika precis när a = 0 eller c = 1.</strong> Värdet på b påverkar inte villkoret.</p></li><li><p>Båda möjligheterna måste tas med.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett motexempel: a = 2, b = 3 och c = 4</p><div class=\"facit-matte\">\\[2+3\\cdot4=2+12=14\\]</div><div class=\"facit-matte\">\\[(2+3)\\cdot4=5\\cdot4=20\\]</div></li><li><p class=\"facit-rubrik\">Distributiva lagen: (a + b)c = ac + bc</p><div class=\"facit-matte\">\\[(a+b)\\cdot c=ac+bc\\]</div></li><li><p class=\"facit-rubrik\">Sätt uttrycken lika</p><div class=\"facit-matte\">\\[a+bc=ac+bc\\]</div><div class=\"facit-matte\">\\[a=ac\\]</div><div class=\"facit-matte\">\\[a(c-1)=0\\]</div></li><li><p class=\"facit-rubrik\">En produkt är 0 när en faktor är 0</p><p>Uttrycken är lika precis när a = 0 eller c = 1. Termen bc finns på båda sidor, så b påverkar inte villkoret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel 2 + 3 · 4 = 14 men (2 + 3) · 4 = 20. Uttrycken är lika för alla b precis när a = 0 eller c = 1.</p></div>",
     "familj": "Parenteser och räknetecken",
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -10889,7 +10895,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Beräkna uttryck med parenteser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.276",
@@ -10939,7 +10946,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Kan du sätta in ett enda par parenteser i 2 + 3 · 4 så att värdet blir 18? Behåll talens och operationernas ordning. Motivera genom att undersöka de parentesplaceringar som kan ändra räkneordningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nej.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Utan ändrad räkneordning är värdet</p><div class=\"facit-matte\">\\[2+12=14\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Om additionen grupperas blir</p><div class=\"facit-matte\">\\[\\left(2+3\\right)\\cdot 4=20\\]</div></div></li><li><p>Parentes runt 3 · 4, hela uttrycket eller ett enskilt tal ändrar inte värdet.</p></li><li><p>De enda möjliga värdena är därför 14 och 20.</p></li><li><p><strong>18 kan inte fås</strong> med ett enda par parenteser enligt villkoren.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdet utan parentes</p><div class=\"facit-matte\">\\[2+3\\cdot4=2+12=14\\]</div></li><li><p class=\"facit-rubrik\">Parentes runt 2 + 3 ändrar räkneordningen</p><div class=\"facit-matte\">\\[(2+3)\\cdot4=5\\cdot4=20\\]</div></li><li><p class=\"facit-rubrik\">Andra placeringar ändrar inget</p><p>En parentes runt 3 · 4, runt hela uttrycket eller runt ett enskilt tal ger fortfarande 14.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. De enda möjliga värdena är 14 och 20, så 18 går inte att få.</p></div>",
     "familj": "Parenteser och räknetecken",
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -10954,7 +10961,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Beräkna uttryck med parenteser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.278",
@@ -11256,7 +11264,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Visa två olika sätt att beräkna 25 · 16 utan miniräknare. Förklara varför båda sätten bevarar produktens värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ett sätt är att skriva 16 = 4 · 4 och gruppera om faktorerna:</p><div class=\"facit-matte\">\\[25\\cdot \\left(4\\cdot 4\\right)=\\left(25\\cdot 4\\right)\\cdot 4=100\\cdot 4=400\\]</div></div></li><li><p>Det fungerar eftersom faktorer får grupperas om utan att produkten ändras.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ett annat sätt är att skriva 16 = 10 + 6 och använda distributiva lagen:</p><div class=\"facit-matte\">\\[25 \\left(10+6\\right)=250+150=400\\]</div></div></li><li><p>Även andra giltiga metoder godtas, men båda beräkningarna behöver förklaras.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 16 = 4 · 4 och gruppera om faktorerna</p><div class=\"facit-matte\">\\[25\\cdot16=25\\cdot(4\\cdot4)\\]</div><div class=\"facit-matte\">\\[=(25\\cdot4)\\cdot4=100\\cdot4=400\\]</div><p>Faktorer får byta grupp utan att produkten ändras.</p></li><li><p class=\"facit-rubrik\">Skriv 16 = 10 + 6 och multiplicera in 25</p><div class=\"facit-matte\">\\[25\\cdot(10+6)=25\\cdot10+25\\cdot6\\]</div><div class=\"facit-matte\">\\[=250+150=400\\]</div><p>Enligt distributiva lagen multipliceras 25 med båda termerna, så värdet ändras inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400. Andra korrekta sätt går också bra.</p></div>",
     "familj": "Prioriteringsregler",
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -11271,7 +11279,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Räkna med prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.286",
@@ -11289,7 +11298,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>För vilka reella tal x är \\(2(x+3)\\) lika med \\(2x+3\\)? Motivera utan att pröva ett tal i taget.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Distributiva lagen ger</p><div class=\"facit-matte\">\\[2 \\left(x+3\\right)=2 x+6\\]</div></div></li><li><p>Likhet med 2x + 3 skulle därför kräva 6 = 3, vilket är omöjligt.</p></li><li><p><strong>Det finns inget sådant reellt tal.</strong> Det första uttrycket är alltid 3 större än det andra.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Distributiva lagen: 2 multipliceras med båda termerna</p><div class=\"facit-matte\">\\[2(x+3)=2x+6\\]</div></li><li><p class=\"facit-rubrik\">Jämför med 2x + 3</p><div class=\"facit-matte\">\\[2x+6=2x+3\\]</div><div class=\"facit-matte\">\\[6=3\\]</div><p>Det stämmer aldrig. Det första uttrycket är alltid 3 större än det andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För inget reellt tal x.</p></div>",
     "familj": "Parenteser och räknetecken",
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -11304,7 +11313,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Beräkna uttryck med parenteser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.287",
@@ -11374,7 +11384,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Någon har skrivit 24 ÷ 3 · 2. Det kan betyda ”dividera 24 med 3 och multiplicera med 2” eller ”dividera 24 med produkten av 3 och 2”. Skriv båda tolkningarna med bråkstreck och beräkna dem. Vilken tolkning gäller enligt prioriteringsreglerna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{24}{3}\\cdot2=16\\) beskriver den första avsikten.</p></li><li><p>\\(\\frac{24}{3\\cdot2}=4\\) beskriver den andra.</p></li><li><p>Den ursprungliga skrivningen 24 ÷ 3 · 2 motsvarar den första avsikten: division och multiplikation räknas från vänster.</p></li><li><p>Bråkstreckets omfattning avgör vad som ingår i nämnaren.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första tolkningen: dividera med 3 och multiplicera med 2</p><div class=\"facit-matte\">\\[\\frac{24}{3}\\cdot2=8\\cdot2=16\\]</div></li><li><p class=\"facit-rubrik\">Andra tolkningen: dividera med produkten 3 · 2</p><div class=\"facit-matte\">\\[\\frac{24}{3\\cdot2}=\\frac{24}{6}=4\\]</div></li><li><p class=\"facit-rubrik\">Division och multiplikation räknas från vänster</p><p>Därför betyder 24 ÷ 3 · 2 den första tolkningen. Bråkstrecket visar tydligt vad som ingår i nämnaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{24}{3}\\cdot2=16\\) och \\(\\frac{24}{3\\cdot2}=4\\). Den första tolkningen gäller.</p></div>",
     "familj": "Parenteser och räknetecken",
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -11389,7 +11399,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Beräkna uttryck med parenteser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.289",
@@ -11407,7 +11418,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Saga räknar 8 − 3 + 2 som 8 − (3 + 2). Förklara varför värdet ändras. Skriv sedan 8 − 3 + 2 som en summa av tre tal, och beräkna uttrycket i en annan ordning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">8 − 3 + 2 = 7, men</p><div class=\"facit-matte\">\\[8-\\left(3+2\\right)=3\\]</div></div></li><li><p>Den nya parentesen gör att även 2 subtraheras, trots att det ursprungligen adderas.</p></li><li><p>Skriv i stället 8 + (−3) + 2.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Då kan termerna ordnas om med sina tecken:</p><div class=\"facit-matte\">\\[8+2+\\left(-3\\right)=10-3=7\\]</div></div></li><li><p>Det är additionens termer som får byta plats, inte talen utan sina tecken.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sagas parentes ändrar uttrycket</p><div class=\"facit-matte\">\\[8-3+2=5+2=7\\]</div><div class=\"facit-matte\">\\[8-(3+2)=8-5=3\\]</div><p>Parentesen gör att även 2 subtraheras, fast 2 ska adderas.</p></li><li><p class=\"facit-rubrik\">Skriv som en summa av tre tal</p><div class=\"facit-matte\">\\[8-3+2=8+(-3)+2\\]</div></li><li><p class=\"facit-rubrik\">Termerna får byta plats med sina tecken</p><div class=\"facit-matte\">\\[8+2+(-3)=10-3=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet ändras eftersom 2 subtraheras i stället för att adderas. 8 + 2 + (−3) = 7.</p></div>",
     "familj": "Prioriteringsregler",
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -11422,7 +11433,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Räkna med prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.290",
@@ -11472,7 +11484,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>För vilka positiva tal c är \\(12\\div c\\cdot c\\) lika med \\(12\\div(c\\cdot c)\\)? Visa hur parenteserna påverkar uttrycken och bestäm alla sådana c.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det första uttrycket räknas från vänster och är (12/c) · c = 12, eftersom c &gt; 0.</p></li><li><p>Det andra är 12/c².</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Likhet kräver</p><div class=\"facit-matte\">\\[12=\\frac{12}{c^{2}}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Multiplikation med c² och division med 12 ger</p><div class=\"facit-matte\">\\[c^{2}=1\\]</div></div></li><li><p>Eftersom c är positivt återstår bara <strong>c = 1</strong>.</p></li><li><p>Om villkoret hade varit c ≠ 0 i stället för c &gt; 0, skulle även c = −1 fungera.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det första uttrycket räknas från vänster</p><div class=\"facit-matte\">\\[12\\div c\\cdot c=\\frac{12}{c}\\cdot c=12\\]</div></li><li><p class=\"facit-rubrik\">I det andra är hela produkten divisor</p><div class=\"facit-matte\">\\[12\\div(c\\cdot c)=\\frac{12}{c^2}\\]</div></li><li><p class=\"facit-rubrik\">Sätt uttrycken lika</p><div class=\"facit-matte\">\\[12=\\frac{12}{c^2}\\]</div><div class=\"facit-matte\">\\[c^2=1\\]</div></li><li><p class=\"facit-rubrik\">c ska vara positivt</p><p>Bara c = 1 fungerar. Om c bara hade behövt vara skilt från 0 hade även c = −1 fungerat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bara för c = 1.</p></div>",
     "familj": "Parenteser och räknetecken",
     "svarstyp": "resonemang",
     "rättSvar": null,
@@ -11487,7 +11499,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Beräkna uttryck med parenteser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.292",
@@ -20935,26 +20948,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(4+3\\cdot5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation görs före addition</p><div class=\"facit-matte\">\\[3\\cdot5=15\\]</div></li><li><p class=\"facit-rubrik\">Addera 4</p><div class=\"facit-matte\">\\[4+15=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19</p></div>",
+    "t": "<p>Beräkna \\(6+4\\cdot7\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation görs före addition</p><div class=\"facit-matte\">\\[4\\cdot7=28\\]</div></li><li><p class=\"facit-rubrik\">Addera 6</p><div class=\"facit-matte\">\\[6+28=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34</p></div>",
     "familj": "Prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 19,
+    "rättSvar": 34,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen är: parenteser, potenser, multiplikation och division, addition och subtraktion.</p>",
+    "ledtrad": "<p>Ska 6 + 4 räknas först, eller produkten 4 · 7?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Räkna med prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.712",
@@ -20967,26 +20981,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\((4+3)\\cdot5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen räknas först</p><div class=\"facit-matte\">\\[4+3=7\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 5</p><div class=\"facit-matte\">\\[7\\cdot5=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35</p></div>",
+    "t": "<p>Beräkna \\((6+4)\\cdot7\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen räknas först</p><div class=\"facit-matte\">\\[6+4=10\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 7</p><div class=\"facit-matte\">\\[10\\cdot7=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70</p></div>",
     "familj": "Prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 35,
+    "rättSvar": 70,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen är: parenteser, potenser, multiplikation och division, addition och subtraktion.</p>",
+    "ledtrad": "<p>Vad visar parentesen att du ska räkna först?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Räkna med prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.713",
@@ -20999,26 +21014,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(20-12/4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division görs före subtraktion</p><div class=\"facit-matte\">\\[12/4=3\\]</div></li><li><p class=\"facit-rubrik\">Dra bort kvoten från 20</p><div class=\"facit-matte\">\\[20-3=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17</p></div>",
+    "t": "<p>Beräkna \\(30-18/6\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division görs före subtraktion</p><div class=\"facit-matte\">\\[18/6=3\\]</div></li><li><p class=\"facit-rubrik\">Dra bort kvoten från 30</p><div class=\"facit-matte\">\\[30-3=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
     "familj": "Prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 17,
+    "rättSvar": 27,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen är: parenteser, potenser, multiplikation och division, addition och subtraktion.</p>",
+    "ledtrad": "<p>Är det 18 eller kvoten 18/6 som ska dras bort från 30?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Räkna med prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.714",
@@ -21044,13 +21060,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen är: parenteser, potenser, multiplikation och division, addition och subtraktion.</p>",
+    "ledtrad": "<p>Gäller exponenten 2 bara trean eller hela produkten 2 · 3?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Räkna med prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.715",
@@ -21076,13 +21093,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen är: parenteser, potenser, multiplikation och division, addition och subtraktion.</p>",
+    "ledtrad": "<p>Parentesen visar vad som ska kvadreras.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Räkna med prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.716",
@@ -21108,13 +21126,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ordningen är: parenteser, potenser, multiplikation och division, addition och subtraktion.</p>",
+    "ledtrad": "<p>Räkna parentesen först. Ska 18 − 2 räknas före multiplikationen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Räkna med prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.717",
@@ -142442,7 +142461,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Moa räknar så här:</p><p>\\[36\\div4\\cdot3=36\\div12=3\\]</p><p>Vilket värde har uttrycket egentligen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division och multiplikation har samma prioritet</p><p>De räknas från vänster. Eleven multiplicerade först, och det är fel.</p></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[36\\div4\\cdot3=9\\cdot3=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division och multiplikation har samma prioritet</p><p>De räknas från vänster. Moa multiplicerade först, och det är fel.</p></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[36\\div4\\cdot3=9\\cdot3=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
     "familj": "Prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -142460,7 +142479,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.852",
@@ -142787,7 +142807,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Använd talen 1, 3, 4 och 6 exakt en gång vardera. Du får använda räknesätten \\(+\\), \\(-\\), \\(\\cdot\\) och \\(\\div\\) och parenteser, men inte sätta ihop siffror till nya tal. Skriv ett uttryck som har värdet 24, och visa att det stämmer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett uttryck som fungerar är</p></li><li><p>\\[\\frac{6}{1-\\frac34}=\\frac{6}{\\frac14}=6\\cdot4=24\\]</p></li><li><p>Idén är att \\(6\\) ska delas med något som är \\(\\frac14\\), eftersom \\(6\\div\\frac14=24\\).</p></li><li><p>Och \\(\\frac14\\) kan skrivas som \\(1-\\frac34\\) med de återstående talen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> till exempel \\(6\\div(1-3\\div4)=24\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 delat med en fjärdedel blir 24</p><div class=\"facit-matte\">\\[6\\div\\frac{1}{4}=6\\cdot4=24\\]</div></li><li><p class=\"facit-rubrik\">Gör en fjärdedel av talen 1, 3 och 4</p><div class=\"facit-matte\">\\[1-\\frac{3}{4}=\\frac{1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Hela uttrycket</p><div class=\"facit-matte\">\\[6\\div(1-3\\div4)=6\\div\\frac{1}{4}=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\(6\\div(1-3\\div4)=24\\).</p></div>",
     "familj": "Parenteser och räknetecken",
     "geogebra": false,
     "miniräknare": false,
@@ -142805,7 +142825,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Sätta in parenteser och räknetecken"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.862",
@@ -149891,7 +149912,7 @@ window.BANKMA1 = [
       "etikett": "a",
       "t": "<p>Beräkna</p>\\[16-3\\cdot4\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation görs före subtraktion</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><div class=\"facit-matte\">\\[16-12=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Vilken del ska räknas först, subtraktionen eller produkten?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
@@ -149900,7 +149921,7 @@ window.BANKMA1 = [
       "etikett": "b",
       "t": "<p>Beräkna</p>\\[(-4)\\cdot(-5)-7\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa faktorer ger en positiv produkt</p><div class=\"facit-matte\">\\[(-4)\\cdot(-5)=20\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 7</p><div class=\"facit-matte\">\\[20-7=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Vilket tecken får produkten av två negativa tal?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -149909,7 +149930,7 @@ window.BANKMA1 = [
       "etikett": "c",
       "t": "<p>Beräkna</p>\\[100-11+4\\cdot2\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först</p><div class=\"facit-matte\">\\[4\\cdot2=8\\]</div></li><li><p class=\"facit-rubrik\">Räkna sedan från vänster</p><div class=\"facit-matte\">\\[100-11+8=89+8=97\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 97</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Räkna produkten först. Gör sedan subtraktion och addition från vänster.</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -149918,12 +149939,13 @@ window.BANKMA1 = [
       "etikett": "d",
       "t": "<p>Beräkna</p>\\[\\frac{-24}{-6}+(-3)\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa tal i en kvot ger ett positivt tal</p><div class=\"facit-matte\">\\[\\frac{-24}{-6}=4\\]</div></li><li><p class=\"facit-rubrik\">Addera −3</p><div class=\"facit-matte\">\\[4+(-3)=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Vilket tecken får kvoten av två negativa tal?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1080",
@@ -149975,7 +149997,7 @@ window.BANKMA1 = [
       "etikett": "a",
       "t": "<p>Beräkna</p>\\[18-2\\cdot6\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation görs före subtraktion</p><div class=\"facit-matte\">\\[2\\cdot6=12\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><div class=\"facit-matte\">\\[18-12=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Vilken del ska räknas först, subtraktionen eller produkten?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
@@ -149984,7 +150006,7 @@ window.BANKMA1 = [
       "etikett": "b",
       "t": "<p>Beräkna</p>\\[(-3)\\cdot(-6)-8\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa faktorer ger en positiv produkt</p><div class=\"facit-matte\">\\[(-3)\\cdot(-6)=18\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 8</p><div class=\"facit-matte\">\\[18-8=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Vilket tecken får produkten av två negativa tal?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -149993,7 +150015,7 @@ window.BANKMA1 = [
       "etikett": "c",
       "t": "<p>Beräkna</p>\\[50-7+3\\cdot4\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div></li><li><p class=\"facit-rubrik\">Räkna sedan från vänster</p><div class=\"facit-matte\">\\[50-7+12=43+12=55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Räkna produkten först. Gör sedan subtraktion och addition från vänster.</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -150002,12 +150024,13 @@ window.BANKMA1 = [
       "etikett": "d",
       "t": "<p>Beräkna</p>\\[\\frac{-30}{-5}+(-2)\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa tal i en kvot ger ett positivt tal</p><div class=\"facit-matte\">\\[\\frac{-30}{-5}=6\\]</div></li><li><p class=\"facit-rubrik\">Addera −2</p><div class=\"facit-matte\">\\[6+(-2)=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Vilket tecken får kvoten av två negativa tal?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1081",
@@ -150059,7 +150082,7 @@ window.BANKMA1 = [
       "etikett": "a",
       "t": "<p>Beräkna</p>\\[24-4\\cdot5\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation görs före subtraktion</p><div class=\"facit-matte\">\\[4\\cdot5=20\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><div class=\"facit-matte\">\\[24-20=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Vilken del ska räknas först, subtraktionen eller produkten?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
@@ -150068,7 +150091,7 @@ window.BANKMA1 = [
       "etikett": "b",
       "t": "<p>Beräkna</p>\\[(-6)\\cdot(-4)-9\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa faktorer ger en positiv produkt</p><div class=\"facit-matte\">\\[(-6)\\cdot(-4)=24\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 9</p><div class=\"facit-matte\">\\[24-9=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Vilket tecken får produkten av två negativa tal?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -150077,7 +150100,7 @@ window.BANKMA1 = [
       "etikett": "c",
       "t": "<p>Beräkna</p>\\[80-13+5\\cdot3\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först</p><div class=\"facit-matte\">\\[5\\cdot3=15\\]</div></li><li><p class=\"facit-rubrik\">Räkna sedan från vänster</p><div class=\"facit-matte\">\\[80-13+15=67+15=82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 82</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Räkna produkten först. Gör sedan subtraktion och addition från vänster.</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
@@ -150086,12 +150109,13 @@ window.BANKMA1 = [
       "etikett": "d",
       "t": "<p>Beräkna</p>\\[\\frac{-42}{-7}+(-4)\\]",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två negativa tal i en kvot ger ett positivt tal</p><div class=\"facit-matte\">\\[\\frac{-42}{-7}=6\\]</div></li><li><p class=\"facit-rubrik\">Addera −4</p><div class=\"facit-matte\">\\[6+(-4)=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
-      "ledtrad": "<p>Räkna multiplikation och division före addition och subtraktion.</p>",
+      "ledtrad": "<p>Vilket tecken får kvoten av två negativa tal?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 2
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1082",
@@ -183729,7 +183753,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(2^3+4\\)</div><div>b) \\(3\\cdot 2^2\\)</div><div>c) \\((5-2)^2\\cdot 4\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensen först: \\(2^{3}=2\\cdot 2\\cdot 2=8\\)</p><div class=\"facit-matte\">\\[8+4\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(8+4=12\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensen först: \\(2^{2}=2\\cdot 2=4\\)</p><div class=\"facit-matte\">\\[3\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(3\\cdot 4=12\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(5-2=3\\)</p><div class=\"facit-matte\">\\[3^2\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Potensen först: \\(3^{2}=3\\cdot 3=9\\)</p><div class=\"facit-matte\">\\[9\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(9\\cdot 4=36\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensen först: 2³</p><div class=\"facit-matte\">\\[2^3=2\\cdot2\\cdot2=8\\]</div></li><li><p class=\"facit-rubrik\">Addera 4</p><div class=\"facit-matte\">\\[8+4=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensen 2² gäller bara tvåan</p><div class=\"facit-matte\">\\[2^2=2\\cdot2=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 3</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: 5 − 2</p><div class=\"facit-matte\">\\[5-2=3\\]</div></li><li><p class=\"facit-rubrik\">Sedan potensen 3²</p><div class=\"facit-matte\">\\[3^2=9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 4</p><div class=\"facit-matte\">\\[9\\cdot4=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36</p></div></div></div></div>",
     "familj": "Prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -183756,7 +183780,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(2^3+4\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensen först: \\(2^{3}=2\\cdot 2\\cdot 2=8\\)</p><div class=\"facit-matte\">\\[8+4\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(8+4=12\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensen först: 2³</p><div class=\"facit-matte\">\\[2^3=2\\cdot2\\cdot2=8\\]</div></li><li><p class=\"facit-rubrik\">Addera 4</p><div class=\"facit-matte\">\\[8+4=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
         "ledtrad": "<p>Räkna ut potensen först: \\(2^{3}=2\\cdot 2\\cdot 2\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -183765,7 +183789,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(3\\cdot 2^2\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensen först: \\(2^{2}=2\\cdot 2=4\\)</p><div class=\"facit-matte\">\\[3\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(3\\cdot 4=12\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensen 2² gäller bara tvåan</p><div class=\"facit-matte\">\\[2^2=2\\cdot2=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 3</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
         "ledtrad": "<p>Räkna ut potensen först: \\(2^{2}=2\\cdot 2\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -183774,7 +183798,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((5-2)^2\\cdot 4\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(5-2=3\\)</p><div class=\"facit-matte\">\\[3^2\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Potensen först: \\(3^{2}=3\\cdot 3=9\\)</p><div class=\"facit-matte\">\\[9\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(9\\cdot 4=36\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: 5 − 2</p><div class=\"facit-matte\">\\[5-2=3\\]</div></li><li><p class=\"facit-rubrik\">Sedan potensen 3²</p><div class=\"facit-matte\">\\[3^2=9\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 4</p><div class=\"facit-matte\">\\[9\\cdot4=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36</p></div>",
         "ledtrad": "<p>Börja med det som står inom parentes.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -183783,7 +183807,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Räkna ut potensen först: \\(2^{3}=2\\cdot 2\\cdot 2\\).</p><p><strong>b)</strong> Räkna ut potensen först: \\(2^{2}=2\\cdot 2\\).</p><p><strong>c)</strong> Börja med det som står inom parentes.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1322",
@@ -183865,7 +183890,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(9+16\\div 4-3\\cdot 2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division före addition: \\(16\\div 4=4\\)</p><div class=\"facit-matte\">\\[9+4-3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Addition och subtraktion från vänster: \\(9+4=13\\)</p><div class=\"facit-matte\">\\[13-3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(3\\cdot 2=6\\)</p><div class=\"facit-matte\">\\[13-6\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(13-6=7\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först 16 ÷ 4 och 3 · 2</p><div class=\"facit-matte\">\\[16\\div4=4\\]</div><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div></li><li><p class=\"facit-rubrik\">Sedan från vänster: 9 + 4 − 6</p><div class=\"facit-matte\">\\[9+4-6=13-6=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -183880,7 +183905,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vilken räkneoperation ska göras först: division eller addition?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1324",
@@ -183894,7 +183920,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "4/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(5\\cdot (12-7)+3\\)</div><div>b) \\((15+9)\\div (10-4)\\)</div><div>c) \\(2\\cdot (3+4\\cdot 5)\\)</div><div>d) \\((2+3)^2-4\\cdot (6-1)\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(12-7=5\\)</p><div class=\"facit-matte\">\\[5\\cdot 5+3\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före addition: \\(5\\cdot 5=25\\)</p><div class=\"facit-matte\">\\[25+3\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(25+3=28\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(15+9=24\\)</p><div class=\"facit-matte\">\\[24\\div (10-4)\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(10-4=6\\)</p><div class=\"facit-matte\">\\[24\\div 6\\]</div></li><li><p class=\"facit-rubrik\">Dividera: \\(24\\div 6=4\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen, multiplikation före addition: \\(4\\cdot 5=20\\)</p><div class=\"facit-matte\">\\[2\\cdot (3+20)\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(3+20=23\\)</p><div class=\"facit-matte\">\\[2\\cdot 23\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(2\\cdot 23=46\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(46\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(2+3=5\\)</p><div class=\"facit-matte\">\\[5^2-4\\cdot (6-1)\\]</div></li><li><p class=\"facit-rubrik\">Potensen först: \\(5^{2}=5\\cdot 5=25\\)</p><div class=\"facit-matte\">\\[25-4\\cdot (6-1)\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(6-1=5\\)</p><div class=\"facit-matte\">\\[25-4\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(4\\cdot 5=20\\)</p><div class=\"facit-matte\">\\[25-20\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(25-20=5\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: 12 − 7</p><div class=\"facit-matte\">\\[12-7=5\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före addition: 5 · 5 + 3</p><div class=\"facit-matte\">\\[5\\cdot5+3=25+3=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda parenteserna: 15 + 9 och 10 − 4</p><div class=\"facit-matte\">\\[15+9=24\\]</div><div class=\"facit-matte\">\\[10-4=6\\]</div></li><li><p class=\"facit-rubrik\">Dividera: 24 ÷ 6</p><div class=\"facit-matte\">\\[24\\div6=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen görs 4 · 5 först</p><div class=\"facit-matte\">\\[3+4\\cdot5=3+20=23\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 2</p><div class=\"facit-matte\">\\[2\\cdot23=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 46</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda parenteserna: 2 + 3 och 6 − 1</p><div class=\"facit-matte\">\\[2+3=5\\]</div><div class=\"facit-matte\">\\[6-1=5\\]</div></li><li><p class=\"facit-rubrik\">Potensen 5² och produkten 4 · 5 före subtraktionen</p><div class=\"facit-matte\">\\[5^2=25\\]</div><div class=\"facit-matte\">\\[4\\cdot5=20\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: 25 − 20</p><div class=\"facit-matte\">\\[25-20=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div></div></div></div>",
     "familj": "Prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -183923,7 +183949,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(5\\cdot (12-7)+3\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(12-7=5\\)</p><div class=\"facit-matte\">\\[5\\cdot 5+3\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före addition: \\(5\\cdot 5=25\\)</p><div class=\"facit-matte\">\\[25+3\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(25+3=28\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(28\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: 12 − 7</p><div class=\"facit-matte\">\\[12-7=5\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före addition: 5 · 5 + 3</p><div class=\"facit-matte\">\\[5\\cdot5+3=25+3=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28</p></div>",
         "ledtrad": "<p>Börja med det som står inom parentes.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -183932,7 +183958,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((15+9)\\div (10-4)\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(15+9=24\\)</p><div class=\"facit-matte\">\\[24\\div (10-4)\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(10-4=6\\)</p><div class=\"facit-matte\">\\[24\\div 6\\]</div></li><li><p class=\"facit-rubrik\">Dividera: \\(24\\div 6=4\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda parenteserna: 15 + 9 och 10 − 4</p><div class=\"facit-matte\">\\[15+9=24\\]</div><div class=\"facit-matte\">\\[10-4=6\\]</div></li><li><p class=\"facit-rubrik\">Dividera: 24 ÷ 6</p><div class=\"facit-matte\">\\[24\\div6=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
         "ledtrad": "<p>Börja med det som står inom parentes.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -183941,7 +183967,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(2\\cdot (3+4\\cdot 5)\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen, multiplikation före addition: \\(4\\cdot 5=20\\)</p><div class=\"facit-matte\">\\[2\\cdot (3+20)\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(3+20=23\\)</p><div class=\"facit-matte\">\\[2\\cdot 23\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(2\\cdot 23=46\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(46\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen görs 4 · 5 först</p><div class=\"facit-matte\">\\[3+4\\cdot5=3+20=23\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 2</p><div class=\"facit-matte\">\\[2\\cdot23=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 46</p></div>",
         "ledtrad": "<p>Börja inuti parentesen. Vilken räkneoperation ska göras först där?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -183950,7 +183976,7 @@ window.BANKMA1 = [
       {
         "etikett": "d",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((2+3)^2-4\\cdot (6-1)\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(2+3=5\\)</p><div class=\"facit-matte\">\\[5^2-4\\cdot (6-1)\\]</div></li><li><p class=\"facit-rubrik\">Potensen först: \\(5^{2}=5\\cdot 5=25\\)</p><div class=\"facit-matte\">\\[25-4\\cdot (6-1)\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(6-1=5\\)</p><div class=\"facit-matte\">\\[25-4\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(4\\cdot 5=20\\)</p><div class=\"facit-matte\">\\[25-20\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(25-20=5\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda parenteserna: 2 + 3 och 6 − 1</p><div class=\"facit-matte\">\\[2+3=5\\]</div><div class=\"facit-matte\">\\[6-1=5\\]</div></li><li><p class=\"facit-rubrik\">Potensen 5² och produkten 4 · 5 före subtraktionen</p><div class=\"facit-matte\">\\[5^2=25\\]</div><div class=\"facit-matte\">\\[4\\cdot5=20\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: 25 − 20</p><div class=\"facit-matte\">\\[25-20=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
         "ledtrad": "<p>Börja med det som står inom parentes.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -183959,7 +183985,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Börja med det som står inom parentes.</p><p><strong>b)</strong> Börja med det som står inom parentes.</p><p><strong>c)</strong> Börja inuti parentesen. Vilken räkneoperation ska göras först där?</p><p><strong>d)</strong> Börja med det som står inom parentes.</p>",
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1325",
@@ -184030,7 +184057,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(8+4\\cdot 3-6\\div 2\\)</div><div>b) \\((8+4)\\cdot (3-6\\div 2)\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation före addition: \\(4\\cdot 3=12\\)</p><div class=\"facit-matte\">\\[8+12-6\\div 2\\]</div></li><li><p class=\"facit-rubrik\">Addition och subtraktion från vänster: \\(8+12=20\\)</p><div class=\"facit-matte\">\\[20-6\\div 2\\]</div></li><li><p class=\"facit-rubrik\">Division före subtraktion: \\(6\\div 2=3\\)</p><div class=\"facit-matte\">\\[20-3\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(20-3=17\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(8+4=12\\)</p><div class=\"facit-matte\">\\[12\\cdot (3-6\\div 2)\\]</div></li><li><p class=\"facit-rubrik\">I parentesen, division före subtraktion: \\(6\\div 2=3\\)</p><div class=\"facit-matte\">\\[12\\cdot (3-3)\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(3-3=0\\)</p><div class=\"facit-matte\">\\[12\\cdot 0\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(12\\cdot 0=0\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först 4 · 3 och 6 ÷ 2</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div><div class=\"facit-matte\">\\[6\\div2=3\\]</div></li><li><p class=\"facit-rubrik\">Sedan från vänster: 8 + 12 − 3</p><div class=\"facit-matte\">\\[8+12-3=20-3=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den vänstra parentesen: 8 + 4</p><div class=\"facit-matte\">\\[8+4=12\\]</div></li><li><p class=\"facit-rubrik\">I den högra parentesen görs 6 ÷ 2 först</p><div class=\"facit-matte\">\\[3-6\\div2=3-3=0\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: 12 · 0</p><div class=\"facit-matte\">\\[12\\cdot0=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div></div></div></div>",
     "familj": "Prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -184055,7 +184082,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(8+4\\cdot 3-6\\div 2\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation före addition: \\(4\\cdot 3=12\\)</p><div class=\"facit-matte\">\\[8+12-6\\div 2\\]</div></li><li><p class=\"facit-rubrik\">Addition och subtraktion från vänster: \\(8+12=20\\)</p><div class=\"facit-matte\">\\[20-6\\div 2\\]</div></li><li><p class=\"facit-rubrik\">Division före subtraktion: \\(6\\div 2=3\\)</p><div class=\"facit-matte\">\\[20-3\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(20-3=17\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Först 4 · 3 och 6 ÷ 2</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div><div class=\"facit-matte\">\\[6\\div2=3\\]</div></li><li><p class=\"facit-rubrik\">Sedan från vänster: 8 + 12 − 3</p><div class=\"facit-matte\">\\[8+12-3=20-3=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17</p></div>",
         "ledtrad": "<p>Vilken räkneoperation ska göras först: multiplikation eller addition?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -184064,7 +184091,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((8+4)\\cdot (3-6\\div 2)\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(8+4=12\\)</p><div class=\"facit-matte\">\\[12\\cdot (3-6\\div 2)\\]</div></li><li><p class=\"facit-rubrik\">I parentesen, division före subtraktion: \\(6\\div 2=3\\)</p><div class=\"facit-matte\">\\[12\\cdot (3-3)\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(3-3=0\\)</p><div class=\"facit-matte\">\\[12\\cdot 0\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(12\\cdot 0=0\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den vänstra parentesen: 8 + 4</p><div class=\"facit-matte\">\\[8+4=12\\]</div></li><li><p class=\"facit-rubrik\">I den högra parentesen görs 6 ÷ 2 först</p><div class=\"facit-matte\">\\[3-6\\div2=3-3=0\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: 12 · 0</p><div class=\"facit-matte\">\\[12\\cdot0=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
         "ledtrad": "<p>Börja med det som står inom parentes.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -184073,7 +184100,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilken räkneoperation ska göras först: multiplikation eller addition?</p><p><strong>b)</strong> Börja med det som står inom parentes.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1327",
@@ -184087,7 +184115,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(7\\cdot 8-6\\cdot 9\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(7\\cdot 8=56\\)</p><div class=\"facit-matte\">\\[56-6\\cdot 9\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(6\\cdot 9=54\\)</p><div class=\"facit-matte\">\\[56-54\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(56-54=2\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda produkterna först: 7 · 8 och 6 · 9</p><div class=\"facit-matte\">\\[7\\cdot8=56\\]</div><div class=\"facit-matte\">\\[6\\cdot9=54\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: 56 − 54</p><div class=\"facit-matte\">\\[56-54=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -184102,7 +184130,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1328",
@@ -184116,7 +184145,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(4\\cdot 10-3\\cdot 2\\)</div><div>b) \\(4\\cdot (10-3\\cdot 2)\\)</div><div>c) \\((4\\cdot 10-3)\\cdot 2\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(4\\cdot 10=40\\)</p><div class=\"facit-matte\">\\[40-3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(3\\cdot 2=6\\)</p><div class=\"facit-matte\">\\[40-6\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(40-6=34\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(34\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen, multiplikation före subtraktion: \\(3\\cdot 2=6\\)</p><div class=\"facit-matte\">\\[4\\cdot (10-6)\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(10-6=4\\)</p><div class=\"facit-matte\">\\[4\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(4\\cdot 4=16\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen, multiplikation före subtraktion: \\(4\\cdot 10=40\\)</p><div class=\"facit-matte\">\\[(40-3)\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(40-3=37\\)</p><div class=\"facit-matte\">\\[37\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(37\\cdot 2=74\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(74\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda produkterna först: 4 · 10 och 3 · 2</p><div class=\"facit-matte\">\\[4\\cdot10=40\\]</div><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: 40 − 6</p><div class=\"facit-matte\">\\[40-6=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen görs 3 · 2 först</p><div class=\"facit-matte\">\\[10-3\\cdot2=10-6=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 4</p><div class=\"facit-matte\">\\[4\\cdot4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen görs 4 · 10 först</p><div class=\"facit-matte\">\\[4\\cdot10-3=40-3=37\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 2</p><div class=\"facit-matte\">\\[37\\cdot2=74\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 74</p></div></div></div></div>",
     "familj": "Prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -184143,7 +184172,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(4\\cdot 10-3\\cdot 2\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(4\\cdot 10=40\\)</p><div class=\"facit-matte\">\\[40-3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(3\\cdot 2=6\\)</p><div class=\"facit-matte\">\\[40-6\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(40-6=34\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(34\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda produkterna först: 4 · 10 och 3 · 2</p><div class=\"facit-matte\">\\[4\\cdot10=40\\]</div><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: 40 − 6</p><div class=\"facit-matte\">\\[40-6=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34</p></div>",
         "ledtrad": "<p>Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -184152,7 +184181,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(4\\cdot (10-3\\cdot 2)\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen, multiplikation före subtraktion: \\(3\\cdot 2=6\\)</p><div class=\"facit-matte\">\\[4\\cdot (10-6)\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(10-6=4\\)</p><div class=\"facit-matte\">\\[4\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(4\\cdot 4=16\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen görs 3 · 2 först</p><div class=\"facit-matte\">\\[10-3\\cdot2=10-6=4\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 4</p><div class=\"facit-matte\">\\[4\\cdot4=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16</p></div>",
         "ledtrad": "<p>Börja inuti parentesen. Vilken räkneoperation ska göras först där?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -184161,7 +184190,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((4\\cdot 10-3)\\cdot 2\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen, multiplikation före subtraktion: \\(4\\cdot 10=40\\)</p><div class=\"facit-matte\">\\[(40-3)\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Parentesen först: \\(40-3=37\\)</p><div class=\"facit-matte\">\\[37\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(37\\cdot 2=74\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(74\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I parentesen görs 4 · 10 först</p><div class=\"facit-matte\">\\[4\\cdot10-3=40-3=37\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera med 2</p><div class=\"facit-matte\">\\[37\\cdot2=74\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 74</p></div>",
         "ledtrad": "<p>Börja inuti parentesen. Vilken räkneoperation ska göras först där?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -184170,7 +184199,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p><p><strong>b)</strong> Börja inuti parentesen. Vilken räkneoperation ska göras först där?</p><p><strong>c)</strong> Börja inuti parentesen. Vilken räkneoperation ska göras först där?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1329",

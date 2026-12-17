@@ -125575,8 +125575,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>På en ritning är en verklig sträcka på 2,0 m avbildad som 5,0 cm. Vilken skala har ritningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[2{,}0 m=200\\, \\mathrm{cm}\\]</div></div></li><li><p>Förhållandet ritning:verklighet är 5:200 = 1:40.</p></li></ol><p class=\"facit-svar\"><strong>Svar: skala 1:40.</strong></p></div>",
+    "t": "<p>På en ritning av ett badrum är duschväggen 5,0 cm bred. I verkligheten är den 2,0 m bred. Vilken skala har ritningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet för båda längderna</p><div class=\"facit-matte\">\\[2{,}0\\text{ m}=200\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Skala = ritning : verklighet</p><div class=\"facit-matte\">\\[5{,}0:200=1:40\\]</div><p>Dela båda talen med 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är 1:40.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
@@ -125594,7 +125594,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Skala och likformighet"
     ],
-    "alternativ": [{"txt": "1:40", "ratt": true}, {"txt": "1:4", "ratt": false, "kommentar": "2,0 m = 200 cm. 200/5 = 40, inte 4."}, {"txt": "1:400", "ratt": false, "kommentar": "2,0 m = 200 cm. 200/5 = 40, inte 400."}, {"txt": "40:1", "ratt": false, "kommentar": "40:1 är en förstoring, men ritningen är förminskad."}]
+    "alternativ": [
+      {
+        "txt": "1:40",
+        "ratt": true
+      },
+      {
+        "txt": "1:4",
+        "ratt": false,
+        "kommentar": "2,0 m = 200 cm. 200/5 = 40, inte 4."
+      },
+      {
+        "txt": "1:400",
+        "ratt": false,
+        "kommentar": "2,0 m = 200 cm. 200/5 = 40, inte 400."
+      },
+      {
+        "txt": "40:1",
+        "ratt": false,
+        "kommentar": "40:1 är en förstoring, men ritningen är förminskad."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.03",
@@ -125951,7 +125972,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>På en karta är en väg som i verkligheten är 1,6 km lång 4,0 cm på kartan.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">4,0 cm (verkligen 1,6 km)</text><rect x=\"322.0\" y=\"25\" width=\"76\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala ?</text></svg></div><p>a) Bestäm kartans skala.<br>b) En annan väg är 8,5 cm på kartan. Hur lång är den i verkligheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1{,}6\\text{ km}=160\\,000\\text{ cm}\\].</div></li><li><p>Eftersom 4,0 cm på kartan motsvarar 160 000 cm i verkligheten motsvarar 1 cm \\(160\\,000/4=40\\,000\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Skalan är 1:40 000.</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(8{,}5\\cdot40\\,000=340\\,000\\) cm = 3,4 km.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet: kilometer till centimeter</p><div class=\"facit-matte\">\\[1{,}6\\text{ km}=160\\,000\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Verklig längd per centimeter på kartan</p><div class=\"facit-matte\">\\[\\frac{160\\,000}{4{,}0}=40\\,000\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är 1:40 000.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:40 000: multiplicera med 40 000</p><div class=\"facit-matte\">\\[8{,}5\\cdot40\\,000=340\\,000\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till kilometer</p><div class=\"facit-matte\">\\[340\\,000\\text{ cm}=3\\,400\\text{ m}=3{,}4\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vägen är 3,4 km lång.</p></div></div></div></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
@@ -125970,7 +125991,7 @@ window.BANKMA1 = [
       "skala",
       "numeriskt"
     ],
-    "ledtrad": "<p>Bestäm först hur många verkliga centimeter som motsvarar 1 cm på kartan. Använd sedan samma skala för den andra vägen.</p>",
+    "ledtrad": "<p>Bestäm först hur många centimeter i verkligheten som motsvarar 1 cm på kartan.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -125979,27 +126000,33 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>På en karta är en väg som i verkligheten är 1,6 km lång 4,0 cm på kartan.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">4,0 cm (verkligen 1,6 km)</text><rect x=\"322.0\" y=\"25\" width=\"76\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala ?</text></svg></div><p>Bestäm kartans skala.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1{,}6\\text{ km}=160\\,000\\text{ cm}\\].</div></li><li><p>Eftersom 4,0 cm på kartan motsvarar 160 000 cm i verkligheten motsvarar 1 cm \\(160\\,000/4=40\\,000\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Skalan är 1:40 000.</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet: kilometer till centimeter</p><div class=\"facit-matte\">\\[1{,}6\\text{ km}=160\\,000\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Verklig längd per centimeter på kartan</p><div class=\"facit-matte\">\\[\\frac{160\\,000}{4{,}0}=40\\,000\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är 1:40 000.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Bestäm först hur många verkliga centimeter som motsvarar 1 cm på kartan. Använd sedan samma skala för den andra vägen.</p>",
+        "ledtrad": "<p>Skriv 1,6 km i centimeter. Hur många centimeter i verkligheten motsvarar 1 cm på kartan?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>På en karta är en väg som i verkligheten är 1,6 km lång 4,0 cm på kartan.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">4,0 cm (verkligen 1,6 km)</text><rect x=\"322.0\" y=\"25\" width=\"76\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala ?</text></svg></div><p>En annan väg är 8,5 cm på kartan. Hur lång är den i verkligheten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(8{,}5\\cdot40\\,000=340\\,000\\) cm = 3,4 km.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:40 000: multiplicera med 40 000</p><div class=\"facit-matte\">\\[8{,}5\\cdot40\\,000=340\\,000\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till kilometer</p><div class=\"facit-matte\">\\[340\\,000\\text{ cm}=3\\,400\\text{ m}=3{,}4\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vägen är 3,4 km lång.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Bestäm först hur många verkliga centimeter som motsvarar 1 cm på kartan. Använd sedan samma skala för den andra vägen.</p>",
+        "ledtrad": "<p>Hur många centimeter i verkligheten motsvarar 1 cm på kartan? Använd det för 8,5 cm.</p>",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarEnhet": "km"
       }
     ],
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "svarEnhet": [
+      null,
+      "km"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.12",
@@ -126011,13 +126038,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett rektangulärt rum mäter 6,0 cm × 4,0 cm på en ritning i skala 1:100. Bestäm rummets verkliga area.</p><span class=\"fig\"><svg width=\"420\" height=\"260\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"planritning med mått och skala\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"80\" y=\"55\" width=\"260\" height=\"150\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"227\" x2=\"340\" y2=\"227\" stroke=\"#777\"/>\n<line x1=\"80\" y1=\"221\" x2=\"80\" y2=\"233\" stroke=\"#777\"/>\n<line x1=\"340\" y1=\"221\" x2=\"340\" y2=\"233\" stroke=\"#777\"/>\n<text x=\"210.0\" y=\"247\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">6,0 cm på ritningen</text>\n<line x1=\"58\" y1=\"55\" x2=\"58\" y2=\"205\" stroke=\"#777\"/>\n<line x1=\"52\" y1=\"55\" x2=\"64\" y2=\"55\" stroke=\"#777\"/>\n<line x1=\"52\" y1=\"205\" x2=\"64\" y2=\"205\" stroke=\"#777\"/>\n<text x=\"34\" y=\"130.0\" transform=\"rotate(-90 34 130.0)\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">4,0 cm</text>\n<text x=\"392\" y=\"28\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"12.63\">skala 1:100</text>\n</svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I skala 1:100 motsvarar 1 cm på ritningen 1 m i verkligheten.</p></li><li><p>Rummet är därför 6,0 m × 4,0 m.</p></li><li><p>Arean är <strong>24 m²</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:100: 1 cm på ritningen är 100 cm = 1 m</p><div class=\"facit-matte\">\\[6{,}0\\text{ cm}\\to6{,}0\\text{ m}\\]</div><div class=\"facit-matte\">\\[4{,}0\\text{ cm}\\to4{,}0\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Rektangelns area: längd · bredd</p><div class=\"facit-matte\">\\[6{,}0\\cdot4{,}0=24\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummet är 24 m².</p></div>",
     "familj": "Likformighet och areaskala",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "24",
-    "tolerans": null,
+    "rättSvar": 24,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -126028,7 +126055,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.13",
@@ -126669,8 +126699,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En planritning är gjord i skala 1:50 men skrivs ut förminskad till 80 % av originalets längd och bredd.</p><span class=\"fig\"><svg width=\"405\" height=\"220\" viewBox=\"0 0 405 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"ritning som skrivs ut i 80 procent\"><rect x=\"1\" y=\"1\" width=\"403\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"35\" y=\"48\" width=\"145\" height=\"118\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<rect x=\"250\" y=\"68\" width=\"116\" height=\"94\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"190\" y1=\"105\" x2=\"235\" y2=\"105\" stroke=\"#777\" stroke-width=\"2\"/>\n<polygon points=\"235,105 224,99 224,111\" fill=\"#777\"/>\n<text x=\"107\" y=\"185\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">original 1:50</text>\n<text x=\"308\" y=\"185\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">utskrift 80 %</text>\n<text x=\"212\" y=\"92\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">förminskas</text>\n</svg></span><p>På den förminskade utskriften mäter ett rum 6,4 cm × 4,8 cm.</p><p>a) Bestäm utskriftens effektiva skala.<br>b) Bestäm rummets verkliga area.<br>c) Hur många procent för liten area får man om man av misstag fortfarande räknar med skala 1:50?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När utskriften förminskas till 80 % måste 1 cm på utskriften motsvara 50/0,80 = 62,5 cm i verkligheten.</p></li><li><p>Effektiv skala: <strong>1:62,5</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>6,4 cm → 4,0 m och 4,8 cm → 3,0 m.</p></li><li><p>Arean är <strong>12 m²</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Om man felaktigt använder 1:50 får man</p><div class=\"facit-matte\">\\[3{,}2\\cdot 2{,}4=7{,}68\\, \\mathrm{m^2}\\]</div></div></li><li><p>Det är (12−7,68)/12 = <strong>36 % för litet</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>En planritning är gjord i skala 1:50 men skrivs ut förminskad till 80 % av originalets längd och bredd.</p><span class=\"fig\"><svg width=\"405\" height=\"220\" viewBox=\"0 0 405 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"ritning som skrivs ut i 80 procent\"><rect x=\"1\" y=\"1\" width=\"403\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"35\" y=\"48\" width=\"145\" height=\"118\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<rect x=\"250\" y=\"68\" width=\"116\" height=\"94\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"190\" y1=\"105\" x2=\"235\" y2=\"105\" stroke=\"#777\" stroke-width=\"2\"/>\n<polygon points=\"235,105 224,99 224,111\" fill=\"#777\"/>\n<text x=\"107\" y=\"185\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">original 1:50</text>\n<text x=\"308\" y=\"185\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">utskrift 80 %</text>\n<text x=\"215\" y=\"34\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">förminskas</text>\n</svg></span><p>På den förminskade utskriften mäter ett rum 6,4 cm × 4,8 cm.</p><p>a) Bestäm utskriftens effektiva skala.<br>b) Bestäm rummets verkliga area.<br>c) Hur många procent för liten area får man om man av misstag fortfarande räknar med skala 1:50?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utskriften är förminskad till 80 %</p><p>1 cm på utskriften motsvarar 1/0,80 = 1,25 cm på originalet.</p></li><li><p class=\"facit-rubrik\">Originalets skala 1:50 gäller för de 1,25 cm</p><div class=\"facit-matte\">\\[1{,}25\\cdot50=62{,}5\\text{ cm}\\]</div><p>1 cm på utskriften motsvarar alltså 62,5 cm i verkligheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utskriftens skala är 1:62,5.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:62,5: multiplicera med 62,5</p><div class=\"facit-matte\">\\[6{,}4\\cdot62{,}5=400\\text{ cm}=4{,}0\\text{ m}\\]</div><div class=\"facit-matte\">\\[4{,}8\\cdot62{,}5=300\\text{ cm}=3{,}0\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Rummets area</p><div class=\"facit-matte\">\\[4{,}0\\cdot3{,}0=12\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummet är 12 m².</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Felaktig beräkning med skala 1:50</p><div class=\"facit-matte\">\\[6{,}4\\cdot50=320\\text{ cm}=3{,}2\\text{ m}\\]</div><div class=\"facit-matte\">\\[4{,}8\\cdot50=240\\text{ cm}=2{,}4\\text{ m}\\]</div><div class=\"facit-matte\">\\[3{,}2\\cdot2{,}4=7{,}68\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i procent av den rätta arean</p><div class=\"facit-matte\">\\[\\frac{12-7{,}68}{12}=0{,}36=36\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med areaskalan \\(0{,}80^2\\)</p><div class=\"facit-matte\">\\[1-0{,}80^2=1-0{,}64=0{,}36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean blir 36 % för liten.</p></div></div></div></div>",
     "familj": "Likformighet och areaskala",
     "geogebra": false,
     "miniräknare": true,
@@ -126703,38 +126733,39 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En planritning är gjord i skala 1:50 men skrivs ut förminskad till 80 % av originalets längd och bredd.</p><span class=\"fig\"><svg width=\"405\" height=\"220\" viewBox=\"0 0 405 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"ritning som skrivs ut i 80 procent\"><rect x=\"1\" y=\"1\" width=\"403\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"35\" y=\"48\" width=\"145\" height=\"118\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<rect x=\"250\" y=\"68\" width=\"116\" height=\"94\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"190\" y1=\"105\" x2=\"235\" y2=\"105\" stroke=\"#777\" stroke-width=\"2\"/>\n<polygon points=\"235,105 224,99 224,111\" fill=\"#777\"/>\n<text x=\"107\" y=\"185\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">original 1:50</text>\n<text x=\"308\" y=\"185\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">utskrift 80 %</text>\n<text x=\"212\" y=\"92\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">förminskas</text>\n</svg></span><p>På den förminskade utskriften mäter ett rum 6,4 cm × 4,8 cm.</p><p>Bestäm utskriftens effektiva skala.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När utskriften förminskas till 80 % måste 1 cm på utskriften motsvara 50/0,80 = 62,5 cm i verkligheten.</p></li><li><p>Effektiv skala: <strong>1:62,5</strong>.</p></li></ol></div>",
+        "t": "<p>En planritning är gjord i skala 1:50 men skrivs ut förminskad till 80 % av originalets längd och bredd.</p><span class=\"fig\"><svg width=\"405\" height=\"220\" viewBox=\"0 0 405 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"ritning som skrivs ut i 80 procent\"><rect x=\"1\" y=\"1\" width=\"403\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"35\" y=\"48\" width=\"145\" height=\"118\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<rect x=\"250\" y=\"68\" width=\"116\" height=\"94\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"190\" y1=\"105\" x2=\"235\" y2=\"105\" stroke=\"#777\" stroke-width=\"2\"/>\n<polygon points=\"235,105 224,99 224,111\" fill=\"#777\"/>\n<text x=\"107\" y=\"185\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">original 1:50</text>\n<text x=\"308\" y=\"185\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">utskrift 80 %</text>\n<text x=\"215\" y=\"34\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">förminskas</text>\n</svg></span><p>På den förminskade utskriften mäter ett rum 6,4 cm × 4,8 cm.</p><p>Bestäm utskriftens effektiva skala.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utskriften är förminskad till 80 %</p><p>1 cm på utskriften motsvarar 1/0,80 = 1,25 cm på originalet.</p></li><li><p class=\"facit-rubrik\">Originalets skala 1:50 gäller för de 1,25 cm</p><div class=\"facit-matte\">\\[1{,}25\\cdot50=62{,}5\\text{ cm}\\]</div><p>1 cm på utskriften motsvarar alltså 62,5 cm i verkligheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utskriftens skala är 1:62,5.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Förminskningen 80 % gäller längder. När längdskalan ändras påverkas arean med kvadraten av längdförändringen.</p>",
+        "ledtrad": "<p>80 % gäller längderna. Hur lång sträcka på originalet motsvarar 1 cm på utskriften?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En planritning är gjord i skala 1:50 men skrivs ut förminskad till 80 % av originalets längd och bredd.</p><span class=\"fig\"><svg width=\"405\" height=\"220\" viewBox=\"0 0 405 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"ritning som skrivs ut i 80 procent\"><rect x=\"1\" y=\"1\" width=\"403\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"35\" y=\"48\" width=\"145\" height=\"118\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<rect x=\"250\" y=\"68\" width=\"116\" height=\"94\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"190\" y1=\"105\" x2=\"235\" y2=\"105\" stroke=\"#777\" stroke-width=\"2\"/>\n<polygon points=\"235,105 224,99 224,111\" fill=\"#777\"/>\n<text x=\"107\" y=\"185\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">original 1:50</text>\n<text x=\"308\" y=\"185\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">utskrift 80 %</text>\n<text x=\"212\" y=\"92\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">förminskas</text>\n</svg></span><p>På den förminskade utskriften mäter ett rum 6,4 cm × 4,8 cm.</p><p>Bestäm rummets verkliga area.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>6,4 cm → 4,0 m och 4,8 cm → 3,0 m.</p></li><li><p>Arean är <strong>12 m²</strong>.</p></li></ol></div>",
+        "t": "<p>En planritning är gjord i skala 1:50 men skrivs ut förminskad till 80 % av originalets längd och bredd.</p><span class=\"fig\"><svg width=\"405\" height=\"220\" viewBox=\"0 0 405 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"ritning som skrivs ut i 80 procent\"><rect x=\"1\" y=\"1\" width=\"403\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"35\" y=\"48\" width=\"145\" height=\"118\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<rect x=\"250\" y=\"68\" width=\"116\" height=\"94\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"190\" y1=\"105\" x2=\"235\" y2=\"105\" stroke=\"#777\" stroke-width=\"2\"/>\n<polygon points=\"235,105 224,99 224,111\" fill=\"#777\"/>\n<text x=\"107\" y=\"185\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">original 1:50</text>\n<text x=\"308\" y=\"185\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">utskrift 80 %</text>\n<text x=\"215\" y=\"34\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">förminskas</text>\n</svg></span><p>På den förminskade utskriften mäter ett rum 6,4 cm × 4,8 cm.</p><p>Bestäm rummets verkliga area.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:62,5: multiplicera med 62,5</p><div class=\"facit-matte\">\\[6{,}4\\cdot62{,}5=400\\text{ cm}=4{,}0\\text{ m}\\]</div><div class=\"facit-matte\">\\[4{,}8\\cdot62{,}5=300\\text{ cm}=3{,}0\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Rummets area</p><div class=\"facit-matte\">\\[4{,}0\\cdot3{,}0=12\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rummet är 12 m².</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Förminskningen 80 % gäller längder. När längdskalan ändras påverkas arean med kvadraten av längdförändringen.</p>",
+        "ledtrad": "<p>Använd utskriftens skala för båda måtten och räkna sedan ut arean.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>En planritning är gjord i skala 1:50 men skrivs ut förminskad till 80 % av originalets längd och bredd.</p><span class=\"fig\"><svg width=\"405\" height=\"220\" viewBox=\"0 0 405 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"ritning som skrivs ut i 80 procent\"><rect x=\"1\" y=\"1\" width=\"403\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"35\" y=\"48\" width=\"145\" height=\"118\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<rect x=\"250\" y=\"68\" width=\"116\" height=\"94\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"190\" y1=\"105\" x2=\"235\" y2=\"105\" stroke=\"#777\" stroke-width=\"2\"/>\n<polygon points=\"235,105 224,99 224,111\" fill=\"#777\"/>\n<text x=\"107\" y=\"185\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">original 1:50</text>\n<text x=\"308\" y=\"185\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">utskrift 80 %</text>\n<text x=\"212\" y=\"92\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.29\">förminskas</text>\n</svg></span><p>På den förminskade utskriften mäter ett rum 6,4 cm × 4,8 cm.</p><p>Hur många procent för liten area får man om man av misstag fortfarande räknar med skala 1:50?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Om man felaktigt använder 1:50 får man</p><div class=\"facit-matte\">\\[3{,}2\\cdot 2{,}4=7{,}68\\, \\mathrm{m^2}\\]</div></div></li><li><p>Det är (12−7,68)/12 = <strong>36 % för litet</strong>.</p></li></ol></div>",
+        "t": "<p>En planritning är gjord i skala 1:50 men skrivs ut förminskad till 80 % av originalets längd och bredd.</p><span class=\"fig\"><svg width=\"405\" height=\"220\" viewBox=\"0 0 405 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"ritning som skrivs ut i 80 procent\"><rect x=\"1\" y=\"1\" width=\"403\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"35\" y=\"48\" width=\"145\" height=\"118\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<rect x=\"250\" y=\"68\" width=\"116\" height=\"94\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"190\" y1=\"105\" x2=\"235\" y2=\"105\" stroke=\"#777\" stroke-width=\"2\"/>\n<polygon points=\"235,105 224,99 224,111\" fill=\"#777\"/>\n<text x=\"107\" y=\"185\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">original 1:50</text>\n<text x=\"308\" y=\"185\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">utskrift 80 %</text>\n<text x=\"215\" y=\"34\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13.29\">förminskas</text>\n</svg></span><p>På den förminskade utskriften mäter ett rum 6,4 cm × 4,8 cm.</p><p>Hur många procent för liten area får man om man av misstag fortfarande räknar med skala 1:50?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Felaktig beräkning med skala 1:50</p><div class=\"facit-matte\">\\[6{,}4\\cdot50=320\\text{ cm}=3{,}2\\text{ m}\\]</div><div class=\"facit-matte\">\\[4{,}8\\cdot50=240\\text{ cm}=2{,}4\\text{ m}\\]</div><div class=\"facit-matte\">\\[3{,}2\\cdot2{,}4=7{,}68\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i procent av den rätta arean</p><div class=\"facit-matte\">\\[\\frac{12-7{,}68}{12}=0{,}36=36\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med areaskalan \\(0{,}80^2\\)</p><div class=\"facit-matte\">\\[1-0{,}80^2=1-0{,}64=0{,}36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean blir 36 % för liten.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Förminskningen 80 % gäller längder. När längdskalan ändras påverkas arean med kvadraten av längdförändringen.</p>",
+        "ledtrad": "<p>Räkna ut den area man får med skala 1:50 och jämför med den rätta arean.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.27",
@@ -129442,8 +129473,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>En ritning är gjord i skala 1:25.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">vägg: 12,4 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:25</text></svg></div><p>a) En vägg är 12,4 cm på ritningen. Hur lång är den i verkligheten? Svara i meter.</p><p>b) En dörr är 2,00 m bred i verkligheten. Hur bred blir den på ritningen? Svara i centimeter.</p><p>c) Hur många centimeter i verkligheten motsvarar 1 cm på ritningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(12{,}4\\cdot25=310\\) cm = <strong>3,10 m</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2,00 m = 200 cm och \\(200/25=8,0\\) cm.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skala 1:25 betyder att <strong>1 cm på ritningen motsvarar 25 cm i verkligheten</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>En ritning av ett sovrum är gjord i skala 1:25.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">vägg: 12,4 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:25</text></svg></div><p>a) En vägg är 12,4 cm på ritningen. Hur lång är den i verkligheten?</p><p>b) En dörr är 2,00 m bred i verkligheten. Hur bred blir den på ritningen?</p><p>c) Ett fönster är 3,5 cm brett på ritningen. Hur brett är det i verkligheten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:25: verklig längd = längd på ritningen · 25</p><div class=\"facit-matte\">\\[12{,}4\\cdot25=310\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter</p><div class=\"facit-matte\">\\[310\\text{ cm}=3{,}1\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Väggen är 3,1 m lång.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[2{,}00\\text{ m}=200\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Från verklighet till ritning: dela med 25</p><div class=\"facit-matte\">\\[\\frac{200}{25}=8\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dörren blir 8 cm bred på ritningen.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fönstret är 25 gånger bredare i verkligheten</p><div class=\"facit-matte\">\\[3{,}5\\cdot25=87{,}5\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fönstret är 87,5 cm brett.</p></div></div></div></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
@@ -129451,21 +129482,21 @@ window.BANKMA1 = [
     "rättSvar": [
       3.1,
       8,
-      25
+      87.5
     ],
-    "tolerans": null,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
     "svarEtiketter": [
-      "a) Verklig längd (m)",
-      "b) Ritningsbredd (cm)",
-      "c) Verklig cm per ritad cm"
+      "a) Väggens längd (m)",
+      "b) Dörrens bredd (cm)",
+      "c) Fönstrets bredd (cm)"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Skala 1:25 betyder att varje längd på ritningen ska multipliceras med 25 för att få verklig längd i samma enhet.</p>",
+    "ledtrad": "<p>Skala 1:25 betyder att 1 cm på ritningen motsvarar 25 cm i verkligheten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -129473,38 +129504,54 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En ritning är gjord i skala 1:25.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">vägg: 12,4 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:25</text></svg></div><p>En vägg är 12,4 cm på ritningen. Hur lång är den i verkligheten? Svara i meter.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(12{,}4\\cdot25=310\\) cm = <strong>3,10 m</strong>.</p></li></ol></div>",
+        "t": "<p>En ritning av ett sovrum är gjord i skala 1:25.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">vägg: 12,4 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:25</text></svg></div><p>En vägg är 12,4 cm på ritningen. Hur lång är den i verkligheten?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:25: verklig längd = längd på ritningen · 25</p><div class=\"facit-matte\">\\[12{,}4\\cdot25=310\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter</p><div class=\"facit-matte\">\\[310\\text{ cm}=3{,}1\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Väggen är 3,1 m lång.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Skala 1:25 betyder att varje längd på ritningen ska multipliceras med 25 för att få verklig längd i samma enhet.</p>",
+        "ledtrad": "<p>Varje centimeter på ritningen är 25 cm i verkligheten.</p>",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Svara i meter.",
+        "svarEnhet": "m"
       },
       {
         "etikett": "b",
-        "t": "<p>En ritning är gjord i skala 1:25.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">vägg: 12,4 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:25</text></svg></div><p>En dörr är 2,00 m bred i verkligheten. Hur bred blir den på ritningen? Svara i centimeter.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2,00 m = 200 cm och \\(200/25=8,0\\) cm.</p></li></ol></div>",
+        "t": "<p>En ritning av ett sovrum är gjord i skala 1:25.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">vägg: 12,4 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:25</text></svg></div><p>En dörr är 2,00 m bred i verkligheten. Hur bred blir den på ritningen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[2{,}00\\text{ m}=200\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Från verklighet till ritning: dela med 25</p><div class=\"facit-matte\">\\[\\frac{200}{25}=8\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dörren blir 8 cm bred på ritningen.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Skala 1:25 betyder att varje längd på ritningen ska multipliceras med 25 för att få verklig längd i samma enhet.</p>",
+        "ledtrad": "<p>Du går från verklighet till ritning. Ska du multiplicera eller dividera med 25?</p>",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Svara i centimeter.",
+        "svarEnhet": "cm"
       },
       {
         "etikett": "c",
-        "t": "<p>En ritning är gjord i skala 1:25.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">vägg: 12,4 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:25</text></svg></div><p>Hur många centimeter i verkligheten motsvarar 1 cm på ritningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skala 1:25 betyder att <strong>1 cm på ritningen motsvarar 25 cm i verkligheten</strong>.</p></li></ol></div>",
+        "t": "<p>En ritning av ett sovrum är gjord i skala 1:25.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">vägg: 12,4 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:25</text></svg></div><p>Ett fönster är 3,5 cm brett på ritningen. Hur brett är det i verkligheten?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fönstret är 25 gånger bredare i verkligheten</p><div class=\"facit-matte\">\\[3{,}5\\cdot25=87{,}5\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fönstret är 87,5 cm brett.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Skala 1:25 betyder att varje längd på ritningen ska multipliceras med 25 för att få verklig längd i samma enhet.</p>",
+        "ledtrad": "<p>Multiplicera måttet på ritningen med 25.</p>",
         "traningsniva": 2,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "svarEnhet": "cm"
       }
     ],
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "m",
+      "cm",
+      "cm"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.93",
@@ -129515,14 +129562,14 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två likformiga skyltar har areorna 80 cm² respektive 180 cm². En viss längd på den mindre skylten är 5,0 cm.</p><div class=\"fig smal\"><svg width=\"460\" height=\"240\" viewBox=\"0 0 460 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två likformiga skyltar\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><polygon points=\"50,200 105.0,90 160,200\" fill=\"#fff7d6\" stroke=\"#b91c1c\" stroke-width=\"6.1\" stroke-linejoin=\"round\"/><polygon points=\"220,205 302.5,40 385,205\" fill=\"#fff7d6\" stroke=\"#b91c1c\" stroke-width=\"9.2\" stroke-linejoin=\"round\"/><text x=\"105\" y=\"181\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.09\">80 cm²</text><text x=\"302\" y=\"188\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.09\">180 cm²</text><line x1=\"50\" y1=\"220\" x2=\"160\" y2=\"220\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"105\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.09\">5,0 cm</text><line x1=\"220\" y1=\"228\" x2=\"385\" y2=\"228\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"302\" y=\"224\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.09\">?</text></svg></div><p>Hur lång är motsvarande sträcka på den större skylten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Areaförhållandet är</p><div class=\"facit-matte\">\\[\\frac{180}{80}=2{,}25\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Längdskalfaktorn är därför</p><div class=\"facit-matte\">\\[\\sqrt{2{,}25}=1{,}5\\]</div></div></li><li><p>Motsvarande längd blir 5,0·1,5 = <strong>7,5 cm</strong>.</p></li></ol></div>",
+    "t": "<p>Två likformiga namnskyltar har areorna 80 cm² och 180 cm². Texten på den mindre skylten är 5,0 cm bred.</p><div class=\"fig smal\"><svg width=\"460\" height=\"240\" viewBox=\"0 0 460 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två likformiga skyltar\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><polygon points=\"50,200 105.0,90 160,200\" fill=\"#fff7d6\" stroke=\"#b91c1c\" stroke-width=\"6.1\" stroke-linejoin=\"round\"/><polygon points=\"220,205 302.5,40 385,205\" fill=\"#fff7d6\" stroke=\"#b91c1c\" stroke-width=\"9.2\" stroke-linejoin=\"round\"/><text x=\"105\" y=\"181\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.09\">80 cm²</text><text x=\"302\" y=\"188\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.09\">180 cm²</text><line x1=\"50\" y1=\"220\" x2=\"160\" y2=\"220\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"105\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.09\">5,0 cm</text><line x1=\"220\" y1=\"228\" x2=\"385\" y2=\"228\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"302\" y=\"224\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"15.09\">?</text></svg></div><p>Hur bred är texten på den större skylten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskalan från den lilla till den stora skylten</p><div class=\"facit-matte\">\\[\\frac{180}{80}=2{,}25\\]</div></li><li><p class=\"facit-rubrik\">Längdskalan är kvadratroten ur areaskalan</p><div class=\"facit-matte\">\\[k=\\sqrt{2{,}25}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Textens bredd på den stora skylten</p><div class=\"facit-matte\">\\[5{,}0\\cdot1{,}5=7{,}5\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Texten är 7,5 cm bred på den stora skylten.</p></div>",
     "familj": "Likformighet och areaskala",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "7.5",
-    "tolerans": null,
+    "rättSvar": 7.5,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -129533,7 +129580,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.94",
@@ -129544,14 +129594,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En bil är 4,6 m lång i verkligheten. En modell byggs i skala 1:20. Hur lång blir modellen? Svara i centimeter.</p><div class=\"fig smal\"><svg width=\"440\" height=\"200\" viewBox=\"0 0 440 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En bil sedd från sidan\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><path d=\"M60 130 L80 100 L150 95 L190 65 L290 65 L330 95 L380 102 L390 130 Z\" fill=\"#d65a6f\" stroke=\"#24262b\" stroke-width=\"2\"/><path d=\"M200 72 L285 72 L310 95 L180 95 Z\" fill=\"#cfe8f7\" stroke=\"#24262b\" stroke-width=\"1.5\"/><circle cx=\"120\" cy=\"132\" r=\"20\" fill=\"#374151\"/><circle cx=\"120\" cy=\"132\" r=\"8\" fill=\"#d1d5db\"/><circle cx=\"330\" cy=\"132\" r=\"20\" fill=\"#374151\"/><circle cx=\"330\" cy=\"132\" r=\"8\" fill=\"#d1d5db\"/><line x1=\"60\" y1=\"175\" x2=\"390\" y2=\"175\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"225\" y=\"171\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">4,6 m</text><rect x=\"30.0\" y=\"17\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"80\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:20</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[4{,}6\\ \\mathrm m=460\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{460}{20}=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23 cm</p></div>",
+    "t": "<p>En bil är 4,6 m lång i verkligheten. En modell byggs i skala 1:20. Hur lång blir modellen?</p><div class=\"fig smal\"><svg width=\"440\" height=\"200\" viewBox=\"0 0 440 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En bil sedd från sidan\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><path d=\"M60 130 L80 100 L150 95 L190 65 L290 65 L330 95 L380 102 L390 130 Z\" fill=\"#d65a6f\" stroke=\"#24262b\" stroke-width=\"2\"/><path d=\"M200 72 L285 72 L310 95 L180 95 Z\" fill=\"#cfe8f7\" stroke=\"#24262b\" stroke-width=\"1.5\"/><circle cx=\"120\" cy=\"132\" r=\"20\" fill=\"#374151\"/><circle cx=\"120\" cy=\"132\" r=\"8\" fill=\"#d1d5db\"/><circle cx=\"330\" cy=\"132\" r=\"20\" fill=\"#374151\"/><circle cx=\"330\" cy=\"132\" r=\"8\" fill=\"#d1d5db\"/><line x1=\"60\" y1=\"175\" x2=\"390\" y2=\"175\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"225\" y=\"171\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">4,6 m</text><rect x=\"30.0\" y=\"17\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"80\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:20</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[4{,}6\\text{ m}=460\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Modellen i skala 1:20 är 20 gånger kortare</p><div class=\"facit-matte\">\\[\\frac{460}{20}=23\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen blir 23 cm lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "23",
-    "tolerans": null,
+    "rättSvar": 23,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -129562,7 +129612,11 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "kgInstruktion": "Svara i centimeter.",
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.95",
@@ -129574,13 +129628,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>På en planritning i skala 1:50 mäter ett rum 8,4 cm × 6,2 cm. Ett fast skåp i rummet upptar 1,2 m × 0,6 m och ska inte få nytt golv. Golvmaterialet säljs i paket som räcker till 2,2 m². Du vill ha 8 % extra material för spill.</p><span class=\"fig\"><svg width=\"420\" height=\"260\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"planritning med mått och skala\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"80\" y=\"55\" width=\"260\" height=\"150\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"80\" y1=\"227\" x2=\"340\" y2=\"227\" stroke=\"#777\"/>\n<line x1=\"80\" y1=\"221\" x2=\"80\" y2=\"233\" stroke=\"#777\"/>\n<line x1=\"340\" y1=\"221\" x2=\"340\" y2=\"233\" stroke=\"#777\"/>\n<text x=\"210.0\" y=\"247\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">8,4 cm på ritningen</text>\n<line x1=\"58\" y1=\"55\" x2=\"58\" y2=\"205\" stroke=\"#777\"/>\n<line x1=\"52\" y1=\"55\" x2=\"64\" y2=\"55\" stroke=\"#777\"/>\n<line x1=\"52\" y1=\"205\" x2=\"64\" y2=\"205\" stroke=\"#777\"/>\n<text x=\"34\" y=\"130.0\" transform=\"rotate(-90 34 130.0)\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">6,2 cm</text>\n<text x=\"392\" y=\"28\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"12.63\">skala 1:50</text>\n<rect x=\"270\" y=\"55\" width=\"70\" height=\"42\" fill=\"#E6E3DF\" stroke=\"#2B2527\"/>\n<text x=\"305\" y=\"81\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.48\">fast skåp</text></svg></span><p>Hur många paket behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rummets verkliga mått är \\(8{,}4\\cdot50=420\\) cm = 4,2 m och \\(6{,}2\\cdot50=310\\) cm = 3,1 m.</p></li><li><p>Rumsarea: \\(4{,}2\\cdot3{,}1=13{,}02\\) m².</p></li><li><p>Skåpet upptar \\(1{,}2\\cdot0{,}6=0{,}72\\) m², så golvytan är 12,30 m².</p></li><li><p>Med 8 % spill behövs \\(12{,}30\\cdot1{,}08=13{,}284\\) m².</p></li><li><p>Ett paket räcker till 2,2 m², så \\(13{,}284/2{,}2\\approx6{,}04\\).</p></li><li><p>Man måste köpa hela paket: <strong>7 paket</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rummets verkliga mått (skala 1:50)</p><div class=\"facit-matte\">\\[8{,}4\\cdot50=420\\text{ cm}=4{,}2\\text{ m}\\]</div><div class=\"facit-matte\">\\[6{,}2\\cdot50=310\\text{ cm}=3{,}1\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Golvyta = rummets area − skåpets area</p><div class=\"facit-matte\">\\[4{,}2\\cdot3{,}1-1{,}2\\cdot0{,}6\\]</div><div class=\"facit-matte\">\\[=13{,}02-0{,}72=12{,}30\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">8 % extra för spill: multiplicera med 1,08</p><div class=\"facit-matte\">\\[12{,}30\\cdot1{,}08\\approx13{,}28\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal paket avrundas uppåt till hela paket</p><div class=\"facit-matte\">\\[\\frac{13{,}28}{2{,}2}\\approx6{,}04\\]</div><p>6 paket räcker inte, så det behövs 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs 7 paket.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "7",
-    "tolerans": null,
+    "rättSvar": 7,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -129591,7 +129645,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "paket",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.96",
@@ -129602,25 +129659,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>På en ritning i skala 1:40 är en detalj 7,5 cm lång. Hur lång är den i verkligheten? Svara i meter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[7{,}5\\cdot40=300\\ \\mathrm{cm}=3{,}0\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,0 m</p></div>",
+    "t": "<p>På en ritning av en scen i skala 1:40 är en ramp 7,5 cm lång. Hur lång är rampen i verkligheten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:40: rampen är 40 gånger längre i verkligheten</p><div class=\"facit-matte\">\\[7{,}5\\cdot40=300\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter</p><div class=\"facit-matte\">\\[300\\text{ cm}=3{,}0\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rampen är 3,0 m lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "3.0",
-    "tolerans": null,
+    "rättSvar": 3,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>I skala 1:40 motsvarar 1 cm på ritningen 40 cm i verkligheten.</p>",
+    "ledtrad": "<p>Hur många centimeter i verkligheten är 1 cm på ritningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "kgInstruktion": "Svara i meter.",
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.97",
@@ -129632,7 +129693,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>På en karta är en väg som är 2,4 km i verkligheten 6,0 cm lång. En sjö täcker 18 cm² på samma karta.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><path d=\"M230 95 C250 70 300 72 305 100 C312 128 262 140 240 125 C222 115 222 105 230 95 Z\" fill=\"#a9d3f0\" stroke=\"#5aa5d6\" stroke-width=\"1.5\"/><text x=\"268\" y=\"111\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">18 cm²</text><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">6,0 cm (verkligen 2,4 km)</text><rect x=\"322.0\" y=\"25\" width=\"76\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala ?</text></svg></div><p>Bestäm sjöns verkliga area i km². Motivera varför man inte kan använda samma skalfaktor direkt på area som på längd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[2{,}4 k m=240\\,000\\, \\mathrm{cm}\\]</div></div></li><li><p>Eftersom 6,0 cm på kartan motsvarar 240 000 cm i verkligheten är längdskalan 1:40 000.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Area skalar med kvadraten av längdfaktorn:</p><div class=\"facit-matte\">\\[40\\,000^{2}=1{,}6\\cdot 10^{9}\\]</div></div></li><li><p>Sjöns verkliga area är 18·1,6·10⁹ cm² = 2,88·10¹⁰ cm² = <strong>2,88 km²</strong>.</p></li><li><p>Man kan inte multiplicera kartarean med 40 000, eftersom både längd och bredd skalar med 40 000.</p></li><li><p>Därför måste areafaktorn vara 40 000².</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet: kilometer till centimeter</p><div class=\"facit-matte\">\\[2{,}4\\text{ km}=240\\,000\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Längdskalan</p><div class=\"facit-matte\">\\[\\frac{240\\,000}{6{,}0}=40\\,000\\]</div><p>Kartans skala är 1:40 000.</p></li><li><p class=\"facit-rubrik\">1 cm² på kartan är en kvadrat med sidan 0,4 km</p><div class=\"facit-matte\">\\[40\\,000\\text{ cm}=400\\text{ m}=0{,}4\\text{ km}\\]</div><div class=\"facit-matte\">\\[0{,}4\\cdot0{,}4=0{,}16\\text{ km}^2\\]</div></li><li><p class=\"facit-rubrik\">Sjöns area</p><div class=\"facit-matte\">\\[18\\cdot0{,}16=2{,}88\\text{ km}^2\\]</div></li><li><p class=\"facit-rubrik\">Varför arean inte multipliceras med 40 000</p><p>En yta har både längd och bredd, och båda blir 40 000 gånger större. Arean blir därför 40 000 · 40 000 = 40 000² gånger större. Multiplicerar man bara med 40 000 har man förstorat ytan i en riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sjön är 2,88 km², ungefär 2,9 km².</p></div>",
     "familj": "Likformighet och areaskala",
     "geogebra": false,
     "miniräknare": true,
@@ -129650,7 +129711,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.98",
@@ -129661,14 +129723,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>På en karta i skala 1:25 000 är avståndet mellan två platser 7,2 cm. Hur långt är det i verkligheten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">7,2 cm</text><rect x=\"294.0\" y=\"25\" width=\"132\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:25 000</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[7{,}2\\cdot25\\,000=180\\,000\\ \\mathrm{cm}=1{,}8\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,8 km</p></div>",
+    "t": "<p>På en vandringskarta i skala 1:25 000 är leden mellan två rastplatser 7,2 cm. Hur lång är leden i verkligheten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">7,2 cm</text><rect x=\"294.0\" y=\"25\" width=\"132\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:25 000</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:25 000: 1 cm på kartan är 25 000 cm</p><div class=\"facit-matte\">\\[7{,}2\\cdot25\\,000=180\\,000\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter och sedan till kilometer</p><div class=\"facit-matte\">\\[180\\,000\\text{ cm}=1\\,800\\text{ m}=1{,}8\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Leden är 1,8 km lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "1.8",
-    "tolerans": null,
+    "rättSvar": 1.8,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -129679,7 +129741,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.99",
@@ -129690,14 +129755,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>På en ritning i skala 1:50 är en vägg 8,6 cm lång. Hur lång är väggen i verkligheten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">8,6 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:50</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[8{,}6\\cdot50=430\\ \\mathrm{cm}=4{,}3\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,3 m</p></div>",
+    "t": "<p>På ritningen till ett garage i skala 1:50 är en vägg 8,6 cm lång. Hur lång är väggen i verkligheten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">garage</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">8,6 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:50</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väggen är 50 gånger längre i verkligheten</p><div class=\"facit-matte\">\\[8{,}6\\cdot50=430\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter</p><div class=\"facit-matte\">\\[430\\text{ cm}=4{,}3\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Väggen är 4,3 m lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "4.3",
-    "tolerans": null,
+    "rättSvar": 4.3,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -129708,7 +129773,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.100",
@@ -129719,25 +129787,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En ritning har skala 1:50. En sträcka är 4 cm på ritningen. Hur lång är den i verkligheten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">4 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:50</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[4\\cdot50=200\\ \\mathrm{cm}=2\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 m</p></div>",
+    "t": "<p>På en möbleringsritning i skala 1:50 är en säng 4 cm lång. Hur lång är sängen i verkligheten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">säng</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">4 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:50</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sängen är 50 gånger längre i verkligheten</p><div class=\"facit-matte\">\\[4\\cdot50=200\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter</p><div class=\"facit-matte\">\\[200\\text{ cm}=2\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sängen är 2 m lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "2",
-    "tolerans": null,
+    "rättSvar": 2,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Multiplicera ritningslängden med 50 och omvandla sedan centimeter till meter.</p>",
+    "ledtrad": "<p>Hur många centimeter i verkligheten motsvarar 1 cm på ritningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.101",
@@ -129749,13 +129820,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En modellbil är i skala 1:18 och är 24 cm lång. Hur lång är bilen i verkligheten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"200\" viewBox=\"0 0 440 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En bil sedd från sidan\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><path d=\"M60 130 L80 100 L150 95 L190 65 L290 65 L330 95 L380 102 L390 130 Z\" fill=\"#d65a6f\" stroke=\"#24262b\" stroke-width=\"2\"/><path d=\"M200 72 L285 72 L310 95 L180 95 Z\" fill=\"#cfe8f7\" stroke=\"#24262b\" stroke-width=\"1.5\"/><circle cx=\"120\" cy=\"132\" r=\"20\" fill=\"#374151\"/><circle cx=\"120\" cy=\"132\" r=\"8\" fill=\"#d1d5db\"/><circle cx=\"330\" cy=\"132\" r=\"20\" fill=\"#374151\"/><circle cx=\"330\" cy=\"132\" r=\"8\" fill=\"#d1d5db\"/><line x1=\"60\" y1=\"175\" x2=\"390\" y2=\"175\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"225\" y=\"171\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">24 cm</text><rect x=\"30.0\" y=\"17\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"80\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:18</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[24\\cdot18=432\\ \\mathrm{cm}=4{,}32\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,32 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den riktiga bilen är 18 gånger längre än modellen</p><div class=\"facit-matte\">\\[24\\cdot18=432\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter</p><div class=\"facit-matte\">\\[432\\text{ cm}=4{,}32\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bilen är 4,32 m lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "4.32",
-    "tolerans": null,
+    "rättSvar": 4.32,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -129766,7 +129837,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.102",
@@ -133874,14 +133948,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En karta har skalan 1:50 000. En sträcka är 3,2 cm på kartan. Hur lång är sträckan i verkligheten? Svara i km.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">3,2 cm</text><rect x=\"294.0\" y=\"25\" width=\"132\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:50 000</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[3{,}2\\cdot50\\,000=160\\,000\\ \\mathrm{cm}=1{,}6\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,6 km</p></div>",
+    "t": "<p>På en cykelkarta i skala 1:50 000 är cykelvägen mellan två byar 3,2 cm. Hur lång är cykelvägen i verkligheten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">3,2 cm</text><rect x=\"294.0\" y=\"25\" width=\"132\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:50 000</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:50 000: multiplicera med 50 000</p><div class=\"facit-matte\">\\[3{,}2\\cdot50\\,000=160\\,000\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till kilometer: 1 km = 100 000 cm</p><div class=\"facit-matte\">\\[\\frac{160\\,000}{100\\,000}=1{,}6\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cykelvägen är 1,6 km lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
     "rättSvar": 1.6,
-    "tolerans": 1e-06,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -133894,7 +133968,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "kgInstruktion": "Svara i km.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.203",
@@ -133905,7 +133981,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En verklig sträcka är 1,5 km och mäter 6,0 cm på en karta. Bestäm kartans skala.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">6,0 cm (verkligen 1,5 km)</text><rect x=\"322.0\" y=\"25\" width=\"76\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala ?</text></svg></div>",
+    "t": "<p>Det är 1,5 km från en camping till en badplats. På en karta är avståndet 6,0 cm. Vilken skala har kartan?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">6,0 cm (verkligen 1,5 km)</text><rect x=\"322.0\" y=\"25\" width=\"76\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala ?</text></svg></div>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd samma enhet för båda längderna</p><div class=\"facit-matte\">\\[1{,}5\\,\\text{km}=150\\,000\\,\\text{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Jämför kartans längd med verklighetens</p><p>6 cm på kartan motsvarar 150 000 cm i verkligheten. Dividera båda leden i förhållandet med 6:</p><div class=\"facit-matte\">\\[6:150\\,000=1:25\\,000.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är \\(1:25\\,000\\).</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
@@ -133925,7 +134001,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.204",
@@ -133937,7 +134014,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På en karta i skala 1:100 000 mäter en sträcka 4,5 cm. Isak räknar 4,5·100 000 = 450 000 och skriver ”450 000 meter”. Vilket är felet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skalan jämför längder i samma enhet.</p></li><li><p>Eftersom 4,5 anges i centimeter är 4,5·100 000 = 450 000 också <strong>centimeter</strong>, vilket är 4,5 km.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Produkten 450 000 är i centimeter, inte meter.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalan jämför längder i samma enhet</p><p>Kartsträckan 4,5 cm är mätt i centimeter, så 4,5 · 100 000 = 450 000 är också centimeter.</p></li><li><p class=\"facit-rubrik\">Från centimeter till kilometer</p><div class=\"facit-matte\">\\[450\\,000\\text{ cm}=4\\,500\\text{ m}=4{,}5\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten 450 000 är i centimeter, inte meter.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
@@ -133955,7 +134032,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Skala och likformighet"
     ],
-    "alternativ": [{"txt": "Inget är fel; 450 000 m är korrekt.", "ratt": false, "kommentar": "Produkten 450 000 är i centimeter."}, {"txt": "Man ska dividera med 100 000 i stället.", "ratt": false, "kommentar": "En kartsträcka ska multipliceras med skalans tal."}, {"txt": "Skalan ska kvadreras eftersom det är en längd.", "ratt": false, "kommentar": "Skalan kvadreras bara för areor."}, {"txt": "Produkten 450 000 är i centimeter, inte meter.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Inget är fel; 450 000 m är korrekt.",
+        "ratt": false,
+        "kommentar": "Produkten 450 000 är i centimeter."
+      },
+      {
+        "txt": "Man ska dividera med 100 000 i stället.",
+        "ratt": false,
+        "kommentar": "En kartsträcka ska multipliceras med skalans tal."
+      },
+      {
+        "txt": "Skalan ska kvadreras eftersom det är en längd.",
+        "ratt": false,
+        "kommentar": "Skalan kvadreras bara för areor."
+      },
+      {
+        "txt": "Produkten 450 000 är i centimeter, inte meter.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.205",
@@ -133967,7 +134065,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Samma verkliga väg ritas på två kartor, en i skala 1:20 000 och en i skala 1:50 000. På vilken karta blir vägen längst och hur många gånger längre?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den mindre nämnaren ger större bild.</p></li><li><p>För samma verkliga sträcka blir längdförhållandet 50 000/20 000 = <strong>2,5</strong>.</p></li><li><p>Vägen är alltså längst på kartan i <strong>skala 1:20 000</strong>, 2,5 gånger så lång som på 1:50 000-kartan.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mindre tal efter kolon ger större bild</p><p>På 1:20 000-kartan motsvarar 1 cm bara 20 000 cm i verkligheten, så vägen tar mer plats där.</p></li><li><p class=\"facit-rubrik\">Jämför skalornas tal</p><div class=\"facit-matte\">\\[\\frac{50\\,000}{20\\,000}=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vägen blir längst på kartan i skala 1:20 000, 2,5 gånger så lång som på den andra.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
@@ -133999,7 +134097,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.206",
@@ -134010,27 +134109,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En ritning har skalan 1:50. En sträcka är 8 cm på ritningen. Hur lång är sträckan i verkligheten? Svara i m.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">8 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:50</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[8\\cdot50=400\\ \\mathrm{cm}=4\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 m</p></div>",
+    "t": "<p>På en trädgårdsritning i skala 1:200 är en gång 6,5 cm lång. Hur lång är gången i verkligheten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">trädgård</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">6,5 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:200</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:200: gången är 200 gånger längre i verkligheten</p><div class=\"facit-matte\">\\[6{,}5\\cdot200=1\\,300\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter</p><div class=\"facit-matte\">\\[1\\,300\\text{ cm}=13\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gången är 13 m lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 4,
-    "tolerans": 1e-06,
+    "rättSvar": 13,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Skalan ger verklig längd i samma enhet som ritningslängden. Omvandla centimeter till meter sist.</p>",
+    "ledtrad": "<p>Räkna först i centimeter och byt till meter sist.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "kgInstruktion": "Svara i meter.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.207",
@@ -134041,14 +134142,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vägg är 12 m lång i verkligheten. Hur lång blir väggen på en ritning i skala 1:100? Svara i centimeter.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">12 m i verkligheten</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">? cm</text><rect x=\"316.0\" y=\"222\" width=\"108\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:100</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[12\\ \\mathrm m=1\\,200\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{1\\,200}{100}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm</p></div>",
+    "t": "<p>Ett hus är 12 m långt. Hur lång blir husets långsida på en ritning i skala 1:100?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">12 m i verkligheten</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">? cm</text><rect x=\"316.0\" y=\"222\" width=\"108\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:100</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[12\\text{ m}=1\\,200\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">På ritningen är allt 100 gånger kortare</p><div class=\"facit-matte\">\\[\\frac{1\\,200}{100}=12\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Långsidan blir 12 cm på ritningen.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
     "rättSvar": 12,
-    "tolerans": 1e-06,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -134061,7 +134162,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "kgInstruktion": "Svara i centimeter.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.208",
@@ -134072,27 +134175,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En modell i skala 1:20 är 15 cm lång. En ny modell av samma föremål ska byggas i skala 1:10. Hur lång blir den nya modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:10 ger dubbelt så stora längder som 1:20</p><div class=\"facit-matte\">\\[15\\cdot2=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm</p></div>",
+    "t": "<p>En modell av en motorcykel i skala 1:20 är 15 cm lång. En ny modell av samma motorcykel ska byggas i skala 1:10. Hur lång blir den nya modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:10 ger dubbelt så stora längder som 1:20</p><p>I skala 1:20 är modellen 1/20 av verkligheten och i skala 1:10 är den 1/10. Eftersom 1/10 = 2 · 1/20 blir den nya modellen dubbelt så lång.</p><div class=\"facit-matte\">\\[15\\cdot2=30\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll via den verkliga längden</p><div class=\"facit-matte\">\\[15\\cdot20=300\\text{ cm}\\]</div><div class=\"facit-matte\">\\[\\frac{300}{10}=30\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den nya modellen blir 30 cm lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 30,
-    "tolerans": 1e-06,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "ledtrad": "<p>Jämför skalornas nämnare. Den verkliga längden behöver inte räknas ut om du ser förhållandet mellan skalorna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.209",
@@ -134103,13 +134207,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En sträcka som är 1,5 m i verkligheten är 6,0 cm på en ritning. Bestäm ritningens skala.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla den verkliga längden till centimeter</p><div class=\"facit-matte\">\\[1{,}5\\,\\text{m}=150\\,\\text{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Jämför ritningens längd med verklighetens</p><p>6 cm på ritningen motsvarar 150 cm i verkligheten. Dividera båda leden i förhållandet med 6:</p><div class=\"facit-matte\">\\[6:150=1:25.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är \\(1:25\\).</p></div>",
+    "t": "<p>En soffa är 2,1 m lång. På en möbleringsritning är den 7,0 cm. Vilken skala har ritningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[2{,}1\\text{ m}=210\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Förhållandet ritning : verklighet</p><div class=\"facit-matte\">\\[7{,}0:210\\]</div></li><li><p class=\"facit-rubrik\">Dela båda talen med 7,0</p><div class=\"facit-matte\">\\[7{,}0:210=1:30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är 1:30.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "kort_text",
-    "rättSvar": "1:25",
+    "rättSvar": "1:30",
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -134117,13 +134221,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "skala",
     "svarEnhet": null,
-    "ledtrad": "<p>Skriv båda längderna i centimeter och förkorta förhållandet ritning:verklighet.</p>",
+    "ledtrad": "<p>Skriv båda längderna i centimeter. Hur många centimeter i verkligheten motsvarar 1 cm på ritningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.210",
@@ -134134,8 +134239,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två likformiga figurer har längdskalfaktorn 2 från den mindre till den större. Med vilken faktor förändras arean?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskala: kvadraten på längdskalan, \\(k^2\\)</p><div class=\"facit-matte\">\\[2^2=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+    "t": "<p>En affisch förstoras så att både bredden och höjden blir dubbelt så stora. Hur många gånger så stor blir affischens area?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Både bredd och höjd multipliceras med 2</p><div class=\"facit-matte\">\\[2\\cdot2=2^2=4\\]</div><p>Arean är bredd · höjd, så den multipliceras med 2 två gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean blir 4 gånger så stor.</p></div>",
     "familj": "Likformighet och areaskala",
     "geogebra": false,
     "miniräknare": true,
@@ -134148,13 +134253,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Två längdriktningar skalas med faktor 2.</p>",
+    "ledtrad": "<p>Hur många av den gamla affischen ryms i den nya?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.211",
@@ -134165,8 +134271,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två likformiga figurer har areaskalfaktorn 9 från den mindre till den större. Vilken är längdskalfaktorn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskala: kvadraten på längdskalan, \\(k^2\\)</p><div class=\"facit-matte\">\\[k^2=9\\quad\\Rightarrow\\quad k=\\sqrt9=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "t": "<p>Ett kvadratiskt trädgårdsland görs större så att arean blir 9 gånger så stor. Hur många gånger så lång blir varje sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskalan är längdskalan i kvadrat</p><div class=\"facit-matte\">\\[k^2=9\\]</div></li><li><p class=\"facit-rubrik\">Längdskalan är kvadratroten ur areaskalan</p><div class=\"facit-matte\">\\[k=\\sqrt9=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje sida blir 3 gånger så lång.</p></div>",
     "familj": "Likformighet och areaskala",
     "geogebra": false,
     "miniräknare": true,
@@ -134179,13 +134285,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Areafaktorn är längdfaktorn i kvadrat.</p>",
+    "ledtrad": "<p>Vilket tal gånger sig självt blir 9?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.212",
@@ -134196,8 +134303,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två likformiga figurer har längdskalfaktorn 0,5 från den mindre till den större. Med vilken faktor förändras arean?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskala: kvadraten på längdskalan, \\(k^2\\)</p><div class=\"facit-matte\">\\[0{,}5^2=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25</p></div>",
+    "t": "<p>Ett foto kopieras förminskat, så att alla längder på kopian är 0,5 gånger originalets. Med vilket tal ska originalets area multipliceras för att få kopians area?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskalan är längdskalan i kvadrat</p><div class=\"facit-matte\">\\[0{,}5^2=0{,}5\\cdot0{,}5=0{,}25\\]</div><p>Kopian har en fjärdedel av originalets area.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean multipliceras med 0,25.</p></div>",
     "familj": "Likformighet och areaskala",
     "geogebra": false,
     "miniräknare": true,
@@ -134210,13 +134317,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvadrera längdskalfaktorn.</p>",
+    "ledtrad": "<p>Både bredden och höjden multipliceras med 0,5.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.213",
@@ -134227,8 +134335,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två likformiga figurer har areaskalfaktorn 2,25 från den mindre till den större. Vilken är längdskalfaktorn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Areaskala: kvadraten på längdskalan, \\(k^2\\)</p><div class=\"facit-matte\">\\[k^2=2{,}25\\quad\\Rightarrow\\quad k=\\sqrt{2{,}25}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5</p></div>",
+    "t": "<p>En stor pizza har 2,25 gånger så stor area som en liten pizza. Båda är runda. Hur många gånger så stor är den stora pizzans diameter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två cirklar är alltid likformiga</p><p>Areaskalan är därför längdskalan i kvadrat, och diametern är en längd.</p><div class=\"facit-matte\">\\[k^2=2{,}25\\]</div></li><li><p class=\"facit-rubrik\">Längdskalan är kvadratroten ur areaskalan</p><div class=\"facit-matte\">\\[k=\\sqrt{2{,}25}=1{,}5\\]</div><p>Kontroll: \\(1{,}5\\cdot1{,}5=2{,}25\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den stora pizzans diameter är 1,5 gånger så stor.</p></div>",
     "familj": "Likformighet och areaskala",
     "geogebra": false,
     "miniräknare": true,
@@ -134241,13 +134349,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Ta den positiva kvadratroten ur areafaktorn.</p>",
+    "ledtrad": "<p>Arean ändras med längdskalan i kvadrat. Vilket tal i kvadrat blir 2,25?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.214",
@@ -135157,8 +135266,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>På en ritning i skala 1:50 är en vägg 12 cm lång. Hur lång är väggen i verkligheten? Svara i meter.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><line x1=\"110\" y1=\"210\" x2=\"150\" y2=\"210\" stroke=\"#fbfaf6\" stroke-width=\"8\"/><path d=\"M110 170 A40 40 0 0 1 150 210\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">12 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:50</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[12\\cdot50=600\\ \\mathrm{cm}=6\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 m</p></div>",
+    "t": "<p>På ritningen av ett vardagsrum i skala 1:50 är en vägg 12 cm lång. Hur lång är väggen i verkligheten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><line x1=\"110\" y1=\"210\" x2=\"150\" y2=\"210\" stroke=\"#fbfaf6\" stroke-width=\"8\"/><path d=\"M110 170 A40 40 0 0 1 150 210\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">rum</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">12 cm</text><rect x=\"320.0\" y=\"222\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:50</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:50: 1 cm på ritningen är 50 cm i verkligheten</p><div class=\"facit-matte\">\\[12\\cdot50=600\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter</p><div class=\"facit-matte\">\\[600\\text{ cm}=6\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Väggen är 6 m lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": false,
@@ -135171,13 +135280,15 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Skala 1:N betyder att 1 längdenhet på ritningen motsvarar N längdenheter i verkligheten.</p>",
+    "ledtrad": "<p>Hur lång blir varje centimeter på ritningen i verkligheten?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "kgInstruktion": "Svara i meter.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.412",
@@ -135188,27 +135299,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>På en karta i skala 1:25 000 är avståndet mellan två platser 4 cm. Hur långt är det i verkligheten? Svara i km.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">4 cm</text><rect x=\"294.0\" y=\"25\" width=\"132\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:25 000</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[4\\cdot25\\,000=100\\,000\\ \\mathrm{cm}=1\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 km</p></div>",
+    "t": "<p>På en orienteringskarta i skala 1:10 000 är det 4 cm mellan två kontroller. Hur långt är det mellan kontrollerna i verkligheten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En karta med en väg mellan två platser\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"20\" y=\"20\" width=\"400\" height=\"220\" rx=\"6\" fill=\"#eef6e8\" stroke=\"#9ab48a\" stroke-width=\"1.5\"/><path d=\"M20 70 C90 60 130 95 200 85 S320 40 420 60\" fill=\"none\" stroke=\"#8fbfe0\" stroke-width=\"5\"/><path d=\"M60 190 C120 150 170 200 240 165 S340 120 380 150\" fill=\"none\" stroke=\"#e0a458\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"120\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"100\" cy=\"126\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"300\" cy=\"205\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"310\" cy=\"211\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"330\" cy=\"100\" r=\"16\" fill=\"#cfe5c0\"/><circle cx=\"340\" cy=\"106\" r=\"12\" fill=\"#bcd9a9\"/><circle cx=\"60\" cy=\"190\" r=\"6\" fill=\"#24262b\"/><text x=\"60\" y=\"216\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">A</text><circle cx=\"380\" cy=\"150\" r=\"6\" fill=\"#24262b\"/><text x=\"380\" y=\"176\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">B</text><line x1=\"60\" y1=\"225\" x2=\"380\" y2=\"225\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"220\" y=\"221\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">4 cm</text><rect x=\"294.0\" y=\"25\" width=\"132\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"360\" y=\"43\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:10 000</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:10 000: multiplicera med 10 000</p><div class=\"facit-matte\">\\[4\\cdot10\\,000=40\\,000\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter: dela med 100</p><div class=\"facit-matte\">\\[\\frac{40\\,000}{100}=400\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är 400 m mellan kontrollerna.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 1,
+    "rättSvar": 400,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "svarEnhet": "km",
-    "ledtrad": "<p>Skala 1:N betyder att 1 längdenhet på ritningen motsvarar N längdenheter i verkligheten.</p>",
+    "svarEnhet": "m",
+    "ledtrad": "<p>Hur många meter i verkligheten är 1 cm på kartan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "kgInstruktion": "Svara i meter.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.413",
@@ -135219,13 +135332,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett rum är 4,2 m långt. Hur långt blir det på en ritning i skala 1:100? Svara i cm.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">4,2 m i verkligheten</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">? cm</text><rect x=\"316.0\" y=\"222\" width=\"108\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:100</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[4{,}2\\ \\mathrm m=420\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{420}{100}=4{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,2 cm</p></div>",
+    "t": "<p>Ett badkar är 1,7 m långt. Hur långt blir det på en badrumsritning i skala 1:20?</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">1,7 m i verkligheten</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">? cm</text><rect x=\"316.0\" y=\"222\" width=\"108\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:20</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[1{,}7\\text{ m}=170\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">På ritningen är badkaret 20 gånger kortare</p><div class=\"facit-matte\">\\[\\frac{170}{20}=8{,}5\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Badkaret blir 8,5 cm på ritningen.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 4.2,
+    "rättSvar": 8.5,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -135233,13 +135346,15 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>Skala 1:N betyder att 1 längdenhet på ritningen motsvarar N längdenheter i verkligheten.</p>",
+    "ledtrad": "<p>Ska du multiplicera eller dividera med 20 när du går från verklighet till ritning?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "kgInstruktion": "Svara i centimeter.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.414",
@@ -135250,8 +135365,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En maskindetalj är 3 mm lång i verkligheten och ritas 15 mm lång. Skalan är k:1. Bestäm k.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förstoring: bilden delad med verkligheten</p><div class=\"facit-matte\">\\[\\frac{15}{3}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "t": "<p>En skruv är 3 mm bred. I en reservdelskatalog är den ritad förstorad och 15 mm bred. Skalan är k:1. Bestäm k.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förstoring: längden på bilden delad med den verkliga längden</p><div class=\"facit-matte\">\\[\\frac{15}{3}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv skalan</p><p>Bilden är 5 gånger större än skruven, så skalan är 5:1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> k = 5.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
@@ -135263,13 +135378,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skala 1:N betyder att 1 längdenhet på ritningen motsvarar N längdenheter i verkligheten.</p>",
+    "ledtrad": "<p>Hur många gånger större är skruven på bilden än i verkligheten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.415",
@@ -135280,8 +135396,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En modell av en båt är byggd i skala 1:20 och är 45 cm lång. Hur lång är båten? Svara i meter.</p><div class=\"fig smal\"><svg width=\"440\" height=\"200\" viewBox=\"0 0 440 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En båt sedd från sidan\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><path d=\"M60 105 L390 105 L350 145 L95 145 Z\" fill=\"#2b6cb0\" stroke=\"#24262b\" stroke-width=\"2\"/><rect x=\"180\" y=\"80\" width=\"110\" height=\"25\" fill=\"#f3f4f6\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"80\" stroke=\"#24262b\" stroke-width=\"2\"/><path d=\"M30 152 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#5aa5d6\" stroke-width=\"2\"/><line x1=\"60\" y1=\"175\" x2=\"390\" y2=\"175\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"225\" y=\"171\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">45 cm</text><rect x=\"30.0\" y=\"17\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"80\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:20</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[45\\cdot20=900\\ \\mathrm{cm}=9\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 m</p></div>",
+    "t": "<p>En modell av en båt är byggd i skala 1:20 och är 45 cm lång. Hur lång är båten?</p><div class=\"fig smal\"><svg width=\"440\" height=\"200\" viewBox=\"0 0 440 200\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En båt sedd från sidan\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><path d=\"M60 105 L390 105 L350 145 L95 145 Z\" fill=\"#2b6cb0\" stroke=\"#24262b\" stroke-width=\"2\"/><rect x=\"180\" y=\"80\" width=\"110\" height=\"25\" fill=\"#f3f4f6\" stroke=\"#24262b\" stroke-width=\"1.5\"/><line x1=\"230\" y1=\"30\" x2=\"230\" y2=\"80\" stroke=\"#24262b\" stroke-width=\"2\"/><path d=\"M30 152 q20 -8 40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0 t40 0\" fill=\"none\" stroke=\"#5aa5d6\" stroke-width=\"2\"/><line x1=\"60\" y1=\"175\" x2=\"390\" y2=\"175\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"225\" y=\"171\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">45 cm</text><rect x=\"30.0\" y=\"17\" width=\"100\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"80\" y=\"35\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:20</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båten är 20 gånger längre än modellen</p><div class=\"facit-matte\">\\[45\\cdot20=900\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter</p><div class=\"facit-matte\">\\[900\\text{ cm}=9\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båten är 9 m lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
@@ -135294,13 +135410,15 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Skala 1:N betyder att 1 längdenhet på ritningen motsvarar N längdenheter i verkligheten.</p>",
+    "ledtrad": "<p>I skala 1:20 är den riktiga båten 20 gånger så lång som modellen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "kgInstruktion": "Svara i meter.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.416",
@@ -135311,26 +135429,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En altan är 3,6 m bred och ritas 7,2 cm bred. Skalan är 1:N. Bestäm N.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">altan, 3,6 m bred</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">7,2 cm</text><rect x=\"324.0\" y=\"222\" width=\"92\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:N</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[3{,}6\\ \\mathrm m=360\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Skalan är verkligheten delad med bilden</p><div class=\"facit-matte\">\\[\\frac{360}{7{,}2}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50</p></div>",
+    "t": "<p>En altan är 3,6 m bred. På en bygglovsritning är den 4,5 cm bred. Ritningens skala är 1:N. Bestäm N.</p><div class=\"fig smal\"><svg width=\"440\" height=\"260\" viewBox=\"0 0 440 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En ritning sedd ovanifrån\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><defs><marker id=\"pm\" viewBox=\"0 0 10 10\" refX=\"5\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0 1 L9 5 L0 9 Z\" fill=\"#6b7280\"/></marker></defs><rect x=\"70\" y=\"60\" width=\"280\" height=\"150\" fill=\"#fbfaf6\" stroke=\"#24262b\" stroke-width=\"5\"/><path d=\"M110 210 a40 40 0 0 1 40 -40\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1\"/><line x1=\"110\" y1=\"210\" x2=\"110\" y2=\"170\" stroke=\"#6b7280\" stroke-width=\"1.5\"/><line x1=\"350\" y1=\"100\" x2=\"350\" y2=\"160\" stroke=\"#a9d3f0\" stroke-width=\"5\"/><text x=\"210\" y=\"141\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">altan, 3,6 m bred</text><line x1=\"70\" y1=\"38\" x2=\"350\" y2=\"38\" stroke=\"#6b7280\" stroke-width=\"1.3\" marker-start=\"url(#pm)\" marker-end=\"url(#pm)\"/><text x=\"210\" y=\"30\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">4,5 cm</text><rect x=\"324.0\" y=\"222\" width=\"92\" height=\"24\" rx=\"4\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"1.2\"/><text x=\"370\" y=\"240\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">Skala 1:N</text></svg></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[3{,}6\\text{ m}=360\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">N är den verkliga längden delad med längden på ritningen</p><div class=\"facit-matte\">\\[N=\\frac{360}{4{,}5}=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> N = 80, alltså skala 1:80.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 50,
+    "rättSvar": 80,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skala 1:N betyder att 1 längdenhet på ritningen motsvarar N längdenheter i verkligheten.</p>",
+    "ledtrad": "<p>Hur många centimeter i verkligheten motsvarar 1 cm på ritningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.417",
@@ -135342,7 +135461,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två likformiga rektanglar har sidorna 4 cm och 6 cm respektive 10 cm och x cm, där 4 cm motsvarar 10 cm. Bestäm x.</p><div class=\"fig smal\"><svg width=\"420\" height=\"250\" viewBox=\"0 0 420 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två likformiga rektanglar\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><rect x=\"70\" y=\"128\" width=\"48\" height=\"72\" fill=\"#dbe8f7\" stroke=\"#2b6cb0\" stroke-width=\"2.2\"/><text x=\"94\" y=\"222\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">4 cm</text><text x=\"44\" y=\"170\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">6 cm</text><rect x=\"200\" y=\"20\" width=\"120\" height=\"180\" fill=\"#f8dcd8\" stroke=\"#c0392b\" stroke-width=\"2.2\"/><text x=\"260\" y=\"222\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">10 cm</text><text x=\"352\" y=\"116\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">x cm</text></svg></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet: alla sidor har samma skalfaktor</p><div class=\"facit-matte\">\\[k=\\frac{10}{4}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera motsvarande sida</p><div class=\"facit-matte\">\\[x=6\\cdot2{,}5=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan från den lilla till den stora rektangeln</p><div class=\"facit-matte\">\\[k=\\frac{10}{4}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sidan 6 cm motsvarar x</p><div class=\"facit-matte\">\\[x=6\\cdot2{,}5=15\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> x = 15 cm.</p></div>",
     "familj": "Likformighet och areaskala",
     "geogebra": false,
     "miniräknare": true,
@@ -135355,13 +135474,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>Skala 1:N betyder att 1 längdenhet på ritningen motsvarar N längdenheter i verkligheten.</p>",
+    "ledtrad": "<p>Hur många gånger längre är 10 cm än 4 cm? Samma tal gäller för alla sidor.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skala och likformighet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.526",
@@ -135372,8 +135492,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En segelbåt byggs först som modell i skala 1 : 20, i samma material som den riktiga båten. Modellens segel har arean 0,5 m², och modellen väger 3 kg.</p><p><strong>a)</strong> Hur stor är den riktiga båtens segelarea?</p><p><strong>b)</strong> Hur mycket väger den riktiga båten, i ton?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Längdskalan är 20.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Areaskalan är \\(20^2=400\\): \\(0{,}5\\cdot400=200\\) m².</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vikten är proportionell mot volymen.</p></li><li><p>Volymskalan är \\(20^3=8\\,000\\): \\(3\\cdot8\\,000=24\\,000\\) kg \\(=24\\) ton.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Vikten växer mycket snabbare än seglets area.</p></li><li><p>Därför kan en modell som seglar bra inte alltid förstoras rakt av.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 200 m² &nbsp; b) 24 ton</p></div>",
+    "t": "<p>En segelbåt byggs först som modell i skala 1:20, i samma material som den riktiga båten. Modellens segel har arean 0,5 m², och modellen väger 3 kg.</p><p><strong>a)</strong> Hur stor är den riktiga båtens segelarea?</p><p><strong>b)</strong> Hur mycket väger den riktiga båten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskala 1:20</p><p>Den riktiga båten är 20 gånger så lång, bred och hög som modellen.</p></li><li><p class=\"facit-rubrik\">a) Areaskalan är \\(20^2\\)</p><div class=\"facit-matte\">\\[20^2=400\\]</div><div class=\"facit-matte\">\\[0{,}5\\cdot400=200\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">b) Vikten följer volymen, och volymskalan är \\(20^3\\)</p><div class=\"facit-matte\">\\[20^3=8\\,000\\]</div><div class=\"facit-matte\">\\[3\\cdot8\\,000=24\\,000\\text{ kg}=24\\text{ ton}\\]</div></li><li><p class=\"facit-rubrik\">Vikten växer mycket snabbare än seglet</p><p>Vikten blir 8 000 gånger större men seglets area bara 400 gånger. Därför kan man inte förstora en modell som seglar bra rakt av.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 200 m²  b) 24 ton</p></div>",
     "familj": "Likformighet och areaskala",
     "formaga": [
       "problemlösning",
@@ -135391,16 +135511,17 @@ window.BANKMA1 = [
       200,
       24
     ],
-    "tolerans": null,
+    "tolerans": 1e-09,
     "svarEtiketter": [
-      "a) Segelarea",
-      "b) Vikt"
+      "a) Segelarea (m²)",
+      "b) Vikt (ton)"
     ],
     "svarsstruktur": "ordnad",
     "svarEnhet": [
       "m²",
       "ton"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.537",
@@ -135411,8 +135532,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>På en karta i skala 1 : 25 000 har en sjö arean 6 cm².</p><p>Hur stor är sjöns verkliga area i hektar? 1 hektar är 10 000 m².</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1 cm på kartan är \\(25\\,000\\) cm \\(=250\\) m i verkligheten.</p></li><li><p>1 cm² på kartan motsvarar därför \\(250\\cdot250=62\\,500\\) m².</p></li><li><p>\\(6\\cdot62\\,500=375\\,000\\) m² \\(=37{,}5\\) hektar.</p></li><li><p>Ett vanligt fel är att bara multiplicera 6 cm² med 25 000.</p></li><li><p>Arean ska multipliceras med skalan i kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37,5 hektar</p></div>",
+    "t": "<p>På en karta i skala 1:25 000 har ett naturreservat arean 6 cm².</p><p>Hur stor är naturreservatets verkliga area i hektar? 1 hektar är 10 000 m².</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 cm på kartan i meter</p><div class=\"facit-matte\">\\[25\\,000\\text{ cm}=250\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">1 cm² på kartan är en kvadrat med sidan 250 m</p><div class=\"facit-matte\">\\[250\\cdot250=62\\,500\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Naturreservatets area</p><div class=\"facit-matte\">\\[6\\cdot62\\,500=375\\,000\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadratmeter till hektar: dela med 10 000</p><div class=\"facit-matte\">\\[\\frac{375\\,000}{10\\,000}=37{,}5\\text{ hektar}\\]</div></li><li><p class=\"facit-rubrik\">Vanligt fel</p><p>Att bara multiplicera 6 cm² med 25 000. Både längd och bredd förstoras, så arean ska multipliceras med 25 000².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Naturreservatet är 37,5 hektar.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "formaga": [
       "problemlösning",
@@ -135427,8 +135548,10 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 37.5,
-    "tolerans": 0.01,
-    "svarEnhet": "ha"
+    "tolerans": 1e-09,
+    "svarEnhet": "hektar",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.538",
@@ -135439,8 +135562,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En vägg är 7,2 m lång. Hur lång blir den på en ritning i skala 1 : 50? Svara i cm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[7{,}2\\ \\mathrm m=720\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[\\frac{720}{50}=14{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14,4 cm</p></div>",
+    "t": "<p>En carport är 7,2 m lång. Hur lång blir den på en ritning i skala 1:50?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[7{,}2\\text{ m}=720\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Dela med 50 för att få längden på ritningen</p><div class=\"facit-matte\">\\[\\frac{720}{50}=14{,}4\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Carporten blir 14,4 cm lång på ritningen.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "formaga": [
       "procedur"
@@ -135454,8 +135577,11 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 14.4,
-    "tolerans": 0.01,
-    "svarEnhet": "cm"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm",
+    "kgInstruktion": "Svara i centimeter.",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.418",
@@ -151435,9 +151561,9 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>Ett badrum är 4,2 m långt och 2,6 m brett.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"326\" height=\"222\" viewBox=\"0 0 326 222\" role=\"img\" aria-label=\"Badrum sett ovanifrån, 4,2 m långt och 2,6 m brett.\"><title>Badrum sett ovanifrån, 4,2 m långt och 2,6 m brett.</title><rect x=\"1\" y=\"1\" width=\"324\" height=\"220\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 286.2,30.0 286.2,170.0 60.0,170.0\" fill=\"#eef4f8\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"186.0\" x2=\"286.2\" y2=\"186.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"181.0\" x2=\"60.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"286.2\" y1=\"181.0\" x2=\"286.2\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"148.8\" y=\"192.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"173.1\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4,2 m</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"170.0\" x2=\"37.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"92.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">2,6 m</text></svg></span><p>Det ska ritas i skala 1:50. Hur långa blir sidorna på ritningen? Svara i centimeter.</p>",
-  "kgInstruktion": "Ange längden först.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skala 1:50 betyder att måtten på ritningen är verklighetens mått dividerade med 50. Skriv först måtten i centimeter: 420 cm och 260 cm.</p><p>Längden på ritningen är</p>\\[420/50=8{,}4\\text{ cm}\\]<p>Bredden på ritningen är</p>\\[260/50=5{,}2\\text{ cm}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 8,4 cm långt och 5,2 cm brett.</p></div>",
+  "t": "<p>Ett badrum är 4,2 m långt och 2,6 m brett.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"326\" height=\"222\" viewBox=\"0 0 326 222\" role=\"img\" aria-label=\"Badrum sett ovanifrån, 4,2 m långt och 2,6 m brett.\"><title>Badrum sett ovanifrån, 4,2 m långt och 2,6 m brett.</title><rect x=\"1\" y=\"1\" width=\"324\" height=\"220\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 286.2,30.0 286.2,170.0 60.0,170.0\" fill=\"#eef4f8\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"186.0\" x2=\"286.2\" y2=\"186.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"181.0\" x2=\"60.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"286.2\" y1=\"181.0\" x2=\"286.2\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"148.8\" y=\"192.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"173.1\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4,2 m</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"170.0\" x2=\"37.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"92.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">2,6 m</text></svg></span><p>Det ska ritas i skala 1:50. Hur långa blir sidorna på ritningen?</p>",
+  "kgInstruktion": "Svara i centimeter. Ange längden först.",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[4{,}2\\text{ m}=420\\text{ cm}\\]</div><div class=\"facit-matte\">\\[2{,}6\\text{ m}=260\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Skala 1:50: dela de verkliga måtten med 50</p><div class=\"facit-matte\">\\[\\frac{420}{50}=8{,}4\\text{ cm}\\]</div><div class=\"facit-matte\">\\[\\frac{260}{50}=5{,}2\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Badrummet blir 8,4 cm långt och 5,2 cm brett på ritningen.</p></div>",
   "familj": "Skala på en ritning",
   "formaga": [
     "procedur"
@@ -151472,7 +151598,8 @@ window.BANKMA1 = [
   "svarEtiketter": [
     "Längd",
     "Bredd"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "7.545",
@@ -151483,9 +151610,9 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>En trädgård är 5 m lång och 3 m bred.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"333\" height=\"222\" viewBox=\"0 0 333 222\" role=\"img\" aria-label=\"Trädgård sedd ovanifrån, 5 m lång och 3 m bred.\"><title>Trädgård sedd ovanifrån, 5 m lång och 3 m bred.</title><rect x=\"1\" y=\"1\" width=\"331\" height=\"220\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 293.3,30.0 293.3,170.0 60.0,170.0\" fill=\"#d9efd2\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"186.0\" x2=\"293.3\" y2=\"186.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"181.0\" x2=\"60.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"293.3\" y1=\"181.0\" x2=\"293.3\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"160.5\" y=\"192.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"176.7\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">5 m</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"170.0\" x2=\"37.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"11.8\" y=\"92.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3 m</text></svg></span><p>Det ska ritas i skala 1:100. Hur långa blir sidorna på ritningen? Svara i centimeter.</p>",
-  "kgInstruktion": "Ange längden först.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skala 1:100 betyder att måtten på ritningen är verklighetens mått dividerade med 100. Skriv först måtten i centimeter: 500 cm och 300 cm.</p><p>Längden på ritningen är</p>\\[500/100=5\\text{ cm}\\]<p>Bredden på ritningen är</p>\\[300/100=3\\text{ cm}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 5 cm långt och 3 cm brett.</p></div>",
+  "t": "<p>En trädgård är 5 m lång och 3 m bred.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"333\" height=\"222\" viewBox=\"0 0 333 222\" role=\"img\" aria-label=\"Trädgård sedd ovanifrån, 5 m lång och 3 m bred.\"><title>Trädgård sedd ovanifrån, 5 m lång och 3 m bred.</title><rect x=\"1\" y=\"1\" width=\"331\" height=\"220\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 293.3,30.0 293.3,170.0 60.0,170.0\" fill=\"#d9efd2\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"186.0\" x2=\"293.3\" y2=\"186.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"181.0\" x2=\"60.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"293.3\" y1=\"181.0\" x2=\"293.3\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"160.5\" y=\"192.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"176.7\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">5 m</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"170.0\" x2=\"37.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"11.8\" y=\"92.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3 m</text></svg></span><p>Det ska ritas i skala 1:100. Hur långa blir sidorna på ritningen?</p>",
+  "kgInstruktion": "Svara i centimeter. Ange längden först.",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:100: 1 cm på ritningen är 100 cm = 1 m i verkligheten</p><p>Varje meter i trädgården blir alltså 1 cm på ritningen.</p></li><li><p class=\"facit-rubrik\">Sidorna på ritningen</p><div class=\"facit-matte\">\\[5\\text{ m}\\to5\\text{ cm}\\]</div><div class=\"facit-matte\">\\[3\\text{ m}\\to3\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trädgården blir 5 cm lång och 3 cm bred på ritningen.</p></div>",
   "familj": "Skala på en ritning",
   "formaga": [
     "procedur"
@@ -151494,8 +151621,8 @@ window.BANKMA1 = [
   "geogebra": false,
   "svarstyp": "flera_delar",
   "rättSvar": [
-    5.0,
-    3.0
+    5,
+    3
   ],
   "tolerans": 1e-09,
   "självrättning": true,
@@ -151520,7 +151647,8 @@ window.BANKMA1 = [
   "svarEtiketter": [
     "Längd",
     "Bredd"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "7.546",
@@ -151531,9 +151659,9 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "2/0/0",
-  "t": "<p>Ett rum är 3,6 m långt och 2,4 m brett.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"310\" height=\"222\" viewBox=\"0 0 310 222\" role=\"img\" aria-label=\"Rum sett ovanifrån, 3,6 m långt och 2,4 m brett.\"><title>Rum sett ovanifrån, 3,6 m långt och 2,4 m brett.</title><rect x=\"1\" y=\"1\" width=\"308\" height=\"220\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 270.0,30.0 270.0,170.0 60.0,170.0\" fill=\"#f3ead8\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"186.0\" x2=\"270.0\" y2=\"186.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"181.0\" x2=\"60.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"270.0\" y1=\"181.0\" x2=\"270.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"140.7\" y=\"192.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"165.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3,6 m</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"170.0\" x2=\"37.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"92.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">2,4 m</text></svg></span><p>Det ska ritas i skala 1:20. Hur långa blir sidorna på ritningen? Svara i centimeter.</p>",
-  "kgInstruktion": "Ange längden först.",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skala 1:20 betyder att måtten på ritningen är verklighetens mått dividerade med 20. Skriv först måtten i centimeter: 360 cm och 240 cm.</p><p>Längden på ritningen är</p>\\[360/20=18\\text{ cm}\\]<p>Bredden på ritningen är</p>\\[240/20=12\\text{ cm}\\]<p class=\"facit-svar\"><strong>Svar:</strong> 18 cm långt och 12 cm brett.</p></div>",
+  "t": "<p>En fotbollsplan är 105 m lång och 68 m bred.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"310\" height=\"222\" viewBox=\"0 0 310 222\" role=\"img\" aria-label=\"Fotbollsplan sedd ovanifrån, 105 m lång och 68 m bred.\"><title>Fotbollsplan sedd ovanifrån, 105 m lång och 68 m bred.</title><rect x=\"1\" y=\"1\" width=\"308\" height=\"220\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 270.0,30.0 270.0,170.0 60.0,170.0\" fill=\"#f3ead8\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"186.0\" x2=\"270.0\" y2=\"186.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"181.0\" x2=\"60.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"270.0\" y1=\"181.0\" x2=\"270.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"140.7\" y=\"192.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"165.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">105 m</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"170.0\" x2=\"37.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"92.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">68 m</text></svg></span><p>Den ska ritas i skala 1:1 000. Hur långa blir sidorna på ritningen?</p>",
+  "kgInstruktion": "Svara i centimeter. Ange längden först.",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Meter till centimeter</p><div class=\"facit-matte\">\\[105\\text{ m}=10\\,500\\text{ cm}\\]</div><div class=\"facit-matte\">\\[68\\text{ m}=6\\,800\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Skala 1:1 000: dela de verkliga måtten med 1 000</p><div class=\"facit-matte\">\\[\\frac{10\\,500}{1\\,000}=10{,}5\\text{ cm}\\]</div><div class=\"facit-matte\">\\[\\frac{6\\,800}{1\\,000}=6{,}8\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Planen blir 10,5 cm lång och 6,8 cm bred på ritningen.</p></div>",
   "familj": "Skala på en ritning",
   "formaga": [
     "procedur"
@@ -151542,8 +151670,8 @@ window.BANKMA1 = [
   "geogebra": false,
   "svarstyp": "flera_delar",
   "rättSvar": [
-    18.0,
-    12.0
+    10.5,
+    6.8
   ],
   "tolerans": 1e-09,
   "självrättning": true,
@@ -151568,7 +151696,8 @@ window.BANKMA1 = [
   "svarEtiketter": [
     "Längd",
     "Bredd"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1142",
@@ -160713,7 +160842,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "avstånd med skalstock",
     "t": "<p>På kartan är avståndet mellan A och B 5 cm. Skalstocken visar att 2 cm motsvarar 1 km.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"275\" viewBox=\"0 0 440 275\" role=\"img\" aria-label=\"Karta med orterna A och B och en skalstock där 2 cm motsvarar 1 km. Avståndet mellan A och B är 5 cm på kartan.\"><title>Karta med orterna A och B och en skalstock där 2 cm motsvarar 1 km. Avståndet mellan A och B är 5 cm på kartan.</title><rect x=\"1\" y=\"1\" width=\"438\" height=\"273\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"20\" width=\"400\" height=\"200\" rx=\"8\" fill=\"#eef5e9\" stroke=\"#9fb89a\"/><path d=\"M40 180 C120 150 160 190 240 160 S360 120 400 140\" fill=\"none\" stroke=\"#7aa7c2\" stroke-width=\"6\" stroke-linecap=\"round\"/><ellipse cx=\"320\" cy=\"70\" rx=\"45\" ry=\"22\" fill=\"#cfe3f0\" stroke=\"#7aa7c2\"/><line x1=\"70.0\" y1=\"90.0\" x2=\"215.1\" y2=\"128.2\" stroke=\"#8a6d3b\" stroke-width=\"3\"/><circle cx=\"70.0\" cy=\"90.0\" r=\"6\" fill=\"#c2410c\"/><rect x=\"61.9\" y=\"65.0\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text font-size=\"15.42\" x=\"70.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><circle cx=\"215.1\" cy=\"128.2\" r=\"6\" fill=\"#c2410c\"/><rect x=\"207.0\" y=\"103.2\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text font-size=\"15.42\" x=\"215.1\" y=\"116.2\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><rect x=\"40\" y=\"239\" width=\"60\" height=\"8\" fill=\"#172b3a\"/><text font-size=\"14.44\" x=\"40.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">0</text><text font-size=\"14.44\" x=\"100.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\">1 km</text><text font-size=\"14.44\" x=\"160.0\" y=\"248.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#5b6773\" font-style=\"italic\">skalstock</text></svg></span><p>Hur långt är det mellan A och B i verkligheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2 cm motsvarar 1 km, så 1 cm motsvarar 0,5 km.</p></li><li><div class=\"facit-matte\">\\[5\\cdot0{,}5=2{,}5\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 km.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalstocken: 2 cm på kartan är 1 km</p><div class=\"facit-matte\">\\[1\\text{ cm}\\to\\frac{1}{2}\\text{ km}=0{,}5\\text{ km}\\]</div></li><li><p class=\"facit-rubrik\">5 cm på kartan</p><div class=\"facit-matte\">\\[5\\cdot0{,}5=2{,}5\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är 2,5 km mellan A och B.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "formaga": [
       "procedur"
@@ -160729,7 +160858,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 2.5,
     "tolerans": 0.01,
-    "svarEnhet": "km"
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.701",
@@ -160742,7 +160872,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "förstoring av en insekt",
     "t": "<p>I en bok är en bild av en myra förstorad i skala 5:1. På bilden är myran 4 cm lång.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"220\" height=\"175\" viewBox=\"0 0 220 175\" role=\"img\" aria-label=\"En förstorad myra på 4 cm bredvid en linjal.\"><title>En förstorad myra på 4 cm bredvid en linjal.</title><rect x=\"1\" y=\"1\" width=\"218\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"30\" width=\"160\" height=\"50\" rx=\"4\" fill=\"#fff8e1\" stroke=\"#c9a227\"/><line x1=\"50.0\" y1=\"30.0\" x2=\"50.0\" y2=\"44.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"50.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#172b3a\">0</text><line x1=\"53.0\" y1=\"30.0\" x2=\"53.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"56.0\" y1=\"30.0\" x2=\"56.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"59.0\" y1=\"30.0\" x2=\"59.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"62.0\" y1=\"30.0\" x2=\"62.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"65.0\" y1=\"30.0\" x2=\"65.0\" y2=\"39.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"68.0\" y1=\"30.0\" x2=\"68.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"71.0\" y1=\"30.0\" x2=\"71.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"74.0\" y1=\"30.0\" x2=\"74.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"77.0\" y1=\"30.0\" x2=\"77.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"80.0\" y1=\"30.0\" x2=\"80.0\" y2=\"44.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"80.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#172b3a\">1</text><line x1=\"83.0\" y1=\"30.0\" x2=\"83.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"86.0\" y1=\"30.0\" x2=\"86.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"89.0\" y1=\"30.0\" x2=\"89.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"92.0\" y1=\"30.0\" x2=\"92.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"95.0\" y1=\"30.0\" x2=\"95.0\" y2=\"39.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"98.0\" y1=\"30.0\" x2=\"98.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"101.0\" y1=\"30.0\" x2=\"101.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"104.0\" y1=\"30.0\" x2=\"104.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"107.0\" y1=\"30.0\" x2=\"107.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"110.0\" y1=\"30.0\" x2=\"110.0\" y2=\"44.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"110.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#172b3a\">2</text><line x1=\"113.0\" y1=\"30.0\" x2=\"113.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"116.0\" y1=\"30.0\" x2=\"116.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"119.0\" y1=\"30.0\" x2=\"119.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"122.0\" y1=\"30.0\" x2=\"122.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"125.0\" y1=\"30.0\" x2=\"125.0\" y2=\"39.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"128.0\" y1=\"30.0\" x2=\"128.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"131.0\" y1=\"30.0\" x2=\"131.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"134.0\" y1=\"30.0\" x2=\"134.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"137.0\" y1=\"30.0\" x2=\"137.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"30.0\" x2=\"140.0\" y2=\"44.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"140.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#172b3a\">3</text><line x1=\"143.0\" y1=\"30.0\" x2=\"143.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"146.0\" y1=\"30.0\" x2=\"146.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"149.0\" y1=\"30.0\" x2=\"149.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"152.0\" y1=\"30.0\" x2=\"152.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"155.0\" y1=\"30.0\" x2=\"155.0\" y2=\"39.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"158.0\" y1=\"30.0\" x2=\"158.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"161.0\" y1=\"30.0\" x2=\"161.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"164.0\" y1=\"30.0\" x2=\"164.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"167.0\" y1=\"30.0\" x2=\"167.0\" y2=\"35.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><line x1=\"170.0\" y1=\"30.0\" x2=\"170.0\" y2=\"44.0\" stroke=\"#172b3a\" stroke-width=\"1\"/><text x=\"170.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><ellipse cx=\"76\" cy=\"115\" rx=\"24\" ry=\"13\" fill=\"#3a2e2a\"/><ellipse cx=\"114\" cy=\"115\" rx=\"15\" ry=\"10\" fill=\"#3a2e2a\"/><ellipse cx=\"152\" cy=\"113\" rx=\"15\" ry=\"11\" fill=\"#3a2e2a\"/><line x1=\"50.0\" y1=\"146.0\" x2=\"170.0\" y2=\"146.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"50.0\" y1=\"141.0\" x2=\"50.0\" y2=\"151.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"170.0\" y1=\"141.0\" x2=\"170.0\" y2=\"151.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"89.8\" y=\"152.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"110.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4 cm</text></svg></span><p>Hur lång är myran i verkligheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skala 5:1 betyder att bilden är 5 gånger större än verkligheten.</p></li><li><div class=\"facit-matte\">\\[\\frac{4\\ \\mathrm{cm}}{5}=0{,}8\\ \\mathrm{cm}=8\\ \\mathrm{mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 mm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 5:1: bilden är 5 gånger större än myran</p><div class=\"facit-matte\">\\[\\frac{4\\text{ cm}}{5}=0{,}8\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till millimeter</p><div class=\"facit-matte\">\\[0{,}8\\text{ cm}=8\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Myran är 8 mm lång.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "formaga": [
       "procedur"
@@ -160758,7 +160888,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 8,
     "tolerans": 0,
-    "svarEnhet": "mm"
+    "svarEnhet": "mm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.702",
@@ -160771,7 +160902,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "likformiga trianglar",
     "t": "<p>Trianglarna är likformiga.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"270\" viewBox=\"0 0 360 270\" role=\"img\" aria-label=\"Två likformiga rätvinkliga trianglar. Den lilla har sidorna 3, 4 och 5. Den stora har kateterna 6 och 8 och hypotenusan x.\"><title>Två likformiga rätvinkliga trianglar. Den lilla har sidorna 3, 4 och 5. Den stora har kateterna 6 och 8 och hypotenusan x.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40.0,220.0 106.0,220.0 40.0,132.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"234.0\" x2=\"106.0\" y2=\"234.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"40.0\" y1=\"229.0\" x2=\"40.0\" y2=\"239.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"106.0\" y1=\"229.0\" x2=\"106.0\" y2=\"239.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"64.9\" y=\"240.0\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"73.0\" y=\"253.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3</text><line x1=\"26.0\" y1=\"132.0\" x2=\"26.0\" y2=\"220.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"31.0\" y1=\"132.0\" x2=\"21.0\" y2=\"132.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"31.0\" y1=\"220.0\" x2=\"21.0\" y2=\"220.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.9\" y=\"168.0\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"12.0\" y=\"181.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4</text><rect x=\"82.0\" y=\"155.0\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"86.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#5b6773\" font-weight=\"bold\">5</text><polygon points=\"180.0,220.0 312.0,220.0 180.0,44.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"180.0\" y1=\"234.0\" x2=\"312.0\" y2=\"234.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"180.0\" y1=\"229.0\" x2=\"180.0\" y2=\"239.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"312.0\" y1=\"229.0\" x2=\"312.0\" y2=\"239.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"237.9\" y=\"240.0\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"246.0\" y=\"253.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">6</text><line x1=\"166.0\" y1=\"44.0\" x2=\"166.0\" y2=\"220.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"171.0\" y1=\"44.0\" x2=\"161.0\" y2=\"44.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"171.0\" y1=\"220.0\" x2=\"161.0\" y2=\"220.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"143.9\" y=\"124.0\" width=\"16.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"152.0\" y=\"137.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">8</text><rect x=\"254.0\" y=\"111.0\" width=\"17.3\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"258.0\" y=\"126.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">x</text></svg></span><p>Hur lång är sidan x?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Likformighet: alla sidor har samma skalfaktor</p><p>Läs av motsvarande sidor i figuren.</p><div class=\"facit-matte\">\\[k=\\frac63=2\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera motsvarande sida</p><div class=\"facit-matte\">\\[x=2\\cdot5=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsvarande sidor 3 och 6 ger skalfaktorn</p><p>Läs av motsvarande sidor i figuren.</p><div class=\"facit-matte\">\\[k=\\frac63=2\\]</div></li><li><p class=\"facit-rubrik\">Sidan x motsvarar sidan 5 i den lilla triangeln</p><div class=\"facit-matte\">\\[x=2\\cdot5=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> x = 10.</p></div>",
     "familj": "Likformighet och areaskala",
     "formaga": [
       "procedur"
@@ -160786,7 +160917,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 10,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.703",
@@ -160799,7 +160931,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "vad skalan betyder",
     "t": "<p>En ritning är gjord i skala 1:50. Vad betyder det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1 cm på ritningen motsvarar 50 cm i verkligheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 cm på ritningen är 50 cm i verkligheten.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första talet gäller ritningen, det andra verkligheten</p><p>1 cm på ritningen motsvarar 50 cm i verkligheten. Allt på ritningen är 50 gånger mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 cm på ritningen motsvarar 50 cm i verkligheten.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "formaga": [
       "begrepp"
@@ -160830,11 +160962,12 @@ window.BANKMA1 = [
         "kommentar": "Skalan säger inget om ritningens storlek."
       },
       {
-        "txt": "1 m på ritningen motsvarar 50 m i verkligheten",
+        "txt": "1 cm på ritningen motsvarar 50 m i verkligheten",
         "ratt": false,
-        "kommentar": "Det stämmer också, men det vanliga svaret använder samma enhet: 1 cm mot 50 cm."
+        "kommentar": "50 m är 5 000 cm. Då vore skalan 1:5 000."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.704",
@@ -160847,7 +160980,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "areaskala vid förstoring",
     "t": "<p>En kvadratisk bild med sidan 5 cm förstoras så att sidan blir 20 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"260\" height=\"185\" viewBox=\"0 0 260 185\" role=\"img\" aria-label=\"En liten kvadrat med sidan 5 cm och en stor med sidan 20 cm, där den stora är indelad i 16 små kvadrater.\"><title>En liten kvadrat med sidan 5 cm och en stor med sidan 20 cm, där den stora är indelad i 16 små kvadrater.</title><rect x=\"1\" y=\"1\" width=\"258\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40.0,150.0 70.0,150.0 70.0,120.0 40.0,120.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"35.9\" y=\"158.0\" width=\"38.2\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"55.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">5 cm</text><polygon points=\"110.0,150.0 230.0,150.0 230.0,30.0 110.0,30.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"147.2\" y=\"158.0\" width=\"45.7\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"170.0\" y=\"170.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">20 cm</text><line x1=\"140.0\" y1=\"30.0\" x2=\"140.0\" y2=\"150.0\" stroke=\"#9fb4c8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"110.0\" y1=\"60.0\" x2=\"230.0\" y2=\"60.0\" stroke=\"#9fb4c8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"170.0\" y1=\"30.0\" x2=\"170.0\" y2=\"150.0\" stroke=\"#9fb4c8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"110.0\" y1=\"90.0\" x2=\"230.0\" y2=\"90.0\" stroke=\"#9fb4c8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"200.0\" y1=\"30.0\" x2=\"200.0\" y2=\"150.0\" stroke=\"#9fb4c8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/><line x1=\"110.0\" y1=\"120.0\" x2=\"230.0\" y2=\"120.0\" stroke=\"#9fb4c8\" stroke-width=\"1\" stroke-dasharray=\"5 4\"/></svg></span><p>Hur många gånger större blir arean?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Längdskalan är \\(\\frac{20}{5}=4\\). Arean blir \\(4^2=16\\) gånger större, vilket figuren visar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 gånger.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan</p><div class=\"facit-matte\">\\[\\frac{20}{5}=4\\]</div></li><li><p class=\"facit-rubrik\">Areaskalan är längdskalan i kvadrat</p><div class=\"facit-matte\">\\[4^2=16\\]</div><p>I figuren får 4 · 4 = 16 små kvadrater plats i den stora.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean blir 16 gånger större.</p></div>",
     "familj": "Likformighet och areaskala",
     "formaga": [
       "begrepp"
@@ -160862,7 +160995,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 16,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.705",
@@ -160875,7 +161009,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "avstånd mellan städer",
     "t": "<p>På en karta i skala 1:500 000 är det 12 cm mellan två städer. Hur långt är det i verkligheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[12\\cdot500\\,000=6\\,000\\,000\\ \\mathrm{cm}\\]</div></li><li><div class=\"facit-matte\">\\[6\\,000\\,000\\ \\mathrm{cm}=60\\ \\mathrm{km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 km.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala 1:500 000: multiplicera med 500 000</p><div class=\"facit-matte\">\\[12\\cdot500\\,000=6\\,000\\,000\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till kilometer: 1 km = 100 000 cm</p><div class=\"facit-matte\">\\[\\frac{6\\,000\\,000}{100\\,000}=60\\text{ km}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är 60 km mellan städerna.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "formaga": [
       "procedur"
@@ -160891,7 +161025,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 60,
     "tolerans": 0,
-    "svarEnhet": "km"
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.706",
@@ -160904,7 +161039,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "modelltåg",
     "t": "<p>Ett modelltåg är byggt i skala 1:87. Modellens lok är 17 cm långt. Hur långt är det riktiga loket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skala \\(1:n\\): verkligheten är \\(n\\) gånger större än bilden</p><div class=\"facit-matte\">\\[17\\cdot87=1\\,479\\ \\mathrm{cm}\\approx14{,}8\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 14,8 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det riktiga loket är 87 gånger längre</p><div class=\"facit-matte\">\\[17\\cdot87=1\\,479\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Centimeter till meter</p><div class=\"facit-matte\">\\[1\\,479\\text{ cm}\\approx14{,}8\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Loket är ungefär 14,8 m långt.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "formaga": [
       "procedur"
@@ -160919,8 +161054,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 14.79,
-    "tolerans": 0.05,
-    "svarEnhet": "m"
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.707",
@@ -160934,7 +161070,7 @@ window.BANKMA1 = [
     "typ": "bestäm skalan ur en dörr",
     "t": "<p>På en ritning är en dörr 1,8 cm bred. I verkligheten är dörren 90 cm bred.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"210\" viewBox=\"0 0 200 210\" role=\"img\" aria-label=\"Ritning av en dörr som är 1,8 cm bred.\"><title>Ritning av en dörr som är 1,8 cm bred.</title><rect x=\"1\" y=\"1\" width=\"198\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,40.0 120.0,40.0 120.0,160.0 60.0,160.0\" fill=\"#f3ead8\" stroke=\"#8a6d3b\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"110\" cy=\"100\" r=\"4\" fill=\"#8a6d3b\"/><line x1=\"60.0\" y1=\"146.0\" x2=\"120.0\" y2=\"146.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"151.0\" x2=\"60.0\" y2=\"141.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"120.0\" y1=\"151.0\" x2=\"120.0\" y2=\"141.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"61.6\" y=\"124.0\" width=\"56.7\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"90.0\" y=\"137.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">1,8 cm</text></svg></span><p>Vilken skala har ritningen?</p>",
     "kgInstruktion": "Svara på formen 1:x.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalan är verkligheten delad med bilden</p><div class=\"facit-matte\">\\[\\frac{90}{1{,}8}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1:50</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur många gånger bredare är dörren i verkligheten?</p><div class=\"facit-matte\">\\[\\frac{90}{1{,}8}=50\\]</div></li><li><p class=\"facit-rubrik\">Skriv skalan</p><p>1 cm på ritningen motsvarar 50 cm i verkligheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är 1:50.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "formaga": [
       "procedur"
@@ -160949,7 +161085,8 @@ window.BANKMA1 = [
     "svarstyp": "kort_text",
     "svarFormat": "skala",
     "rättSvar": "1:50",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.708",
@@ -160962,7 +161099,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "volymskala för modell",
     "t": "<p>En modell av ett hus är byggd i skala 1:10. Hur många gånger större volym har det riktiga huset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymskala: kuben på längdskalan, \\(k^3\\)</p><div class=\"facit-matte\">\\[10^3=1\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 000 gånger</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen beror på tre längder</p><p>Längd, bredd och höjd blir alla 10 gånger större.</p><div class=\"facit-matte\">\\[10\\cdot10\\cdot10=10^3=1\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det riktiga huset har 1 000 gånger så stor volym.</p></div>",
     "familj": "Likformighet och areaskala",
     "formaga": [
       "begrepp"
@@ -160997,7 +161134,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Skalan ska upphöjas, inte multipliceras med 3."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.709",
@@ -161010,7 +161148,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "förstorat foto",
     "t": "<p>Ett foto som är 10 cm × 15 cm förstoras till 20 cm × 30 cm. Vilken skala har förstoringen jämfört med originalet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förstoring: bilden delad med verkligheten</p><div class=\"facit-matte\">\\[\\frac{20}{10}=\\frac{30}{15}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2:1</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför motsvarande sidor</p><div class=\"facit-matte\">\\[\\frac{20}{10}=2\\qquad\\frac{30}{15}=2\\]</div></li><li><p class=\"facit-rubrik\">Vid förstoring står bildens tal först</p><p>Den nya bilden är 2 gånger större än originalet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är 2:1.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "formaga": [
       "begrepp"
@@ -161045,7 +161183,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Förenkla och sätt den nya bilden först: 2:1."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.710",
@@ -161058,7 +161197,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "likformiga rektanglar",
     "t": "<p>De två rektanglarna är likformiga.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"190\" viewBox=\"0 0 400 190\" role=\"img\" aria-label=\"Två likformiga rektanglar. Den lilla är 8 cm gånger 5 cm. Den stora är 20 cm lång och x hög.\"><title>Två likformiga rektanglar. Den lilla är 8 cm gånger 5 cm. Den stora är 20 cm lång och x hög.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"188\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,140.0 132.0,140.0 132.0,95.0 60.0,95.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"154.0\" x2=\"132.0\" y2=\"154.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"149.0\" x2=\"60.0\" y2=\"159.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"132.0\" y1=\"149.0\" x2=\"132.0\" y2=\"159.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"75.8\" y=\"160.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"96.0\" y=\"173.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">8 cm</text><line x1=\"46.0\" y1=\"95.0\" x2=\"46.0\" y2=\"140.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"51.0\" y1=\"95.0\" x2=\"41.0\" y2=\"95.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"51.0\" y1=\"140.0\" x2=\"41.0\" y2=\"140.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"11.8\" y=\"109.5\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"32.0\" y=\"122.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">5 cm</text><polygon points=\"175.0,140.0 355.0,140.0 355.0,27.5 175.0,27.5\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"175.0\" y1=\"154.0\" x2=\"355.0\" y2=\"154.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"175.0\" y1=\"149.0\" x2=\"175.0\" y2=\"159.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"355.0\" y1=\"149.0\" x2=\"355.0\" y2=\"159.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"240.7\" y=\"160.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"265.0\" y=\"173.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">20 cm</text><rect x=\"364.4\" y=\"74.0\" width=\"17.3\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"373.0\" y=\"89.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">x</text></svg></span><p>Hur hög är den stora rektangeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Längdskalan är \\(\\frac{20}{8}=2{,}5\\).</p></li><li><div class=\"facit-matte\">\\[x=2{,}5\\cdot5=12{,}5\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längdskalan ur de motsvarande långsidorna</p><div class=\"facit-matte\">\\[k=\\frac{20}{8}=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Höjden i den stora rektangeln</p><div class=\"facit-matte\">\\[x=2{,}5\\cdot5=12{,}5\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den stora rektangeln är 12,5 cm hög.</p></div>",
     "familj": "Likformighet och areaskala",
     "formaga": [
       "procedur"
@@ -161074,7 +161213,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 12.5,
     "tolerans": 0.01,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.711",
@@ -161087,7 +161227,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "parkens area på karta",
     "t": "<p>En park täcker 2 cm² på en karta i skala 1:10 000. Hur stor är parkens verkliga area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1 cm på kartan är 10 000 cm = 100 m. Då motsvarar 1 cm² en kvadrat med sidan 100 m.</p></li><li><div class=\"facit-matte\">\\[1\\ \\mathrm{cm^2}\\to100\\cdot100=10\\,000\\ \\mathrm{m^2}\\]</div></li><li><div class=\"facit-matte\">\\[2\\cdot10\\,000=20\\,000\\ \\mathrm{m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 000 m².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 cm på kartan i meter</p><div class=\"facit-matte\">\\[10\\,000\\text{ cm}=100\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">1 cm² på kartan är en kvadrat med sidan 100 m</p><div class=\"facit-matte\">\\[100\\cdot100=10\\,000\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Parkens area</p><div class=\"facit-matte\">\\[2\\cdot10\\,000=20\\,000\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Parken är 20 000 m².</p></div>",
     "familj": "Likformighet och areaskala",
     "formaga": [
       "problemlösning"
@@ -161103,7 +161243,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 20000,
     "tolerans": 0,
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.712",
@@ -161116,7 +161257,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "är trianglarna likformiga",
     "t": "<p>Två trianglar har vinklarna 40°, 60° och 80° respektive 60°, 80° och 40°. Är de likformiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trianglar med samma vinklar är likformiga</p><p>Ordningen spelar ingen roll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför vinklarna</p><p>Båda trianglarna har vinklarna 40°, 60° och 80°. Bara ordningen i uppräkningen skiljer.</p></li><li><p class=\"facit-rubrik\">Lika vinklar räcker för likformighet</p><p>Två trianglar med samma vinklar har samma form. Den ena är en förstoring eller förminskning av den andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, trianglarna är likformiga.</p></div>",
     "familj": "Likformighet och areaskala",
     "formaga": [
       "begrepp"
@@ -161146,7 +161287,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Lika vinklar räcker."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.713",
@@ -161159,7 +161301,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "mikroskop",
     "t": "<p>Ett mikroskop förstorar 400 gånger. En cell ser ut att vara 2 mm i mikroskopet. Hur stor är cellen i verkligheten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkligheten är bilden delad med förstoringen</p><div class=\"facit-matte\">\\[\\frac{2}{400}=0{,}005\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005 mm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förstoringen 400 gånger: dela bildens storlek med 400</p><div class=\"facit-matte\">\\[\\frac{2\\text{ mm}}{400}=0{,}005\\text{ mm}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[0{,}005\\cdot400=2\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cellen är 0,005 mm.</p></div>",
     "familj": "Skala på kartor och ritningar",
     "formaga": [
       "procedur"
@@ -161175,7 +161317,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 0.005,
     "tolerans": 0.0001,
-    "svarEnhet": "mm"
+    "svarEnhet": "mm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.600",
@@ -199201,9 +199344,9 @@ window.BANKMA1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En husritning har kopierats i mindre format. På kopian mäter hela skalstocken 30 mm. En bänk är 12 mm lång på samma kopia. Hur lång är bänken i verkligheten? Svara i meter.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En skalstock från 0 till 6 m, indelad i tre lika långa delar.\" viewBox=\"0 0 335 72\" style=\"max-width:100%;height:auto\"><rect width=\"335\" height=\"72\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><rect x=\"45\" y=\"23\" width=\"240\" height=\"13\" fill=\"#fff\" stroke=\"#293b48\"/><path d=\"M45 29.5h80m80 0h80\" stroke=\"#293b48\" stroke-width=\"13\"/><text x=\"45\" y=\"62\" text-anchor=\"middle\">0</text><text x=\"125\" y=\"62\" text-anchor=\"middle\">2</text><text x=\"205\" y=\"62\" text-anchor=\"middle\">4</text><text x=\"285\" y=\"62\" text-anchor=\"middle\">6 m</text></g></svg></span>",
+  "t": "<p>En husritning har kopierats i mindre format. På kopian mäter hela skalstocken 30 mm. En bänk är 12 mm lång på samma kopia. Hur lång är bänken i verkligheten?</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En skalstock från 0 till 6 m, indelad i tre lika långa delar.\" viewBox=\"0 0 335 72\" style=\"max-width:100%;height:auto\"><rect width=\"335\" height=\"72\" rx=\"7\" fill=\"white\"/><g fill=\"#203044\" font-size=\"15\" font-family=\"sans-serif\"><rect x=\"45\" y=\"23\" width=\"240\" height=\"13\" fill=\"#fff\" stroke=\"#293b48\"/><path d=\"M45 29.5h80m80 0h80\" stroke=\"#293b48\" stroke-width=\"13\"/><text x=\"45\" y=\"62\" text-anchor=\"middle\">0</text><text x=\"125\" y=\"62\" text-anchor=\"middle\">2</text><text x=\"205\" y=\"62\" text-anchor=\"middle\">4</text><text x=\"285\" y=\"62\" text-anchor=\"middle\">6 m</text></g></svg></span>",
   "ledtrad": "<p>Använd skalstocken på just den kopia där bänken mättes.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs skalstocken</p><p>30 mm på kopian motsvarar 6 m i verkligheten. Varje millimeter motsvarar då 6/30 = 0,2 m.</p></li><li><p class=\"facit-rubrik\">Räkna om bänkens längd</p><p>12 · 0,2 m = 2,4 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 2,4 m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs skalstocken på kopian</p><p>30 mm på kopian motsvarar 6 m i verkligheten.</p><div class=\"facit-matte\">\\[\\frac{6\\text{ m}}{30}=0{,}2\\text{ m per mm}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om bänkens längd</p><div class=\"facit-matte\">\\[12\\cdot0{,}2=2{,}4\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bänken är 2,4 m lång.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 2.4,
@@ -199211,7 +199354,9 @@ window.BANKMA1 = [
   "kurs": [
     "1a"
   ],
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "kgInstruktion": "Svara i meter.",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "7.798",
@@ -199231,7 +199376,7 @@ window.BANKMA1 = [
   "självrättning": true,
   "t": "<p>På en monteringsritning är ett beslag förstorat. Avståndet mellan två skruvhål är 18 mm på beslaget och 54 mm på ritningen. Vilken skala har ritningen?</p>",
   "ledtrad": "<p>Vilket av de två avstånden ska stå först i skalan?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför samma avstånd</p><p>Skalan anges som längd på ritningen i förhållande till verklig längd. Här blir det 54:18.</p></li><li><p class=\"facit-rubrik\">Förkorta förhållandet</p><p>Dela båda leden med 18. Skalan är 3:1.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 3:1.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför samma avstånd</p><p>Skalan anges som längden på ritningen mot den verkliga längden: 54:18.</p></li><li><p class=\"facit-rubrik\">Förkorta förhållandet: dela båda talen med 18</p><div class=\"facit-matte\">\\[54:18=3:1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är 3:1.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -199260,7 +199405,8 @@ window.BANKMA1 = [
       "kommentar": "Talen har bytt plats. 1:3 betyder att ritningen är förminskad tre gånger, men 54 mm på ritningen är längre än 18 mm på beslaget. Skriv längden på ritningen först."
     }
   ],
-  "visaAlternativ": true
+  "visaAlternativ": true,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "7.799",
@@ -199280,7 +199426,7 @@ window.BANKMA1 = [
   "självrättning": true,
   "t": "<p>En scen är 12 m bred. På ett arbetsblad finns 16 cm i sidled för ritningen. Scenen ska ritas så stor som möjligt och ändå få plats. Vilken av skalorna i listan ska användas?</p>",
   "ledtrad": "<p>Beräkna hur bred scenen skulle bli på papperet för de olika skalorna.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen för ritningens bredd</p><p>12 m är 1 200 cm. För att få plats måste längderna delas med minst 1 200/16 = 75.</p></li><li><p class=\"facit-rubrik\">Välj bland de tillåtna skalorna</p><p>Skala 1:50 ger 24 cm och är för stor. Skala 1:80 ger 15 cm och utnyttjar mer av bredden än 1:100 eller 1:200.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 1:80.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsen för ritningens bredd</p><p>12 m är 1 200 cm. För att få plats på 16 cm måste längderna delas med minst 1 200/16 = 75.</p></li><li><p class=\"facit-rubrik\">Pröva skalorna i listan</p><p>1:50 ger 24 cm, som är för brett. 1:80 ger 15 cm, 1:100 ger 12 cm och 1:200 ger 6 cm. Av dem som får plats ger 1:80 den största ritningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skala 1:80.</p></div>",
   "svarstyp": "alternativ",
   "rättSvar": null,
   "tolerans": null,
@@ -199309,7 +199455,8 @@ window.BANKMA1 = [
       "kommentar": "I skala 1:100 blir scenen 12 cm bred och får plats. Men en skala med mindre tal efter kolonet ger en större ritning, och den får också plats på 16 cm."
     }
   ],
-  "visaAlternativ": true
+  "visaAlternativ": true,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "7.800",
@@ -199327,17 +199474,18 @@ window.BANKMA1 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En golvläggare mäter arean av ett förråd på en ritning i skala 1:50. Arean på papperet är 32 cm². Hur många kvadratmeter golv ska täckas?</p>",
+  "t": "<p>En golvläggare mäter arean av ett förråd på en ritning i skala 1:50. Arean på papperet är 36 cm². Hur många kvadratmeter golv ska täckas?</p>",
   "ledtrad": "<p>Tänk dig en ruta på ritningen med sidan 1 cm.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean som motsvarar en ruta</p><p>En centimeter på papperet är 0,50 m i förrådet. En kvadratcentimeter motsvarar därför 0,50 · 0,50 = 0,25 m².</p></li><li><p class=\"facit-rubrik\">Hela golvet</p><p>32 · 0,25 m² = 8 m².</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 8 m².</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean som motsvarar en ruta på 1 cm²</p><p>En centimeter på papperet är 0,50 m i förrådet. En kvadratcentimeter motsvarar därför 0,50 · 0,50 = 0,25 m².</p></li><li><p class=\"facit-rubrik\">Hela golvet</p><div class=\"facit-matte\">\\[36\\cdot0{,}25=9\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Golvet är 9 m².</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
-  "rättSvar": 8,
+  "rättSvar": 9,
   "tolerans": 0,
   "kurs": [
     "1a"
   ],
-  "svarEnhet": "m²"
+  "svarEnhet": "m²",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "7.801",
@@ -199357,14 +199505,15 @@ window.BANKMA1 = [
   "självrättning": true,
   "t": "<p>På en planritning i skala 1:100 ligger två rör 26 mm från varandra, mätt mellan rörens mittpunkter. På detaljritningen ska samma avstånd vara 13 cm. Vilket tal ska stå i rutan för detaljritningens skala 1:□?</p>",
   "ledtrad": "<p>Bestäm först avståndet mellan rören i verkligheten.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkligt avstånd</p><p>26 mm på planritningen motsvarar 2 600 mm eller 260 cm.</p></li><li><p class=\"facit-rubrik\">Detaljritningens skala</p><p>På detaljritningen motsvarar 13 cm ett verkligt avstånd på 260 cm. Eftersom 260/13 = 20 blir skalan 1:20.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 20.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det verkliga avståndet (skala 1:100)</p><div class=\"facit-matte\">\\[26\\cdot100=2\\,600\\text{ mm}=260\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Detaljritningens skala</p><div class=\"facit-matte\">\\[\\frac{260}{13}=20\\]</div><p>13 cm på detaljritningen motsvarar 260 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skalan är 1:20, så talet i rutan är 20.</p></div>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 20,
   "tolerans": 0,
   "kurs": [
     "1a"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "2.651",

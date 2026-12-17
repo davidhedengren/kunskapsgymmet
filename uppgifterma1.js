@@ -125729,9 +125729,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två mätningar är 10,0 ± 0,1 cm och 10,2 ± 0,1 cm. Vilket påstående är korrekt?</p>",
+    "t": "<p>Två elever mäter samma penna. Den ena får 10,0 ± 0,1 cm och den andra 10,2 ± 0,1 cm. Vilket påstående stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Intervallen är 9,9–10,1 cm respektive 10,1–10,3 cm.</p></li><li><p>De har exakt en gemensam gränspunkt: <strong>10,1 cm</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Intervallen möts i 10,1 cm.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda mätningarna som intervall</p><div class=\"facit-matte\">\\[10{,}0\\pm0{,}1:\\ 9{,}9\\text{ till }10{,}1\\text{ cm}\\]</div><div class=\"facit-matte\">\\[10{,}2\\pm0{,}1:\\ 10{,}1\\text{ till }10{,}3\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Jämför ändpunkterna</p><p>Det första intervallet slutar vid 10,1 cm, precis där det andra börjar. Intervallen har bara den punkten gemensamt.</p></li><li><p class=\"facit-rubrik\">Vad betyder det för pennan?</p><p>Båda mätningarna kan bara stämma om pennan är 10,1 cm lång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intervallen möts i 10,1 cm.</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -125749,7 +125749,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "alternativ": [{"txt": "Intervallen har ett mellanrum på 0,1 cm.", "ratt": false, "kommentar": "Det första intervallet slutar vid 10,1 cm och det andra börjar där; inget mellanrum finns."}, {"txt": "Intervallen möts i 10,1 cm.", "ratt": true}, {"txt": "Intervallen överlappar från 10,0 till 10,2 cm.", "ratt": false, "kommentar": "Första intervallet slutar vid 10,1 cm och det andra börjar där; de möts bara i den punkten."}, {"txt": "Det första intervallet ligger helt inuti det andra.", "ratt": false, "kommentar": "Det första intervallet börjar vid 9,9 cm, utanför det andra intervallet."}]
+    "alternativ": [
+      {
+        "txt": "Intervallen har ett mellanrum på 0,1 cm.",
+        "ratt": false,
+        "kommentar": "Det första intervallet slutar vid 10,1 cm och det andra börjar där; inget mellanrum finns."
+      },
+      {
+        "txt": "Intervallen möts i 10,1 cm.",
+        "ratt": true
+      },
+      {
+        "txt": "Intervallen överlappar från 10,0 till 10,2 cm.",
+        "ratt": false,
+        "kommentar": "Första intervallet slutar vid 10,1 cm och det andra börjar där; de möts bara i den punkten."
+      },
+      {
+        "txt": "Det första intervallet ligger helt inuti det andra.",
+        "ratt": false,
+        "kommentar": "Det första intervallet börjar vid 9,9 cm, utanför det andra intervallet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.06",
@@ -126257,8 +126278,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Ett golv mäts till 4,0 m × 3,0 m. Båda måtten har osäkerheten ±0,05 m.</p><p>a) Beräkna arean med de uppmätta värdena.<br>b) Bestäm minsta och största möjliga area.<br>c) Hur stor blir den ungefärliga absoluta areaosäkerheten och den relativa osäkerheten i procent, räknat från 12,0 m²?<br>d) Varför blir den relativa areaosäkerheten större än den relativa osäkerheten i ett enskilt längdmått?</p><p>d) Välj bäst förklaring:<br>A. I en produkt bidrar osäkerheten från båda längderna; små relativa fel adderas ungefär.<br>B. Area mäts i m², därför fördubblas alltid alla mätfel exakt.<br>C. Den längsta sidan bestämmer ensam osäkerheten i arean.<br>D. Osäkerheten beror bara på hur många decimaler som skrivs.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>4,0·3,0 = <strong>12,0 m²</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minst: 3,95·2,95 = 11,6525 ≈ <strong>11,65 m²</strong>.</p></li><li><p>Störst: 4,05·3,05 = 12,3525 ≈ <strong>12,35 m²</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det motsvarar ungefär ±0,35 m², eller 0,35/12·100 ≈ <strong>2,9 %</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>A</strong>.</p></li><li><p>När två osäkra längder multipliceras påverkar båda produkten; för små relativa fel blir den relativa osäkerheten ungefär summan av längdernas relativa osäkerheter.</p></li></ol></div></div></div>",
+    "t": "<p>Ett golv mäts till 4,0 m × 3,0 m. Båda måtten kan vara fel med högst 0,05 m.</p><p>a) Beräkna golvets area med de uppmätta måtten.<br>b) Bestäm den minsta och den största möjliga arean.<br>c) Hur mycket kan arean som mest avvika från 12,0 m²? Hur många procent av 12,0 m² är det?<br>d) Varför blir arean relativt sett osäkrare än varje längdmått? Välj den bästa förklaringen.</p><p>A. Båda längderna är osäkra, och i en produkt läggs deras relativa fel ungefär ihop.<br>B. Arean mäts i m², och därför fördubblas alltid alla mätfel exakt.<br>C. Bara den längsta sidan påverkar osäkerheten i arean.<br>D. Osäkerheten beror bara på hur många decimaler man skriver.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Area = längd · bredd</p><div class=\"facit-matte\">\\[4{,}0\\cdot3{,}0=12{,}0\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">b) Minsta area: båda sidorna så korta som möjligt</p><div class=\"facit-matte\">\\[3{,}95\\cdot2{,}95=11{,}6525\\approx11{,}65\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">b) Största area: båda sidorna så långa som möjligt</p><div class=\"facit-matte\">\\[4{,}05\\cdot3{,}05=12{,}3525\\approx12{,}35\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">c) Avvikelsen från 12,0 m²</p><div class=\"facit-matte\">\\[12{,}35-12{,}0=0{,}35\\]</div><div class=\"facit-matte\">\\[12{,}0-11{,}65=0{,}35\\]</div></li><li><p class=\"facit-rubrik\">c) Avvikelsen i procent av arean</p><div class=\"facit-matte\">\\[\\frac{0{,}35}{12{,}0}\\approx0{,}029=2{,}9\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">d) Längdernas relativa osäkerheter</p><div class=\"facit-matte\">\\[\\frac{0{,}05}{4{,}0}=1{,}25\\,\\%\\]</div><div class=\"facit-matte\">\\[\\frac{0{,}05}{3{,}0}\\approx1{,}67\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">d) I en produkt läggs de relativa felen ungefär ihop</p><div class=\"facit-matte\">\\[1{,}25\\,\\%+1{,}67\\,\\%\\approx2{,}9\\,\\%\\]</div><p>Det stämmer med c). Alternativ A är rätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 12,0 m²  b) 11,65 m² och 12,35 m²  c) ungefär 0,35 m², alltså ungefär 2,9 %  d) A</p></div>",
     "familj": "Absolut och relativt mätfel",
     "geogebra": false,
     "miniräknare": true,
@@ -126330,7 +126351,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.18",
@@ -126936,8 +126958,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Ange mellan vilka värden det verkliga måttet bedöms ligga.</p><p>a) 50,0 cm med osäkerheten \\(\\pm0{,}5\\) cm<br>b) 12,0 kg med osäkerheten \\(\\pm0{,}2\\) kg<br>c) 100 ml med osäkerheten \\(\\pm2\\) ml</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>50,0 ± 0,5 ger <strong>49,5–50,5 cm</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>12,0 ± 0,2 ger <strong>11,8–12,2 kg</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>100 ± 2 ger <strong>98–102 ml</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>Ange mellan vilka värden det verkliga värdet kan ligga.</p><p>a) En pall mäts till 50,0 cm med osäkerheten \\(\\pm0{,}5\\) cm.<br>b) En säck potatis vägs till 12,0 kg med osäkerheten \\(\\pm0{,}2\\) kg.<br>c) Ett mätglas visar 100 ml med osäkerheten \\(\\pm2\\) ml.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pallen kan vara 0,5 cm kortare eller längre</p><div class=\"facit-matte\">\\[50{,}0-0{,}5=49{,}5\\]</div><div class=\"facit-matte\">\\[50{,}0+0{,}5=50{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,5–50,5 cm.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Säcken kan väga 0,2 kg mindre eller mer</p><div class=\"facit-matte\">\\[12{,}0-0{,}2=11{,}8\\]</div><div class=\"facit-matte\">\\[12{,}0+0{,}2=12{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,8–12,2 kg.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden kan vara 2 ml mindre eller mer</p><div class=\"facit-matte\">\\[100-2=98\\]</div><div class=\"facit-matte\">\\[100+2=102\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 98–102 ml.</p></div></div></div></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
@@ -127012,44 +127034,54 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ange mellan vilka värden det verkliga måttet bedöms ligga.</p><p>50,0 cm med osäkerheten \\(\\pm0{,}5\\) cm</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>50,0 ± 0,5 ger <strong>49,5–50,5 cm</strong>.</p></li></ol></div>",
+        "t": "<p>Ange mellan vilka värden det verkliga värdet kan ligga.</p><p>En pall mäts till 50,0 cm med osäkerheten \\(\\pm0{,}5\\) cm.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pallen kan vara 0,5 cm kortare eller längre</p><div class=\"facit-matte\">\\[50{,}0-0{,}5=49{,}5\\]</div><div class=\"facit-matte\">\\[50{,}0+0{,}5=50{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,5–50,5 cm.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Subtrahera felmarginalen för den nedre gränsen och addera den för den övre.</p>",
+        "ledtrad": "<p>Hur mycket kortare och hur mycket längre än 50,0 cm kan pallen vara?</p>",
         "traningsniva": 1,
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Nedre gräns", "Övre gräns"]
+        "svarEtiketter": [
+          "Nedre gräns",
+          "Övre gräns"
+        ]
       },
       {
         "etikett": "b",
-        "t": "<p>Ange mellan vilka värden det verkliga måttet bedöms ligga.</p><p>12,0 kg med osäkerheten \\(\\pm0{,}2\\) kg</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>12,0 ± 0,2 ger <strong>11,8–12,2 kg</strong>.</p></li></ol></div>",
+        "t": "<p>Ange mellan vilka värden det verkliga värdet kan ligga.</p><p>En säck potatis vägs till 12,0 kg med osäkerheten \\(\\pm0{,}2\\) kg.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Säcken kan väga 0,2 kg mindre eller mer</p><div class=\"facit-matte\">\\[12{,}0-0{,}2=11{,}8\\]</div><div class=\"facit-matte\">\\[12{,}0+0{,}2=12{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11,8–12,2 kg.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Subtrahera felmarginalen för den nedre gränsen och addera den för den övre.</p>",
+        "ledtrad": "<p>Hur mycket mindre och hur mycket mer än 12,0 kg kan säcken väga?</p>",
         "traningsniva": 1,
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Nedre gräns", "Övre gräns"]
+        "svarEtiketter": [
+          "Nedre gräns",
+          "Övre gräns"
+        ]
       },
       {
         "etikett": "c",
-        "t": "<p>Ange mellan vilka värden det verkliga måttet bedöms ligga.</p><p>100 ml med osäkerheten \\(\\pm2\\) ml</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>100 ± 2 ger <strong>98–102 ml</strong>.</p></li></ol></div>",
+        "t": "<p>Ange mellan vilka värden det verkliga värdet kan ligga.</p><p>Ett mätglas visar 100 ml med osäkerheten \\(\\pm2\\) ml.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden kan vara 2 ml mindre eller mer</p><div class=\"facit-matte\">\\[100-2=98\\]</div><div class=\"facit-matte\">\\[100+2=102\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 98–102 ml.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Subtrahera felmarginalen för den nedre gränsen och addera den för den övre.</p>",
+        "ledtrad": "<p>Hur mycket mindre och hur mycket mer än 100 ml kan det vara?</p>",
         "traningsniva": 1,
         "arbetsinsats": 1,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Nedre gräns", "Övre gräns"]
+        "svarEtiketter": [
+          "Nedre gräns",
+          "Övre gräns"
+        ]
       }
     ],
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.30",
@@ -128949,8 +128981,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två delar mäts till \\(42{,}0\\pm0{,}2\\) cm och \\(18{,}0\\pm0{,}1\\) cm och ska monteras efter varandra.</p>\n<p>a) Bestäm minsta och största möjliga totallängd.<br>\nb) Konstruktionen kräver att totallängden ligger inom \\(60{,}0\\pm0{,}2\\) cm. Kan kravet garanteras utifrån mätintervallen? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första delen kan vara 41,8–42,2 cm och den andra 17,9–18,1 cm.</p></li><li><p>Summan kan därför ligga mellan <strong>59,7 och 60,3 cm</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kravet 60,0 ± 0,2 cm tillåter bara 59,8–60,2 cm.</p></li><li><p>Eftersom det möjliga intervallet är bredare kan kravet <strong>inte garanteras</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>Ett bordsben görs av två rörbitar som svetsas ihop ände mot ände. Bitarna mäts till \\(42{,}0\\pm0{,}2\\) cm och \\(18{,}0\\pm0{,}1\\) cm.</p><p>a) Bestäm den minsta och den största möjliga längden på bordsbenet.<br>b) Bordsbenet ska vara \\(60{,}0\\pm0{,}2\\) cm långt. Kan man vara säker på att det blir det? Motivera.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortaste benet: båda bitarna så korta som möjligt</p><div class=\"facit-matte\">\\[41{,}8+17{,}9=59{,}7\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Längsta benet: båda bitarna så långa som möjligt</p><div class=\"facit-matte\">\\[42{,}2+18{,}1=60{,}3\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 59,7 cm och 60,3 cm.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kravet \\(60{,}0\\pm0{,}2\\) cm som intervall</p><div class=\"facit-matte\">\\[59{,}8\\text{ till }60{,}2\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Benets möjliga längder</p><div class=\"facit-matte\">\\[41{,}8+17{,}9=59{,}7\\text{ cm}\\]</div><div class=\"facit-matte\">\\[42{,}2+18{,}1=60{,}3\\text{ cm}\\]</div><p>Benet kan bli upp till 0,3 cm för kort eller för långt, men kravet tillåter bara 0,2 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, benet kan bli 59,7 cm eller 60,3 cm, och det ligger utanför kravet.</p></div></div></div></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -128964,8 +128996,8 @@ window.BANKMA1 = [
     ],
     "tolerans": [
       [
-        0.1,
-        0.1
+        1e-09,
+        1e-09
       ],
       null
     ],
@@ -128994,7 +129026,7 @@ window.BANKMA1 = [
       false,
       true
     ],
-    "ledtrad": "<p>Vid en garanti måste även de ogynnsammaste ändpunkterna klara kravet. Lägg ihop minvärden respektive maxvärden.</p>",
+    "ledtrad": "<p>I värsta fall är båda bitarna för korta, eller båda för långa.</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": true,
@@ -129002,30 +129034,34 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Två delar mäts till \\(42{,}0\\pm0{,}2\\) cm och \\(18{,}0\\pm0{,}1\\) cm och ska monteras efter varandra.</p><p>Bestäm minsta och största möjliga totallängd.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första delen kan vara 41,8–42,2 cm och den andra 17,9–18,1 cm.</p></li><li><p>Summan kan därför ligga mellan <strong>59,7 och 60,3 cm</strong>.</p></li></ol></div>",
+        "t": "<p>Ett bordsben görs av två rörbitar som svetsas ihop ände mot ände. Bitarna mäts till \\(42{,}0\\pm0{,}2\\) cm och \\(18{,}0\\pm0{,}1\\) cm.</p><p>Bestäm den minsta och den största möjliga längden på bordsbenet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortaste benet: båda bitarna så korta som möjligt</p><div class=\"facit-matte\">\\[41{,}8+17{,}9=59{,}7\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Längsta benet: båda bitarna så långa som möjligt</p><div class=\"facit-matte\">\\[42{,}2+18{,}1=60{,}3\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 59,7 cm och 60,3 cm.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vid en garanti måste även de ogynnsammaste ändpunkterna klara kravet. Lägg ihop minvärden respektive maxvärden.</p>",
+        "ledtrad": "<p>Lägg ihop de minsta längderna för det kortaste benet och de största för det längsta.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Minsta längd", "Största längd"]
+        "svarEtiketter": [
+          "Minsta längd",
+          "Största längd"
+        ]
       },
       {
         "etikett": "b",
-        "t": "<p>Två delar mäts till \\(42{,}0\\pm0{,}2\\) cm och \\(18{,}0\\pm0{,}1\\) cm och ska monteras efter varandra.</p><p>Konstruktionen kräver att totallängden ligger inom \\(60{,}0\\pm0{,}2\\) cm. Kan kravet garanteras utifrån mätintervallen? Motivera.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kravet 60,0 ± 0,2 cm tillåter bara 59,8–60,2 cm.</p></li><li><p>Eftersom det möjliga intervallet är bredare kan kravet <strong>inte garanteras</strong>.</p></li></ol></div>",
+        "t": "<p>Ett bordsben görs av två rörbitar som svetsas ihop ände mot ände. Bitarna mäts till \\(42{,}0\\pm0{,}2\\) cm och \\(18{,}0\\pm0{,}1\\) cm.</p><p>Bordsbenet ska vara \\(60{,}0\\pm0{,}2\\) cm långt. Kan man vara säker på att det blir det? Motivera.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kravet \\(60{,}0\\pm0{,}2\\) cm som intervall</p><div class=\"facit-matte\">\\[59{,}8\\text{ till }60{,}2\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Benets möjliga längder</p><div class=\"facit-matte\">\\[41{,}8+17{,}9=59{,}7\\text{ cm}\\]</div><div class=\"facit-matte\">\\[42{,}2+18{,}1=60{,}3\\text{ cm}\\]</div><p>Benet kan bli upp till 0,3 cm för kort eller för långt, men kravet tillåter bara 0,2 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, benet kan bli 59,7 cm eller 60,3 cm, och det ligger utanför kravet.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vid en garanti måste även de ogynnsammaste ändpunkterna klara kravet. Lägg ihop minvärden respektive maxvärden.</p>",
+        "ledtrad": "<p>Hur mycket kan de två bitarnas fel bli tillsammans i värsta fall? Jämför med vad kravet tillåter.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.76",
@@ -129552,8 +129588,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett instrument har osäkerheten ±0,5 mm och visar 83,2 mm. Vilket intervall bör anges?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[83{,}2-0{,}5=82{,}7,\\qquad83{,}2+0{,}5=83{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 82,7–83,7 mm</p></div>",
+    "t": "<p>Ett mätinstrument visar 83,2 mm och har osäkerheten ±0,5 mm. Mellan vilka värden ligger den verkliga längden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå 0,5 mm åt vardera hållet från 83,2 mm</p><div class=\"facit-matte\">\\[83{,}2-0{,}5=82{,}7\\]</div><div class=\"facit-matte\">\\[83{,}2+0{,}5=83{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 82,7–83,7 mm</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -129571,7 +129607,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "alternativ": [{"txt": "83,0–83,4 mm", "ratt": false, "kommentar": "Osäkerheten är ±0,5 mm, inte ±0,2 mm."}, {"txt": "82,5–83,5 mm", "ratt": false, "kommentar": "83,2 ska vara mitt i intervallet, inte 83,0."}, {"txt": "82,7–83,7 mm", "ratt": true}, {"txt": "83,2–83,7 mm", "ratt": false, "kommentar": "Osäkerheten gäller åt båda hållen, så värdet kan också vara mindre än 83,2."}]
+    "alternativ": [
+      {
+        "txt": "83,0–83,4 mm",
+        "ratt": false,
+        "kommentar": "Osäkerheten är ±0,5 mm, inte ±0,2 mm."
+      },
+      {
+        "txt": "82,5–83,5 mm",
+        "ratt": false,
+        "kommentar": "83,2 ska vara mitt i intervallet, inte 83,0."
+      },
+      {
+        "txt": "82,7–83,7 mm",
+        "ratt": true
+      },
+      {
+        "txt": "83,2–83,7 mm",
+        "ratt": false,
+        "kommentar": "Osäkerheten gäller åt båda hållen, så värdet kan också vara mindre än 83,2."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.91",
@@ -131298,8 +131355,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två instrument ger mätvärdena \\(50{,}0\\pm0{,}2\\) mm respektive \\(8{,}0\\pm0{,}1\\) mm.</p>\n<p>a) Beräkna den relativa felmarginalen i procent för båda mätningarna.<br>b) Vilken mätning är relativt sett mer precis?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första: 0,2/50,0·100 = <strong>0,4 %</strong>.</p></li><li><p>Andra: 0,1/8,0·100 = <strong>1,25 %</strong>.</p></li><li><p>Den <strong>första</strong> mätningen är relativt mer precis eftersom den relativa felmarginalen är mindre.</p></li></ol></div>",
+    "t": "<p>En skruv mäts till \\(50{,}0\\pm0{,}2\\) mm (första mätningen) och en bricka till \\(8{,}0\\pm0{,}1\\) mm (andra mätningen).</p><p>a) Hur stor är den relativa felmarginalen i procent för varje mätning?<br>b) Vilken mätning är mest noggrann relativt sett, den första eller den andra?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje felmarginal med sitt eget mätvärde</p><div class=\"facit-matte\">\\[\\text{Första: }\\frac{0{,}2}{50{,}0}=0{,}004=0{,}4\\,\\%\\]</div><div class=\"facit-matte\">\\[\\text{Andra: }\\frac{0{,}1}{8{,}0}=0{,}0125=1{,}25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Första 0,4 %, andra 1,25 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför de relativa felmarginalerna</p><p>0,4 % är mindre än 1,25 %. Skruven har den största felmarginalen i millimeter, men i förhållande till sin längd är felet minst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den första mätningen (skruven).</p></div></div></div></div>",
     "familj": "Absolut och relativt mätfel",
     "geogebra": false,
     "miniräknare": true,
@@ -131345,30 +131402,34 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Två instrument ger mätvärdena \\(50{,}0\\pm0{,}2\\) mm respektive \\(8{,}0\\pm0{,}1\\) mm.</p><p>Beräkna den relativa felmarginalen i procent för båda mätningarna.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Första mätningen:</p><div class=\"facit-matte\">\\[0{,}2/50{,}0\\cdot100=0{,}4\\,\\%\\].</div></div></li><li><div class=\"facit-berakning\"><p>Andra mätningen:</p><div class=\"facit-matte\">\\[0{,}1/8{,}0\\cdot100=1{,}25\\,\\%\\].</div></div></li></ol></div>",
+        "t": "<p>En skruv mäts till \\(50{,}0\\pm0{,}2\\) mm (första mätningen) och en bricka till \\(8{,}0\\pm0{,}1\\) mm (andra mätningen).</p><p>Hur stor är den relativa felmarginalen i procent för varje mätning?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje felmarginal med sitt eget mätvärde</p><div class=\"facit-matte\">\\[\\text{Första: }\\frac{0{,}2}{50{,}0}=0{,}004=0{,}4\\,\\%\\]</div><div class=\"facit-matte\">\\[\\text{Andra: }\\frac{0{,}1}{8{,}0}=0{,}0125=1{,}25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Första 0,4 %, andra 1,25 %.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Jämför inte bara de absoluta felmarginalerna. Dividera varje felmarginal med sitt eget mätvärde.</p>",
+        "ledtrad": "<p>Dividera felmarginalen med mätvärdet och gör om till procent.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Första mätningen", "Andra mätningen"]
+        "svarEtiketter": [
+          "Första (%)",
+          "Andra (%)"
+        ]
       },
       {
         "etikett": "b",
-        "t": "<p>Två instrument ger mätvärdena \\(50{,}0\\pm0{,}2\\) mm respektive \\(8{,}0\\pm0{,}1\\) mm.</p><p>Vilken mätning är relativt sett mer precis?</p><p><em>De relativa felmarginalerna är 0,4 % respektive 1,25 %.</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den första mätningen är relativt mer precis eftersom 0,4 % är mindre än 1,25 %.</p></li></ol></div>",
+        "t": "<p>En skruv mäts till \\(50{,}0\\pm0{,}2\\) mm (första mätningen) och en bricka till \\(8{,}0\\pm0{,}1\\) mm (andra mätningen).</p><p>Vilken mätning är mest noggrann relativt sett, den första eller den andra?</p><p><em>De relativa felmarginalerna är 0,4 % respektive 1,25 %.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför de relativa felmarginalerna</p><p>0,4 % är mindre än 1,25 %. Skruven har den största felmarginalen i millimeter, men i förhållande till sin längd är felet minst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den första mätningen (skruven).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Jämför inte bara de absoluta felmarginalerna. Dividera varje felmarginal med sitt eget mätvärde.</p>",
+        "ledtrad": "<p>Den mätning som har minst relativ felmarginal är mest noggrann.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.133",
@@ -131379,8 +131440,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En längd mäts till 48,0 cm med en möjlig mätosäkerhet på ±0,2 cm. Ange intervallet där den verkliga längden bedöms ligga.</p><span class=\"fig\"><svg width=\"430\" height=\"165\" viewBox=\"0 0 430 165\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tallinje där intervallet 47,8 till 48,2 cm är markerat\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"163\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"140.5\" y=\"79\" width=\"178.9\" height=\"34\" fill=\"#315F91\" opacity=\"0.13\"/><line x1=\"50\" y1=\"96\" x2=\"410\" y2=\"96\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"140.5\" y1=\"81\" x2=\"140.5\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3\"/><line x1=\"319.5\" y1=\"81\" x2=\"319.5\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3\"/><line x1=\"230.0\" y1=\"81\" x2=\"230.0\" y2=\"111\" stroke=\"#315F91\" stroke-width=\"3\"/><text x=\"140.5\" y=\"131\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"600\">47,8</text><text x=\"319.5\" y=\"131\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"600\">48,2</text><text x=\"230.0\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#315F91\" font-weight=\"700\">48,0 cm</text><text x=\"215\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">uppmätt värde med osäkerhet</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[48{,}0-0{,}2=47{,}8,\\qquad48{,}0+0{,}2=48{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 47,8–48,2 cm</p></div>",
+    "t": "<p>En längd mäts till 48,0 cm med en möjlig mätosäkerhet på ±0,2 cm. Ange intervallet där den verkliga längden bedöms ligga.</p><span class=\"fig\"><svg width=\"430\" height=\"165\" viewBox=\"0 0 430 165\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tallinje med mätvärdet 48,0 cm i mitten av ett osäkerhetsintervall vars gränser är okända\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"163\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"140.5\" y=\"79\" width=\"178.9\" height=\"34\" fill=\"#315F91\" opacity=\"0.13\"/><line x1=\"50\" y1=\"96\" x2=\"410\" y2=\"96\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"140.5\" y1=\"81\" x2=\"140.5\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3\"/><line x1=\"319.5\" y1=\"81\" x2=\"319.5\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3\"/><line x1=\"230.0\" y1=\"81\" x2=\"230.0\" y2=\"111\" stroke=\"#315F91\" stroke-width=\"3\"/><text x=\"140.5\" y=\"131\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"600\">?</text><text x=\"319.5\" y=\"131\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"600\">?</text><text x=\"230.0\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#315F91\" font-weight=\"700\">48,0 cm</text><text x=\"215\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">uppmätt värde med osäkerhet</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden kan vara 0,2 cm kortare eller längre än 48,0 cm</p><div class=\"facit-matte\">\\[48{,}0-0{,}2=47{,}8\\]</div><div class=\"facit-matte\">\\[48{,}0+0{,}2=48{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 47,8–48,2 cm</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
@@ -131413,7 +131474,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.134",
@@ -131424,8 +131486,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En rektangulär platta ska ha måtten 12,4 cm × 8,6 cm. Båda längdmåtten får i verkligheten avvika högst \\(\\pm t\\) cm från sina målvärden.</p>\n<p>Plattans area måste garanterat ligga inom \\(106{,}64\\pm1{,}50\\) cm².</p>\n<p>Bestäm det största möjliga värdet på \\(t\\). Motivera vilket extremfall som styr.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Största area är (12,4+t)(8,6+t) och måste vara högst 108,14 cm².</p></li><li><p>Minsta area är (12,4−t)(8,6−t) och måste vara minst 105,14 cm².</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Gränsekvationerna ger ungefär t = 0,07119 cm respektive</p><div class=\"facit-matte\">\\[t=0{,}07167\\, \\mathrm{cm}\\]</div></div></li><li><p>Det första villkoret är strängare.</p></li></ol><p class=\"facit-svar\"><strong>Största möjliga t är cirka 0,0712 cm = 0,712 mm.</strong></p></div>",
+    "t": "<p>En rektangulär platta ska ha måtten 12,4 cm × 8,6 cm. Varje sida får vara högst \\(t\\) cm för lång eller för kort.</p>\n<p>Plattans area måste garanterat ligga inom \\(106{,}64\\pm1{,}50\\) cm².</p>\n<p>Hur stort får \\(t\\) vara som mest? Motivera vilket fall som avgör.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean som ska garanteras</p><div class=\"facit-matte\">\\[106{,}64-1{,}50=105{,}14\\]</div><div class=\"facit-matte\">\\[106{,}64+1{,}50=108{,}14\\]</div><p>Arean måste ligga mellan 105,14 cm² och 108,14 cm².</p></li><li><p class=\"facit-rubrik\">Största area: båda sidorna \\(t\\) cm för långa</p><div class=\"facit-matte\">\\[(12{,}4+t)(8{,}6+t)=108{,}14\\]</div><div class=\"facit-matte\">\\[106{,}64+21t+t^2=108{,}14\\]</div><div class=\"facit-matte\">\\[t^2+21t-1{,}5=0\\]</div><p>Ekvationen kan också lösas grafiskt i GeoGebra: rita \\(y=(12{,}4+x)(8{,}6+x)\\) och \\(y=108{,}14\\) och läs av skärningspunkten.</p></li><li><p class=\"facit-rubrik\">pq-formeln: \\(t=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&t=-10{,}5+\\sqrt{10{,}5^2+1{,}5}\\\\&\\phantom{t}=-10{,}5+\\sqrt{111{,}75}\\\\&\\phantom{t}\\approx0{,}07119\\end{aligned}\\]</div><p>Den andra roten är negativ och kan inte vara en felmarginal.</p></li><li><p class=\"facit-rubrik\">Minsta area: båda sidorna \\(t\\) cm för korta</p><div class=\"facit-matte\">\\[(12{,}4-t)(8{,}6-t)=105{,}14\\]</div><div class=\"facit-matte\">\\[t^2-21t+1{,}5=0\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}&t=10{,}5-\\sqrt{10{,}5^2-1{,}5}\\\\&\\phantom{t}=10{,}5-\\sqrt{108{,}75}\\\\&\\phantom{t}\\approx0{,}07167\\end{aligned}\\]</div><p>Den andra roten, ungefär 20,9, är orimlig.</p></li><li><p class=\"facit-rubrik\">Det minsta t-värdet avgör</p><p>Med t = 0,0717 cm kan arean bli för stor. Det är alltså fallet med båda sidorna för långa som styr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> t får vara högst ungefär 0,0712 cm, alltså cirka 0,7 mm. Fallet där båda sidorna är för långa avgör.</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": true,
     "miniräknare": true,
@@ -131443,7 +131505,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.135",
@@ -131454,8 +131517,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En massa mäts till \\(2{,}40\\pm0{,}05\\) kg.</p><p>a) Ange intervallet.<br>b) Hur brett är hela intervallet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[2{,}40-0{,}05=2{,}35,\\qquad2{,}40+0{,}05=2{,}45\\]</div></li><li><p class=\"facit-rubrik\">b) Bredden är skillnaden mellan gränserna</p><div class=\"facit-matte\">\\[2{,}45-2{,}35=0{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 2,35–2,45 kg b) 0,10 kg</p></div>",
+    "t": "<p>Ett paket vägs på posten till \\(2{,}40\\pm0{,}05\\) kg.</p><p>a) Mellan vilka värden ligger paketets verkliga vikt?<br>b) Hur stor är skillnaden mellan den största och den minsta möjliga vikten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Paketet kan väga 0,05 kg mindre eller mer</p><div class=\"facit-matte\">\\[2{,}40-0{,}05=2{,}35\\]</div><div class=\"facit-matte\">\\[2{,}40+0{,}05=2{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,35–2,45 kg</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervallet är två felmarginaler brett</p><div class=\"facit-matte\">\\[2\\cdot0{,}05=0{,}10\\text{ kg}\\]</div><p>Kontroll: 2,45 − 2,35 = 0,10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,10 kg</p></div></div></div></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
@@ -131501,30 +131564,34 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En massa mäts till \\(2{,}40\\pm0{,}05\\) kg.</p><p>Ange intervallet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[2{,}40-0{,}05=2{,}35,\\qquad2{,}40+0{,}05=2{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,35–2,45 kg</p></div>",
+        "t": "<p>Ett paket vägs på posten till \\(2{,}40\\pm0{,}05\\) kg.</p><p>Mellan vilka värden ligger paketets verkliga vikt?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Paketet kan väga 0,05 kg mindre eller mer</p><div class=\"facit-matte\">\\[2{,}40-0{,}05=2{,}35\\]</div><div class=\"facit-matte\">\\[2{,}40+0{,}05=2{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,35–2,45 kg</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Hela intervallbredden är två felmarginaler, inte en.</p>",
+        "ledtrad": "<p>Hur mycket mindre och hur mycket mer än 2,40 kg kan paketet väga?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Nedre gräns", "Övre gräns"]
+        "svarEtiketter": [
+          "Nedre gräns",
+          "Övre gräns"
+        ]
       },
       {
         "etikett": "b",
-        "t": "<p>En massa mäts till \\(2{,}40\\pm0{,}05\\) kg.</p><p>Hur brett är hela intervallet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bredden är skillnaden mellan gränserna</p><div class=\"facit-matte\">\\[2{,}45-2{,}35=0{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,10 kg</p></div>",
+        "t": "<p>Ett paket vägs på posten till \\(2{,}40\\pm0{,}05\\) kg.</p><p>Hur stor är skillnaden mellan den största och den minsta möjliga vikten?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervallet är två felmarginaler brett</p><div class=\"facit-matte\">\\[2\\cdot0{,}05=0{,}10\\text{ kg}\\]</div><p>Kontroll: 2,45 − 2,35 = 0,10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,10 kg</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Hela intervallbredden är två felmarginaler, inte en.</p>",
+        "ledtrad": "<p>Skillnaden är två felmarginaler, inte en.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.136",
@@ -131535,8 +131602,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En stålbalk mäts till 125,0 cm med mätosäkerheten ±0,5 cm.</p><p>a) Ange minsta och största möjliga längd.<br>b) Två sådana balkar läggs i rad. Ange minsta och största möjliga totallängd.<br>c) Hur stor blir den totala absoluta osäkerheten ± i värsta fall?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>124,5–125,5 cm</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minst 124,5+124,5 = <strong>249,0 cm</strong>; högst 125,5+125,5 = <strong>251,0 cm</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I värsta fall avviker båda åt samma håll, så felmarginalerna adderas: <strong>±1,0 cm</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>En stålbalk mäts till 125,0 cm med osäkerheten ±0,5 cm.</p><p>a) Vilken är den minsta och den största möjliga längden?<br>b) Två sådana balkar läggs i rad. Vilken är den minsta och den största möjliga totallängden?<br>c) Skriv totallängden som \\(250{,}0\\pm d\\) cm. Hur stort är \\(d\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Balken kan vara 0,5 cm kortare eller längre</p><div class=\"facit-matte\">\\[125{,}0-0{,}5=124{,}5\\]</div><div class=\"facit-matte\">\\[125{,}0+0{,}5=125{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 124,5 cm och 125,5 cm.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortast: båda balkarna så korta som möjligt</p><div class=\"facit-matte\">\\[124{,}5+124{,}5=249{,}0\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Längst: båda balkarna så långa som möjligt</p><div class=\"facit-matte\">\\[125{,}5+125{,}5=251{,}0\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 249,0 cm och 251,0 cm.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I värsta fall är båda balkarna fel åt samma håll</p><div class=\"facit-matte\">\\[0{,}5+0{,}5=1{,}0\\text{ cm}\\]</div><p>Totallängden kan skrivas \\(250{,}0\\pm1{,}0\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> d = 1,0 cm.</p></div></div></div></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -131599,42 +131666,49 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En stålbalk mäts till 125,0 cm med mätosäkerheten ±0,5 cm.</p><p>Ange minsta och största möjliga längd.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>124,5–125,5 cm</strong>.</p></li></ol></div>",
+        "t": "<p>En stålbalk mäts till 125,0 cm med osäkerheten ±0,5 cm.</p><p>Vilken är den minsta och den största möjliga längden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Balken kan vara 0,5 cm kortare eller längre</p><div class=\"facit-matte\">\\[125{,}0-0{,}5=124{,}5\\]</div><div class=\"facit-matte\">\\[125{,}0+0{,}5=125{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 124,5 cm och 125,5 cm.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>För en garanterad gräns summerar du de två minvärdena respektive de två maxvärdena.</p>",
+        "ledtrad": "<p>Balken kan vara upp till 0,5 cm kortare eller längre än 125,0 cm.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Minsta längd", "Största längd"]
+        "svarEtiketter": [
+          "Minsta längd",
+          "Största längd"
+        ]
       },
       {
         "etikett": "b",
-        "t": "<p>En stålbalk mäts till 125,0 cm med mätosäkerheten ±0,5 cm.</p><p>Två sådana balkar läggs i rad. Ange minsta och största möjliga totallängd.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minst 124,5+124,5 = <strong>249,0 cm</strong>; högst 125,5+125,5 = <strong>251,0 cm</strong>.</p></li></ol></div>",
+        "t": "<p>En stålbalk mäts till 125,0 cm med osäkerheten ±0,5 cm.</p><p>Två sådana balkar läggs i rad. Vilken är den minsta och den största möjliga totallängden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kortast: båda balkarna så korta som möjligt</p><div class=\"facit-matte\">\\[124{,}5+124{,}5=249{,}0\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Längst: båda balkarna så långa som möjligt</p><div class=\"facit-matte\">\\[125{,}5+125{,}5=251{,}0\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 249,0 cm och 251,0 cm.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>För en garanterad gräns summerar du de två minvärdena respektive de två maxvärdena.</p>",
+        "ledtrad": "<p>Den kortaste totallängden får du när båda balkarna är så korta som möjligt.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Minsta totallängd", "Största totallängd"]
+        "svarEtiketter": [
+          "Minsta totallängd",
+          "Största totallängd"
+        ]
       },
       {
         "etikett": "c",
-        "t": "<p>En stålbalk mäts till 125,0 cm med mätosäkerheten ±0,5 cm.</p><p>Hur stor blir den totala absoluta osäkerheten ± i värsta fall?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I värsta fall avviker båda åt samma håll, så felmarginalerna adderas: <strong>±1,0 cm</strong>.</p></li></ol></div>",
+        "t": "<p>En stålbalk mäts till 125,0 cm med osäkerheten ±0,5 cm.</p><p>Skriv totallängden som \\(250{,}0\\pm d\\) cm. Hur stort är \\(d\\)?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I värsta fall är båda balkarna fel åt samma håll</p><div class=\"facit-matte\">\\[0{,}5+0{,}5=1{,}0\\text{ cm}\\]</div><p>Totallängden kan skrivas \\(250{,}0\\pm1{,}0\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> d = 1,0 cm.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>För en garanterad gräns summerar du de två minvärdena respektive de två maxvärdena.</p>",
+        "ledtrad": "<p>Hur mycket kan totallängden som mest avvika från 250,0 cm?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.137",
@@ -131645,8 +131719,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En längd anges som 12,5 ± 0,2 cm. Ligger 12,8 cm inom intervallet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[12{,}3\\ \\text{till}\\ 12{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, 12,8 cm ligger utanför intervallet.</p></div>",
+    "t": "<p>En penna mäts till 12,5 ± 0,2 cm. Kan pennan i själva verket vara 12,8 cm lång?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pennans längd ligger mellan 12,5 − 0,2 och 12,5 + 0,2 cm</p><div class=\"facit-matte\">\\[12{,}3\\text{ till }12{,}7\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med 12,8 cm</p><p>12,8 cm är längre än den övre gränsen 12,7 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, 12,8 cm ligger utanför intervallet.</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -131664,7 +131738,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "alternativ": [{"txt": "Nej", "ratt": true}, {"txt": "Ja", "ratt": false, "kommentar": "Intervallet är 12,3–12,7 cm, så 12,8 cm ligger utanför."}]
+    "alternativ": [
+      {
+        "txt": "Nej",
+        "ratt": true
+      },
+      {
+        "txt": "Ja",
+        "ratt": false,
+        "kommentar": "Intervallet är 12,3–12,7 cm, så 12,8 cm ligger utanför."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.138",
@@ -131675,8 +131760,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>Tre delar ska tillsammans bli 500,0 mm. Del A är \\(180{,}0\\pm0{,}3\\) mm och del B \\(145{,}0\\pm0{,}2\\) mm. Del C ska väljas så att totalsumman garanterat ligger inom \\(500{,}0\\pm0{,}5\\) mm.</p><p>Vilket målvärde bör C ha och hur stor får dess felmarginal högst vara i värsta fall?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Målvärdet för C måste vara 500−180−145 = <strong>175,0 mm</strong>.</p></li><li><p>A och B kan tillsammans redan avvika 0,3+0,2 = 0,5 mm, alltså hela den tillåtna totalavvikelsen.</p></li><li><p>För att summan garanterat ska hålla även i värsta fall återstår därför <strong>0 mm tolerans</strong> för C.</p></li><li><p>Det visar att specifikationen inte lämnar någon realistisk tillverkningstolerans för C.</p></li></ol></div>",
+    "t": "<p>En maskindel består av tre delar A, B och C i rad. Hela maskindelen ska vara \\(500{,}0\\pm0{,}5\\) mm lång. Del A är \\(180{,}0\\pm0{,}3\\) mm och del B är \\(145{,}0\\pm0{,}2\\) mm.</p><p>Hur lång ska del C vara, och hur stor felmarginal får C ha som mest för att hela maskindelen garanterat ska klara kravet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C:s längd = hela längden minus A och B</p><div class=\"facit-matte\">\\[500{,}0-180{,}0-145{,}0=175{,}0\\text{ mm}\\]</div></li><li><p class=\"facit-rubrik\">A och B kan tillsammans vara fel med</p><div class=\"facit-matte\">\\[0{,}3+0{,}2=0{,}5\\text{ mm}\\]</div><p>Det är hela den tillåtna felmarginalen ±0,5 mm.</p></li><li><p class=\"facit-rubrik\">Det som blir kvar till C</p><div class=\"facit-matte\">\\[0{,}5-0{,}5=0\\text{ mm}\\]</div><p>Om A och B båda är så långa som möjligt får C inte vara det minsta för lång. C måste alltså vara exakt 175,0 mm, och det går inte att tillverka. Kravet på hela delen eller felmarginalerna för A och B behöver ändras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C ska vara 175,0 mm, och felmarginalen får vara 0 mm.</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -131696,13 +131781,14 @@ window.BANKMA1 = [
       "Maximal felmarginal (mm)"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Tänk i en ”toleransbudget”: hur mycket av den tillåtna ±0,5 mm kan A och B tillsammans redan använda?</p>",
+    "ledtrad": "<p>Hur mycket av den tillåtna felmarginalen ±0,5 mm använder A och B redan tillsammans?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.139",
@@ -131713,8 +131799,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En diameter mäts till \\(50{,}0\\pm0{,}3\\) mm.</p><span class=\"fig\"><svg width=\"420\" height=\"180\" viewBox=\"0 0 420 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"mätvärde 50,0 millimeter med felmarginal 0,3 millimeter\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"55\" y1=\"95\" x2=\"365\" y2=\"95\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"120\" y1=\"83\" x2=\"120\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"79\" x2=\"210\" y2=\"111\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<line x1=\"300\" y1=\"83\" x2=\"300\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<path d=\"M120 64 L300 64\" stroke=\"#315F91\" stroke-width=\"4\"/>\n<text x=\"120\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">49,7 mm</text>\n<text x=\"210\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">50,0 mm</text>\n<text x=\"300\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">50,3 mm</text>\n</svg></span><p>a) Minsta möjliga värde?<br>b) Största möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[50{,}0-0{,}3=49{,}7\\]</div></li><li><p class=\"facit-rubrik\">b) Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[50{,}0+0{,}3=50{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 49,7 mm b) 50,3 mm</p></div>",
+    "t": "<p>En diameter mäts till \\(50{,}0\\pm0{,}3\\) mm.</p><span class=\"fig\"><svg width=\"420\" height=\"180\" viewBox=\"0 0 420 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tallinje med mätvärdet 50,0 mm i mitten och okända gränser åt båda hållen\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"55\" y1=\"95\" x2=\"365\" y2=\"95\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"120\" y1=\"83\" x2=\"120\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"79\" x2=\"210\" y2=\"111\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<line x1=\"300\" y1=\"83\" x2=\"300\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<path d=\"M120 64 L300 64\" stroke=\"#315F91\" stroke-width=\"4\"/>\n<text x=\"120\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">?</text>\n<text x=\"210\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">50,0 mm</text>\n<text x=\"300\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">?</text>\n</svg></span><p>a) Vilket är det minsta värde diametern kan ha?<br>b) Vilket är det största värde diametern kan ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta värdet: dra bort 0,3 mm</p><div class=\"facit-matte\">\\[50{,}0-0{,}3=49{,}7\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,7 mm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största värdet: lägg till 0,3 mm</p><div class=\"facit-matte\">\\[50{,}0+0{,}3=50{,}3\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50,3 mm</p></div></div></div></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
@@ -131748,28 +131834,29 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En diameter mäts till \\(50{,}0\\pm0{,}3\\) mm.</p><span class=\"fig\"><svg width=\"420\" height=\"180\" viewBox=\"0 0 420 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"mätvärde 50,0 millimeter med felmarginal 0,3 millimeter\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"55\" y1=\"95\" x2=\"365\" y2=\"95\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"120\" y1=\"83\" x2=\"120\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"79\" x2=\"210\" y2=\"111\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<line x1=\"300\" y1=\"83\" x2=\"300\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<path d=\"M120 64 L300 64\" stroke=\"#315F91\" stroke-width=\"4\"/>\n<text x=\"120\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">49,7 mm</text>\n<text x=\"210\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">50,0 mm</text>\n<text x=\"300\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">50,3 mm</text>\n</svg></span><p>Minsta möjliga värde?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[50{,}0-0{,}3=49{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,7 mm</p></div>",
+        "t": "<p>En diameter mäts till \\(50{,}0\\pm0{,}3\\) mm.</p><span class=\"fig\"><svg width=\"420\" height=\"180\" viewBox=\"0 0 420 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tallinje med mätvärdet 50,0 mm i mitten och okända gränser åt båda hållen\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"55\" y1=\"95\" x2=\"365\" y2=\"95\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"120\" y1=\"83\" x2=\"120\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"79\" x2=\"210\" y2=\"111\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<line x1=\"300\" y1=\"83\" x2=\"300\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<path d=\"M120 64 L300 64\" stroke=\"#315F91\" stroke-width=\"4\"/>\n<text x=\"120\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">?</text>\n<text x=\"210\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">50,0 mm</text>\n<text x=\"300\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">?</text>\n</svg></span><p>Vilket är det minsta värde diametern kan ha?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta värdet: dra bort 0,3 mm</p><div class=\"facit-matte\">\\[50{,}0-0{,}3=49{,}7\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,7 mm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Gå 0,3 mm åt vardera hållet från 50,0 mm.</p>",
+        "ledtrad": "<p>Diametern kan vara upp till 0,3 mm mindre än 50,0 mm.</p>",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
       {
         "etikett": "b",
-        "t": "<p>En diameter mäts till \\(50{,}0\\pm0{,}3\\) mm.</p><span class=\"fig\"><svg width=\"420\" height=\"180\" viewBox=\"0 0 420 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"mätvärde 50,0 millimeter med felmarginal 0,3 millimeter\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"55\" y1=\"95\" x2=\"365\" y2=\"95\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"120\" y1=\"83\" x2=\"120\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"79\" x2=\"210\" y2=\"111\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<line x1=\"300\" y1=\"83\" x2=\"300\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<path d=\"M120 64 L300 64\" stroke=\"#315F91\" stroke-width=\"4\"/>\n<text x=\"120\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">49,7 mm</text>\n<text x=\"210\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">50,0 mm</text>\n<text x=\"300\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">50,3 mm</text>\n</svg></span><p>Största möjliga?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[50{,}0+0{,}3=50{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50,3 mm</p></div>",
+        "t": "<p>En diameter mäts till \\(50{,}0\\pm0{,}3\\) mm.</p><span class=\"fig\"><svg width=\"420\" height=\"180\" viewBox=\"0 0 420 180\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tallinje med mätvärdet 50,0 mm i mitten och okända gränser åt båda hållen\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"55\" y1=\"95\" x2=\"365\" y2=\"95\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"120\" y1=\"83\" x2=\"120\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<line x1=\"210\" y1=\"79\" x2=\"210\" y2=\"111\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<line x1=\"300\" y1=\"83\" x2=\"300\" y2=\"107\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<path d=\"M120 64 L300 64\" stroke=\"#315F91\" stroke-width=\"4\"/>\n<text x=\"120\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">?</text>\n<text x=\"210\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">50,0 mm</text>\n<text x=\"300\" y=\"132\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">?</text>\n</svg></span><p>Vilket är det största värde diametern kan ha?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största värdet: lägg till 0,3 mm</p><div class=\"facit-matte\">\\[50{,}0+0{,}3=50{,}3\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50,3 mm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Gå 0,3 mm åt vardera hållet från 50,0 mm.</p>",
+        "ledtrad": "<p>Diametern kan vara upp till 0,3 mm större än 50,0 mm.</p>",
         "traningsniva": 1,
         "arbetsinsats": 1
       }
     ],
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.140",
@@ -131780,8 +131867,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En rektangel mäts till \\(8{,}0\\pm0{,}1\\) cm × \\(5{,}0\\pm0{,}1\\) cm. Bestäm minsta och största möjliga area.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minsta area fås när båda sidorna är minst: 7,9·4,9 = <strong>38,71 cm²</strong>.</p></li><li><p>Största area fås när båda är störst: 8,1·5,1 = <strong>41,31 cm²</strong>.</p></li></ol></div>",
+    "t": "<p>Ett visitkort mäts till \\(8{,}0\\pm0{,}1\\) cm × \\(5{,}0\\pm0{,}1\\) cm. Bestäm den minsta och den största möjliga arean.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De kortaste sidorna ger den minsta arean</p><div class=\"facit-matte\">\\[7{,}9\\cdot4{,}9=38{,}71\\text{ cm}^2\\]</div></li><li><p class=\"facit-rubrik\">De längsta sidorna ger den största arean</p><div class=\"facit-matte\">\\[8{,}1\\cdot5{,}1=41{,}31\\text{ cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 38,71 cm² och störst 41,31 cm².</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -131809,7 +131896,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.141",
@@ -131820,8 +131908,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En bräda mäts till 2,40 m med osäkerheten ±0,01 m. Mellan vilka värden kan längden ligga?</p><span class=\"fig\"><svg width=\"430\" height=\"165\" viewBox=\"0 0 430 165\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tallinje där intervallet 2,39 till 2,41 m är markerat\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"163\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"140.5\" y=\"79\" width=\"178.9\" height=\"34\" fill=\"#315F91\" opacity=\"0.13\"/><line x1=\"50\" y1=\"96\" x2=\"410\" y2=\"96\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"140.5\" y1=\"81\" x2=\"140.5\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3\"/><line x1=\"319.5\" y1=\"81\" x2=\"319.5\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3\"/><line x1=\"230.0\" y1=\"81\" x2=\"230.0\" y2=\"111\" stroke=\"#315F91\" stroke-width=\"3\"/><text x=\"140.5\" y=\"131\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"600\">2,39</text><text x=\"319.5\" y=\"131\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"600\">2,41</text><text x=\"230.0\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#315F91\" font-weight=\"700\">2,40 m</text><text x=\"215\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">uppmätt värde med osäkerhet</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[2{,}40-0{,}01=2{,}39,\\qquad2{,}40+0{,}01=2{,}41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,39–2,41 m</p></div>",
+    "t": "<p>En bräda mäts till 2,40 m med osäkerheten ±0,01 m. Mellan vilka värden kan längden ligga?</p><span class=\"fig\"><svg width=\"430\" height=\"165\" viewBox=\"0 0 430 165\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tallinje med mätvärdet 2,40 m i mitten av ett osäkerhetsintervall vars gränser är okända\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"163\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"140.5\" y=\"79\" width=\"178.9\" height=\"34\" fill=\"#315F91\" opacity=\"0.13\"/><line x1=\"50\" y1=\"96\" x2=\"410\" y2=\"96\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"140.5\" y1=\"81\" x2=\"140.5\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3\"/><line x1=\"319.5\" y1=\"81\" x2=\"319.5\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3\"/><line x1=\"230.0\" y1=\"81\" x2=\"230.0\" y2=\"111\" stroke=\"#315F91\" stroke-width=\"3\"/><text x=\"140.5\" y=\"131\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"600\">?</text><text x=\"319.5\" y=\"131\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"600\">?</text><text x=\"230.0\" y=\"72\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#315F91\" font-weight=\"700\">2,40 m</text><text x=\"215\" y=\"148\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">uppmätt värde med osäkerhet</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Brädan kan vara 1 cm kortare eller längre</p><div class=\"facit-matte\">\\[2{,}40-0{,}01=2{,}39\\]</div><div class=\"facit-matte\">\\[2{,}40+0{,}01=2{,}41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,39–2,41 m</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
@@ -131853,7 +131941,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.142",
@@ -133738,26 +133827,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde mäts till 50 med en absolut felmarginal på ±1. Hur stor är den relativa felmarginalen i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativt fel: \\(\\frac{\\text{absolut fel}}{\\text{värdet}}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{50}=0{,}02=2\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 %</p></div>",
+    "t": "<p>En fisk mäts till 50 cm. Felmarginalen är ±1 cm. Hur stor är den relativa felmarginalen i procent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ felmarginal = felmarginal / mätvärde</p><div class=\"facit-matte\">\\[\\frac{1}{50}=0{,}02=2\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 %</p></div>",
     "familj": "Absolut och relativt mätfel",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 2,
-    "tolerans": 0.01,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
+    "svarFormat": "numeriskt",
     "ledtrad": "<p>Dividera den absoluta felmarginalen med mätvärdet och multiplicera med 100.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.185",
@@ -133768,8 +133859,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Mätning A är 50 ± 1 och mätning B är 200 ± 4. Vilken har minst relativ felmarginal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">A:</p><div class=\"facit-matte\">\\[\\frac{1}{50}\\cdot 100=2\\, \\%\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">B:</p><div class=\"facit-matte\">\\[\\frac{4}{200}\\cdot 100=2\\, \\%\\]</div></div></li><li><p>De är alltså <strong>lika precisa relativt sett</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De har samma relativa felmarginal, 2 %.</p></div>",
+    "t": "<p>Ett bord mäts till 80 ± 2 cm och ett rum till 400 ± 10 cm. Vilken mätning har minst relativ felmarginal?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bordets relativa felmarginal</p><div class=\"facit-matte\">\\[\\frac{2}{80}=0{,}025=2{,}5\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Rummets relativa felmarginal</p><div class=\"facit-matte\">\\[\\frac{10}{400}=0{,}025=2{,}5\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Felmarginalen är lika stor del av mätvärdet i båda fallen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De har samma relativa felmarginal, 2,5 %.</p></div>",
     "familj": "Absolut och relativt mätfel",
     "geogebra": false,
     "miniräknare": true,
@@ -133787,7 +133878,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "alternativ": [{"txt": "Mätning A, eftersom 1 &lt; 4.", "ratt": false, "kommentar": "Den relativa felmarginalen jämför felet med mätvärdet: 1/50 = 2 % och 4/200 = 2 %."}, {"txt": "Mätning B, eftersom 200 är större än 50.", "ratt": false, "kommentar": "Den relativa felmarginalen jämför felet med mätvärdet: 1/50 = 2 % och 4/200 = 2 %."}, {"txt": "De har samma relativa felmarginal, 2 %.", "ratt": true}, {"txt": "Det går inte att jämföra utan enhet.", "ratt": false, "kommentar": "En relativ felmarginal saknar enhet, så den går att jämföra."}]
+    "alternativ": [
+      {
+        "txt": "Bordet, eftersom 2 cm är mindre än 10 cm.",
+        "ratt": false,
+        "kommentar": "Felet ska jämföras med mätvärdet: 2/80 = 2,5 % och 10/400 = 2,5 %."
+      },
+      {
+        "txt": "Rummet, eftersom 400 cm är mer än 80 cm.",
+        "ratt": false,
+        "kommentar": "Felet ska jämföras med mätvärdet: 2/80 = 2,5 % och 10/400 = 2,5 %."
+      },
+      {
+        "txt": "De har samma relativa felmarginal, 2,5 %.",
+        "ratt": true
+      },
+      {
+        "txt": "Det går inte att jämföra ett bord med ett rum.",
+        "ratt": false,
+        "kommentar": "En relativ felmarginal är en andel av mätvärdet, så den går att jämföra även för olika föremål."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.186",
@@ -133798,26 +133910,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde är 80 och den relativa felmarginalen är 1 %. Hur stor är den absoluta felmarginalen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativt fel: \\(\\frac{\\text{absolut fel}}{\\text{värdet}}\\)</p><div class=\"facit-matte\">\\[0{,}01\\cdot80=0{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,8</p></div>",
+    "t": "<p>En personvåg visar 90 kg. Vågen har en felmarginal på 1 %. Hur många kilogram kan visningen som mest vara fel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 % av 90 kg</p><div class=\"facit-matte\">\\[0{,}01\\cdot90=0{,}9\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9 kg</p></div>",
     "familj": "Absolut och relativt mätfel",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.8,
-    "tolerans": 0.01,
+    "rättSvar": 0.9,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Arbeta baklänges från procent till absolut avvikelse: 1 % av mätvärdet.</p>",
+    "ledtrad": "<p>Räkna ut 1 % av det som vågen visar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.187",
@@ -133828,26 +133942,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mätvärde är 125. Den relativa felmarginalen får vara högst 2 %. Hur stor får den absoluta felmarginalen högst vara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativt fel: \\(\\frac{\\text{absolut fel}}{\\text{värdet}}\\)</p><div class=\"facit-matte\">\\[0{,}02\\cdot125=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5</p></div>",
+    "t": "<p>En laborant ska väga upp 125 g salt. Vikten får avvika högst 2 %. Hur många gram får vikten avvika som mest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2 % av 125 g</p><div class=\"facit-matte\">\\[0{,}02\\cdot125=2{,}5\\text{ g}\\]</div><p>Vikten ska alltså ligga mellan 122,5 g och 127,5 g.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 g</p></div>",
     "familj": "Absolut och relativt mätfel",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 2.5,
-    "tolerans": 0.01,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna 2 % av 125.</p>",
+    "ledtrad": "<p>Beräkna 2 % av 125 g.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "svarEnhet": "g",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.188",
@@ -133858,19 +133974,19 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mätvärde är 60 och den relativa felmarginalen är 0,5 %. Ange intervallets nedre och övre gräns.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,5 % av 60 är 0,3.</p></li><li><p>Mätningen kan alltså skrivas 60 ± 0,3, vilket ger intervallet <strong>59,7–60,3</strong>.</p></li></ol></div>",
+    "t": "<p>En bensinpump visar 40 liter. Pumpen får ha en felmarginal på 0,5 %. Mellan vilka värden ligger den mängd bensin som verkligen har tankats?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,5 % av 40 liter</p><div class=\"facit-matte\">\\[0{,}005\\cdot40=0{,}2\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort och lägg till 0,2 liter</p><div class=\"facit-matte\">\\[40-0{,}2=39{,}8\\]</div><div class=\"facit-matte\">\\[40+0{,}2=40{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39,8–40,2 liter</p></div>",
     "familj": "Absolut och relativt mätfel",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      59.7,
-      60.3
+      39.8,
+      40.2
     ],
     "tolerans": [
-      0.01,
-      0.01
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -133891,7 +134007,12 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "svarEnhet": [
+      "liter",
+      "liter"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.189",
@@ -133902,8 +134023,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mätvärde anges som 12,4 ± 0,2. Vilket är det största möjliga värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[12{,}4+0{,}2=12{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,6</p></div>",
+    "t": "<p>Ett barn vägs till 12,4 ± 0,2 kg. Hur mycket kan barnet väga som mest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största vikten: lägg till 0,2 kg</p><div class=\"facit-matte\">\\[12{,}4+0{,}2=12{,}6\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,6 kg</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
@@ -133921,7 +134042,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.190",
@@ -133932,8 +134055,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mätvärde anges som 8 ± 0,5. Vilket är det minsta möjliga värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[8-0{,}5=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5</p></div>",
+    "t": "<p>En hink rymmer 8 ± 0,5 liter. Hur mycket rymmer hinken som minst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta volymen: dra bort 0,5 liter</p><div class=\"facit-matte\">\\[8-0{,}5=7{,}5\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 liter</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
@@ -133951,7 +134074,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.191",
@@ -133962,8 +134087,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mätvärde anges som 250 ± 5. Kan det verkliga värdet vara 256?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[245\\ \\text{till}\\ 255\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, 256 ligger utanför intervallet.</p></div>",
+    "t": "<p>Enligt etiketten innehåller en flaska 250 ± 5 ml saft. Kan flaskan innehålla 256 ml?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största mängden enligt etiketten</p><div class=\"facit-matte\">\\[250+5=255\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med 256 ml</p><p>256 ml är mer än 255 ml.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, 256 ml ligger utanför intervallet 245–255 ml.</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -133981,7 +134106,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "alternativ": [{"txt": "Ja", "ratt": false, "kommentar": "Intervallet är 245–255, så 256 ligger utanför."}, {"txt": "Nej", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Ja",
+        "ratt": false,
+        "kommentar": "Flaskan innehåller 245–255 ml, så 256 ml ligger utanför."
+      },
+      {
+        "txt": "Nej",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.192",
@@ -133992,8 +134128,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mätvärde anges som 3,75 ± 0,05. Ange minsta och största möjliga värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[3{,}75-0{,}05=3{,}70,\\qquad3{,}75+0{,}05=3{,}80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,70 och 3,80</p></div>",
+    "t": "<p>En stege är 3,75 ± 0,05 m lång. Ange den minsta och den största möjliga längden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen kan vara 5 cm kortare eller längre</p><div class=\"facit-matte\">\\[3{,}75-0{,}05=3{,}70\\]</div><div class=\"facit-matte\">\\[3{,}75+0{,}05=3{,}80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,70 m och 3,80 m.</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
@@ -134003,8 +134139,8 @@ window.BANKMA1 = [
       3.8
     ],
     "tolerans": [
-      0.001,
-      0.001
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -134025,7 +134161,12 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "svarEnhet": [
+      "m",
+      "m"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.193",
@@ -134036,8 +134177,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mätintervall är 46–50. Skriv det som ett mittvärde med symmetrisk felmarginal: m ± d.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittvärdet</p><div class=\"facit-matte\">\\[\\frac{46+50}{2}=48\\]</div></li><li><p class=\"facit-rubrik\">Felmarginalen är avståndet till gränserna</p><div class=\"facit-matte\">\\[50-48=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(48\\pm2\\)</p></div>",
+    "t": "<p>Enligt rasstandarden ska en hundras ha mankhöjden 46–50 cm. Skriv intervallet på formen \\(m\\pm d\\), där \\(m\\) är mittvärdet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittvärdet ligger mitt mellan gränserna</p><div class=\"facit-matte\">\\[m=\\frac{46+50}{2}=48\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">d är avståndet från mittvärdet till en gräns</p><div class=\"facit-matte\">\\[d=50-48=2\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(48\\pm2\\) cm</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
@@ -134047,8 +134188,8 @@ window.BANKMA1 = [
       2
     ],
     "tolerans": [
-      0.01,
-      0.01
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -134069,7 +134210,12 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.194",
@@ -137028,8 +137174,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mått anges som 120 mm ± 0,5 mm. Vilket är det största tillåtna måttet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[120+0{,}5=120{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120,5 mm</p></div>",
+    "t": "<p>En verkstad tillverkar metallbitar som enligt ritningen ska vara 120 mm ± 0,5 mm långa. Hur lång får en bit vara som mest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största tillåtna längd = 120 mm + 0,5 mm</p><div class=\"facit-matte\">\\[120+0{,}5=120{,}5\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120,5 mm</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
@@ -137042,13 +137188,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "mm",
-    "ledtrad": "<p>Toleransen ± anger hur mycket måttet får avvika uppåt och nedåt från det angivna värdet.</p>",
+    "ledtrad": "<p>Biten får avvika lika mycket uppåt som nedåt från 120 mm.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.443",
@@ -137059,13 +137206,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mått anges som 120 mm ± 0,5 mm. Vilket är det minsta tillåtna måttet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[120-0{,}5=119{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 119,5 mm</p></div>",
+    "t": "<p>Ett hål för ett dörrlås ska borras med diametern 24 mm ± 0,4 mm. Vilken är den minsta tillåtna diametern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta tillåtna diameter = 24 mm − 0,4 mm</p><div class=\"facit-matte\">\\[24-0{,}4=23{,}6\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23,6 mm</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 119.5,
+    "rättSvar": 23.6,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -137073,13 +137220,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "mm",
-    "ledtrad": "<p>Toleransen ± anger hur mycket måttet får avvika uppåt och nedåt från det angivna värdet.</p>",
+    "ledtrad": "<p>Hålet får vara högst 0,4 mm mindre än 24 mm.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.444",
@@ -137091,7 +137239,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En axel ska vara 25,00 mm ± 0,02 mm. Hur stort är toleransområdet, alltså skillnaden mellan största och minsta tillåtna mått?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Toleransområdet är skillnaden mellan största och minsta mått</p><div class=\"facit-matte\">\\[25{,}02-24{,}98=0{,}04\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,04 mm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största och minsta tillåtna mått</p><div class=\"facit-matte\">\\[25{,}00+0{,}02=25{,}02\\]</div><div class=\"facit-matte\">\\[25{,}00-0{,}02=24{,}98\\]</div></li><li><p class=\"facit-rubrik\">Toleransområdet är skillnaden mellan dem</p><div class=\"facit-matte\">\\[25{,}02-24{,}98=0{,}04\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,04 mm</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": false,
@@ -137104,13 +137252,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "mm",
-    "ledtrad": "<p>Toleransen ± anger hur mycket måttet får avvika uppåt och nedåt från det angivna värdet.</p>",
+    "ledtrad": "<p>Räkna ut det största och det minsta tillåtna måttet och ta skillnaden.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.445",
@@ -137123,7 +137272,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En längd mäts till 3,47 m men är egentligen 3,50 m. Hur stort är mätfelet i centimeter?</p>",
     "kgInstruktion": "Svara med ett positivt tal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mätfelet är skillnaden mot det verkliga värdet</p><div class=\"facit-matte\">\\[3{,}50-3{,}47=0{,}03\\ \\mathrm m=3\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mätfelet = verkligt värde − uppmätt värde</p><div class=\"facit-matte\">\\[3{,}50-3{,}47=0{,}03\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Från meter till centimeter</p><div class=\"facit-matte\">\\[0{,}03\\text{ m}=3\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 cm</p></div>",
     "familj": "Absolut och relativt mätfel",
     "geogebra": false,
     "miniräknare": false,
@@ -137136,13 +137285,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>Toleransen ± anger hur mycket måttet får avvika uppåt och nedåt från det angivna värdet.</p>",
+    "ledtrad": "<p>Hur stor är skillnaden mellan det uppmätta och det verkliga värdet? Gör om till centimeter.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.446",
@@ -137153,8 +137303,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En längd har avrundats till 4,6 m (närmaste decimeter). Vilket är det minsta värde längden kan ha haft? Svara i meter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Avrundning till närmaste 0,1 m ger en osäkerhet på ±0,05 m.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[4{,}6-0{,}05=4{,}55\\, \\mathrm{m}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4,55 m</strong></p></div></div>",
+    "t": "<p>En längd har avrundats till 4,6 m (närmaste decimeter). Vilket är det minsta värde längden kan ha haft?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka längder avrundas till 4,6 m?</p><p>Alla längder från 4,55 m upp till 4,65 m avrundas till 4,6 m. Felet är alltså högst 0,05 m.</p></li><li><p class=\"facit-rubrik\">Minsta möjliga längd</p><div class=\"facit-matte\">\\[4{,}6-0{,}05=4{,}55\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,55 m</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -137167,13 +137317,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Toleransen ± anger hur mycket måttet får avvika uppåt och nedåt från det angivna värdet.</p>",
+    "ledtrad": "<p>Var går gränsen mellan längder som avrundas till 4,5 m och till 4,6 m?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.447",
@@ -137185,7 +137336,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En våg visar 2,480 kg för en vikt som egentligen är 2,500 kg. Hur många procent är det relativa felet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativt fel: \\(\\frac{\\text{absolut fel}}{\\text{värdet}}\\)</p><div class=\"facit-matte\">\\[\\frac{2{,}500-2{,}480}{2{,}500}=\\frac{0{,}020}{2{,}500}=0{,}008=0{,}8\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,8 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vågen visar fel med</p><div class=\"facit-matte\">\\[2{,}500-2{,}480=0{,}020\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Relativt fel = fel / verkligt värde</p><div class=\"facit-matte\">\\[\\frac{0{,}020}{2{,}500}=0{,}008=0{,}8\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,8 %</p></div>",
     "familj": "Absolut och relativt mätfel",
     "geogebra": false,
     "miniräknare": true,
@@ -137197,13 +137348,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Toleransen ± anger hur mycket måttet får avvika uppåt och nedåt från det angivna värdet.</p>",
+    "ledtrad": "<p>Räkna först ut hur många kilogram vågen visar fel. Jämför sedan med den verkliga vikten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.448",
@@ -137214,8 +137366,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mått är 80 cm med felmarginalen 2 %. Hur många cm är felmarginalen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativt fel: \\(\\frac{\\text{absolut fel}}{\\text{värdet}}\\)</p><div class=\"facit-matte\">\\[0{,}02\\cdot80=1{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,6 cm</p></div>",
+    "t": "<p>Enligt förpackningen är en gardin 80 cm bred med en felmarginal på 2 %. Hur många centimeter är felmarginalen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2 % av 80 cm</p><div class=\"facit-matte\">\\[0{,}02\\cdot80=1{,}6\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,6 cm</p></div>",
     "familj": "Absolut och relativt mätfel",
     "geogebra": false,
     "miniräknare": true,
@@ -137228,13 +137380,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>Toleransen ± anger hur mycket måttet får avvika uppåt och nedåt från det angivna värdet.</p>",
+    "ledtrad": "<p>Felmarginalen i centimeter är 2 % av bredden.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.449",
@@ -137246,7 +137399,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tillverkare accepterar skruvar som är 40 mm ± 0,3 mm. En skruv mäts till 39,6 mm. Hur många millimeter är den utanför toleransen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta tillåtna mått</p><div class=\"facit-matte\">\\[40-0{,}3=39{,}7,\\qquad39{,}7-39{,}6=0{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,1 mm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta tillåtna längd</p><div class=\"facit-matte\">\\[40-0{,}3=39{,}7\\text{ mm}\\]</div></li><li><p class=\"facit-rubrik\">Hur mycket kortare är skruven?</p><div class=\"facit-matte\">\\[39{,}7-39{,}6=0{,}1\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,1 mm</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -137259,13 +137412,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "mm",
-    "ledtrad": "<p>Toleransen ± anger hur mycket måttet får avvika uppåt och nedåt från det angivna värdet.</p>",
+    "ledtrad": "<p>Ta reda på den minsta tillåtna längden och jämför med 39,6 mm.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.450",
@@ -137277,7 +137431,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En detalj ska vara 50 mm ± 0,2 mm. Vilken mätning är godkänd?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[49{,}8\\ \\text{till}\\ 50{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50,15 mm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåtna mått: från 50 − 0,2 till 50 + 0,2 mm</p><div class=\"facit-matte\">\\[49{,}8\\text{ till }50{,}2\\text{ mm}\\]</div></li><li><p class=\"facit-rubrik\">Jämför mätningarna</p><p>Bara 50,15 mm ligger inom intervallet. 49,75 mm är för litet, och 50,25 mm och 50,3 mm är för stora.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50,15 mm</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -137296,7 +137450,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "alternativ": [{"txt": "49,75 mm", "ratt": false, "kommentar": "Gränserna är 49,8 och 50,2 mm. 49,75 mm är för litet."}, {"txt": "50,15 mm", "ratt": true}, {"txt": "50,3 mm", "ratt": false, "kommentar": "Gränserna är 49,8 och 50,2 mm. 50,3 mm är för stort."}, {"txt": "50,25 mm", "ratt": false, "kommentar": "Gränserna är 49,8 och 50,2 mm. 50,25 mm är för stort."}]
+    "alternativ": [
+      {
+        "txt": "49,75 mm",
+        "ratt": false,
+        "kommentar": "Gränserna är 49,8 och 50,2 mm. 49,75 mm är för litet."
+      },
+      {
+        "txt": "50,15 mm",
+        "ratt": true
+      },
+      {
+        "txt": "50,3 mm",
+        "ratt": false,
+        "kommentar": "Gränserna är 49,8 och 50,2 mm. 50,3 mm är för stort."
+      },
+      {
+        "txt": "50,25 mm",
+        "ratt": false,
+        "kommentar": "Gränserna är 49,8 och 50,2 mm. 50,25 mm är för stort."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.451",
@@ -137307,8 +137482,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vad är den bästa åtgärden för att minska slumpmässiga mätfel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slumpmässiga fel jämnas delvis ut när man beräknar ett medelvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mäta flera gånger och räkna medelvärdet.</p></div></div>",
+    "t": "<p>Du mäter hur lång tid det tar för en boll att rulla nerför en ramp. Tiden blir lite olika varje gång. Vad är det bästa sättet att minska de slumpmässiga mätfelen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slumpmässiga fel varierar åt båda hållen</p><p>Ibland blir tiden lite för lång och ibland lite för kort.</p></li><li><p class=\"facit-rubrik\">Medelvärdet jämnar ut felen</p><p>När du mäter flera gånger tar för långa och för korta tider delvis ut varandra i medelvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mäta flera gånger och räkna medelvärdet.</p></div>",
     "familj": "Absolut och relativt mätfel",
     "geogebra": false,
     "miniräknare": true,
@@ -137319,14 +137494,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Jämför mätvärdet med det tillåtna intervallet: nominellt mått minus tolerans upp till nominellt mått plus tolerans.</p>",
+    "ledtrad": "<p>Slumpmässiga fel blir ibland för stora och ibland för små. Hur kan de ta ut varandra?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "alternativ": [{"txt": "Använda en annan enhet", "ratt": false, "kommentar": "En annan enhet ändrar inte mätningen."}, {"txt": "Mäta en gång snabbt", "ratt": false, "kommentar": "En enda snabb mätning ger större slumpfel."}, {"txt": "Mäta flera gånger och räkna medelvärdet", "ratt": true}, {"txt": "Avrunda till heltal", "ratt": false, "kommentar": "Avrundning gör resultatet mindre noggrant."}]
+    "alternativ": [
+      {
+        "txt": "Mäta i en annan enhet",
+        "ratt": false,
+        "kommentar": "Att mäta i sekunder i stället för minuter ändrar inte hur mycket tiderna varierar."
+      },
+      {
+        "txt": "Mäta bara en gång",
+        "ratt": false,
+        "kommentar": "En enda mätning kan råka bli för lång eller för kort utan att det märks."
+      },
+      {
+        "txt": "Mäta flera gånger och räkna medelvärdet",
+        "ratt": true
+      },
+      {
+        "txt": "Avrunda tiderna till hela sekunder",
+        "ratt": false,
+        "kommentar": "Avrundning gör resultatet mindre noggrant, inte mer."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.452",
@@ -137338,7 +137534,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tumstock är sliten så att de första 5 mm saknas. Alla mätningar blir för långa. Vilken typ av fel är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systematiskt fel: lika stort och åt samma håll varje gång</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systematiskt fel</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Felet är lika stort och åt samma håll varje gång</p><p>Eftersom de första 5 mm saknas blir varje mätning 5 mm för lång.</p></li><li><p class=\"facit-rubrik\">Ett sådant fel kallas systematiskt</p><p>Ett systematiskt fel försvinner inte om man mäter flera gånger, men det går att rätta genom att dra bort 5 mm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systematiskt fel</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -137349,14 +137545,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Jämför mätvärdet med det tillåtna intervallet: nominellt mått minus tolerans upp till nominellt mått plus tolerans.</p>",
+    "ledtrad": "<p>Blir felet olika varje gång, eller lika stort och åt samma håll?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "alternativ": [{"txt": "Systematiskt fel", "ratt": true}, {"txt": "Avrundningsfel", "ratt": false, "kommentar": "Det handlar inte om avrundning. Alla mätningar blir lika mycket för långa."}, {"txt": "Inget fel", "ratt": false, "kommentar": "Mätningarna blir fel, så det är ett fel."}, {"txt": "Slumpmässigt fel", "ratt": false, "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här blir alla för långa."}]
+    "alternativ": [
+      {
+        "txt": "Systematiskt fel",
+        "ratt": true
+      },
+      {
+        "txt": "Avrundningsfel",
+        "ratt": false,
+        "kommentar": "Det handlar inte om avrundning. Alla mätningar blir lika mycket för långa."
+      },
+      {
+        "txt": "Inget fel",
+        "ratt": false,
+        "kommentar": "Alla mätningar blir 5 mm för långa, så de är fel."
+      },
+      {
+        "txt": "Slumpmässigt fel",
+        "ratt": false,
+        "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här blir alla för långa."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.453",
@@ -137367,8 +137584,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två mätare anger 4,0 m respektive 4,00 m. Vilket påstående stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två decimaler anger att måttet är mätt till närmaste centimeter, en decimal till närmaste decimeter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,00 m anger en högre noggrannhet.</p></div></div>",
+    "t": "<p>Två personer mäter samma rum. Den ena skriver 4,0 m och den andra 4,00 m. Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet decimaler visar hur noggrant man har mätt</p><p>4,0 m är mätt till närmaste decimeter, alltså 0,1 m.</p><p>4,00 m är mätt till närmaste centimeter, alltså 0,01 m.</p></li><li><p class=\"facit-rubrik\">Jämför</p><p>Centimeter är en finare indelning än decimeter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,00 m anger en högre noggrannhet.</p></div>",
     "familj": "Mätvärde och osäkerhetsintervall",
     "geogebra": false,
     "miniräknare": true,
@@ -137380,14 +137597,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Jämför mätvärdet med det tillåtna intervallet: nominellt mått minus tolerans upp till nominellt mått plus tolerans.</p>",
+    "ledtrad": "<p>Vad betyder den sista decimalen i 4,00 m? Vilken enhet motsvarar den?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Mätfel och felmarginal"
     ],
-    "alternativ": [{"txt": "4,0 m anger en högre noggrannhet", "ratt": false, "kommentar": "4,0 m anger tiondels meter, men 4,00 m anger hundradels meter."}, {"txt": "4,00 m anger en högre noggrannhet", "ratt": true}, {"txt": "Noggrannheten går inte att avgöra", "ratt": false, "kommentar": "Antalet decimaler visar noggrannheten."}, {"txt": "Båda anger samma noggrannhet", "ratt": false, "kommentar": "4,00 m har en decimal till och anger därför högre noggrannhet."}]
+    "alternativ": [
+      {
+        "txt": "4,0 m anger en högre noggrannhet",
+        "ratt": false,
+        "kommentar": "4,0 m anger tiondels meter, men 4,00 m anger hundradels meter."
+      },
+      {
+        "txt": "4,00 m anger en högre noggrannhet",
+        "ratt": true
+      },
+      {
+        "txt": "Noggrannheten går inte att avgöra",
+        "ratt": false,
+        "kommentar": "Antalet decimaler visar noggrannheten."
+      },
+      {
+        "txt": "Båda anger samma noggrannhet",
+        "ratt": false,
+        "kommentar": "4,00 m har en decimal till och anger därför högre noggrannhet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.533",
@@ -137399,8 +137637,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En kvadratisk platta mäts till sidan 50 cm. Mätningen kan vara fel med högst 0,5 cm.</p><p>Hur många procent kan den beräknade arean som mest vara för stor?</p>",
-    "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Det relativa felet i sidan är</p><div class=\"facit-matte\">\\[\\frac{0{,}5}{50}=1\\,\\%\\].</div></div></li><li><p>Om den verkliga sidan är 49,5 cm är den verkliga arean \\(49{,}5^2=2\\,450{,}25\\) cm².</p></li><li><p>Den beräknade arean är \\(50^2=2\\,500\\) cm².</p></li><li><p>\\[\\frac{2\\,500}{2\\,450{,}25}\\approx1{,}0203,\\]</p></li><li><p>alltså cirka 2,0 % för stor.</p></li><li><p>Det relativa felet ungefär fördubblas när man kvadrerar.</p></li><li><p>Två faktorer med 1 % fel vardera ger cirka 2 % fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 2,0 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om sidan i själva verket är 49,5 cm</p><div class=\"facit-matte\">\\[49{,}5^2=2\\,450{,}25\\text{ cm}^2\\]</div></li><li><p class=\"facit-rubrik\">Den beräknade arean</p><div class=\"facit-matte\">\\[50^2=2\\,500\\text{ cm}^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med den verkliga arean</p><div class=\"facit-matte\">\\[\\frac{2\\,500}{2\\,450{,}25}\\approx1{,}0203\\]</div><p>Den beräknade arean är alltså ungefär 2,0 % för stor.</p></li><li><p class=\"facit-rubrik\">Felet på 1 % i sidan blir ungefär 2 % i arean</p><p>Sidan är fel med \\(\\frac{0{,}5}{50}=1\\,\\%\\). Arean är sidan gånger sidan, så felet kommer med två gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 2 %.</p></div>",
     "familj": "Absolut och relativt mätfel",
     "formaga": [
       "problemlösning",
@@ -137416,7 +137653,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 2.0,
     "tolerans": 0.1,
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.454",

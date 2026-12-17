@@ -97731,7 +97731,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket av punktdiagrammen visar den starkaste positiva korrelationen?</p><span class=\"fig\"><svg width=\"700\" height=\"307\" viewBox=\"0 -7 700 307\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"två punktdiagram\"><rect x=\"1\" y=\"1\" width=\"698\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"185.0\" y=\"22\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"24\" font-weight=\"600\">Diagram A</text><line x1=\"50\" y1=\"35\" x2=\"50\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"50\" y1=\"245\" x2=\"320\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"104\" y1=\"35\" x2=\"104\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"50\" y1=\"203\" x2=\"320\" y2=\"203\" stroke=\"#ECE9E5\"/><line x1=\"158\" y1=\"35\" x2=\"158\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"50\" y1=\"161\" x2=\"320\" y2=\"161\" stroke=\"#ECE9E5\"/><line x1=\"212\" y1=\"35\" x2=\"212\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"50\" y1=\"119\" x2=\"320\" y2=\"119\" stroke=\"#ECE9E5\"/><line x1=\"266\" y1=\"35\" x2=\"266\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"50\" y1=\"77\" x2=\"320\" y2=\"77\" stroke=\"#ECE9E5\"/><line x1=\"320\" y1=\"35\" x2=\"320\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"50\" y1=\"35\" x2=\"320\" y2=\"35\" stroke=\"#ECE9E5\"/><line x1=\"50\" y1=\"245\" x2=\"320\" y2=\"245\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><line x1=\"50\" y1=\"245\" x2=\"50\" y2=\"35\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><circle cx=\"77.0\" cy=\"203.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"104.0\" cy=\"182.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"131.0\" cy=\"161.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"158.0\" cy=\"140.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"185.0\" cy=\"119.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"212.0\" cy=\"98.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"239.0\" cy=\"77.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"266.0\" cy=\"56.0\" r=\"4.5\" fill=\"#3F7FB8\"/><text x=\"515.0\" y=\"22\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"24\" font-weight=\"600\">Diagram B</text><line x1=\"380\" y1=\"35\" x2=\"380\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"380\" y1=\"245\" x2=\"650\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"434\" y1=\"35\" x2=\"434\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"380\" y1=\"203\" x2=\"650\" y2=\"203\" stroke=\"#ECE9E5\"/><line x1=\"488\" y1=\"35\" x2=\"488\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"380\" y1=\"161\" x2=\"650\" y2=\"161\" stroke=\"#ECE9E5\"/><line x1=\"542\" y1=\"35\" x2=\"542\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"380\" y1=\"119\" x2=\"650\" y2=\"119\" stroke=\"#ECE9E5\"/><line x1=\"596\" y1=\"35\" x2=\"596\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"380\" y1=\"77\" x2=\"650\" y2=\"77\" stroke=\"#ECE9E5\"/><line x1=\"650\" y1=\"35\" x2=\"650\" y2=\"245\" stroke=\"#ECE9E5\"/><line x1=\"380\" y1=\"35\" x2=\"650\" y2=\"35\" stroke=\"#ECE9E5\"/><line x1=\"380\" y1=\"245\" x2=\"650\" y2=\"245\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><line x1=\"380\" y1=\"245\" x2=\"380\" y2=\"35\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><circle cx=\"407.0\" cy=\"224.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"434.0\" cy=\"119.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"461.0\" cy=\"182.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"488.0\" cy=\"77.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"515.0\" cy=\"161.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"542.0\" cy=\"56.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"569.0\" cy=\"140.0\" r=\"4.5\" fill=\"#3F7FB8\"/><circle cx=\"596.0\" cy=\"98.0\" r=\"4.5\" fill=\"#3F7FB8\"/></svg></span>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför punktmolnen</strong></p><p>I A ligger alla punkter på en stigande rät linje. Korrelationen är därför perfekt positiv.</p><p>Även B visar en stigande tendens, men punkterna ligger inte på en rät linje. Korrelationen i B är därför svagare än i A.</p><p class=\"facit-svar\"><strong>Svar:</strong> Diagram A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda diagrammen stiger: korrelationen är positiv i båda</p><p>Frågan gäller alltså vilken som är starkast.</p></li><li><p class=\"facit-rubrik\">A: alla punkter ligger på en stigande rät linje</p><p>Då är korrelationen perfekt positiv, \\(r=1\\).</p></li><li><p class=\"facit-rubrik\">B: punkterna sprids runt trenden</p><p>Korrelationen är positiv men svagare än i A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diagram A</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -97746,7 +97746,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Diagram A", "ratt": true}, {"txt": "Diagram B", "ratt": false, "kommentar": "A är perfekt positivt linjärt, medan punkterna i B inte ligger på en rät linje."}, {"txt": "Diagrammen visar lika stark positiv korrelation", "ratt": false, "kommentar": "A är perfekt positivt linjärt. B stiger också, men är inte perfekt linjärt."}, {"txt": "Inget av diagrammen visar positiv korrelation", "ratt": false, "kommentar": "Punkterna i båda diagrammen visar en stigande tendens."}]
+    "alternativ": [
+      {
+        "txt": "Diagram A",
+        "ratt": true
+      },
+      {
+        "txt": "Diagram B",
+        "ratt": false,
+        "kommentar": "A är perfekt positivt linjärt, medan punkterna i B inte ligger på en rät linje."
+      },
+      {
+        "txt": "Diagrammen visar lika stark positiv korrelation",
+        "ratt": false,
+        "kommentar": "A är perfekt positivt linjärt. B stiger också, men är inte perfekt linjärt."
+      },
+      {
+        "txt": "Inget av diagrammen visar positiv korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna i båda diagrammen visar en stigande tendens."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.08",
@@ -97760,7 +97781,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En undersökning visar att kommuner med fler brandstationer också har fler bränder per år. Ju fler brandstationer, desto fler bränder.</p><p>Är det rimligt att dra slutsatsen att brandstationer orsakar bränder? Föreslå en bakomliggande faktor som kan förklara sambandet bättre.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nej, korrelation innebär inte orsakssamband.</strong> Att fler brandstationer och fler bränder förekommer tillsammans betyder inte att den ena orsakar den andra.</p></li><li><p>En rimlig bakomliggande faktor är <strong>kommunens storlek eller befolkningsmängd</strong>.</p></li><li><p>Större kommuner har fler invånare, fler byggnader och därmed både fler brandstationer (för att hinna rycka ut i tid) och fler bränder (fler hem och verksamheter som kan fatta eld).</p></li><li><p>Storleken driver båda variablerna samtidigt, utan att någon av dem orsakar den andra.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation är samvariation, inte bevis för orsak</p><p>Brandstationer och bränder förekommer tillsammans, men det visar inte att stationerna orsakar bränderna.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: kommunens storlek</p><p>En stor kommun har fler invånare och byggnader. Där blir det fler bränder, och det behövs fler stationer för att hinna fram i tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Kommunens storlek påverkar både antalet brandstationer och antalet bränder.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -97779,7 +97800,8 @@ window.BANKMA1 = [
     "omrTidigare": "kausalitet",
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.09",
@@ -98385,7 +98407,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Fyra skolor jämförs. Tabellen visar skolornas <em>genomsnittliga</em> studietid och genomsnittliga provresultat.</p>\n<table class='data'><tr><th>Skola</th><th>Studietid, h/vecka</th><th>Provresultat</th></tr>\n<tr><td>A</td><td>2</td><td>58</td></tr><tr><td>B</td><td>4</td><td>66</td></tr>\n<tr><td>C</td><td>6</td><td>74</td></tr><tr><td>D</td><td>8</td><td>82</td></tr></table>\n<p>På skolnivå syns en tydlig positiv korrelation. En person drar slutsatsen: ”Inom varje skola måste de elever som studerar mest också få högst resultat.”</p>\n<p>Bedöm slutsatsen. Beskriv vilken ytterligare information som behövs för att undersöka påståendet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Tabellen visar ett samband mellan <strong>skolornas genomsnitt</strong>.</p></li><li><p>Den säger inte hur enskilda elever fördelar sig inom varje skola.</p></li><li><p>Det är möjligt att skola D både har högre genomsnittlig studietid och högre genomsnittligt resultat än skola A utan att det finns någon positiv korrelation mellan individer inom respektive skola.</p></li><li><p><strong>För att undersöka påståendet behövs data för enskilda elevers studietid och resultat inom skolorna.</strong> Man får inte automatiskt överföra ett samband mellan grupper till individer.</p></li></ol>\n\n</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tabellen visar skolornas medelvärden</p><p>Skolor med längre genomsnittlig studietid har högre genomsnittligt resultat.</p></li><li><p class=\"facit-rubrik\">Medelvärden säger inget om enskilda elever</p><p>Inom en skola kan de som studerar mest ha samma eller lägre resultat än andra. Ett samband mellan grupper behöver inte gälla för individerna.</p></li><li><p class=\"facit-rubrik\">Den information som behövs</p><p>Studietid och provresultat för varje elev inom skolorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutsatsen håller inte. Det behövs data för enskilda elever inom varje skola.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -98400,7 +98422,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Tabellen beskriver skolornas medelvärden. Fråga dig om ett samband mellan fyra gruppmedelvärden automatiskt säger något om sambandet mellan individer inom varje grupp.</p>",
     "traningsniva": 5,
     "arbetsinsats": 2,
-    "spel": false
+    "spel": false,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.25",
@@ -98415,7 +98438,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>För två variabler är korrelationskoefficienten \\(r=-0{,}93\\). Beskriv det linjära sambandet.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Tolka tecknet och styrkan</strong></p><p>Minustecknet visar att sambandet är negativt: när den ena variabeln ökar tenderar den andra att minska.</p><p>Talet ligger nära \\(-1\\), så det linjära sambandet är starkt.</p><p class=\"facit-svar\"><strong>Svar:</strong> Stark negativ korrelation.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet ger riktningen</p><p>Minustecknet betyder negativ korrelation: när den ena variabeln ökar tenderar den andra att minska.</p></li><li><p class=\"facit-rubrik\">Styrkan: ju närmare \\(r\\) ligger \\(1\\) eller \\(-1\\), desto starkare linjärt samband</p><div class=\"facit-matte\">\\[-0{,}93\\text{ ligger nära }-1\\]</div><p>Sambandet är alltså starkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stark negativ korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -98430,7 +98453,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Stark positiv korrelation", "ratt": false, "kommentar": "Minustecknet visar att sambandet är negativt."}, {"txt": "Stark negativ korrelation", "ratt": true}, {"txt": "Ingen tydlig korrelation", "ratt": false, "kommentar": "Värdet ligger nära −1 och visar ett starkt negativt linjärt samband."}, {"txt": "Svag negativ korrelation", "ratt": false, "kommentar": "Värdet ligger nära −1, så det linjära sambandet är starkt."}]
+    "alternativ": [
+      {
+        "txt": "Stark positiv korrelation",
+        "ratt": false,
+        "kommentar": "Minustecknet visar att sambandet är negativt."
+      },
+      {
+        "txt": "Stark negativ korrelation",
+        "ratt": true
+      },
+      {
+        "txt": "Ingen tydlig korrelation",
+        "ratt": false,
+        "kommentar": "Värdet ligger nära −1 och visar ett starkt negativt linjärt samband."
+      },
+      {
+        "txt": "Svag negativ korrelation",
+        "ratt": false,
+        "kommentar": "Värdet ligger nära −1, så det linjära sambandet är starkt."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.26",
@@ -98444,7 +98488,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En studie visar att personer med gymkort i genomsnitt tränar mer än personer utan gymkort. Kan man av detta ensam säga att gymkortet orsakar träningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nej.</p></li><li><p>Personer som redan är motiverade att träna kan både träna mer och oftare köpa gymkort.</p></li><li><p>Sambandet visar därför inte i sig vad som orsakar vad.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Nej.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation är samvariation, inte bevis för orsak</p><p>Studien visar bara att gymkort och träning hänger ihop.</p></li><li><p class=\"facit-rubrik\">Omvänd kausalitet: orsaken kan gå åt andra hållet</p><p>Personer som redan vill träna mycket köper oftare gymkort. Då är det träningen som leder till kortet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -98462,7 +98506,8 @@ window.BANKMA1 = [
     "omrTidigare": "kausalitet",
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.27",
@@ -99710,7 +99755,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Diagrammet visar sambandet mellan två mätvariabler.</p><span class=\"fig\"><svg width=\"430\" height=\"310\" viewBox=\"0 0 430 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"punktdiagram med måttlig positiv trend\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"55.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">0</text><line x1=\"93.9\" y1=\"25\" x2=\"93.9\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"132.8\" y1=\"25\" x2=\"132.8\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"132.8\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">2</text><line x1=\"171.7\" y1=\"25\" x2=\"171.7\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"210.6\" y1=\"25\" x2=\"210.6\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"210.6\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">4</text><line x1=\"249.4\" y1=\"25\" x2=\"249.4\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"288.3\" y1=\"25\" x2=\"288.3\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"288.3\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">6</text><line x1=\"327.2\" y1=\"25\" x2=\"327.2\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"366.1\" y1=\"25\" x2=\"366.1\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"366.1\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">8</text><line x1=\"405.0\" y1=\"25\" x2=\"405.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"265.0\" x2=\"405\" y2=\"265.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"268.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">0</text><line x1=\"55\" y1=\"238.3\" x2=\"405\" y2=\"238.3\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"211.7\" x2=\"405\" y2=\"211.7\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"214.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">2</text><line x1=\"55\" y1=\"185.0\" x2=\"405\" y2=\"185.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"158.3\" x2=\"405\" y2=\"158.3\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"161.3\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">4</text><line x1=\"55\" y1=\"131.7\" x2=\"405\" y2=\"131.7\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"105.0\" x2=\"405\" y2=\"105.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"108.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">6</text><line x1=\"55\" y1=\"78.3\" x2=\"405\" y2=\"78.3\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"51.7\" x2=\"405\" y2=\"51.7\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"54.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">8</text><line x1=\"55\" y1=\"25.0\" x2=\"405\" y2=\"25.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"265\" x2=\"405\" y2=\"265\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"265\" x2=\"55\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><text font-size=\"14.39\" x=\"405\" y=\"302\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\">mätning 1</text><text font-size=\"14.39\" x=\"60\" y=\"17\" font-family=\"IBM Plex Mono,monospace\">mätning 2</text><circle cx=\"93.9\" cy=\"185.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"132.8\" cy=\"179.7\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"171.7\" cy=\"155.7\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"210.6\" cy=\"147.7\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"249.4\" cy=\"129.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"288.3\" cy=\"110.3\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"327.2\" cy=\"102.3\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"366.1\" cy=\"81.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/></svg></span><p>Formulera en försiktig slutsats som diagrammet stödjer och en slutsats som diagrammet <em>inte</em> stödjer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Diagrammet visar en positiv samvariation: högre värden på mätning 1 tenderar att förekomma tillsammans med högre värden på mätning 2.</p></li><li><p>Det stödjer däremot inte på egen hand att den ena mätvariabeln orsakar den andra.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det diagrammet visar: en positiv samvariation</p><p>Höga värden på mätning 1 förekommer oftast tillsammans med höga värden på mätning 2.</p></li><li><p class=\"facit-rubrik\">Det diagrammet inte visar: orsaken</p><p>Att mätning 1 orsakar mätning 2 kan inte avgöras av ett punktdiagram. Det kräver till exempel ett experiment.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stöds: värdena samvarierar positivt. Stöds inte: att den ena mätvariabeln orsakar den andra.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -99725,7 +99770,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Skriv en slutsats om samvariation och en annan typ av slutsats som skulle kräva mer information än ett punktdiagram.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
-    "spel": false
+    "spel": false,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.58",
@@ -99739,7 +99785,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Du vill undersöka om en ny typ av växtnäring gör plantor högre. Beskriv ett upplägg som ger bättre möjlighet att undersöka orsak än att bara jämföra plantor som råkar få olika näring.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett bättre upplägg är att använda många liknande plantor och slumpa dem till två grupper.</p></li><li><p>Den ena gruppen får den nya näringen, den andra fungerar som kontrollgrupp.</p></li><li><p>Ljus, vatten, jord och mättid hålls så lika som möjligt.</p></li><li><p>Slumpningen och kontrollen gör det lättare att skilja näringens effekt från andra skillnader mellan plantorna.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slumpad indelning gör grupperna lika från början</p><p>Ta många likadana plantor och lotta dem till två grupper.</p></li><li><p class=\"facit-rubrik\">En försöksgrupp och en kontrollgrupp</p><p>Den ena gruppen får den nya näringen, den andra vanlig näring.</p></li><li><p class=\"facit-rubrik\">Allt annat hålls lika</p><p>Ljus, vatten, jord och mätdag ska vara desamma för båda grupperna. Då kan en skillnad i höjd tillskrivas näringen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lotta liknande plantor till en grupp med ny näring och en kontrollgrupp, och håll allt annat lika.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -99758,7 +99804,8 @@ window.BANKMA1 = [
     "omrTidigare": "kausalitet",
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.59",
@@ -99772,7 +99819,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En kommun ser att områden med fler lekplatser också har fler barnfamiljer.</p><p>a) Är detta ett orsakssamband bara för att variablerna samvarierar?<br>b) Ge en annan möjlig förklaring.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Nej.</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exempelvis kan områden som redan har många barnfamiljer få fler lekplatser, eller så kan områdets storlek påverka båda.</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Korrelation är samvariation, inte bevis för orsak</p><p>Att två saker förekommer tillsammans räcker inte för att visa orsak.</p></li><li><p class=\"facit-rubrik\">b) Omvänd kausalitet: orsaken kan gå åt andra hållet</p><p>Kommunen bygger kanske lekplatser där det redan bor många barnfamiljer. Det kan också vara områdets storlek som påverkar båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Nej. b) Till exempel att lekplatser byggs där barnfamiljerna redan bor.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -99795,14 +99842,15 @@ window.BANKMA1 = [
       "kort_text",
       null
     ],
-    "ledtrad": "<p>Samvariation räcker inte för orsak. Tänk på om områden där många barnfamiljer bor också kan ha planerats med fler lekplatser.</p>",
+    "ledtrad": "<p>Byggs lekplatserna först, eller flyttar barnfamiljerna in först?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": false,
     "omrTidigare": "kausalitet",
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.60",
@@ -100132,7 +100180,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Två punktdiagram visar båda en fallande trend. I diagram A ligger alla punkter exakt på en fallande rät linje. I diagram B ligger punkterna inte på en och samma räta linje.</p><p>Vilket diagram har starkast negativ linjär korrelation?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför med en perfekt linje</strong></p><p>Alla punkter i A ligger på en fallande rät linje. Därför är korrelationen där \\(r=-1\\), alltså perfekt negativ.</p><p>B har en fallande trend, men punkterna ligger inte på en och samma linje. Korrelationen är därför inte perfekt negativ och är svagare än i A.</p><p class=\"facit-svar\"><strong>Svar:</strong> Diagram A.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda trenderna faller: korrelationen är negativ i båda</p><p>Det som skiljer är styrkan.</p></li><li><p class=\"facit-rubrik\">A: alla punkter på en fallande rät linje ger \\(r=-1\\)</p><p>Det är den starkaste negativa korrelation som finns.</p></li><li><p class=\"facit-rubrik\">B: punkterna avviker från linjen</p><p>Korrelationen är negativ men inte perfekt, alltså svagare än i A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diagram A</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -100147,7 +100195,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Diagram A", "ratt": true}, {"txt": "Diagram B", "ratt": false, "kommentar": "A har perfekt negativ korrelation. B:s punkter ligger inte på en och samma räta linje."}, {"txt": "De är lika starka", "ratt": false, "kommentar": "A är perfekt negativt linjärt medan B inte är det."}, {"txt": "Det går inte att jämföra eftersom båda är negativa", "ratt": false, "kommentar": "Båda är negativa, men A är perfekt negativt linjärt och B är det inte."}]
+    "alternativ": [
+      {
+        "txt": "Diagram A",
+        "ratt": true
+      },
+      {
+        "txt": "Diagram B",
+        "ratt": false,
+        "kommentar": "A har perfekt negativ korrelation. B:s punkter ligger inte på en och samma räta linje."
+      },
+      {
+        "txt": "De är lika starka",
+        "ratt": false,
+        "kommentar": "A är perfekt negativt linjärt medan B inte är det."
+      },
+      {
+        "txt": "Det går inte att jämföra eftersom båda är negativa",
+        "ratt": false,
+        "kommentar": "Båda är negativa, men A är perfekt negativt linjärt och B är det inte."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.70",
@@ -100161,7 +100230,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Punktdiagrammet innehåller en punkt som tydligt avviker från de övriga.</p><span class=\"fig\"><svg width=\"430\" height=\"310\" viewBox=\"0 0 430 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"punktdiagram med en tydlig avvikande punkt\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"55.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">0</text><line x1=\"90.0\" y1=\"25\" x2=\"90.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"125.0\" y1=\"25\" x2=\"125.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"125.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">2</text><line x1=\"160.0\" y1=\"25\" x2=\"160.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"195.0\" y1=\"25\" x2=\"195.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"195.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">4</text><line x1=\"230.0\" y1=\"25\" x2=\"230.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"265.0\" y1=\"25\" x2=\"265.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"265.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">6</text><line x1=\"300.0\" y1=\"25\" x2=\"300.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"335.0\" y1=\"25\" x2=\"335.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"335.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">8</text><line x1=\"370.0\" y1=\"25\" x2=\"370.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"405.0\" y1=\"25\" x2=\"405.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"405.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"265.0\" x2=\"405\" y2=\"265.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"268.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">0</text><line x1=\"55\" y1=\"238.3\" x2=\"405\" y2=\"238.3\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"211.7\" x2=\"405\" y2=\"211.7\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"214.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">2</text><line x1=\"55\" y1=\"185.0\" x2=\"405\" y2=\"185.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"158.3\" x2=\"405\" y2=\"158.3\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"161.3\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">4</text><line x1=\"55\" y1=\"131.7\" x2=\"405\" y2=\"131.7\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"105.0\" x2=\"405\" y2=\"105.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"108.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">6</text><line x1=\"55\" y1=\"78.3\" x2=\"405\" y2=\"78.3\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"51.7\" x2=\"405\" y2=\"51.7\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"54.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">8</text><line x1=\"55\" y1=\"25.0\" x2=\"405\" y2=\"25.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"265\" x2=\"405\" y2=\"265\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"265\" x2=\"55\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><text font-size=\"14.39\" x=\"405\" y=\"302\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\">x</text><text font-size=\"14.39\" x=\"60\" y=\"17\" font-family=\"IBM Plex Mono,monospace\">y</text><circle cx=\"90.0\" cy=\"211.7\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"125.0\" cy=\"185.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"160.0\" cy=\"158.3\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"195.0\" cy=\"131.7\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"230.0\" cy=\"105.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"265.0\" cy=\"78.3\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"370.0\" cy=\"238.3\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/></svg></span><p>Beskriv hur den avvikande punkten påverkar bilden av sambandet. Vad bör man göra innan man drar en slutsats?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> De sex första punkterna visar en stark positiv trend.</p></li><li><p>Punkten nära \\((9,1)\\) bryter tydligt mot den.</p></li><li><p>Den avvikande punkten gör den positiva korrelationen svagare och kan bero på ett verkligt specialfall eller ett mät-/registreringsfel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Man bör undersöka varför punkten avviker innan man väljer att behålla eller utesluta den.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De sex första punkterna stiger tydligt</p><p>Utan den avvikande punkten är korrelationen starkt positiv.</p></li><li><p class=\"facit-rubrik\">Punkten nära \\((9,\\,1)\\) bryter mönstret</p><p>Med den punkten blir korrelationen svagare, och en anpassad linje lutar mindre.</p></li><li><p class=\"facit-rubrik\">Ta reda på varför punkten avviker</p><p>Den kan vara ett mätfel eller ett skrivfel, men också ett verkligt specialfall. Först när man vet det kan man välja att behålla eller ta bort den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den avvikande punkten gör sambandet svagare. Man bör undersöka varför den avviker innan man drar en slutsats.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -100176,7 +100245,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Jämför mönstret med och utan den avvikande punkten. En avvikare ska inte tas bort automatiskt – fundera först på varför den finns.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": false
+    "spel": false,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.71",
@@ -100189,8 +100259,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beskriv korrelationen i punktdiagrammet.</p><span class=\"fig\"><svg width=\"430\" height=\"310\" viewBox=\"0 0 430 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"punktdiagram utan tydlig korrelation\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"55.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"93.9\" y1=\"25\" x2=\"93.9\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"132.8\" y1=\"25\" x2=\"132.8\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"132.8\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"171.7\" y1=\"25\" x2=\"171.7\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"210.6\" y1=\"25\" x2=\"210.6\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"210.6\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"249.4\" y1=\"25\" x2=\"249.4\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"288.3\" y1=\"25\" x2=\"288.3\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"288.3\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"327.2\" y1=\"25\" x2=\"327.2\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"366.1\" y1=\"25\" x2=\"366.1\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"366.1\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"405.0\" y1=\"25\" x2=\"405.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"265.0\" x2=\"405\" y2=\"265.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"268.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"55\" y1=\"241.0\" x2=\"405\" y2=\"241.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"217.0\" x2=\"405\" y2=\"217.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"220.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"55\" y1=\"193.0\" x2=\"405\" y2=\"193.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"169.0\" x2=\"405\" y2=\"169.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"172.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"55\" y1=\"145.0\" x2=\"405\" y2=\"145.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"121.0\" x2=\"405\" y2=\"121.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"124.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"55\" y1=\"97.0\" x2=\"405\" y2=\"97.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"73.0\" x2=\"405\" y2=\"73.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"76.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"55\" y1=\"49.0\" x2=\"405\" y2=\"49.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"25.0\" x2=\"405\" y2=\"25.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"28.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"265\" x2=\"405\" y2=\"265\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"265\" x2=\"55\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><text x=\"405\" y=\"302\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">x</text><text x=\"60\" y=\"17\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">y</text><circle cx=\"93.9\" cy=\"145.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"132.8\" cy=\"217.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"171.7\" cy=\"73.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"210.6\" cy=\"169.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"249.4\" cy=\"97.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"288.3\" cy=\"193.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"327.2\" cy=\"121.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"366.1\" cy=\"145.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Punkterna visar ingen stabil stigande eller fallande tendens.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Ingen tydlig korrelation.</strong></p></div>",
+    "t": "<p>Åtta elever har skrivit upp hur många minuter de väntade på bussen en morgon (\\(x\\)) och hur många minuter bussresan tog (\\(y\\)). Beskriv korrelationen.</p><span class=\"fig\"><svg width=\"430\" height=\"310\" viewBox=\"0 0 430 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"punktdiagram utan tydlig korrelation\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"55.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"93.9\" y1=\"25\" x2=\"93.9\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"132.8\" y1=\"25\" x2=\"132.8\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"132.8\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"171.7\" y1=\"25\" x2=\"171.7\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"210.6\" y1=\"25\" x2=\"210.6\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"210.6\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"249.4\" y1=\"25\" x2=\"249.4\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"288.3\" y1=\"25\" x2=\"288.3\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"288.3\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"327.2\" y1=\"25\" x2=\"327.2\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"366.1\" y1=\"25\" x2=\"366.1\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"366.1\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"405.0\" y1=\"25\" x2=\"405.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"265.0\" x2=\"405\" y2=\"265.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"268.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"55\" y1=\"241.0\" x2=\"405\" y2=\"241.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"217.0\" x2=\"405\" y2=\"217.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"220.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"55\" y1=\"193.0\" x2=\"405\" y2=\"193.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"169.0\" x2=\"405\" y2=\"169.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"172.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"55\" y1=\"145.0\" x2=\"405\" y2=\"145.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"121.0\" x2=\"405\" y2=\"121.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"124.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"55\" y1=\"97.0\" x2=\"405\" y2=\"97.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"73.0\" x2=\"405\" y2=\"73.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"76.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"55\" y1=\"49.0\" x2=\"405\" y2=\"49.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"25.0\" x2=\"405\" y2=\"25.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"28.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"265\" x2=\"405\" y2=\"265\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"265\" x2=\"55\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><text x=\"405\" y=\"302\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">x</text><text x=\"60\" y=\"17\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">y</text><circle cx=\"93.9\" cy=\"145.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"132.8\" cy=\"217.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"171.7\" cy=\"73.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"210.6\" cy=\"169.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"249.4\" cy=\"97.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"288.3\" cy=\"193.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"327.2\" cy=\"121.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"366.1\" cy=\"145.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ punkterna från vänster till höger</p><p>Punkterna ligger lika högt och lika lågt över hela diagrammet.</p></li><li><p class=\"facit-rubrik\">Ingen stigande eller fallande trend</p><p>Då finns ingen tydlig korrelation, varken positiv eller negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen tydlig korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -100205,7 +100275,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Stark positiv korrelation", "ratt": false, "kommentar": "Punkterna stiger inte tydligt från vänster till höger, så det är ingen positiv korrelation."}, {"txt": "Stark negativ korrelation", "ratt": false, "kommentar": "Punkterna faller inte tydligt från vänster till höger, så det är ingen negativ korrelation."}, {"txt": "Ingen tydlig korrelation", "ratt": true}, {"txt": "Svag negativ korrelation", "ratt": false, "kommentar": "Det syns ingen fallande tendens alls, inte ens en svag."}]
+    "alternativ": [
+      {
+        "txt": "Stark positiv korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna stiger inte tydligt från vänster till höger, så det är ingen positiv korrelation."
+      },
+      {
+        "txt": "Stark negativ korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna faller inte tydligt från vänster till höger, så det är ingen negativ korrelation."
+      },
+      {
+        "txt": "Ingen tydlig korrelation",
+        "ratt": true
+      },
+      {
+        "txt": "Svag negativ korrelation",
+        "ratt": false,
+        "kommentar": "Det syns ingen fallande tendens alls, inte ens en svag."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.72",
@@ -100219,7 +100310,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En undersökning visar stark positiv korrelation mellan antal timmar elever tränar matematik per vecka och deras provresultat.</p><p>En person drar slutsatsen att varje extra träningstimme orsakar exakt samma höjning av provresultatet.</p><p>Förklara två skilda problem med slutsatsen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> För det första innebär <strong>korrelation inte kausalitet</strong>; andra faktorer kan påverka både träningstid och resultat.</p></li><li><p>För det andra innebär stark korrelation inte att sambandet är <strong>exakt linjärt med konstant effekt per timme</strong>.</p></li><li><p>Spridning och andra sambandsformer kan finnas.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Problem 1: ”orsakar”</p><p>Korrelation visar inte orsak. Motivation eller hjälp hemifrån kan påverka både träningstid och resultat.</p></li><li><p class=\"facit-rubrik\">Problem 2: ”exakt samma höjning”</p><p>Stark korrelation betyder att punkterna ligger nära en linje, inte att varje timme ger lika mycket. Punkterna sprids runt linjen, och effekten kan avta efter många timmar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Korrelationen visar inte orsak, och den visar inte att varje timme ger lika stor höjning.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -100234,7 +100325,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Granska två ord i påståendet var för sig: ”orsakar” och ”exakt samma höjning”. Vad krävs för att kunna säga respektive sak?</p>",
     "traningsniva": 5,
     "arbetsinsats": 2,
-    "spel": false
+    "spel": false,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.73",
@@ -100248,7 +100340,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Spridningsdiagrammet visar ett samband mellan \\(x\\) och \\(y\\).</p><span class=\"fig\"><svg width=\"450\" height=\"270\" viewBox=\"0 0 450 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"spridningsdiagram med tydlig negativ korrelation\"><rect x=\"1\" y=\"1\" width=\"448\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"50\" y1=\"230\" x2=\"420\" y2=\"230\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"50\" y1=\"25\" x2=\"50\" y2=\"230\" stroke=\"#2B2527\" stroke-width=\"2\"/><circle cx=\"105.0\" cy=\"53.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"127.0\" cy=\"68.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"149.0\" cy=\"74.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"171.0\" cy=\"86.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"187.5\" cy=\"95.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"209.5\" cy=\"107.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"231.5\" cy=\"110.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"253.5\" cy=\"125.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"270.0\" cy=\"128.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"292.0\" cy=\"140.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"314.0\" cy=\"149.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"336.0\" cy=\"155.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"352.5\" cy=\"164.0\" r=\"3.5\" fill=\"#3F7FB8\"/><circle cx=\"374.5\" cy=\"173.0\" r=\"3.5\" fill=\"#3F7FB8\"/><text x=\"405\" y=\"248\" font-family=\"monospace\" font-size=\"14.77\">x</text><text x=\"35\" y=\"38\" font-family=\"monospace\" font-size=\"14.77\">y</text></svg></span><p>Beskriv korrelationens riktning och ungefärliga styrka.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Punktmolnet har tydlig fallande riktning och liten spridning kring den fallande trenden.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Stark negativ korrelation.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningen: punkterna faller när \\(x\\) ökar</p><p>Korrelationen är negativ.</p></li><li><p class=\"facit-rubrik\">Styrkan: punkterna ligger nära en fallande linje</p><p>Liten spridning betyder stark korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stark negativ korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -100263,7 +100355,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Stark positiv korrelation", "ratt": false, "kommentar": "Punkterna faller från vänster till höger, så korrelationen är negativ, inte positiv."}, {"txt": "Svag negativ korrelation", "ratt": false, "kommentar": "Punkterna ligger tätt kring en fallande linje, så korrelationen är stark, inte svag."}, {"txt": "Ingen tydlig korrelation", "ratt": false, "kommentar": "Punkterna följer tydligt en fallande linje, så det finns en korrelation."}, {"txt": "Stark negativ korrelation", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Stark positiv korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna faller från vänster till höger, så korrelationen är negativ, inte positiv."
+      },
+      {
+        "txt": "Svag negativ korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna ligger tätt kring en fallande linje, så korrelationen är stark, inte svag."
+      },
+      {
+        "txt": "Ingen tydlig korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna följer tydligt en fallande linje, så det finns en korrelation."
+      },
+      {
+        "txt": "Stark negativ korrelation",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.74",
@@ -100277,7 +100390,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Punktdiagrammet visar två grupper som har markerats med olika färg.</p><span class=\"fig\"><svg width=\"430\" height=\"310\" viewBox=\"0 0 430 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"två grupper där trenden inom grupperna skiljer sig från den samlade trenden\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"55.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">0</text><line x1=\"90.0\" y1=\"25\" x2=\"90.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"125.0\" y1=\"25\" x2=\"125.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"125.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">2</text><line x1=\"160.0\" y1=\"25\" x2=\"160.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"195.0\" y1=\"25\" x2=\"195.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"195.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">4</text><line x1=\"230.0\" y1=\"25\" x2=\"230.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"265.0\" y1=\"25\" x2=\"265.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"265.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">6</text><line x1=\"300.0\" y1=\"25\" x2=\"300.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"335.0\" y1=\"25\" x2=\"335.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"335.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">8</text><line x1=\"370.0\" y1=\"25\" x2=\"370.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"405.0\" y1=\"25\" x2=\"405.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"405.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"265.0\" x2=\"405\" y2=\"265.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"268.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">0</text><line x1=\"55\" y1=\"253.0\" x2=\"405\" y2=\"253.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"241.0\" x2=\"405\" y2=\"241.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"244.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">2</text><line x1=\"55\" y1=\"229.0\" x2=\"405\" y2=\"229.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"217.0\" x2=\"405\" y2=\"217.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"220.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">4</text><line x1=\"55\" y1=\"205.0\" x2=\"405\" y2=\"205.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"193.0\" x2=\"405\" y2=\"193.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"196.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">6</text><line x1=\"55\" y1=\"181.0\" x2=\"405\" y2=\"181.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"169.0\" x2=\"405\" y2=\"169.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"172.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">8</text><line x1=\"55\" y1=\"157.0\" x2=\"405\" y2=\"157.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"145.0\" x2=\"405\" y2=\"145.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"148.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"133.0\" x2=\"405\" y2=\"133.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"121.0\" x2=\"405\" y2=\"121.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"124.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">12</text><line x1=\"55\" y1=\"109.0\" x2=\"405\" y2=\"109.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"97.0\" x2=\"405\" y2=\"97.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"100.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">14</text><line x1=\"55\" y1=\"85.0\" x2=\"405\" y2=\"85.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"73.0\" x2=\"405\" y2=\"73.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"76.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">16</text><line x1=\"55\" y1=\"61.0\" x2=\"405\" y2=\"61.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"49.0\" x2=\"405\" y2=\"49.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"52.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">18</text><line x1=\"55\" y1=\"37.0\" x2=\"405\" y2=\"37.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"25.0\" x2=\"405\" y2=\"25.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"13.08\" x=\"47\" y=\"28.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#5C575E\">20</text><line x1=\"55\" y1=\"265\" x2=\"405\" y2=\"265\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"265\" x2=\"55\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><text font-size=\"14.39\" x=\"405\" y=\"302\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\">x</text><text font-size=\"14.39\" x=\"60\" y=\"17\" font-family=\"IBM Plex Mono,monospace\">y</text><circle cx=\"90.0\" cy=\"169.0\" r=\"5\" fill=\"#315F91\" opacity=\"0.9\"/><circle cx=\"125.0\" cy=\"181.0\" r=\"5\" fill=\"#315F91\" opacity=\"0.9\"/><circle cx=\"160.0\" cy=\"193.0\" r=\"5\" fill=\"#315F91\" opacity=\"0.9\"/><circle cx=\"195.0\" cy=\"205.0\" r=\"5\" fill=\"#315F91\" opacity=\"0.9\"/><circle cx=\"265.0\" cy=\"49.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"300.0\" cy=\"61.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"335.0\" cy=\"73.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"370.0\" cy=\"85.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"322\" cy=\"37\" r=\"5\" fill=\"#315F91\"/><text font-size=\"14.11\" x=\"332\" y=\"41\" font-family=\"IBM Plex Mono,monospace\">Grupp A</text><circle cx=\"322\" cy=\"55\" r=\"5\" fill=\"#3F7FB8\"/><text font-size=\"14.11\" x=\"332\" y=\"59\" font-family=\"IBM Plex Mono,monospace\">Grupp B</text></svg></span><p>a) Beskriv trenden inom varje grupp.<br>b) Beskriv vad man kan tro om man slår ihop alla punkter och bortser från grupperna.<br>c) Förklara varför en slutsats från alla punkter tillsammans kan bli missvisande.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Inom både grupp A och grupp B är trenden <strong>negativ</strong>: \\(y\\) minskar när \\(x\\) ökar.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om grupperna slås ihop ser de höga x-värdena också ut att ha höga y-värden, så den samlade bilden kan ge intryck av <strong>positiv korrelation</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Grupperna ligger på olika nivåer.</p></li></ol><p class=\"facit-svar\"><strong>Grupptillhörigheten påverkar därför mönstret och måste tas med i analysen.</strong></p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Varje grupp för sig: trenden faller</p><p>Inom grupp A och inom grupp B minskar \\(y\\) när \\(x\\) ökar.</p></li><li><p class=\"facit-rubrik\">b) Alla punkter tillsammans: trenden ser stigande ut</p><p>Gruppen med stora \\(x\\) ligger också högre upp. Sammanslaget ser det ut som en positiv korrelation.</p></li><li><p class=\"facit-rubrik\">c) Grupptillhörigheten är en bakomliggande variabel</p><p>Grupperna ligger på olika nivåer. Den som bortser från grupperna drar fel slutsats om riktningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) negativ trend i båda grupperna, b) positiv korrelation, c) grupperna ligger på olika nivåer och måste analyseras var för sig.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -100291,7 +100404,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Beskriv först varje färggrupp för sig. Jämför sedan med riktningen du ser när alla punkter betraktas som en enda grupp.</p>",
     "traningsniva": 5,
     "arbetsinsats": 2,
-    "spel": false
+    "spel": false,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.75",
@@ -100304,8 +100418,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beskriv korrelationen i punktdiagrammet.</p><span class=\"fig\"><svg width=\"430\" height=\"310\" viewBox=\"0 0 430 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"punktdiagram med tydlig negativ korrelation\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"55.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"93.9\" y1=\"25\" x2=\"93.9\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"132.8\" y1=\"25\" x2=\"132.8\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"132.8\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"171.7\" y1=\"25\" x2=\"171.7\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"210.6\" y1=\"25\" x2=\"210.6\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"210.6\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"249.4\" y1=\"25\" x2=\"249.4\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"288.3\" y1=\"25\" x2=\"288.3\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"288.3\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"327.2\" y1=\"25\" x2=\"327.2\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"366.1\" y1=\"25\" x2=\"366.1\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"366.1\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"405.0\" y1=\"25\" x2=\"405.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"265.0\" x2=\"405\" y2=\"265.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"268.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"55\" y1=\"241.0\" x2=\"405\" y2=\"241.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"217.0\" x2=\"405\" y2=\"217.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"220.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"55\" y1=\"193.0\" x2=\"405\" y2=\"193.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"169.0\" x2=\"405\" y2=\"169.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"172.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"55\" y1=\"145.0\" x2=\"405\" y2=\"145.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"121.0\" x2=\"405\" y2=\"121.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"124.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"55\" y1=\"97.0\" x2=\"405\" y2=\"97.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"73.0\" x2=\"405\" y2=\"73.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"76.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"55\" y1=\"49.0\" x2=\"405\" y2=\"49.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"25.0\" x2=\"405\" y2=\"25.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"28.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"265\" x2=\"405\" y2=\"265\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"265\" x2=\"55\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><text x=\"405\" y=\"302\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">x</text><text x=\"60\" y=\"17\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">y</text><circle cx=\"93.9\" cy=\"49.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"132.8\" cy=\"73.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"171.7\" cy=\"85.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"210.6\" cy=\"116.2\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"249.4\" cy=\"123.4\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"288.3\" cy=\"157.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"327.2\" cy=\"181.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"366.1\" cy=\"197.8\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: y ökar när x ökar. Negativ: y minskar när x ökar</p><p>När x ökar tenderar y att minska.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Negativ korrelation</p></div>",
+    "t": "<p>Punktdiagrammet visar hur många timmar åtta elever spelade datorspel en vecka (\\(x\\)) och hur många timmar de tränade samma vecka (\\(y\\)). Beskriv korrelationen.</p><span class=\"fig\"><svg width=\"430\" height=\"310\" viewBox=\"0 0 430 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"punktdiagram med tydlig negativ korrelation\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"55.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"93.9\" y1=\"25\" x2=\"93.9\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"132.8\" y1=\"25\" x2=\"132.8\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"132.8\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"171.7\" y1=\"25\" x2=\"171.7\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"210.6\" y1=\"25\" x2=\"210.6\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"210.6\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"249.4\" y1=\"25\" x2=\"249.4\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"288.3\" y1=\"25\" x2=\"288.3\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"288.3\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"327.2\" y1=\"25\" x2=\"327.2\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"366.1\" y1=\"25\" x2=\"366.1\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"366.1\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"405.0\" y1=\"25\" x2=\"405.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"265.0\" x2=\"405\" y2=\"265.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"268.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"55\" y1=\"241.0\" x2=\"405\" y2=\"241.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"217.0\" x2=\"405\" y2=\"217.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"220.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"55\" y1=\"193.0\" x2=\"405\" y2=\"193.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"169.0\" x2=\"405\" y2=\"169.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"172.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"55\" y1=\"145.0\" x2=\"405\" y2=\"145.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"121.0\" x2=\"405\" y2=\"121.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"124.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"55\" y1=\"97.0\" x2=\"405\" y2=\"97.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"73.0\" x2=\"405\" y2=\"73.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"76.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"55\" y1=\"49.0\" x2=\"405\" y2=\"49.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"25.0\" x2=\"405\" y2=\"25.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"28.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"265\" x2=\"405\" y2=\"265\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"265\" x2=\"55\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><text x=\"405\" y=\"302\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">x</text><text x=\"60\" y=\"17\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">y</text><circle cx=\"93.9\" cy=\"49.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"132.8\" cy=\"73.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"171.7\" cy=\"85.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"210.6\" cy=\"116.2\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"249.4\" cy=\"123.4\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"288.3\" cy=\"157.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"327.2\" cy=\"181.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"366.1\" cy=\"197.8\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ punkterna åt höger</p><p>Punkterna ligger lägre ju längre åt höger man kommer.</p></li><li><p class=\"facit-rubrik\">Negativ korrelation: \\(y\\) tenderar att minska när \\(x\\) ökar</p><p>Punkterna faller hela vägen och bildar ingen U-form.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Negativ korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -100320,7 +100434,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Negativ korrelation", "ratt": true}, {"txt": "Positiv korrelation", "ratt": false, "kommentar": "Punkterna faller från vänster till höger. Det är en negativ korrelation."}, {"txt": "Ingen tydlig korrelation", "ratt": false, "kommentar": "Det syns en tydlig fallande tendens, så det finns en korrelation."}, {"txt": "U-format samband", "ratt": false, "kommentar": "Punkterna bildar ingen U-form utan faller hela vägen."}]
+    "alternativ": [
+      {
+        "txt": "Negativ korrelation",
+        "ratt": true
+      },
+      {
+        "txt": "Positiv korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna faller från vänster till höger. Det är en negativ korrelation."
+      },
+      {
+        "txt": "Ingen tydlig korrelation",
+        "ratt": false,
+        "kommentar": "Det syns en tydlig fallande tendens, så det finns en korrelation."
+      },
+      {
+        "txt": "U-format samband",
+        "ratt": false,
+        "kommentar": "Punkterna bildar ingen U-form utan faller hela vägen."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.76",
@@ -100334,7 +100469,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Punktdiagrammet visar ett tydligt mönster, men inte ett ungefär linjärt sådant.</p><span class=\"fig\"><svg width=\"430\" height=\"310\" viewBox=\"0 0 430 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"U-format punktdiagram\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"55.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"93.9\" y1=\"25\" x2=\"93.9\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"132.8\" y1=\"25\" x2=\"132.8\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"132.8\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"171.7\" y1=\"25\" x2=\"171.7\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"210.6\" y1=\"25\" x2=\"210.6\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"210.6\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"249.4\" y1=\"25\" x2=\"249.4\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"288.3\" y1=\"25\" x2=\"288.3\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"288.3\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"327.2\" y1=\"25\" x2=\"327.2\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"366.1\" y1=\"25\" x2=\"366.1\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"366.1\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"405.0\" y1=\"25\" x2=\"405.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"265.0\" x2=\"405\" y2=\"265.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"268.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"55\" y1=\"241.0\" x2=\"405\" y2=\"241.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"217.0\" x2=\"405\" y2=\"217.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"220.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"55\" y1=\"193.0\" x2=\"405\" y2=\"193.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"169.0\" x2=\"405\" y2=\"169.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"172.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"55\" y1=\"145.0\" x2=\"405\" y2=\"145.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"121.0\" x2=\"405\" y2=\"121.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"124.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"55\" y1=\"97.0\" x2=\"405\" y2=\"97.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"73.0\" x2=\"405\" y2=\"73.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"76.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"55\" y1=\"49.0\" x2=\"405\" y2=\"49.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"25.0\" x2=\"405\" y2=\"25.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"28.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"265\" x2=\"405\" y2=\"265\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"265\" x2=\"55\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><text x=\"405\" y=\"302\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">x</text><text x=\"60\" y=\"17\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">y</text><circle cx=\"93.9\" cy=\"49.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"132.8\" cy=\"121.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"171.7\" cy=\"181.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"210.6\" cy=\"217.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"249.4\" cy=\"217.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"288.3\" cy=\"181.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"327.2\" cy=\"121.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"366.1\" cy=\"49.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/></svg></span><p>Leo säger: ”Det finns inget samband eftersom punkterna inte följer en rät linje.” Vilken bedömning är bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Punkterna visar ett tydligt U-format mönster.</p></li><li><p>Ett samband behöver alltså inte vara linjärt.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Påståendet är fel: ett tydligt icke-linjärt samband kan finnas även om den linjära korrelationen är svag.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkterna bildar en U-form</p><p>\\(y\\) är stort för små och för stora \\(x\\) men mindre däremellan. Det är ett tydligt mönster.</p></li><li><p class=\"facit-rubrik\">Skilj på ”inget samband” och ”inget linjärt samband”</p><p>En rät linje beskriver U-formen dåligt, så den linjära korrelationen är svag. Men ett samband finns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendet är fel: ett tydligt icke-linjärt samband kan finnas även om den linjära korrelationen är svag.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -100350,7 +100485,28 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Påståendet är fel: ett U-format mönster innebär alltid stark positiv linjär korrelation.", "ratt": false, "kommentar": "Ett U-format mönster ger ingen stark linjär korrelation, eftersom punkterna både faller och stiger."}, {"txt": "Påståendet är rätt: alla matematiska samband måste synas som räta linjer i ett punktdiagram.", "ratt": false, "kommentar": "Många samband är inte linjära, till exempel ett U-format. De syns ändå i diagrammet."}, {"txt": "Påståendet är rätt: ett U-format mönster betyder att variablerna är oberoende.", "ratt": false, "kommentar": "Ett tydligt U-format mönster är ett samband. Variablerna är alltså inte oberoende."}, {"txt": "Påståendet är fel: ett tydligt icke-linjärt samband kan finnas även om den linjära korrelationen är svag.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Påståendet är fel: ett U-format mönster innebär alltid stark positiv linjär korrelation.",
+        "ratt": false,
+        "kommentar": "Ett U-format mönster ger ingen stark linjär korrelation, eftersom punkterna både faller och stiger."
+      },
+      {
+        "txt": "Påståendet är rätt: alla matematiska samband måste synas som räta linjer i ett punktdiagram.",
+        "ratt": false,
+        "kommentar": "Många samband är inte linjära, till exempel ett U-format. De syns ändå i diagrammet."
+      },
+      {
+        "txt": "Påståendet är rätt: ett U-format mönster betyder att variablerna är oberoende.",
+        "ratt": false,
+        "kommentar": "Ett tydligt U-format mönster är ett samband. Variablerna är alltså inte oberoende."
+      },
+      {
+        "txt": "Påståendet är fel: ett tydligt icke-linjärt samband kan finnas även om den linjära korrelationen är svag.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.77",
@@ -100363,8 +100519,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beskriv korrelationen i punktdiagrammet.</p><span class=\"fig\"><svg width=\"390\" height=\"235\" viewBox=\"0 0 390 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"55\" y1=\"195.0\" x2=\"365\" y2=\"195.0\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"55.0\" y1=\"195\" x2=\"55.0\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"55.0\" y1=\"191.0\" x2=\"55.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"55.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">0</text>\n<line x1=\"93.8\" y1=\"191.0\" x2=\"93.8\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"93.8\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">1</text>\n<line x1=\"132.5\" y1=\"191.0\" x2=\"132.5\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"132.5\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">2</text>\n<line x1=\"171.2\" y1=\"191.0\" x2=\"171.2\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"171.2\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">3</text>\n<line x1=\"210.0\" y1=\"191.0\" x2=\"210.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"210.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">4</text>\n<line x1=\"248.8\" y1=\"191.0\" x2=\"248.8\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"248.8\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">5</text>\n<line x1=\"287.5\" y1=\"191.0\" x2=\"287.5\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"287.5\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">6</text>\n<line x1=\"326.2\" y1=\"191.0\" x2=\"326.2\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"326.2\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">7</text>\n<line x1=\"365.0\" y1=\"191.0\" x2=\"365.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"365.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">8</text>\n<line x1=\"51.0\" y1=\"195.0\" x2=\"59.0\" y2=\"195.0\" stroke=\"#8A858E\"/>\n<line x1=\"51.0\" y1=\"170.7\" x2=\"59.0\" y2=\"170.7\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"173.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">2</text>\n<line x1=\"51.0\" y1=\"146.4\" x2=\"59.0\" y2=\"146.4\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"149.4\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">4</text>\n<line x1=\"51.0\" y1=\"122.1\" x2=\"59.0\" y2=\"122.1\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"125.1\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">6</text>\n<line x1=\"51.0\" y1=\"97.9\" x2=\"59.0\" y2=\"97.9\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"100.9\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">8</text>\n<line x1=\"51.0\" y1=\"73.6\" x2=\"59.0\" y2=\"73.6\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"76.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">10</text>\n<line x1=\"51.0\" y1=\"49.3\" x2=\"59.0\" y2=\"49.3\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"52.3\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">12</text>\n<line x1=\"51.0\" y1=\"25.0\" x2=\"59.0\" y2=\"25.0\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"28.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">14</text>\n<circle cx=\"93.8\" cy=\"110.0\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"132.5\" cy=\"49.3\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"171.2\" cy=\"146.4\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"210.0\" cy=\"73.6\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"248.8\" cy=\"122.1\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"287.5\" cy=\"37.1\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"326.2\" cy=\"134.3\" r=\"4.2\" fill=\"#3F7FB8\"/>\n</svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: y ökar när x ökar. Negativ: y minskar när x ökar</p><p>Punkterna visar ingen tydlig riktning uppåt eller nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen tydlig korrelation</p></div>",
+    "t": "<p>Sju elever har angett hur många kilometer de bor från skolan (\\(x\\)) och hur många poäng de fick på ett glosförhör (\\(y\\)). Beskriv korrelationen.</p><span class=\"fig\"><svg width=\"390\" height=\"235\" viewBox=\"0 0 390 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"55\" y1=\"195.0\" x2=\"365\" y2=\"195.0\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"55.0\" y1=\"195\" x2=\"55.0\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"55.0\" y1=\"191.0\" x2=\"55.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"55.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">0</text>\n<line x1=\"93.8\" y1=\"191.0\" x2=\"93.8\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"93.8\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">1</text>\n<line x1=\"132.5\" y1=\"191.0\" x2=\"132.5\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"132.5\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">2</text>\n<line x1=\"171.2\" y1=\"191.0\" x2=\"171.2\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"171.2\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">3</text>\n<line x1=\"210.0\" y1=\"191.0\" x2=\"210.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"210.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">4</text>\n<line x1=\"248.8\" y1=\"191.0\" x2=\"248.8\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"248.8\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">5</text>\n<line x1=\"287.5\" y1=\"191.0\" x2=\"287.5\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"287.5\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">6</text>\n<line x1=\"326.2\" y1=\"191.0\" x2=\"326.2\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"326.2\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">7</text>\n<line x1=\"365.0\" y1=\"191.0\" x2=\"365.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"365.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">8</text>\n<line x1=\"51.0\" y1=\"195.0\" x2=\"59.0\" y2=\"195.0\" stroke=\"#8A858E\"/>\n<line x1=\"51.0\" y1=\"170.7\" x2=\"59.0\" y2=\"170.7\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"173.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">2</text>\n<line x1=\"51.0\" y1=\"146.4\" x2=\"59.0\" y2=\"146.4\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"149.4\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">4</text>\n<line x1=\"51.0\" y1=\"122.1\" x2=\"59.0\" y2=\"122.1\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"125.1\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">6</text>\n<line x1=\"51.0\" y1=\"97.9\" x2=\"59.0\" y2=\"97.9\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"100.9\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">8</text>\n<line x1=\"51.0\" y1=\"73.6\" x2=\"59.0\" y2=\"73.6\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"76.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">10</text>\n<line x1=\"51.0\" y1=\"49.3\" x2=\"59.0\" y2=\"49.3\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"52.3\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">12</text>\n<line x1=\"51.0\" y1=\"25.0\" x2=\"59.0\" y2=\"25.0\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"28.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">14</text>\n<circle cx=\"93.8\" cy=\"110.0\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"132.5\" cy=\"49.3\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"171.2\" cy=\"146.4\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"210.0\" cy=\"73.6\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"248.8\" cy=\"122.1\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"287.5\" cy=\"37.1\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"326.2\" cy=\"134.3\" r=\"4.2\" fill=\"#3F7FB8\"/>\n</svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva att lägga en linje genom punktmolnet</p><p>En stigande linje passar inte bättre än en fallande. Punkterna är utspridda över hela diagrammet.</p></li><li><p class=\"facit-rubrik\">Ingen riktning syns</p><p>Det finns ingen tydlig korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen tydlig korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -100379,7 +100535,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Stark positiv korrelation", "ratt": false, "kommentar": "Punkterna stiger inte tydligt från vänster till höger, så det är ingen positiv korrelation."}, {"txt": "Ingen tydlig korrelation", "ratt": true}, {"txt": "Stark negativ korrelation", "ratt": false, "kommentar": "Punkterna faller inte tydligt från vänster till höger, så det är ingen negativ korrelation."}, {"txt": "Svag negativ korrelation", "ratt": false, "kommentar": "Det syns ingen fallande tendens alls, inte ens en svag."}]
+    "alternativ": [
+      {
+        "txt": "Stark positiv korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna stiger inte tydligt från vänster till höger, så det är ingen positiv korrelation."
+      },
+      {
+        "txt": "Ingen tydlig korrelation",
+        "ratt": true
+      },
+      {
+        "txt": "Stark negativ korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna faller inte tydligt från vänster till höger, så det är ingen negativ korrelation."
+      },
+      {
+        "txt": "Svag negativ korrelation",
+        "ratt": false,
+        "kommentar": "Det syns ingen fallande tendens alls, inte ens en svag."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.78",
@@ -100393,7 +100570,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beskriv korrelationen mellan variablerna, utan att uttala dig om orsakssamband.</p><p>a) Ju fler timmar en elev läser inför ett prov, desto högre blir provresultatet.<br>b) En bils ålder och dess bränsleförbrukning per mil samvarierar knappt alls.<br>c) Ju högre en lägenhet ligger i ett höghus, desto lägre är hyran per kvadratmeter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Positiv korrelation</strong> — värdena ökar tillsammans</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Ingen eller mycket svag korrelation</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Negativ korrelation</strong> — när den ena ökar minskar den andra</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: \\(y\\) tenderar att öka när \\(x\\) ökar</p><p>Fler lästimmar hänger ihop med högre provresultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> positiv korrelation</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”Samvarierar knappt alls”: ingen tydlig riktning</p><p>Ålder och bränsleförbrukning har ingen eller mycket svag korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ingen eller mycket svag korrelation</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ korrelation: \\(y\\) tenderar att minska när \\(x\\) ökar</p><p>Ju högre upp lägenheten ligger, desto lägre är hyran per kvadratmeter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> negativ korrelation</p></div></div></div></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -100414,7 +100591,7 @@ window.BANKMA1 = [
       "kort_text",
       "kort_text"
     ],
-    "ledtrad": "<p>Positiv betyder att variablerna tenderar att öka tillsammans, negativ att den ena minskar när den andra ökar. Om ingen riktning syns är korrelationen svag eller saknas.</p>",
+    "ledtrad": "<p>Avgör i varje fall om den andra variabeln ökar, minskar eller inte ändras när den första ökar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -100423,34 +100600,35 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beskriv korrelationen mellan variablerna, utan att uttala dig om orsakssamband.</p><p>Ju fler timmar en elev läser inför ett prov, desto högre blir provresultatet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Positiv korrelation</strong> — värdena ökar tillsammans</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: \\(y\\) tenderar att öka när \\(x\\) ökar</p><p>Fler lästimmar hänger ihop med högre provresultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> positiv korrelation</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Positiv betyder att variablerna tenderar att öka tillsammans, negativ att den ena minskar när den andra ökar. Om ingen riktning syns är korrelationen svag eller saknas.</p>",
+        "ledtrad": "<p>Ökar provresultatet eller minskar det när lästiden ökar?</p>",
         "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
         "etikett": "b",
         "t": "<p>Beskriv korrelationen mellan variablerna, utan att uttala dig om orsakssamband.</p><p>En bils ålder och dess bränsleförbrukning per mil samvarierar knappt alls.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Ingen eller mycket svag korrelation</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”Samvarierar knappt alls”: ingen tydlig riktning</p><p>Ålder och bränsleförbrukning har ingen eller mycket svag korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ingen eller mycket svag korrelation</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Positiv betyder att variablerna tenderar att öka tillsammans, negativ att den ena minskar när den andra ökar. Om ingen riktning syns är korrelationen svag eller saknas.</p>",
+        "ledtrad": "<p>Vad betyder det att två saker knappt samvarierar alls?</p>",
         "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
         "etikett": "c",
         "t": "<p>Beskriv korrelationen mellan variablerna, utan att uttala dig om orsakssamband.</p><p>Ju högre en lägenhet ligger i ett höghus, desto lägre är hyran per kvadratmeter.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Negativ korrelation</strong> — när den ena ökar minskar den andra</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ korrelation: \\(y\\) tenderar att minska när \\(x\\) ökar</p><p>Ju högre upp lägenheten ligger, desto lägre är hyran per kvadratmeter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> negativ korrelation</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Positiv betyder att variablerna tenderar att öka tillsammans, negativ att den ena minskar när den andra ökar. Om ingen riktning syns är korrelationen svag eller saknas.</p>",
+        "ledtrad": "<p>Vad händer med hyran när våningen blir högre?</p>",
         "traningsniva": 2,
         "arbetsinsats": 1
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.79",
@@ -100464,7 +100642,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Saga läser att länder med fler internetanvändare har längre medellivslängd, och drar slutsatsen att internetanvändning förlänger livet.</p><p>Förklara vad som är problematiskt med slutsatsen och ge ett rimligare sätt att se på sambandet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Problemet är att ett samband mellan två variabler antas bero på att den ena orsakar den andra, utan belägg för det.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>En rimligare tolkning är att båda variablerna hänger ihop med landets <strong>ekonomiska utvecklingsnivå</strong>.</p></li><li><p>Rikare länder har generellt bättre sjukvård, renare vatten och bättre kost, vilket ger längre medellivslängd — och samtidigt råd till bredbandsutbyggnad och datorer, vilket ger fler internetanvändare.</p></li><li><p>Ekonomin driver båda, utan att internetanvändning i sig förlänger livet.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Problemet: samvariation tas för orsak</p><p>Det finns inget i uppgifterna som visar att internet förlänger livet.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: landets ekonomiska utveckling</p><p>Rikare länder har bättre sjukvård, renare vatten och bättre mat, vilket ger längre liv. De har också råd att bygga ut bredband.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutsatsen tar ett samband för en orsak. Rimligare är att landets ekonomi påverkar både internetanvändningen och medellivslängden.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -100482,7 +100660,8 @@ window.BANKMA1 = [
     "omrTidigare": "kausalitet",
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.80",
@@ -100496,7 +100675,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bland barn finns ett starkt samband mellan skostorlek och läsförmåga. Vilken bakomliggande variabel är den mest rimliga förklaringen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Äldre barn har i genomsnitt både större fötter och bättre utvecklad läsförmåga.</p></li><li><p>Ålder kan därför skapa sambandet utan att skostorleken orsakar läsförmågan.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Barnets ålder.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skostorleken påverkar knappast läsandet</p><p>Sambandet behöver en annan förklaring.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: barnets ålder</p><p>Äldre barn har större fötter och har läst längre i skolan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Barnets ålder</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -100515,7 +100694,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Antalet bokstäver i barnets namn", "ratt": false, "kommentar": "Antalet bokstäver i namnet påverkar varken skostorlek eller läsförmåga."}, {"txt": "Färgen på skorna", "ratt": false, "kommentar": "Skornas färg påverkar varken fotens storlek eller läsförmågan."}, {"txt": "Barnets ålder", "ratt": true}, {"txt": "Veckodagen då lästestet görs", "ratt": false, "kommentar": "Veckodagen påverkar inte barnets skostorlek."}]
+    "alternativ": [
+      {
+        "txt": "Antalet bokstäver i barnets namn",
+        "ratt": false,
+        "kommentar": "Antalet bokstäver i namnet påverkar varken skostorlek eller läsförmåga."
+      },
+      {
+        "txt": "Färgen på skorna",
+        "ratt": false,
+        "kommentar": "Skornas färg påverkar varken fotens storlek eller läsförmågan."
+      },
+      {
+        "txt": "Barnets ålder",
+        "ratt": true
+      },
+      {
+        "txt": "Veckodagen då lästestet görs",
+        "ratt": false,
+        "kommentar": "Veckodagen påverkar inte barnets skostorlek."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.81",
@@ -100530,7 +100730,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>På sommaren ökar både glassförsäljning och antal badolyckor. Vilken beskrivning av sambandet är mest rimlig?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varmt väder gör både glass och bad mer vanliga.</p></li><li><p>Det är därför en rimlig gemensam bakomliggande faktor.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Varmt väder kan öka både glassköp och badande och därmed påverka båda variablerna.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Glassen orsakar inte olyckorna, och olyckorna orsakar inte glassköpen</p><p>Sambandet behöver en annan förklaring.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: varmt väder</p><p>När det är varmt köper fler glass och fler badar. Fler badande ger fler olyckor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varmt väder kan öka både glassköp och badande och därmed påverka båda variablerna.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -100549,7 +100749,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Glassförsäljning orsakar badolyckor.", "ratt": false, "kommentar": "Samvariation i sig visar inte att glassförsäljningen orsakar olyckorna."}, {"txt": "Varmt väder kan öka både glassköp och badande och därmed påverka båda variablerna.", "ratt": true}, {"txt": "Badolyckor orsakar ökad glassförsäljning.", "ratt": false, "kommentar": "Att båda ökar samtidigt visar inte att olyckor orsakar glassköp."}, {"txt": "Eftersom variablerna ökar samtidigt finns ingen möjlig bakomliggande faktor.", "ratt": false, "kommentar": "Samtidig ökning utesluter inte en gemensam faktor som exempelvis varmt väder."}]
+    "alternativ": [
+      {
+        "txt": "Glassförsäljning orsakar badolyckor.",
+        "ratt": false,
+        "kommentar": "Samvariation i sig visar inte att glassförsäljningen orsakar olyckorna."
+      },
+      {
+        "txt": "Varmt väder kan öka både glassköp och badande och därmed påverka båda variablerna.",
+        "ratt": true
+      },
+      {
+        "txt": "Badolyckor orsakar ökad glassförsäljning.",
+        "ratt": false,
+        "kommentar": "Att båda ökar samtidigt visar inte att olyckor orsakar glassköp."
+      },
+      {
+        "txt": "Eftersom variablerna ökar samtidigt finns ingen möjlig bakomliggande faktor.",
+        "ratt": false,
+        "kommentar": "Samtidig ökning utesluter inte en gemensam faktor som exempelvis varmt väder."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.82",
@@ -100563,7 +100784,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Efter att fartkameror satts upp vid tio olycksdrabbade korsningar minskar antalet olyckor året därpå. Kommunen drar slutsatsen att hela minskningen beror på kamerorna.</p><p>Ge minst två skäl till att slutsatsen är osäker och beskriv vilken jämförelse som skulle stärka underlaget.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Osäkerheter kan vara att olyckstalen varierar naturligt från år till år, att korsningarna valdes efter ovanligt höga olyckstal, eller att andra åtgärder samtidigt genomfördes.</p></li><li><p>Underlaget stärks om man jämför med <strong>liknande korsningar utan kameror under samma tidsperiod</strong> och helst följer flera år före och efter.</p></li><li><p>Det gör det lättare att skilja en kameraeffekt från allmänna förändringar och slumpvariation.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skäl 1: olyckstalen varierar från år till år</p><p>Korsningarna valdes efter ett ovanligt dåligt år. Året efter blir det ofta färre olyckor även utan åtgärd.</p></li><li><p class=\"facit-rubrik\">Skäl 2: andra förändringar samtidigt</p><p>Ny skyltning, vägarbeten eller ett milt vinterväder kan också minska olyckorna.</p></li><li><p class=\"facit-rubrik\">En jämförelse som stärker underlaget</p><p>Följ liknande korsningar utan kameror under samma år, och helst flera år före och efter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Olyckorna varierar naturligt och andra förändringar kan ha skett. Jämför med liknande korsningar utan kameror.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -100581,7 +100802,8 @@ window.BANKMA1 = [
     "omrTidigare": "kausalitet",
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.83",
@@ -100595,7 +100817,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En undersökning visar att personer som äger fler böcker i genomsnitt har högre skolresultat. Kan man enbart av detta dra slutsatsen att bokägande orsakar högre resultat? Motivera kort.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation visar inte orsak; en tredje variabel kan påverka båda</p><p>Andra variabler, till exempel föräldrarnas utbildning, kan påverka både bokägande och resultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, korrelation visar inte orsak.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation är samvariation, inte bevis för orsak</p><p>Undersökningen visar bara att bokägande och resultat hänger ihop.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda, till exempel föräldrarnas utbildning</p><p>Föräldrar med lång utbildning har ofta många böcker hemma och kan hjälpa sina barn med skolarbetet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Till exempel föräldrarnas utbildning kan påverka både bokägandet och resultaten.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -100613,7 +100835,8 @@ window.BANKMA1 = [
     "omrTidigare": "kausalitet",
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.84",
@@ -100627,7 +100850,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På dagar då många använder paraply är gatorna oftare blöta. Ge en rimlig gemensam orsak till båda observationerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation visar inte orsak; en tredje variabel kan påverka båda</p><p>Regn gör att fler använder paraply och att gatorna blir blöta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Regn</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Paraplyerna gör inte gatorna blöta</p><p>Sambandet behöver en annan förklaring.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: regn</p><p>Regn gör att fler använder paraply, och regn gör gatorna blöta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Regn</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -100646,7 +100869,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Antalet bussar", "ratt": false, "kommentar": "Antalet bussar gör inte att fler använder paraply eller att gatorna blir blöta."}, {"txt": "Paraplyernas färg", "ratt": false, "kommentar": "Paraplyernas färg påverkar inte om gatorna blir blöta."}, {"txt": "Regn", "ratt": true}, {"txt": "Gatans längd", "ratt": false, "kommentar": "Gatans längd påverkar inte om det används paraply."}]
+    "alternativ": [
+      {
+        "txt": "Antalet bussar",
+        "ratt": false,
+        "kommentar": "Antalet bussar gör inte att fler använder paraply eller att gatorna blir blöta."
+      },
+      {
+        "txt": "Paraplyernas färg",
+        "ratt": false,
+        "kommentar": "Paraplyernas färg påverkar inte om gatorna blir blöta."
+      },
+      {
+        "txt": "Regn",
+        "ratt": true
+      },
+      {
+        "txt": "Gatans längd",
+        "ratt": false,
+        "kommentar": "Gatans längd påverkar inte om det används paraply."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.85",
@@ -100660,7 +100904,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En skola ser att elever som sover minst åtta timmar i genomsnitt har högre provresultat än elever som sover mindre.</p><p>Ge två olika förklaringar till sambandet som inte kräver att mer sömn direkt orsakar det högre resultatet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Exempel:</p></li><li><p>• Elever med mer regelbundna studievanor kan både lägga sig tidigare och prestera bättre.<br>• Stress eller hälsa kan påverka både sömn och provresultat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Observationen ensam kan därför inte fastställa orsak.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bakomliggande variabel: en tredje variabel som påverkar båda</p><p>Elever med regelbundna studievanor kan både lägga sig i tid och prestera bättre.</p></li><li><p class=\"facit-rubrik\">En annan bakomliggande variabel: hälsa och stress</p><p>Den som är stressad eller sjuk sover sämre och skriver ofta också sämre prov.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel regelbundna studievanor eller stress, som kan påverka både sömnen och resultaten.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -100678,7 +100922,8 @@ window.BANKMA1 = [
     "omrTidigare": "kausalitet",
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.86",
@@ -100692,7 +100937,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En app för läxhjälp rapporterar att elever som använder appen minst fyra gånger per vecka höjer sina provresultat med i genomsnitt 12 poäng, medan övriga elever höjer sig med 4 poäng. Företaget skriver: ”Appen ger åtta extra poäng.”</p><p>Bedöm slutsatsen och beskriv hur en bättre undersökning skulle kunna utformas.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Skillnaden visar ett samband men bevisar inte att appen orsakar åtta extra poäng.</p></li><li><p>Flitiga appanvändare kan exempelvis vara mer motiverade, få mer stöd hemma eller ha andra studievanor.</p></li><li><p>Ett bättre upplägg är att <strong>slumpa jämförbara elever till en grupp som får använda appen och en kontrollgrupp</strong>, mäta båda grupperna på samma sätt och jämföra förändringen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Företagets kausala formulering är alltså starkare än vad observationen stödjer.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden visar ett samband, inte en effekt</p><p>Eleverna valde själva hur mycket de använde appen.</p></li><li><p class=\"facit-rubrik\">Flitiga användare kan skilja sig från början</p><p>De kan vara mer motiverade, få mer hjälp hemma eller ha andra studievanor. Det kan förklara en del av de åtta poängen.</p></li><li><p class=\"facit-rubrik\">Slumpad indelning gör grupperna lika från början</p><p>Lotta jämförbara elever till en grupp som använder appen och en kontrollgrupp. Mät båda grupperna på samma sätt före och efter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutsatsen är för stark. En bättre undersökning lottar eleverna till app och kontrollgrupp.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -100710,7 +100955,8 @@ window.BANKMA1 = [
     "omrTidigare": "kausalitet",
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.87",
@@ -100724,7 +100970,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ju fler brandmän som skickas till en brand, desto större blir ofta skadorna. Vilken förklaring är mest rimlig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Allvarliga bränder leder både till större skador och större räddningsinsatser.</p></li><li><p>Brandens allvarlighetsgrad är alltså en rimlig bakomliggande faktor.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Brandens allvarlighetsgrad kan både leda till större skador och till att fler brandmän skickas.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad avgör hur många brandmän som skickas?</p><p>Till en stor brand skickas fler brandmän än till en liten.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: brandens storlek</p><p>En allvarlig brand orsakar stora skador och gör att fler brandmän skickas. Brandmännen gör inte skadorna större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Brandens allvarlighetsgrad kan både leda till större skador och till att fler brandmän skickas.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -100743,7 +100989,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Brandens allvarlighetsgrad kan både leda till större skador och till att fler brandmän skickas.", "ratt": true}, {"txt": "Fler brandmän gör i regel branden större.", "ratt": false, "kommentar": "Brandmännen släcker branden. Fler brandmän skickas för att branden redan är stor."}, {"txt": "Skadornas storlek bestäms av brandmännens antal och inget annat.", "ratt": false, "kommentar": "Skadornas storlek beror främst på hur stor branden är, inte bara på antalet brandmän."}, {"txt": "Sambandet visar att färre brandmän alltid minskar skadorna.", "ratt": false, "kommentar": "Sambandet säger inget om vad som händer om man skickar färre brandmän."}]
+    "alternativ": [
+      {
+        "txt": "Brandens allvarlighetsgrad kan både leda till större skador och till att fler brandmän skickas.",
+        "ratt": true
+      },
+      {
+        "txt": "Fler brandmän gör i regel branden större.",
+        "ratt": false,
+        "kommentar": "Brandmännen släcker branden. Fler brandmän skickas för att branden redan är stor."
+      },
+      {
+        "txt": "Skadornas storlek bestäms av brandmännens antal och inget annat.",
+        "ratt": false,
+        "kommentar": "Skadornas storlek beror främst på hur stor branden är, inte bara på antalet brandmän."
+      },
+      {
+        "txt": "Sambandet visar att färre brandmän alltid minskar skadorna.",
+        "ratt": false,
+        "kommentar": "Sambandet säger inget om vad som händer om man skickar färre brandmän."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.88",
@@ -100757,7 +101024,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En undersökning visar att personer som dricker mycket kaffe också rapporterar mer stress. Beskriv två olika kausala riktningar som skulle kunna förklara sambandet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> 1.</p></li><li><p><strong>Kaffe kan påverka upplevd stress</strong> hos vissa personer.<br>2.</p></li></ol><p class=\"facit-svar\"><strong>Stress kan göra att personer dricker mer kaffe.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Dessutom kan en tredje faktor, exempelvis arbetsbelastning eller sömnbrist, påverka båda.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktning 1: kaffe → stress</p><p>Mycket koffein kan göra vissa personer rastlösa och stressade.</p></li><li><p class=\"facit-rubrik\">Riktning 2: stress → kaffe</p><p>Den som är stressad och sover dåligt kan dricka mer kaffe för att orka.</p></li><li><p class=\"facit-rubrik\">Dessutom: en bakomliggande variabel</p><p>Hög arbetsbelastning kan ge både mer kaffe och mer stress.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kaffe kan ge stress, men stress kan också göra att man dricker mer kaffe.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -100775,7 +101042,8 @@ window.BANKMA1 = [
     "omrTidigare": "kausalitet",
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.90",
@@ -103264,7 +103532,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Punktdiagrammet visar två variabler.</p><span class=\"fig\"><svg width=\"430\" height=\"310\" viewBox=\"0 0 430 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"punktdiagram med tydlig positiv korrelation\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55.0\" y1=\"25\" x2=\"55.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"55.0\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"93.9\" y1=\"25\" x2=\"93.9\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"132.8\" y1=\"25\" x2=\"132.8\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"132.8\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"171.7\" y1=\"25\" x2=\"171.7\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"210.6\" y1=\"25\" x2=\"210.6\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"210.6\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"249.4\" y1=\"25\" x2=\"249.4\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"288.3\" y1=\"25\" x2=\"288.3\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"288.3\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"327.2\" y1=\"25\" x2=\"327.2\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"366.1\" y1=\"25\" x2=\"366.1\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"366.1\" y=\"285\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"405.0\" y1=\"25\" x2=\"405.0\" y2=\"265\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"265.0\" x2=\"405\" y2=\"265.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"268.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">0</text><line x1=\"55\" y1=\"241.0\" x2=\"405\" y2=\"241.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"217.0\" x2=\"405\" y2=\"217.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"220.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">2</text><line x1=\"55\" y1=\"193.0\" x2=\"405\" y2=\"193.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"169.0\" x2=\"405\" y2=\"169.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"172.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">4</text><line x1=\"55\" y1=\"145.0\" x2=\"405\" y2=\"145.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"121.0\" x2=\"405\" y2=\"121.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"124.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">6</text><line x1=\"55\" y1=\"97.0\" x2=\"405\" y2=\"97.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"73.0\" x2=\"405\" y2=\"73.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"76.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">8</text><line x1=\"55\" y1=\"49.0\" x2=\"405\" y2=\"49.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><line x1=\"55\" y1=\"25.0\" x2=\"405\" y2=\"25.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"47\" y=\"28.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#5C575E\">10</text><line x1=\"55\" y1=\"265\" x2=\"405\" y2=\"265\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"55\" y1=\"265\" x2=\"55\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><text x=\"405\" y=\"302\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">x</text><text x=\"60\" y=\"17\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.52\">y</text><circle cx=\"93.9\" cy=\"217.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"132.8\" cy=\"193.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"171.7\" cy=\"181.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"210.6\" cy=\"145.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"249.4\" cy=\"140.2\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"288.3\" cy=\"109.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"327.2\" cy=\"97.0\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/><circle cx=\"366.1\" cy=\"65.8\" r=\"5\" fill=\"#3F7FB8\" opacity=\"0.9\"/></svg></span><p>Beskriv korrelationen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: y ökar när x ökar. Negativ: y minskar när x ökar</p><p>Punktmolnet följer en stigande trend.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Positiv korrelation</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ punktmolnet från vänster till höger</p><p>Punkterna ligger högre ju längre åt höger man kommer.</p></li><li><p class=\"facit-rubrik\">Positiv korrelation: \\(y\\) tenderar att öka när \\(x\\) ökar</p><p>Korrelation beskriver hur alla punkter ligger, inte hur två enstaka punkter förhåller sig till varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Positiv korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -103279,7 +103547,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Ingen tydlig korrelation", "ratt": false, "kommentar": "Punkterna stiger tydligt från vänster till höger, så det finns en korrelation."}, {"txt": "Negativ korrelation", "ratt": false, "kommentar": "Punkterna stiger från vänster till höger. Det är en positiv korrelation."}, {"txt": "Positiv korrelation", "ratt": true}, {"txt": "Endast ett enstaka samband mellan två punkter", "ratt": false, "kommentar": "Korrelation beskriver hur alla punkter ligger, inte ett samband mellan två enstaka punkter."}]
+    "alternativ": [
+      {
+        "txt": "Ingen tydlig korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna stiger tydligt från vänster till höger, så det finns en korrelation."
+      },
+      {
+        "txt": "Negativ korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna stiger från vänster till höger. Det är en positiv korrelation."
+      },
+      {
+        "txt": "Positiv korrelation",
+        "ratt": true
+      },
+      {
+        "txt": "Endast ett enstaka samband mellan två punkter",
+        "ratt": false,
+        "kommentar": "Korrelation beskriver hur alla punkter ligger, inte ett samband mellan två enstaka punkter."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.151",
@@ -103992,8 +104281,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beskriv korrelationen i punktdiagrammet.</p><span class=\"fig\"><svg width=\"390\" height=\"235\" viewBox=\"0 0 390 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"55\" y1=\"195.0\" x2=\"365\" y2=\"195.0\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"55.0\" y1=\"195\" x2=\"55.0\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"55.0\" y1=\"191.0\" x2=\"55.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"55.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">0</text>\n<line x1=\"93.8\" y1=\"191.0\" x2=\"93.8\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"93.8\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">1</text>\n<line x1=\"132.5\" y1=\"191.0\" x2=\"132.5\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"132.5\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">2</text>\n<line x1=\"171.2\" y1=\"191.0\" x2=\"171.2\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"171.2\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">3</text>\n<line x1=\"210.0\" y1=\"191.0\" x2=\"210.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"210.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">4</text>\n<line x1=\"248.8\" y1=\"191.0\" x2=\"248.8\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"248.8\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">5</text>\n<line x1=\"287.5\" y1=\"191.0\" x2=\"287.5\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"287.5\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">6</text>\n<line x1=\"326.2\" y1=\"191.0\" x2=\"326.2\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"326.2\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">7</text>\n<line x1=\"365.0\" y1=\"191.0\" x2=\"365.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"365.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">8</text>\n<line x1=\"51.0\" y1=\"195.0\" x2=\"59.0\" y2=\"195.0\" stroke=\"#8A858E\"/>\n<line x1=\"51.0\" y1=\"170.7\" x2=\"59.0\" y2=\"170.7\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"173.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">2</text>\n<line x1=\"51.0\" y1=\"146.4\" x2=\"59.0\" y2=\"146.4\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"149.4\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">4</text>\n<line x1=\"51.0\" y1=\"122.1\" x2=\"59.0\" y2=\"122.1\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"125.1\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">6</text>\n<line x1=\"51.0\" y1=\"97.9\" x2=\"59.0\" y2=\"97.9\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"100.9\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">8</text>\n<line x1=\"51.0\" y1=\"73.6\" x2=\"59.0\" y2=\"73.6\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"76.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">10</text>\n<line x1=\"51.0\" y1=\"49.3\" x2=\"59.0\" y2=\"49.3\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"52.3\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">12</text>\n<line x1=\"51.0\" y1=\"25.0\" x2=\"59.0\" y2=\"25.0\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"28.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">14</text>\n<circle cx=\"93.8\" cy=\"158.6\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"132.5\" cy=\"146.4\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"171.2\" cy=\"122.1\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"210.0\" cy=\"110.0\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"248.8\" cy=\"85.7\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"287.5\" cy=\"73.6\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"326.2\" cy=\"37.1\" r=\"4.2\" fill=\"#3F7FB8\"/>\n</svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Punkterna ligger tätt kring en stigande linje, alltså är korrelationen stark och positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Stark positiv korrelation.</strong></p></div>",
+    "t": "<p>Sju elever har sommarjobb i olika butiker. Diagrammet visar hur många timmar de arbetade en dag (\\(x\\)) och hur många hundralappar de tjänade (\\(y\\)). Beskriv korrelationen.</p><span class=\"fig\"><svg width=\"390\" height=\"235\" viewBox=\"0 0 390 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\">\n<rect x=\"1\" y=\"1\" width=\"388\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"55\" y1=\"195.0\" x2=\"365\" y2=\"195.0\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"55.0\" y1=\"195\" x2=\"55.0\" y2=\"25\" stroke=\"#2B2527\" stroke-width=\"1.8\"/>\n<line x1=\"55.0\" y1=\"191.0\" x2=\"55.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"55.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">0</text>\n<line x1=\"93.8\" y1=\"191.0\" x2=\"93.8\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"93.8\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">1</text>\n<line x1=\"132.5\" y1=\"191.0\" x2=\"132.5\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"132.5\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">2</text>\n<line x1=\"171.2\" y1=\"191.0\" x2=\"171.2\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"171.2\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">3</text>\n<line x1=\"210.0\" y1=\"191.0\" x2=\"210.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"210.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">4</text>\n<line x1=\"248.8\" y1=\"191.0\" x2=\"248.8\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"248.8\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">5</text>\n<line x1=\"287.5\" y1=\"191.0\" x2=\"287.5\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"287.5\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">6</text>\n<line x1=\"326.2\" y1=\"191.0\" x2=\"326.2\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"326.2\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">7</text>\n<line x1=\"365.0\" y1=\"191.0\" x2=\"365.0\" y2=\"199.0\" stroke=\"#8A858E\"/>\n<text x=\"365.0\" y=\"213.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">8</text>\n<line x1=\"51.0\" y1=\"195.0\" x2=\"59.0\" y2=\"195.0\" stroke=\"#8A858E\"/>\n<line x1=\"51.0\" y1=\"170.7\" x2=\"59.0\" y2=\"170.7\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"173.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">2</text>\n<line x1=\"51.0\" y1=\"146.4\" x2=\"59.0\" y2=\"146.4\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"149.4\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">4</text>\n<line x1=\"51.0\" y1=\"122.1\" x2=\"59.0\" y2=\"122.1\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"125.1\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">6</text>\n<line x1=\"51.0\" y1=\"97.9\" x2=\"59.0\" y2=\"97.9\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"100.9\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">8</text>\n<line x1=\"51.0\" y1=\"73.6\" x2=\"59.0\" y2=\"73.6\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"76.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">10</text>\n<line x1=\"51.0\" y1=\"49.3\" x2=\"59.0\" y2=\"49.3\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"52.3\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">12</text>\n<line x1=\"51.0\" y1=\"25.0\" x2=\"59.0\" y2=\"25.0\" stroke=\"#8A858E\"/>\n<text x=\"47.0\" y=\"28.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.8\" fill=\"#5C575E\">14</text>\n<circle cx=\"93.8\" cy=\"158.6\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"132.5\" cy=\"146.4\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"171.2\" cy=\"122.1\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"210.0\" cy=\"110.0\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"248.8\" cy=\"85.7\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"287.5\" cy=\"73.6\" r=\"4.2\" fill=\"#3F7FB8\"/>\n<circle cx=\"326.2\" cy=\"37.1\" r=\"4.2\" fill=\"#3F7FB8\"/>\n</svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningen: punkterna stiger</p><p>Korrelationen är positiv.</p></li><li><p class=\"facit-rubrik\">Styrkan: punkterna ligger tätt kring en linje</p><p>Liten spridning betyder stark korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stark positiv korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -104008,7 +104297,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Stark positiv korrelation", "ratt": true}, {"txt": "Stark negativ korrelation", "ratt": false, "kommentar": "Punkterna stiger från vänster till höger, så korrelationen är positiv."}, {"txt": "Ingen tydlig korrelation", "ratt": false, "kommentar": "Punkterna följer tydligt en stigande linje, så det finns en korrelation."}, {"txt": "Svag negativ korrelation", "ratt": false, "kommentar": "Punkterna stiger, så korrelationen är positiv, inte negativ."}]
+    "alternativ": [
+      {
+        "txt": "Stark positiv korrelation",
+        "ratt": true
+      },
+      {
+        "txt": "Stark negativ korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna stiger från vänster till höger, så korrelationen är positiv."
+      },
+      {
+        "txt": "Ingen tydlig korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna följer tydligt en stigande linje, så det finns en korrelation."
+      },
+      {
+        "txt": "Svag negativ korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna stiger, så korrelationen är positiv, inte negativ."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.167",
@@ -104189,7 +104499,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Beskriv vilken typ av korrelation som är rimlig i situationerna. Dra ingen slutsats om orsak.</p><p>a) Utomhustemperatur och mängden fjärrvärme som används i ett hus.<br>b) Antalet arbetade timmar och inkomsten vid fast timlön.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Högre utomhustemperatur brukar hänga ihop med lägre värmeanvändning: <strong>negativ korrelation</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid fast timlön ger fler arbetade timmar högre lön: <strong>positiv korrelation</strong>.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ korrelation: \\(y\\) tenderar att minska när \\(x\\) ökar</p><p>När det blir varmare ute behövs mindre fjärrvärme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> negativ korrelation</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: \\(y\\) tenderar att öka när \\(x\\) ökar</p><p>Vid fast timlön ger fler arbetade timmar högre inkomst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> positiv korrelation</p></div></div></div></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -104218,24 +104528,25 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beskriv vilken typ av korrelation som är rimlig i situationerna. Dra ingen slutsats om orsak.</p><p>Utomhustemperatur och mängden fjärrvärme som används i ett hus.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Högre utomhustemperatur brukar hänga ihop med lägre värmeanvändning: <strong>negativ korrelation</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ korrelation: \\(y\\) tenderar att minska när \\(x\\) ökar</p><p>När det blir varmare ute behövs mindre fjärrvärme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> negativ korrelation</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Fråga i varje situation om den andra variabeln brukar öka eller minska när den första ökar.</p>",
+        "ledtrad": "<p>Behövs mer eller mindre värme när det blir varmare ute?</p>",
         "traningsniva": 2,
         "arbetsinsats": 1
       },
       {
         "etikett": "b",
         "t": "<p>Beskriv vilken typ av korrelation som är rimlig i situationerna. Dra ingen slutsats om orsak.</p><p>Antalet arbetade timmar och inkomsten vid fast timlön.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid fast timlön ger fler arbetade timmar högre lön: <strong>positiv korrelation</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: \\(y\\) tenderar att öka när \\(x\\) ökar</p><p>Vid fast timlön ger fler arbetade timmar högre inkomst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> positiv korrelation</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Fråga i varje situation om den andra variabeln brukar öka eller minska när den första ökar.</p>",
+        "ledtrad": "<p>Vad händer med inkomsten när man arbetar fler timmar?</p>",
         "traningsniva": 2,
         "arbetsinsats": 1
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.174",
@@ -104579,7 +104890,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Personer som äger löparskor springer i genomsnitt mer. Vilket exempel beskriver <strong>omvänd kausalitet</strong> som en möjlig förklaring?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om personer börjar med att springa mycket och därför köper löparskor går den möjliga orsaksriktningen från löpning till skoägande.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Personer som redan springer mycket är mer benägna att köpa löparskor.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den riktning man först tänker på: skorna gör att man springer</p><p>Omvänd kausalitet är det motsatta.</p></li><li><p class=\"facit-rubrik\">Omvänd kausalitet: orsaken kan gå åt andra hållet</p><p>Personer som redan springer mycket köper löparskor. Då leder löpningen till skorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Personer som redan springer mycket är mer benägna att köpa löparskor.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -104598,7 +104909,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Löparskorna tvingar alla ägare att springa lika mycket.", "ratt": false, "kommentar": "Skorna kan inte tvinga någon att springa. Omvänd kausalitet betyder att löpningen leder till köpet."}, {"txt": "Skornas färg bestämmer både köpbeslut och löpmängd.", "ratt": false, "kommentar": "Det beskriver en bakomliggande variabel, inte omvänd kausalitet."}, {"txt": "Sambandet måste bero på slumpen eftersom två variabler aldrig kan påverka varandra.", "ratt": false, "kommentar": "Två variabler kan mycket väl påverka varandra. Sambandet behöver inte bero på slumpen."}, {"txt": "Personer som redan springer mycket är mer benägna att köpa löparskor.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Löparskorna tvingar alla ägare att springa lika mycket.",
+        "ratt": false,
+        "kommentar": "Skorna kan inte tvinga någon att springa. Omvänd kausalitet betyder att löpningen leder till köpet."
+      },
+      {
+        "txt": "Skornas färg bestämmer både köpbeslut och löpmängd.",
+        "ratt": false,
+        "kommentar": "Det beskriver en bakomliggande variabel, inte omvänd kausalitet."
+      },
+      {
+        "txt": "Sambandet måste bero på slumpen eftersom två variabler aldrig kan påverka varandra.",
+        "ratt": false,
+        "kommentar": "Två variabler kan mycket väl påverka varandra. Sambandet behöver inte bero på slumpen."
+      },
+      {
+        "txt": "Personer som redan springer mycket är mer benägna att köpa löparskor.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.185",
@@ -104611,8 +104943,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Glassförsäljning och antal badolyckor ökar samtidigt på sommaren. Vilken bakomliggande faktor är rimligast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation visar inte orsak; en tredje variabel kan påverka båda</p><p>Varmt väder ger både mer glassköp och mer bad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varmt väder</p></div>",
+    "t": "<p>En matbutik säljer mest solkräm under samma veckor som den säljer mest grillkol. Vilken bakomliggande faktor är rimligast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Solkräm gör inte att man grillar</p><p>Och grillning gör inte att man köper solkräm.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: soligt och varmt väder</p><p>Fint väder gör att fler är ute i solen och att fler grillar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Soligt och varmt väder</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -104623,7 +104955,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilken faktor varierar tydligt med årstiden och kan påverka båda?</p>",
+    "ledtrad": "<p>Vilka veckor vill folk både sola och grilla?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -104631,7 +104963,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Antal skolor", "ratt": false, "kommentar": "Antalet skolor ändras inte med årstiden och påverkar inte badolyckor."}, {"txt": "Glassens pris", "ratt": false, "kommentar": "Glassens pris förklarar inte varför fler badar och drunknar på sommaren."}, {"txt": "Varmt väder", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Antalet butiker",
+        "ratt": false,
+        "kommentar": "Antalet butiker är detsamma hela året och förklarar inte varför båda ökar vissa veckor."
+      },
+      {
+        "txt": "Priset på grillkol",
+        "ratt": false,
+        "kommentar": "Priset på grillkol påverkar inte hur mycket solkräm som säljs."
+      },
+      {
+        "txt": "Soligt och varmt väder",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.186",
@@ -104644,8 +104992,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Områden med fler brandbilar har ofta fler bränder. Vilken bakomliggande faktor är rimlig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Större kommuner har fler byggnader och invånare, vilket kan ge både fler bränder och behov av fler brandbilar.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Kommunens storlek.</strong></p></div>",
+    "t": "<p>Restauranger med fler anställda får ofta fler klagomål per år. Vilken bakomliggande faktor är rimlig?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Personalen orsakar knappast klagomålen</p><p>Sambandet behöver en annan förklaring.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: antalet gäster</p><p>En restaurang med många gäster behöver fler anställda. Med fler gäster blir det också fler som klagar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet gäster</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -104656,7 +105004,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Sök en egenskap som ökar både behovet av räddningsresurser och antalet möjliga brandtillfällen.</p>",
+    "ledtrad": "<p>Vad gör att en restaurang behöver många anställda?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -104664,7 +105012,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Kommunens storlek", "ratt": true}, {"txt": "Färgen på brandbilarna", "ratt": false, "kommentar": "Brandbilarnas färg påverkar inte hur många bränder det blir."}, {"txt": "Veckodag", "ratt": false, "kommentar": "Veckodagen förklarar inte varför vissa områden har fler brandbilar."}]
+    "alternativ": [
+      {
+        "txt": "Antalet gäster",
+        "ratt": true
+      },
+      {
+        "txt": "Färgen på personalens förkläden",
+        "ratt": false,
+        "kommentar": "Förklädenas färg påverkar varken antalet anställda eller klagomålen."
+      },
+      {
+        "txt": "Veckodag",
+        "ratt": false,
+        "kommentar": "Veckodagen förklarar inte varför vissa restauranger har fler anställda än andra."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.187",
@@ -104679,7 +105043,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En studie visar att elever som sover mer i genomsnitt har högre provresultat. Vilket påstående stöds direkt av observationen?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Studien visar ett observerat samband, men andra faktorer och orsaksriktningar kan finnas.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Sömnmängd och provresultat samvarierar, men observationen ensam avgör inte orsaken.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det studien visar: sömn och resultat samvarierar</p><p>Elever som sover mer har oftare högre resultat.</p></li><li><p class=\"facit-rubrik\">Det studien inte visar: orsaken</p><p>Andra faktorer kan påverka båda, och orsaken kan gå åt andra hållet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sömnmängd och provresultat samvarierar, men observationen ensam avgör inte orsaken.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -104698,7 +105062,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Mer sömn är bevisad som den enda orsaken till högre resultat.", "ratt": false, "kommentar": "Observationen visar samvariation men bevisar inte orsaken."}, {"txt": "Det finns inget samband mellan sömn och provresultat.", "ratt": false, "kommentar": "Observationen visar att de två variablerna samvarierar i studien."}, {"txt": "Högre provresultat orsakar alltid längre sömn.", "ratt": false, "kommentar": "Observationen fastslår inte orsak eller orsakens riktning."}, {"txt": "Sömnmängd och provresultat samvarierar, men observationen ensam avgör inte orsaken.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Mer sömn är bevisad som den enda orsaken till högre resultat.",
+        "ratt": false,
+        "kommentar": "Observationen visar samvariation men bevisar inte orsaken."
+      },
+      {
+        "txt": "Det finns inget samband mellan sömn och provresultat.",
+        "ratt": false,
+        "kommentar": "Observationen visar att de två variablerna samvarierar i studien."
+      },
+      {
+        "txt": "Högre provresultat orsakar alltid längre sömn.",
+        "ratt": false,
+        "kommentar": "Observationen fastslår inte orsak eller orsakens riktning."
+      },
+      {
+        "txt": "Sömnmängd och provresultat samvarierar, men observationen ensam avgör inte orsaken.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.188",
@@ -104712,7 +105097,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Länder med högre BNP har ofta längre medellivslängd. Vad är säkrast att säga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Högre BNP och längre medellivslängd samvarierar i observationen, men flera andra samhällsfaktorer kan påverka båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Det finns ett samband men fler faktorer kan påverka.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det finns ett samband</p><p>Länder med hög BNP har oftare lång medellivslängd.</p></li><li><p class=\"facit-rubrik\">Men BNP är inte den enda förklaringen</p><p>Sjukvård, utbildning och rent vatten påverkar också livslängden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ett samband men fler faktorer kan påverka</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -104731,7 +105116,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "BNP är den enda orsaken", "ratt": false, "kommentar": "Sambandet visar inte att BNP är den enda orsaken. Till exempel spelar sjukvård och utbildning också roll."}, {"txt": "Det finns ingen korrelation", "ratt": false, "kommentar": "Länder med högre BNP har ofta längre medellivslängd. Det är en korrelation."}, {"txt": "Det finns ett samband men fler faktorer kan påverka", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "BNP är den enda orsaken",
+        "ratt": false,
+        "kommentar": "Sambandet visar inte att BNP är den enda orsaken. Till exempel spelar sjukvård och utbildning också roll."
+      },
+      {
+        "txt": "Det finns ingen korrelation",
+        "ratt": false,
+        "kommentar": "Länder med högre BNP har ofta längre medellivslängd. Det är en korrelation."
+      },
+      {
+        "txt": "Det finns ett samband men fler faktorer kan påverka",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.189",
@@ -104745,7 +105146,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket upplägg ger bäst möjlighet att studera orsak av ett nytt gödningsmedel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slumpning till jämförbara grupper gör det lättare att isolera gödningsmedlets effekt från andra skillnader.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Slumpa liknande plantor till två grupper.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två olika trädgårdar skiljer sig på mycket</p><p>Jord, sol och vatten kan förklara en skillnad lika bra som gödningsmedlet.</p></li><li><p class=\"facit-rubrik\">Slumpad indelning gör grupperna lika från början</p><p>Med lottade, liknande plantor är det i stort sett bara gödningsmedlet som skiljer grupperna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slumpa liknande plantor till två grupper</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -104764,7 +105165,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Jämför två olika trädgårdar utan kontroll", "ratt": false, "kommentar": "Trädgårdarna kan skilja sig på många sätt, till exempel jord och sol. Då går det inte att veta vad som orsakar skillnaden."}, {"txt": "Slumpa liknande plantor till två grupper", "ratt": true}, {"txt": "Fråga odlare vad de tror", "ratt": false, "kommentar": "Odlarnas åsikter är inga mätningar. De visar inte om gödningsmedlet fungerar."}]
+    "alternativ": [
+      {
+        "txt": "Jämför två olika trädgårdar utan kontroll",
+        "ratt": false,
+        "kommentar": "Trädgårdarna kan skilja sig på många sätt, till exempel jord och sol. Då går det inte att veta vad som orsakar skillnaden."
+      },
+      {
+        "txt": "Slumpa liknande plantor till två grupper",
+        "ratt": true
+      },
+      {
+        "txt": "Fråga odlare vad de tror",
+        "ratt": false,
+        "kommentar": "Odlarnas åsikter är inga mätningar. De visar inte om gödningsmedlet fungerar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.190",
@@ -104778,7 +105195,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En korrelation mellan skärmtid och sömn visar i sig att skärmtid orsakar sömnproblem.</p><p>Stämmer påståendet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En korrelation kan uppstå av flera orsaker och visar inte ensam att den ena variabeln orsakar den andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Falskt.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation är samvariation, inte bevis för orsak</p><p>Skärmtid och sömn hänger ihop, men det visar inte vad som orsakar vad.</p></li><li><p class=\"facit-rubrik\">Andra förklaringar finns</p><p>Den som har svårt att somna kan använda mobilen mer, och stress kan påverka båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Falskt</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -104797,7 +105214,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Sant", "ratt": false, "kommentar": "En korrelation visar bara att variablerna hänger ihop, inte vad som är orsaken."}, {"txt": "Falskt", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Sant",
+        "ratt": false,
+        "kommentar": "En korrelation visar bara att variablerna hänger ihop, inte vad som är orsaken."
+      },
+      {
+        "txt": "Falskt",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.191",
@@ -104811,7 +105239,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Fler poliser och fler brott observeras i större städer. Vilken tredje variabel kan påverka båda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Större städer har både fler invånare, fler brottstillfällen och ofta fler poliser.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Befolkningsstorlek.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bakomliggande variabel: en tredje variabel som påverkar båda</p><p>Sök något som gör att det blir både fler poliser och fler brott.</p></li><li><p class=\"facit-rubrik\">Befolkningsstorleken påverkar båda</p><p>Fler invånare ger fler tillfällen till brott, och staden anställer då fler poliser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Befolkningsstorlek</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -104830,7 +105258,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Befolkningsstorlek", "ratt": true}, {"txt": "Månfas", "ratt": false, "kommentar": "Månfasen är densamma i stora och små städer."}, {"txt": "Stadens postnummer", "ratt": false, "kommentar": "Postnumret påverkar inte antalet poliser eller brott."}]
+    "alternativ": [
+      {
+        "txt": "Befolkningsstorlek",
+        "ratt": true
+      },
+      {
+        "txt": "Månfas",
+        "ratt": false,
+        "kommentar": "Månfasen är densamma i stora och små städer."
+      },
+      {
+        "txt": "Stadens postnummer",
+        "ratt": false,
+        "kommentar": "Postnumret påverkar inte antalet poliser eller brott."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.192",
@@ -104845,7 +105289,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket påstående om samband och orsak är korrekt?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontrollerade experiment kan, när de är möjliga och välgjorda, ge bättre stöd för kausala slutsatser än enbart observationer.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Orsak kan ibland undersökas bättre med kontrollerade experiment.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation och orsak är inte samma sak</p><p>Korrelation är samvariation. Orsak betyder att en förändring leder till en annan.</p></li><li><p class=\"facit-rubrik\">Ett kontrollerat experiment kan visa orsak</p><p>Där hålls allt utom det man undersöker lika i grupperna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Orsak kan ibland undersökas bättre med kontrollerade experiment</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -104864,7 +105308,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Korrelation bevisar alltid orsak", "ratt": false, "kommentar": "Två variabler kan samvariera utan att den ena orsakar den andra."}, {"txt": "Orsak och korrelation betyder samma sak", "ratt": false, "kommentar": "Korrelation betyder samvariation; orsak betyder att en förändring påverkar en annan."}, {"txt": "Orsak kan ibland undersökas bättre med kontrollerade experiment", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Korrelation bevisar alltid orsak",
+        "ratt": false,
+        "kommentar": "Två variabler kan samvariera utan att den ena orsakar den andra."
+      },
+      {
+        "txt": "Orsak och korrelation betyder samma sak",
+        "ratt": false,
+        "kommentar": "Korrelation betyder samvariation; orsak betyder att en förändring påverkar en annan."
+      },
+      {
+        "txt": "Orsak kan ibland undersökas bättre med kontrollerade experiment",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.193",
@@ -104878,7 +105338,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En app används mer av personer som redan tränar mycket. Detta kan göra sambandet mellan appanvändning och träning svårt att tolka som orsak.</p><p>Stämmer påståendet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om personer som redan tränar mycket också oftare väljer appen blir grupperna olika redan från början.</p></li><li><p>Då är det svårt att tillskriva skillnaden appen.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Ja.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grupperna skiljer sig redan innan appen används</p><p>De som väljer appen tränade mycket redan från början.</p></li><li><p class=\"facit-rubrik\">Därför är sambandet svårt att tolka</p><p>Appanvändarna tränar mer, men det behöver inte bero på appen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -104897,7 +105357,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Ja", "ratt": true}, {"txt": "Nej", "ratt": false, "kommentar": "Påståendet stämmer: de som redan tränar mycket väljer appen, så appen behöver inte vara orsaken."}]
+    "alternativ": [
+      {
+        "txt": "Ja",
+        "ratt": true
+      },
+      {
+        "txt": "Nej",
+        "ratt": false,
+        "kommentar": "Påståendet stämmer: de som redan tränar mycket väljer appen, så appen behöver inte vara orsaken."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.194",
@@ -104911,7 +105382,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Punkterna ligger tätt kring en stigande rät linje. Vilken huvudtyp av korrelation beskrivs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: y ökar när x ökar. Negativ: y minskar när x ökar</p><p>x och y ökar tillsammans.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Positiv korrelation</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: \\(y\\) tenderar att öka när \\(x\\) ökar</p><p>Linjen stiger, så \\(x\\) och \\(y\\) ökar tillsammans.</p></li><li><p class=\"facit-rubrik\">Den täta samlingen säger något om styrkan, inte om typen</p><p>Huvudtypen är positiv korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Positiv korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -104922,11 +105393,27 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Bestäm riktningen på punktmolnet när x ökar. Spridningen påverkar styrkan, inte tecknet.</p>",
+    "ledtrad": "<p>Stiger eller faller linjen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Negativ korrelation", "ratt": false, "kommentar": "Punkterna stiger, så korrelationen är positiv, inte negativ."}, {"txt": "Positiv korrelation", "ratt": true}, {"txt": "Ingen tydlig korrelation", "ratt": false, "kommentar": "Punkterna ligger tätt kring en linje, så det finns en tydlig korrelation."}]
+    "alternativ": [
+      {
+        "txt": "Negativ korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna stiger, så korrelationen är positiv, inte negativ."
+      },
+      {
+        "txt": "Positiv korrelation",
+        "ratt": true
+      },
+      {
+        "txt": "Ingen tydlig korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna ligger tätt kring en linje, så det finns en tydlig korrelation."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.195",
@@ -104940,7 +105427,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Punkterna ligger tätt kring en fallande rät linje. Vilken huvudtyp av korrelation beskrivs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: y ökar när x ökar. Negativ: y minskar när x ökar</p><p>y minskar när x ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Negativ korrelation</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ korrelation: \\(y\\) tenderar att minska när \\(x\\) ökar</p><p>Linjen faller, så \\(y\\) blir mindre när \\(x\\) ökar.</p></li><li><p class=\"facit-rubrik\">Den täta samlingen säger något om styrkan, inte om typen</p><p>Huvudtypen är negativ korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Negativ korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -104951,11 +105438,27 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Bestäm riktningen på punktmolnet när x ökar. Spridningen påverkar styrkan, inte tecknet.</p>",
+    "ledtrad": "<p>Vad händer med \\(y\\) när du går åt höger längs en fallande linje?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Positiv korrelation", "ratt": false, "kommentar": "Punkterna faller, så korrelationen är negativ, inte positiv."}, {"txt": "Ingen tydlig korrelation", "ratt": false, "kommentar": "Punkterna ligger tätt kring en linje, så det finns en tydlig korrelation."}, {"txt": "Negativ korrelation", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Positiv korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna faller, så korrelationen är negativ, inte positiv."
+      },
+      {
+        "txt": "Ingen tydlig korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna ligger tätt kring en linje, så det finns en tydlig korrelation."
+      },
+      {
+        "txt": "Negativ korrelation",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.196",
@@ -104969,7 +105472,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Punkterna ligger mycket utspridda utan tydlig stigande eller fallande tendens. Vilken huvudtyp av korrelation beskrivs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Utan stabil stigande eller fallande tendens finns ingen tydlig linjär korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Ingen tydlig korrelation.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv och negativ korrelation kräver en riktning</p><p>Punkterna måste tendera att stiga eller falla.</p></li><li><p class=\"facit-rubrik\">Här finns ingen riktning</p><p>Det finns ingen tydlig korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen tydlig korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -104980,11 +105483,27 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Bestäm riktningen på punktmolnet när x ökar. Spridningen påverkar styrkan, inte tecknet.</p>",
+    "ledtrad": "<p>Vad krävs för att en korrelation ska kallas positiv eller negativ?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Positiv korrelation", "ratt": false, "kommentar": "En positiv korrelation kräver att punkterna stiger, men här finns ingen sådan tendens."}, {"txt": "Ingen tydlig korrelation", "ratt": true}, {"txt": "Negativ korrelation", "ratt": false, "kommentar": "En negativ korrelation kräver att punkterna faller, men här finns ingen sådan tendens."}]
+    "alternativ": [
+      {
+        "txt": "Positiv korrelation",
+        "ratt": false,
+        "kommentar": "En positiv korrelation kräver att punkterna stiger, men här finns ingen sådan tendens."
+      },
+      {
+        "txt": "Ingen tydlig korrelation",
+        "ratt": true
+      },
+      {
+        "txt": "Negativ korrelation",
+        "ratt": false,
+        "kommentar": "En negativ korrelation kräver att punkterna faller, men här finns ingen sådan tendens."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.197",
@@ -104999,7 +105518,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Ett punktmoln har en tydligt stigande trend, men punkterna ligger inte alla på en rät linje. En elev säger: ”Eftersom punkterna är utspridda finns ingen korrelation.” Vilken bedömning är bäst?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Skilj på riktning och styrka</strong></p><p>Den stigande trenden visar positiv korrelation. Korrelation kan finnas även om punkterna inte ligger exakt på en rät linje.</p><p>Eftersom punkterna inte alla ligger på en rät linje är sambandet inte perfekt linjärt.</p><p class=\"facit-svar\"><strong>Svar:</strong> Trenden visar positiv korrelation, men sambandet är inte perfekt linjärt.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningen: trenden stiger</p><p>Korrelationen är positiv.</p></li><li><p class=\"facit-rubrik\">Spridningen påverkar styrkan</p><p>Korrelation kan finnas även när punkterna sprids runt trenden. Men sambandet är inte perfekt linjärt, eftersom alla punkter inte ligger på en rät linje.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Trenden visar positiv korrelation, men sambandet är inte perfekt linjärt.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -105014,7 +105533,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Eleven har rätt, eftersom korrelation kräver att punkterna ligger på en rät linje.", "ratt": false, "kommentar": "Korrelation kan finnas även om punkterna är utspridda kring en trend."}, {"txt": "Sambandet är perfekt positivt, eftersom den övergripande trenden stiger.", "ratt": false, "kommentar": "Ett perfekt linjärt samband kräver att alla punkter ligger på en rät linje."}, {"txt": "Trenden visar negativ korrelation, eftersom stor spridning vänder riktningen.", "ratt": false, "kommentar": "Den stigande trenden visar positiv, inte negativ, korrelation."}, {"txt": "Trenden visar positiv korrelation, men sambandet är inte perfekt linjärt.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Eleven har rätt, eftersom korrelation kräver att punkterna ligger på en rät linje.",
+        "ratt": false,
+        "kommentar": "Korrelation kan finnas även om punkterna är utspridda kring en trend."
+      },
+      {
+        "txt": "Sambandet är perfekt positivt, eftersom den övergripande trenden stiger.",
+        "ratt": false,
+        "kommentar": "Ett perfekt linjärt samband kräver att alla punkter ligger på en rät linje."
+      },
+      {
+        "txt": "Trenden visar negativ korrelation, eftersom stor spridning vänder riktningen.",
+        "ratt": false,
+        "kommentar": "Den stigande trenden visar positiv, inte negativ, korrelation."
+      },
+      {
+        "txt": "Trenden visar positiv korrelation, men sambandet är inte perfekt linjärt.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.198",
@@ -105029,7 +105569,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Diagrammen visar två punktmoln. Vilket påstående beskriver deras linjära samband bäst?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 580 215\" role=\"img\" aria-label=\"Två punktdiagram med samma skala. A har fem punkter på en fallande rät linje. B har fem punkter med fallande trend som inte ligger på en rät linje.\" style=\"width:100%;max-width:580px\"><title>Punktmoln A och B</title><rect width=\"580\" height=\"215\" fill=\"#fff\"/><g fill=\"none\" stroke=\"#334155\" stroke-width=\"2\"><path d=\"M55 25V175H245\"/><path d=\"M335 25V175H525\"/></g><g font-family=\"Arial,sans-serif\" font-size=\"20\" fill=\"#1e293b\"><text x=\"55\" y=\"20\">Punktmoln A</text><text x=\"335\" y=\"20\">Punktmoln B</text><text x=\"245\" y=\"196\">x</text><text x=\"36\" y=\"35\">y</text><text x=\"525\" y=\"196\">x</text><text x=\"316\" y=\"35\">y</text></g><g fill=\"#176a89\"><circle cx=\"75\" cy=\"45\" r=\"5\"/><circle cx=\"110\" cy=\"70\" r=\"5\"/><circle cx=\"145\" cy=\"95\" r=\"5\"/><circle cx=\"180\" cy=\"120\" r=\"5\"/><circle cx=\"215\" cy=\"145\" r=\"5\"/><circle cx=\"355\" cy=\"55\" r=\"5\"/><circle cx=\"390\" cy=\"45\" r=\"5\"/><circle cx=\"425\" cy=\"105\" r=\"5\"/><circle cx=\"460\" cy=\"90\" r=\"5\"/><circle cx=\"495\" cy=\"155\" r=\"5\"/></g></svg></span>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför riktning och hur väl punkterna följer en linje</strong></p><p>I A ligger alla punkter exakt på en fallande rät linje. Sambandet är därför perfekt negativt.</p><p>I B finns också en fallande trend, men punkterna ligger inte på en rät linje. Det negativa linjära sambandet är därmed svagare än i A.</p><p class=\"facit-svar\"><strong>Svar:</strong> A visar starkare negativ korrelation än B.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningen: båda punktmolnen faller</p><p>Båda har negativ korrelation.</p></li><li><p class=\"facit-rubrik\">Styrkan: hur väl följer punkterna en rät linje?</p><p>I A ligger alla punkter exakt på en fallande linje, så \\(r=-1\\). I B sprids punkterna runt trenden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A visar starkare negativ korrelation än B.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -105040,11 +105580,32 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Båda sambanden har samma riktning. Jämför därför hur tätt punkterna ligger kring respektive trend.</p>",
+    "ledtrad": "<p>Båda sambanden har samma riktning. Vilket punktmoln följer en rät linje bäst?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "A visar starkare negativ korrelation än B.", "ratt": true}, {"txt": "B visar starkare negativ korrelation än A, eftersom spridningen är större.", "ratt": false, "kommentar": "I A ligger alla punkter exakt på en fallande linje; B har en negativ trend men är inte perfekt."}, {"txt": "De visar lika stark korrelation, eftersom båda trenderna faller.", "ratt": false, "kommentar": "Båda är negativa, men A är perfekt linjärt och B är det inte."}, {"txt": "A visar positiv korrelation och B negativ korrelation.", "ratt": false, "kommentar": "En fallande trend innebär negativ, inte positiv, korrelation."}]
+    "alternativ": [
+      {
+        "txt": "A visar starkare negativ korrelation än B.",
+        "ratt": true
+      },
+      {
+        "txt": "B visar starkare negativ korrelation än A, eftersom spridningen är större.",
+        "ratt": false,
+        "kommentar": "I A ligger alla punkter exakt på en fallande linje; B har en negativ trend men är inte perfekt."
+      },
+      {
+        "txt": "De visar lika stark korrelation, eftersom båda trenderna faller.",
+        "ratt": false,
+        "kommentar": "Båda är negativa, men A är perfekt linjärt och B är det inte."
+      },
+      {
+        "txt": "A visar positiv korrelation och B negativ korrelation.",
+        "ratt": false,
+        "kommentar": "En fallande trend innebär negativ, inte positiv, korrelation."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.199",
@@ -105058,7 +105619,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en undersökning tenderar elever som studerar fler timmar per vecka också att ha högre provresultat. Vilken formulering beskriver resultatet bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När högre värden på den ena variabeln tenderar att hänga ihop med högre värden på den andra är korrelationen positiv.</p></li><li><p>Men ett sådant samband visar inte på egen hand vad som orsakar vad.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Det finns positiv korrelation mellan studietid och provresultat, men diagrammet ensamt visar inte att mer studietid orsakar hela skillnaden.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: \\(y\\) tenderar att öka när \\(x\\) ökar</p><p>Fler studietimmar hänger ihop med högre resultat.</p></li><li><p class=\"facit-rubrik\">Korrelation är samvariation, inte bevis för orsak</p><p>Undersökningen visar inte att det är studietiden som orsakar hela skillnaden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns positiv korrelation mellan studietid och provresultat, men undersökningen ensam visar inte att mer studietid orsakar hela skillnaden.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -105073,7 +105634,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Positiv korrelation bevisar att studietid är den enda orsaken till högre provresultat.", "ratt": false, "kommentar": "En korrelation bevisar inte orsaken, och studietid är knappast den enda faktorn."}, {"txt": "Det finns negativ korrelation, eftersom studietid och provresultat mäts i olika enheter.", "ratt": false, "kommentar": "Riktningen bestäms av om resultatet stiger med studietiden, inte av enheterna. Här är den positiv."}, {"txt": "Det finns ingen korrelation förrän alla elever har exakt samma studietid.", "ratt": false, "kommentar": "Det finns en korrelation när resultatet tenderar att öka med studietiden."}, {"txt": "Det finns positiv korrelation mellan studietid och provresultat, men diagrammet ensamt visar inte att mer studietid orsakar hela skillnaden.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Positiv korrelation bevisar att studietid är den enda orsaken till högre provresultat.",
+        "ratt": false,
+        "kommentar": "En korrelation bevisar inte orsaken, och studietid är knappast den enda faktorn."
+      },
+      {
+        "txt": "Det finns negativ korrelation, eftersom studietid och provresultat mäts i olika enheter.",
+        "ratt": false,
+        "kommentar": "Riktningen bestäms av om resultatet stiger med studietiden, inte av enheterna. Här är den positiv."
+      },
+      {
+        "txt": "Det finns ingen korrelation förrän alla elever har exakt samma studietid.",
+        "ratt": false,
+        "kommentar": "Det finns en korrelation när resultatet tenderar att öka med studietiden."
+      },
+      {
+        "txt": "Det finns positiv korrelation mellan studietid och provresultat, men undersökningen ensam visar inte att mer studietid orsakar hela skillnaden.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.200",
@@ -105087,7 +105669,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett punktdiagram visar positiv korrelation mellan två variabler. Vad händer med korrelationens riktning om man byter plats på variablerna, så att den gamla y-variabeln läggs på x-axeln och tvärtom?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Att byta axlar ändrar inte om variablerna tenderar att öka tillsammans.</p></li><li><p>Riktningen är därför fortfarande <strong>positiv</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Den är fortfarande positiv.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: variablerna ökar tillsammans</p><p>Om \\(y\\) ökar när \\(x\\) ökar, så ökar också \\(x\\) när \\(y\\) ökar.</p></li><li><p class=\"facit-rubrik\">Att byta axlar ändrar inte det</p><p>Punkterna speglas i diagonalen, men de stiger fortfarande. Korrelationen är fortfarande positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den är fortfarande positiv.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -105102,7 +105684,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Den blir negativ.", "ratt": false, "kommentar": "Om den ena ökar när den andra ökar gäller det åt båda hållen. Korrelationen förblir positiv."}, {"txt": "Det går inte att säga utan att känna till enheterna.", "ratt": false, "kommentar": "Riktningen beror inte på enheterna. Den förblir positiv."}, {"txt": "Den försvinner alltid.", "ratt": false, "kommentar": "Sambandet finns kvar när axlarna byter plats."}, {"txt": "Den är fortfarande positiv.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Den blir negativ.",
+        "ratt": false,
+        "kommentar": "Om den ena ökar när den andra ökar gäller det åt båda hållen. Korrelationen förblir positiv."
+      },
+      {
+        "txt": "Det går inte att säga utan att känna till enheterna.",
+        "ratt": false,
+        "kommentar": "Riktningen beror inte på enheterna. Den förblir positiv."
+      },
+      {
+        "txt": "Den försvinner alltid.",
+        "ratt": false,
+        "kommentar": "Sambandet finns kvar när axlarna byter plats."
+      },
+      {
+        "txt": "Den är fortfarande positiv.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.201",
@@ -105117,7 +105720,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Alla punkter ligger exakt på en stigande rät linje. Vilken beskrivning är mest precis?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten \\(r\\) ligger mellan −1 och 1; ju närmare ±1, desto starkare samband</p><p>Alla punkter på en stigande linje ger r = 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perfekt positiv korrelation</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”Exakt på en rät linje” ger det starkaste möjliga sambandet</p><p>Beloppet av \\(r\\) är 1.</p></li><li><p class=\"facit-rubrik\">”Stigande” ger plustecken</p><div class=\"facit-matte\">\\[r=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perfekt positiv korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -105132,7 +105735,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Ingen korrelation", "ratt": false, "kommentar": "Punkterna följer exakt en stigande linje, vilket är ett tydligt linjärt samband."}, {"txt": "Svag positiv korrelation", "ratt": false, "kommentar": "Punkterna ligger exakt på linjen, så det linjära sambandet är perfekt."}, {"txt": "Perfekt negativ korrelation", "ratt": false, "kommentar": "En stigande linje ger positiv, inte negativ, korrelation."}, {"txt": "Perfekt positiv korrelation", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Ingen korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna följer exakt en stigande linje, vilket är ett tydligt linjärt samband."
+      },
+      {
+        "txt": "Svag positiv korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna ligger exakt på linjen, så det linjära sambandet är perfekt."
+      },
+      {
+        "txt": "Perfekt negativ korrelation",
+        "ratt": false,
+        "kommentar": "En stigande linje ger positiv, inte negativ, korrelation."
+      },
+      {
+        "txt": "Perfekt positiv korrelation",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.202",
@@ -105147,7 +105771,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Alla punkter ligger exakt på en fallande rät linje. Vilken beskrivning är mest precis?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten \\(r\\) ligger mellan −1 och 1; ju närmare ±1, desto starkare samband</p><p>Alla punkter på en fallande linje ger r = −1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perfekt negativ korrelation</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”Exakt på en rät linje” ger det starkaste möjliga sambandet</p><p>Beloppet av \\(r\\) är 1.</p></li><li><p class=\"facit-rubrik\">”Fallande” ger minustecken</p><div class=\"facit-matte\">\\[r=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Perfekt negativ korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -105162,7 +105786,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Perfekt positiv korrelation", "ratt": false, "kommentar": "En fallande linje ger negativ, inte positiv, korrelation."}, {"txt": "Ingen korrelation", "ratt": false, "kommentar": "Punkterna ligger exakt på en fallande linje och har ett tydligt linjärt samband."}, {"txt": "Svag negativ korrelation", "ratt": false, "kommentar": "Punkterna ligger exakt på linjen, så det linjära sambandet är perfekt."}, {"txt": "Perfekt negativ korrelation", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Perfekt positiv korrelation",
+        "ratt": false,
+        "kommentar": "En fallande linje ger negativ, inte positiv, korrelation."
+      },
+      {
+        "txt": "Ingen korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna ligger exakt på en fallande linje och har ett tydligt linjärt samband."
+      },
+      {
+        "txt": "Svag negativ korrelation",
+        "ratt": false,
+        "kommentar": "Punkterna ligger exakt på linjen, så det linjära sambandet är perfekt."
+      },
+      {
+        "txt": "Perfekt negativ korrelation",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.203",
@@ -105176,7 +105821,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett punktmoln bildar ett tydligt U-format mönster: y är stort för både små och stora x-värden men mindre däremellan. Vilken slutsats är bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett U-format mönster kan visa ett starkt samband mellan variablerna, men sambandet är inte väl beskrivet av en stigande eller fallande rät linje.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Det kan finnas ett tydligt samband, men en rät linje beskriver det dåligt.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">U-formen både faller och stiger</p><p>Ingen stigande eller fallande rät linje passar.</p></li><li><p class=\"facit-rubrik\">Ett samband behöver inte vara linjärt</p><p>Mönstret är tydligt, men en rät linje beskriver det dåligt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det kan finnas ett tydligt samband, men en rät linje beskriver det dåligt.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -105192,7 +105837,28 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Det finns inget samband alls mellan variablerna.", "ratt": false, "kommentar": "En U-form är ett tydligt samband, även om det inte är linjärt."}, {"txt": "Det finns en tydlig positiv linjär korrelation.", "ratt": false, "kommentar": "Punkterna både faller och stiger, så det finns ingen positiv linjär korrelation."}, {"txt": "Det kan finnas ett tydligt samband, men en rät linje beskriver det dåligt.", "ratt": true}, {"txt": "Det finns en tydlig negativ linjär korrelation.", "ratt": false, "kommentar": "Punkterna både faller och stiger, så det finns ingen negativ linjär korrelation."}]
+    "alternativ": [
+      {
+        "txt": "Det finns inget samband alls mellan variablerna.",
+        "ratt": false,
+        "kommentar": "En U-form är ett tydligt samband, även om det inte är linjärt."
+      },
+      {
+        "txt": "Det finns en tydlig positiv linjär korrelation.",
+        "ratt": false,
+        "kommentar": "Punkterna både faller och stiger, så det finns ingen positiv linjär korrelation."
+      },
+      {
+        "txt": "Det kan finnas ett tydligt samband, men en rät linje beskriver det dåligt.",
+        "ratt": true
+      },
+      {
+        "txt": "Det finns en tydlig negativ linjär korrelation.",
+        "ratt": false,
+        "kommentar": "Punkterna både faller och stiger, så det finns ingen negativ linjär korrelation."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.204",
@@ -105206,7 +105872,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett punktdiagram visar en tydlig stigande trend, men en punkt ligger långt från resten. Vilken slutsats är mest rimlig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En avvikare kan påverka både den uppskattade styrkan och en anpassad modell.</p></li><li><p>Den bör därför undersökas, inte automatiskt tas bort eller ignoreras.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Den positiva trenden finns, men den avvikande punkten bör undersökas innan man sammanfattar sambandet.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den stigande trenden finns kvar</p><p>En enda punkt tar inte bort mönstret hos de andra.</p></li><li><p class=\"facit-rubrik\">Den avvikande punkten ska undersökas</p><p>Den gör korrelationen svagare. Den kan vara ett fel men också ett riktigt värde, så den ska inte tas bort utan kontroll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den positiva trenden finns, men den avvikande punkten bör undersökas innan man sammanfattar sambandet.</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -105222,7 +105888,28 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Sambandet är perfekt positivt eftersom de flesta punkterna stiger.", "ratt": false, "kommentar": "Sambandet är inte perfekt när punkterna inte ligger exakt på en linje. Dessutom finns en avvikande punkt."}, {"txt": "En enda avvikande punkt bevisar att det inte finns något samband alls.", "ratt": false, "kommentar": "En enda avvikande punkt tar inte bort den tydliga trenden hos de andra punkterna."}, {"txt": "Den avvikande punkten ska alltid tas bort utan vidare kontroll.", "ratt": false, "kommentar": "En avvikande punkt kan vara ett riktigt värde. Den ska undersökas innan man tar bort den."}, {"txt": "Den positiva trenden finns, men den avvikande punkten bör undersökas innan man sammanfattar sambandet.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Sambandet är perfekt positivt eftersom de flesta punkterna stiger.",
+        "ratt": false,
+        "kommentar": "Sambandet är inte perfekt när punkterna inte ligger exakt på en linje. Dessutom finns en avvikande punkt."
+      },
+      {
+        "txt": "En enda avvikande punkt bevisar att det inte finns något samband alls.",
+        "ratt": false,
+        "kommentar": "En enda avvikande punkt tar inte bort den tydliga trenden hos de andra punkterna."
+      },
+      {
+        "txt": "Den avvikande punkten ska alltid tas bort utan vidare kontroll.",
+        "ratt": false,
+        "kommentar": "En avvikande punkt kan vara ett riktigt värde. Den ska undersökas innan man tar bort den."
+      },
+      {
+        "txt": "Den positiva trenden finns, men den avvikande punkten bör undersökas innan man sammanfattar sambandet.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.205",
@@ -105237,7 +105924,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>I ett punktdiagram ligger y-värdena ungefär på samma nivå oavsett om x är litet eller stort. Det finns ingen tydlig stigande eller fallande trend. Vilken beskrivning är bäst?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När y ligger ungefär på samma nivå utan stigande eller fallande trend finns ingen tydlig linjär korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Ingen tydlig linjär korrelation.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\) ändras inte systematiskt när \\(x\\) ändras</p><p>Punkterna ligger i ett vågrätt band.</p></li><li><p class=\"facit-rubrik\">Ingen stigande eller fallande trend</p><p>Det finns ingen tydlig linjär korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen tydlig linjär korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -105252,7 +105939,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Ingen tydlig linjär korrelation", "ratt": true}, {"txt": "Tydlig negativ korrelation", "ratt": false, "kommentar": "En negativ linjär korrelation skulle visa en tydlig fallande trend."}, {"txt": "Tydlig positiv korrelation", "ratt": false, "kommentar": "En positiv linjär korrelation skulle visa en tydlig stigande trend."}, {"txt": "Perfekt positiv korrelation", "ratt": false, "kommentar": "Perfekt positiv korrelation kräver att punkterna ligger exakt på en stigande rät linje."}]
+    "alternativ": [
+      {
+        "txt": "Ingen tydlig linjär korrelation",
+        "ratt": true
+      },
+      {
+        "txt": "Tydlig negativ korrelation",
+        "ratt": false,
+        "kommentar": "En negativ linjär korrelation skulle visa en tydlig fallande trend."
+      },
+      {
+        "txt": "Tydlig positiv korrelation",
+        "ratt": false,
+        "kommentar": "En positiv linjär korrelation skulle visa en tydlig stigande trend."
+      },
+      {
+        "txt": "Perfekt positiv korrelation",
+        "ratt": false,
+        "kommentar": "Perfekt positiv korrelation kräver att punkterna ligger exakt på en stigande rät linje."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.206",
@@ -111749,7 +112457,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ju fler timmar elever tränar, desto högre tenderar deras kondition att vara. Vilken typ av korrelation är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: y ökar när x ökar. Negativ: y minskar när x ökar</p><p>Båda variablerna ökar tillsammans.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Positiv korrelation</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: \\(y\\) tenderar att öka när \\(x\\) ökar</p><p>Konditionen tenderar att bli bättre när träningstiden ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Positiv korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -111760,11 +112468,32 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
+    "ledtrad": "<p>Ökar eller minskar konditionen när träningstiden ökar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Positiv korrelation", "ratt": true}, {"txt": "Ingen korrelation", "ratt": false, "kommentar": "Konditionen tenderar att öka med träningen. Det är en korrelation."}, {"txt": "Perfekt negativ korrelation", "ratt": false, "kommentar": "Båda variablerna ökar tillsammans. Det är en positiv korrelation, inte en negativ."}, {"txt": "Negativ korrelation", "ratt": false, "kommentar": "Båda variablerna ökar tillsammans. Det är en positiv korrelation, inte en negativ."}]
+    "alternativ": [
+      {
+        "txt": "Positiv korrelation",
+        "ratt": true
+      },
+      {
+        "txt": "Ingen korrelation",
+        "ratt": false,
+        "kommentar": "Konditionen tenderar att öka med träningen. Det är en korrelation."
+      },
+      {
+        "txt": "Perfekt negativ korrelation",
+        "ratt": false,
+        "kommentar": "Båda variablerna ökar tillsammans. Det är en positiv korrelation, inte en negativ."
+      },
+      {
+        "txt": "Negativ korrelation",
+        "ratt": false,
+        "kommentar": "Båda variablerna ökar tillsammans. Det är en positiv korrelation, inte en negativ."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.495",
@@ -111778,7 +112507,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ju högre bilens hastighet är, desto kortare tid tar en viss sträcka. Vilken typ av korrelation är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv korrelation: y ökar när x ökar. Negativ: y minskar när x ökar</p><p>När hastigheten ökar minskar tiden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Negativ korrelation</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ korrelation: \\(y\\) tenderar att minska när \\(x\\) ökar</p><p>Tiden minskar när hastigheten ökar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Negativ korrelation</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -111789,11 +112518,32 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
+    "ledtrad": "<p>Ökar eller minskar tiden när bilen kör fortare?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Perfekt positiv korrelation", "ratt": false, "kommentar": "Tiden minskar när hastigheten ökar. Det är en negativ korrelation."}, {"txt": "Positiv korrelation", "ratt": false, "kommentar": "Tiden minskar när hastigheten ökar. Det är en negativ korrelation."}, {"txt": "Negativ korrelation", "ratt": true}, {"txt": "Ingen korrelation", "ratt": false, "kommentar": "Tiden ändras tydligt med hastigheten, så det finns en korrelation."}]
+    "alternativ": [
+      {
+        "txt": "Perfekt positiv korrelation",
+        "ratt": false,
+        "kommentar": "Tiden minskar när hastigheten ökar. Det är en negativ korrelation."
+      },
+      {
+        "txt": "Positiv korrelation",
+        "ratt": false,
+        "kommentar": "Tiden minskar när hastigheten ökar. Det är en negativ korrelation."
+      },
+      {
+        "txt": "Negativ korrelation",
+        "ratt": true
+      },
+      {
+        "txt": "Ingen korrelation",
+        "ratt": false,
+        "kommentar": "Tiden ändras tydligt med hastigheten, så det finns en korrelation."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.496",
@@ -111807,7 +112557,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken korrelationskoefficient visar det starkaste linjära sambandet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten \\(r\\) ligger mellan −1 och 1; ju närmare ±1, desto starkare samband</p><p>Tecknet visar bara riktningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(r=-0{,}91\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Styrkan: ju närmare \\(r\\) ligger \\(1\\) eller \\(-1\\), desto starkare linjärt samband</p><p>Tecknet visar bara riktningen. Jämför därför talen utan tecken: 0,75, 0,91, 0,40 och 0,10.</p></li><li><p class=\"facit-rubrik\">Störst belopp ger starkast samband</p><div class=\"facit-matte\">\\[|-0{,}91|=0{,}91\\text{ är störst}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> r = −0,91</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -111818,11 +112568,32 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
+    "ledtrad": "<p>Strunta i minustecknet en stund. Vilket tal ligger närmast 1?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "r = 0,75", "ratt": false, "kommentar": "Styrkan avgörs av hur nära ±1 värdet ligger. −0,91 ligger närmare −1 än 0,75 ligger 1."}, {"txt": "r = −0,91", "ratt": true}, {"txt": "r = −0,40", "ratt": false, "kommentar": "−0,40 ligger långt från −1, så sambandet är ganska svagt."}, {"txt": "r = 0,10", "ratt": false, "kommentar": "0,10 ligger nära 0, så det linjära sambandet är mycket svagt."}]
+    "alternativ": [
+      {
+        "txt": "r = 0,75",
+        "ratt": false,
+        "kommentar": "Styrkan avgörs av hur nära ±1 värdet ligger. −0,91 ligger närmare −1 än 0,75 ligger 1."
+      },
+      {
+        "txt": "r = −0,91",
+        "ratt": true
+      },
+      {
+        "txt": "r = −0,40",
+        "ratt": false,
+        "kommentar": "−0,40 ligger långt från −1, så sambandet är ganska svagt."
+      },
+      {
+        "txt": "r = 0,10",
+        "ratt": false,
+        "kommentar": "0,10 ligger nära 0, så det linjära sambandet är mycket svagt."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.497",
@@ -111836,7 +112607,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket värde kan <strong>inte</strong> vara en korrelationskoefficient?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten \\(r\\) ligger mellan −1 och 1; ju närmare ±1, desto starkare samband</p><p>1,3 ligger utanför intervallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(r=1{,}3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten: \\(-1\\le r\\le1\\)</p><p>Alla värden från \\(-1\\) till \\(1\\) är möjliga, också \\(-1\\), \\(0\\) och \\(1\\).</p></li><li><p class=\"facit-rubrik\">1,3 ligger utanför intervallet</p><div class=\"facit-matte\">\\[1{,}3\\gt1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> r = 1,3</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -111847,11 +112618,32 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
+    "ledtrad": "<p>Vilket är det största och det minsta värde som \\(r\\) kan ha?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "r = 0,56", "ratt": false, "kommentar": "0,56 ligger mellan −1 och 1, så det är ett möjligt värde."}, {"txt": "r = −1", "ratt": false, "kommentar": "−1 är möjligt. Det betyder ett perfekt negativt linjärt samband."}, {"txt": "r = 0", "ratt": false, "kommentar": "0 är möjligt. Det betyder att det inte finns något linjärt samband."}, {"txt": "r = 1,3", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "r = 0,56",
+        "ratt": false,
+        "kommentar": "0,56 ligger mellan −1 och 1, så det är ett möjligt värde."
+      },
+      {
+        "txt": "r = −1",
+        "ratt": false,
+        "kommentar": "−1 är möjligt. Det betyder ett perfekt negativt linjärt samband."
+      },
+      {
+        "txt": "r = 0",
+        "ratt": false,
+        "kommentar": "0 är möjligt. Det betyder att det inte finns något linjärt samband."
+      },
+      {
+        "txt": "r = 1,3",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.498",
@@ -111865,7 +112657,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett punktdiagram visar punkter som ligger tätt längs en stigande linje. Vilket r-värde passar bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelationskoefficienten \\(r\\) ligger mellan −1 och 1; ju närmare ±1, desto starkare samband</p><p>Stigande och tät samling ger r nära 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,95</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stigande linje: \\(r\\) är positiv</p><p>Det utesluter −0,95 och −0,30.</p></li><li><p class=\"facit-rubrik\">Tätt längs linjen: \\(r\\) ligger nära 1</p><p>0,05 skulle betyda nästan inget linjärt samband. 0,95 passar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,95</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -111876,11 +112668,32 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
+    "ledtrad": "<p>Vilket tecken ska \\(r\\) ha när punkterna stiger? Ska talet ligga nära 0 eller nära 1?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "0,95", "ratt": true}, {"txt": "−0,95", "ratt": false, "kommentar": "Ett negativt r-värde betyder att punkterna faller, men här stiger de."}, {"txt": "−0,30", "ratt": false, "kommentar": "Punkterna stiger och ligger tätt, så r ska vara positivt och nära 1."}, {"txt": "0,05", "ratt": false, "kommentar": "0,05 betyder nästan inget linjärt samband, men punkterna ligger tätt längs en linje."}]
+    "alternativ": [
+      {
+        "txt": "0,95",
+        "ratt": true
+      },
+      {
+        "txt": "−0,95",
+        "ratt": false,
+        "kommentar": "Ett negativt r-värde betyder att punkterna faller, men här stiger de."
+      },
+      {
+        "txt": "−0,30",
+        "ratt": false,
+        "kommentar": "Punkterna stiger och ligger tätt, så r ska vara positivt och nära 1."
+      },
+      {
+        "txt": "0,05",
+        "ratt": false,
+        "kommentar": "0,05 betyder nästan inget linjärt samband, men punkterna ligger tätt längs en linje."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.499",
@@ -111894,7 +112707,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad betyder r = 0 för två variabler?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>r mäter linjärt samband. r = 0 betyder att inget linjärt samband syns, men det kan finnas andra samband.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns inget linjärt samband.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(r\\) mäter bara linjära samband</p><p>\\(r=0\\) betyder att punkterna inte följer någon stigande eller fallande rät linje.</p></li><li><p class=\"facit-rubrik\">Andra samband kan ändå finnas</p><p>Punkterna kan till exempel bilda en U-form. Då finns ett samband, men inget linjärt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns inget linjärt samband</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -111905,11 +112718,32 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
+    "ledtrad": "<p>Vilken sorts samband mäter korrelationskoefficienten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Den ena variabeln är alltid noll", "ratt": false, "kommentar": "r = 0 säger inget om variablernas värden, bara att det saknas ett linjärt samband."}, {"txt": "Det finns inget linjärt samband", "ratt": true}, {"txt": "Variablerna är lika stora", "ratt": false, "kommentar": "r beskriver hur punkterna ligger, inte att variablerna är lika stora."}, {"txt": "Det finns ett perfekt samband", "ratt": false, "kommentar": "Ett perfekt samband har r = 1 eller r = −1, inte r = 0."}]
+    "alternativ": [
+      {
+        "txt": "Den ena variabeln är alltid noll",
+        "ratt": false,
+        "kommentar": "r = 0 säger inget om variablernas värden, bara att det saknas ett linjärt samband."
+      },
+      {
+        "txt": "Det finns inget linjärt samband",
+        "ratt": true
+      },
+      {
+        "txt": "Variablerna är lika stora",
+        "ratt": false,
+        "kommentar": "r beskriver hur punkterna ligger, inte att variablerna är lika stora."
+      },
+      {
+        "txt": "Det finns ett perfekt samband",
+        "ratt": false,
+        "kommentar": "Ett perfekt samband har r = 1 eller r = −1, inte r = 0."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.500",
@@ -111924,7 +112758,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Två variabler har r = −0,85. Vilken beskrivning stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minustecknet betyder negativt samband och 0,85 är nära 1, alltså starkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Starkt negativt samband.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tecknet: minus betyder negativt samband</p><p>Den ena variabeln tenderar att minska när den andra ökar.</p></li><li><p class=\"facit-rubrik\">Styrkan: ju närmare \\(r\\) ligger \\(1\\) eller \\(-1\\), desto starkare linjärt samband</p><p>0,85 ligger nära 1, så det linjära sambandet är starkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Starkt negativt samband</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -111936,11 +112770,32 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
+    "ledtrad": "<p>Titta på tecknet och på talet utan tecken för sig.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Starkt positivt samband", "ratt": false, "kommentar": "Minustecknet visar att det linjära sambandet är negativt, inte positivt."}, {"txt": "Svagt negativt samband", "ratt": false, "kommentar": "Beloppet 0,85 är relativt nära 1 och tyder på ett starkt linjärt samband."}, {"txt": "Starkt negativt samband", "ratt": true}, {"txt": "Inget samband", "ratt": false, "kommentar": "Ett värde nära −1 tyder på ett starkt negativt linjärt samband."}]
+    "alternativ": [
+      {
+        "txt": "Starkt positivt samband",
+        "ratt": false,
+        "kommentar": "Minustecknet visar att det linjära sambandet är negativt, inte positivt."
+      },
+      {
+        "txt": "Svagt negativt samband",
+        "ratt": false,
+        "kommentar": "Beloppet 0,85 är relativt nära 1 och tyder på ett starkt linjärt samband."
+      },
+      {
+        "txt": "Starkt negativt samband",
+        "ratt": true
+      },
+      {
+        "txt": "Inget samband",
+        "ratt": false,
+        "kommentar": "Ett värde nära −1 tyder på ett starkt negativt linjärt samband."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.501",
@@ -111954,7 +112809,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket par variabler har troligen en negativ korrelation?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När det blir varmare behövs mindre uppvärmning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utomhustemperatur och elförbrukning för uppvärmning.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De tre första paren ökar tillsammans</p><p>Mer glass säljs när det är varmt, längre personer har större fötter och mer studietid ger ofta bättre resultat.</p></li><li><p class=\"facit-rubrik\">Negativ korrelation: \\(y\\) tenderar att minska när \\(x\\) ökar</p><p>När det blir varmare ute går det åt mindre el till uppvärmning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utomhustemperatur och elförbrukning för uppvärmning</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -111965,11 +112820,32 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
+    "ledtrad": "<p>Leta efter det par där den ena minskar när den andra ökar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Antal sålda glassar och temperatur", "ratt": false, "kommentar": "Det säljs mer glass när det är varmt. Det är en positiv korrelation."}, {"txt": "Längd och skostorlek", "ratt": false, "kommentar": "Längre personer har oftast större fötter. Det är en positiv korrelation."}, {"txt": "Studietid och provresultat", "ratt": false, "kommentar": "Mer studietid ger ofta bättre resultat. Det är en positiv korrelation."}, {"txt": "Utomhustemperatur och elförbrukning för uppvärmning", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Antal sålda glassar och temperatur",
+        "ratt": false,
+        "kommentar": "Det säljs mer glass när det är varmt. Det är en positiv korrelation."
+      },
+      {
+        "txt": "Längd och skostorlek",
+        "ratt": false,
+        "kommentar": "Längre personer har oftast större fötter. Det är en positiv korrelation."
+      },
+      {
+        "txt": "Studietid och provresultat",
+        "ratt": false,
+        "kommentar": "Mer studietid ger ofta bättre resultat. Det är en positiv korrelation."
+      },
+      {
+        "txt": "Utomhustemperatur och elförbrukning för uppvärmning",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.502",
@@ -111983,7 +112859,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I ett punktdiagram bildar punkterna en tydlig U-form. Korrelationskoefficienten är nära 0. Vilken slutsats är rimlig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>r mäter bara linjära samband.</p></li><li><p>En U-form är ett tydligt icke-linjärt samband.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ett samband, men det är inte linjärt.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(r\\) nära 0: inget linjärt samband</p><p>Ingen stigande eller fallande rät linje passar punkterna.</p></li><li><p class=\"facit-rubrik\">U-formen är ändå ett samband</p><p>Sambandet är tydligt, men det är inte linjärt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ett samband, men det är inte linjärt</p></div>",
     "familj": "Tolka korrelation",
     "geogebra": false,
     "miniräknare": true,
@@ -111994,11 +112870,32 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Positiv korrelation: båda variablerna tenderar att öka tillsammans. Negativ: den ena minskar när den andra ökar. r nära ±1 betyder starkt linjärt samband.</p>",
+    "ledtrad": "<p>Vilken sorts samband mäter \\(r\\)? Är en U-form ett samband?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Det finns ett samband, men det är inte linjärt", "ratt": true}, {"txt": "Det finns inget samband alls", "ratt": false, "kommentar": "r nära 0 betyder bara att det inte finns något linjärt samband. U-formen är ett samband."}, {"txt": "Punkterna har mätts fel", "ratt": false, "kommentar": "U-formen behöver inte bero på mätfel. Sambandet är bara inte linjärt."}, {"txt": "Sambandet är starkt linjärt", "ratt": false, "kommentar": "r nära 0 betyder att det linjära sambandet är svagt, inte starkt."}]
+    "alternativ": [
+      {
+        "txt": "Det finns ett samband, men det är inte linjärt",
+        "ratt": true
+      },
+      {
+        "txt": "Det finns inget samband alls",
+        "ratt": false,
+        "kommentar": "r nära 0 betyder bara att det inte finns något linjärt samband. U-formen är ett samband."
+      },
+      {
+        "txt": "Punkterna har mätts fel",
+        "ratt": false,
+        "kommentar": "U-formen behöver inte bero på mätfel. Sambandet är bara inte linjärt."
+      },
+      {
+        "txt": "Sambandet är starkt linjärt",
+        "ratt": false,
+        "kommentar": "r nära 0 betyder att det linjära sambandet är svagt, inte starkt."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.503",
@@ -112011,8 +112908,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Glassförsäljning och antalet drunkningsolyckor är positivt korrelerade. Vilken förklaring är rimligast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Värme ökar både glassköp och bad.</p></li><li><p>Temperaturen är en bakomliggande variabel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varmt väder påverkar båda.</p></div></div>",
+    "t": "<p>Antalet sålda solglasögon och antalet getingstick är positivt korrelerade. Vilken förklaring är rimligast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Solglasögon lockar inte getingar</p><p>Och getingstick får ingen att köpa solglasögon.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: varmt sommarväder</p><p>När det är varmt och soligt köper fler solglasögon, och då är också getingarna som flest.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varmt sommarväder påverkar båda</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112023,7 +112920,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Under vilken årstid är både solglasögon och getingar vanliga?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -112031,7 +112928,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Sambandet måste vara slumpmässigt", "ratt": false, "kommentar": "Sambandet återkommer varje sommar och kan förklaras av vädret. Det behöver inte vara slump."}, {"txt": "Varmt väder påverkar båda", "ratt": true}, {"txt": "Glass orsakar drunkning", "ratt": false, "kommentar": "Glass orsakar inte drunkning. Båda ökar när det är varmt."}, {"txt": "Drunkningar ökar glassförsäljningen", "ratt": false, "kommentar": "Drunkningar ökar inte glassförsäljningen. Båda ökar när det är varmt."}]
+    "alternativ": [
+      {
+        "txt": "Sambandet måste vara slumpmässigt",
+        "ratt": false,
+        "kommentar": "Sambandet återkommer varje sommar och kan förklaras av vädret."
+      },
+      {
+        "txt": "Varmt sommarväder påverkar båda",
+        "ratt": true
+      },
+      {
+        "txt": "Solglasögon lockar till sig getingar",
+        "ratt": false,
+        "kommentar": "Det finns inget som tyder på det. Båda ökar när det är varmt."
+      },
+      {
+        "txt": "Getingstick ökar försäljningen av solglasögon",
+        "ratt": false,
+        "kommentar": "Getingstick får ingen att köpa solglasögon. Båda ökar när det är varmt."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.504",
@@ -112045,7 +112963,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad betyder kausalitet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kausalitet är ett orsakssamband</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att en variabel orsakar en förändring i en annan.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kausalitet betyder orsakssamband</p><p>En förändring i den ena variabeln leder till en förändring i den andra.</p></li><li><p class=\"facit-rubrik\">Skillnaden mot korrelation</p><p>Att två variabler samvarierar kallas korrelation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att en variabel orsakar en förändring i en annan</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112056,7 +112974,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Ordet kommer från latinets causa, som betyder orsak.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -112064,7 +112982,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Att en mätning är exakt", "ratt": false, "kommentar": "Det beskriver noggrannhet, inte orsakssamband."}, {"txt": "Att ett urval är slumpmässigt", "ratt": false, "kommentar": "Det beskriver en urvalsmetod, inte orsakssamband."}, {"txt": "Att en variabel orsakar en förändring i en annan", "ratt": true}, {"txt": "Att två variabler samvarierar", "ratt": false, "kommentar": "Att två variabler samvarierar kallas korrelation. Kausalitet betyder att den ena orsakar den andra."}]
+    "alternativ": [
+      {
+        "txt": "Att en mätning är exakt",
+        "ratt": false,
+        "kommentar": "Det beskriver noggrannhet, inte orsakssamband."
+      },
+      {
+        "txt": "Att ett urval är slumpmässigt",
+        "ratt": false,
+        "kommentar": "Det beskriver en urvalsmetod, inte orsakssamband."
+      },
+      {
+        "txt": "Att en variabel orsakar en förändring i en annan",
+        "ratt": true
+      },
+      {
+        "txt": "Att två variabler samvarierar",
+        "ratt": false,
+        "kommentar": "Att två variabler samvarierar kallas korrelation. Kausalitet betyder att den ena orsakar den andra."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.505",
@@ -112077,8 +113016,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>På sommaren säljs mycket glass, och då sker också fler drunkningsolyckor. Glassen orsakar inte olyckorna. Det är det varma vädret som påverkar båda.</p><p>Vad kallas en sådan variabel, som påverkar två andra variabler så att de verkar hänga ihop?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En bakomliggande variabel kan skapa en korrelation utan direkt orsakssamband.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En bakomliggande variabel.</p></div></div>",
+    "t": "<p>På vintern säljs många vinterjackor, och då är också förkylningar vanliga. Jackorna orsakar inte förkylningarna. Det är den kalla årstiden som påverkar båda. Vad kallas en sådan variabel, som påverkar två andra variabler så att de verkar hänga ihop?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Årstiden påverkar både jackköpen och förkylningarna</p><p>Jackorna och förkylningarna hänger ihop utan att den ena orsakar den andra.</p></li><li><p class=\"facit-rubrik\">En sådan variabel kallas bakomliggande variabel</p><p>Den skapar en korrelation utan att det finns ett direkt orsakssamband.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En bakomliggande variabel</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112089,7 +113028,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Variabeln ligger bakom båda de andra. Vad kan den kallas?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -112097,7 +113036,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "En oberoende variabel", "ratt": false, "kommentar": "En oberoende variabel är den man själv väljer i en undersökning. Här söks en variabel som påverkar båda."}, {"txt": "En beroende variabel", "ratt": false, "kommentar": "En beroende variabel påverkas av något annat, men här söks en variabel som påverkar båda."}, {"txt": "En konstant", "ratt": false, "kommentar": "Vädret varierar, så det är ingen konstant."}, {"txt": "En bakomliggande variabel", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "En oberoende variabel",
+        "ratt": false,
+        "kommentar": "En oberoende variabel är den man själv väljer i en undersökning. Här söks en variabel som påverkar båda."
+      },
+      {
+        "txt": "En beroende variabel",
+        "ratt": false,
+        "kommentar": "En beroende variabel påverkas av något annat, men här söks en variabel som påverkar båda."
+      },
+      {
+        "txt": "En konstant",
+        "ratt": false,
+        "kommentar": "Årstiden varierar, så det är ingen konstant."
+      },
+      {
+        "txt": "En bakomliggande variabel",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.506",
@@ -112110,8 +113070,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Städer med fler brandmän har fler bränder. Vilken bakomliggande variabel är rimligast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation visar inte orsak; en tredje variabel kan påverka båda</p><p>Större städer har både fler bränder och fler brandmän.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stadens storlek</p></div>",
+    "t": "<p>Skidorter med fler pistmaskiner har fler skidolyckor per säsong. Vilken bakomliggande variabel är rimligast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pistmaskinerna orsakar inte olyckorna</p><p>De gör backarna jämnare, inte farligare.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: skidortens storlek</p><p>En stor skidort har fler backar att preparera och fler besökare. Fler åkare ger fler olyckor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skidortens storlek</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112122,7 +113082,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Vad har en skidort med många pistmaskiner också mycket av?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -112130,7 +113090,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Stadens storlek", "ratt": true}, {"txt": "Antalet brandbilar per brandman", "ratt": false, "kommentar": "Antalet brandbilar per brandman förklarar inte varför det blir fler bränder."}, {"txt": "Årstiden", "ratt": false, "kommentar": "Årstiden är densamma i stora och små städer, så den förklarar inte skillnaden mellan städerna."}, {"txt": "Brandmännens ålder", "ratt": false, "kommentar": "Brandmännens ålder påverkar inte antalet bränder."}]
+    "alternativ": [
+      {
+        "txt": "Skidortens storlek",
+        "ratt": true
+      },
+      {
+        "txt": "Antalet pistmaskiner per backe",
+        "ratt": false,
+        "kommentar": "Det förklarar inte varför det blir fler olyckor."
+      },
+      {
+        "txt": "Säsongen",
+        "ratt": false,
+        "kommentar": "Säsongen är densamma för alla skidorter, så den förklarar inte skillnaden mellan dem."
+      },
+      {
+        "txt": "Förarnas ålder",
+        "ratt": false,
+        "kommentar": "Pistmaskinförarnas ålder påverkar inte hur många som skadar sig i backarna."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.507",
@@ -112144,7 +113125,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken typ av undersökning ger starkast stöd för ett orsakssamband?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slumpmässig indelning gör att grupperna i genomsnitt är lika i allt utom behandlingen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett kontrollerat experiment med slumpmässig gruppindelning.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Statistik, enkäter och höga \\(r\\)-värden visar samvariation</p><p>De kan inte skilja orsak från bakomliggande variabler.</p></li><li><p class=\"facit-rubrik\">Slumpad indelning gör grupperna lika från början</p><p>I ett kontrollerat experiment är grupperna i genomsnitt lika i allt utom behandlingen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett kontrollerat experiment med slumpmässig gruppindelning</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112155,7 +113136,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Vilket upplägg gör grupperna lika i allt utom det man vill undersöka?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -112163,7 +113144,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "En jämförelse av två länders statistik", "ratt": false, "kommentar": "Länder skiljer sig på många sätt, så en jämförelse visar inte vad som är orsaken."}, {"txt": "En enkät med frivilliga svar", "ratt": false, "kommentar": "Frivilliga svar ger självurval och visar inte orsakssamband."}, {"txt": "Ett punktdiagram med högt r-värde", "ratt": false, "kommentar": "Ett högt r-värde visar en stark korrelation, inte ett orsakssamband."}, {"txt": "Ett kontrollerat experiment med slumpmässig gruppindelning", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "En jämförelse av två länders statistik",
+        "ratt": false,
+        "kommentar": "Länder skiljer sig på många sätt, så en jämförelse visar inte vad som är orsaken."
+      },
+      {
+        "txt": "En enkät med frivilliga svar",
+        "ratt": false,
+        "kommentar": "Frivilliga svar ger självurval och visar inte orsakssamband."
+      },
+      {
+        "txt": "Ett punktdiagram med högt r-värde",
+        "ratt": false,
+        "kommentar": "Ett högt r-värde visar en stark korrelation, inte ett orsakssamband."
+      },
+      {
+        "txt": "Ett kontrollerat experiment med slumpmässig gruppindelning",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.508",
@@ -112177,7 +113179,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Elever som äter frukost har i genomsnitt högre betyg. Vilken slutsats är korrekt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Andra faktorer, till exempel sömnvanor eller hemförhållanden, kan påverka båda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns en korrelation, men det är inte bevisat att frukost ger högre betyg.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation är samvariation, inte bevis för orsak</p><p>Det finns ett samband, men det är inte visat att frukosten ger betygen.</p></li><li><p class=\"facit-rubrik\">Andra förklaringar är möjliga</p><p>Sömnvanor eller hemförhållanden kan påverka både frukostvanor och betyg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns en korrelation, men det är inte bevisat att frukost ger högre betyg</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112188,7 +113190,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Visar ett samband i genomsnitt vad som orsakar vad?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -112196,7 +113198,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Höga betyg gör att man äter frukost", "ratt": false, "kommentar": "Det är bara en möjlig förklaring. Undersökningen visar inte orsakens riktning."}, {"txt": "Det finns en korrelation, men det är inte bevisat att frukost ger högre betyg", "ratt": true}, {"txt": "Det finns inget samband", "ratt": false, "kommentar": "Eleverna som äter frukost har högre betyg i genomsnitt. Det är ett samband."}, {"txt": "Frukost ger alltid högre betyg", "ratt": false, "kommentar": "En korrelation bevisar inte orsaken, och ”alltid” stämmer inte för alla elever."}]
+    "alternativ": [
+      {
+        "txt": "Höga betyg gör att man äter frukost",
+        "ratt": false,
+        "kommentar": "Det är bara en möjlig förklaring. Undersökningen visar inte orsakens riktning."
+      },
+      {
+        "txt": "Det finns en korrelation, men det är inte bevisat att frukost ger högre betyg",
+        "ratt": true
+      },
+      {
+        "txt": "Det finns inget samband",
+        "ratt": false,
+        "kommentar": "Eleverna som äter frukost har högre betyg i genomsnitt. Det är ett samband."
+      },
+      {
+        "txt": "Frukost ger alltid högre betyg",
+        "ratt": false,
+        "kommentar": "En korrelation bevisar inte orsaken, och ”alltid” stämmer inte för alla elever."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.509",
@@ -112209,8 +113232,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Barn med större skostorlek är bättre på att läsa. Vilken bakomliggande variabel är rimligast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation visar inte orsak; en tredje variabel kan påverka båda</p><p>Äldre barn har större fötter och har läst längre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ålder</p></div>",
+    "t": "<p>Villor med fler fönster har i genomsnitt högre elräkning. Vilken bakomliggande variabel är rimligast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fönstren drar knappast el själva</p><p>Sambandet behöver en annan förklaring.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: husets storlek</p><p>Ett stort hus har fler fönster och mer yta att värma upp och lysa. Därför blir elräkningen högre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Husets storlek</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112221,7 +113244,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Vilken egenskap hos huset påverkar både antalet fönster och hur mycket el som går åt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -112229,7 +113252,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Skolans namn", "ratt": false, "kommentar": "Skolans namn påverkar varken skostorlek eller läsförmåga."}, {"txt": "Läslampans styrka", "ratt": false, "kommentar": "Läslampan påverkar inte barnets skostorlek."}, {"txt": "Ålder", "ratt": true}, {"txt": "Skomärke", "ratt": false, "kommentar": "Skomärket påverkar inte hur bra barnet läser."}]
+    "alternativ": [
+      {
+        "txt": "Fönstrens färg",
+        "ratt": false,
+        "kommentar": "Fönstrens färg påverkar varken antalet fönster eller elräkningen."
+      },
+      {
+        "txt": "Gatans namn",
+        "ratt": false,
+        "kommentar": "Gatans namn påverkar inte huset."
+      },
+      {
+        "txt": "Husets storlek",
+        "ratt": true
+      },
+      {
+        "txt": "Antalet grannar",
+        "ratt": false,
+        "kommentar": "Grannarna påverkar inte hur många fönster huset har."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.510",
@@ -112243,7 +113287,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En studie visar att personer som dricker mycket kaffe lever längre. Vad borde forskarna undersöka för att stärka en orsaksslutsats?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Utan kontroll för andra faktorer, som inkomst eller hälsa, kan sambandet bero på något annat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om andra skillnader mellan grupperna kan förklara resultatet.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kaffedrickarna kan skilja sig på andra sätt</p><p>De kan ha högre inkomst, bättre hälsa eller andra vanor.</p></li><li><p class=\"facit-rubrik\">Det ska undersökas</p><p>Om andra skillnader förklarar resultatet är kaffet kanske inte orsaken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om andra skillnader mellan grupperna kan förklara resultatet</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112254,7 +113298,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Kan kaffedrickarna skilja sig från andra på fler sätt än kaffet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -112262,7 +113306,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Om kaffet var varmt", "ratt": false, "kommentar": "Kaffets temperatur förklarar inte varför kaffedrickarna lever längre."}, {"txt": "Om fler personer drack te", "ratt": false, "kommentar": "Tedrickandet säger inget om ifall kaffet är orsaken."}, {"txt": "Om andra skillnader mellan grupperna kan förklara resultatet", "ratt": true}, {"txt": "Om resultatet publicerats i en tidning", "ratt": false, "kommentar": "Att resultatet publicerats gör det inte mer säkert som orsakssamband."}]
+    "alternativ": [
+      {
+        "txt": "Om kaffet var varmt",
+        "ratt": false,
+        "kommentar": "Kaffets temperatur förklarar inte varför kaffedrickarna lever längre."
+      },
+      {
+        "txt": "Om fler personer drack te",
+        "ratt": false,
+        "kommentar": "Tedrickandet säger inget om ifall kaffet är orsaken."
+      },
+      {
+        "txt": "Om andra skillnader mellan grupperna kan förklara resultatet",
+        "ratt": true
+      },
+      {
+        "txt": "Om resultatet publicerats i en tidning",
+        "ratt": false,
+        "kommentar": "Att resultatet publicerats gör det inte mer säkert som orsakssamband."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.511",
@@ -112276,7 +113341,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I ett experiment får en grupp ett nytt läkemedel och en annan grupp sockerpiller. Vad kallas den andra gruppen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontrollgruppen används som jämförelse för att se läkemedlets effekt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontrollgrupp.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gruppen med sockerpiller är jämförelsegruppen</p><p>Den visar hur det går utan läkemedlet.</p></li><li><p class=\"facit-rubrik\">Den kallas kontrollgrupp</p><p>Skillnaden mellan grupperna visar läkemedlets effekt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kontrollgrupp</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112287,7 +113352,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Gruppen får ingen verklig behandling. Vad används den till?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -112295,7 +113360,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Bortfall", "ratt": false, "kommentar": "Bortfall betyder att deltagare inte svarar eller hoppar av, inte en grupp med sockerpiller."}, {"txt": "Kontrollgrupp", "ratt": true}, {"txt": "Population", "ratt": false, "kommentar": "Populationen är hela gruppen man vill uttala sig om, inte en av försöksgrupperna."}, {"txt": "Stickprov", "ratt": false, "kommentar": "Båda grupperna är stickprov. Gruppen med sockerpiller har ett eget namn."}]
+    "alternativ": [
+      {
+        "txt": "Bortfall",
+        "ratt": false,
+        "kommentar": "Bortfall betyder att deltagare inte svarar eller hoppar av, inte en grupp med sockerpiller."
+      },
+      {
+        "txt": "Kontrollgrupp",
+        "ratt": true
+      },
+      {
+        "txt": "Population",
+        "ratt": false,
+        "kommentar": "Populationen är hela gruppen man vill uttala sig om, inte en av försöksgrupperna."
+      },
+      {
+        "txt": "Stickprov",
+        "ratt": false,
+        "kommentar": "Båda grupperna är stickprov. Gruppen med sockerpiller har ett eget namn."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.512",
@@ -112310,7 +113396,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket påstående om korrelation och orsak är sant?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Samvariation visar inte orsaken</strong></p><p>Korrelation beskriver hur två variabler samvarierar. En bakomliggande faktor kan påverka båda, så samvariation visar inte i sig att den ena orsakar den andra.</p><p>Välplanerade experiment kan ibland undersöka orsakssamband. Även ett starkt korrelationsvärde bevisar inte orsak.</p><p class=\"facit-svar\"><strong>Svar:</strong> En korrelation visar samvariation men är inte i sig ett bevis för orsakssamband.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korrelation är samvariation, inte bevis för orsak</p><p>Även \\(r=0{,}9\\) visar bara att variablerna hänger ihop starkt.</p></li><li><p class=\"facit-rubrik\">Orsak kan ibland undersökas</p><p>Ett välplanerat experiment kan visa orsakssamband.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En korrelation visar samvariation men är inte i sig ett bevis för orsakssamband.</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112322,7 +113408,7 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Gå igenom påståendena ett i taget. Vilket är det enda som stämmer helt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -112330,7 +113416,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Korrelation och kausalitet betyder samma sak", "ratt": false, "kommentar": "Korrelation är samvariation; kausalitet handlar om orsak och verkan."}, {"txt": "Kausalitet kan aldrig undersökas", "ratt": false, "kommentar": "Orsakssamband kan ibland undersökas genom välplanerade experiment."}, {"txt": "Om r = 0,9 är orsakssambandet bevisat", "ratt": false, "kommentar": "En stark korrelation visar samvariation men bevisar inte orsak."}, {"txt": "En korrelation visar samvariation men är inte i sig ett bevis för orsakssamband.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Korrelation och kausalitet betyder samma sak",
+        "ratt": false,
+        "kommentar": "Korrelation är samvariation; kausalitet handlar om orsak och verkan."
+      },
+      {
+        "txt": "Kausalitet kan aldrig undersökas",
+        "ratt": false,
+        "kommentar": "Orsakssamband kan ibland undersökas genom välplanerade experiment."
+      },
+      {
+        "txt": "Om r = 0,9 är orsakssambandet bevisat",
+        "ratt": false,
+        "kommentar": "En stark korrelation visar samvariation men bevisar inte orsak."
+      },
+      {
+        "txt": "En korrelation visar samvariation men är inte i sig ett bevis för orsakssamband.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.513",
@@ -112344,7 +113451,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Länder med fler mobiltelefoner per invånare har högre medellivslängd. Vilken förklaring är rimligast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rikare länder har både bättre sjukvård och fler mobiler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Både mobiler och livslängd hänger ihop med ländernas ekonomiska standard.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mobilerna förlänger knappast livet</p><p>Och ett långt liv gör inte att man köper fler mobiler.</p></li><li><p class=\"facit-rubrik\">Bakomliggande variabel som påverkar båda: landets ekonomi</p><p>Rikare länder har både bättre sjukvård och råd med fler mobiler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Både mobiler och livslängd hänger ihop med ländernas ekonomiska standard</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112355,7 +113462,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Vad har ett land med många mobiler per invånare ofta också råd med?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -112363,7 +113470,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Både mobiler och livslängd hänger ihop med ländernas ekonomiska standard", "ratt": true}, {"txt": "Mobiler förlänger livet", "ratt": false, "kommentar": "Det är knappast mobilerna som förlänger livet. Både mobiler och livslängd hänger ihop med ländernas ekonomi."}, {"txt": "Sambandet är omöjligt", "ratt": false, "kommentar": "Sambandet är fullt möjligt. Det har en bakomliggande förklaring."}, {"txt": "Långt liv gör att man köper mobiler", "ratt": false, "kommentar": "Långt liv gör inte att man köper mobiler. Båda hänger ihop med ländernas ekonomi."}]
+    "alternativ": [
+      {
+        "txt": "Både mobiler och livslängd hänger ihop med ländernas ekonomiska standard",
+        "ratt": true
+      },
+      {
+        "txt": "Mobiler förlänger livet",
+        "ratt": false,
+        "kommentar": "Det är knappast mobilerna som förlänger livet. Både mobiler och livslängd hänger ihop med ländernas ekonomi."
+      },
+      {
+        "txt": "Sambandet är omöjligt",
+        "ratt": false,
+        "kommentar": "Sambandet är fullt möjligt. Det har en bakomliggande förklaring."
+      },
+      {
+        "txt": "Långt liv gör att man köper mobiler",
+        "ratt": false,
+        "kommentar": "Långt liv gör inte att man köper mobiler. Båda hänger ihop med ländernas ekonomi."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.514",
@@ -112377,7 +113505,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad kallas det när orsaken egentligen går åt motsatt håll mot vad man först trodde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exempel: sjuka personer tar mer medicin, men medicinen orsakar inte sjukdomen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omvänd kausalitet.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvänd kausalitet: orsaken kan gå åt andra hållet</p><p>Det man trodde var verkan är i själva verket orsaken.</p></li><li><p class=\"facit-rubrik\">Ett exempel</p><p>Sjuka personer tar mer medicin. Medicinen orsakar inte sjukdomen, utan sjukdomen gör att man tar medicinen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Omvänd kausalitet</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112388,7 +113516,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Orsaken är vänd åt fel håll. Vilket av begreppen beskriver det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -112396,7 +113524,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Slumpmässigt fel", "ratt": false, "kommentar": "Ett slumpmässigt fel är en mätosäkerhet, inte ett orsakssamband åt fel håll."}, {"txt": "Stratifiering", "ratt": false, "kommentar": "Stratifiering är en urvalsmetod."}, {"txt": "Omvänd kausalitet", "ratt": true}, {"txt": "Signifikans", "ratt": false, "kommentar": "Signifikans handlar om slumpen, inte om orsakens riktning."}]
+    "alternativ": [
+      {
+        "txt": "Slumpmässigt fel",
+        "ratt": false,
+        "kommentar": "Ett slumpmässigt fel är en mätosäkerhet, inte ett orsakssamband åt fel håll."
+      },
+      {
+        "txt": "Stratifiering",
+        "ratt": false,
+        "kommentar": "Stratifiering är en urvalsmetod."
+      },
+      {
+        "txt": "Omvänd kausalitet",
+        "ratt": true
+      },
+      {
+        "txt": "Signifikans",
+        "ratt": false,
+        "kommentar": "Signifikans handlar om slumpen, inte om orsakens riktning."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.515",
@@ -112410,7 +113559,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Personer som tränar mycket har färre sjukdagar. Vilket är ett exempel på omvänd kausalitet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det kan vara hälsan som påverkar träningen, snarare än tvärtom.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friska personer orkar träna mer.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den vanliga tolkningen: träning ger färre sjukdagar</p><p>Omvänd kausalitet är tvärtom.</p></li><li><p class=\"facit-rubrik\">Omvänd kausalitet: orsaken kan gå åt andra hållet</p><p>Den som är frisk orkar träna mer. Då är det hälsan som påverkar träningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Friska personer orkar träna mer</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112421,7 +113570,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Vänd på pilen: kan antalet sjukdagar påverka hur mycket man tränar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -112429,7 +113578,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Friska personer orkar träna mer", "ratt": true}, {"txt": "Träning minskar sjukdagar", "ratt": false, "kommentar": "Det är den vanliga riktningen: träning minskar sjukdagar. Omvänd kausalitet är tvärtom."}, {"txt": "Mätningen är felaktig", "ratt": false, "kommentar": "Mätfel har inget med orsakens riktning att göra."}, {"txt": "Väder påverkar båda", "ratt": false, "kommentar": "Det beskriver en bakomliggande variabel, inte omvänd kausalitet."}]
+    "alternativ": [
+      {
+        "txt": "Friska personer orkar träna mer",
+        "ratt": true
+      },
+      {
+        "txt": "Träning minskar sjukdagar",
+        "ratt": false,
+        "kommentar": "Det är den vanliga riktningen: träning minskar sjukdagar. Omvänd kausalitet är tvärtom."
+      },
+      {
+        "txt": "Mätningen är felaktig",
+        "ratt": false,
+        "kommentar": "Mätfel har inget med orsakens riktning att göra."
+      },
+      {
+        "txt": "Väder påverkar båda",
+        "ratt": false,
+        "kommentar": "Det beskriver en bakomliggande variabel, inte omvänd kausalitet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.516",
@@ -112443,7 +113613,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur kan man i ett experiment minska risken att en bakomliggande variabel påverkar resultatet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slumpmässig fördelning sprider ut bakomliggande variabler jämnt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fördela deltagarna slumpmässigt mellan grupperna.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Om deltagarna väljer grupp själva blir grupperna olika</p><p>De kan skilja sig i motivation, hälsa och vanor.</p></li><li><p class=\"facit-rubrik\">Slumpad indelning gör grupperna lika från början</p><p>Med lottning hamnar bakomliggande variabler lika ofta i båda grupperna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fördela deltagarna slumpmässigt mellan grupperna</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112454,7 +113624,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Hur kan man göra grupperna så lika som möjligt redan innan experimentet börjar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -112462,7 +113632,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Använda färre deltagare", "ratt": false, "kommentar": "Färre deltagare gör resultatet osäkrare och hjälper inte mot bakomliggande variabler."}, {"txt": "Bara mäta en grupp", "ratt": false, "kommentar": "Med bara en grupp finns inget att jämföra med."}, {"txt": "Låta deltagarna välja grupp själva", "ratt": false, "kommentar": "Om deltagarna väljer själva kan grupperna skilja sig på andra sätt."}, {"txt": "Fördela deltagarna slumpmässigt mellan grupperna", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Använda färre deltagare",
+        "ratt": false,
+        "kommentar": "Färre deltagare gör resultatet osäkrare och hjälper inte mot bakomliggande variabler."
+      },
+      {
+        "txt": "Bara mäta en grupp",
+        "ratt": false,
+        "kommentar": "Med bara en grupp finns inget att jämföra med."
+      },
+      {
+        "txt": "Låta deltagarna välja grupp själva",
+        "ratt": false,
+        "kommentar": "Om deltagarna väljer själva kan grupperna skilja sig på andra sätt."
+      },
+      {
+        "txt": "Fördela deltagarna slumpmässigt mellan grupperna",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.517",
@@ -112476,7 +113667,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Antalet storkar och antalet födda barn var positivt korrelerade i en region. Vad visar det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda kan hänga ihop med t.ex. landsbygd och befolkningsstorlek.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att variabler kan samvariera utan orsakssamband.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Storkarna kommer inte med barnen</p><p>Och barnen lockar inte heller storkar.</p></li><li><p class=\"facit-rubrik\">Variabler kan samvariera utan orsakssamband</p><p>Båda kan till exempel bero på hur stora områden med landsbygd regionen har.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att variabler kan samvariera utan orsakssamband</p></div>",
     "familj": "Kausalitet och bakomliggande variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -112487,7 +113678,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Korrelation visar att variabler samvarierar, men inte att den ena orsakar den andra. Leta efter en bakomliggande variabel.</p>",
+    "ledtrad": "<p>Kan storkar och barn verkligen påverka varandra?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -112495,7 +113686,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Korrelation, kausalitet och bakomliggande variabler"
     ],
-    "alternativ": [{"txt": "Att storkar kommer med barn", "ratt": false, "kommentar": "Storkar kommer inte med barn. Sambandet beror på något annat, till exempel landsbygd."}, {"txt": "Att variabler kan samvariera utan orsakssamband", "ratt": true}, {"txt": "Att barn lockar storkar", "ratt": false, "kommentar": "Barn lockar inte storkar. Sambandet beror på något annat."}, {"txt": "Att korrelationen måste vara negativ", "ratt": false, "kommentar": "Uppgiften säger att korrelationen är positiv."}]
+    "alternativ": [
+      {
+        "txt": "Att storkar kommer med barn",
+        "ratt": false,
+        "kommentar": "Storkar kommer inte med barn. Sambandet beror på något annat, till exempel landsbygd."
+      },
+      {
+        "txt": "Att variabler kan samvariera utan orsakssamband",
+        "ratt": true
+      },
+      {
+        "txt": "Att barn lockar storkar",
+        "ratt": false,
+        "kommentar": "Barn lockar inte storkar. Sambandet beror på något annat."
+      },
+      {
+        "txt": "Att korrelationen måste vara negativ",
+        "ratt": false,
+        "kommentar": "Uppgiften säger att korrelationen är positiv."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.518",
@@ -155357,8 +156569,8 @@ window.BANKMA1 = [
     "självrättning": true,
     "t": "<p>En enkät visar att elever som cyklar till skolan i genomsnitt sover längre. Vilken slutsats stöds av enkäten?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Ett samband visar inte i sig vad som orsakar det.</strong></p><p>Andra skillnader mellan grupperna kan påverka både resvanor och sömn.</p><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ett samband i de undersökta svaren, men orsaken är inte visad.</p></div>",
-    "ledtrad": "<p>Skilj på samband och orsak.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enkäten visar ett samband i genomsnitt</p><p>Cyklister sover i genomsnitt längre.</p></li><li><p class=\"facit-rubrik\">Orsaken är inte visad</p><p>Den som bor nära skolan kan både cykla och sova längre på morgonen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns ett samband i svaren, men orsaken är inte visad.</p></div>",
+    "ledtrad": "<p>Visar en enkät vad som orsakar vad, eller bara vad som hänger ihop?</p>",
     "rättSvar": null,
     "svarFormat": "text",
     "svarstyp": "alternativ",
@@ -155391,7 +156603,8 @@ window.BANKMA1 = [
       }
     ],
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Sannolikhet och granskning"
+    "familjTidigare": "Sannolikhet och granskning",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "8.18",

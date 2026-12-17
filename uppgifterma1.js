@@ -126597,8 +126597,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En behållare fylls med 24 liter per minut. Från början innehåller den 36 liter. Hur lång tid tar det tills den innehåller 180 liter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Det återstår</p><div class=\"facit-matte\">\\[180-36=144\\, \\mathrm{liter}\\]</div></div></li><li><p>Tiden är 144/24 = 6 minuter.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[36+24\\cdot 6=180\\, \\mathrm{liter}\\]</div></div></li></ol></div>",
+    "t": "<p>Ett badkar innehåller 36 liter vatten. Kranen fyller på 24 liter per minut. Hur lång tid tar det tills badkaret innehåller 180 liter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur mycket som ska fyllas på</p><div class=\"facit-matte\">\\[180-36=144\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Tid = volym / flöde</p><div class=\"facit-matte\">\\[t=\\frac{144}{24}=6\\text{ min}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[36+24\\cdot6=180\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 minuter</p></div>",
     "ledtrad": "<p>Ska hela slutvolymen eller bara ökningen fyllas på?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -126617,7 +126617,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.23",
@@ -126629,7 +126630,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Vattnets övertryck i en ledning minskar med ungefär 1 bar för varje 10 meter uppåt. En kran sitter 11,2 m över marknivån och ska ha övertrycket 2 bar. Vilket övertryck behövs vid marknivån? Bortse från tryckförluster i rören.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>11,2 meters höjdskillnad motsvarar \\(11{,}2/10=1{,}12\\) bar lägre tryck.</p></li><li><p>För att ha 2 bar vid kranen behövs därför</p></li><li><p>\\(2+1{,}12=3{,}12\\) bar vid marknivån.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,12 bar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tryckminskning upp till kranen: 1 bar per 10 m</p><div class=\"facit-matte\">\\[\\frac{11{,}2}{10}=1{,}12\\text{ bar}\\]</div></li><li><p class=\"facit-rubrik\">Trycket vid marken = trycket vid kranen + minskningen</p><div class=\"facit-matte\">\\[2+1{,}12=3{,}12\\text{ bar}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,12 bar</p></div>",
     "ledtrad": "<p>Ska höjdens bidrag läggas till eller dras från det önskade trycket vid kranen?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -126648,7 +126649,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.24",
@@ -127360,7 +127362,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En volym V liter fylls på med konstant flöde q liter/minut under t minuter: V = qt. Vilken enhet får V/q?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: minuter. Liter dividerat med liter per minut ger minuter. Kvoten V/q beskriver fylltiden.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela enheterna med varandra</p><div class=\"facit-matte\">\\[\\frac{\\text{liter}}{\\text{liter/minut}}\\]</div><div class=\"facit-matte\">\\[=\\text{liter}\\cdot\\frac{\\text{minut}}{\\text{liter}}=\\text{minut}\\]</div><p>Kvoten V/q är alltså tiden det tar att fylla volymen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> minuter</p></div>",
     "ledtrad": "<p>Vilken storhet får du om du löser ut t?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -127378,7 +127380,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesformler"
     ],
-    "alternativ": [{"txt": "liter", "ratt": false, "kommentar": "V/q = (liter)/(liter/minut) = minuter."}, {"txt": "liter/minut", "ratt": false, "kommentar": "V/q = (liter)/(liter/minut) = minuter."}, {"txt": "minuter", "ratt": true}, {"txt": "minuter/liter", "ratt": false, "kommentar": "V/q = (liter)/(liter/minut) = minuter."}]
+    "alternativ": [
+      {
+        "txt": "liter",
+        "ratt": false,
+        "kommentar": "Liter delat med liter per minut ger inte liter. Litrarna tar ut varandra."
+      },
+      {
+        "txt": "liter/minut",
+        "ratt": false,
+        "kommentar": "Det är enheten för flödet q, inte för V/q."
+      },
+      {
+        "txt": "minuter",
+        "ratt": true
+      },
+      {
+        "txt": "minuter/liter",
+        "ratt": false,
+        "kommentar": "Det är enheten för q/V upp och ned, alltså 1/q per liter. V/q blir minuter."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.34",
@@ -127419,7 +127442,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En patient ska få 15 mg av ett läkemedel per kg kroppsvikt i varje dos. Patienten väger 22 kg och lösningen innehåller 24 mg/ml. Under ett dygn får patienten högst få 60 mg per kg kroppsvikt. Bestäm volymen för en dos och det största antalet hela doser som får ges under ett dygn.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">En dos innehåller 15 · 22 = 330 mg och motsvarar</p><div class=\"facit-matte\">\\[\\frac{330}{24}=13{,}75\\, \\mathrm{ml}\\]</div></div></li><li><p>Dygnsgränsen i exemplet är 60 · 22 = 1 320 mg, vilket rymmer 1 320/330 = 4 doser.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En dos: 15 mg för varje kg</p><div class=\"facit-matte\">\\[15\\cdot22=330\\text{ mg}\\]</div></li><li><p class=\"facit-rubrik\">Volym = mängd / koncentration</p><div class=\"facit-matte\">\\[\\frac{330}{24}=13{,}75\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Dygnsgränsen: 60 mg för varje kg</p><div class=\"facit-matte\">\\[60\\cdot22=1\\,320\\text{ mg}\\]</div><div class=\"facit-matte\">\\[\\frac{1\\,320}{330}=4\\text{ doser}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En dos är 13,75 ml, och högst 4 doser får ges per dygn.</p></div>",
     "ledtrad": "<p>Jämför dos och dygnsgräns i samma enhet innan du räknar antalet.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -127435,7 +127458,10 @@ window.BANKMA1 = [
       4
     ],
     "självrättning": true,
-    "tolerans": 1e-10,
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -127447,13 +127473,14 @@ window.BANKMA1 = [
     ],
     "svarEnhet": [
       "ml",
-      null
+      "doser"
     ],
     "traningsniva": 3,
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.36",
@@ -127547,7 +127574,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>I ett laboratorium innehåller 6 ml av en homogen lösning 240 mg färgämne. Till ett försök behövs 300 mg färgämne. Bestäm den volym som behövs och hur många mg för mycket man får om man i stället tar 8 ml.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Koncentrationen är \\(240/6=40\\) mg/ml.</p></li><li><p>För 300 mg behövs \\(300/40=7,5\\) ml.</p></li><li><p>8 ml innehåller \\(8\\cdot40=320\\) mg, alltså <strong>20 mg för mycket</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koncentration = mängd / volym</p><div class=\"facit-matte\">\\[\\frac{240}{6}=40\\text{ mg/ml}\\]</div></li><li><p class=\"facit-rubrik\">Volym för 300 mg</p><div class=\"facit-matte\">\\[\\frac{300}{40}=7{,}5\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Mängden i 8 ml</p><div class=\"facit-matte\">\\[8\\cdot40=320\\text{ mg}\\]</div><div class=\"facit-matte\">\\[320-300=20\\text{ mg för mycket}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 ml behövs. Med 8 ml blir det 20 mg för mycket.</p></div>",
     "ledtrad": "<p>Hur mycket färgämne finns i en milliliter?</p>",
     "niva": "E",
     "poang": "2/0/0",
@@ -127562,7 +127589,10 @@ window.BANKMA1 = [
       20
     ],
     "självrättning": true,
-    "tolerans": 1e-10,
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -127580,7 +127610,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "7.38",
@@ -127644,10 +127675,10 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En pump tömmer en behållare med 500 ml i jämn takt, 80 ml per timme. Pumpen startar 09:00. Bestäm klockslaget när behållaren är tom och mängden som återstår 13:00.</p>",
+    "t": "<p>En infusionspump ger 500 ml vätska i jämn takt, 80 ml per timme. Pumpen startar klockan 09.00. När är påsen tom, och hur mycket är kvar klockan 13.00?</p>",
     "kgInstruktion": "Ange klockslagets timmar och minuter i varsitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tiden är 500/80 = 6,25 timmar = 6 timmar 15 minuter.</p></li><li><p>Behållaren är tom 15:15.</p></li><li><p>Klockan 13:00 har 4 timmar gått och 4 · 80 = 320 ml pumpats ut.</p></li><li><p>Kvar är 180 ml.</p></li></ol></div>",
-    "ledtrad": "<p>Hur stor del av en timme är 0,25 timmar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = volym / flöde</p><div class=\"facit-matte\">\\[t=\\frac{500}{80}=6{,}25\\text{ h}\\]</div><p>0,25 timme är 15 minuter, så tiden är 6 timmar och 15 minuter.</p></li><li><p class=\"facit-rubrik\">Klockslaget när påsen är tom</p><div class=\"facit-matte\">\\[09{:}00+6\\text{ h }15\\text{ min}=15{:}15\\]</div></li><li><p class=\"facit-rubrik\">Mängden kvar klockan 13.00</p><div class=\"facit-matte\">\\[500-4\\cdot80=180\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan 15.15. Klockan 13.00 är 180 ml kvar.</p></div>",
+    "ledtrad": "<p>Hur många minuter är 0,25 timme?</p>",
     "niva": "E",
     "poang": "2/0/0",
     "arbetsinsats": 2,
@@ -127683,7 +127714,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.40",
@@ -127695,7 +127727,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Ett färgrecept anger 10 gram färgämne per kilogram textil. Hur mycket färgämne behövs till 25 kg textil?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[10\\cdot25=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 g</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 g för varje kilogram</p><div class=\"facit-matte\">\\[10\\cdot25=250\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 g</p></div>",
     "ledtrad": "<p>Vad betyder mängden per kilogram när du har 25 kilogram?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -127714,7 +127746,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.41",
@@ -127726,7 +127759,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två modeller för förbrukad mängd är A = (a/150)V och B = cV/(c + 12). Här är V en positiv referensmängd, a tiden i månader och c samma tid i år, så a = 12c. Bestäm vid vilken positiv tid modellerna ger samma mängd. Undersök också vilken modell som ger störst mängd före respektive efter denna tid. Motivera för alla positiva c.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Skriv båda modellerna med c: A(c) = 0,08cV och</p><div class=\"facit-matte\">\\[B \\left(c\\right)=\\frac{c V}{c+12}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">För c &gt; 0 och V &gt; 0 får likheten divideras med cV: 0,08 = 1/(c + 12), så</p><div class=\"facit-matte\">\\[c=0{,}5\\]</div></div></li><li><p>Skillnaden är cV(0,08 − 1/(c + 12)).</p></li><li><p>Den är negativ för 0 &lt; c &lt; 0,5, noll vid 0,5 och positiv för c &gt; 0,5.</p></li><li><p>Vid c = 0 är båda noll, men detta ligger utanför den efterfrågade positiva domänen.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Har du omvandlat åldern till samma enhet och motiverat vilken modell som ger störst värde på båda sidor om skärningen?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv A med tiden i år: a = 12c</p><div class=\"facit-matte\">\\[A=\\frac{12c}{150}V=0{,}08cV\\]</div></li><li><p class=\"facit-rubrik\">Sätt A = B och dela med cV</p><div class=\"facit-matte\">\\[0{,}08cV=\\frac{cV}{c+12}\\]</div><div class=\"facit-matte\">\\[0{,}08=\\frac{1}{c+12}\\]</div><div class=\"facit-matte\">\\[c+12=12{,}5\\]</div><div class=\"facit-matte\">\\[c=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Jämför 0,08 med 1/(c + 12) före och efter c = 0,5</p><div class=\"facit-matte\">\\[A-B=cV\\left(0{,}08-\\frac{1}{c+12}\\right)\\]</div><p>För \\(0\\lt c\\lt 0{,}5\\) är \\(c+12\\lt 12{,}5\\), så \\(\\frac{1}{c+12}\\gt 0{,}08\\) och \\(A-B\\lt 0\\). Då ger B störst mängd. För \\(c\\gt 0{,}5\\) är \\(\\frac{1}{c+12}\\lt 0{,}08\\), så A ger störst mängd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellerna ger samma mängd vid c = 0,5 år (6 månader). Före dess ger B störst mängd och efter dess A.</p></div>",
     "ledtrad": "<p>Skriv först båda formlerna med samma tidsenhet. Vad får du dividera med när c och V är positiva?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -127745,7 +127778,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.42",
@@ -127890,8 +127924,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Vid en svetsning används 12 liter skyddsgas per minut. Varje fog tar 4 minuter. En flaska innehåller 10 000 liter användbar gas, men 10 % av denna mängd ska finnas kvar som reserv. Hur många hela fogar räcker gasen till? Antag att ingen gas förbrukas mellan fogarna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Till fogarna får 0,90 · 10 000 = 9 000 liter användas.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Varje fog kräver</p><div class=\"facit-matte\">\\[12\\cdot 4=48\\, \\mathrm{liter}\\]</div></div></li><li><p>9 000/48 = 187,5, så högst 187 hela fogar kan svetsas.</p></li><li><p>188 fogar skulle kräva 9 024 liter och ta av reserven.</p></li></ol></div>",
+    "t": "<p>Vid en svetsning används 12 liter skyddsgas per minut. Varje fog tar 4 minuter. En flaska innehåller 10 000 liter användbar gas, men 10 % av denna mängd ska finnas kvar som reserv. Hur många hela fogar räcker gasen till? Antag att ingen gas förbrukas mellan fogarna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gas som får användas: 90 % av flaskan</p><div class=\"facit-matte\">\\[0{,}90\\cdot10\\,000=9\\,000\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Gas per fog: flöde · tid</p><div class=\"facit-matte\">\\[12\\cdot4=48\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Antal fogar, avrundat nedåt</p><div class=\"facit-matte\">\\[\\frac{9\\,000}{48}=187{,}5\\]</div><p>188 fogar skulle kräva 9 024 liter och ta av reserven.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 187 fogar</p></div>",
     "ledtrad": "<p>Hur mycket gas får faktiskt användas, och måste antalet fogar vara ett heltal?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -127903,13 +127937,15 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 187,
     "självrättning": true,
-    "tolerans": 1e-10,
-    "svarFormat": "heltal",
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
     "traningsniva": 3,
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "svarEnhet": "fogar",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.46",
@@ -127921,7 +127957,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett 5 m långt rör kapas i bitar som är 40 cm långa. Bortse från material som försvinner i sågspåren. Hur många hela bitar får du och hur många centimeter blir över?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[5 m=500\\, \\mathrm{cm}\\]</div></div></li><li><p>Eftersom 500/40 = 12,5 får du 12 hela bitar.</p></li><li><p>Det blir 500 − 12 · 40 = 20 cm över.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet: 1 m = 100 cm</p><div class=\"facit-matte\">\\[5\\text{ m}=500\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Antal hela bitar</p><div class=\"facit-matte\">\\[\\frac{500}{40}=12{,}5\\]</div><p>Det blir 12 hela bitar.</p></li><li><p class=\"facit-rubrik\">Det som blir över</p><div class=\"facit-matte\">\\[500-12\\cdot40=20\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 bitar och 20 cm över</p></div>",
     "ledtrad": "<p>Kan en halv bit räknas som en hel bit av rätt längd?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -127936,7 +127972,10 @@ window.BANKMA1 = [
       20
     ],
     "självrättning": true,
-    "tolerans": 1e-10,
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -127947,14 +127986,15 @@ window.BANKMA1 = [
       "rest i cm"
     ],
     "svarEnhet": [
-      null,
+      "bitar",
       "cm"
     ],
     "traningsniva": 2,
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.47",
@@ -127966,7 +128006,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två punkter skiljer sig 120 cm i framåtriktningen, 40 cm i sidled och 30 cm i höjdled. Riktningarna är vinkelräta mot varandra. Bestäm den raka sträckan mellan punkterna.</p><span class=\"fig\"><svg width=\"430\" height=\"250\" viewBox=\"0 0 430 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ett rätblock där röret går från det främre nedre hörnet till det bakre övre hörnet\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"115.4\" y1=\"170.6\" x2=\"325.4\" y2=\"170.6\" stroke=\"#8A8285\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><line x1=\"115.4\" y1=\"170.6\" x2=\"115.4\" y2=\"118.1\" stroke=\"#8A8285\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><line x1=\"115.4\" y1=\"118.1\" x2=\"325.4\" y2=\"118.1\" stroke=\"#8A8285\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><line x1=\"72.0\" y1=\"200.0\" x2=\"282.0\" y2=\"200.0\" stroke=\"#8A8285\" stroke-width=\"1.6\"/><line x1=\"72.0\" y1=\"200.0\" x2=\"72.0\" y2=\"147.5\" stroke=\"#8A8285\" stroke-width=\"1.6\"/><line x1=\"72.0\" y1=\"147.5\" x2=\"282.0\" y2=\"147.5\" stroke=\"#8A8285\" stroke-width=\"1.6\"/><line x1=\"282.0\" y1=\"200.0\" x2=\"282.0\" y2=\"147.5\" stroke=\"#8A8285\" stroke-width=\"1.6\"/><line x1=\"282.0\" y1=\"200.0\" x2=\"325.4\" y2=\"170.6\" stroke=\"#8A8285\" stroke-width=\"1.6\"/><line x1=\"325.4\" y1=\"170.6\" x2=\"325.4\" y2=\"118.1\" stroke=\"#8A8285\" stroke-width=\"1.6\"/><line x1=\"282.0\" y1=\"147.5\" x2=\"325.4\" y2=\"118.1\" stroke=\"#8A8285\" stroke-width=\"1.6\"/><line x1=\"72.0\" y1=\"147.5\" x2=\"115.4\" y2=\"118.1\" stroke=\"#8A8285\" stroke-width=\"1.6\"/><line x1=\"72.0\" y1=\"200.0\" x2=\"282.0\" y2=\"200.0\" stroke=\"#315F91\" stroke-width=\"3.5\"/><line x1=\"282.0\" y1=\"200.0\" x2=\"325.4\" y2=\"170.6\" stroke=\"#3F7A55\" stroke-width=\"3.5\"/><line x1=\"325.4\" y1=\"170.6\" x2=\"325.4\" y2=\"118.1\" stroke=\"#B7791F\" stroke-width=\"3.5\"/><line x1=\"72.0\" y1=\"200.0\" x2=\"325.4\" y2=\"118.1\" stroke=\"#A6432F\" stroke-width=\"3.2\"/><text font-size=\"14.11\" x=\"177\" y=\"222\" text-anchor=\"middle\" fill=\"#315F91\" font-family=\"sans-serif\" font-weight=\"600\">120 cm framåt</text><text font-size=\"14.11\" x=\"312\" y=\"205\" fill=\"#3F7A55\" font-family=\"sans-serif\" font-weight=\"600\">40 cm i sidled</text><text font-size=\"14.11\" x=\"335\" y=\"148\" fill=\"#B7791F\" font-family=\"sans-serif\" font-weight=\"600\">30 cm uppåt</text><text x=\"205\" y=\"183\" fill=\"#A6432F\" font-family=\"sans-serif\" font-size=\"12.5\" font-weight=\"700\">L</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Sidoförskjutning och höjd ger</p><div class=\"facit-matte\">\\[\\sqrt{40^{2}+30^{2}}=50\\, \\mathrm{cm}\\]</div></div></li><li><p>Denna sträcka är vinkelrät mot framåtriktningen.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför är hela sträckan</p><div class=\"facit-matte\">\\[\\sqrt{120^{2}+50^{2}}=\\sqrt{16\\,900}=130\\, \\mathrm{cm}\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats i sidled och höjdled</p><div class=\"facit-matte\">\\[\\sqrt{40^2+30^2}=\\sqrt{2\\,500}=50\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Den sträckan är vinkelrät mot framåtriktningen</p><p>Sträckan på 50 cm och framåtriktningen på 120 cm blir kateter i en ny rätvinklig triangel.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats en gång till</p><div class=\"facit-matte\">\\[\\sqrt{120^2+50^2}=\\sqrt{16\\,900}=130\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 130 cm</p></div>",
     "ledtrad": "<p>Vilka två rätvinkliga trianglar kan hjälpa dig?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -127986,7 +128026,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.48",
@@ -127997,8 +128038,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Ett rörs fall anges som 1:n: röret sjunker 1 cm per n cm vågrät sträcka. Den vågräta sträckan är 10 m och höjdskillnaden är 15 cm. Bestäm n med en decimal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[10 m=1\\,000\\, \\mathrm{cm}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Förhållandet ger</p><div class=\"facit-matte\">\\[n=\\frac{1\\,000}{15}\\approx 66{,}7\\]</div></div></li><li><p>Fallet är alltså ungefär 1:66,7.</p></li></ol></div>",
+    "t": "<p>Ett rörs fall anges som 1:n. Det betyder att röret sjunker 1 cm för varje n cm vågrät sträcka. Den vågräta sträckan är 10 m och röret sjunker 15 cm. Bestäm n.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet: 1 m = 100 cm</p><div class=\"facit-matte\">\\[10\\text{ m}=1\\,000\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Hur många cm vågrätt per cm höjd</p><div class=\"facit-matte\">\\[n=\\frac{1\\,000}{15}\\approx66{,}7\\]</div></li><li><p class=\"facit-rubrik\">Fallet som förhållande</p><p>Fallet är ungefär 1:66,7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> n ≈ 66,7</p></div>",
     "ledtrad": "<p>Gör höjdskillnaden och den vågräta sträckan jämförbara genom samma enhet.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -128008,15 +128049,16 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 66.7,
+    "rättSvar": 66.66666666666667,
     "självrättning": true,
-    "tolerans": 1e-06,
+    "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.49",
@@ -128027,8 +128069,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Sex rörfogar ska svetsas. Varje fog är 0,35 m lång och kräver 45 g tråd per meter fog. I inköpsberäkningen läggs 15 % till den beräknade trådmängden. Bestäm inköpsmängden i gram, avrundad till en decimal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Den sammanlagda foglängden är</p><div class=\"facit-matte\">\\[6\\cdot 0{,}35=2{,}1\\, \\mathrm{m}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Grundmängden tråd är</p><div class=\"facit-matte\">\\[2{,}1\\cdot 45=94{,}5\\, \\mathrm{g}\\]</div></div></li><li><p>Med påslaget behövs 94,5 · 1,15 = 108,675 g, alltså 108,7 g.</p></li></ol></div>",
+    "t": "<p>Sex rörfogar ska svetsas. Varje fog är 0,35 m lång och kräver 45 g tråd per meter fog. Vid inköpet läggs 15 % till den beräknade trådmängden. Hur mycket tråd ska köpas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sammanlagd foglängd</p><div class=\"facit-matte\">\\[6\\cdot0{,}35=2{,}1\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Tråd: 45 g för varje meter</p><div class=\"facit-matte\">\\[2{,}1\\cdot45=94{,}5\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">15 % påslag: förändringsfaktor 1,15</p><div class=\"facit-matte\">\\[94{,}5\\cdot1{,}15=108{,}675\\approx108{,}7\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 108,7 g</p></div>",
     "ledtrad": "<p>Räkna först samman foglängden; påslaget gäller trådmängden.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -128038,16 +128080,17 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 108.7,
+    "rättSvar": 108.675,
     "självrättning": true,
-    "tolerans": 1e-06,
+    "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "svarEnhet": "g",
     "traningsniva": 2,
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.50",
@@ -128058,8 +128101,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En öppen behållare har invändiga måtten 1,2 m × 0,8 m × 0,5 m. Använd V = lbh för att bestämma volymen i liter. 1 m³ = 1 000 liter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[V=1{,}2\\cdot 0{,}8\\cdot 0{,}5=0{,}48\\, \\mathrm{m^3}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Det är</p><div class=\"facit-matte\">\\[0{,}48\\cdot 1\\,000=480\\, \\mathrm{liter}\\]</div></div></li></ol></div>",
+    "t": "<p>En öppen behållare har invändiga måtten 1,2 m × 0,8 m × 0,5 m. Använd V = lbh för att bestämma volymen i liter. 1 m³ = 1 000 liter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln: V = lbh</p><div class=\"facit-matte\">\\[V=1{,}2\\cdot0{,}8\\cdot0{,}5=0{,}48\\text{ m}^3\\]</div></li><li><p class=\"facit-rubrik\">1 m³ = 1 000 liter</p><div class=\"facit-matte\">\\[0{,}48\\cdot1\\,000=480\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 480 liter</p></div>",
     "ledtrad": "<p>Vilken enhet får volymen direkt när alla längder anges i meter?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -128078,7 +128121,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.51",
@@ -128089,9 +128133,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>En lösning innehåller 20 mg färgämne per ml. Hur stor volym innehåller 60 mg färgämne?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela den sökta mängden med mängden per ml</p><div class=\"facit-matte\">\\[\\frac{60}{20}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 ml</p></div>",
-    "ledtrad": "<p>Hur många portioner om 20 mg behövs?</p>",
+    "t": "<p>En hostmixtur innehåller 20 mg läkemedel per ml. Hur många ml motsvarar 60 mg?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym = mängd / koncentration</p><div class=\"facit-matte\">\\[\\frac{60}{20}=3\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 ml</p></div>",
+    "ledtrad": "<p>Varje ml innehåller 20 mg. Hur många ml behövs för 60 mg?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 1,
@@ -128109,7 +128153,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.52",
@@ -128121,7 +128166,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Dropphastigheten för ett dropp ges av D = dv/(60n), där d är droppar per ml, v volymen i ml och n tiden i timmar. Alla storheter är positiva. Volymen multipliceras med faktorn \\(k_v\\) och tiden med \\(k_n\\). Härled villkoret för oförändrad dropphastighet när d är oförändrat. Generalisera sedan när även d multipliceras med en faktor \\(k_d\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[D=\\frac{d v}{60 n}\\]</div></div></li><li><p>Om volymen blir \\(k_v\\) gånger så stor och tiden \\(k_n\\) gånger så lång blir den nya hastigheten \\((k_v/k_n)D\\).</p></li><li><div class=\"facit-berakning\"><p>För oförändrat D krävs alltså</p><div class=\"facit-matte\">\\[k_v=k_n\\].</div></div></li><li><p>En tredubblad tid kräver en tredubblad volym.</p></li><li><p>Om d också ändras med faktor \\(k_d\\) blir villkoret \\(k_d\\) · \\(k_v=k_n\\).</p></li><li><p>Detta följer direkt genom att dividera nya uttrycket med det gamla; alla faktorer är positiva.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Ger ditt villkor sambandet mellan alla tre förändringsfaktorerna och det särskilda fallet när d är konstant?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln: D = dv/(60n)</p><div class=\"facit-matte\">\\[D=\\frac{dv}{60n}\\]</div></li><li><p class=\"facit-rubrik\">Ny hastighet när volymen och tiden ändras</p><div class=\"facit-matte\">\\[D_{\\text{ny}}=\\frac{d\\cdot k_v v}{60\\cdot k_n n}\\]</div><div class=\"facit-matte\">\\[D_{\\text{ny}}=\\frac{k_v}{k_n}\\cdot D\\]</div></li><li><p class=\"facit-rubrik\">Oförändrad hastighet kräver att kvoten är 1</p><div class=\"facit-matte\">\\[\\frac{k_v}{k_n}=1\\;\\Leftrightarrow\\;k_v=k_n\\]</div><p>Om tiden till exempel tredubblas måste volymen också tredubblas.</p></li><li><p class=\"facit-rubrik\">Även d ändras med faktorn k_d</p><div class=\"facit-matte\">\\[D_{\\text{ny}}=\\frac{k_d k_v}{k_n}\\cdot D\\]</div><div class=\"facit-matte\">\\[k_d\\cdot k_v=k_n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k_v=k_n\\) när d är oförändrat. Allmänt gäller \\(k_d\\cdot k_v=k_n\\).</p></div>",
     "ledtrad": "<p>Jämför den nya hastigheten med den gamla som en kvot.</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -128140,7 +128185,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.53",
@@ -128151,8 +128197,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Ett laboratorieaggregat ger 20 droppar per ml. Flödet är 90 ml per timme. Hur många droppar per minut blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Droppar per timme</p><div class=\"facit-matte\">\\[90\\cdot20=1\\,800\\]</div></li><li><p class=\"facit-rubrik\">Dela med 60 minuter</p><div class=\"facit-matte\">\\[\\frac{1\\,800}{60}=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 droppar per minut</p></div>",
+    "t": "<p>Ett dropp ger 20 droppar per ml. Det ska ge 90 ml per timme. Hur många droppar per minut blir det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Droppar per timme: 20 droppar för varje ml</p><div class=\"facit-matte\">\\[90\\cdot20=1\\,800\\text{ droppar/h}\\]</div></li><li><p class=\"facit-rubrik\">En timme är 60 minuter</p><div class=\"facit-matte\">\\[\\frac{1\\,800}{60}=30\\text{ droppar/min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 droppar per minut</p></div>",
     "ledtrad": "<p>Byt både volymenheten och tidsenheten.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -128171,7 +128217,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.54",
@@ -128182,10 +128229,10 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En pump ska tömma 1 000 ml. De första 3 timmarna är flödet 150 ml/timme och därefter 100 ml/timme. Den startar 07:30. Vid vilket klockslag är den klar?</p>",
+    "t": "<p>Ett dropp med 1 000 ml startar klockan 07.30. De första 3 timmarna ges 150 ml per timme och därefter 100 ml per timme. När är droppet klart?</p>",
     "kgInstruktion": "Ange timmar och minuter i varsitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Först pumpas</p><div class=\"facit-matte\">\\[3\\cdot 150=450 m l u t\\]</div></div></li><li><p>De återstående 550 ml tar 550/100 = 5,5 timmar.</p></li><li><p>Total tid är 8,5 timmar, alltså 8 timmar 30 minuter.</p></li><li><p>Sluttiden blir 16:00.</p></li></ol></div>",
-    "ledtrad": "<p>Hur mycket finns kvar när flödet ändras?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym = flöde · tid under de första 3 timmarna</p><div class=\"facit-matte\">\\[150\\cdot3=450\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Det som återstår går med 100 ml/h</p><div class=\"facit-matte\">\\[\\frac{1\\,000-450}{100}=\\frac{550}{100}=5{,}5\\text{ h}\\]</div></li><li><p class=\"facit-rubrik\">Total tid och sluttid</p><div class=\"facit-matte\">\\[3+5{,}5=8{,}5\\text{ h}=8\\text{ h }30\\text{ min}\\]</div><div class=\"facit-matte\">\\[07{:}30+8\\text{ h }30\\text{ min}=16{:}00\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Klockan 16.00.</p></div>",
+    "ledtrad": "<p>Hur mycket är kvar när hastigheten ändras?</p>",
     "niva": "E",
     "poang": "2/0/0",
     "arbetsinsats": 2,
@@ -128213,7 +128260,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.55",
@@ -128224,8 +128272,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En pump ska tömma 1 000 ml jämnt under 8 timmar. Efter 3 timmar har den i stället tömt 400 ml. Vilket konstant flöde under återstående tid gör att den blir klar vid den ursprungliga sluttiden? Svara i ml/timme.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Återstående volym är</p><div class=\"facit-matte\">\\[1\\,000-400=600\\, \\mathrm{ml}\\]</div></div></li><li><p>Återstående tid är 8 − 3 = 5 timmar.</p></li><li><p>Det nya flödet ska vara 600/5 = 120 ml/timme.</p></li></ol></div>",
+    "t": "<p>Ett dropp med 1 000 ml ska ges under 8 timmar. Efter 3 timmar har bara 400 ml runnit in. Vilken jämn hastighet behövs resten av tiden för att droppet ska bli klart i tid?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som återstår</p><div class=\"facit-matte\">\\[1\\,000-400=600\\text{ ml}\\]</div><div class=\"facit-matte\">\\[8-3=5\\text{ h}\\]</div></li><li><p class=\"facit-rubrik\">Flöde = volym / tid</p><div class=\"facit-matte\">\\[\\frac{600}{5}=120\\text{ ml/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 ml per timme</p></div>",
     "ledtrad": "<p>Vilken tid och vilken volym återstår nu?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -128244,7 +128292,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.56",
@@ -128256,7 +128305,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En patient ska få 375 mg av ett läkemedel. Tabletterna innehåller 250 mg vardera och kan delas mitt itu. Hur många tabletter ska patienten få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: 1,5 tabletter. 375/250 = 1,5. En hel och en halv tablett innehåller 250 + 125 = 375 mg.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal tabletter = dos / mängd per tablett</p><div class=\"facit-matte\">\\[\\frac{375}{250}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: en hel och en halv tablett</p><div class=\"facit-matte\">\\[250+125=375\\text{ mg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 tabletter</p></div>",
     "ledtrad": "<p>Hur mycket innehåller en halv tablett?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -128274,7 +128323,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesformler"
     ],
-    "alternativ": [{"txt": "0,75 tabletter", "ratt": false, "kommentar": "375/250 = 1,5, inte 0,75."}, {"txt": "1,25 tabletter", "ratt": false, "kommentar": "375/250 = 1,5, inte 1,25."}, {"txt": "2,5 tabletter", "ratt": false, "kommentar": "375/250 = 1,5, inte 2,5."}, {"txt": "1,5 tabletter", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "0,75 tabletter",
+        "ratt": false,
+        "kommentar": "0,75 tablett innehåller bara 187,5 mg, alltså hälften av dosen."
+      },
+      {
+        "txt": "1,25 tabletter",
+        "ratt": false,
+        "kommentar": "1,25 tabletter innehåller 312,5 mg, och tabletterna kan bara delas mitt itu."
+      },
+      {
+        "txt": "2,5 tabletter",
+        "ratt": false,
+        "kommentar": "2,5 tabletter innehåller 625 mg, vilket är för mycket."
+      },
+      {
+        "txt": "1,5 tabletter",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.57",
@@ -128378,9 +128448,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Ett cylindriskt rör är 12 m långt och har innerdiametern 32 mm. Volymen är V = πr²h. Bestäm hur många liter röret rymmer. 1 m³ = 1 000 liter.</p>",
-    "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Radien är</p><div class=\"facit-matte\">\\[16 m m=0{,}016\\, \\mathrm{m}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Volymen är</p><div class=\"facit-matte\">\\[\\pi\\cdot 0{,}016^{2}\\cdot 12\\cdot 1\\,000\\approx 9{,}65097\\, \\mathrm{liter}\\]</div></div></li><li><p>Röret rymmer 9,65 liter.</p></li></ol></div>",
+    "t": "<p>Ett cylindriskt rör är 12 m långt och har innerdiametern 32 mm. Volymen är V = πr²h. Bestäm hur många liter röret rymmer. 1 m³ = 1 000 liter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien i meter</p><div class=\"facit-matte\">\\[r=\\frac{32}{2}=16\\text{ mm}=0{,}016\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Formeln: V = πr²h</p><div class=\"facit-matte\">\\[V=\\pi\\cdot0{,}016^2\\cdot12\\approx0{,}009\\,651\\text{ m}^3\\]</div></li><li><p class=\"facit-rubrik\">1 m³ = 1 000 liter</p><div class=\"facit-matte\">\\[0{,}009\\,651\\cdot1\\,000\\approx9{,}65\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 9,65 liter</p></div>",
     "ledtrad": "<p>Radien är inte samma mått som diametern. Välj sedan en gemensam längdenhet.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -128390,16 +128459,17 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 9.65,
+    "rättSvar": 9.650972631827845,
     "självrättning": true,
-    "tolerans": 1e-06,
+    "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "svarEnhet": "liter",
     "traningsniva": 2,
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.60",
@@ -128410,9 +128480,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": false,
-    "t": "<p>En tom tank rymmer 600 liter och fylls med 20 liter per minut. Hur många minuter tar det att fylla den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym delad med flöde</p><div class=\"facit-matte\">\\[\\frac{600}{20}=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 minuter</p></div>",
-    "ledtrad": "<p>Hur många portioner om 20 liter behöver fyllas på?</p>",
+    "t": "<p>En tom regnvattentank rymmer 600 liter. Den fylls med en slang som ger 20 liter per minut. Hur många minuter tar det att fylla tanken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = volym / flöde</p><div class=\"facit-matte\">\\[t=\\frac{600}{20}=30\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 minuter</p></div>",
+    "ledtrad": "<p>Hur många gånger ryms 20 liter i 600 liter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 1,
@@ -128430,7 +128500,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.61",
@@ -128441,8 +128512,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Ett rör med ytterdiametern 60 mm och längden 25 m ska isoleras. Mantelytan ges av A = πdh. Materialet kostar 340 kr per m² och inköpsmängden ska vara 10 % större än mantelytan. Bestäm kostnaden, avrundad till hela kronor. Behåll full precision under beräkningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Diametern är 0,060 m.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Mantelytan är</p><div class=\"facit-matte\">\\[\\pi\\cdot 0{,}060\\cdot 25=1{,}5 \\pi m^{2}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kostnaden blir</p><div class=\"facit-matte\">\\[1{,}5 \\pi\\cdot 1{,}10\\cdot 340=561 \\pi\\approx 1\\,762{,}433 k r\\]</div></div></li></ol><p class=\"facit-svar\">Svaret är 1 762 kr.</p></div>",
+    "t": "<p>Ett rör med ytterdiametern 60 mm och längden 25 m ska isoleras. Mantelytan ges av A = πdh. Materialet kostar 340 kr per m², och man köper 10 % mer material än mantelytan. Vad kostar materialet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln: A = πdh</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}060\\cdot25\\approx4{,}712\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">10 % mer material</p><div class=\"facit-matte\">\\[1{,}10\\cdot4{,}712\\approx5{,}184\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = yta · pris per m²</p><div class=\"facit-matte\">\\[5{,}184\\cdot340\\approx1\\,762\\text{ kr}\\]</div><p>Räknat utan avrundning blir det \\(561\\pi\\approx1\\,762{,}43\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 1 762 kr</p></div>",
     "ledtrad": "<p>Vilken enhet behöver diametern ha när priset gäller kvadratmeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -128452,16 +128523,17 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 1762,
+    "rättSvar": 1762.433478663874,
     "självrättning": true,
-    "tolerans": 1e-06,
+    "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
     "traningsniva": 2,
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.62",
@@ -128546,7 +128618,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett snett stag är hypotenusan i en rätvinklig triangel med kateterna 30 cm och 40 cm. Använd c = √(a² + b²) för att bestämma stagets längd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[c=\\sqrt{30^2+40^2}=\\sqrt{2\\,500}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: c = √(a² + b²)</p><div class=\"facit-matte\">\\[c=\\sqrt{30^2+40^2}=\\sqrt{900+1\\,600}\\]</div><div class=\"facit-matte\">\\[c=\\sqrt{2\\,500}=50\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 cm</p></div>",
     "ledtrad": "<p>De två kateterna kvadreras var för sig.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -128565,7 +128637,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.64",
@@ -128577,7 +128650,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rördragning ska förskjutas 45 cm i sidled. Snedröret bildar vinkeln θ med den ursprungliga riktningen, där 0° &lt; θ &lt; 90°. Bortse från böjarnas längd. Jämför snedlängden och utrymmet i längdled för 30° och 45°. Bestäm sedan alla tillåtna vinklar om utrymmet i längdled får vara högst 50 cm. Visa hur du kommer fram till villkoret.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förskjutningen 45 cm är motstående katet till vinkeln \\(\\theta\\).</p></li><li><p>Därför är snedlängden \\(d=45/\\sin\\theta\\) och utrymmet i längdled \\(u=45/\\tan\\theta\\).</p></li><li><p>Vid 30°: \\(d=90\\) cm och \\(u\\approx77{,}9\\) cm.</p></li><li><p>Vid 45°: \\(d\\approx63{,}6\\) cm och \\(u=45\\) cm.</p></li><li><p>Villkoret \\(u\\le50\\) ger \\(45/\\tan\\theta\\le50\\), alltså \\(\\tan\\theta\\ge0{,}9\\).</p></li><li><p>Eftersom tangens är växande för \\(0^\\circ&lt;\\theta&lt;90^\\circ\\) blir</p></li><li><p><strong>\\(\\arctan(0,9)\\le\\theta&lt;90^\\circ\\)</strong>, det vill säga ungefär \\(41{,}99^\\circ\\le\\theta&lt;90^\\circ\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förskjutningen är motstående katet till θ</p><p>Snedröret är hypotenusan, och utrymmet i längdled är den närliggande kateten.</p></li><li><p class=\"facit-rubrik\">Sinus och tangens ger snedlängd och utrymme</p><div class=\"facit-matte\">\\[\\sin\\theta=\\frac{45}{d}\\;\\Rightarrow\\;d=\\frac{45}{\\sin\\theta}\\]</div><div class=\"facit-matte\">\\[\\tan\\theta=\\frac{45}{u}\\;\\Rightarrow\\;u=\\frac{45}{\\tan\\theta}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln 30°</p><div class=\"facit-matte\">\\[d=\\frac{45}{\\sin30^\\circ}=90\\text{ cm}\\]</div><div class=\"facit-matte\">\\[u=\\frac{45}{\\tan30^\\circ}\\approx77{,}9\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln 45°</p><div class=\"facit-matte\">\\[d=\\frac{45}{\\sin45^\\circ}\\approx63{,}6\\text{ cm}\\]</div><div class=\"facit-matte\">\\[u=\\frac{45}{\\tan45^\\circ}=45\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Villkoret u ≤ 50 ger en undre gräns för θ</p><div class=\"facit-matte\">\\[\\frac{45}{\\tan\\theta}\\le50\\]</div><div class=\"facit-matte\">\\[\\tan\\theta\\ge0{,}9\\]</div><div class=\"facit-matte\">\\[\\theta\\ge\\tan^{-1}0{,}9\\approx42{,}0^\\circ\\]</div><p>Tangens växer när vinkeln växer, så alla vinklar från 42,0° upp till 90° fungerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid 30°: 90 cm och 77,9 cm. Vid 45°: 63,6 cm och 45 cm. Tillåtna vinklar: ungefär 42,0° ≤ θ &lt; 90°.</p></div>",
     "ledtrad": "<p>Skriv både snedlängd och vågrätt utrymme med hjälp av förskjutningen och vinkeln.</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -128596,7 +128669,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.65",
@@ -128608,7 +128682,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Fall 1:100 betyder här 1 cm höjdminskning per 100 cm vågrät sträcka. Hur många centimeter sjunker ett rör längs en vågrät sträcka på 6 m?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[6\\ \\mathrm m=600\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">1 cm per 100 cm</p><div class=\"facit-matte\">\\[\\frac{600}{100}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet: 1 m = 100 cm</p><div class=\"facit-matte\">\\[6\\text{ m}=600\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">1 cm för varje 100 cm</p><div class=\"facit-matte\">\\[\\frac{600}{100}=6\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 cm</p></div>",
     "ledtrad": "<p>Uttryck den vågräta sträckan i centimeter.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -128627,7 +128701,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.66",
@@ -128955,9 +129030,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Använd modellen E = 1,16VΔT Wh för uppvärmning av vatten, där V är liter och ΔT temperaturökningen i °C. Ett hushåll värmer 150 liter från 10 °C till 55 °C. Elen kostar 2,10 kr/kWh. Bortse från värmeförluster. a) Bestäm temperaturökningen. b) Bestäm energin i kWh. c) Bestäm kostnaden i kronor med två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[\\Delta T=55-10=45\\, {}^\\circ\\mathrm{C}\\]</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>E = 1,16 · 150 · 45 = 7 830 Wh = 7,83 kWh.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kostnaden är 7,83 · 2,10 = 16,443 kr, alltså 16,44 kr.</p></li></ol></div></div></div>",
-    "ledtrad": "<p>Formeln använder temperaturökningen. Vilken energi-enhet gäller priset?</p>",
+    "t": "<p>Energin som går åt för att värma vatten kan beräknas med \\(E=1{,}16\\cdot V\\cdot\\Delta T\\) Wh, där \\(V\\) är volymen i liter och \\(\\Delta T\\) temperaturökningen i °C. Ett hushåll värmer 150 liter vatten från 10 °C till 55 °C. Elen kostar 2,10 kr/kWh. Bortse från värmeförluster.</p><p>a) Hur stor är temperaturökningen?<br>b) Hur många kWh går åt?<br>c) Vad kostar uppvärmningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Temperaturökning = sluttemperatur − starttemperatur</p><div class=\"facit-matte\">\\[\\Delta T=55-10=45\\text{ °C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 °C</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln: E = 1,16 · V · ΔT</p><div class=\"facit-matte\">\\[E=1{,}16\\cdot150\\cdot45=7\\,830\\text{ Wh}\\]</div></li><li><p class=\"facit-rubrik\">1 kWh = 1 000 Wh</p><div class=\"facit-matte\">\\[7\\,830\\text{ Wh}=7{,}83\\text{ kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,83 kWh</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad = energi · pris per kWh</p><div class=\"facit-matte\">\\[7{,}83\\cdot2{,}10\\approx16{,}44\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 16,44 kr</p></div></div></div></div>",
+    "ledtrad": "<p>Formeln använder temperaturökningen, och priset gäller kWh.</p>",
     "niva": "E",
     "poang": "3/0/0",
     "arbetsinsats": 2,
@@ -128969,13 +129044,13 @@ window.BANKMA1 = [
     "rättSvar": [
       45,
       7.83,
-      16.44
+      16.443
     ],
     "självrättning": true,
     "tolerans": [
-      1e-10,
-      1e-10,
-      1e-06
+      1e-09,
+      1e-09,
+      1e-09
     ],
     "svarFormat": [
       "numeriskt",
@@ -128999,38 +129074,39 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Använd modellen E = 1,16VΔT Wh för uppvärmning av vatten, där V är liter och ΔT temperaturökningen i °C. Ett hushåll värmer 150 liter från 10 °C till 55 °C. Elen kostar 2,10 kr/kWh. Bortse från värmeförluster.<p>Bestäm temperaturökningen.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[\\Delta T=55-10=45\\, {}^\\circ\\mathrm{C}\\]</div></div></li></ol></div>",
+        "t": "<p>Energin som går åt för att värma vatten kan beräknas med \\(E=1{,}16\\cdot V\\cdot\\Delta T\\) Wh, där \\(V\\) är volymen i liter och \\(\\Delta T\\) temperaturökningen i °C. Ett hushåll värmer 150 liter vatten från 10 °C till 55 °C. Elen kostar 2,10 kr/kWh. Bortse från värmeförluster.</p><p>Hur stor är temperaturökningen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Temperaturökning = sluttemperatur − starttemperatur</p><div class=\"facit-matte\">\\[\\Delta T=55-10=45\\text{ °C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 °C</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Formeln använder temperaturökningen. Vilken energi-enhet gäller priset?</p>",
+        "ledtrad": "<p>Hur många grader stiger temperaturen?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Använd modellen E = 1,16VΔT Wh för uppvärmning av vatten, där V är liter och ΔT temperaturökningen i °C. Ett hushåll värmer 150 liter från 10 °C till 55 °C. Elen kostar 2,10 kr/kWh. Bortse från värmeförluster.<p>Bestäm energin i kWh.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>E = 1,16 · 150 · 45 = 7 830 Wh = 7,83 kWh.</p></li></ol></div>",
+        "t": "<p>Energin som går åt för att värma vatten kan beräknas med \\(E=1{,}16\\cdot V\\cdot\\Delta T\\) Wh, där \\(V\\) är volymen i liter och \\(\\Delta T\\) temperaturökningen i °C. Ett hushåll värmer 150 liter vatten från 10 °C till 55 °C. Elen kostar 2,10 kr/kWh. Bortse från värmeförluster.</p><p>Hur många kWh går åt?</p><p><em>Temperaturökningen är 45 °C.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln: E = 1,16 · V · ΔT</p><div class=\"facit-matte\">\\[E=1{,}16\\cdot150\\cdot45=7\\,830\\text{ Wh}\\]</div></li><li><p class=\"facit-rubrik\">1 kWh = 1 000 Wh</p><div class=\"facit-matte\">\\[7\\,830\\text{ Wh}=7{,}83\\text{ kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,83 kWh</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Formeln använder temperaturökningen. Vilken energi-enhet gäller priset?</p>",
+        "ledtrad": "<p>Sätt in V och ΔT i formeln. Svaret blir i Wh.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Använd modellen E = 1,16VΔT Wh för uppvärmning av vatten, där V är liter och ΔT temperaturökningen i °C. Ett hushåll värmer 150 liter från 10 °C till 55 °C. Elen kostar 2,10 kr/kWh. Bortse från värmeförluster.<p>Bestäm kostnaden i kronor med två decimaler.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kostnaden är 7,83 · 2,10 = 16,443 kr, alltså 16,44 kr.</p></li></ol></div>",
+        "t": "<p>Energin som går åt för att värma vatten kan beräknas med \\(E=1{,}16\\cdot V\\cdot\\Delta T\\) Wh, där \\(V\\) är volymen i liter och \\(\\Delta T\\) temperaturökningen i °C. Ett hushåll värmer 150 liter vatten från 10 °C till 55 °C. Elen kostar 2,10 kr/kWh. Bortse från värmeförluster.</p><p>Vad kostar uppvärmningen?</p><p><em>Energin är 7,83 kWh.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad = energi · pris per kWh</p><div class=\"facit-matte\">\\[7{,}83\\cdot2{,}10\\approx16{,}44\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 16,44 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Formeln använder temperaturökningen. Vilken energi-enhet gäller priset?</p>",
+        "ledtrad": "<p>Priset gäller en kWh.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.74",
@@ -129165,7 +129241,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två färglösningar innehåller samma ämne. A har koncentrationen 40 mg/ml och B 25 mg/ml. Till ett försök behövs 100 mg. Hur mycket större volym behövs av B än av A?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">A kräver 100/40 = 2,5 ml och B kräver</p><div class=\"facit-matte\">\\[\\frac{100}{25}=4\\, \\mathrm{ml}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Skillnaden är</p><div class=\"facit-matte\">\\[4-2{,}5=1{,}5\\, \\mathrm{ml}\\]</div></div></li><li><p>Lägre koncentration kräver större volym för samma mängd ämne.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym = mängd / koncentration för A</p><div class=\"facit-matte\">\\[\\frac{100}{40}=2{,}5\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Volym för B</p><div class=\"facit-matte\">\\[\\frac{100}{25}=4\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[4-2{,}5=1{,}5\\text{ ml}\\]</div><p>Lägre koncentration kräver större volym för samma mängd ämne.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 ml</p></div>",
     "ledtrad": "<p>Jämför volymer som innehåller samma mängd ämne.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -129184,7 +129260,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.77",
@@ -129196,7 +129273,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>5 ml färglösning med koncentrationen 100 mg/ml späds till totalvolymen 50 ml. Ur den väl blandade lösningen tas 5 ml, som späds till totalvolymen 25 ml. Bestäm slutkoncentrationen i mg/ml. Antag att inget färgämne förloras.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första lösningen innehåller 5 · 100 = 500 mg på 50 ml, alltså 10 mg/ml.</p></li><li><p>Uttaget på 5 ml innehåller 50 mg.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Efter nästa spädning är koncentrationen</p><div class=\"facit-matte\">\\[\\frac{50}{25}=\\frac{2 m g}{m} l\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden färgämne från början</p><div class=\"facit-matte\">\\[5\\cdot100=500\\text{ mg}\\]</div></li><li><p class=\"facit-rubrik\">Koncentration efter första spädningen</p><div class=\"facit-matte\">\\[\\frac{500}{50}=10\\text{ mg/ml}\\]</div></li><li><p class=\"facit-rubrik\">Mängden i provet på 5 ml</p><div class=\"facit-matte\">\\[5\\cdot10=50\\text{ mg}\\]</div></li><li><p class=\"facit-rubrik\">Koncentration efter andra spädningen</p><div class=\"facit-matte\">\\[\\frac{50}{25}=2\\text{ mg/ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 mg/ml</p></div>",
     "ledtrad": "<p>Skilj mellan mängden ämne i hela lösningen och mängden i det uttagna provet.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -129215,7 +129292,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.78",
@@ -129226,8 +129304,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En behållare med 500 ml ska tömmas jämnt på 4 timmar. Vilket flöde behövs i ml/timme?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volym delad med tid</p><div class=\"facit-matte\">\\[\\frac{500}{4}=125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 125 ml per timme</p></div>",
+    "t": "<p>En sondmatningspump ska ge 500 ml näringslösning jämnt under 4 timmar. Vilken hastighet ska pumpen ställas på, i ml per timme?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flöde = volym / tid</p><div class=\"facit-matte\">\\[\\frac{500}{4}=125\\text{ ml/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 125 ml per timme</p></div>",
     "ledtrad": "<p>Fördela volymen jämnt på de fyra timmarna.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -129246,7 +129324,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.79",
@@ -129300,7 +129379,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En homogen lösning har volymen V ml och koncentrationen c mg/ml, där V och c är positiva. Man tillsätter x ml rent lösningsmedel. Antag att volymerna kan adderas och att inget ämne förloras. Härled hur mycket som ska tillsättas för att koncentrationen ska bli k gånger den ursprungliga, där 0 &lt; k &lt; 1. Tolka formeln när k = 1/2 respektive k = 1/10.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från början finns cV mg ämne.</p></li><li><p>När x ml rent lösningsmedel tillsätts blir koncentrationen cV/(V + x).</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Villkoret cV/(V + x) = kc ger V/(V + x) = k, så</p><div class=\"facit-matte\">\\[x=V \\left(\\frac{1}{k}-1\\right)\\]</div></div></li><li><p>För 0 &lt; k &lt; 1 är x positivt.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Om k = 1/2 krävs</p><div class=\"facit-matte\">\\[x=V\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Om k = 1/10 krävs</p><div class=\"facit-matte\">\\[x=9 V\\]</div></div></li><li><p>Exempelvis ger en totalvolym som är tio gånger ursprungsvolymen en tiondel av koncentrationen.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Bygger din härledning på bevarad mängd ämne och fungerar formeln för båda efterfrågade utspädningarna?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden ämne ändras inte</p><div class=\"facit-matte\">\\[m=cV\\]</div></li><li><p class=\"facit-rubrik\">Ny koncentration med totalvolymen V + x</p><div class=\"facit-matte\">\\[c_{\\text{ny}}=\\frac{cV}{V+x}\\]</div></li><li><p class=\"facit-rubrik\">Sätt den nya koncentrationen till kc och lös ut x</p><div class=\"facit-matte\">\\[\\frac{cV}{V+x}=kc\\]</div><div class=\"facit-matte\">\\[V=k(V+x)\\]</div><div class=\"facit-matte\">\\[x=\\frac{V-kV}{k}=V\\left(\\frac{1}{k}-1\\right)\\]</div><p>Eftersom \\(0\\lt k\\lt 1\\) är \\(1/k\\gt 1\\), så \\(x\\) blir positivt.</p></li><li><p class=\"facit-rubrik\">Tolka formeln för k = 1/2 och k = 1/10</p><div class=\"facit-matte\">\\[k=\\tfrac12:\\quad x=V(2-1)=V\\]</div><div class=\"facit-matte\">\\[k=\\tfrac{1}{10}:\\quad x=V(10-1)=9V\\]</div><p>För halva koncentrationen tillsätter man lika mycket lösningsmedel som man har lösning. För en tiondel tillsätter man nio gånger så mycket, så att totalvolymen blir tio gånger så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=V\\left(\\frac{1}{k}-1\\right)\\). Halva koncentrationen kräver \\(x=V\\) och en tiondel kräver \\(x=9V\\).</p></div>",
     "ledtrad": "<p>Vilken mängd är oförändrad under spädningen, och vad blir totalvolymen?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -129319,7 +129398,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.81",
@@ -129424,8 +129504,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Elektrisk effekt ges av P = UI. Spänningen är 230 V och effekten 1 150 W. Bestäm strömmen I i ampere.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[I=\\frac{P}{U}=\\frac{1\\,150}{230}=5\\, \\mathrm{A}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[230\\cdot 5=1\\,150\\, \\mathrm{W}\\]</div></div></li></ol></div>",
+    "t": "<p>Elektrisk effekt ges av P = UI. Spänningen är 230 V och effekten 1 150 W. Bestäm strömmen I i ampere.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln: P = UI, lös ut I</p><div class=\"facit-matte\">\\[I=\\frac{P}{U}=\\frac{1\\,150}{230}=5\\text{ A}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[230\\cdot5=1\\,150\\text{ W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 A</p></div>",
     "ledtrad": "<p>Vilken operation får I att stå ensamt?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -129444,7 +129524,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.84",
@@ -129523,10 +129604,10 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En tom tank rymmer 800 liter och fylls med 12 liter per minut. Bestäm fylltiden i hela minuter och återstående sekunder.</p>",
+    "t": "<p>Ett tomt utomhusspa rymmer 800 liter och fylls med 12 liter per minut. Bestäm fylltiden i hela minuter och återstående sekunder.</p>",
     "kgInstruktion": "Ange minuterna och sekunderna i varsitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter 66 minuter har 66 · 12 = 792 liter fyllts på.</p></li><li><p>De sista 8 litrarna tar 8/12 minut = 40 sekunder.</p></li><li><p>Fylltiden är 66 minuter 40 sekunder.</p></li></ol></div>",
-    "ledtrad": "<p>Hur många sekunder motsvarar den kvarvarande delen av en minut?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = volym / flöde</p><div class=\"facit-matte\">\\[t=\\frac{800}{12}=66{,}66\\ldots\\text{ min}\\]</div><p>Det är 66 hela minuter och en del av en minut.</p></li><li><p class=\"facit-rubrik\">Det som återstår efter 66 minuter</p><div class=\"facit-matte\">\\[800-66\\cdot12=800-792=8\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">8 liter tar 8/12 minut</p><div class=\"facit-matte\">\\[\\frac{8}{12}\\cdot60=40\\text{ s}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66 minuter och 40 sekunder</p></div>",
+    "ledtrad": "<p>Hur många sekunder är 0,66… minut?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "arbetsinsats": 2,
@@ -129558,7 +129639,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.86",
@@ -129570,8 +129652,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Två vågräta rör ligger parallellt men förskjutna 60 cm i höjdled. De ska kopplas ihop med ett snedställt rör via två böjar på \\(45^\\circ\\). Figuren visar den räta triangel som bildas.</p><p>a) Vilken av triangelns sidor motsvarar förskjutningen 60 cm?<br>b) Bestäm längden på det snedställda röret.<br>c) Förklara varför den vågräta sträckan också blir 60 cm när böjarna är \\(45^\\circ\\).</p><span class=\"fig smal\"><svg width=\"360\" height=\"262\" viewBox=\"0 0 360 262\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rätvinklig triangel där den lodräta kateten är 60 cm och vinkeln vid basen är 45 grader\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"260\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"46.0,216.0 216.0,216.0 216.0,46.0\" fill=\"#F7F5F3\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"203.0,216.0 203.0,203.0 216.0,203.0\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"131.0\" y=\"237.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">vågrät sträcka</text><text x=\"226.0\" y=\"136.0\" font-family=\"sans-serif\" font-size=\"13\">60 cm</text><text x=\"115.0\" y=\"125.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">snedrör</text><path d=\"M 72.0 216.0 A 26 26 0 0 0 64.4 197.6\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"81.0\" y=\"208.0\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">45°</text></svg></span>",
-    "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den lodräta kateten motsvarar 60 cm.</p></li><li><p>Triangelns andra spetsiga vinkel är också 45°, eftersom vinkelsumman är 180°.</p></li><li><p>De lika vinklarna ger lika långa kateter, alltså är även den vågräta sträckan 60 cm.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Snedröret har längden</p><div class=\"facit-matte\">\\[\\sqrt{60^{2}+60^{2}}=60 \\sqrt{2}\\approx 84{,}85\\, \\mathrm{cm}\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Förskjutningen är den lodräta kateten</p><p>Höjdskillnaden på 60 cm är triangelns lodräta sida.</p></li><li><p class=\"facit-rubrik\">c) Båda spetsiga vinklarna är 45°</p><p>Vinkelsumman är 180°, så den tredje vinkeln är 180° − 90° − 45° = 45°. Lika stora vinklar ger lika långa kateter, så den vågräta sträckan är också 60 cm.</p></li><li><p class=\"facit-rubrik\">b) Pythagoras sats: c² = a² + b²</p><div class=\"facit-matte\">\\[c=\\sqrt{60^2+60^2}=60\\sqrt{2}\\approx84{,}85\\text{ cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Den lodräta kateten.  b) Ungefär 85 cm.  c) Båda spetsiga vinklarna är 45°, så kateterna är lika långa.</p></div>",
     "ledtrad": "<p>Vad är triangelns tredje vinkel?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -129590,7 +129671,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.87",
@@ -129601,8 +129683,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En dusch använder 12 liter per minut. Den används i 8 minuter och vattnet kostar 25 kr per m³. Bestäm vattenkostnaden i kronor. Räkna inte med kostnad för uppvärmning. 1 m³ = 1 000 liter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vattenmängden är 12 · 8 = 96 liter = 0,096 m³.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kostnaden är</p><div class=\"facit-matte\">\\[0{,}096\\cdot 25=2{,}40 k r\\]</div></div></li></ol></div>",
+    "t": "<p>En dusch använder 12 liter per minut. Den används i 8 minuter och vattnet kostar 25 kr per m³. Bestäm vattenkostnaden i kronor. Räkna inte med kostnad för uppvärmning. 1 m³ = 1 000 liter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattenmängd = flöde · tid</p><div class=\"facit-matte\">\\[12\\cdot8=96\\text{ liter}=0{,}096\\text{ m}^3\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = volym · pris per m³</p><div class=\"facit-matte\">\\[0{,}096\\cdot25=2{,}40\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,40 kr</p></div>",
     "ledtrad": "<p>Priset gäller en kubikmeter. Vilken volym ska därför multipliceras med priset?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -129621,7 +129703,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.88",
@@ -129634,7 +129717,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Två pumpar fyller lika stora tomma tankar. Pump A har flödet 18 liter/minut och B 12 liter/minut. Vilket påstående gäller oavsett tankarnas volym?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: A tar 2/3 av tiden som B behöver. Fylltiden är volym/flöde. Därför är t_A/t_B = 12/18 = 2/3. En skillnad på 6 liter/minut innebär inte en skillnad på 6 minuter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fylltid = volym / flöde</p><div class=\"facit-matte\">\\[t_A=\\frac{V}{18}\\]</div><div class=\"facit-matte\">\\[t_B=\\frac{V}{12}\\]</div></li><li><p class=\"facit-rubrik\">Jämför tiderna med en kvot</p><div class=\"facit-matte\">\\[\\frac{t_A}{t_B}=\\frac{V/18}{V/12}=\\frac{12}{18}=\\frac{2}{3}\\]</div><p>Volymen tar ut sig, så påståendet gäller för alla tankar. En skillnad på 6 liter per minut ger ingen fast skillnad på 6 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A tar 2/3 av tiden som B behöver.</p></div>",
     "ledtrad": "<p>Hur påverkar större flöde den tid som behövs?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -129652,7 +129735,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesformler"
     ],
-    "alternativ": [{"txt": "A tar 2/3 av tiden som B behöver.", "ratt": true}, {"txt": "A tar 6 minuter mindre tid än B.", "ratt": false, "kommentar": "Skillnaden i flöde är 6 liter per minut; tidsskillnaden beror på tankarnas volym."}, {"txt": "A och B behöver lika lång tid.", "ratt": false, "kommentar": "För samma volym tar det kortare tid med det större flödet 18 liter per minut."}, {"txt": "A tar 1,5 gånger så lång tid som B.", "ratt": false, "kommentar": "Det är B som tar 1,5 gånger tiden för A, eftersom 18/12=1,5."}]
+    "alternativ": [
+      {
+        "txt": "A tar 2/3 av tiden som B behöver.",
+        "ratt": true
+      },
+      {
+        "txt": "A tar 6 minuter mindre tid än B.",
+        "ratt": false,
+        "kommentar": "Skillnaden i flöde är 6 liter per minut; tidsskillnaden beror på tankarnas volym."
+      },
+      {
+        "txt": "A och B behöver lika lång tid.",
+        "ratt": false,
+        "kommentar": "För samma volym tar det kortare tid med det större flödet 18 liter per minut."
+      },
+      {
+        "txt": "A tar 1,5 gånger så lång tid som B.",
+        "ratt": false,
+        "kommentar": "Det är B som tar 1,5 gånger tiden för A, eftersom 18/12=1,5."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.89",
@@ -133533,8 +133637,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>På en avdelning förs vätskelista under ett dygn. Under dygnet fick patienten 1 250 ml dryck, 500 ml soppa och 750 ml infusionsvätska. Urinmängden var 1 800 ml och personalen räknar med 600 ml i så kallad perspiratio, alltså vätska som lämnar kroppen genom hud och andning.</p><p>a) Hur mycket vätska fick patienten totalt in?<br>b) Hur stor är den totala vätskeförlusten enligt uppgifterna?<br>c) Bestäm vätskebalansen och förklara vad tecknet på svaret betyder.</p><span class=\"fig\"><svg width=\"430\" height=\"260\" viewBox=\"0 0 430 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stapeldiagram över tillförd vätska i blått och utsöndrad vätska i rött\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text font-size=\"16.8\" x=\"215\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-weight=\"600\">Vätskelista (ml) — blått in, rött ut</text><line x1=\"66\" y1=\"210.0\" x2=\"400\" y2=\"210.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"14.11\" x=\"58\" y=\"214.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#50494B\">0</text><line x1=\"66\" y1=\"166.0\" x2=\"400\" y2=\"166.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"14.11\" x=\"58\" y=\"170.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#50494B\">500</text><line x1=\"66\" y1=\"122.0\" x2=\"400\" y2=\"122.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"14.11\" x=\"58\" y=\"126.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#50494B\">1000</text><line x1=\"66\" y1=\"78.0\" x2=\"400\" y2=\"78.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"14.11\" x=\"58\" y=\"82.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#50494B\">1500</text><line x1=\"66\" y1=\"34.0\" x2=\"400\" y2=\"34.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"14.11\" x=\"58\" y=\"38.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#50494B\">2000</text><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"66\" y1=\"210\" x2=\"400\" y2=\"210\"/><line x1=\"66\" y1=\"210\" x2=\"66\" y2=\"28\"/></g><rect x=\"82.0\" y=\"100.0\" width=\"34.7\" height=\"110.0\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"99.4\" y=\"93.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\">1250</text><text font-size=\"16.8\" x=\"99.4\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#50494B\">dryck</text><rect x=\"148.8\" y=\"166.0\" width=\"34.7\" height=\"44.0\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"166.2\" y=\"159.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\">500</text><text font-size=\"16.8\" x=\"166.2\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#50494B\">soppa</text><rect x=\"215.6\" y=\"144.0\" width=\"34.7\" height=\"66.0\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"233.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\">750</text><text font-size=\"16.8\" x=\"233.0\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#50494B\">infusion</text><rect x=\"282.4\" y=\"51.6\" width=\"34.7\" height=\"158.4\" fill=\"#A6432F\" opacity=\"0.85\"/><text x=\"299.8\" y=\"44.6\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\">1800</text><text font-size=\"16.8\" x=\"299.8\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#50494B\">urin</text><rect x=\"349.2\" y=\"157.2\" width=\"34.7\" height=\"52.8\" fill=\"#A6432F\" opacity=\"0.85\"/><text x=\"366.6\" y=\"150.2\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\">600</text><text font-size=\"16.8\" x=\"366.6\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#50494B\">persp.</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Tillförseln är</p><div class=\"facit-matte\">\\[1\\,250+500+750=2\\,500\\, \\mathrm{ml}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Den beräknade förlusten är</p><div class=\"facit-matte\">\\[1\\,800+600=2\\,400\\, \\mathrm{ml}\\]</div></div></li><li><p>Balansen enligt dessa uppgifter är +100 ml, alltså 100 ml större registrerad tillförsel än beräknad förlust.</p></li><li><p>Eftersom en del av förlusten är uppskattad är detta en beräknad balans, inte ett exakt mått på förändringen i kroppen.</p></li></ol></div>",
+    "t": "<p>På en avdelning förs vätskelista under ett dygn. Under dygnet fick patienten 1 250 ml dryck, 500 ml soppa och 750 ml infusionsvätska. Urinmängden var 1 800 ml och personalen räknar med 600 ml i så kallad perspiratio, alltså vätska som lämnar kroppen genom hud och andning.</p><p>a) Hur mycket vätska fick patienten totalt in?<br>b) Hur stor är den totala vätskeförlusten enligt uppgifterna?<br>c) Bestäm vätskebalansen och förklara vad tecknet på svaret betyder.</p><span class=\"fig\"><svg width=\"430\" height=\"260\" viewBox=\"0 0 430 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stapeldiagram över tillförd vätska i blått och utsöndrad vätska i rött\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text font-size=\"16.8\" x=\"215\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-weight=\"600\">Vätskelista (ml) — blått in, rött ut</text><line x1=\"66\" y1=\"210.0\" x2=\"400\" y2=\"210.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"14.11\" x=\"58\" y=\"214.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#50494B\">0</text><line x1=\"66\" y1=\"166.0\" x2=\"400\" y2=\"166.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"14.11\" x=\"58\" y=\"170.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#50494B\">500</text><line x1=\"66\" y1=\"122.0\" x2=\"400\" y2=\"122.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"14.11\" x=\"58\" y=\"126.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#50494B\">1000</text><line x1=\"66\" y1=\"78.0\" x2=\"400\" y2=\"78.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"14.11\" x=\"58\" y=\"82.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#50494B\">1500</text><line x1=\"66\" y1=\"34.0\" x2=\"400\" y2=\"34.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text font-size=\"14.11\" x=\"58\" y=\"38.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" fill=\"#50494B\">2000</text><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"66\" y1=\"210\" x2=\"400\" y2=\"210\"/><line x1=\"66\" y1=\"210\" x2=\"66\" y2=\"28\"/></g><rect x=\"82.0\" y=\"100.0\" width=\"34.7\" height=\"110.0\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"99.4\" y=\"93.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\">1250</text><text font-size=\"16.8\" x=\"99.4\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#50494B\">dryck</text><rect x=\"148.8\" y=\"166.0\" width=\"34.7\" height=\"44.0\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"166.2\" y=\"159.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\">500</text><text font-size=\"16.8\" x=\"166.2\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#50494B\">soppa</text><rect x=\"215.6\" y=\"144.0\" width=\"34.7\" height=\"66.0\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"233.0\" y=\"137.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\">750</text><text font-size=\"16.8\" x=\"233.0\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#50494B\">infusion</text><rect x=\"282.4\" y=\"51.6\" width=\"34.7\" height=\"158.4\" fill=\"#A6432F\" opacity=\"0.85\"/><text x=\"299.8\" y=\"44.6\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\">1800</text><text font-size=\"16.8\" x=\"299.8\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#50494B\">urin</text><rect x=\"349.2\" y=\"157.2\" width=\"34.7\" height=\"52.8\" fill=\"#A6432F\" opacity=\"0.85\"/><text x=\"366.6\" y=\"150.2\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\" font-weight=\"700\" fill=\"#2B2527\">600</text><text font-size=\"16.8\" x=\"366.6\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" fill=\"#50494B\">persp.</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Tillförsel = dryck + soppa + infusion</p><div class=\"facit-matte\">\\[1\\,250+500+750=2\\,500\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">b) Förlust = urin + perspiratio</p><div class=\"facit-matte\">\\[1\\,800+600=2\\,400\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">c) Vätskebalans = tillförsel − förlust</p><div class=\"facit-matte\">\\[2\\,500-2\\,400=+100\\text{ ml}\\]</div><p>Plustecknet betyder att patienten fick in 100 ml mer än som lämnade kroppen. Perspiratio är uppskattad, så balansen är en beräkning och inget exakt mått.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 2 500 ml  b) 2 400 ml  c) +100 ml, alltså mer in än ut.</p></div>",
     "ledtrad": "<p>Skilj mellan uppmätta mängder och den mängd som personalen uppskattar.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -133553,7 +133657,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.173",
@@ -133565,7 +133670,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Varje tablett innehåller 500 mg av ett läkemedel. Hur många sådana tabletter motsvarar 1,5 g?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l, 1 g = 1 000 mg</p><div class=\"facit-matte\">\\[1{,}5\\ \\mathrm g=1\\,500\\ \\mathrm{mg}\\]</div></li><li><p class=\"facit-rubrik\">Dela med mängden per tablett</p><div class=\"facit-matte\">\\[\\frac{1\\,500}{500}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 tabletter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet: 1 g = 1 000 mg</p><div class=\"facit-matte\">\\[1{,}5\\text{ g}=1\\,500\\text{ mg}\\]</div></li><li><p class=\"facit-rubrik\">Antal tabletter = dos / mängd per tablett</p><div class=\"facit-matte\">\\[\\frac{1\\,500}{500}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 tabletter</p></div>",
     "ledtrad": "<p>Räkna först om så att båda mängderna anges i samma enhet.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -133583,7 +133688,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "svarEnhet": "tabletter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.174",
@@ -135701,8 +135808,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Volymen som fylls på ges av V = qt, där q är flödet i liter/minut och t tiden i minuter. Bestäm V när q = 18 och t = 2,5.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[V=18\\cdot 2{,}5=45\\, \\mathrm{liter}\\]</div></div></li><li><p>Produkten av flöde och tid är en volym, inte ett flöde.</p></li></ol></div>",
+    "t": "<p>När en bil tankas gäller \\(V=q\\cdot t\\), där \\(q\\) är flödet i liter per minut och \\(t\\) tiden i minuter. Pumpen ger 18 liter per minut och tankningen tar 2,5 minuter. Hur mycket bensin tankas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln: V = qt</p><div class=\"facit-matte\">\\[V=18\\cdot2{,}5=45\\text{ liter}\\]</div><p>Liter per minut gånger minuter ger liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 liter</p></div>",
     "ledtrad": "<p>Vilken enhet får produkten av liter/minut och minuter?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -135721,7 +135828,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.402",
@@ -139809,7 +139917,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ohms lag: \\(U=R\\cdot I\\). Beräkna spänningen U i volt när R = 46 Ω och I = 5 A.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[U=46\\cdot5=230\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 230 V</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: U = R · I</p><div class=\"facit-matte\">\\[U=46\\cdot5=230\\text{ V}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 230 V</p></div>",
     "familj": "Formler i yrkesarbete",
     "geogebra": false,
     "miniräknare": true,
@@ -139828,7 +139936,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.503",
@@ -139840,7 +139949,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Effekt: \\(P=U\\cdot I\\). Beräkna effekten P i watt när U = 230 V och I = 8 A.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[P=230\\cdot8=1\\,840\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 840 W</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekt: P = U · I</p><div class=\"facit-matte\">\\[P=230\\cdot8=1\\,840\\text{ W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 840 W</p></div>",
     "familj": "Formler i yrkesarbete",
     "geogebra": false,
     "miniräknare": true,
@@ -139859,7 +139968,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.504",
@@ -139871,7 +139981,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Medelhastighet: \\(v=\\frac{s}{t}\\). En lastbil kör 270 km på 3,6 h. Beräkna medelhastigheten i km/h.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[v=\\frac{270}{3{,}6}=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 km/h</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelhastighet: v = s/t</p><div class=\"facit-matte\">\\[v=\\frac{270}{3{,}6}=75\\text{ km/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 km/h</p></div>",
     "familj": "Formler i yrkesarbete",
     "geogebra": false,
     "miniräknare": true,
@@ -139890,7 +140000,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.505",
@@ -139902,14 +140013,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett rörs volym per meter är \\(V=\\pi r^2\\) (i m³ per meter). Beräkna volymen per meter när r = 0,05 m.</p>",
-    "kgInstruktion": "Avrunda till fyra decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[V=\\pi\\cdot0{,}05^2\\approx0{,}0079\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0079 m³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera radien</p><div class=\"facit-matte\">\\[0{,}05^2=0{,}0025\\]</div></li><li><p class=\"facit-rubrik\">Formeln: V = πr²</p><div class=\"facit-matte\">\\[V=\\pi\\cdot0{,}0025\\approx0{,}0079\\text{ m}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 0,0079 m³ per meter</p></div>",
     "familj": "Formler i yrkesarbete",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.0079,
-    "tolerans": 6e-05,
+    "rättSvar": 0.007853981633974483,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -139921,7 +140031,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "svarEnhet": "m³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.506",
@@ -139933,7 +140045,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ohms lag: \\(I=\\frac{U}{R}\\). Beräkna strömmen när U = 12 V och R = 4,8 Ω.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[I=\\frac{12}{4{,}8}=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 A</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ohms lag: I = U/R</p><div class=\"facit-matte\">\\[I=\\frac{12}{4{,}8}=2{,}5\\text{ A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 A</p></div>",
     "familj": "Formler i yrkesarbete",
     "geogebra": false,
     "miniräknare": true,
@@ -139952,7 +140064,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.507",
@@ -139964,7 +140077,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>BMI beräknas med \\(BMI=\\frac{m}{L^2}\\), där m är massan i kg och L längden i m. Beräkna BMI för m = 81 kg och L = 1,80 m.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in de kända värdena i formeln</p><div class=\"facit-matte\">\\[\\frac{81}{1{,}80^2}=\\frac{81}{3{,}24}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera längden</p><div class=\"facit-matte\">\\[1{,}80^2=3{,}24\\]</div></li><li><p class=\"facit-rubrik\">BMI = m/L²</p><div class=\"facit-matte\">\\[\\frac{81}{3{,}24}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
     "familj": "Formler i yrkesarbete",
     "geogebra": false,
     "miniräknare": true,
@@ -139982,7 +140095,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesformler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.508",
@@ -176664,9 +176778,8 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "typ": "ström från två apparater",
-    "t": "<p>En vattenkokare (2 200 W) och en brödrost (900 W) är kopplade till samma uttag med spänningen 230 V. Säkringen är på 10 A. Använd \\(P=U\\cdot I\\).</p><p>Hur stor blir den totala strömmen?</p>",
-    "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekterna från apparaterna läggs ihop</p><div class=\"facit-matte\">\\[2200+900=3100\\text{ W}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut strömmen ur \\(P=U\\cdot I\\)</p><div class=\"facit-matte\">\\[I=\\frac{P}{U}=\\frac{3100}{230}\\approx13{,}5\\text{ A}\\]</div><p>Strömmen är större än 10 A, så säkringen löser ut om båda används samtidigt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,5 A</p></div>",
+    "t": "<p>En vattenkokare (2 200 W) och en brödrost (900 W) är kopplade till samma uttag med spänningen 230 V. Säkringen är på 10 A. Använd \\(P=U\\cdot I\\).</p><p>Hur stor blir den totala strömmen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekterna från apparaterna läggs ihop</p><div class=\"facit-matte\">\\[2\\,200+900=3\\,100\\text{ W}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut strömmen ur P = U · I</p><div class=\"facit-matte\">\\[I=\\frac{P}{U}=\\frac{3\\,100}{230}\\approx13{,}5\\text{ A}\\]</div><p>Strömmen är större än 10 A, så säkringen löser ut om båda används samtidigt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 13,5 A</p></div>",
     "familj": "Formler i yrkesarbete",
     "formaga": [
       "problemlösning"
@@ -176680,9 +176793,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Lös ut I ur \\(P=U\\cdot I\\) och använd den sammanlagda effekten.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 13.5,
-    "tolerans": 0.05,
-    "svarEnhet": "A"
+    "rättSvar": 13.478260869565217,
+    "tolerans": 1e-09,
+    "svarEnhet": "A",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.794",
@@ -176695,8 +176809,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "späda en lösning",
     "t": "<p>Du har 200 ml av en lösning med koncentrationen 40 %. Hur mycket vatten ska tillsättas för att koncentrationen ska bli 15 %?</p>",
-    "kgInstruktion": "Avrunda till hela milliliter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden ämne ändras inte</p><div class=\"facit-matte\">\\[0{,}40\\cdot200=80\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Total volym när 80 ml är 15 %</p><div class=\"facit-matte\">\\[\\frac{80}{0{,}15}\\approx533{,}3\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Vatten som tillsätts</p><div class=\"facit-matte\">\\[533{,}3-200\\approx333\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 333 ml</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden ämne ändras inte</p><div class=\"facit-matte\">\\[0{,}40\\cdot200=80\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Total volym när 80 ml är 15 %</p><div class=\"facit-matte\">\\[\\frac{80}{0{,}15}\\approx533{,}3\\text{ ml}\\]</div></li><li><p class=\"facit-rubrik\">Vatten som tillsätts</p><div class=\"facit-matte\">\\[533{,}3-200\\approx333\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 333 ml</p></div>",
     "familj": "Dosering och flöden",
     "formaga": [
       "problemlösning"
@@ -176710,9 +176823,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Hur många ml av ämnet finns i lösningen? Den mängden ska vara 15 % av den nya volymen.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 333,
-    "tolerans": 0.5,
-    "svarEnhet": "ml"
+    "rättSvar": 333.33333333333337,
+    "tolerans": 1e-09,
+    "svarEnhet": "ml",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.795",
@@ -176725,8 +176839,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "takets lutning i procent",
     "t": "<p>Ett tak stiger 1,2 m på den vågräta sträckan 4,8 m. Lutningen i procent är höjdskillnaden delad med den vågräta sträckan.</p><p>a) Vilken lutning har taket i procent?<br>b) Hur mycket stiger ett tak med samma lutning på den vågräta sträckan 7,5 m?</p>",
-    "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Lutning = höjdskillnad delad med vågrät sträcka</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{4{,}8}=0{,}25=25\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">b) Samma lutning</p><div class=\"facit-matte\">\\[0{,}25\\cdot7{,}5=1{,}875\\approx1{,}88\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 25 % b) 1,88 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Lutning = höjdskillnad / vågrät sträcka</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{4{,}8}=0{,}25=25\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">b) Samma lutning på 7,5 m</p><div class=\"facit-matte\">\\[0{,}25\\cdot7{,}5=1{,}875\\approx1{,}88\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 25 %  b) ungefär 1,88 m</p></div>",
     "familj": "Formler i yrkesarbete",
     "formaga": [
       "problemlösning"
@@ -176744,11 +176857,11 @@ window.BANKMA1 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       25,
-      1.88
+      1.875
     ],
     "tolerans": [
-      0,
-      0.005
+      1e-09,
+      1e-09
     ],
     "svarFormat": [
       "numeriskt",
@@ -176762,7 +176875,8 @@ window.BANKMA1 = [
     "svarEnhet": [
       "%",
       "m"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.796",
@@ -176775,7 +176889,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "dosering per kilo och minut",
     "t": "<p>Ett läkemedel ska ges med dosen 0,1 mg per kg kroppsvikt och minut. Patienten väger 70 kg och lösningen innehåller 2 mg per ml. Vilket flöde ska pumpen ställas på?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dos per minut</p><div class=\"facit-matte\">\\[0{,}1\\cdot70=7\\text{ mg/min}\\]</div></li><li><p class=\"facit-rubrik\">Volym per minut</p><div class=\"facit-matte\">\\[\\frac{7}{2}=3{,}5\\text{ ml/min}\\]</div></li><li><p class=\"facit-rubrik\">Per timme</p><div class=\"facit-matte\">\\[3{,}5\\cdot60=210\\text{ ml/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210 ml/h</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dos per minut: 0,1 mg för varje kg</p><div class=\"facit-matte\">\\[0{,}1\\cdot70=7\\text{ mg/min}\\]</div></li><li><p class=\"facit-rubrik\">Volym per minut = dos / koncentration</p><div class=\"facit-matte\">\\[\\frac{7}{2}=3{,}5\\text{ ml/min}\\]</div></li><li><p class=\"facit-rubrik\">En timme är 60 minuter</p><div class=\"facit-matte\">\\[3{,}5\\cdot60=210\\text{ ml/h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 210 ml/h</p></div>",
     "familj": "Dosering och flöden",
     "formaga": [
       "problemlösning"
@@ -176790,8 +176904,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 210,
-    "tolerans": 0,
-    "svarEnhet": "ml/h"
+    "tolerans": 1e-09,
+    "svarEnhet": "ml/h",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1567",

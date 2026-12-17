@@ -1,6 +1,6 @@
 const {test}=require('node:test'),a=require('node:assert/strict'),fs=require('fs'),vm=require('vm');
 const c={window:{}};vm.runInNewContext(fs.readFileSync(__dirname+'/../uppgiftermato1.js','utf8'),c);const bank=JSON.parse(JSON.stringify(c.window.BANKMATO1)),q=n=>bank.find(q=>q.id==='3.'+n);
-test('Tolv självständiga kort (3.1239 flyttad till Ma4) med fullständiga lösningar och rätt område',()=>{for(let n=1233;n<=1245;n++){if(n===1239)continue;const t=q(n);a.equal(t.omr,'derivatan_och_grafen');a.equal(t.traningsniva,n===1233?4:3);a.deepEqual(t.kurs,['1b','1c']);a.ok(t.spel&&t.självrättning);a.match(t.s,/facit-rubrik/);a.match(t.s,/facit-svar/);a.ok(t.s.length>400);a.equal(t.geogebra,false);}});
+test('Tolv självständiga kort (3.1239 flyttad till Ma4) med fullständiga lösningar och rätt område',()=>{for(let n=1233;n<=1245;n++){if(n===1239)continue;const t=q(n);a.ok(t.omr==='derivatan_och_grafen'||(t.omrTidigare||[]).includes('derivatan_och_grafen')); /* 2026-12-17: kort flyttade dit andraderivata, primitiva och integraler gås igenom (Uppgiftslabbet tools/mato1-kap3-forkunskaper-2026-12-17.py) */a.equal(t.traningsniva,n===1233?4:3);a.deepEqual(t.kurs,['1b','1c']);a.ok(t.spel&&t.självrättning);a.match(t.s,/facit-rubrik/);a.match(t.s,/facit-svar/);a.ok(t.s.length>400);a.equal(t.geogebra,false);}});
 test('Transformeringar och teckenbyten har rätt extrempunkter',()=>{
  const d=x=>x<=4?x-2:10-2*x;let x=q(1233).rättSvar;a.equal(d(x)-1,0);a.ok(d(x-.01)>1&&d(x+.01)<1);
  x=q(1234).rättSvar;const g=t=>-2*(t-1)*(t-3);a.ok(g(x-.01)>0&&g(x+.01)<0);

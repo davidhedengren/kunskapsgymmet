@@ -97564,25 +97564,27 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En påse har 4 vita och 6 svarta kulor. Två dras utan återläggning. Hur stor är sannolikheten att kulorna har olika färg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg.</p></li><li><p>Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p></li><li><p>Vit-svart: \\(\\frac{4}{10}\\cdot6/9\\).</p></li><li><p>Svart-vit: \\(\\frac{6}{10}\\cdot4/9\\).</p></li><li><p>Summa \\(\\frac{48}{90}=\\)<strong>8/15 \\(\\approx53{,}3\\%\\)</strong>.</p></li></ol></div>",
+    "t": "<p>I en skål ligger 5 kanelbullar och 7 vaniljbullar. Du tar två bullar utan att titta. Hur stor är sannolikheten att du får en bulle av varje sort?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olika sorter: kanel–vanilj eller vanilj–kanel</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{K, V})=\\frac5{12}\\cdot\\frac7{11}=\\frac{35}{132}\\\\&P(\\text{V, K})=\\frac7{12}\\cdot\\frac5{11}=\\frac{35}{132}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{35}{132}+\\frac{35}{132}=\\frac{70}{132}=\\frac{35}{66}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{35}{66}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "8/15",
+    "rättSvar": "35/66",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Olika färg kan ske i två ordningar: vit–svart eller svart–vit. Efter första draget finns 9 kulor kvar.</p>",
+    "ledtrad": "<p>Du kan få kanel först och vanilj sedan, eller tvärtom. Räkna båda vägarna.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.04",
@@ -98080,7 +98082,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En påse innehåller 4 röda och 3 blå kulor. Två dras utan återläggning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram för två dragningar utan återläggning ur 4 röda och 3 blå kulor\"><title>Träddiagram för två dragningar utan återläggning ur 4 röda och 3 blå kulor</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"38.9\" y=\"240.0\" width=\"54.3\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"66.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,286</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"134.8\" y=\"240.0\" width=\"54.3\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"162.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,286</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"230.8\" y=\"240.0\" width=\"54.3\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"258.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,286</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"326.9\" y=\"240.0\" width=\"54.3\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"354.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,143</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/7</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">3/6</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">3/6</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">3/7</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/6</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">2/6</text></svg></span><p>Hur stor är sannolikheten att den första kulan är röd och den andra blå?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg.</p></li><li><p>Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p></li><li><p>\\(\\frac47\\cdot\\frac36=\\frac{12}{42}=\\)<strong>\\(\\frac27\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kulan röd: 4 av 7</p><div class=\"facit-matte\">\\[P(\\text{röd})=\\frac47\\]</div></li><li><p class=\"facit-rubrik\">Efter en röd kula finns 6 kulor kvar, och alla 3 blå finns kvar</p><div class=\"facit-matte\">\\[P(\\text{blå efter röd})=\\frac36\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac47\\cdot\\frac36=\\frac{12}{42}=\\frac27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{7}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -98098,7 +98100,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.17",
@@ -98112,7 +98116,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En kortlek med 10 kort innehåller 3 vinstkort och 7 nitkort. Två kort dras utan återläggning.</p><p>Bestäm sannolikheten att minst ett av korten är ett vinstkort.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg.</p></li><li><p>Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p></li><li><div class=\"facit-berakning\"><p>Använd komplementet: sannolikheten för två nitkort är</p><div class=\"facit-matte\">\\[\\frac7{10}\\cdot\\frac69=\\frac7{15}\\].</div></div></li><li><p>Alltså \\(1-\\frac7{15}=\\)<strong>\\(\\frac8{15}\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen till minst ett vinstkort är två nitkort</p><div class=\"facit-matte\">\\[P(\\text{två nit})=\\frac7{10}\\cdot\\frac69=\\frac{42}{90}=\\frac7{15}\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac7{15}=\\frac8{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{8}{15}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -98129,7 +98133,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.18",
@@ -98567,25 +98573,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ur en grupp med 7 flickor och 5 pojkar väljs två personer slumpmässigt utan återläggning.</p><p>Bestäm sannolikheten att båda är flickor.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg.</p></li><li><p>Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p></li><li><p>\\(\\frac7{12}\\cdot\\frac6{11}=\\frac{42}{132}=\\)<strong>\\(\\frac7{22}\\)</strong>.</p></li></ol></div>",
+    "t": "<p>Två av klassens 14 elever lottas ut att representera klassen i elevrådet. 9 av eleverna åker buss till skolan. Hur stor är sannolikheten att båda som lottas ut åker buss?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första eleven åker buss: 9 av 14</p><div class=\"facit-matte\">\\[P(\\text{buss})=\\frac9{14}\\]</div></li><li><p class=\"facit-rubrik\">Efter en bussåkare finns 8 bussåkare kvar av 13 elever</p><div class=\"facit-matte\">\\[P(\\text{buss igen})=\\frac8{13}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac9{14}\\cdot\\frac8{13}=\\frac{72}{182}=\\frac{36}{91}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{36}{91}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "bråk",
-    "rättSvar": "7/22",
+    "rättSvar": "36/91",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Om den första valda är en flicka återstår 6 flickor av 11 elever.</p>",
+    "ledtrad": "<p>Om den första som lottas ut åker buss, hur många bussåkare finns kvar, och av hur många elever?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.32",
@@ -98790,8 +98798,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>I en låda finns 6 gröna och 4 gula kulor. Tre kulor dras utan återläggning.</p>\n<p>Bestäm sannolikheten att exakt två av de tre kulorna är gröna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Två gröna och en gul kan komma i tre olika ordningar.</p></li><li><div class=\"facit-berakning\"><p>Exempelvis GGY har sannolikheten</p><div class=\"facit-matte\">\\[\\frac6{10}\\cdot\\frac59\\cdot\\frac48=\\frac16\\].</div></div></li><li><div class=\"facit-berakning\"><p>De tre ordningarna har samma sannolikhet, så totalen är</p><div class=\"facit-matte\">\\[3\\cdot\\frac16=\\frac12\\].</div></div></li></ol>\n\n\n<p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{2}\\).</strong></p></div></div>",
+    "t": "<p>I en klass med 10 elever har 6 gjort läxan. Läraren frågar tre olika elever, en i taget, på måfå. Hur stor är sannolikheten att exakt två av dem har gjort läxan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt två har gjort läxan: tre möjliga ordningar</p><p>Den som inte har gjort läxan kan tillfrågas först, i mitten eller sist: GGI, GIG och IGG.</p></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[P(\\text{GGI})=\\frac6{10}\\cdot\\frac59\\cdot\\frac48=\\frac{120}{720}=\\frac16\\]</div><p>De andra ordningarna har samma faktorer i annan ordning, så de ger också \\(\\frac16\\).</p></li><li><p class=\"facit-rubrik\">Lägg ihop de tre ordningarna</p><div class=\"facit-matte\">\\[3\\cdot\\frac16=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{2}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -98802,13 +98810,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Exakt två gröna och en gul kan komma i tre ordningar. Räkna en ordning och jämför de andra.</p>",
+    "ledtrad": "<p>Skriv upp ordningarna med två som har gjort läxan och en som inte har gjort den. Räkna en av dem.</p>",
     "traningsniva": 4,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.37",
@@ -99485,7 +99495,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en påse finns 3 röda och 4 blå kulor. Två kulor dras utan återläggning. Vilket uttryck ger sannolikheten att båda är röda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter en röd kula återstår 2 röda av totalt 6 kulor.</p></li><li><p>Därför blir produkten \\(\\frac37\\cdot\\frac26\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(\\frac37\\cdot\\frac26\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kulan röd: 3 av 7</p><div class=\"facit-matte\">\\[P(\\text{röd först})=\\frac37\\]</div></li><li><p class=\"facit-rubrik\">Efter en röd kula finns 2 röda av 6 kvar</p><div class=\"facit-matte\">\\[P(\\text{röd igen})=\\frac26\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac37\\cdot\\frac26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac37\\cdot\\frac26\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": true,
@@ -99504,7 +99514,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Sannolikhet utan återläggning"
     ],
-    "alternativ": [{"txt": "\\(\\frac37\\cdot\\frac37\\)", "ratt": false, "kommentar": "Utan återläggning finns bara 2 röda av 6 kulor kvar vid andra dragningen."}, {"txt": "\\(\\frac37\\cdot\\frac26\\)", "ratt": true}, {"txt": "\\(\\frac37+\\frac26\\)", "ratt": false, "kommentar": "Båda kulorna ska vara röda, så sannolikheterna ska multipliceras."}, {"txt": "\\(\\frac47\\cdot\\frac36\\)", "ratt": false, "kommentar": "Det är sannolikheten för två blå kulor."}]
+    "alternativ": [
+      {
+        "txt": "\\(\\frac37\\cdot\\frac37\\)",
+        "ratt": false,
+        "kommentar": "Utan återläggning finns bara 2 röda av 6 kulor kvar vid andra dragningen."
+      },
+      {
+        "txt": "\\(\\frac37\\cdot\\frac26\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(\\frac37+\\frac26\\)",
+        "ratt": false,
+        "kommentar": "Båda kulorna ska vara röda, så sannolikheterna ska multipliceras."
+      },
+      {
+        "txt": "\\(\\frac47\\cdot\\frac36\\)",
+        "ratt": false,
+        "kommentar": "Det är sannolikheten för två blå kulor."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.55",
@@ -99518,7 +99549,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I en låda ligger 3 röda och 2 blå kulor. Två kulor dras utan återläggning.</p><p>Givet att minst en av de dragna kulorna är röd, bestäm sannolikheten att båda är röda.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Totalt finns \\(\\binom52=10\\) par.</p></li><li><p>Endast blå-blå ger ingen röd, 1 par.</p></li><li><p>Villkoret ”minst en röd” lämnar 9 möjliga par.</p></li><li><p>Röd-röd: \\(\\binom32=3\\) par.</p></li><li><p><strong>\\(\\frac{3}{9}=\\frac{1}{3}\\)</strong>.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda röda</p><div class=\"facit-matte\">\\[P(\\text{båda röda})=\\frac35\\cdot\\frac24=\\frac6{20}=\\frac3{10}\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{minst en röd})\\\\&=1-\\frac25\\cdot\\frac14=1-\\frac1{10}=\\frac9{10}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hur stor del av fallen med minst en röd är båda röda?</p><div class=\"facit-matte\">\\[\\frac{3/10}{9/10}=\\frac39=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{3}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -99530,13 +99561,15 @@ window.BANKMA1 = [
       "problemlösning",
       "procedur"
     ],
-    "ledtrad": "<p>Begränsa först utfallsrummet till de par där minst en kula är röd. Jämför sedan hur många av dessa par som är röd–röd.</p>",
+    "ledtrad": "<p>Räkna \\(P(\\text{båda röda})\\) och \\(P(\\text{minst en röd})\\). Hur stor del av den andra är den första?</p>",
     "traningsniva": 5,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.56",
@@ -99550,7 +99583,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En påse innehåller 5 röda och 4 blå kulor. Två kulor dras.</p><p>a) Hur stor är sannolikheten att kulorna har olika färg om dragningen sker <strong>utan</strong> återläggning?<br>b) Hur stor är samma sannolikhet <strong>med</strong> återläggning?<br>c) Hur stor är skillnaden mellan sannolikheterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Utan återläggning:</p><div class=\"facit-matte\">\\[2\\cdot\\frac59\\cdot\\frac48=\\frac59\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Med återläggning:</p><div class=\"facit-matte\">\\[2\\cdot\\frac59\\cdot\\frac49=\\frac{40}{81}\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac59-\\frac{40}{81}=\\frac{45-40}{81}=\\frac5{81}\\].</div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar: \\(5/9\\), \\(40/81\\), skillnad \\(5/81\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olika färg utan återläggning: röd–blå eller blå–röd</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{R, B})=\\frac59\\cdot\\frac48=\\frac{20}{72}\\\\&P(\\text{B, R})=\\frac49\\cdot\\frac58=\\frac{20}{72}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{20}{72}+\\frac{20}{72}=\\frac{40}{72}=\\frac59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{9}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med återläggning finns 9 kulor vid båda dragen</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{R, B})=\\frac59\\cdot\\frac49=\\frac{20}{81}\\\\&P(\\text{B, R})=\\frac49\\cdot\\frac59=\\frac{20}{81}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{20}{81}+\\frac{20}{81}=\\frac{40}{81}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{40}{81}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med samma nämnare och subtrahera</p><div class=\"facit-matte\">\\[\\frac59-\\frac{40}{81}=\\frac{45}{81}-\\frac{40}{81}=\\frac5{81}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{81}\\)</p></div></div></div></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -99581,37 +99614,43 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En påse innehåller 5 röda och 4 blå kulor. Två kulor dras.</p><p>Hur stor är sannolikheten att kulorna har olika färg om dragningen sker <strong>utan</strong> återläggning?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Utan återläggning:</p><div class=\"facit-matte\">\\[2\\cdot\\frac59\\cdot\\frac48=\\frac59\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olika färg utan återläggning: röd–blå eller blå–röd</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{R, B})=\\frac59\\cdot\\frac48=\\frac{20}{72}\\\\&P(\\text{B, R})=\\frac49\\cdot\\frac58=\\frac{20}{72}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{20}{72}+\\frac{20}{72}=\\frac{40}{72}=\\frac59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{9}\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Jämför särskilt den andra faktorn: utan återläggning finns 8 kulor kvar, med återläggning finns fortfarande 9.</p>",
+        "ledtrad": "<p>Efter första kulan finns 8 kulor kvar. Olika färg kan komma i två ordningar.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En påse innehåller 5 röda och 4 blå kulor. Två kulor dras.</p><p>Hur stor är sannolikheten att kulorna har olika färg om dragningen sker <strong>med</strong> återläggning?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Med återläggning:</p><div class=\"facit-matte\">\\[2\\cdot\\frac59\\cdot\\frac49=\\frac{40}{81}\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med återläggning finns 9 kulor vid båda dragen</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{R, B})=\\frac59\\cdot\\frac49=\\frac{20}{81}\\\\&P(\\text{B, R})=\\frac49\\cdot\\frac59=\\frac{20}{81}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{20}{81}+\\frac{20}{81}=\\frac{40}{81}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{40}{81}\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Jämför särskilt den andra faktorn: utan återläggning finns 8 kulor kvar, med återläggning finns fortfarande 9.</p>",
+        "ledtrad": "<p>Med återläggning ser påsen likadan ut vid andra draget.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>En påse innehåller 5 röda och 4 blå kulor. Två kulor dras.</p><p>Hur stor är skillnaden mellan sannolikheterna?</p><p>Utan återläggning är sannolikheten \\(5/9\\) och med återläggning \\(40/81\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac59-\\frac{40}{81}=\\frac{45-40}{81}=\\frac5{81}\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv bråken med samma nämnare och subtrahera</p><div class=\"facit-matte\">\\[\\frac59-\\frac{40}{81}=\\frac{45}{81}-\\frac{40}{81}=\\frac5{81}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{81}\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Jämför särskilt den andra faktorn: utan återläggning finns 8 kulor kvar, med återläggning finns fortfarande 9.</p>",
+        "ledtrad": "<p>Förläng \\(\\frac59\\) så att nämnaren blir 81.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": [
+      "sannolikhet",
+      "sannolikhet",
+      "sannolikhet"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.57",
@@ -101756,7 +101795,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två kort dras utan återläggning ur en kortlek. Varför är de två dragningarna beroende?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När det första kortet inte läggs tillbaka finns ett kort mindre, och antalet gynnsamma kort kan också ha ändrats.</p></li><li><p>Därför kan sannolikheten i andra draget bero på det första utfallet.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Första draget ändrar vilka och hur många kort som finns kvar inför det andra.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför kortleken före och efter första draget</p><p>Före första draget finns 52 kort. Efter det finns 51 kort, och det kort som drogs saknas.</p></li><li><p class=\"facit-rubrik\">Beroende: sannolikheten i andra draget beror på första draget</p><p>Om det första kortet var ett ess finns 3 ess kvar av 51, annars 4 ess av 51. Andra dragningens sannolikhet beror alltså på vad som hände först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Första draget ändrar vilka och hur många kort som finns kvar inför det andra.</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": true,
@@ -101774,7 +101813,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Sannolikhet utan återläggning"
     ],
-    "alternativ": [{"txt": "Första draget ändrar vilka och hur många kort som finns kvar inför det andra.", "ratt": true}, {"txt": "Andra draget kan ändra vilket kort som drogs först.", "ratt": false, "kommentar": "Det andra draget kan inte ändra något som redan har hänt."}, {"txt": "Alla kort är lika sannolika, därför måste dragningarna vara beroende.", "ratt": false, "kommentar": "Att korten är lika sannolika gör inte dragningarna beroende."}, {"txt": "Dragningarna är egentligen oberoende eftersom kortleken blandades från början.", "ratt": false, "kommentar": "Blandningen ändrar inte att korten inte läggs tillbaka."}]
+    "alternativ": [
+      {
+        "txt": "Första draget ändrar vilka och hur många kort som finns kvar inför det andra.",
+        "ratt": true
+      },
+      {
+        "txt": "Andra draget kan ändra vilket kort som drogs först.",
+        "ratt": false,
+        "kommentar": "Det andra draget kan inte ändra något som redan har hänt."
+      },
+      {
+        "txt": "Alla kort är lika sannolika, därför måste dragningarna vara beroende.",
+        "ratt": false,
+        "kommentar": "Att korten är lika sannolika gör inte dragningarna beroende."
+      },
+      {
+        "txt": "Dragningarna är egentligen oberoende eftersom kortleken blandades från början.",
+        "ratt": false,
+        "kommentar": "Blandningen ändrar inte att korten inte läggs tillbaka."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.120",
@@ -101788,7 +101848,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "2/2/2",
     "t": "<p>En påse innehåller \\(n\\) kulor, varav \\(k\\) är vita, där \\(0&lt;k&lt;n\\). Två kulor dras.</p><p>a) Skriv sannolikheten för två vita med återläggning.<br>b) Skriv sannolikheten för två vita utan återläggning.<br>c) Visa generellt vilken av sannolikheterna som är störst.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\((k/n)^2\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(\\frac{k}{n}\\cdot\\frac{k-1}{n-1}\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det räcker att jämföra den andra faktorn: \\(\\frac{k}{n}&gt;\\frac{k-1}{n-1}\\) eftersom \\(k(n-1)&gt;n(k-1)\\) är samma sak som \\(n&gt;k\\), vilket gäller.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Sannolikheten är större med återläggning.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Med återläggning är andelen vita \\(\\frac kn\\) vid båda dragen</p><div class=\"facit-matte\">\\[P(\\text{två vita})=\\frac kn\\cdot\\frac kn=\\left(\\frac kn\\right)^2\\]</div></li><li><p class=\"facit-rubrik\">b) Utan återläggning finns \\(k-1\\) vita av \\(n-1\\) kvar</p><div class=\"facit-matte\">\\[P(\\text{två vita})=\\frac kn\\cdot\\frac{k-1}{n-1}\\]</div></li><li><p class=\"facit-rubrik\">c) Första faktorn är lika, så jämför \\(\\frac kn\\) med \\(\\frac{k-1}{n-1}\\)</p><p>Multiplicera båda med \\((n-1)n\\), som är positivt:</p><div class=\"facit-matte\">\\[\\begin{aligned}&k(n-1)=kn-k\\\\&n(k-1)=kn-n\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(k\\lt n\\) avgör</p><p>Eftersom \\(k\\lt n\\) är \\(kn-k\\gt kn-n\\). Alltså är \\(\\frac kn\\gt\\frac{k-1}{n-1}\\), och sannolikheten är större med återläggning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(\\left(\\frac kn\\right)^2\\), b) \\(\\frac kn\\cdot\\frac{k-1}{n-1}\\), c) sannolikheten är större med återläggning.</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -101825,7 +101885,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.121",
@@ -101870,8 +101931,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En låda innehåller 4 vita och 6 svarta kulor. Två dras utan återläggning.</p><p>Bestäm sannolikheten att båda är svarta.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg.</p></li><li><p>Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p></li><li><p>\\(\\frac6{10}\\cdot\\frac59=\\frac{30}{90}=\\)<strong>\\(\\frac13\\)</strong>.</p></li></ol></div>",
+    "t": "<p>Ett hotell har 10 lediga rum, och 6 av dem har havsutsikt. Två gäster får var sitt rum genom lottning. Hur stor är sannolikheten att båda får havsutsikt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första gästen får havsutsikt: 6 av 10 rum</p><div class=\"facit-matte\">\\[P(\\text{havsutsikt})=\\frac6{10}\\]</div></li><li><p class=\"facit-rubrik\">Ett rum med havsutsikt är upptaget, så 5 av 9 rum återstår</p><div class=\"facit-matte\">\\[P(\\text{havsutsikt igen})=\\frac59\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac6{10}\\cdot\\frac59=\\frac{30}{90}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{3}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -101882,13 +101943,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Efter en svart kula återstår 5 svarta av 9 kulor.</p>",
+    "ledtrad": "<p>Hur många lediga rum, och hur många med havsutsikt, finns kvar när den första gästen har fått ett rum med havsutsikt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.123",
@@ -101901,7 +101964,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En låda innehåller 6 kulor: 4 röda och 2 blå. Två kulor dras slumpmässigt, en i taget <strong>utan återläggning</strong>.</p><p>a) Fyll i de saknade sannolikheterna i träddiagrammet.<br>b) Bestäm sannolikheten att båda kulorna är röda.<br>c) Bestäm sannolikheten att få minst en röd kula.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram för dragning av två kulor utan återläggning, med två luckor\"><title>Träddiagram för dragning av två kulor utan återläggning, med två luckor</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.9\" y=\"240.0\" width=\"38.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"66.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,4</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/6</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">3/5</text><rect x=\"146.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"156.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"266.0\" y=\"63.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"276.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/5</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">1/5</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter röd först finns 2 blå av 5 kvar, alltså \\(2/5\\).</p></li><li><p>Sannolikheten för blå i första draget är \\(2/6\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[P(RR)=\\frac46\\cdot\\frac35=\\frac25\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd komplementet blå–blå:</p><div class=\"facit-matte\">\\[1-\\frac26\\cdot\\frac15=1-\\frac1{15}=\\frac{14}{15}\\].</div></div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar: a) \\(2/5\\) och \\(2/6\\), b) \\(2/5\\), c) \\(14/15\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenarna från samma punkt har summan 1</p><p>Efter en röd kula finns 5 kulor kvar, och 2 av dem är blå.</p><div class=\"facit-matte\">\\[1-\\frac35=\\frac25\\]</div></li><li><p class=\"facit-rubrik\">Blå i första dragningen: 2 av 6</p><div class=\"facit-matte\">\\[1-\\frac46=\\frac26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac25\\) och \\(\\dfrac26\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[P(\\text{röd, röd})=\\frac46\\cdot\\frac35=\\frac{12}{30}=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{5}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen till minst en röd är två blå</p><div class=\"facit-matte\">\\[P(\\text{blå, blå})=\\frac26\\cdot\\frac15=\\frac2{30}=\\frac1{15}\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac1{15}=\\frac{14}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{14}{15}\\)</p></div></div></div></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -101938,39 +102001,48 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En låda innehåller 6 kulor: 4 röda och 2 blå. Två kulor dras slumpmässigt, en i taget <strong>utan återläggning</strong>.</p><p>Fyll i de saknade sannolikheterna i träddiagrammet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram för dragning av två kulor utan återläggning, med två luckor\"><title>Träddiagram för dragning av två kulor utan återläggning, med två luckor</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.9\" y=\"240.0\" width=\"38.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"66.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,4</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/6</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">3/5</text><rect x=\"146.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"156.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"266.0\" y=\"63.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"276.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/5</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">1/5</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter röd först finns 2 blå av 5 kvar, alltså \\(2/5\\).</p></li><li><p>Sannolikheten för blå i första draget är \\(2/6\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenarna från samma punkt har summan 1</p><p>Efter en röd kula finns 5 kulor kvar, och 2 av dem är blå.</p><div class=\"facit-matte\">\\[1-\\frac35=\\frac25\\]</div></li><li><p class=\"facit-rubrik\">Blå i första dragningen: 2 av 6</p><div class=\"facit-matte\">\\[1-\\frac46=\\frac26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac25\\) och \\(\\dfrac26\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Varje par grenar från samma nod ska summera till 1. I c är det kortare att räkna sannolikheten för två blå och ta komplementet.</p>",
+        "ledtrad": "<p>Grenarna från samma punkt ska tillsammans bli 1.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Blå efter röd", "Blå i första draget"]
+        "svarEtiketter": [
+          "Blå efter röd",
+          "Blå i första draget"
+        ]
       },
       {
         "etikett": "b",
         "t": "<p>En låda innehåller 6 kulor: 4 röda och 2 blå. Två kulor dras slumpmässigt, en i taget <strong>utan återläggning</strong>.</p><p>Bestäm sannolikheten att båda kulorna är röda.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram för dragning av två kulor utan återläggning, med två luckor\"><title>Träddiagram för dragning av två kulor utan återläggning, med två luckor</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.9\" y=\"240.0\" width=\"38.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"66.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,4</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/6</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">3/5</text><rect x=\"146.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"156.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"266.0\" y=\"63.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"276.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/5</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">1/5</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[P(RR)=\\frac46\\cdot\\frac35=\\frac25\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[P(\\text{röd, röd})=\\frac46\\cdot\\frac35=\\frac{12}{30}=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{5}\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Varje par grenar från samma nod ska summera till 1. I c är det kortare att räkna sannolikheten för två blå och ta komplementet.</p>",
+        "ledtrad": "<p>Följ vägen röd–röd i trädet och multiplicera.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>En låda innehåller 6 kulor: 4 röda och 2 blå. Två kulor dras slumpmässigt, en i taget <strong>utan återläggning</strong>.</p><p>Bestäm sannolikheten att få minst en röd kula.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram för dragning av två kulor utan återläggning, med två luckor\"><title>Träddiagram för dragning av två kulor utan återläggning, med två luckor</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.9\" y=\"240.0\" width=\"38.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"66.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,4</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/6</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">3/5</text><rect x=\"146.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"156.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"266.0\" y=\"63.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"276.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/5</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">1/5</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd komplementet blå–blå:</p><div class=\"facit-matte\">\\[1-\\frac26\\cdot\\frac15=1-\\frac1{15}=\\frac{14}{15}\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen till minst en röd är två blå</p><div class=\"facit-matte\">\\[P(\\text{blå, blå})=\\frac26\\cdot\\frac15=\\frac2{30}=\\frac1{15}\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac1{15}=\\frac{14}{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{14}{15}\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Varje par grenar från samma nod ska summera till 1. I c är det kortare att räkna sannolikheten för två blå och ta komplementet.</p>",
+        "ledtrad": "<p>Det finns bara ett sätt att inte få någon röd kula. Räkna det och dra bort från 1.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": [
+      null,
+      "sannolikhet",
+      "sannolikhet"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.124",
@@ -101984,7 +102056,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En låda innehåller 3 röda och 2 blå kulor. Två kulor dras utan återläggning. Bestäm sannolikheten att båda är röda.</p><span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två dragningar utan återläggning ur 3 röda och 2 blå kulor\"><title>Träddiagram för två dragningar utan återläggning ur 3 röda och 2 blå kulor</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#eff2f6\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">3/5</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">2/4</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">2/4</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">2/5</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">3/4</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">1/4</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg.</p></li><li><p>Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p></li><li><p>\\(\\frac{3}{5}\\cdot2/4=\\frac{6}{20}=\\)<strong>0,30</strong></p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kulan röd: 3 av 5</p><div class=\"facit-matte\">\\[P(\\text{röd})=\\frac35\\]</div></li><li><p class=\"facit-rubrik\">Efter en röd kula finns 2 röda av 4 kvar</p><div class=\"facit-matte\">\\[P(\\text{röd igen})=\\frac24\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac35\\cdot\\frac24=\\frac6{20}=0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,3</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -102002,7 +102074,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Sannolikhet utan återläggning"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.125",
@@ -102016,7 +102089,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En påse innehåller röda och blå kulor, totalt 10 kulor. Två kulor dras utan återläggning. Sannolikheten att båda är röda är \\(\\frac13\\).</p><p>Hur många röda kulor finns i påsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(r\\) vara antalet röda kulor.</p></li><li><p>Då är</p></li><li><div class=\"facit-matte\">\\[\\frac r{10}\\cdot\\frac{r-1}{9}=\\frac13\\].</div></li><li><p>Det ger \\(r(r-1)=30\\), alltså \\(r^2-r-30=0=(r-6)(r+5)\\).</p></li><li><p>Antalet kulor kan inte vara negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 6 röda kulor.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla antalet röda kulor \\(r\\) och multiplicera längs vägen röd–röd</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{röd, röd})\\\\&=\\frac r{10}\\cdot\\frac{r-1}9=\\frac{r(r-1)}{90}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt uttrycket lika med \\(\\frac13\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{r(r-1)}{90}=\\frac13\\\\&r(r-1)=30\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(r\\) och \\(r-1\\) är två heltal i rad med produkten 30</p><p>\\(6\\cdot5=30\\), så \\(r=6\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac6{10}\\cdot\\frac59=\\frac{30}{90}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 röda kulor</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -102034,7 +102107,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.126",
@@ -102047,7 +102121,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En klass har 12 elever, varav 5 spelar fotboll. Läraren väljer slumpmässigt ut två elever, en i taget, för att bära utrustning.</p><p>a) Bestäm sannolikheten att den första valda eleven spelar fotboll.<br>b) Bestäm sannolikheten att båda de valda eleverna spelar fotboll.<br>c) Bestäm sannolikheten att ingen av de två spelar fotboll.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Efter första valet återstår 11 elever, och en spelare färre om den första spelade fotboll.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\(\\frac{5}{12}\\)</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{5}{12}\\cdot\\frac{4}{11}=\\frac{20}{132}=\\)<strong>\\(\\frac{5}{33}\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{7}{12}\\cdot\\frac{6}{11}=\\frac{42}{132}=\\)<strong>\\(\\frac{7}{22}\\)</strong></p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P(\\text{fotboll})=\\frac5{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{12}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter en fotbollsspelare finns 4 spelare av 11 elever kvar</p><div class=\"facit-matte\">\\[\\frac5{12}\\cdot\\frac4{11}=\\frac{20}{132}=\\frac5{33}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{33}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen spelar fotboll: först en av 7, sedan en av 6 av 11</p><div class=\"facit-matte\">\\[\\frac7{12}\\cdot\\frac6{11}=\\frac{42}{132}=\\frac7{22}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{22}\\)</p></div></div></div></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -102069,24 +102143,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En klass har 12 elever, varav 5 spelar fotboll. Läraren väljer slumpmässigt ut två elever, en i taget, för att bära utrustning.</p><div class=\"spel-en-del\">Bestäm sannolikheten att den första valda eleven spelar fotboll.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg.</p></li><li><p>Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p></li><li><p>Efter första valet återstår 11 elever, och en spelare färre om den första spelade fotboll.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{5}{12}\\)</strong></p></div></div>",
-        "ledtrad": "<p>Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg. Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P(\\text{fotboll})=\\frac5{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{12}\\)</p></div>",
+        "ledtrad": "<p>Hur många av klassens elever spelar fotboll?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>En klass har 12 elever, varav 5 spelar fotboll. Läraren väljer slumpmässigt ut två elever, en i taget, för att bära utrustning.</p><div class=\"spel-en-del\">Bestäm sannolikheten att båda de valda eleverna spelar fotboll.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg.</p></li><li><p>Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p></li><li><p>Efter första valet återstår 11 elever, och en spelare färre om den första spelade fotboll.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{5}{12}\\cdot\\frac{4}{11}=\\frac{20}{132}=\\)<strong>\\(\\frac{5}{33}\\)</strong></p></div></div>",
-        "ledtrad": "<p>Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg. Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter en fotbollsspelare finns 4 spelare av 11 elever kvar</p><div class=\"facit-matte\">\\[\\frac5{12}\\cdot\\frac4{11}=\\frac{20}{132}=\\frac5{33}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{33}\\)</p></div>",
+        "ledtrad": "<p>Om den första spelar fotboll, hur många fotbollsspelare och elever finns kvar?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "c",
         "t": "<p>En klass har 12 elever, varav 5 spelar fotboll. Läraren väljer slumpmässigt ut två elever, en i taget, för att bära utrustning.</p><div class=\"spel-en-del\">Bestäm sannolikheten att ingen av de två spelar fotboll.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg.</p></li><li><p>Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p></li><li><p>Efter första valet återstår 11 elever, och en spelare färre om den första spelade fotboll.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7}{12}\\cdot\\frac{6}{11}=\\frac{42}{132}=\\)<strong>\\(\\frac{7}{22}\\)</strong></p></div></div>",
-        "ledtrad": "<p>Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg. Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen spelar fotboll: först en av 7, sedan en av 6 av 11</p><div class=\"facit-matte\">\\[\\frac7{12}\\cdot\\frac6{11}=\\frac{42}{132}=\\frac7{22}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{22}\\)</p></div>",
+        "ledtrad": "<p>Hur många elever spelar inte fotboll? Följ två sådana elever i rad.</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -102097,7 +102171,13 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": [
+      "sannolikhet",
+      "sannolikhet",
+      "sannolikhet"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.127",
@@ -102111,7 +102191,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En påse innehåller 4 röda och 6 blå kulor. Två kulor dras utan återläggning. Du får veta att minst en av de två kulorna är röd.</p><p>Bestäm sannolikheten att båda är röda.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong></p><div class=\"facit-matte\">\\[P(\\text{båda röda})=\\frac4{10}\\cdot\\frac39=\\frac2{15}\\].</div></div></li><li><div class=\"facit-matte\">\\[P(\\text{minst en röd})=1-P(\\text{båda blå})=1-\\frac6{10}\\cdot\\frac59=1-\\frac13=\\frac23\\].</div></li><li><p>Den sökta villkorade sannolikheten är \\((\\frac{2}{15})/(\\frac{2}{3})=\\)<strong>\\(\\frac{1}{5}\\)</strong>.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda röda</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{båda röda})\\\\&=\\frac4{10}\\cdot\\frac39=\\frac{12}{90}=\\frac2{15}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{minst en röd})\\\\&=1-\\frac6{10}\\cdot\\frac59=1-\\frac13=\\frac23\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hur stor del av fallen med minst en röd är båda röda?</p><div class=\"facit-matte\">\\[\\frac{2/15}{2/3}=\\frac2{15}\\cdot\\frac32=\\frac15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{5}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -102129,7 +102209,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.128",
@@ -102142,8 +102224,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En påse innehåller 5 röda och 3 blå kulor. Två kulor dras utan återläggning. Bestäm sannolikheten att <strong>minst en</strong> av de två kulorna är blå.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Komplementet är att båda kulorna är röda:</p><div class=\"facit-matte\">\\[\\frac58\\cdot\\frac47=\\frac5{14}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[1-\\frac5{14}=\\frac9{14}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: \\(9/14\\).</strong></p></div>",
+    "t": "<p>I en låda ligger 8 glödlampor, och 3 av dem är trasiga. Du tar två lampor utan att titta. Hur stor är sannolikheten att <strong>minst en</strong> av dem är trasig?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen till minst en trasig är två hela lampor</p><div class=\"facit-matte\">\\[P(\\text{två hela})=\\frac58\\cdot\\frac47=\\frac{20}{56}=\\frac5{14}\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac5{14}=\\frac9{14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{9}{14}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": true,
@@ -102154,13 +102236,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Det finns bara ett sätt att få ingen blå kula: båda måste vara röda.</p>",
+    "ledtrad": "<p>Det finns bara ett sätt att inte få någon trasig lampa. Vilket?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.129",
@@ -103044,7 +103128,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I en påse finns 4 vita och 6 svarta kulor. Två kulor dras utan återläggning. Ebba räknar sannolikheten för två vita som \\(\\frac4{10}\\cdot\\frac4{10}\\). Vilken förklaring är riktig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter en vit kula återstår 3 vita av totalt 9 kulor.</p></li><li><div class=\"facit-berakning\"><p>Sannolikheten är därför</p><div class=\"facit-matte\">\\[\\frac4{10}\\cdot\\frac39=\\frac2{15}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: Den andra faktorn ska vara \\(\\frac39\\), eftersom en vit kula och en kula totalt har försvunnit.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad finns kvar efter en vit kula?</p><p>Om den första kulan är vit finns 3 vita kvar av 9 kulor. Både täljaren och nämnaren minskar med 1.</p></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac4{10}\\cdot\\frac39=\\frac{12}{90}=\\frac2{15}\\]</div><p>Ebbas \\(\\frac4{10}\\cdot\\frac4{10}\\) gäller bara om kulan läggs tillbaka.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra faktorn ska vara \\(\\frac39\\), eftersom en vit kula och en kula totalt har försvunnit.</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -103063,7 +103147,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Sannolikhet utan återläggning"
     ],
-    "alternativ": [{"txt": "Beräkningen är riktig eftersom båda dragen har samma sannolikhet.", "ratt": false, "kommentar": "Den andra dragningen har en vit kula mindre och en kula mindre totalt."}, {"txt": "Sannolikheterna ska adderas i stället för multipliceras.", "ratt": false, "kommentar": "Båda kulorna ska vara vita, så sannolikheterna ska multipliceras."}, {"txt": "Den andra faktorn ska vara \\(\\frac49\\), eftersom bara totala antalet kulor minskar.", "ratt": false, "kommentar": "Om den första kulan är vit finns bara 3 vita kvar."}, {"txt": "Den andra faktorn ska vara \\(\\frac39\\), eftersom en vit kula och en kula totalt har försvunnit.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Beräkningen är riktig eftersom båda dragen har samma sannolikhet.",
+        "ratt": false,
+        "kommentar": "Den andra dragningen har en vit kula mindre och en kula mindre totalt."
+      },
+      {
+        "txt": "Sannolikheterna ska adderas i stället för multipliceras.",
+        "ratt": false,
+        "kommentar": "Båda kulorna ska vara vita, så sannolikheterna ska multipliceras."
+      },
+      {
+        "txt": "Den andra faktorn ska vara \\(\\frac49\\), eftersom bara totala antalet kulor minskar.",
+        "ratt": false,
+        "kommentar": "Om den första kulan är vit finns bara 3 vita kvar."
+      },
+      {
+        "txt": "Den andra faktorn ska vara \\(\\frac39\\), eftersom en vit kula och en kula totalt har försvunnit.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.150",
@@ -103826,7 +103931,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En låda innehåller 6 kulor: 4 röda och 2 blå. Tre kulor dras slumpmässigt, en i taget utan återläggning.</p><p>Bestäm sannolikheten att exakt två av de tre kulorna är röda. Redovisa hur du tänker, till exempel med hjälp av ett träddiagram.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Exakt två röda av tre dragningar kan ske i tre olika ordningar: <strong>röd-röd-blå</strong>,</p></li><li><p><strong>röd-blå-röd</strong> eller <strong>blå-röd-röd</strong>.</p></li><li><p>Sannolikheten för varje ordning fås genom att multiplicera längs vägen, där nämnaren minskar med en kula för varje dragning (6, sedan 5, sedan 4):</p></li><li><p>\\[P(\\text{röd,röd,blå})=\\frac46\\cdot\\frac35\\cdot\\frac24=\\frac{4\\cdot3\\cdot2}{6\\cdot5\\cdot4}=\\frac{24}{120}\\]</p></li><li><p>\\[P(\\text{röd,blå,röd})=\\frac46\\cdot\\frac25\\cdot\\frac34=\\frac{4\\cdot2\\cdot3}{6\\cdot5\\cdot4}=\\frac{24}{120}\\]</p></li><li><p>\\[P(\\text{blå,röd,röd})=\\frac26\\cdot\\frac45\\cdot\\frac34=\\frac{2\\cdot4\\cdot3}{6\\cdot5\\cdot4}=\\frac{24}{120}\\]</p></li><li><div class=\"facit-berakning\"><p>Alla tre ordningar innehåller samma tre faktorer i täljaren (4, 3 och 2), fast i olika ordning, så alla tre ger</p><div class=\"facit-matte\">\\[\\frac{24}{120}=\\frac15\\].</div></div></li><li><p>Det är just därför resultatet inte beror på i vilken ordning den blå kulan dras.</p></li><li><p>De tre ordningarna är skilda händelser som inte kan inträffa samtidigt, så deras sannolikheter adderas:</p></li><li><p>\\[P(\\text{exakt två röda})=3\\cdot\\frac15=\\frac35\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Sannolikheten är \\(\\frac35=0{,}6\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt två röda: tre möjliga ordningar</p><p>Den blå kulan kan komma först, i mitten eller sist: RRB, RBR och BRR.</p></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{RRB})=\\frac46\\cdot\\frac35\\cdot\\frac24=\\frac{24}{120}\\\\&P(\\text{RBR})=\\frac46\\cdot\\frac25\\cdot\\frac34=\\frac{24}{120}\\\\&P(\\text{BRR})=\\frac26\\cdot\\frac45\\cdot\\frac34=\\frac{24}{120}\\end{aligned}\\]</div><p>Täljarna innehåller samma faktorer 4, 3 och 2 i olika ordning, och nämnarna är alltid 6, 5 och 4.</p></li><li><p class=\"facit-rubrik\">Lägg ihop de tre ordningarna</p><div class=\"facit-matte\">\\[3\\cdot\\frac{24}{120}=\\frac{72}{120}=\\frac35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac35=0{,}6\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -103844,7 +103949,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.168",
@@ -103957,7 +104063,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En låda har 8 fungerande och 2 defekta komponenter. Två väljs utan återläggning.</p><p>Bestäm sannolikheten att ingen är defekt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ta hänsyn till att det första utfallet förändrar situationen inför nästa steg.</p></li><li><p>Uppdatera därför både antal möjliga och gynnsamma utfall innan du multiplicerar sannolikheterna längs en gren.</p></li><li><p>\\(\\frac8{10}\\cdot\\frac79=\\frac{56}{90}=\\)<strong>\\(\\frac{28}{45}\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen defekt betyder att båda kommer från de 8 fungerande</p><div class=\"facit-matte\">\\[P(\\text{första fungerar})=\\frac8{10}\\]</div></li><li><p class=\"facit-rubrik\">Efter en fungerande finns 7 fungerande av 9 kvar</p><div class=\"facit-matte\">\\[P(\\text{andra fungerar})=\\frac79\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac8{10}\\cdot\\frac79=\\frac{56}{90}=\\frac{28}{45}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{28}{45}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": true,
@@ -103974,7 +104080,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.173",
@@ -106447,25 +106555,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 5 kulor, varav 3 är röda. Två kulor dras utan återläggning. Hur stor är sannolikheten att båda är röda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först är 3 av 5 kulor röda.</p></li><li><p>Efter en röd kula återstår 2 röda av 4:</p><div class=\"facit-matte\">\\[\\frac35\\cdot\\frac24=\\frac3{10}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: \\(3/10\\).</strong></p></div>",
+    "t": "<p>I en fruktskål ligger 4 äpplen och 4 päron. Två barn tar var sin frukt utan att titta. Hur stor är sannolikheten att båda tar ett äpple?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första barnet tar ett äpple: 4 av 8 frukter</p><div class=\"facit-matte\">\\[P(\\text{äpple})=\\frac48\\]</div></li><li><p class=\"facit-rubrik\">Ett äpple är taget, så 3 äpplen av 7 frukter är kvar</p><div class=\"facit-matte\">\\[P(\\text{äpple igen})=\\frac37\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac48\\cdot\\frac37=\\frac{12}{56}=\\frac3{14}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{14}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "bråk",
-    "rättSvar": "3/10",
+    "rättSvar": "3/14",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Efter den första röda kulan finns 4 kulor kvar och 2 av dem är röda.</p>",
+    "ledtrad": "<p>Hur många äpplen och hur många frukter finns kvar när det första barnet har tagit ett äpple?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.247",
@@ -106479,7 +106589,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>I en påse finns 2 röda och 4 blå kulor. Två kulor dras.</p><p>a) Bestäm sannolikheten att båda är röda utan återläggning.<br>b) Bestäm sannolikheten att båda är röda om den första kulan läggs tillbaka före andra draget.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Utan återläggning:</p><div class=\"facit-matte\">\\[\\frac26\\cdot\\frac15=\\frac1{15}\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med återläggning är sannolikheten röd \\(2/6\\) vid båda dragen: \\((\\frac26)^2=\\frac19\\).</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar: \\(1/15\\) och \\(1/9\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter en röd kula finns 1 röd av 5 kvar</p><div class=\"facit-matte\">\\[P(\\text{röd, röd})=\\frac26\\cdot\\frac15=\\frac2{30}=\\frac1{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{15}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med återläggning är chansen för röd \\(\\frac26\\) vid båda dragen</p><div class=\"facit-matte\">\\[P(\\text{röd, röd})=\\frac26\\cdot\\frac26=\\frac4{36}=\\frac19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{9}\\)</p></div></div></div></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -106508,27 +106618,32 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>I en påse finns 2 röda och 4 blå kulor. Två kulor dras.</p><p>Bestäm sannolikheten att båda är röda utan återläggning.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Utan återläggning:</p><div class=\"facit-matte\">\\[\\frac26\\cdot\\frac15=\\frac1{15}\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter en röd kula finns 1 röd av 5 kvar</p><div class=\"facit-matte\">\\[P(\\text{röd, röd})=\\frac26\\cdot\\frac15=\\frac2{30}=\\frac1{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{15}\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Det avgörande är om innehållet i påsen är detsamma eller förändrat inför det andra draget.</p>",
+        "ledtrad": "<p>Hur många röda och hur många kulor finns kvar efter den första röda?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>I en påse finns 2 röda och 4 blå kulor. Två kulor dras.</p><p>Bestäm sannolikheten att båda är röda om den första kulan läggs tillbaka före andra draget.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med återläggning är sannolikheten röd \\(2/6\\) vid båda dragen: \\((\\frac26)^2=\\frac19\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med återläggning är chansen för röd \\(\\frac26\\) vid båda dragen</p><div class=\"facit-matte\">\\[P(\\text{röd, röd})=\\frac26\\cdot\\frac26=\\frac4{36}=\\frac19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{9}\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Det avgörande är om innehållet i påsen är detsamma eller förändrat inför det andra draget.</p>",
+        "ledtrad": "<p>Den första kulan läggs tillbaka. Hur ser påsen ut vid andra draget?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": [
+      "sannolikhet",
+      "sannolikhet"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.248",
@@ -106541,8 +106656,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>I en påse finns 5 röda och 3 blå kulor. En kula dras och visar sig vara röd. Utan återläggning dras en andra kula. Hur stor är sannolikheten att även den andra är röd?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><p>Efter en röd kula finns 4 röda av 7 kulor kvar.</p><div class=\"facit-matte\">\\[P(\\text{röd igen})=\\frac{4}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac47\\)</p></div>",
+    "t": "<p>I kylskåpet står 8 yoghurtar, och 5 av dem har jordgubbssmak. Du tar en yoghurt utan att titta, och det blir jordgubb. Hur stor är sannolikheten att nästa yoghurt du tar också har jordgubbssmak?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första yoghurten är känd</p><p>En jordgubbsyoghurt är tagen. Kvar finns 7 yoghurtar, och 4 av dem har jordgubbssmak.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P=\\frac47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4}{7}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": true,
@@ -106554,13 +106669,15 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Uppdatera påsens innehåll efter den kända första röda kulan.</p>",
+    "ledtrad": "<p>Du vet redan vad den första blev. Räkna med det som finns kvar i kylskåpet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.249",
@@ -106574,7 +106691,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I en påse finns 4 röda och 6 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att <strong>den andra</strong> kulan är röd?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp efter första draget:</p><div class=\"facit-matte\">\\[P(\\text{andra röd})=\\frac4{10}\\cdot\\frac39+\\frac6{10}\\cdot\\frac49\\].</div></li><li><div class=\"facit-berakning\"><p>Detta blir</p><div class=\"facit-matte\">\\[\\frac{12+24}{90}=\\frac{36}{90}=\\frac25\\].</div></div></li><li><p>Det är samma andel röda som från början, vilket också är rimligt eftersom varje position i en slumpmässig dragordning är lika fördelad.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(2/5\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första kulan kan vara röd eller blå</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{röd, röd})=\\frac4{10}\\cdot\\frac39=\\frac{12}{90}\\\\&P(\\text{blå, röd})=\\frac6{10}\\cdot\\frac49=\\frac{24}{90}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{12}{90}+\\frac{24}{90}=\\frac{36}{90}=\\frac25\\]</div></li><li><p class=\"facit-rubrik\">Jämför med första dragningen</p><p>Det är samma andel röda som från början, \\(\\frac4{10}=\\frac25\\). Den som drar andra kulan vet inte vad den första blev, så chansen är densamma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{5}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -106592,7 +106709,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.250",
@@ -106605,8 +106724,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En påse innehåller 7 kulor, röda och blå. Två kulor dras utan återläggning. Sannolikheten att båda är röda är \\(1/7\\). Hur många röda kulor finns i påsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt antalet röda vara \\(r\\).</p></li><li><p>Då \\(\\frac r7\\cdot\\frac{r-1}{6}=\\frac17\\), alltså \\(r(r-1)=6\\).</p></li><li><p>Det ger \\(r=3\\) (den negativa lösningen saknar betydelse).</p></li></ol><p class=\"facit-svar\"><strong>Svar: 3 röda kulor.</strong></p></div>",
+    "t": "<p>I en skål ligger 7 godisbitar, och några av dem är lakrits. Du tar två bitar utan att titta. Sannolikheten att båda är lakrits är \\(\\frac17\\). Hur många lakritsbitar finns i skålen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla antalet lakritsbitar \\(r\\) och multiplicera längs vägen</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{två lakrits})\\\\&=\\frac r7\\cdot\\frac{r-1}6=\\frac{r(r-1)}{42}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt uttrycket lika med \\(\\frac17\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{r(r-1)}{42}=\\frac17\\\\&r(r-1)=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(r\\) och \\(r-1\\) är två heltal i rad med produkten 6</p><p>\\(3\\cdot2=6\\), så \\(r=3\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac37\\cdot\\frac26=\\frac6{42}=\\frac17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 lakritsbitar</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -106618,13 +106737,14 @@ window.BANKMA1 = [
       "problemlösning",
       "procedur"
     ],
-    "ledtrad": "<p>Kalla antalet röda kulor \\(r\\) och skriv sannolikheten för två röda i följd.</p>",
+    "ledtrad": "<p>Kalla antalet lakritsbitar \\(r\\). Hur många finns kvar efter den första?</p>",
     "traningsniva": 4,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.251",
@@ -106637,8 +106757,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>I en påse finns 8 kulor: 5 röda och 3 blå. Två kulor dras utan återläggning. Bestäm sannolikheten att <strong>exakt en</strong> av de två kulorna är röd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt en röd kan ske som röd–blå eller blå–röd:</p><div class=\"facit-matte\">\\[\\frac58\\cdot\\frac37+\\frac38\\cdot\\frac57=\\frac{30}{56}=\\frac{15}{28}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: \\(15/28\\).</strong></p></div>",
+    "t": "<p>I en fotbollstrupp med 8 spelare är 5 högerfotade och 3 vänsterfotade. Tränaren lottar vilka två spelare som ska slå hörnorna. Hur stor är sannolikheten att <strong>exakt en</strong> av dem är vänsterfotad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en vänsterfotad: först höger och sedan vänster, eller tvärtom</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{H, V})=\\frac58\\cdot\\frac37=\\frac{15}{56}\\\\&P(\\text{V, H})=\\frac38\\cdot\\frac57=\\frac{15}{56}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{15}{56}+\\frac{15}{56}=\\frac{30}{56}=\\frac{15}{28}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{15}{28}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -106649,13 +106769,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Ta med båda ordningarna som ger en röd och en blå.</p>",
+    "ledtrad": "<p>Den vänsterfotade kan lottas ut först eller sist. Räkna båda ordningarna.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.252",
@@ -106668,8 +106790,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>I en påse finns 4 röda och 6 blå kulor. Två kulor dras.</p><p>a) Bestäm sannolikheten för exakt en röd utan återläggning.<br>b) Bestäm sannolikheten för exakt en röd med återläggning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Utan återläggning:</p><div class=\"facit-matte\">\\[2\\cdot\\frac4{10}\\cdot\\frac69=\\frac8{15}\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Med återläggning:</p><div class=\"facit-matte\">\\[2\\cdot\\frac4{10}\\cdot\\frac6{10}=\\frac{12}{25}\\].</div></div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar: \\(8/15\\) och \\(12/25\\).</strong></p></div>",
+    "t": "<p>En spellista har 10 låtar, och 4 av dem är svenska. Appen spelar två låtar valda på måfå.</p><p>a) Appen spelar aldrig samma låt två gånger. Hur stor är sannolikheten att exakt en av de två låtarna är svensk?<br>b) Appen väljer varje gång bland alla tio låtar, så samma låt kan komma två gånger. Hur stor är sannolikheten att exakt en av de två låtarna är svensk?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en svensk låt: svensk–annan eller annan–svensk</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{S, A})=\\frac4{10}\\cdot\\frac69=\\frac{24}{90}\\\\&P(\\text{A, S})=\\frac6{10}\\cdot\\frac49=\\frac{24}{90}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{24}{90}+\\frac{24}{90}=\\frac{48}{90}=\\frac8{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{8}{15}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tio låtar kan väljas båda gångerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{S, A})=\\frac4{10}\\cdot\\frac6{10}=\\frac{24}{100}\\\\&P(\\text{A, S})=\\frac6{10}\\cdot\\frac4{10}=\\frac{24}{100}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{24}{100}+\\frac{24}{100}=\\frac{48}{100}=\\frac{12}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{12}{25}\\)</p></div></div></div></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -106697,28 +106819,33 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>I en påse finns 4 röda och 6 blå kulor. Två kulor dras.</p><p>Bestäm sannolikheten för exakt en röd utan återläggning.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Utan återläggning:</p><div class=\"facit-matte\">\\[2\\cdot\\frac4{10}\\cdot\\frac69=\\frac8{15}\\].</div></div></li></ol></div>",
+        "t": "<p>En spellista har 10 låtar, och 4 av dem är svenska. Appen spelar två låtar valda på måfå.</p><p>Appen spelar aldrig samma låt två gånger. Hur stor är sannolikheten att exakt en av de två låtarna är svensk?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en svensk låt: svensk–annan eller annan–svensk</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{S, A})=\\frac4{10}\\cdot\\frac69=\\frac{24}{90}\\\\&P(\\text{A, S})=\\frac6{10}\\cdot\\frac49=\\frac{24}{90}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{24}{90}+\\frac{24}{90}=\\frac{48}{90}=\\frac8{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{8}{15}\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>För exakt en röd finns två ordningar. Skillnaden mellan a och b ligger i sannolikheten vid det andra draget.</p>",
+        "ledtrad": "<p>Den svenska låten kan komma först eller sist. Efter första låten finns 9 kvar att välja bland.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>I en påse finns 4 röda och 6 blå kulor. Två kulor dras.</p><p>Bestäm sannolikheten för exakt en röd med återläggning.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Med återläggning:</p><div class=\"facit-matte\">\\[2\\cdot\\frac4{10}\\cdot\\frac6{10}=\\frac{12}{25}\\].</div></div></li></ol></div>",
+        "t": "<p>En spellista har 10 låtar, och 4 av dem är svenska. Appen spelar två låtar valda på måfå.</p><p>Appen väljer varje gång bland alla tio låtar, så samma låt kan komma två gånger. Hur stor är sannolikheten att exakt en av de två låtarna är svensk?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tio låtar kan väljas båda gångerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{S, A})=\\frac4{10}\\cdot\\frac6{10}=\\frac{24}{100}\\\\&P(\\text{A, S})=\\frac6{10}\\cdot\\frac4{10}=\\frac{24}{100}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{24}{100}+\\frac{24}{100}=\\frac{48}{100}=\\frac{12}{25}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{12}{25}\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>För exakt en röd finns två ordningar. Skillnaden mellan a och b ligger i sannolikheten vid det andra draget.</p>",
+        "ledtrad": "<p>Nu finns alla tio låtar kvar inför andra valet. Räkna båda ordningarna.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": [
+      "sannolikhet",
+      "sannolikhet"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.253",
@@ -106732,7 +106859,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I en påse finns 2 röda och 5 blå kulor. Två kulor dras utan återläggning. Du får veta att exakt en av de två kulorna är röd. Hur stor är sannolikheten att den <strong>första</strong> kulan var den röda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Villkoret ”exakt en röd” lämnar två möjliga ordningar: röd–blå och blå–röd.</p></li><li><p>De har samma sannolikhet:</p><div class=\"facit-matte\">\\[\\frac27\\cdot\\frac56=\\frac57\\cdot\\frac26=\\frac5{21}\\].</div></li><li><p>Alltså står röd–blå för hälften av de tillåtna fallen.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(1/2\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en röd kan bara ske som röd–blå eller blå–röd</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{röd, blå})=\\frac27\\cdot\\frac56=\\frac{10}{42}\\\\&P(\\text{blå, röd})=\\frac57\\cdot\\frac26=\\frac{10}{42}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda ordningarna är lika sannolika</p><p>Vi vet att en av de två ordningarna har hänt, och de har samma sannolikhet. Röd först är därför hälften av fallen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{2}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -106750,7 +106877,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.254",
@@ -109032,9 +109161,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 4 röda och 6 blå kulor. En röd kula dras och läggs <strong>inte</strong> tillbaka. Hur stor är sannolikheten att nästa kula också är röd?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><p>Kvar: 3 röda av 9 kulor.</p><div class=\"facit-matte\">\\[\\frac{3}{9}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac13\\)</p></div>",
+    "t": "<p>En godispåse innehåller 4 lakritsbitar och 6 kolor. Du har redan tagit en lakritsbit och ätit upp den. Hur stor är sannolikheten att nästa bit du tar också är lakrits?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En lakritsbit är redan uppäten</p><p>Kvar finns 9 bitar, och 3 av dem är lakrits.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P=\\frac39=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{3}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -109045,14 +109173,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många kulor finns kvar, och hur många av dem är röda?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur många bitar finns kvar i påsen, och hur många av dem är lakrits?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.434",
@@ -109065,9 +109194,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 3 röda och 5 blå kulor. En röd kula dras och läggs <strong>inte</strong> tillbaka. Hur stor är sannolikheten att nästa kula också är röd?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><p>Kvar: 2 röda av 7 kulor.</p><div class=\"facit-matte\">\\[\\frac{2}{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac27\\)</p></div>",
+    "t": "<p>På ett lotteri finns 8 lotter kvar, och 3 av dem är vinstlotter. Kim drar en lott och vinner. Hur stor är sannolikheten att nästa lott som dras också är en vinstlott?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En vinstlott är redan dragen</p><p>Kvar finns 7 lotter, och 2 av dem är vinstlotter.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P=\\frac27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{7}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -109078,14 +109206,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många kulor finns kvar, och hur många av dem är röda?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Kims lott ligger inte kvar. Hur många lotter och hur många vinster är kvar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.435",
@@ -109098,9 +109227,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 5 röda och 2 blå kulor. En röd kula dras och läggs <strong>inte</strong> tillbaka. Hur stor är sannolikheten att nästa kula också är röd?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><p>Kvar: 4 röda av 6 kulor.</p><div class=\"facit-matte\">\\[\\frac{4}{6}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac23\\)</p></div>",
+    "t": "<p>I en låda ligger 7 batterier. 5 är laddade och 2 är urladdade. Du tar ett batteri, och det är laddat. Hur stor är sannolikheten att nästa batteri du tar också är laddat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett laddat batteri är redan taget</p><p>Kvar finns 6 batterier, och 4 av dem är laddade.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P=\\frac46=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{3}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -109111,14 +109239,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många kulor finns kvar, och hur många av dem är röda?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur många batterier finns kvar i lådan, och hur många av dem är laddade?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.436",
@@ -109131,27 +109260,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 2 röda och 8 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att båda är röda?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><div class=\"facit-matte\">\\[\\frac{2}{10}\\cdot\\frac{1}{9}=\\frac{2}{90}=\\frac1{45}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{45}\\)</p></div>",
+    "t": "<p>En ask med 12 praliner innehåller 3 med nötter. Du tar två praliner utan att titta. Hur stor är sannolikheten att båda innehåller nötter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första pralinen har nötter: 3 av 12</p><div class=\"facit-matte\">\\[P(\\text{nötter})=\\frac3{12}\\]</div></li><li><p class=\"facit-rubrik\">Sedan finns 2 med nötter av 11 kvar</p><div class=\"facit-matte\">\\[P(\\text{nötter igen})=\\frac2{11}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac3{12}\\cdot\\frac2{11}=\\frac6{132}=\\frac1{22}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{22}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "bråk",
-    "rättSvar": "1/45",
+    "rättSvar": "1/22",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur ändras antalet röda kulor och det totala antalet efter första dragningen?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur många praliner med nötter finns kvar efter den första, och hur många praliner totalt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.437",
@@ -109164,9 +109293,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 6 röda och 6 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att båda är röda?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><div class=\"facit-matte\">\\[\\frac{6}{12}\\cdot\\frac{5}{11}=\\frac{30}{132}=\\frac5{22}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac5{22}\\)</p></div>",
+    "t": "<p>Ett lag har 6 tjejer och 6 killar. Två lagkaptener lottas ut, en i taget. Hur stor är sannolikheten att båda är tjejer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första lagkaptenen är tjej: 6 av 12</p><div class=\"facit-matte\">\\[P(\\text{tjej})=\\frac6{12}\\]</div></li><li><p class=\"facit-rubrik\">Sedan finns 5 tjejer av 11 kvar</p><div class=\"facit-matte\">\\[P(\\text{tjej igen})=\\frac5{11}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac6{12}\\cdot\\frac5{11}=\\frac{30}{132}=\\frac5{22}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{22}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -109177,14 +109305,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur ändras antalet röda kulor och det totala antalet efter första dragningen?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Samma person kan inte bli lagkapten två gånger. Hur många tjejer finns kvar när den första lagkaptenen är en tjej?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.438",
@@ -109197,9 +109326,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 3 röda och 7 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att båda är röda?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><div class=\"facit-matte\">\\[\\frac{3}{10}\\cdot\\frac{2}{9}=\\frac{6}{90}=\\frac1{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{15}\\)</p></div>",
+    "t": "<p>I en påse ligger 10 äpplen: 3 gröna och 7 röda. Du tar två äpplen utan att titta. Hur stor är sannolikheten att båda är gröna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första äpplet grönt: 3 av 10</p><div class=\"facit-matte\">\\[P(\\text{grönt})=\\frac3{10}\\]</div></li><li><p class=\"facit-rubrik\">Sedan finns 2 gröna av 9 kvar</p><div class=\"facit-matte\">\\[P(\\text{grönt igen})=\\frac29\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac3{10}\\cdot\\frac29=\\frac6{90}=\\frac1{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{15}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -109210,14 +109338,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur ändras antalet röda kulor och det totala antalet efter första dragningen?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Vilken sannolikhet har det första äpplet att vara grönt, och vilken har det andra om det första var grönt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.439",
@@ -109230,9 +109359,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 4 röda och 6 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att den första är röd och den andra blå?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><div class=\"facit-matte\">\\[\\frac{4}{10}\\cdot\\frac{6}{9}=\\frac{24}{90}=\\frac4{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac4{15}\\)</p></div>",
+    "t": "<p>I ett kylskåp står 4 burkar läsk och 6 burkar mineralvatten. Du tar två burkar utan att titta. Hur stor är sannolikheten att den första är läsk och den andra mineralvatten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första burken läsk: 4 av 10</p><div class=\"facit-matte\">\\[P(\\text{läsk})=\\frac4{10}\\]</div></li><li><p class=\"facit-rubrik\">Alla 6 vattenburkar finns kvar av 9 burkar</p><div class=\"facit-matte\">\\[P(\\text{vatten efter läsk})=\\frac69\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac4{10}\\cdot\\frac69=\\frac{24}{90}=\\frac4{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4}{15}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -109243,14 +109371,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Efter att en röd kula dragits: hur många blå finns kvar av hur många kulor?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur många vattenburkar finns kvar när du har tagit en läsk, och hur många burkar totalt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.440",
@@ -109263,9 +109392,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 3 röda och 5 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att den första är röd och den andra blå?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><div class=\"facit-matte\">\\[\\frac{3}{8}\\cdot\\frac{5}{7}=\\frac{15}{56}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{15}{56}\\)</p></div>",
+    "t": "<p>I en mapp ligger 8 recept, och 3 av dem är vegetariska. Du drar två recept på måfå för veckans middagar. Hur stor är sannolikheten att det första är vegetariskt och det andra inte?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första receptet vegetariskt: 3 av 8</p><div class=\"facit-matte\">\\[P(\\text{vegetariskt})=\\frac38\\]</div></li><li><p class=\"facit-rubrik\">Alla 5 andra recept finns kvar av 7</p><div class=\"facit-matte\">\\[P(\\text{inte vegetariskt})=\\frac57\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac38\\cdot\\frac57=\\frac{15}{56}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{15}{56}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -109276,14 +109404,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Efter att en röd kula dragits: hur många blå finns kvar av hur många kulor?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Ett vegetariskt recept är draget. Hur många recept som inte är vegetariska finns kvar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.441",
@@ -109296,9 +109425,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 5 röda och 2 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att den första är röd och den andra blå?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><div class=\"facit-matte\">\\[\\frac{5}{7}\\cdot\\frac{2}{6}=\\frac{10}{42}=\\frac5{21}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac5{21}\\)</p></div>",
+    "t": "<p>I en påse ligger 7 tulpanlökar som ser likadana ut. 5 ger gula blommor och 2 ger röda. Du planterar två lökar. Hur stor är sannolikheten att den första ger gula blommor och den andra röda?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första löken ger gula blommor: 5 av 7</p><div class=\"facit-matte\">\\[P(\\text{gul})=\\frac57\\]</div></li><li><p class=\"facit-rubrik\">Båda lökarna för röda blommor finns kvar av 6</p><div class=\"facit-matte\">\\[P(\\text{röd efter gul})=\\frac26\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac57\\cdot\\frac26=\\frac{10}{42}=\\frac5{21}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{21}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -109309,14 +109437,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Efter att en röd kula dragits: hur många blå finns kvar av hur många kulor?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur många lökar finns kvar efter den första, och hur många av dem ger röda blommor?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.442",
@@ -109329,9 +109458,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 2 röda och 8 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att det blir en kula av varje färg?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Röd–blå: \\(\\frac{2}{10}\\cdot\\frac{8}{9}\\).</p></li><li><p>Blå–röd: \\(\\frac{8}{10}\\cdot\\frac{2}{9}\\).</p></li><li><p>Summan är \\(\\frac{32}{90}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{16}{45}\\)</strong></p></div></div>",
+    "t": "<p>I en grupp på 10 personer är 2 vänsterhänta. Två personer väljs ut på måfå. Hur stor är sannolikheten att exakt en av dem är vänsterhänt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En vänsterhänt: först vänsterhänt eller först högerhänt</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{V, H})=\\frac2{10}\\cdot\\frac89=\\frac{16}{90}\\\\&P(\\text{H, V})=\\frac8{10}\\cdot\\frac29=\\frac{16}{90}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{16}{90}+\\frac{16}{90}=\\frac{32}{90}=\\frac{16}{45}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{16}{45}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": true,
@@ -109342,14 +109470,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Det finns två ordningar som ger en av varje färg. Beräkna båda och addera.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Den vänsterhänta kan väljas först eller sist. Hur stor är sannolikheten för varje ordning?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.443",
@@ -109362,9 +109491,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 6 röda och 6 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att det blir en kula av varje färg?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Röd–blå: \\(\\frac{6}{12}\\cdot\\frac{6}{11}\\).</p></li><li><p>Blå–röd: \\(\\frac{6}{12}\\cdot\\frac{6}{11}\\).</p></li><li><p>Summan är \\(\\frac{72}{132}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{6}{11}\\)</strong></p></div></div>",
+    "t": "<p>I en skål ligger 6 bitar mjölkchoklad och 6 bitar mörk choklad. Du tar två bitar utan att titta. Hur stor är sannolikheten att du får en bit av varje sort?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En av varje: mjölk–mörk eller mörk–mjölk</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{mjölk, mörk})=\\frac6{12}\\cdot\\frac6{11}\\\\&=\\frac{36}{132}\\\\&P(\\text{mörk, mjölk})=\\frac6{12}\\cdot\\frac6{11}\\\\&=\\frac{36}{132}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{36}{132}+\\frac{36}{132}=\\frac{72}{132}=\\frac6{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{6}{11}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": true,
@@ -109375,14 +109503,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Det finns två ordningar som ger en av varje färg. Beräkna båda och addera.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Vilka två ordningar ger en bit av varje sort? Efter första biten finns 11 bitar kvar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.444",
@@ -109395,9 +109524,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 3 röda och 7 blå kulor. Två kulor dras utan återläggning. Hur stor är sannolikheten att det blir en kula av varje färg?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Röd–blå: \\(\\frac{3}{10}\\cdot\\frac{7}{9}\\).</p></li><li><p>Blå–röd: \\(\\frac{7}{10}\\cdot\\frac{3}{9}\\).</p></li><li><p>Summan är \\(\\frac{42}{90}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{7}{15}\\)</strong></p></div></div>",
+    "t": "<p>I en ask ligger 10 tepåsar: 3 med grönt te och 7 med svart te. Du tar två påsar utan att titta. Hur stor är sannolikheten att du får en påse av varje sort?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En av varje: grönt–svart eller svart–grönt</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{grönt, svart})=\\frac3{10}\\cdot\\frac79\\\\&=\\frac{21}{90}\\\\&P(\\text{svart, grönt})=\\frac7{10}\\cdot\\frac39\\\\&=\\frac{21}{90}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{21}{90}+\\frac{21}{90}=\\frac{42}{90}=\\frac7{15}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{15}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": true,
@@ -109408,14 +109536,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Det finns två ordningar som ger en av varje färg. Beräkna båda och addera.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Det gröna teet kan komma först eller sist. Räkna båda vägarna och addera.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.445",
@@ -109429,8 +109558,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två kort dras utan återläggning ur en vanlig kortlek med 52 kort. Hur stor är sannolikheten att båda är ess?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><div class=\"facit-matte\">\\[\\frac{4}{52}\\cdot\\frac{3}{51}=\\frac{12}{2\\,652}=\\frac1{221}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{221}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kortet ess: 4 av 52</p><div class=\"facit-matte\">\\[P(\\text{ess})=\\frac4{52}\\]</div></li><li><p class=\"facit-rubrik\">Ett ess är draget, så 3 ess av 51 kort är kvar</p><div class=\"facit-matte\">\\[P(\\text{ess igen})=\\frac3{51}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac4{52}\\cdot\\frac3{51}=\\frac{12}{2\\,652}=\\frac1{221}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{221}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": true,
@@ -109441,14 +109569,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "ledtrad": "<p>Hur många ess och hur många kort finns kvar efter det första esset?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.446",
@@ -109462,8 +109591,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en klass på 10 elever lottas två biljetter ut, en i taget, till två olika elever. Hur stor är sannolikheten att både Ida och Omar får en biljett?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den första biljetten måste gå till Ida eller Omar: \\(\\frac{2}{10}\\).</p></li><li><p>Den andra måste gå till den av dem som är kvar, bland 9 elever: \\(\\frac{1}{9}\\).</p></li><li><div class=\"facit-matte\">\\[\\frac{2}{10}\\cdot\\frac{1}{9}=\\frac{1}{45}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{45}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första biljetten går till Ida eller Omar: 2 av 10</p><div class=\"facit-matte\">\\[P(\\text{Ida eller Omar})=\\frac2{10}\\]</div></li><li><p class=\"facit-rubrik\">Andra biljetten går till den av dem som är kvar: 1 av 9</p><div class=\"facit-matte\">\\[P(\\text{den andra})=\\frac19\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac2{10}\\cdot\\frac19=\\frac2{90}=\\frac1{45}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{45}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": false,
@@ -109474,14 +109602,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "ledtrad": "<p>Hur stor är chansen att den första biljetten går till någon av de två? Och den andra biljetten till den som är kvar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.447",
@@ -109495,7 +109624,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Varför ändras sannolikheten vid den andra dragningen när man drar utan återläggning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Utan återläggning är det färre kulor kvar och sammansättningen har ändrats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet kulor, och kanske antalet av en färg, har minskat.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påsen är inte densamma vid andra dragningen</p><p>Den första kulan ligger inte kvar. Det finns en kula mindre, och av den färg som drogs finns en färre.</p></li><li><p class=\"facit-rubrik\">Både täljare och nämnare kan ändras</p><p>Med 3 röda av 8 kulor är \\(P(\\text{röd})=\\frac38\\). Efter en röd kula är det \\(\\frac27\\), efter en blå \\(\\frac37\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet kulor, och kanske antalet av en färg, har minskat.</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": true,
@@ -109507,14 +109636,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad händer med antalet kulor av varje sort efter den första dragningen?</p>",
+    "ledtrad": "<p>Tänk på en påse med 3 röda och 5 blå kulor. Vad finns kvar efter att en röd kula har dragits?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
     ],
-    "alternativ": [{"txt": "Sannolikheten ändras inte", "ratt": false, "kommentar": "Sannolikheten ändras eftersom kulorna i påsen har blivit färre."}, {"txt": "Man har lärt sig var kulorna ligger", "ratt": false, "kommentar": "Det handlar om vilka kulor som finns kvar, inte om vad man har lärt sig."}, {"txt": "Antalet kulor, och kanske antalet av en färg, har minskat", "ratt": true}, {"txt": "Kulorna blandas bättre andra gången", "ratt": false, "kommentar": "Det handlar om vilka kulor som finns kvar, inte om hur de blandas."}]
+    "alternativ": [
+      {
+        "txt": "Sannolikheten ändras inte",
+        "ratt": false,
+        "kommentar": "Sannolikheten ändras eftersom kulorna i påsen har blivit färre."
+      },
+      {
+        "txt": "Man har lärt sig var kulorna ligger",
+        "ratt": false,
+        "kommentar": "Det handlar om vilka kulor som finns kvar, inte om vad man har lärt sig."
+      },
+      {
+        "txt": "Antalet kulor, och kanske antalet av en färg, har minskat",
+        "ratt": true
+      },
+      {
+        "txt": "Kulorna blandas bättre andra gången",
+        "ratt": false,
+        "kommentar": "Det handlar om vilka kulor som finns kvar, inte om hur de blandas."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.448",
@@ -109528,7 +109678,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I vilket fall är två dragningar ur samma påse oberoende?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med återläggning är påsen likadan vid båda dragningarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När den första kulan läggs tillbaka före andra dragningen.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende: den första dragningen påverkar inte den andra</p><p>Då måste påsen se likadan ut inför andra dragningen som inför den första.</p></li><li><p class=\"facit-rubrik\">Det gäller bara med återläggning</p><p>Läggs kulan tillbaka är både antalet kulor och antalet av varje färg detsamma. Utan återläggning ändras påsen, och dragningarna blir beroende.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> När den första kulan läggs tillbaka före andra dragningen.</p></div>",
     "familj": "Dragning utan återläggning",
     "geogebra": false,
     "miniräknare": true,
@@ -109539,14 +109689,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vad händer med antalet kulor av varje sort efter den första dragningen?</p>",
+    "ledtrad": "<p>Vad måste gälla för påsen för att andra dragningen ska ha samma sannolikheter som den första?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet utan återläggning"
     ],
-    "alternativ": [{"txt": "När den första kulan läggs tillbaka före andra dragningen", "ratt": true}, {"txt": "När den första kulan inte läggs tillbaka", "ratt": false, "kommentar": "Utan återläggning ändras innehållet i påsen, så dragningarna blir beroende."}, {"txt": "När påsen innehåller få kulor", "ratt": false, "kommentar": "Antalet kulor spelar ingen roll om kulan läggs tillbaka."}, {"txt": "Aldrig", "ratt": false, "kommentar": "Med återläggning är påsen likadan inför andra dragningen."}]
+    "alternativ": [
+      {
+        "txt": "När den första kulan läggs tillbaka före andra dragningen",
+        "ratt": true
+      },
+      {
+        "txt": "När den första kulan inte läggs tillbaka",
+        "ratt": false,
+        "kommentar": "Utan återläggning ändras innehållet i påsen, så dragningarna blir beroende."
+      },
+      {
+        "txt": "När påsen innehåller få kulor",
+        "ratt": false,
+        "kommentar": "Antalet kulor spelar ingen roll om kulan läggs tillbaka."
+      },
+      {
+        "txt": "Aldrig",
+        "ratt": false,
+        "kommentar": "Med återläggning är påsen likadan inför andra dragningen."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.449",
@@ -154397,11 +154568,10 @@ window.BANKMA1 = [
     "spel": true,
     "självrättning": true,
     "t": "<p>I en låda finns två röda och tre blå brickor. Två brickor tas utan återläggning. Hur stor är sannolikheten att båda är röda?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 135\" role=\"img\" aria-label=\"Två röda och tre blå brickor\" style=\"width:100%;max-width:500px\"><title>Två röda och tre blå brickor</title><rect width=\"500\" height=\"135\" rx=\"12\" fill=\"#fff\"/><circle cx=\"90\" cy=\"65\" r=\"25\" fill=\"#ba344e\"/><text x=\"90\" y=\"112\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">R</text><circle cx=\"170\" cy=\"65\" r=\"25\" fill=\"#ba344e\"/><text x=\"170\" y=\"112\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">R</text><circle cx=\"250\" cy=\"65\" r=\"25\" fill=\"#146a96\"/><text x=\"250\" y=\"112\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">B</text><circle cx=\"330\" cy=\"65\" r=\"25\" fill=\"#146a96\"/><text x=\"330\" y=\"112\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">B</text><circle cx=\"410\" cy=\"65\" r=\"25\" fill=\"#146a96\"/><text x=\"410\" y=\"112\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17\" fill=\"#172e46\">B</text></svg></span>",
-    "kgInstruktion": "Svara med ett bråk eller ett decimaltal.",
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Antalet brickor ändras efter det första valet.</strong></p><div class=\"facit-matte\">\\[\\frac25\\cdot\\frac14=\\frac1{10}=0{,}1\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> \\(1/10\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första brickan röd: 2 av 5</p><div class=\"facit-matte\">\\[P(\\text{röd})=\\frac25\\]</div></li><li><p class=\"facit-rubrik\">Sedan finns 1 röd bricka av 4 kvar</p><div class=\"facit-matte\">\\[P(\\text{röd igen})=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac25\\cdot\\frac14=\\frac2{20}=\\frac1{10}=0{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{10}=0{,}1\\)</p></div>",
     "ledtrad": "<p>Hur många röda brickor och hur många brickor totalt finns kvar efter en röd?</p>",
     "rättSvar": 0.1,
-    "svarFormat": "numeriskt",
+    "svarFormat": "sannolikhet",
     "svarstyp": "numeriskt",
     "tolerans": 1e-09,
     "repetition": {
@@ -154411,7 +154581,8 @@ window.BANKMA1 = [
       "underlag": "Ma1a/b/c VT22, delprov B"
     },
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Sannolikhet och granskning"
+    "familjTidigare": "Sannolikhet och granskning",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "8.10",
@@ -157055,8 +157226,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En påse innehåller 6 röda och 3 gula kulor. Två kulor dras utan återläggning. Träddiagrammet visar dragningarna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två dragningar ur 6 röda och 3 gula kulor. Grenen röd efter röd saknar sannolikhet.\"><title>Träddiagram för två dragningar ur 6 röda och 3 gula kulor. Grenen röd efter röd saknar sannolikhet.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f9f4ed\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">gul</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#B7791F\" font-weight=\"700\">gul</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">gul</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">6/9</text><rect x=\"61.9\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"72.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">3/8</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">3/9</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">6/8</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">2/8</text></svg></span><p>Vilken sannolikhet ska stå vid frågetecknet?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><p>Efter en röd kula finns 5 röda kvar av 8 kulor.</p><div class=\"facit-matte\">\\[\\frac58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac58\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frågetecknet står på grenen röd efter röd</p><p>Efter en röd kula finns 8 kulor kvar, och 5 av dem är röda.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P(\\text{röd igen})=\\frac58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{8}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "formaga": [
       "begrepp"
@@ -157069,9 +157239,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur många röda kulor och hur många kulor totalt finns kvar efter att en röd dragits?</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "5/8",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.601",
@@ -157085,8 +157256,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två elever lottas ut, en i taget, ur en grupp. Träddiagrammet visar sannolikheterna.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två lottningar. Första grenen tjej saknar sannolikhet, kille har 2/5.\"><title>Träddiagram för två lottningar. Första grenen tjej saknar sannolikhet, kille har 2/5.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f3f1f6\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"89.4\" y=\"110.0\" width=\"49.3\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#6B4C93\" font-weight=\"700\">tjej</text><rect x=\"42.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">tjej</text><rect x=\"134.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">kille</text><rect x=\"276.9\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#3F7A55\" font-weight=\"700\">kille</text><rect x=\"234.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">tjej</text><rect x=\"326.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">kille</text><rect x=\"133.9\" y=\"63.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"144.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">5/9</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">4/9</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">2/5</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">6/9</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">3/9</text></svg></span><p>Vilken sannolikhet ska stå vid frågetecknet?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenarna från samma punkt har summan 1</p><div class=\"facit-matte\">\\[1-\\frac25=\\frac35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac35\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenarna från samma punkt har summan 1</p><p>Grenen med \\(\\frac25\\) och grenen med frågetecknet utgår från samma punkt.</p><div class=\"facit-matte\">\\[1-\\frac25=\\frac35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{5}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "formaga": [
       "begrepp"
@@ -157099,9 +157269,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Sannolikheterna på grenarna från samma punkt summerar alltid till 1.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "3/5",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.602",
@@ -157115,8 +157286,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en påse ligger kulorna i figuren. Två kulor dras utan återläggning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"356\" height=\"158\" viewBox=\"0 0 356 158\" role=\"img\" aria-label=\"Påse med 5 gröna och 2 vita kulor.\"><title>Påse med 5 gröna och 2 vita kulor.</title><rect x=\"1\" y=\"1\" width=\"354\" height=\"156\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><path d=\"M40 40 Q36 144 118 144 Q176 144 176 40 Z\" fill=\"#f6efe2\" stroke=\"#9a7b4f\" stroke-width=\"2\"/><path d=\"M34 40 L182 40\" stroke=\"#9a7b4f\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"57\" cy=\"68\" r=\"13\" fill=\"#6f9b80\" stroke=\"#3F7A55\" stroke-width=\"2\"/><circle cx=\"91\" cy=\"68\" r=\"13\" fill=\"#6f9b80\" stroke=\"#3F7A55\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"68\" r=\"13\" fill=\"#6f9b80\" stroke=\"#3F7A55\" stroke-width=\"2\"/><circle cx=\"159\" cy=\"68\" r=\"13\" fill=\"#6f9b80\" stroke=\"#3F7A55\" stroke-width=\"2\"/><circle cx=\"57\" cy=\"102\" r=\"13\" fill=\"#6f9b80\" stroke=\"#3F7A55\" stroke-width=\"2\"/><circle cx=\"91\" cy=\"102\" r=\"13\" fill=\"#a7abb2\" stroke=\"#8a8f98\" stroke-width=\"2\"/><circle cx=\"125\" cy=\"102\" r=\"13\" fill=\"#a7abb2\" stroke=\"#8a8f98\" stroke-width=\"2\"/><circle cx=\"208\" cy=\"58\" r=\"8\" fill=\"#6f9b80\" stroke=\"#3F7A55\" stroke-width=\"2\"/><text x=\"222\" y=\"63\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2b3440\">5 gröna</text><circle cx=\"208\" cy=\"84\" r=\"8\" fill=\"#a7abb2\" stroke=\"#8a8f98\" stroke-width=\"2\"/><text x=\"222\" y=\"89\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2b3440\">2 vita</text></svg></span><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två dragningar ur 5 gröna och 2 vita kulor. Grenen vit efter vit saknar sannolikhet.\"><title>Träddiagram för två dragningar ur 5 gröna och 2 vita kulor. Grenen vit efter vit saknar sannolikhet.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f0f4f1\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f3f4f5\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"89.4\" y=\"110.0\" width=\"49.3\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#3F7A55\" font-weight=\"700\">grön</text><rect x=\"42.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">grön</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">vit</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#6b7280\" font-weight=\"700\">vit</text><rect x=\"234.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">grön</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">vit</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">5/7</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">4/6</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">2/6</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">2/7</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">5/6</text><rect x=\"338.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"348.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text></svg></span><p>Vilken sannolikhet ska stå vid frågetecknet?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><p>Efter en vit kula finns 1 vit kvar av 6 kulor.</p><div class=\"facit-matte\">\\[\\frac16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac16\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frågetecknet står på grenen vit efter vit</p><p>Efter en vit kula finns 6 kulor kvar, och 1 av dem är vit.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P(\\text{vit igen})=\\frac16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{6}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "formaga": [
       "procedur"
@@ -157129,9 +157299,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Räkna kulorna i påsen efter att en vit kula tagits bort.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "1/6",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.603",
@@ -157145,8 +157316,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En påse innehåller 4 röda och 5 gula kulor. Två kulor dras utan återläggning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två dragningar ur 4 röda och 5 gula kulor med alla sannolikheter utskrivna.\"><title>Träddiagram för två dragningar ur 4 röda och 5 gula kulor med alla sannolikheter utskrivna.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f9f4ed\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">gul</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#B7791F\" font-weight=\"700\">gul</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">gul</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/9</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">3/8</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">5/8</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">5/9</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/8</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">4/8</text></svg></span><p>Hur stor är sannolikheten att båda kulorna är gula?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplicera längs vägen gul–gul.</p></li><li><div class=\"facit-matte\">\\[\\frac59\\cdot\\frac48=\\frac{20}{72}=\\frac5{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac5{18}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första kulan gul: 5 av 9</p><div class=\"facit-matte\">\\[P(\\text{gul})=\\frac59\\]</div></li><li><p class=\"facit-rubrik\">Efter en gul kula finns 4 gula av 8 kvar</p><div class=\"facit-matte\">\\[P(\\text{gul igen})=\\frac48\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac59\\cdot\\frac48=\\frac{20}{72}=\\frac5{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{18}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
       "procedur"
@@ -157159,9 +157329,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Följ grenen gul och sedan gul igen och multiplicera.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "5/18",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.604",
@@ -157175,8 +157346,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en låda ligger 3 svarta och 5 vita strumpor. Elsa tar två strumpor utan att titta.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två strumpor ur 3 svarta och 5 vita. Grenen vit efter svart saknar sannolikhet.\"><title>Träddiagram för två strumpor ur 3 svarta och 5 vita. Grenen vit efter svart saknar sannolikhet.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#eeeff0\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f3f4f5\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"85.0\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2b3440\" font-weight=\"700\">svart</text><rect x=\"38.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">svart</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">vit</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#6b7280\" font-weight=\"700\">vit</text><rect x=\"230.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">svart</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">vit</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">3/8</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">2/7</text><rect x=\"146.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"156.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">5/8</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">3/7</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">4/7</text></svg></span><p>Vilken sannolikhet ska stå vid frågetecknet?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter en svart strumpa finns alla 5 vita kvar av 7 strumpor.</p></li><li><div class=\"facit-matte\">\\[\\frac57\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac57\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frågetecknet står på grenen vit efter svart</p><p>Efter en svart strumpa finns 7 strumpor kvar, och alla 5 vita finns kvar.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P(\\text{vit})=\\frac57\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{7}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "formaga": [
       "procedur"
@@ -157189,9 +157359,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur många strumpor finns kvar efter den första? Hur många av dem är vita?</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "5/7",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.605",
@@ -157205,8 +157376,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I en burk ligger 7 vita och 2 svarta knappar. Två knappar tas utan återläggning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram för två knappar ur 7 vita och 2 svarta, med produkterna 42/72, 14/72, 14/72 och 2/72 under löven.\"><title>Träddiagram för två knappar ur 7 vita och 2 svarta, med produkterna 42/72, 14/72, 14/72 och 2/72 under löven.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f3f4f5\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#eeeff0\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#6b7280\" font-weight=\"700\">vit</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">vit</text><rect x=\"38.9\" y=\"240.0\" width=\"54.3\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"66.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">42/72</text><rect x=\"134.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">svart</text><rect x=\"134.8\" y=\"240.0\" width=\"54.3\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"162.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">14/72</text><rect x=\"276.9\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2b3440\" font-weight=\"700\">svart</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">vit</text><rect x=\"230.8\" y=\"240.0\" width=\"54.3\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"258.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">14/72</text><rect x=\"326.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">svart</text><rect x=\"330.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"354.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">2/72</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">7/9</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">6/8</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">2/8</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">2/9</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">7/8</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">1/8</text></svg></span><p>Hur stor är sannolikheten att knapparna får olika färg?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två vägar ger olika färg: vit–svart och svart–vit.</p></li><li><div class=\"facit-matte\">\\[\\frac{14}{72}+\\frac{14}{72}=\\frac{28}{72}=\\frac7{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac7{18}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olika färg: vit–svart eller svart–vit</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{vit, svart})=\\frac79\\cdot\\frac28=\\frac{14}{72}\\\\&P(\\text{svart, vit})=\\frac29\\cdot\\frac78=\\frac{14}{72}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två ordningar ger händelsen: \\(P=P(\\text{väg 1})+P(\\text{väg 2})\\)</p><div class=\"facit-matte\">\\[\\frac{14}{72}+\\frac{14}{72}=\\frac{28}{72}=\\frac7{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{18}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
       "procedur",
@@ -157220,9 +157390,10 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "ledtrad": "<p>Vilka vägar ger en vit och en svart knapp? Addera deras sannolikheter.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "7/18",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.606",
@@ -157236,7 +157407,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En påse innehöll 5 röda och 3 blå kulor. Två kulor dras utan återläggning. Hugo har ritat trädet nedan, men en sannolikhet är fel.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två dragningar ur 5 röda och 3 blå kulor. Grenen röd efter röd har värdet 5/8.\"><title>Träddiagram för två dragningar ur 5 röda och 3 blå kulor. Grenen röd efter röd har värdet 5/8.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#eff2f6\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">5/8</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">5/8</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">3/7</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">3/8</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">5/7</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">2/7</text></svg></span><p>Vilken sannolikhet i trädet är fel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter en röd kula finns 4 röda av 7 kvar. Grenen röd efter röd ska vara \\(\\frac47\\), inte \\(\\frac58\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grenen röd efter röd, \\(\\frac58\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenarna från samma punkt har summan 1</p><p>Efter röd ska grenarna röd och blå bli 1 tillsammans, men \\(\\frac58+\\frac37\\ne1\\).</p></li><li><p class=\"facit-rubrik\">Räkna grenen röd efter röd</p><p>Efter en röd kula finns 4 röda av 7 kvar. Grenen ska vara \\(\\frac47\\), inte \\(\\frac58\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Grenen röd efter röd, \\(\\frac58\\).</p></div>",
     "familj": "Dragning utan återläggning",
     "formaga": [
       "begrepp",
@@ -157273,7 +157444,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "3 av 8 kulor är blå."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.607",
@@ -157287,7 +157459,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Trädet visar två dragningar utan återläggning ur en påse med röda och blå kulor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram: röd 5/9 och blå 4/9 i första dragningen, därefter 4/8 och 4/8 efter röd, 5/8 och 3/8 efter blå.\"><title>Träddiagram: röd 5/9 och blå 4/9 i första dragningen, därefter 4/8 och 4/8 efter röd, 5/8 och 3/8 efter blå.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#eff2f6\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">5/9</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">4/8</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">4/8</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">4/9</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">5/8</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">3/8</text></svg></span><p>Använd sannolikheterna från båda dragningarna. Hur många röda kulor fanns i påsen från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Använd sannolikheter från båda dragningarna</strong></p><p>Låt \\(N\\) vara antalet kulor och \\(r\\) antalet röda från början. Av första grenen får vi \\(r/N=5/9\\).</p><p>Efter att en blå kula dragits finns fortfarande \\(r\\) röda kulor, men totalt \\(N-1\\) kulor. Trädet visar då \\(r/(N-1)=5/8\\).</p><p>Därför är \\(r=5N/9=5(N-1)/8\\). Lös ekvationen:</p><div class=\"facit-matte\">\\[8N=9(N-1)\\quad\\Rightarrow\\quad N=9,\\quad r=5.\\]</div><p>Enbart sannolikheten \\(5/9\\) i första dragningen hade inte räckt för att bestämma antalet kulor.</p><p class=\"facit-svar\"><strong>Svar:</strong> 5 röda kulor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla antalet kulor \\(N\\) och antalet röda \\(r\\)</p><p>Första dragningen: \\(\\frac rN=\\frac59\\).</p><p>Efter en blå kula finns alla \\(r\\) röda kvar av \\(N-1\\) kulor: \\(\\frac r{N-1}=\\frac58\\).</p></li><li><p class=\"facit-rubrik\">Båda uttrycken ger \\(r\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&r=\\frac{5N}9=\\frac{5(N-1)}8\\\\&8N=9(N-1)\\\\&N=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(N=9\\)</p><div class=\"facit-matte\">\\[r=\\frac{5\\cdot9}9=5\\]</div><p>Enbart sannolikheten \\(\\frac59\\) i första dragningen hade inte räckt för att bestämma antalet kulor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 röda kulor</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
       "begrepp",
@@ -157304,7 +157476,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 5,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.608",
@@ -157318,8 +157491,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ur en hög med 12 kort, där 5 är hjärter, dras två kort utan återläggning.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två kort ur 12 kort varav 5 hjärter. Grenen hjärter efter hjärter saknar sannolikhet.\"><title>Träddiagram för två kort ur 12 kort varav 5 hjärter. Grenen hjärter efter hjärter saknar sannolikhet.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#eeeff0\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"76.1\" y=\"110.0\" width=\"75.7\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">hjärter</text><rect x=\"30.3\" y=\"208.0\" width=\"71.3\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">hjärter</text><rect x=\"134.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">annat</text><rect x=\"276.9\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2b3440\" font-weight=\"700\">annat</text><rect x=\"222.3\" y=\"208.0\" width=\"71.3\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">hjärter</text><rect x=\"326.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">annat</text><rect x=\"109.8\" y=\"63.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"131.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">5/12</text><rect x=\"61.9\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"72.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"146.0\" y=\"161.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"168.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">7/11</text><rect x=\"266.0\" y=\"63.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"288.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">7/12</text><rect x=\"229.8\" y=\"161.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"251.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">5/11</text><rect x=\"338.0\" y=\"161.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"360.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">6/11</text></svg></span><p>Vilken sannolikhet ska stå vid frågetecknet?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><p>Efter ett hjärter finns 4 hjärter kvar av 11 kort.</p><div class=\"facit-matte\">\\[\\frac4{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac4{11}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frågetecknet står på grenen hjärter efter hjärter</p><p>Efter ett hjärter finns 11 kort kvar, och 4 av dem är hjärter.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P(\\text{hjärter igen})=\\frac4{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4}{11}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "formaga": [
       "procedur"
@@ -157332,9 +157504,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur många hjärter och hur många kort finns kvar?</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "4/11",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.609",
@@ -157348,8 +157521,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En grupp har 6 tjejer och 4 killar. Två personer lottas ut, en i taget, till en uppgift.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två lottningar ur 6 tjejer och 4 killar. Grenen kille efter tjej saknar sannolikhet.\"><title>Träddiagram för två lottningar ur 6 tjejer och 4 killar. Grenen kille efter tjej saknar sannolikhet.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f3f1f6\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"89.4\" y=\"110.0\" width=\"49.3\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#6B4C93\" font-weight=\"700\">tjej</text><rect x=\"42.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">tjej</text><rect x=\"134.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">kille</text><rect x=\"276.9\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#3F7A55\" font-weight=\"700\">kille</text><rect x=\"234.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">tjej</text><rect x=\"326.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">kille</text><rect x=\"109.8\" y=\"63.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"131.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">6/10</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">5/9</text><rect x=\"146.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"156.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"266.0\" y=\"63.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"288.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">4/10</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">6/9</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">3/9</text></svg></span><p>Vilken sannolikhet ska stå vid frågetecknet?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter att en tjej lottats ut finns alla 4 killar kvar av 9 personer.</p></li><li><div class=\"facit-matte\">\\[\\frac49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac49\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Frågetecknet står på grenen kille efter tjej</p><p>Efter att en tjej har lottats ut finns 9 personer kvar, och alla 4 killar är bland dem.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P(\\text{kille})=\\frac49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{4}{9}\\)</p></div>",
     "familj": "Dragning utan återläggning",
     "formaga": [
       "procedur"
@@ -157362,9 +157534,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Vilka personer finns kvar efter att en tjej har lottats ut?</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "4/9",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.610",
@@ -157378,8 +157551,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En styrelse har 8 tjejer och 4 killar. Två personer lottas ut, en i taget. Två grenar i trädet saknar sannolikhet.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två lottningar ur 8 tjejer och 4 killar. Grenen kille i första lottningen och grenen kille efter kille saknar sannolikhet.\"><title>Träddiagram för två lottningar ur 8 tjejer och 4 killar. Grenen kille i första lottningen och grenen kille efter kille saknar sannolikhet.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f3f1f6\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"89.4\" y=\"110.0\" width=\"49.3\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#6B4C93\" font-weight=\"700\">tjej</text><rect x=\"42.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">tjej</text><rect x=\"134.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">kille</text><rect x=\"276.9\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#3F7A55\" font-weight=\"700\">kille</text><rect x=\"234.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">tjej</text><rect x=\"326.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">kille</text><rect x=\"109.8\" y=\"63.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"131.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">8/12</text><rect x=\"37.8\" y=\"161.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"59.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">7/11</text><rect x=\"146.0\" y=\"161.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"168.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">4/11</text><rect x=\"266.0\" y=\"63.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"276.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"229.8\" y=\"161.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"251.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6B4C93\" font-weight=\"700\">8/11</text><rect x=\"338.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"348.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text></svg></span><p>Hur stor är sannolikheten att båda som lottas ut är killar?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fyll först i grenarna: kille först \\(\\frac4{12}\\), kille efter kille \\(\\frac3{11}\\).</p></li><li><div class=\"facit-matte\">\\[\\frac4{12}\\cdot\\frac3{11}=\\frac{12}{132}=\\frac1{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{11}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kille först: 4 av 12</p><div class=\"facit-matte\">\\[P(\\text{kille})=\\frac4{12}\\]</div></li><li><p class=\"facit-rubrik\">Efter en kille finns 3 killar av 11 kvar</p><div class=\"facit-matte\">\\[P(\\text{kille igen})=\\frac3{11}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac4{12}\\cdot\\frac3{11}=\\frac{12}{132}=\\frac1{11}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{11}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
       "procedur"
@@ -157392,9 +157564,10 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "ledtrad": "<p>Fyll i de saknade grenarna och multiplicera längs vägen kille–kille.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "1/11",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.611",
@@ -157408,8 +157581,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en skål ligger 7 kolor och 3 lakritsbitar. Ali tar två bitar utan att titta och äter upp dem.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två godisbitar ur 7 kolor och 3 lakritsbitar.\"><title>Träddiagram för två godisbitar ur 7 kolor och 3 lakritsbitar.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f9f4ed\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#eeeff0\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#2b3440\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"89.4\" y=\"110.0\" width=\"49.3\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#B7791F\" font-weight=\"700\">kola</text><rect x=\"42.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">kola</text><rect x=\"126.3\" y=\"208.0\" width=\"71.3\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">lakrits</text><rect x=\"268.1\" y=\"110.0\" width=\"75.7\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#2b3440\" font-weight=\"700\">lakrits</text><rect x=\"234.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">kola</text><rect x=\"318.3\" y=\"208.0\" width=\"71.3\" height=\"24\" rx=\"12\" fill=\"#dddfe0\" stroke=\"#2b3440\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">lakrits</text><rect x=\"109.8\" y=\"63.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"131.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">7/10</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">6/9</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">3/9</text><rect x=\"266.0\" y=\"63.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"288.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">3/10</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#B7791F\" font-weight=\"700\">7/9</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b5b8bc\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#2b3440\" font-weight=\"700\">2/9</text></svg></span><p>Hur stor är sannolikheten att den första biten är en kola och den andra en lakritsbit?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><div class=\"facit-matte\">\\[\\frac{7}{10}\\cdot\\frac{3}{9}=\\frac{21}{90}=\\frac7{30}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac7{30}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första biten en kola: 7 av 10</p><div class=\"facit-matte\">\\[P(\\text{kola})=\\frac7{10}\\]</div></li><li><p class=\"facit-rubrik\">Alla 3 lakritsbitar finns kvar av 9</p><div class=\"facit-matte\">\\[P(\\text{lakrits efter kola})=\\frac39\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><div class=\"facit-matte\">\\[\\frac7{10}\\cdot\\frac39=\\frac{21}{90}=\\frac7{30}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{30}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
       "procedur"
@@ -157422,9 +157594,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Följ vägen kola–lakrits och multiplicera.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "7/30",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.612",
@@ -157438,7 +157611,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Trädet gäller två dragningar utan återläggning ur en påse med 3 röda och 4 blå kulor.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för två dragningar ur 3 röda och 4 blå kulor.\"><title>Träddiagram för två dragningar ur 3 röda och 4 blå kulor.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f8f0ee\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#eff2f6\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">blå</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">3/7</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">2/6</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">4/6</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">4/7</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">3/6</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">3/6</text></svg></span><p>Maja räknar \\(\\frac37\\cdot\\frac26=\\frac17\\). Vilken fråga besvarar beräkningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan återläggning: räkna med det som finns kvar efter förra dragningen, och multiplicera längs grenen</p><p>\\(\\frac37\\cdot\\frac26\\) följer grenen röd och sedan röd igen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sannolikheten att båda kulorna är röda.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\frac37\\) är röd i första dragningen</p><p>3 av 7 kulor är röda från början.</p></li><li><p class=\"facit-rubrik\">\\(\\frac26\\) är röd igen efter en röd</p><p>Efter en röd kula finns 2 röda av 6 kvar.</p></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och sedan }B)=P(A)\\cdot P(B\\text{ efter }A)\\)</p><p>Produkten följer vägen röd och sedan röd, alltså att båda kulorna är röda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hur stor är sannolikheten att båda kulorna är röda?</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
       "begrepp"
@@ -157473,7 +157646,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Då används grenarna 4/6 och 3/6."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.613",
@@ -157487,8 +157661,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/1",
     "t": "<p>I en godispåse finns 12 bitar, varav 5 är sura. Lisa tar två bitar.</p><p>Hur många procentenheter större är sannolikheten att båda är sura om hon lägger tillbaka den första biten, jämfört med om hon äter upp den?</p>",
-    "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med återläggning:</p></li><li><div class=\"facit-matte\">\\[\\left(\\frac5{12}\\right)^2=\\frac{25}{144}\\approx0{,}1736\\]</div></li><li><p>Utan återläggning:</p></li><li><div class=\"facit-matte\">\\[\\frac5{12}\\cdot\\frac4{11}=\\frac{20}{132}\\approx0{,}1515\\]</div></li><li><div class=\"facit-matte\">\\[17{,}36\\,\\%-15{,}15\\,\\%\\approx2{,}2\\ \\text{procentenheter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,2 procentenheter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med återläggning finns 5 sura av 12 vid båda dragen</p><div class=\"facit-matte\">\\[\\frac5{12}\\cdot\\frac5{12}=\\frac{25}{144}\\approx0{,}1736\\]</div></li><li><p class=\"facit-rubrik\">Utan återläggning finns 4 sura av 11 vid andra draget</p><div class=\"facit-matte\">\\[\\frac5{12}\\cdot\\frac4{11}=\\frac{20}{132}\\approx0{,}1515\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden i procentenheter</p><div class=\"facit-matte\">\\[17{,}36\\,\\%-15{,}15\\,\\%\\approx2{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,2 procentenheter</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
       "procedur"
@@ -157504,7 +157677,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 2.2096,
     "tolerans": 0.06,
-    "svarEnhet": "procentenheter"
+    "svarEnhet": "procentenheter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.614",
@@ -157518,8 +157692,8 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/1",
     "t": "<p>Klassen säljer 60 lotter, och 6 av dem ger vinst. Du köper 3 lotter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram för de två första lotterna: nit 54/60 och vinst 6/60, därefter 53/59 och 6/59 efter nit, 54/59 och 5/59 efter vinst.\"><title>Träddiagram för de två första lotterna: nit 54/60 och vinst 6/60, därefter 53/59 och 6/59 efter nit, 54/59 och 5/59 efter vinst.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f3f4f5\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"93.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#6b7280\" font-weight=\"700\">nit</text><rect x=\"46.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">nit</text><rect x=\"134.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">vinst</text><rect x=\"276.9\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#3F7A55\" font-weight=\"700\">vinst</text><rect x=\"238.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">nit</text><rect x=\"326.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">vinst</text><rect x=\"101.7\" y=\"63.0\" width=\"52.3\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"127.8\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">54/60</text><rect x=\"29.7\" y=\"161.0\" width=\"52.3\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"55.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">53/59</text><rect x=\"146.0\" y=\"161.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"168.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">6/59</text><rect x=\"266.0\" y=\"63.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"288.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">6/60</text><rect x=\"221.7\" y=\"161.0\" width=\"52.3\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"247.8\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">54/59</text><rect x=\"338.0\" y=\"161.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"360.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">5/59</text></svg></span><p>Trädet visar de två första lotterna. Hur stor är sannolikheten att du vinner på minst en av dina tre lotter?</p>",
-    "kgInstruktion": "Svara i procent och avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna komplementet: alla tre lotterna är nitlotter.</p></li><li><div class=\"facit-matte\">\\[P(\\text{tre nitar})=\\frac{54}{60}\\cdot\\frac{53}{59}\\cdot\\frac{52}{58}\\approx0{,}7248\\]</div></li><li><div class=\"facit-matte\">\\[P(\\text{minst en vinst})=1-0{,}7248\\approx0{,}275\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 27,5 %.</p></div>",
+    "kgInstruktion": "Svara i procent.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen till minst en vinst är tre nitlotter</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{tre nitar})=\\frac{54}{60}\\cdot\\frac{53}{59}\\cdot\\frac{52}{58}\\\\&\\approx0{,}7248\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}7248\\approx0{,}275=27{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(27{,}5\\,\\%\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
       "problemlösning",
@@ -157535,7 +157709,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 27.5161,
-    "tolerans": 0.06
+    "tolerans": 0.06,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.615",
@@ -157549,8 +157724,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/1",
     "t": "<p>Ett lag består av 5 tjejer och 4 killar. Tre lagkaptener lottas ut, en i taget. Hur stor är sannolikheten att minst en av dem är kille?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet är att alla tre är tjejer.</p></li><li><div class=\"facit-matte\">\\[\\frac59\\cdot\\frac48\\cdot\\frac37=\\frac{60}{504}=\\frac5{42}\\]</div></li><li><div class=\"facit-matte\">\\[1-\\frac5{42}=\\frac{37}{42}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{37}{42}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen till minst en kille är tre tjejer</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{tre tjejer})\\\\&=\\frac59\\cdot\\frac48\\cdot\\frac37=\\frac{60}{504}=\\frac5{42}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac5{42}=\\frac{37}{42}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{37}{42}\\)</p></div>",
     "familj": "Beroende händelser i problemlösning",
     "formaga": [
       "problemlösning",
@@ -157564,9 +157738,10 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "ledtrad": "<p>Räkna sannolikheten att alla tre är tjejer och dra bort den från 1.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "37/42",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.616",

@@ -97598,7 +97598,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sannolikheten att vinna är 0,27. Bestäm sannolikheten att inte vinna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är ofta enklast att räkna på motsatsen.</p></li><li><p>Använd att sannolikheten för en händelse och dess komplement tillsammans är 1.</p></li><li><p><strong>0,73</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinna och inte vinna är varandras komplement</p><p>Antingen vinner du eller inte, så sannolikheterna blir 1 tillsammans.</p></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[P(\\text{inte vinna})=1-0{,}27=0{,}73\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,73</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
@@ -97617,7 +97617,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.05",
@@ -98149,7 +98150,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett system har tre komponenter. Varje komponent fungerar med sannolikheten 92 %, oberoende av de andra. Hur stor är sannolikheten att minst en komponent inte fungerar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är ofta enklast att räkna på motsatsen.</p></li><li><p>Använd att sannolikheten för en händelse och dess komplement tillsammans är 1.</p></li><li><p>\\(1-0{,}92^3\\approx\\)<strong>0,2213</strong>,</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen: alla tre komponenter fungerar</p><div class=\"facit-matte\">\\[P(\\text{alla fungerar})=0{,}92^3\\approx0{,}7787\\]</div></li><li><p class=\"facit-rubrik\">Minst en fungerar inte: \\(P=1-P(\\text{alla fungerar})\\)</p><div class=\"facit-matte\">\\[1-0{,}92^3\\approx0{,}2213\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}2213\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -98167,7 +98168,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.19",
@@ -98180,27 +98182,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En händelse har sannolikheten 35 %. Hur stor är sannolikheten för komplementhändelsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är ofta enklast att räkna på motsatsen.</p></li><li><p>Använd att sannolikheten för en händelse och dess komplement tillsammans är 1.</p></li><li><p><strong>65 %</strong>.</p></li></ol></div>",
+    "t": "<p>En händelse har sannolikheten 12 %. Hur stor är sannolikheten för komplementhändelsen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen är att händelsen inte inträffar</p><p>Tillsammans har de sannolikheten 100 %.</p></li><li><p class=\"facit-rubrik\">Komplementhändelsen i procent: \\(P(\\text{inte }A)=100\\,\\%-P(A)\\)</p><div class=\"facit-matte\">\\[100\\,\\%-12\\,\\%=88\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(88\\,\\%\\)</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "65",
+    "rättSvar": "88",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>En händelse och dess komplement summerar till 100 %.</p>",
+    "ledtrad": "<p>En händelse och dess komplement har tillsammans sannolikheten 100 %.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
     ],
-    "svarFormat": "procent"
+    "svarFormat": "procent",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.20",
@@ -98606,26 +98609,27 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En maskin tillverkar en godkänd detalj med sannolikheten 0,92, oberoende av tidigare detaljer. Maskinen tillverkar fem detaljer.</p><p>Hur stor är sannolikheten att minst en detalj blir underkänd?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är ofta enklast att räkna på motsatsen.</p></li><li><p>Använd att sannolikheten för en händelse och dess komplement tillsammans är 1.</p></li><li><p>Komplementet är att alla fem är godkända.</p></li><li><p>\\(1-0{,}92^5\\approx\\)<strong>0,3409 = 34,1 %</strong>.</p></li></ol></div>",
+    "t": "<p>En maskin tillverkar en godkänd detalj med sannolikheten 0,97, oberoende av tidigare detaljer. Maskinen tillverkar fem detaljer. Hur stor är sannolikheten att minst en detalj blir underkänd?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen: alla fem detaljer blir godkända</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{alla godkända})\\\\&=0{,}97^5\\approx0{,}8587\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minst en underkänd: \\(P=1-P(\\text{alla godkända})\\)</p><div class=\"facit-matte\">\\[1-0{,}97^5\\approx0{,}1413=14{,}1\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}1413\\), alltså cirka \\(14{,}1\\,\\%\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "0.3409",
+    "rättSvar": 0.1413,
     "tolerans": 0.0001,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>”Minst en underkänd” är motsatsen till att alla fem blir godkända.</p>",
+    "ledtrad": "<p>Motsatsen till minst en underkänd är att alla fem blir godkända.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.33",
@@ -98672,7 +98676,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>En kontroll hittar ett fel med sannolikheten 0,94.</p><p>a) Bestäm sannolikheten att kontrollen missar felet.<br>b) Hur många procent är sannolikheten att kontrollen missar felet?</p>",
     "kgInstruktion": "Svara i decimalform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Att kontrollen missar felet är komplementhändelsen till att den hittar felet:</p><div class=\"facit-matte\">\\[1-0{,}94=0{,}06\\].</div></div></li><li><p>I procent är det 6 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar: a) 0,06  b) 6 %</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Missar och hittar är varandras komplement</p><div class=\"facit-matte\">\\[P(\\text{missar})=1-0{,}94=0{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,06</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Missar och hittar är varandras komplement</p><div class=\"facit-matte\">\\[P(\\text{missar})=1-0{,}94=0{,}06\\]</div></li><li><p class=\"facit-rubrik\">Skriv som procent: 1 = 100 %</p><div class=\"facit-matte\">\\[0{,}06=6\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\,\\%\\)</p></div></div></div></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
@@ -98700,14 +98704,15 @@ window.BANKMA1 = [
       "b"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>En kontroll hittar ett fel med sannolikheten 0,94.</p><p>Bestäm sannolikheten att kontrollen missar felet.</p>",
         "kgInstruktion": "Svara i decimalform.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Att missa felet är komplementhändelsen till att hitta det:</p><div class=\"facit-matte\">\\[1-0{,}94=0{,}06\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,06</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Missar och hittar är varandras komplement</p><div class=\"facit-matte\">\\[P(\\text{missar})=1-0{,}94=0{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,06</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>De två utfallen ”hittar felet” och ”missar felet” summerar till 1.</p>",
+        "ledtrad": "<p>Kontrollen hittar felet eller missar det. Tillsammans blir det 1.</p>",
         "traningsniva": 1,
         "arbetsinsats": 1,
         "fraga": "Bestäm sannolikheten att kontrollen missar felet."
@@ -98715,14 +98720,15 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En kontroll hittar ett fel med sannolikheten 0,94.</p><p>Hur många procent är sannolikheten att kontrollen missar felet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheten att missa felet är \\(1-0{,}94=0{,}06\\), och 0,06 = 6 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 %</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Missar och hittar är varandras komplement</p><div class=\"facit-matte\">\\[P(\\text{missar})=1-0{,}94=0{,}06\\]</div></li><li><p class=\"facit-rubrik\">Skriv som procent: 1 = 100 %</p><div class=\"facit-matte\">\\[0{,}06=6\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\,\\%\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>De två utfallen ”hittar felet” och ”missar felet” summerar till 1.</p>",
+        "ledtrad": "<p>Räkna ut sannolikheten att missa och skriv den i procent.</p>",
         "traningsniva": 1,
         "arbetsinsats": 1,
         "fraga": "Hur många procent är sannolikheten att kontrollen missar felet?"
-      }],
+      }
+    ],
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
     ],
@@ -98730,7 +98736,8 @@ window.BANKMA1 = [
       "sannolikhet",
       "procent"
     ],
-    "spelIntro": "<p>En kontroll hittar ett fel med sannolikheten 0,94.</p>"
+    "spelIntro": "<p>En kontroll hittar ett fel med sannolikheten 0,94.</p>",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.35",
@@ -102676,7 +102683,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Ett lyckohjul har 25 lika stora fält och ett av dem ger vinst.</p><p>a) Hur stor är sannolikheten att vinna två gånger i rad?<br>b) Hur stor är sannolikheten att vinna minst en gång på 8 spel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Två vinster i rad:</p><div class=\"facit-matte\">\\[(1/25)^2=1/625\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet till minst en vinst är ingen vinst på alla åtta spel: \\((24/25)^8\\).</p></li><li><p>Därför</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1-(24/25)^8\\approx0{,}279\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: a) \\(1/625\\)  b) cirka 27,9 %.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende snurr: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac1{25}\\cdot\\frac1{25}=\\frac1{625}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{625}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen vinst på åtta spel</p><div class=\"facit-matte\">\\[P(\\text{ingen vinst})=\\left(\\frac{24}{25}\\right)^8\\approx0{,}721\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}721\\approx0{,}279\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(0{,}279\\), alltså \\(27{,}9\\,\\%\\)</p></div></div></div></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -102699,15 +102706,15 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett lyckohjul har 25 lika stora fält och ett av dem ger vinst.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att vinna två gånger i rad?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Det är ofta enklast att räkna på motsatsen.</p></li><li><p>Använd att sannolikheten för en händelse och dess komplement tillsammans är 1.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\((\\frac{1}{25})^2=\\)<strong>1/625</strong>.</p></div></div>",
-        "ledtrad": "<p>Det är ofta enklast att räkna på motsatsen. Använd att sannolikheten för en händelse och dess komplement tillsammans är 1.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende snurr: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac1{25}\\cdot\\frac1{25}=\\frac1{625}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{625}\\)</p></div>",
+        "ledtrad": "<p>Hjulet minns inte förra snurret. Båda snurren ska ge vinst.</p>",
         "niva": "A"
       },
       {
         "etikett": "b",
         "t": "<p>Ett lyckohjul har 25 lika stora fält och ett av dem ger vinst.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att vinna minst en gång på 8 spel?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Det är ofta enklast att räkna på motsatsen.</p></li><li><p>Använd att sannolikheten för en händelse och dess komplement tillsammans är 1.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-(\\frac{24}{25})^8\\approx\\)<strong>0,279</strong>, alltså cirka <strong>27,9 %</strong>.</p></div></div>",
-        "ledtrad": "<p>Det är ofta enklast att räkna på motsatsen. Använd att sannolikheten för en händelse och dess komplement tillsammans är 1.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen vinst på åtta spel</p><div class=\"facit-matte\">\\[P(\\text{ingen vinst})=\\left(\\frac{24}{25}\\right)^8\\approx0{,}721\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}721\\approx0{,}279\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(0{,}279\\), alltså \\(27{,}9\\,\\%\\)</p></div>",
+        "ledtrad": "<p>Det är enklare att räkna ingen vinst på åtta spel och ta 1 minus det.</p>",
         "niva": "A"
       }
     ],
@@ -102719,9 +102726,10 @@ window.BANKMA1 = [
       "Beräkna sannolikheten för minst en händelse"
     ],
     "svarFormat": [
-      null,
+      "sannolikhet",
       "sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.140",
@@ -102735,7 +102743,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Låt \\(A\\) vara händelsen ”maskinen får ett visst fel under dagen”. Vilken händelse är komplementet \\(A^c\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet består av alla utfall där händelsen \\(A\\) inte inträffar.</p></li><li><p>Här betyder det att maskinen inte får just det aktuella felet under dagen.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Maskinen får inget sådant fel under dagen.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet är att A inte inträffar</p><p>Det gäller samma försök: samma maskin och samma dag.</p></li><li><p class=\"facit-rubrik\">Komplementet till ”får felet” är ”får inte felet”</p><p>Att maskinen får något annat fel säger inget om just detta fel. Två sådana fel ingår fortfarande i A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maskinen får inget sådant fel under dagen.</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": true,
@@ -102753,7 +102761,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
     ],
-    "alternativ": [{"txt": "Maskinen får minst två sådana fel under dagen.", "ratt": false, "kommentar": "Komplementet är att händelsen inte inträffar alls."}, {"txt": "Maskinen får inget sådant fel under dagen.", "ratt": true}, {"txt": "Maskinen fungerar perfekt under hela sin livstid.", "ratt": false, "kommentar": "Komplementet gäller samma dag, inte hela livstiden."}, {"txt": "Maskinen får något annat fel under dagen.", "ratt": false, "kommentar": "Maskinen kan få andra fel samtidigt. Komplementet är att just detta fel inte inträffar."}]
+    "alternativ": [
+      {
+        "txt": "Maskinen får minst två sådana fel under dagen.",
+        "ratt": false,
+        "kommentar": "Komplementet är att händelsen inte inträffar alls."
+      },
+      {
+        "txt": "Maskinen får inget sådant fel under dagen.",
+        "ratt": true
+      },
+      {
+        "txt": "Maskinen fungerar perfekt under hela sin livstid.",
+        "ratt": false,
+        "kommentar": "Komplementet gäller samma dag, inte hela livstiden."
+      },
+      {
+        "txt": "Maskinen får något annat fel under dagen.",
+        "ratt": false,
+        "kommentar": "Maskinen kan få andra fel samtidigt. Komplementet är att just detta fel inte inträffar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.141",
@@ -102767,7 +102796,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I ett område finns nio fågelbon. Vid en slumpmässigt vald tidpunkt är sannolikheten 25 % att fågelmamman är i ett visst bo. Antag att fåglarna i de olika bona är oberoende av varandra.</p><p>Hur stor är sannolikheten att minst en fågelmamma är i sitt bo?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Sannolikheten att en viss mamma inte är där är 0,75.</p></li><li><p>Ingen av nio: \\(0{,}75^9\\approx0{,}0751\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Minst en: \\(1-0{,}0751\\approx0{,}925\\), alltså cirka 92,5 %.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En fågelmamma är inte i sitt bo</p><div class=\"facit-matte\">\\[1-0{,}25=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Ingen av de nio är i sitt bo</p><div class=\"facit-matte\">\\[P(\\text{ingen})=0{,}75^9\\approx0{,}0751\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}0751\\approx0{,}925\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(0{,}925\\), alltså \\(92{,}5\\,\\%\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -102785,7 +102814,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.142",
@@ -102799,7 +102829,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Sannolikheten att ett paket <strong>inte</strong> blir försenat är 0,92.</p><p>a) Bestäm sannolikheten att paketet blir försenat.<br>b) Svara på a i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Försenat och inte försenat är komplement.</p></li><li><p>\\(1-0{,}92=0{,}08\\), vilket är 8 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar: a) 0,08  b) 8 %.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Försenat och inte försenat är varandras komplement</p><div class=\"facit-matte\">\\[P(\\text{försenat})=1-0{,}92=0{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,08</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Försenat och inte försenat är varandras komplement</p><div class=\"facit-matte\">\\[P(\\text{försenat})=1-0{,}92=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Skriv som procent: 1 = 100 %</p><div class=\"facit-matte\">\\[0{,}08=8\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\,\\%\\)</p></div></div></div></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
@@ -102827,13 +102857,14 @@ window.BANKMA1 = [
       "procent"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Sannolikheten att ett paket <strong>inte</strong> blir försenat är 0,92.</p><p>Bestäm sannolikheten att paketet blir försenat.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,08</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Försenat och inte försenat är varandras komplement</p><div class=\"facit-matte\">\\[P(\\text{försenat})=1-0{,}92=0{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,08</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>De två komplementära sannolikheterna ska tillsammans bli 1.</p>",
+        "ledtrad": "<p>Paketet är antingen försenat eller inte. Tillsammans blir det 1.</p>",
         "traningsniva": 1,
         "arbetsinsats": 1
       },
@@ -102841,20 +102872,22 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Sannolikheten att ett paket <strong>inte</strong> blir försenat är 0,92.</p><p>Hur stor är sannolikheten att paketet blir försenat?</p>",
         "kgInstruktion": "Svara i procent.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>8 %.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Försenat och inte försenat är varandras komplement</p><div class=\"facit-matte\">\\[P(\\text{försenat})=1-0{,}92=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Skriv som procent: 1 = 100 %</p><div class=\"facit-matte\">\\[0{,}08=8\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\,\\%\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>De två komplementära sannolikheterna ska tillsammans bli 1.</p>",
+        "ledtrad": "<p>Hur många hundradelar är 0,08?</p>",
         "traningsniva": 1,
         "arbetsinsats": 1
-      }],
+      }
+    ],
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
     ],
     "svarFormat": [
       "sannolikhet",
       "procent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.143",
@@ -102868,7 +102901,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En fyrsidig tärning (1–4) och en sexsidig tärning (1–6) kastas.</p><p>Bestäm sannolikheten att minst en av tärningarna visar 2.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplement: ingen visar 2.</p></li><li><p>\\(P=1-(\\frac{3}{4})(\\frac{5}{6})=1-\\frac{15}{24}=\\)<strong>\\(\\frac{3}{8}\\)</strong>.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen tvåa: ingen av tärningarna visar 2</p><div class=\"facit-matte\">\\[P(\\text{ingen tvåa})=\\frac34\\cdot\\frac56=\\frac{15}{24}\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac{15}{24}=\\frac9{24}=\\frac38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{8}\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -102885,7 +102918,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.144",
@@ -102899,7 +102934,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Vid varje försök är sannolikheten för lyckat resultat 35 %. Försöken är oberoende.</p><p>a) Bestäm sannolikheten för minst ett lyckat resultat på fem försök.<br>b) Skriv ett uttryck för sannolikheten för minst ett lyckat resultat på \\(n\\) försök.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sannolikheten för misslyckande i ett försök är</p><div class=\"facit-matte\">\\[1-0{,}35=0{,}65\\].</div></div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ingen framgång på fem försök har sannolikheten \\(0{,}65^5\\).</p></li><li><p>Alltså \\(1-0{,}65^5\\approx0{,}884\\), dvs.</p></li><li><p>88,4 %.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På \\(n\\) försök är motsvarande uttryck <strong>\\(1-0{,}65^n\\)</strong>.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett misslyckat försök</p><div class=\"facit-matte\">\\[1-0{,}35=0{,}65\\]</div></li><li><p class=\"facit-rubrik\">Ingen lyckas på fem försök</p><div class=\"facit-matte\">\\[P(\\text{ingen})=0{,}65^5\\approx0{,}116\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}65^5\\approx0{,}884=88{,}4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}884\\), alltså \\(88{,}4\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen lyckas på \\(n\\) försök</p><div class=\"facit-matte\">\\[P(\\text{ingen})=0{,}65^n\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[P(\\text{minst en})=1-0{,}65^n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-0{,}65^n\\)</p></div></div></div></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": true,
@@ -102923,20 +102958,20 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Vid varje försök är sannolikheten för lyckat resultat 35 %. Försöken är oberoende.</p><p>Bestäm sannolikheten för minst ett lyckat resultat på fem försök.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ingen framgång på fem försök har sannolikheten \\(0{,}65^5\\).</p></li><li><p>Alltså \\(1-0{,}65^5\\approx0{,}884\\), dvs.</p></li><li><p>88,4 %.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett misslyckat försök</p><div class=\"facit-matte\">\\[1-0{,}35=0{,}65\\]</div></li><li><p class=\"facit-rubrik\">Ingen lyckas på fem försök</p><div class=\"facit-matte\">\\[P(\\text{ingen})=0{,}65^5\\approx0{,}116\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}65^5\\approx0{,}884=88{,}4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}884\\), alltså \\(88{,}4\\,\\%\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Generaliserar du ”ingen framgång” från fem försök till \\(n\\) försök får du en potens med exponenten \\(n\\).</p>",
+        "ledtrad": "<p>Räkna först sannolikheten att alla fem försöken misslyckas.</p>",
         "traningsniva": 5,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Vid varje försök är sannolikheten för lyckat resultat 35 %. Försöken är oberoende.</p><p>Skriv ett uttryck för sannolikheten för minst ett lyckat resultat på \\(n\\) försök.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På \\(n\\) försök är motsvarande uttryck <strong>\\(1-0{,}65^n\\)</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen lyckas på \\(n\\) försök</p><div class=\"facit-matte\">\\[P(\\text{ingen})=0{,}65^n\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[P(\\text{minst en})=1-0{,}65^n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-0{,}65^n\\)</p></div>",
         "niva": "A",
         "poang": "0/0/1",
-        "ledtrad": "<p>Generaliserar du ”ingen framgång” från fem försök till \\(n\\) försök får du en potens med exponenten \\(n\\).</p>",
+        "ledtrad": "<p>Hur skrev du ”ingen lyckas” för fem försök? Byt 5 mot \\(n\\).</p>",
         "traningsniva": 5,
         "arbetsinsats": 2
       }
@@ -102947,7 +102982,8 @@ window.BANKMA1 = [
     "svarFormat": [
       "sannolikhet",
       null
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.145",
@@ -102961,7 +102997,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sannolikheten att en maskin fungerar felfritt under en dag är 0,96. Bestäm sannolikheten att den <strong>inte</strong> fungerar felfritt under dagen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelse: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[1-0{,}96=0{,}04\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,04</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inte felfritt är komplementet till felfritt</p><p>Under en dag fungerar maskinen antingen felfritt eller inte.</p></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[P(\\text{inte felfritt})=1-0{,}96=0{,}04\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,04</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": false,
@@ -102980,7 +103016,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.146",
@@ -102994,7 +103031,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En maskin klarar en start med sannolikheten 0,80. Fyra starter antas oberoende. Bestäm sannolikheten att minst en start misslyckas.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Alla fyra starter lyckas med sannolikheten</p><div class=\"facit-matte\">\\[0{,}80^4=0{,}4096\\].</div></div></li><li><p>Minst en misslyckas är komplementet:</p><div class=\"facit-matte\">\\[1-0{,}4096=0{,}5904\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 0,5904.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen: alla fyra starter lyckas</p><div class=\"facit-matte\">\\[P(\\text{alla lyckas})=0{,}80^4=0{,}4096\\]</div></li><li><p class=\"facit-rubrik\">Minst en misslyckas: \\(P=1-P(\\text{alla lyckas})\\)</p><div class=\"facit-matte\">\\[1-0{,}4096=0{,}5904\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5904</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -103012,7 +103049,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.147",
@@ -103026,7 +103064,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Varje detalj i en stor produktion är defekt med samma sannolikhet \\(p\\), och detaljerna betraktas som oberoende.</p>\n<p>När två detaljer kontrolleras är sannolikheten att minst en är defekt 0,19.</p>\n<p>a) Bestäm \\(p\\).<br>b) Hur många detaljer måste minst kontrolleras för att sannolikheten att hitta minst en defekt detalj ska vara minst 90 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1-(1-p)^2=0{,}19\\Rightarrow(1-p)^2=0{,}81\\].</div></li><li><p>Eftersom \\(0\\le p\\le1\\) är \\(1-p=0{,}90\\), så <strong>\\(p=0{,}10\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kravet är \\(1-0{,}90^n\\ge0{,}90\\), alltså \\(0{,}90^n\\le0{,}10\\).</p></li><li><p>Digital lösning ger \\(n\\ge21{,}85\\).</p></li><li><p>Antalet kontroller måste vara helt.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar: 0,10 och minst 22 detaljer.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-(1-p)^2=0{,}19\\]</div></li><li><p class=\"facit-rubrik\">Lös ut sannolikheten för två hela detaljer</p><div class=\"facit-matte\">\\[(1-p)^2=0{,}81\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, sannolikheten är positiv</p><div class=\"facit-matte\">\\[\\begin{aligned}&1-p=\\sqrt{0{,}81}=0{,}9\\\\&p=0{,}1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0{,}1\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><p>Med \\(n\\) detaljer är \\(P(\\text{minst en defekt})=1-0{,}9^n\\). Den ska vara minst 0,90, så \\(0{,}9^n\\) får vara högst 0,10.</p></li><li><p class=\"facit-rubrik\">Pröva värden på \\(n\\) med miniräknare</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}9^{21}\\approx0{,}109\\\\&0{,}9^{22}\\approx0{,}098\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minsta antal som räcker</p><p>21 detaljer ger \\(1-0{,}109=0{,}891\\), som är för lite. 22 detaljer ger \\(1-0{,}098=0{,}902\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 detaljer</p></div></div></div></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -103058,20 +103096,20 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Varje detalj i en stor produktion är defekt med samma sannolikhet \\(p\\), och detaljerna betraktas som oberoende.</p>\n<p>När två detaljer kontrolleras är sannolikheten att minst en är defekt 0,19.</p><p>Bestäm \\(p\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1-(1-p)^2=0{,}19\\Rightarrow(1-p)^2=0{,}81\\].</div></li><li><p>Eftersom \\(0\\le p\\le1\\) är \\(1-p=0{,}90\\), så <strong>\\(p=0{,}10\\)</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-(1-p)^2=0{,}19\\]</div></li><li><p class=\"facit-rubrik\">Lös ut sannolikheten för två hela detaljer</p><div class=\"facit-matte\">\\[(1-p)^2=0{,}81\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, sannolikheten är positiv</p><div class=\"facit-matte\">\\[\\begin{aligned}&1-p=\\sqrt{0{,}81}=0{,}9\\\\&p=0{,}1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0{,}1\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I a: uttryck sannolikheten för ”ingen defekt bland två”. I b: använd samma komplementidé med \\(n\\) detaljer och sök det minsta heltal som uppfyller kravet.</p>",
+        "ledtrad": "<p>Uttryck sannolikheten att ingen av två detaljer är defekt med hjälp av \\(p\\).</p>",
         "traningsniva": 5,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Varje detalj i en stor produktion är defekt med samma sannolikhet \\(p\\), och detaljerna betraktas som oberoende.</p>\n<p>När två detaljer kontrolleras är sannolikheten att minst en är defekt 0,19.</p><p>Hur många detaljer måste minst kontrolleras för att sannolikheten att hitta minst en defekt detalj ska vara minst 90 %?</p><p><em>Du kan använda \\(p=0{,}10\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kravet är \\(1-0{,}90^n\\ge0{,}90\\), alltså \\(0{,}90^n\\le0{,}10\\).</p></li><li><p>Digital lösning ger \\(n\\ge21{,}85\\).</p></li><li><p>Antalet kontroller måste vara helt.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><p>Med \\(n\\) detaljer är \\(P(\\text{minst en defekt})=1-0{,}9^n\\). Den ska vara minst 0,90, så \\(0{,}9^n\\) får vara högst 0,10.</p></li><li><p class=\"facit-rubrik\">Pröva värden på \\(n\\) med miniräknare</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}9^{21}\\approx0{,}109\\\\&0{,}9^{22}\\approx0{,}098\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minsta antal som räcker</p><p>21 detaljer ger \\(1-0{,}109=0{,}891\\), som är för lite. 22 detaljer ger \\(1-0{,}098=0{,}902\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 detaljer</p></div>",
         "niva": "A",
         "poang": "0/0/1",
-        "ledtrad": "<p>I a: uttryck sannolikheten för ”ingen defekt bland två”. I b: använd samma komplementidé med \\(n\\) detaljer och sök det minsta heltal som uppfyller kravet.</p>",
+        "ledtrad": "<p>Skriv sannolikheten för ingen defekt bland \\(n\\) detaljer och pröva olika \\(n\\).</p>",
         "traningsniva": 5,
         "arbetsinsats": 2
       }
@@ -103082,7 +103120,8 @@ window.BANKMA1 = [
     "svarFormat": [
       "sannolikhet",
       null
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.148",
@@ -103096,7 +103135,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tärning kastas. Hur stor är sannolikheten att resultatet inte är en sexa?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är ofta enklast att räkna på motsatsen.</p></li><li><p>Använd att sannolikheten för en händelse och dess komplement tillsammans är 1.</p></li><li><p><strong>\\(\\frac{5}{6}\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten för en sexa</p><div class=\"facit-matte\">\\[P(\\text{sexa})=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[P(\\text{inte sexa})=1-\\frac16=\\frac56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{6}\\)</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
@@ -103114,7 +103153,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.149",
@@ -103482,7 +103523,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En tärning kastas fem gånger. Bestäm sannolikheten att minst en sexa kommer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är ofta enklast att räkna på motsatsen.</p></li><li><p>Använd att sannolikheten för en händelse och dess komplement tillsammans är 1.</p></li><li><p>\\(1-(\\frac{5}{6})^5\\approx\\)<strong>0,5981</strong>,</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen sexa på fem kast</p><div class=\"facit-matte\">\\[P(\\text{ingen sexa})=\\left(\\frac56\\right)^5\\approx0{,}4019\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}4019=0{,}5981\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}5981\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -103500,7 +103541,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.157",
@@ -103720,7 +103762,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En kontroll upptäcker ett fel med sannolikheten 0,20 per oberoende kontroll. Hur många kontroller behövs minst för att sannolikheten att upptäcka felet minst en gång ska vara minst 99 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> En kontroll missar felet med sannolikheten \\(0{,}80\\).</p></li><li><p>Efter \\(n\\) oberoende kontroller är sannolikheten att alla missar</p></li><li><p>\\[0{,}80^n.\\]</p></li><li><p>Vi vill att sannolikheten att upptäcka felet minst en gång ska vara minst 0,99:</p></li><li><p>\\[1-0{,}80^n\\ge0{,}99.\\]</p></li><li><p>Detta ger</p></li><li><p>\\[0{,}80^n\\le0{,}01.\\]</p></li><li><p>Digital lösning ger \\(n\\ge20{,}64\\).</p></li><li><p>Antalet kontroller måste vara ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar: minst 21 kontroller.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kontroll missar felet</p><div class=\"facit-matte\">\\[1-0{,}20=0{,}80\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><p>Efter \\(n\\) kontroller är \\(P(\\text{minst en upptäckt})=1-0{,}8^n\\). Den ska vara minst 0,99, så \\(0{,}8^n\\) får vara högst 0,01.</p></li><li><p class=\"facit-rubrik\">Pröva värden på \\(n\\) med miniräknare</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}8^{20}\\approx0{,}0115\\\\&0{,}8^{21}\\approx0{,}0092\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minsta antal som räcker</p><p>20 kontroller ger \\(1-0{,}0115=0{,}9885\\), som är för lite. 21 kontroller ger \\(1-0{,}0092=0{,}9908\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 21 kontroller</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -103732,13 +103774,14 @@ window.BANKMA1 = [
       "problemlösning",
       "procedur"
     ],
-    "ledtrad": "<p>Efter \\(n\\) misslyckade kontroller i rad är sannolikheten \\(0{,}80^n\\). Översätt 99 %-kravet till ett villkor på denna komplementhändelse.</p>",
+    "ledtrad": "<p>Skriv sannolikheten att alla \\(n\\) kontroller missar felet. Pröva sedan olika \\(n\\) med miniräknaren.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.163",
@@ -103963,27 +104006,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Sannolikheten att vinna är 0,18. Hur stor är sannolikheten att inte vinna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är ofta enklast att räkna på motsatsen.</p></li><li><p>Använd att sannolikheten för en händelse och dess komplement tillsammans är 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>0,82</strong></p></div>",
+    "t": "<p>Sannolikheten att skolbussen kommer i tid är 0,86. Hur stor är sannolikheten att den inte kommer i tid?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I tid och sen är varandras komplement</p><p>Bussen är antingen i tid eller sen.</p></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[P(\\text{sen})=1-0{,}86=0{,}14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,14</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "0.82",
+    "rättSvar": "0.14",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>”Vinna” och ”inte vinna” är komplement och summerar till 1.</p>",
+    "ledtrad": "<p>Bussen kan bara vara i tid eller inte i tid. Vad blir de två sannolikheterna tillsammans?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.169",
@@ -106893,7 +106937,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Sannolikheten för träff i ett försök är 20 %. Försöket görs tre gånger, oberoende av varandra. Hur stor är sannolikheten för <strong>minst en träff</strong>?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Ingen träff på tre försök har sannolikheten</p><div class=\"facit-matte\">\\[0{,}8^3=0{,}512\\].</div></div></li><li><p>Därför blir</p></li><li><div class=\"facit-matte\">\\[P(\\text{minst en})=1-0{,}512=0{,}488\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 0,488 (48,8 %).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: tre missar</p><div class=\"facit-matte\">\\[P(\\text{tre missar})=0{,}8^3=0{,}512\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}512=0{,}488\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,488 (\\(48{,}8\\,\\%\\))</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -106911,7 +106955,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.255",
@@ -106925,7 +106970,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två oberoende försök har samma träffsannolikhet \\(p\\). Sannolikheten för minst en träff är 36 %. Bestäm \\(p\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ingen träff har sannolikheten \\((1-p)^2\\).</p></li><li><p>Därför</p></li><li><div class=\"facit-matte\">\\[1-(1-p)^2=0{,}36\\Rightarrow(1-p)^2=0{,}64\\].</div></li><li><p>Eftersom \\(0\\le p\\le1\\) fås \\(1-p=0{,}80\\), alltså <strong>\\(p=0{,}20\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-(1-p)^2=0{,}36\\]</div></li><li><p class=\"facit-rubrik\">Lös ut sannolikheten för två missar</p><div class=\"facit-matte\">\\[(1-p)^2=0{,}64\\]</div></li><li><p class=\"facit-rubrik\">Dra roten ur, sannolikheten är positiv</p><div class=\"facit-matte\">\\[\\begin{aligned}&1-p=\\sqrt{0{,}64}=0{,}8\\\\&p=0{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[1-0{,}8^2=1-0{,}64=0{,}36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0{,}2\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -106944,7 +106989,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.256",
@@ -106958,7 +107004,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Träffsannolikheten är 25 % i vart och ett av fyra oberoende försök. Vilket uttryck ger sannolikheten för minst en träff?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet till minst en träff är fyra missar.</p></li><li><p>En miss har sannolikheten 0,75, så fyra missar har sannolikheten \\(0{,}75^4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(1-0{,}75^4\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: fyra missar</p><p>En miss har sannolikheten \\(1-0{,}25=0{,}75\\).</p><div class=\"facit-matte\">\\[P(\\text{fyra missar})=0{,}75^4\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[P(\\text{minst en träff})=1-0{,}75^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1-0{,}75^4\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -106977,7 +107023,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "alternativ": [{"txt": "\\(1-0{,}25^4\\)", "ratt": false, "kommentar": "1 − 0,25⁴ är sannolikheten att inte alla fyra försöken blir träff."}, {"txt": "\\(0{,}25^4\\)", "ratt": false, "kommentar": "0,25⁴ är sannolikheten för fyra träffar."}, {"txt": "\\(1-0{,}75^4\\)", "ratt": true}, {"txt": "\\(4\\cdot0{,}25\\)", "ratt": false, "kommentar": "4 · 0,25 = 1 skulle betyda att det är säkert, men det kan bli fyra missar."}]
+    "alternativ": [
+      {
+        "txt": "\\(1-0{,}25^4\\)",
+        "ratt": false,
+        "kommentar": "1 − 0,25⁴ är sannolikheten att inte alla fyra försöken blir träff."
+      },
+      {
+        "txt": "\\(0{,}25^4\\)",
+        "ratt": false,
+        "kommentar": "0,25⁴ är sannolikheten för fyra träffar."
+      },
+      {
+        "txt": "\\(1-0{,}75^4\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(4\\cdot0{,}25\\)",
+        "ratt": false,
+        "kommentar": "4 · 0,25 = 1 skulle betyda att det är säkert, men det kan bli fyra missar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.257",
@@ -106991,7 +107058,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Träffsannolikheten är 30 % i vart och ett av två oberoende försök. Noah säger: ”Minst en träff är \\(30\\%+30\\%=60\\%\\).” Vilket svar beskriver felet bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Via komplementet blir sannolikheten</p><div class=\"facit-matte\">\\[1-0{,}70^2=1-0{,}49=0{,}51\\].</div></div></li><li><p>Om man bara adderar 30 % + 30 % räknas utfallet ”träff i båda” med två gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Rätt sannolikhet är 51 %, eftersom två träffar annars räknas dubbelt i summan 60 %.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}70^2=1-0{,}49=0{,}51=51\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Var kommer 60 % ifrån?</p><p>Summan 30 % + 30 % räknar fallet med träff i båda försöken två gånger, en gång i varje term. Det fallet har sannolikheten \\(0{,}3^2=9\\,\\%\\), och \\(60\\,\\%-9\\,\\%=51\\,\\%\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rätt sannolikhet är 51 %, eftersom två träffar annars räknas dubbelt i summan 60 %.</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -107010,7 +107077,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "alternativ": [{"txt": "Rätt sannolikhet är 51 %, eftersom två träffar annars räknas dubbelt i summan 60 %.", "ratt": true}, {"txt": "Rätt sannolikhet är 60 %, eftersom försöken är oberoende och därför kan adderas.", "ratt": false, "kommentar": "Summan räknar fallet med två träffar två gånger."}, {"txt": "Rätt sannolikhet är 9 %, eftersom oberoende sannolikheter alltid ska multipliceras.", "ratt": false, "kommentar": "9 % är sannolikheten för två träffar, inte minst en."}, {"txt": "Rätt sannolikhet är 70 %, eftersom minst en träff är komplementet till en miss.", "ratt": false, "kommentar": "Komplementet till minst en träff är två missar: 1 − 0,7² = 0,51."}]
+    "alternativ": [
+      {
+        "txt": "Rätt sannolikhet är 51 %, eftersom två träffar annars räknas dubbelt i summan 60 %.",
+        "ratt": true
+      },
+      {
+        "txt": "Rätt sannolikhet är 60 %, eftersom försöken är oberoende och därför kan adderas.",
+        "ratt": false,
+        "kommentar": "Summan räknar fallet med två träffar två gånger."
+      },
+      {
+        "txt": "Rätt sannolikhet är 9 %, eftersom oberoende sannolikheter alltid ska multipliceras.",
+        "ratt": false,
+        "kommentar": "9 % är sannolikheten för två träffar, inte minst en."
+      },
+      {
+        "txt": "Rätt sannolikhet är 70 %, eftersom minst en träff är komplementet till en miss.",
+        "ratt": false,
+        "kommentar": "Komplementet till minst en träff är två missar: 1 − 0,7² = 0,51."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.258",
@@ -107024,7 +107112,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Sannolikheten för träff är 5 % i vart och ett av fem oberoende försök. Alva uppskattar sannolikheten för minst en träff till \\(5\\cdot5\\%=25\\%\\). Vilken bedömning är bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fem missar har sannolikheten \\(0{,}95^5\\approx0{,}7738\\).</p></li><li><p>Därför är</p></li><li><div class=\"facit-matte\">\\[P(\\text{minst en träff})=1-0{,}7738\\approx0{,}2262=22{,}6\\%\\].</div></li><li><p>Att bara addera fem gånger 5 % dubbelräknar fall där två eller flera träffar inträffar.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Den exakta sannolikheten är cirka 22,6 %, eftersom summan 25 % dubbelräknar utfall där flera träffar inträffar.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: fem missar</p><div class=\"facit-matte\">\\[P(\\text{fem missar})=0{,}95^5\\approx0{,}7738\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}7738\\approx0{,}2262=22{,}6\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Varför blir 25 % för mycket?</p><p>Summan 5 · 5 % räknar utfall med två eller flera träffar flera gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den exakta sannolikheten är cirka 22,6 %, eftersom summan 25 % dubbelräknar utfall där flera träffar inträffar.</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -107043,7 +107131,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "alternativ": [{"txt": "25 % är exakt rätt eftersom försöken är oberoende.", "ratt": false, "kommentar": "Summan räknar utfall med flera träffar mer än en gång."}, {"txt": "Den exakta sannolikheten är cirka 77,4 %, eftersom fem missar är samma sak som minst en träff.", "ratt": false, "kommentar": "77,4 % är sannolikheten för fem missar, alltså komplementet."}, {"txt": "Den exakta sannolikheten är 5 %, eftersom bara det första försöket räknas.", "ratt": false, "kommentar": "Alla fem försöken räknas."}, {"txt": "Den exakta sannolikheten är cirka 22,6 %, eftersom summan 25 % dubbelräknar utfall där flera träffar inträffar.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "25 % är exakt rätt eftersom försöken är oberoende.",
+        "ratt": false,
+        "kommentar": "Summan räknar utfall med flera träffar mer än en gång."
+      },
+      {
+        "txt": "Den exakta sannolikheten är cirka 77,4 %, eftersom fem missar är samma sak som minst en träff.",
+        "ratt": false,
+        "kommentar": "77,4 % är sannolikheten för fem missar, alltså komplementet."
+      },
+      {
+        "txt": "Den exakta sannolikheten är 5 %, eftersom bara det första försöket räknas.",
+        "ratt": false,
+        "kommentar": "Alla fem försöken räknas."
+      },
+      {
+        "txt": "Den exakta sannolikheten är cirka 22,6 %, eftersom summan 25 % dubbelräknar utfall där flera träffar inträffar.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.259",
@@ -107057,7 +107166,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Tre oberoende försök har samma träffsannolikhet \\(p\\). Sannolikheten för minst en träff är 78,4 %. Bestäm \\(p\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ingen träff har sannolikheten \\((1-p)^3\\).</p></li><li><p>Därför</p></li><li><div class=\"facit-matte\">\\[1-(1-p)^3=0{,}784\\Rightarrow(1-p)^3=0{,}216=0{,}6^3\\].</div></li><li><p>Alltså \\(1-p=0,6\\) och <strong>\\(p=0{,}40\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-(1-p)^3=0{,}784\\]</div></li><li><p class=\"facit-rubrik\">Lös ut sannolikheten för tre missar</p><div class=\"facit-matte\">\\[(1-p)^3=0{,}216\\]</div></li><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 3 är 0,216?</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}6^3=0{,}216\\\\&1-p=0{,}6\\\\&p=0{,}4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0{,}4\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -107076,7 +107185,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.260",
@@ -107090,7 +107200,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Träffsannolikheten är 15 % i varje oberoende försök. Hur många försök behövs minst för att sannolikheten för minst en träff ska överstiga 50 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(n\\) missar är sannolikheten \\(0{,}85^n\\).</p></li><li><p>Vi söker minsta \\(n\\) med \\(1-0{,}85^n&gt;0{,}50\\).</p></li><li><p>För 4 försök: \\(1-0{,}85^4\\approx0{,}478\\), för 5 försök: \\(1-0{,}85^5\\approx0{,}556\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: 5 försök.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><p>Efter \\(n\\) försök är \\(P(\\text{minst en träff})=1-0{,}85^n\\).</p></li><li><p class=\"facit-rubrik\">Pröva värden på \\(n\\) med miniräknare</p><div class=\"facit-matte\">\\[\\begin{aligned}&n=4:\\ 1-0{,}85^4\\approx0{,}478\\\\&n=5:\\ 1-0{,}85^5\\approx0{,}556\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minsta antal som räcker</p><p>Fyra försök ger under 50 %, fem försök ger över 50 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 försök</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -107108,7 +107218,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.261",
@@ -107122,7 +107233,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Träffsannolikheten är 35 % i vart och ett av två oberoende försök.</p><p>a) Bestäm sannolikheten för minst en träff.<br>b) Bestäm sannolikheten för exakt en träff.<br>c) Förklara skillnaden genom att ange sannolikheten för två träffar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1-0{,}65^2=0{,}5775\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\cdot0{,}35\\cdot0{,}65=0{,}455\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Två träffar:</p><div class=\"facit-matte\">\\[0{,}35^2=0{,}1225\\].</div></div></li><li><div class=\"facit-berakning\"><p>Och</p><div class=\"facit-matte\">\\[0{,}455+0{,}1225=0{,}5775\\].</div></div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar: 0,5775; 0,455; 0,1225.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: två missar</p><div class=\"facit-matte\">\\[P(\\text{två missar})=0{,}65^2=0{,}4225\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}4225=0{,}5775\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5775</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en träff: träff–miss eller miss–träff</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{T, M})=0{,}35\\cdot0{,}65=0{,}2275\\\\&P(\\text{M, T})=0{,}65\\cdot0{,}35=0{,}2275\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop de två ordningarna</p><div class=\"facit-matte\">\\[0{,}2275+0{,}2275=0{,}455\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,455</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två träffar</p><div class=\"facit-matte\">\\[P(\\text{två träffar})=0{,}35^2=0{,}1225\\]</div></li><li><p class=\"facit-rubrik\">Minst en träff = exakt en träff eller två träffar</p><div class=\"facit-matte\">\\[0{,}455+0{,}1225=0{,}5775\\]</div><p>Skillnaden mellan a och b är just fallet med två träffar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,1225</p></div></div></div></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -107157,30 +107268,30 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Träffsannolikheten är 35 % i vart och ett av två oberoende försök.</p><p>Bestäm sannolikheten för minst en träff.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1-0{,}65^2=0{,}5775\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: två missar</p><div class=\"facit-matte\">\\[P(\\text{två missar})=0{,}65^2=0{,}4225\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}4225=0{,}5775\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5775</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>”Minst en” består av två disjunkta fall: exakt en träff eller två träffar.</p>",
+        "ledtrad": "<p>Motsatsen till minst en träff är två missar.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Träffsannolikheten är 35 % i vart och ett av två oberoende försök.</p><p>Bestäm sannolikheten för exakt en träff.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[2\\cdot0{,}35\\cdot0{,}65=0{,}455\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en träff: träff–miss eller miss–träff</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{T, M})=0{,}35\\cdot0{,}65=0{,}2275\\\\&P(\\text{M, T})=0{,}65\\cdot0{,}35=0{,}2275\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop de två ordningarna</p><div class=\"facit-matte\">\\[0{,}2275+0{,}2275=0{,}455\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,455</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>”Minst en” består av två disjunkta fall: exakt en träff eller två träffar.</p>",
+        "ledtrad": "<p>Den enda träffen kan komma i första eller andra försöket.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Träffsannolikheten är 35 % i vart och ett av två oberoende försök.</p><p>Förklara skillnaden genom att ange sannolikheten för två träffar.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Två träffar:</p><div class=\"facit-matte\">\\[0{,}35^2=0{,}1225\\].</div></div></li><li><div class=\"facit-berakning\"><p>Och</p><div class=\"facit-matte\">\\[0{,}455+0{,}1225=0{,}5775\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två träffar</p><div class=\"facit-matte\">\\[P(\\text{två träffar})=0{,}35^2=0{,}1225\\]</div></li><li><p class=\"facit-rubrik\">Minst en träff = exakt en träff eller två träffar</p><div class=\"facit-matte\">\\[0{,}455+0{,}1225=0{,}5775\\]</div><p>Skillnaden mellan a och b är just fallet med två träffar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,1225</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>”Minst en” består av två disjunkta fall: exakt en träff eller två träffar.</p>",
+        "ledtrad": "<p>Vilket fall ingår i ”minst en träff” men inte i ”exakt en träff”?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -107188,7 +107299,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.262",
@@ -107990,13 +108102,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sannolikheten att en maskin stannar under ett pass är 0,18. Bestäm sannolikheten att den inte stannar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>”Stannar” och ”stannar inte” är komplement.</p></li><li><p>Därför</p></li><li><div class=\"facit-matte\">\\[P(\\text{inte stannar})=1-0{,}18=0{,}82\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 0,82.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stannar och stannar inte är varandras komplement</p><p>Under ett pass händer det ena eller det andra.</p></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[P(\\text{stannar inte})=1-0{,}18=0{,}82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,82</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
     "rättSvar": 0.82,
-    "tolerans": 0.01,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp",
@@ -108009,7 +108121,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.402",
@@ -108022,26 +108135,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Sannolikheten för träff i ett försök är 0,20. Två oberoende försök görs. Bestäm sannolikheten för minst en träff.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Ingen träff betyder två missar:</p><div class=\"facit-matte\">\\[0{,}80^2=0{,}64\\].</div></div></li><li><p>Komplementet blir</p></li><li><div class=\"facit-matte\">\\[1-0{,}64=0{,}36\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 0,36.</strong></p></div></div>",
+    "t": "<p>En basketspelare sätter en trepoängare med sannolikheten 0,40. Hon skjuter två trepoängare, oberoende av varandra. Hur stor är sannolikheten att minst en går i?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: två missar</p><div class=\"facit-matte\">\\[P(\\text{två missar})=0{,}60\\cdot0{,}60=0{,}36\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}36=0{,}64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,64</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.36,
-    "tolerans": 0.01,
+    "rättSvar": 0.64,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Komplementet är två missar, vilket har sannolikheten \\(0{,}80^2\\).</p>",
+    "ledtrad": "<p>Räkna först sannolikheten för en miss och sedan för två missar i rad.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.403",
@@ -108055,13 +108169,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Två vanliga tärningar kastas. Bestäm sannolikheten att minst en av dem visar en sexa.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet till ”minst en sexa” är ”ingen sexa”.</p></li><li><p>För två tärningar är sannolikheten för ingen sexa</p></li><li><div class=\"facit-matte\">\\[(5/6)^2=25/36\\].</div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[1-25/36=11/36\\approx0{,}306\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: cirka 0,306.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen sexa: båda visar något annat</p><div class=\"facit-matte\">\\[P(\\text{ingen sexa})=\\frac56\\cdot\\frac56=\\frac{25}{36}\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac{25}{36}=\\frac{11}{36}\\approx0{,}306\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{11}{36}\\approx0{,}306\\)</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.306,
-    "tolerans": 0.006,
+    "rättSvar": 0.3055555555555556,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -108074,7 +108188,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.404",
@@ -108088,7 +108203,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sannolikheten att det regnar i morgon anges till 35 %. Hur stor är sannolikheten att det inte regnar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Regn och inget regn är komplement, så sannolikheterna summerar till 100 %:</p><div class=\"facit-matte\">\\[100\\%-35\\%=65\\%\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 65 %.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Regn och inget regn är varandras komplement</p><p>I morgon regnar det eller inte.</p></li><li><p class=\"facit-rubrik\">Komplementhändelsen i procent: \\(P(\\text{inte }A)=100\\,\\%-P(A)\\)</p><div class=\"facit-matte\">\\[100\\,\\%-35\\,\\%=65\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(65\\,\\%\\)</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
@@ -108107,7 +108222,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.405",
@@ -109730,26 +109846,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Sannolikheten för händelsen A är 0,35. Hur stor är sannolikheten att A <strong>inte</strong> inträffar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelse: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[1-0{,}35=0{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,65</p></div>",
+    "t": "<p>Sannolikheten för händelsen A är 0,41. Hur stor är sannolikheten att A inte inträffar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[P(\\text{inte }A)=1-0{,}41=0{,}59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,59</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.65,
+    "rättSvar": 0.59,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Antingen inträffar A eller inte. Tillsammans är sannolikheterna 1.</p>",
+    "ledtrad": "<p>Antingen inträffar A eller inte. Vad blir de två sannolikheterna tillsammans?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.450",
@@ -109762,8 +109879,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Sannolikheten för händelsen A är 0,08. Hur stor är sannolikheten att A <strong>inte</strong> inträffar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelse: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[1-0{,}08=0{,}92\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,92</p></div>",
+    "t": "<p>För en händelse \\(A\\) gäller \\(P(A)=0{,}08\\). Bestäm \\(P(\\text{inte }A)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[P(\\text{inte }A)=1-0{,}08=0{,}92\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,92</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
@@ -109775,13 +109892,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Antingen inträffar A eller inte. Tillsammans är sannolikheterna 1.</p>",
+    "ledtrad": "<p>A inträffar sällan. Blir sannolikheten att A inte inträffar stor eller liten?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.451",
@@ -109794,8 +109912,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Sannolikheten för händelsen A är 0,625. Hur stor är sannolikheten att A <strong>inte</strong> inträffar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelse: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[1-0{,}625=0{,}375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,375</p></div>",
+    "t": "<p>På en skola är andelen elever som cyklar till skolan 0,625. En elev väljs slumpvis. Hur stor är sannolikheten att eleven inte cyklar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cyklar och cyklar inte är varandras komplement</p><p>Varje elev cyklar eller gör det inte.</p></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{cyklar inte})\\\\&=1-0{,}625=0{,}375\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,375</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
@@ -109807,13 +109925,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Antingen inträffar A eller inte. Tillsammans är sannolikheterna 1.</p>",
+    "ledtrad": "<p>Dra bort 0,625 från 1. Tänk på tusendelarna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.452",
@@ -109826,27 +109945,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En tärning kastas. Hur stor är sannolikheten att den <strong>inte</strong> visar en sexa?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelse: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[1-\\frac16=\\frac56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac56\\)</p></div>",
+    "t": "<p>Ett lyckohjul har 12 lika stora fält, och 3 av dem ger vinst. Hur stor är sannolikheten att inte vinna på ett snurr?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P(\\text{vinst})=\\frac3{12}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[P(\\text{ingen vinst})=1-\\frac14=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{4}\\)</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "bråk",
-    "rättSvar": "5/6",
+    "rättSvar": "3/4",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur stor är sannolikheten för en sexa?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur stor är sannolikheten att vinna? Komplementet är att inte vinna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.453",
@@ -109859,9 +109978,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Prognosen säger 30 % risk för regn i morgon. Hur stor är sannolikheten att det inte regnar, enligt prognosen?</p>",
+    "t": "<p>En reseapp anger 30 % risk att tåget blir försenat i morgon. Hur stor är sannolikheten att tåget går i tid, enligt appen?</p>",
     "kgInstruktion": "Svara i procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelse: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[100\\ \\%-30\\ \\%=70\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Försenat och i tid är varandras komplement</p><p>Tåget är antingen försenat eller i tid.</p></li><li><p class=\"facit-rubrik\">Komplementhändelsen i procent: \\(P(\\text{inte }A)=100\\,\\%-P(A)\\)</p><div class=\"facit-matte\">\\[100\\,\\%-30\\,\\%=70\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(70\\,\\%\\)</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": false,
@@ -109873,13 +109992,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Regn och inte regn tillsammans ger 100 %.</p>",
+    "ledtrad": "<p>Tåget kan bara vara försenat eller i tid. Hur många procent blir det tillsammans?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.454",
@@ -109892,27 +110012,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En tärning kastas två gånger. Hur stor är sannolikheten att få minst en sexa?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna via komplementhändelsen ”ingen”.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">P(ingen sexa) =</p><div class=\"facit-matte\">\\[\\left(\\frac{5}{6}\\right)^{2}=\\frac{25}{36}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">P(minst en) =</p><div class=\"facit-matte\">\\[1-\\frac{25}{36}=\\frac{11}{36}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{11}{36}\\)</strong></p></div></div>",
+    "t": "<p>Ett lyckohjul har fyra lika stora fält, och ett av dem ger vinst. Hjulet snurras två gånger. Hur stor är sannolikheten att vinna minst en gång?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen vinst: båda snurren hamnar på ett nitfält</p><div class=\"facit-matte\">\\[P(\\text{ingen vinst})=\\frac34\\cdot\\frac34=\\frac9{16}\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac9{16}=\\frac7{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{16}\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "11/36",
+    "rättSvar": "7/16",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Motsatsen till ”minst en” är ”ingen alls”. Vilken är sannolikheten för den?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Motsatsen till minst en vinst är två nitar. Hur stor är sannolikheten för en nit?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.455",
@@ -109926,8 +110046,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tärning kastas tre gånger. Hur stor är sannolikheten att få minst en sexa?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna via komplementhändelsen ”ingen”.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">P(ingen sexa) =</p><div class=\"facit-matte\">\\[\\left(\\frac{5}{6}\\right)^{3}=\\frac{125}{216}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">P(minst en) =</p><div class=\"facit-matte\">\\[1-\\frac{125}{216}=\\frac{91}{216}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{91}{216}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen sexa på tre kast</p><div class=\"facit-matte\">\\[P(\\text{ingen sexa})=\\left(\\frac56\\right)^3=\\frac{125}{216}\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac{125}{216}=\\frac{91}{216}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{91}{216}\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -109938,14 +110057,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Motsatsen till ”minst en” är ”ingen alls”. Vilken är sannolikheten för den?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Varje kast ger ingen sexa med sannolikheten 5/6. Hur blir det för tre kast i rad?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.456",
@@ -109959,8 +110079,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett mynt kastas tre gånger. Hur stor är sannolikheten att få minst en krona?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna via komplementhändelsen ”ingen”.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">P(ingen krona) =</p><div class=\"facit-matte\">\\[\\left(\\frac{1}{2}\\right)^{3}=\\frac{1}{8}\\]</div></div></li><li><p>P(minst en) = 7/8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{7}{8}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen krona betyder tre klavar</p><div class=\"facit-matte\">\\[P(\\text{tre klavar})=\\left(\\frac12\\right)^3=\\frac18\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac18=\\frac78\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{8}\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -109971,14 +110090,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Motsatsen till ”minst en” är ”ingen alls”. Vilken är sannolikheten för den?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Det finns bara ett utfall utan krona. Vilket?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.457",
@@ -109991,27 +110111,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I ett lotteri finns 10 lotter, varav 3 vinnande. Du köper 2 lotter. Hur stor är sannolikheten att minst en vinner?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna via komplementhändelsen ”ingen”.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">P(ingen vinst) =</p><div class=\"facit-matte\">\\[\\frac{\\frac{7}{10}\\cdot 6}{9}=\\frac{42}{90}=\\frac{7}{15}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">P(minst en) =</p><div class=\"facit-matte\">\\[1-\\frac{7}{15}=\\frac{8}{15}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{8}{15}\\)</strong></p></div></div>",
+    "t": "<p>I en burk ligger 12 lappar, och 4 av dem ger vinst. Du drar två lappar. Hur stor är sannolikheten att minst en av dem ger vinst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen vinst: båda lapparna är nitar</p><p>Efter en nitlapp finns 7 nitar kvar av 11 lappar.</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{två nitar})\\\\&=\\frac8{12}\\cdot\\frac7{11}=\\frac{56}{132}=\\frac{14}{33}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac{14}{33}=\\frac{19}{33}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{19}{33}\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "8/15",
+    "rättSvar": "19/33",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Motsatsen till ”minst en” är ”ingen alls”. Vilken är sannolikheten för den?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Räkna sannolikheten att båda lapparna är nitar. Den första lappen läggs inte tillbaka.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.458",
@@ -110025,26 +110145,26 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sannolikheten att en produkt är felaktig är 0,1. Fem produkter kontrolleras. Hur stor är sannolikheten att minst en är felaktig?</p>",
-    "kgInstruktion": "Avrunda till tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en felaktig är komplementet till ingen felaktig</p><div class=\"facit-matte\">\\[P(\\text{ingen})=0{,}9^5\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelse: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[1-0{,}9^5\\approx0{,}410\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,410</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen felaktig: alla fem är hela</p><div class=\"facit-matte\">\\[P(\\text{alla hela})=0{,}9^5=0{,}59049\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}59049=0{,}40951\\approx0{,}41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}40951\\approx0{,}41\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.41,
-    "tolerans": 0.0006,
+    "rättSvar": 0.40951,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna först sannolikheten att det <em>aldrig</em> inträffar.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur stor är sannolikheten att en produkt är hel? Alla fem ska vara hela i motsatsen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.459",
@@ -110058,26 +110178,26 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En person träffar ett mål med sannolikheten 0,3 per försök. Hur stor är sannolikheten att personen träffar minst en gång på fyra försök?</p>",
-    "kgInstruktion": "Avrunda till tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en träff är komplementet till ingen träff</p><div class=\"facit-matte\">\\[P(\\text{ingen})=0{,}7^4\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelse: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[1-0{,}7^4\\approx0{,}760\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,760</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen träff: fyra missar</p><div class=\"facit-matte\">\\[P(\\text{fyra missar})=0{,}7^4=0{,}2401\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}2401=0{,}7599\\approx0{,}76\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}7599\\approx0{,}76\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.76,
-    "tolerans": 0.0006,
+    "rättSvar": 0.7599,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna först sannolikheten att det <em>aldrig</em> inträffar.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>En miss har sannolikheten 0,7. Hur stor är sannolikheten för fyra missar i rad?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.460",
@@ -110090,27 +110210,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Sannolikheten att en blomma inte gror är 0,2. Tre frön sås. Hur stor är sannolikheten att minst ett frö inte gror?</p>",
-    "kgInstruktion": "Avrunda till tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna via komplementhändelsen.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">P(alla gror) =</p><div class=\"facit-matte\">\\[0{,}8^{3}=0{,}512\\]</div></div></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[1-0{,}512=0{,}488\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>0,488</strong></p></div></div>",
+    "t": "<p>Sannolikheten att ett frö inte gror är 0,25. Tre frön sås, oberoende av varandra. Hur stor är sannolikheten att minst ett av fröna inte gror?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen: alla tre frön gror</p><div class=\"facit-matte\">\\[P(\\text{alla gror})=0{,}75^3=0{,}421875\\]</div></li><li><p class=\"facit-rubrik\">Minst ett gror inte: \\(P=1-P(\\text{alla gror})\\)</p><div class=\"facit-matte\">\\[1-0{,}421875=0{,}578125\\approx0{,}58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}578125\\approx0{,}58\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.488,
-    "tolerans": 0.0006,
+    "rättSvar": 0.578125,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna först sannolikheten att det <em>aldrig</em> inträffar.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Motsatsen till att minst ett frö inte gror är att alla gror.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.461",
@@ -110124,7 +110244,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två oberoende lampor fungerar var och en med sannolikheten 0,9. Hur stor är sannolikheten att minst en av dem fungerar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna via komplementhändelsen.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">P(båda trasiga) =</p><div class=\"facit-matte\">\\[0{,}1\\cdot 0{,}1=0{,}01\\]</div></div></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[1-0{,}01=0{,}99\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>0,99</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen fungerar: båda lamporna är trasiga</p><div class=\"facit-matte\">\\[P(\\text{båda trasiga})=0{,}1\\cdot0{,}1=0{,}01\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}01=0{,}99\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,99</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "geogebra": false,
     "miniräknare": true,
@@ -110136,13 +110256,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Beräkna först sannolikheten att det <em>aldrig</em> inträffar.</p>",
+    "ledtrad": "<p>Det enda fallet där ingen lampa lyser är att båda är trasiga.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna sannolikheten för minst en händelse"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.462",
@@ -110156,7 +110277,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad är komplementhändelsen till ”minst en sexa” när en tärning kastas fyra gånger?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”Minst en” och ”ingen” täcker tillsammans alla utfall</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen sexa</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp alla utfall vid fyra kast</p><p>Antalet sexor kan vara 0, 1, 2, 3 eller 4.</p></li><li><p class=\"facit-rubrik\">Minst en sexa är 1, 2, 3 eller 4 sexor</p><p>Det som återstår är 0 sexor, alltså ingen sexa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen sexa</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": true,
@@ -110167,14 +110288,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilken händelse täcker precis alla utfall som inte ingår i den första?</p>",
+    "ledtrad": "<p>Hur många sexor kan det bli på fyra kast? Vilka antal ingår inte i ”minst en”?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
     ],
-    "alternativ": [{"txt": "Fyra sexor", "ratt": false, "kommentar": "Fyra sexor är bara ett av fallen med minst en sexa."}, {"txt": "Ingen sexa", "ratt": true}, {"txt": "Högst en sexa", "ratt": false, "kommentar": "Exakt en sexa ingår i ”minst en sexa”, så det kan inte vara komplementet."}, {"txt": "Exakt en sexa", "ratt": false, "kommentar": "Exakt en sexa ingår i ”minst en sexa”, så det kan inte vara komplementet."}]
+    "alternativ": [
+      {
+        "txt": "Fyra sexor",
+        "ratt": false,
+        "kommentar": "Fyra sexor är bara ett av fallen med minst en sexa."
+      },
+      {
+        "txt": "Ingen sexa",
+        "ratt": true
+      },
+      {
+        "txt": "Högst en sexa",
+        "ratt": false,
+        "kommentar": "Exakt en sexa ingår i ”minst en sexa”, så det kan inte vara komplementet."
+      },
+      {
+        "txt": "Exakt en sexa",
+        "ratt": false,
+        "kommentar": "Exakt en sexa ingår i ”minst en sexa”, så det kan inte vara komplementet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.463",
@@ -110188,7 +110330,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För en händelse \\(A\\) gäller \\(P(A)=0{,}4\\). Lukas påstår att \\(P(\\text{inte }A)=0{,}4\\) också. Vilket påstående stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelse: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[1-0{,}4=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är fel, eftersom \\(P(\\text{inte }A)=0{,}6\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[P(\\text{inte }A)=1-0{,}4=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: tillsammans ska de bli 1</p><div class=\"facit-matte\">\\[0{,}4+0{,}6=1\\]</div><p>Lukas \\(0{,}4+0{,}4=0{,}8\\) blir inte 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är fel, eftersom \\(P(\\text{inte }A)=0{,}6\\).</p></div>",
     "familj": "Komplementhändelse",
     "geogebra": false,
     "miniräknare": true,
@@ -110200,14 +110342,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Vilken händelse täcker precis alla utfall som inte ingår i den första?</p>",
+    "ledtrad": "<p>Vad ska \\(P(A)\\) och \\(P(\\text{inte }A)\\) bli tillsammans?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Använda komplementhändelse i sannolikhet"
     ],
-    "alternativ": [{"txt": "Det är fel eftersom P(inte A) = 0,6", "ratt": true}, {"txt": "Det är rätt eftersom händelserna är lika sannolika", "ratt": false, "kommentar": "P(A) och P(inte A) ska tillsammans bli 1."}, {"txt": "Det är fel eftersom P(inte A) = −0,4", "ratt": false, "kommentar": "En sannolikhet kan inte vara negativ."}, {"txt": "Det går inte att avgöra", "ratt": false, "kommentar": "P(inte A) = 1 − 0,4 = 0,6."}]
+    "alternativ": [
+      {
+        "txt": "Det är fel eftersom P(inte A) = 0,6",
+        "ratt": true
+      },
+      {
+        "txt": "Det är rätt eftersom händelserna är lika sannolika",
+        "ratt": false,
+        "kommentar": "P(A) och P(inte A) ska tillsammans bli 1."
+      },
+      {
+        "txt": "Det är fel eftersom P(inte A) = −0,4",
+        "ratt": false,
+        "kommentar": "En sannolikhet kan inte vara negativ."
+      },
+      {
+        "txt": "Det går inte att avgöra",
+        "ratt": false,
+        "kommentar": "P(inte A) = 1 − 0,4 = 0,6."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.572",
@@ -110221,7 +110384,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Hur många gånger måste man minst kasta en tärning för att sannolikheten att få minst en sexa ska vara större än 90 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheten för minst en sexa på \\(n\\) kast är \\(1-\\left(\\frac56\\right)^n\\), eftersom komplementhändelsen är ”ingen sexa alls”.</p></li><li><p>Vi söker minsta \\(n\\) med \\(\\left(\\frac56\\right)^n&lt;0{,}10\\).</p></li><li><p>Prövning:</p></li></ol><ul><li>\\(n=12\\): \\(\\left(\\frac56\\right)^{12}\\approx0{,}112\\)</li><li>\\(n=13\\): \\(\\left(\\frac56\\right)^{13}\\approx0{,}093\\)</li></ul><ol class=\"facit-steglista\" role=\"list\"><li><p>Alltså krävs 13 kast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 kast</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><p>Efter \\(n\\) kast är \\(P(\\text{minst en sexa})=1-\\left(\\frac56\\right)^n\\). Den ska vara större än 0,90, så \\(\\left(\\frac56\\right)^n\\) ska vara mindre än 0,10.</p></li><li><p class=\"facit-rubrik\">Pröva värden på \\(n\\) med miniräknare</p><div class=\"facit-matte\">\\[\\begin{aligned}&n=12:\\ \\left(\\frac56\\right)^{12}\\approx0{,}112\\\\&n=13:\\ \\left(\\frac56\\right)^{13}\\approx0{,}093\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minsta antal som räcker</p><p>Tolv kast räcker inte, men tretton gör det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 kast</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "formaga": [
       "problemlösning",
@@ -110236,7 +110399,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 13,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.464",
@@ -154528,23 +154692,23 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Risken att en viss leverans blir försenad är 8 %. Tre leveranser görs oberoende av varandra. Hur stor är sannolikheten att minst en blir försenad?</p>",
+    "t": "<p>Risken att en leverans från en webbutik blir försenad är 5 %. Du gör fyra beställningar, oberoende av varandra. Hur stor är sannolikheten att minst en blir försenad?</p>",
     "kgInstruktion": "Svara i procent.",
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Beräkna först sannolikheten att alla kommer i tid.</strong></p><div class=\"facit-matte\">\\[P(\\text{alla i tid})=0{,}92^3\\]</div><div class=\"facit-matte\">\\[P(\\text{minst en sen})=1-0{,}92^3\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 22,1 %.</p></div>",
-    "ledtrad": "<p>Vilken händelse är motsatsen till att minst en leverans blir sen?</p>",
-    "rättSvar": 22.131199999999996,
-    "svarFormat": "numeriskt",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen: alla fyra leveranser kommer i tid</p><div class=\"facit-matte\">\\[P(\\text{alla i tid})=0{,}95^4\\approx0{,}8145\\]</div></li><li><p class=\"facit-rubrik\">Minst en sen: \\(P=1-P(\\text{alla i tid})\\)</p><div class=\"facit-matte\">\\[1-0{,}8145=0{,}1855\\approx18{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär \\(18{,}5\\,\\%\\)</p></div>",
+    "ledtrad": "<p>Varje leverans kommer i tid med sannolikheten 0,95. Vad är motsatsen till att minst en blir sen?</p>",
+    "rättSvar": 18.549375,
+    "svarFormat": "procent",
     "svarstyp": "numeriskt",
-    "tolerans": 1e-09,
+    "tolerans": 0.006,
     "repetition": {
       "typ": "egen",
       "omgang": "2026-10-23",
       "amnesplan": "Sannolikhet och granskning",
       "underlag": "Ma1a/b/c VT22, delprov B"
     },
-    "svarEnhet": "%",
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Sannolikhet och granskning"
+    "familjTidigare": "Sannolikhet och granskning",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "8.09",
@@ -157817,7 +157981,7 @@ window.BANKMA1 = [
     "poang": "0/1/1",
     "t": "<p>25 elever svarar på en frågesport med 6 frågor. Varje fråga har 3 svarsalternativ, och alla gissar helt slumpmässigt.</p><p>Ungefär hur många elever kan man vänta sig får minst ett rätt?</p>",
     "kgInstruktion": "Svara med ett heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheten att gissa fel på en fråga är \\(\\frac23\\).</p></li><li><div class=\"facit-matte\">\\[P(\\text{alla fel})=\\left(\\frac23\\right)^6\\approx0{,}088\\]</div></li><li><div class=\"facit-matte\">\\[P(\\text{minst ett rätt})\\approx1-0{,}088=0{,}912\\]</div></li><li><div class=\"facit-matte\">\\[25\\cdot0{,}912\\approx23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23 elever.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En elev gissar fel på alla sex frågor</p><div class=\"facit-matte\">\\[P(\\text{alla fel})=\\left(\\frac23\\right)^6\\approx0{,}088\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{minst ett rätt})\\\\&\\approx1-0{,}088=0{,}912\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal elever}\\)</p><div class=\"facit-matte\">\\[25\\cdot0{,}912\\approx22{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23 elever</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "formaga": [
       "problemlösning",
@@ -157833,7 +157997,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 23,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.619",
@@ -157848,7 +158013,7 @@ window.BANKMA1 = [
     "poang": "0/1/1",
     "t": "<p>En brandlarmscentral har fyra larm som fungerar oberoende av varandra. Varje larm missar en brand med sannolikheten 0,15.</p><p>Hur stor är sannolikheten att minst ett larm går när det brinner?</p>",
     "kgInstruktion": "Svara i procent och avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[P(\\text{alla missar})=0{,}15^4\\approx0{,}000506\\]</div></li><li><div class=\"facit-matte\">\\[1-0{,}000506\\approx0{,}9995\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 99,95 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inget larm går: alla fyra missar</p><div class=\"facit-matte\">\\[P(\\text{alla missar})=0{,}15^4\\approx0{,}000506\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}000506\\approx0{,}9995=99{,}95\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(99{,}95\\,\\%\\)</p></div>",
     "familj": "Sannolikheten för minst en händelse",
     "formaga": [
       "procedur"
@@ -157863,7 +158028,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 99.9494,
-    "tolerans": 0.006
+    "tolerans": 0.006,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.600",

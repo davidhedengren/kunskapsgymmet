@@ -12554,8 +12554,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Antalet fiskar i en sjö kan beskrivas med</p><p>\\[N(t)=\\frac{15000}{3+2e^{-0{,}5t}}.\\]</p><p>där \\(t\\) är tiden i år. Vilket värde närmar sig antalet fiskar enligt modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad händer med \\(e^{-0{,}5t}\\) när t blir stort?</p><div class=\"facit-matte\">\\[e^{-0{,}5t}=\\frac{1}{e^{0{,}5t}}\\ \\to\\ 0\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren går mot 3</p><div class=\"facit-matte\">\\[N(t)\\ \\to\\ \\frac{15000}{3+0}=5000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5000 fiskar</p></div>",
+    "t": "<p>Antalet fiskar i en sjö kan beskrivas med</p><p>\\[N(t)=\\frac{15000}{3+2\\cdot 0{,}6^{t}}.\\]</p><p>där \\(t\\) är tiden i år. Vilket värde närmar sig antalet fiskar enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad händer med \\(0{,}6^{t}\\) när t blir stort?</p><p>Basen ligger mellan 0 och 1. Varje år multipliceras potensen med 0,6, så den blir mindre och mindre.</p><div class=\"facit-matte\">\\[0{,}6^{t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren går mot 3</p><div class=\"facit-matte\">\\[N(t)\\ \\to\\ \\frac{15000}{3+0}=5000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5000 fiskar</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -12567,7 +12567,7 @@ window.BANKMATO1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Undersök vad exponentialtermen går mot när tiden blir mycket stor.</p>",
+    "ledtrad": "<p>Undersök vad \\(0{,}6^{t}\\) går mot när tiden blir mycket stor.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -12692,8 +12692,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Enligt en modell kan antalet människor på jorden, i miljarder, beskrivas med</p><p>\\[N(t)=\\frac{11}{1+3{,}4e^{-0{,}03t}}.\\]</p><p>där \\(t\\) är antalet år efter 1950. Vilket värde närmar sig antalet människor enligt modellen när tiden går?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialtermen försvinner när t växer</p><div class=\"facit-matte\">\\[3{,}4e^{-0{,}03t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren går mot 1</p><div class=\"facit-matte\">\\[N(t)\\to\\frac{11}{1+0}=11\\]</div></li><li><p class=\"facit-rubrik\">Befolkningen planar ut</p><p>Modellen säger att jordens befolkning planar ut mot 11 miljarder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 miljarder</p></div>",
+    "t": "<p>Enligt en modell kan antalet människor på jorden, i miljarder, beskrivas med</p><p>\\[N(t)=\\frac{11}{1+3{,}4\\cdot 0{,}97^{t}}.\\]</p><p>där \\(t\\) är antalet år efter 1950. Vilket värde närmar sig antalet människor enligt modellen när tiden går?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(0{,}97^{t}\\to0\\) när t växer</p><div class=\"facit-matte\">\\[3{,}4\\cdot 0{,}97^{t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren går mot 1</p><div class=\"facit-matte\">\\[N(t)\\to\\frac{11}{1+0}=11\\]</div></li><li><p class=\"facit-rubrik\">Befolkningen planar ut</p><p>Modellen säger att jordens befolkning planar ut mot 11 miljarder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11 miljarder</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -69172,8 +69172,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm</p><p>\\[\\lim_{x\\to0}(e^x+7).\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^x+7\\) har inga hål – sätt in direkt</p><div class=\"facit-matte\">\\[e^0+7\\]</div></li><li><p class=\"facit-rubrik\">\\(e^0=1\\)</p><div class=\"facit-matte\">\\[1+7=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
+    "t": "<p>Bestäm</p><p>\\[\\lim_{x\\to0}(2^x+7).\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(2^x+7\\) har inga hål – sätt in direkt</p><div class=\"facit-matte\">\\[2^0+7\\]</div></li><li><p class=\"facit-rubrik\">\\(2^0=1\\)</p><div class=\"facit-matte\">\\[1+7=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
     "familj": "Beräkna gränsvärden",
     "geogebra": false,
     "miniräknare": false,
@@ -72431,8 +72431,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Antalet harar på en ö kan beskrivas med \\(P(t)=\\frac{100}{1+4e^{-0{,}5t}}\\), där \\(t\\) är tiden i år. Vilket värde närmar sig \\(P(t)\\) när \\(t\\) blir mycket stor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^{-0{,}5t}\\) går mot 0 när t växer</p><div class=\"facit-matte\">\\[4e^{-0{,}5t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren går mot 1</p><div class=\"facit-matte\">\\[P(t)\\to\\frac{100}{1}=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
+    "t": "<p>Antalet harar på en ö kan beskrivas med \\(P(t)=\\frac{100}{1+4\\cdot 0{,}5^{t}}\\), där \\(t\\) är tiden i år. Vilket värde närmar sig \\(P(t)\\) när \\(t\\) blir mycket stor?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(0{,}5^{t}\\) går mot 0 när t växer</p><div class=\"facit-matte\">\\[4\\cdot 0{,}5^{t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Nämnaren går mot 1</p><div class=\"facit-matte\">\\[P(t)\\to\\frac{100}{1}=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "geogebra": false,
     "miniräknare": false,
@@ -72444,7 +72444,7 @@ window.BANKMATO1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "Undersök först vad \\(e^{-0{,}5t}\\) närmar sig.",
+    "ledtrad": "Undersök först vad \\(0{,}5^{t}\\) närmar sig.",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -72466,8 +72466,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Antalet bävrar i ett naturreservat kan beskrivas med \\(P(t)=\\frac{80}{1+3e^{-0{,}4t}}\\), där \\(t\\) är tiden i år. Vilket antal bävrar närmar sig populationen enligt modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialtermen försvinner för stora t</p><div class=\"facit-matte\">\\[3e^{-0{,}4t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Populationen planar ut</p><div class=\"facit-matte\">\\[P(t)\\to\\frac{80}{1+0}=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80</p></div>",
+    "t": "<p>Antalet bävrar i ett naturreservat kan beskrivas med \\(P(t)=\\frac{80}{1+3\\cdot 0{,}7^{t}}\\), där \\(t\\) är tiden i år. Vilket antal bävrar närmar sig populationen enligt modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialtermen försvinner för stora t</p><div class=\"facit-matte\">\\[3\\cdot 0{,}7^{t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Populationen planar ut</p><div class=\"facit-matte\">\\[P(t)\\to\\frac{80}{1+0}=80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "geogebra": false,
     "miniräknare": false,
@@ -110185,8 +110185,8 @@ window.BANKMATO1 = [
     "familj": "Kontinuitet och hål i grafer",
     "niva": "E",
     "poang": "1/0/0",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "formaga": [
       "begrepp",
       "procedur"
@@ -110231,8 +110231,8 @@ window.BANKMATO1 = [
     "familj": "Kontinuitet och hål i grafer",
     "niva": "E",
     "poang": "1/0/0",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "formaga": [
       "begrepp",
       "procedur"
@@ -111156,8 +111156,8 @@ window.BANKMATO1 = [
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "niva": "E",
     "poang": "1/0/0",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "formaga": [
       "begrepp",
       "procedur"
@@ -164769,8 +164769,8 @@ window.BANKMATO1 = [
       }
     ],
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad kostar ett brev på 50 g och ett brev som väger lite mer?</p>",
     "tillagd": "ma3 kontinuitet 2026-12-08"
@@ -175099,8 +175099,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Enligt en modell är temperaturen hos en kopp kaffe som svalnar \\(T(t)=21+70e^{-0{,}05t}\\) °C, där \\(t\\) är tiden i minuter.</p><p>Beräkna \\(\\displaystyle\\lim_{t\\to\\infty}T(t)\\) och tolka svaret.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^{-0{,}05t}\\to0\\) när \\(t\\to\\infty\\)</p><p>Exponenten blir allt mer negativ, och \\(e\\) upphöjt till ett stort negativt tal är nära 0.</p></li><li><p class=\"facit-rubrik\">Termen med e försvinner och 21 blir kvar</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}T(t)=21+70\\cdot0=21\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet 21 °C är rummets temperatur</p><p>Kaffet svalnar mot rumstemperaturen men blir aldrig kallare än den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 °C</p></div>",
+    "t": "<p>Enligt en modell är temperaturen hos en kopp kaffe som svalnar \\(T(t)=21+70\\cdot 0{,}95^{t}\\) °C, där \\(t\\) är tiden i minuter.</p><p>Beräkna \\(\\displaystyle\\lim_{t\\to\\infty}T(t)\\) och tolka svaret.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(0{,}95^{t}\\to0\\) när \\(t\\to\\infty\\)</p><p>Varje minut multipliceras potensen med 0,95. Basen ligger mellan 0 och 1, så potensen blir mindre och mindre.</p></li><li><p class=\"facit-rubrik\">Termen med potensen försvinner och 21 blir kvar</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}T(t)=21+70\\cdot0=21\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet 21 °C är rummets temperatur</p><p>Kaffet svalnar mot rumstemperaturen men blir aldrig kallare än den.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 °C</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "formaga": [
       "begrepp",
@@ -175117,7 +175117,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vad händer med \\(e^{-0{,}05t}\\) när t blir mycket stort?</p>",
+    "ledtrad": "<p>Vad händer med \\(0{,}95^{t}\\) när t blir mycket stort?</p>",
     "tillagd": "ma3 gransvarde 2026-12-09"
   },
   {
@@ -175311,8 +175311,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Enligt en modell är farten hos en fallskärmshoppare \\(v(t)=55\\left(1-e^{-0{,}2t}\\right)\\) m/s, där \\(t\\) är tiden i sekunder efter hoppet. Skärmen har ännu inte vecklats ut. Figuren visar grafen till \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 280\" width=\"380\" height=\"280\" role=\"img\" aria-label=\"Farten ökar snabbt från 0 och planar sedan ut mot en streckad nivå strax under 60 m/s\" style=\"max-width:100%;height:auto\"><title>Farten ökar snabbt från 0 och planar sedan ut mot en streckad nivå strax under 60 m/s</title><rect width=\"380\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"240.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"240.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"240.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"240.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"240.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"240.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"362.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"203.0\" x2=\"362.0\" y2=\"203.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"362.0\" y2=\"166.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"129.0\" x2=\"362.0\" y2=\"129.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.0\" x2=\"362.0\" y2=\"92.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"55.0\" x2=\"362.0\" y2=\"55.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"363.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,240.0 363.0,244.1 363.0,235.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"236.0\" x2=\"46.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"98.7\" y1=\"236.0\" x2=\"98.7\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"98.7\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"151.3\" y1=\"236.0\" x2=\"151.3\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"151.3\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"204.0\" y1=\"236.0\" x2=\"204.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"256.7\" y1=\"236.0\" x2=\"256.7\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"309.3\" y1=\"236.0\" x2=\"309.3\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"309.3\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"362.0\" y1=\"236.0\" x2=\"362.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"42.0\" y1=\"240.0\" x2=\"50.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"203.0\" x2=\"50.0\" y2=\"203.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"207.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"42.0\" y1=\"166.0\" x2=\"50.0\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"170.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"129.0\" x2=\"50.0\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"133.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"42.0\" y1=\"92.0\" x2=\"50.0\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"96.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"42.0\" y1=\"55.0\" x2=\"50.0\" y2=\"55.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"59.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><text x=\"370.0\" y=\"231.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">t</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">v</text><line x1=\"46.0\" y1=\"36.5\" x2=\"362.0\" y2=\"36.5\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><polyline points=\"46.0,240.0 47.3,235.0 48.6,230.1 50.0,225.3 51.3,220.6 52.6,216.1 53.9,211.7 55.2,207.3 56.5,203.1 57.9,199.0 59.2,195.0 60.5,191.1 61.8,187.3 63.1,183.5 64.4,179.9 65.8,176.4 67.1,172.9 68.4,169.5 69.7,166.3 71.0,163.1 72.3,159.9 73.7,156.9 75.0,153.9 76.3,151.0 77.6,148.2 78.9,145.4 80.2,142.7 81.6,140.1 82.9,137.6 84.2,135.1 85.5,132.6 86.8,130.3 88.1,127.9 89.5,125.7 90.8,123.5 92.1,121.3 93.4,119.2 94.7,117.2 96.0,115.2 97.3,113.3 98.7,111.4 100.0,109.5 101.3,107.7 102.6,106.0 103.9,104.2 105.2,102.6 106.6,100.9 107.9,99.3 109.2,97.8 110.5,96.3 111.8,94.8 113.1,93.4 114.5,92.0 115.8,90.6 117.1,89.3 118.4,88.0 119.7,86.7 121.0,85.4 122.4,84.2 123.7,83.1 125.0,81.9 126.3,80.8 127.6,79.7 128.9,78.6 130.3,77.6 131.6,76.6 132.9,75.6 134.2,74.6 135.5,73.7 136.8,72.8 138.2,71.9 139.5,71.0 140.8,70.1 142.1,69.3 143.4,68.5 144.8,67.7 146.1,66.9 147.4,66.2 148.7,65.5 150.0,64.7 151.3,64.0 152.7,63.4 154.0,62.7 155.3,62.1 156.6,61.4 157.9,60.8 159.2,60.2 160.6,59.6 161.9,59.0 163.2,58.5 164.5,57.9 165.8,57.4 167.1,56.9 168.4,56.4 169.8,55.9 171.1,55.4 172.4,55.0 173.7,54.5 175.0,54.1 176.3,53.6 177.7,53.2 179.0,52.8 180.3,52.4 181.6,52.0 182.9,51.6 184.2,51.2 185.6,50.9 186.9,50.5 188.2,50.2 189.5,49.8 190.8,49.5 192.2,49.2 193.5,48.9 194.8,48.6 196.1,48.3 197.4,48.0 198.7,47.7 200.0,47.4 201.4,47.2 202.7,46.9 204.0,46.6 205.3,46.4 206.6,46.1 207.9,45.9 209.3,45.7 210.6,45.4 211.9,45.2 213.2,45.0 214.5,44.8 215.8,44.6 217.2,44.4 218.5,44.2 219.8,44.0 221.1,43.8 222.4,43.6 223.8,43.5 225.1,43.3 226.4,43.1 227.7,43.0 229.0,42.8 230.3,42.6 231.7,42.5 233.0,42.3 234.3,42.2 235.6,42.1 236.9,41.9 238.2,41.8 239.6,41.7 240.9,41.5 242.2,41.4 243.5,41.3 244.8,41.2 246.1,41.1 247.4,40.9 248.8,40.8 250.1,40.7 251.4,40.6 252.7,40.5 254.0,40.4 255.3,40.3 256.7,40.2 258.0,40.1 259.3,40.0 260.6,40.0 261.9,39.9 263.2,39.8 264.6,39.7 265.9,39.6 267.2,39.6 268.5,39.5 269.8,39.4 271.1,39.3 272.5,39.3 273.8,39.2 275.1,39.1 276.4,39.1 277.7,39.0 279.1,38.9 280.4,38.9 281.7,38.8 283.0,38.8 284.3,38.7 285.6,38.7 286.9,38.6 288.3,38.5 289.6,38.5 290.9,38.4 292.2,38.4 293.5,38.4 294.9,38.3 296.2,38.3 297.5,38.2 298.8,38.2 300.1,38.1 301.4,38.1 302.8,38.1 304.1,38.0 305.4,38.0 306.7,37.9 308.0,37.9 309.3,37.9 310.7,37.8 312.0,37.8 313.3,37.8 314.6,37.7 315.9,37.7 317.2,37.7 318.6,37.7 319.9,37.6 321.2,37.6 322.5,37.6 323.8,37.5 325.1,37.5 326.4,37.5 327.8,37.5 329.1,37.4 330.4,37.4 331.7,37.4 333.0,37.4 334.3,37.4 335.7,37.3 337.0,37.3 338.3,37.3 339.6,37.3 340.9,37.3 342.2,37.2 343.6,37.2 344.9,37.2 346.2,37.2 347.5,37.2 348.8,37.1 350.2,37.1 351.5,37.1 352.8,37.1 354.1,37.1 355.4,37.1 356.7,37.1 358.1,37.0 359.4,37.0 360.7,37.0 362.0,37.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Beräkna \\(\\displaystyle\\lim_{t\\to\\infty}v(t)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^{-0{,}2t}\\to0\\) när \\(t\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}55\\left(1-e^{-0{,}2t}\\right)=55\\cdot(1-0)=55\\]</div></li><li><p class=\"facit-rubrik\">Farten planar ut vid 55 m/s</p><p>Det är den streckade nivån i figuren. Luftmotståndet hindrar farten från att öka mer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55 m/s</p></div>",
+    "t": "<p>Enligt en modell är farten hos en fallskärmshoppare \\(v(t)=55\\left(1-0{,}82^{t}\\right)\\) m/s, där \\(t\\) är tiden i sekunder efter hoppet. Skärmen har ännu inte vecklats ut. Figuren visar grafen till \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 280\" width=\"380\" height=\"280\" role=\"img\" aria-label=\"Farten ökar snabbt från 0 och planar sedan ut mot en streckad nivå strax under 60 m/s\" style=\"max-width:100%;height:auto\"><title>Farten ökar snabbt från 0 och planar sedan ut mot en streckad nivå strax under 60 m/s</title><rect width=\"380\" height=\"280\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"98.7\" y1=\"240.0\" x2=\"98.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"151.3\" y1=\"240.0\" x2=\"151.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"204.0\" y1=\"240.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"256.7\" y1=\"240.0\" x2=\"256.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"309.3\" y1=\"240.0\" x2=\"309.3\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"362.0\" y1=\"240.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"362.0\" y2=\"240.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"203.0\" x2=\"362.0\" y2=\"203.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"166.0\" x2=\"362.0\" y2=\"166.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"129.0\" x2=\"362.0\" y2=\"129.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"92.0\" x2=\"362.0\" y2=\"92.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"55.0\" x2=\"362.0\" y2=\"55.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"363.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,240.0 363.0,244.1 363.0,235.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"240.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"236.0\" x2=\"46.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"98.7\" y1=\"236.0\" x2=\"98.7\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"98.7\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"151.3\" y1=\"236.0\" x2=\"151.3\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"151.3\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"204.0\" y1=\"236.0\" x2=\"204.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"256.7\" y1=\"236.0\" x2=\"256.7\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"256.7\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"309.3\" y1=\"236.0\" x2=\"309.3\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"309.3\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">25</text><line x1=\"362.0\" y1=\"236.0\" x2=\"362.0\" y2=\"244.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"258.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"42.0\" y1=\"240.0\" x2=\"50.0\" y2=\"240.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"203.0\" x2=\"50.0\" y2=\"203.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"207.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"42.0\" y1=\"166.0\" x2=\"50.0\" y2=\"166.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"170.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"129.0\" x2=\"50.0\" y2=\"129.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"133.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">30</text><line x1=\"42.0\" y1=\"92.0\" x2=\"50.0\" y2=\"92.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"96.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">40</text><line x1=\"42.0\" y1=\"55.0\" x2=\"50.0\" y2=\"55.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"59.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50</text><line x1=\"42.0\" y1=\"18.0\" x2=\"50.0\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">60</text><text x=\"370.0\" y=\"231.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">t</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">v</text><line x1=\"46.0\" y1=\"36.5\" x2=\"362.0\" y2=\"36.5\" stroke=\"#526777\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><polyline points=\"46.0,240.0 47.3,235.0 48.6,230.1 50.0,225.3 51.3,220.6 52.6,216.1 53.9,211.7 55.2,207.3 56.5,203.1 57.9,199.0 59.2,195.0 60.5,191.1 61.8,187.3 63.1,183.5 64.4,179.9 65.8,176.4 67.1,172.9 68.4,169.5 69.7,166.3 71.0,163.1 72.3,159.9 73.7,156.9 75.0,153.9 76.3,151.0 77.6,148.2 78.9,145.4 80.2,142.7 81.6,140.1 82.9,137.6 84.2,135.1 85.5,132.6 86.8,130.3 88.1,127.9 89.5,125.7 90.8,123.5 92.1,121.3 93.4,119.2 94.7,117.2 96.0,115.2 97.3,113.3 98.7,111.4 100.0,109.5 101.3,107.7 102.6,106.0 103.9,104.2 105.2,102.6 106.6,100.9 107.9,99.3 109.2,97.8 110.5,96.3 111.8,94.8 113.1,93.4 114.5,92.0 115.8,90.6 117.1,89.3 118.4,88.0 119.7,86.7 121.0,85.4 122.4,84.2 123.7,83.1 125.0,81.9 126.3,80.8 127.6,79.7 128.9,78.6 130.3,77.6 131.6,76.6 132.9,75.6 134.2,74.6 135.5,73.7 136.8,72.8 138.2,71.9 139.5,71.0 140.8,70.1 142.1,69.3 143.4,68.5 144.8,67.7 146.1,66.9 147.4,66.2 148.7,65.5 150.0,64.7 151.3,64.0 152.7,63.4 154.0,62.7 155.3,62.1 156.6,61.4 157.9,60.8 159.2,60.2 160.6,59.6 161.9,59.0 163.2,58.5 164.5,57.9 165.8,57.4 167.1,56.9 168.4,56.4 169.8,55.9 171.1,55.4 172.4,55.0 173.7,54.5 175.0,54.1 176.3,53.6 177.7,53.2 179.0,52.8 180.3,52.4 181.6,52.0 182.9,51.6 184.2,51.2 185.6,50.9 186.9,50.5 188.2,50.2 189.5,49.8 190.8,49.5 192.2,49.2 193.5,48.9 194.8,48.6 196.1,48.3 197.4,48.0 198.7,47.7 200.0,47.4 201.4,47.2 202.7,46.9 204.0,46.6 205.3,46.4 206.6,46.1 207.9,45.9 209.3,45.7 210.6,45.4 211.9,45.2 213.2,45.0 214.5,44.8 215.8,44.6 217.2,44.4 218.5,44.2 219.8,44.0 221.1,43.8 222.4,43.6 223.8,43.5 225.1,43.3 226.4,43.1 227.7,43.0 229.0,42.8 230.3,42.6 231.7,42.5 233.0,42.3 234.3,42.2 235.6,42.1 236.9,41.9 238.2,41.8 239.6,41.7 240.9,41.5 242.2,41.4 243.5,41.3 244.8,41.2 246.1,41.1 247.4,40.9 248.8,40.8 250.1,40.7 251.4,40.6 252.7,40.5 254.0,40.4 255.3,40.3 256.7,40.2 258.0,40.1 259.3,40.0 260.6,40.0 261.9,39.9 263.2,39.8 264.6,39.7 265.9,39.6 267.2,39.6 268.5,39.5 269.8,39.4 271.1,39.3 272.5,39.3 273.8,39.2 275.1,39.1 276.4,39.1 277.7,39.0 279.1,38.9 280.4,38.9 281.7,38.8 283.0,38.8 284.3,38.7 285.6,38.7 286.9,38.6 288.3,38.5 289.6,38.5 290.9,38.4 292.2,38.4 293.5,38.4 294.9,38.3 296.2,38.3 297.5,38.2 298.8,38.2 300.1,38.1 301.4,38.1 302.8,38.1 304.1,38.0 305.4,38.0 306.7,37.9 308.0,37.9 309.3,37.9 310.7,37.8 312.0,37.8 313.3,37.8 314.6,37.7 315.9,37.7 317.2,37.7 318.6,37.7 319.9,37.6 321.2,37.6 322.5,37.6 323.8,37.5 325.1,37.5 326.4,37.5 327.8,37.5 329.1,37.4 330.4,37.4 331.7,37.4 333.0,37.4 334.3,37.4 335.7,37.3 337.0,37.3 338.3,37.3 339.6,37.3 340.9,37.3 342.2,37.2 343.6,37.2 344.9,37.2 346.2,37.2 347.5,37.2 348.8,37.1 350.2,37.1 351.5,37.1 352.8,37.1 354.1,37.1 355.4,37.1 356.7,37.1 358.1,37.0 359.4,37.0 360.7,37.0 362.0,37.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></svg></span><p>Beräkna \\(\\displaystyle\\lim_{t\\to\\infty}v(t)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(0{,}82^{t}\\to0\\) när \\(t\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}55\\left(1-0{,}82^{t}\\right)=55\\cdot(1-0)=55\\]</div></li><li><p class=\"facit-rubrik\">Farten planar ut vid 55 m/s</p><p>Det är den streckade nivån i figuren. Luftmotståndet hindrar farten från att öka mer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55 m/s</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "formaga": [
       "begrepp",
@@ -175329,7 +175329,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vad händer med \\(e^{-0{,}2t}\\) när t blir mycket stort?</p>",
+    "ledtrad": "<p>Vad händer med \\(0{,}82^{t}\\) när t blir mycket stort?</p>",
     "tillagd": "ma3 gransvarde 2026-12-09"
   },
   {
@@ -176001,8 +176001,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Enligt en modell är antalet bakterier i en odling \\(N(t)=\\dfrac{a}{1+9e^{-0{,}4t}}\\), där \\(t\\) är tiden i timmar. Från början finns det 300 bakterier.</p><p>Beräkna \\(\\displaystyle\\lim_{t\\to\\infty}N(t)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet: \\(N(0)=\\frac{a}{1+9}=300\\)</p><div class=\"facit-matte\">\\[a=3000\\]</div></li><li><p class=\"facit-rubrik\">\\(e^{-0{,}4t}\\to0\\) när \\(t\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}\\frac{3000}{1+9e^{-0{,}4t}}=\\frac{3000}{1}=3000\\]</div></li><li><p class=\"facit-rubrik\">Antalet bakterier planar ut vid 3000</p><p>Odlingen kan enligt modellen som mest innehålla 3000 bakterier.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3000 bakterier</p></div>",
+    "t": "<p>Enligt en modell är antalet bakterier i en odling \\(N(t)=\\dfrac{a}{1+9\\cdot 0{,}65^{t}}\\), där \\(t\\) är tiden i timmar. Från början finns det 300 bakterier.</p><p>Beräkna \\(\\displaystyle\\lim_{t\\to\\infty}N(t)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet: \\(N(0)=\\frac{a}{1+9}=300\\)</p><div class=\"facit-matte\">\\[a=3000\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}65^{t}\\to0\\) när \\(t\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}\\frac{3000}{1+9\\cdot 0{,}65^{t}}=\\frac{3000}{1}=3000\\]</div></li><li><p class=\"facit-rubrik\">Antalet bakterier planar ut vid 3000</p><p>Odlingen kan enligt modellen som mest innehålla 3000 bakterier.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3000 bakterier</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "formaga": [
       "problemlösning",
@@ -176061,9 +176061,9 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Bestäm \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{7e^{x}+4}{2e^{x}+e^{-x}}\\).</p>",
+    "t": "<p>Bestäm \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{7\\cdot2^{x}+4}{2\\cdot2^{x}+2^{-x}}\\).</p>",
     "kgInstruktion": "Svara i bråkform eller decimalform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela täljare och nämnare med \\(e^x\\)</p><div class=\"facit-matte\">\\[\\frac{7+4e^{-x}}{2+e^{-2x}}\\]</div></li><li><p class=\"facit-rubrik\">\\(e^{-x}\\to0\\) och \\(e^{-2x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to\\infty}\\frac{7+4e^{-x}}{2+e^{-2x}}=\\frac72=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela täljare och nämnare med \\(2^x\\)</p><div class=\"facit-matte\">\\[\\frac{7+4\\cdot2^{-x}}{2+2^{-2x}}\\]</div></li><li><p class=\"facit-rubrik\">\\(2^{-x}\\to0\\) och \\(2^{-2x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to\\infty}\\frac{7+4\\cdot2^{-x}}{2+2^{-2x}}=\\frac72=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}5\\)</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "formaga": [
       "problemlösning",
@@ -187750,8 +187750,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En frys slås på. Temperaturen inne i frysen är \\(T(t)=-18+38e^{-0{,}2t}\\) °C, där \\(t\\) är tiden i timmar.</p><p>Beräkna \\(\\displaystyle\\lim_{t\\to\\infty}T(t)\\) och förklara vad det betyder.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^{-kt}\\to0\\) när \\(t\\to\\infty\\), om \\(k\\gt 0\\)</p><div class=\"facit-matte\">\\[38e^{-0{,}2t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}T(t)=-18+0=-18\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Efter lång tid närmar sig temperaturen i frysen −18 °C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{t\\to\\infty}T(t)=-18\\) °C</p></div>",
+    "t": "<p>En frys slås på. Temperaturen inne i frysen är \\(T(t)=-18+38\\cdot 0{,}85^{t}\\) °C, där \\(t\\) är tiden i timmar.</p><p>Beräkna \\(\\displaystyle\\lim_{t\\to\\infty}T(t)\\) och förklara vad det betyder.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(a^t\\to0\\) när \\(t\\to\\infty\\), om \\(0\\lt a\\lt1\\)</p><div class=\"facit-matte\">\\[38\\cdot 0{,}85^{t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}T(t)=-18+0=-18\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Efter lång tid närmar sig temperaturen i frysen −18 °C.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{t\\to\\infty}T(t)=-18\\) °C</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "formaga": [
       "procedur",
@@ -187768,7 +187768,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vad händer med e upphöjt till ett stort negativt tal?</p>",
+    "ledtrad": "<p>Vad händer med \\(0{,}85^{t}\\) när t blir mycket stort?</p>",
     "tillagd": "ma3 gransvarde 2 2026-12-10"
   },
   {
@@ -187939,8 +187939,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>De fasta kostnaderna delas på fler och fler böcker. Vad händer med 600/x?</p>",
     "tillagd": "ma3 gransvarde 2 2026-12-10"
@@ -188342,8 +188342,8 @@ window.BANKMATO1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Antalet användare av en app beskrivs med \\(N(t)=\\dfrac{40\\,000}{1+b\\,e^{-0{,}3t}}\\), där \\(t\\) är tiden i månader och \\(b\\) är en konstant.</p><p>Från början har appen 1 000 användare. Bestäm \\(b\\) och förklara vad talet 40 000 betyder.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet: sätt in \\(t=0\\), där \\(e^0=1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&N(0)=\\frac{40\\,000}{1+b}=1\\,000\\\\&1+b=40\\\\&b=39\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(e^{-kt}\\to0\\) när \\(t\\to\\infty\\), om \\(k\\gt 0\\): den övre gränsen</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}N(t)=\\frac{40\\,000}{1+0}=40\\,000\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Antalet användare växer mot 40 000 men kommer aldrig över det enligt modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=39\\). Antalet användare närmar sig 40 000.</p></div>",
+    "t": "<p>Antalet användare av en app beskrivs med \\(N(t)=\\dfrac{40\\,000}{1+b\\cdot 0{,}75^{t}}\\), där \\(t\\) är tiden i månader och \\(b\\) är en konstant.</p><p>Från början har appen 1 000 användare. Bestäm \\(b\\) och förklara vad talet 40 000 betyder.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet: sätt in \\(t=0\\), där \\(0{,}75^0=1\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&N(0)=\\frac{40\\,000}{1+b}=1\\,000\\\\&1+b=40\\\\&b=39\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(a^t\\to0\\) när \\(t\\to\\infty\\), om \\(0\\lt a\\lt1\\): den övre gränsen</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}N(t)=\\frac{40\\,000}{1+0}=40\\,000\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Antalet användare växer mot 40 000 men kommer aldrig över det enligt modellen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=39\\). Antalet användare närmar sig 40 000.</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "formaga": [
       "procedur",
@@ -188359,7 +188359,7 @@ window.BANKMATO1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vad blir e⁰? Sätt in t = 0 och lös ut b.</p>",
+    "ledtrad": "<p>Vad blir \\(0{,}75^{0}\\)? Sätt in t = 0 och lös ut b.</p>",
     "tillagd": "ma3 gransvarde 2 2026-12-10"
   },
   {
@@ -188729,8 +188729,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad kostar det att stå 59 minuter? Vad kostar det att stå 61 minuter?</p>",
     "tillagd": "ma3 kontinuitet 2 2026-12-10"
@@ -188955,8 +188955,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad kostar 10 besök och vad kostar 11 besök?</p>",
     "tillagd": "ma3 kontinuitet 2 2026-12-10"
@@ -197037,8 +197037,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En ugn sätts på. Temperaturen i ugnen är \\(T(t)=220-200e^{-0{,}1t}\\) °C, där \\(t\\) är tiden i minuter.</p><p>Vilken temperatur närmar sig ugnen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(e^{-kt}\\to0\\) när \\(t\\to\\infty\\), om \\(k\\gt 0\\)</p><div class=\"facit-matte\">\\[200e^{-0{,}1t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}T(t)=220-0=220\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Ugnen värms upp mot 220 °C, den temperatur som den är inställd på.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen närmar sig 220 °C.</p></div>",
+    "t": "<p>En ugn sätts på. Temperaturen i ugnen är \\(T(t)=220-200\\cdot 0{,}9^{t}\\) °C, där \\(t\\) är tiden i minuter.</p><p>Vilken temperatur närmar sig ugnen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(a^t\\to0\\) när \\(t\\to\\infty\\), om \\(0\\lt a\\lt1\\)</p><div class=\"facit-matte\">\\[200\\cdot 0{,}9^{t}\\to0\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}T(t)=220-0=220\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Ugnen värms upp mot 220 °C, den temperatur som den är inställd på.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen närmar sig 220 °C.</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "formaga": [
       "procedur",
@@ -197055,7 +197055,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Vad händer med e upphöjt till ett allt mer negativt tal?</p>",
+    "ledtrad": "<p>Vad händer med \\(0{,}9^{t}\\) när t blir mycket stort?</p>",
     "tillagd": "ma3 gransvarde 3 2026-12-15"
   },
   {
@@ -197538,8 +197538,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Efter en lektion öppnas fönstren i ett klassrum. Halten koldioxid i luften är \\(C(t)=400+1\\,100e^{-0{,}2t}\\) ppm, där \\(t\\) är tiden i minuter efter att fönstren öppnades.</p><p>Hur hög är halten när fönstren öppnas, och vilken halt närmar den sig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När fönstren öppnas är \\(t=0\\) och \\(e^0=1\\)</p><div class=\"facit-matte\">\\[C(0)=400+1\\,100\\cdot1=1\\,500\\]</div></li><li><p class=\"facit-rubrik\">\\(e^{-kt}\\to0\\) när \\(t\\to\\infty\\), om \\(k\\gt 0\\)</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}C(t)=400+0=400\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Halten sjunker från 1 500 ppm mot 400 ppm, som är en vanlig halt i luften utomhus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halten är 1 500 ppm från början och närmar sig 400 ppm.</p></div>",
+    "t": "<p>Efter en lektion öppnas fönstren i ett klassrum. Halten koldioxid i luften är \\(C(t)=400+1\\,100\\cdot 0{,}8^{t}\\) ppm, där \\(t\\) är tiden i minuter efter att fönstren öppnades.</p><p>Hur hög är halten när fönstren öppnas, och vilken halt närmar den sig?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När fönstren öppnas är \\(t=0\\) och \\(0{,}8^0=1\\)</p><div class=\"facit-matte\">\\[C(0)=400+1\\,100\\cdot1=1\\,500\\]</div></li><li><p class=\"facit-rubrik\">\\(a^t\\to0\\) när \\(t\\to\\infty\\), om \\(0\\lt a\\lt1\\)</p><div class=\"facit-matte\">\\[\\lim_{t\\to\\infty}C(t)=400+0=400\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Halten sjunker från 1 500 ppm mot 400 ppm, som är en vanlig halt i luften utomhus.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Halten är 1 500 ppm från början och närmar sig 400 ppm.</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
     "formaga": [
       "procedur",
@@ -197564,7 +197564,7 @@ window.BANKMATO1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Sätt in t = 0. Vad händer sedan med e^(−0,2t) när t växer?</p>",
+    "ledtrad": "<p>Sätt in t = 0. Vad händer sedan med \\(0{,}8^{t}\\) när t växer?</p>",
     "tillagd": "ma3 gransvarde 3 2026-12-15",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [

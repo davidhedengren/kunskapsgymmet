@@ -32266,8 +32266,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "beräkna inducerad spänning från flödesändring",
     "poang": "(2/0/0)",
-    "t": "<p>Magnetflödet genom en spole med 250 varv ändras med \\(3{,}0\\cdot10^{-4}\\,\\mathrm{Wb}\\) på 0,040 s.</p><p>Bestäm den inducerade spänningens storlek.</p><p>Flödet gäller ett varv och ändras jämnt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Faradays lag ger</p><div class=\"facit-matte\">\\[|\\varepsilon|=N|\\Delta\\Phi|/\\Delta t\\].</div></div></li><li><div class=\"facit-matte\">\\[|\\varepsilon|=250\\frac{3{,}0\\cdot10^{-4}}{0{,}04}=1{,}875\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningens storlek är \\(1{,}875\\ \\mathrm V\\).</p></div>",
+    "t": "<p>En magnet dras ut ur en spole med 250 varv. På 0,040 s minskar magnetflödet genom varje varv jämnt med 0,30 mWb. Hur stor spänning induceras i spolen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flödesändringen genom ett varv</p><div class=\"facit-matte\">\\[|\\Delta\\Phi|=0{,}30\\,\\mathrm{mWb}\\]</div><div class=\"facit-matte\">\\[=3{,}0\\cdot10^{-4}\\,\\mathrm{Wb}\\]</div></li><li><p class=\"facit-rubrik\">Faradays lag \\(|e|=N\\frac{|\\Delta\\Phi|}{\\Delta t}\\)</p><div class=\"facit-matte\">\\[|e|=250\\cdot\\frac{3{,}0\\cdot10^{-4}}{0{,}040}\\,\\mathrm V\\]</div><div class=\"facit-matte\">\\[=1{,}875\\,\\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,9 V.</p></div>",
     "familj": "Magnetiskt flöde och Faradays lag",
     "familjNyckel": "induktion__faradays_lag_magnetiskt_flode_och_induktion",
     "formaga": [
@@ -32280,11 +32280,13 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "V",
     "familjNyckelTidigare": "induktion__faradays_och_lenz_lag",
-    "ledtrad": "<p>Faradays lag ger \\(|\\varepsilon|=N|\\Delta\\Phi|/\\Delta t\\).</p>",
+    "ledtrad": "<p>Flödet anges i milliweber för ett varv. Hur många varv bidrar till spänningen?</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "svarVardesiffror": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -32293,10 +32295,10 @@ window.BANK2 = [
     "kap": 3,
     "omr": "induktion",
     "niva": "E",
-    "typ": "beräkna inducerad spänning från flödesändring",
+    "typ": "bestämma inducerad medelspänning ur två flödesvärden",
     "poang": "(2/0/0)",
-    "t": "<p>Magnetflödet genom en spole med 500 varv ändras med \\(1{,}2\\cdot10^{-4}\\,\\mathrm{Wb}\\) på 0,015 s.</p><p>Bestäm den inducerade spänningens storlek.</p><p>Flödet gäller ett varv och ändras jämnt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Faradays lag ger</p><div class=\"facit-matte\">\\[|\\varepsilon|=N|\\Delta\\Phi|/\\Delta t\\].</div></div></li><li><div class=\"facit-matte\">\\[|\\varepsilon|=500\\frac{1{,}2\\cdot10^{-4}}{0{,}015}=4{,}000\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningens storlek är \\(4\\ \\mathrm V\\).</p></div>",
+    "t": "<p>Under 15 ms ökar magnetflödet genom varje varv i en spole från 0,08 mWb till 0,20 mWb. Beräkna den inducerade medelspänningens belopp om spolen har 500 varv.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen av flödet genom ett varv</p><div class=\"facit-matte\">\\[\\Delta\\Phi=(0{,}20-0{,}08)\\,\\mathrm{mWb}\\]</div><div class=\"facit-matte\">\\[=1{,}2\\cdot10^{-4}\\,\\mathrm{Wb}\\]</div></li><li><p class=\"facit-rubrik\">Medelspänningens belopp enligt Faradays lag</p><div class=\"facit-matte\">\\[|\\bar e|=N\\frac{|\\Delta\\Phi|}{\\Delta t}\\]</div><div class=\"facit-matte\">\\[=500\\cdot\\frac{1{,}2\\cdot10^{-4}}{0{,}015}\\,\\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,0 V.</p></div>",
     "familj": "Magnetiskt flöde och Faradays lag",
     "familjNyckel": "induktion__faradays_lag_magnetiskt_flode_och_induktion",
     "formaga": [
@@ -32309,11 +32311,13 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "V",
     "familjNyckelTidigare": "induktion__faradays_och_lenz_lag",
-    "ledtrad": "<p>Faradays lag ger \\(|\\varepsilon|=N|\\Delta\\Phi|/\\Delta t\\).</p>",
+    "ledtrad": "<p>Hur mycket har flödet ökat mellan de två mätningarna?</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "svarVardesiffror": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -32322,10 +32326,10 @@ window.BANK2 = [
     "kap": 3,
     "omr": "induktion",
     "niva": "E",
-    "typ": "beräkna inducerad spänning från flödesändring",
+    "typ": "jämföra inducerad spänning vid olika långa förlopp",
     "poang": "(2/0/0)",
-    "t": "<p>Magnetflödet genom en spole med 120 varv ändras med \\(8{,}0\\cdot10^{-4}\\,\\mathrm{Wb}\\) på 0,080 s.</p><p>Bestäm den inducerade spänningens storlek.</p><p>Flödet gäller ett varv och ändras jämnt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Faradays lag ger</p><div class=\"facit-matte\">\\[|\\varepsilon|=N|\\Delta\\Phi|/\\Delta t\\].</div></div></li><li><div class=\"facit-matte\">\\[|\\varepsilon|=120\\frac{8{,}0\\cdot10^{-4}}{0{,}08}=1{,}200\\ \\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spänningens storlek är \\(1{,}2\\ \\mathrm V\\).</p></div>",
+    "t": "<p>När Amir för in en magnet i en spole på 40 ms induceras spänningen 2,4 V. Han upprepar rörelsen på 80 ms. Hur stor blir spänningen nu? Magnetflödet ändras jämnt mellan samma värden i båda försöken.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faradays lag \\(|e|=N\\frac{|\\Delta\\Phi|}{\\Delta t}\\)</p><p>Spolen och flödesändringen är desamma. Spänningen är därför omvänt proportionell mot tiden.</p></li><li><p class=\"facit-rubrik\">Rörelsen tar dubbelt så lång tid</p><div class=\"facit-matte\">\\[|e_2|=2{,}4\\cdot\\frac{40}{80}\\,\\mathrm V\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2 V.</p></div>",
     "familj": "Magnetiskt flöde och Faradays lag",
     "familjNyckel": "induktion__faradays_lag_magnetiskt_flode_och_induktion",
     "formaga": [
@@ -32338,11 +32342,13 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "V",
     "familjNyckelTidigare": "induktion__faradays_och_lenz_lag",
-    "ledtrad": "<p>Faradays lag ger \\(|\\varepsilon|=N|\\Delta\\Phi|/\\Delta t\\).</p>",
+    "ledtrad": "<p>Jämför hur snabbt flödet ändras i de två försöken.</p>",
     "familjTidigare": [
       "Faradays lag, magnetiskt flöde och induktion"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "svarVardesiffror": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,

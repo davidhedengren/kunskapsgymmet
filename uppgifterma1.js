@@ -125895,8 +125895,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En hylla är märkt för högst 120 kg. Du vill använda högst 75 % av maxlasten. Hur stor last tillåter du? Svara i kg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}75\\cdot120=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 kg</p></div>",
+    "t": "<p>En hylla är märkt för högst 120 kg. Du vill använda högst 75 % av maxlasten. Hur stor last tillåter du?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">75 % av 120 kg</p><div class=\"facit-matte\">\\[0{,}75\\cdot120=90\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -125915,7 +125915,8 @@ window.BANKMA1 = [
       "Beräkna kapacitet och säkerhetsmarginal"
     ],
     "svarEnhet": "kg",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.09",
@@ -126504,8 +126505,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Vatten utvidgas ungefär 2 % när det värms från 10 °C till 80 °C. Ett värmesystem innehåller 240 liter vatten.</p><p>a) Hur stor blir volymökningen?<br>b) Branschregeln säger att expansionskärlet ska rymma minst 1,5 gånger volymökningen. Hur stor ska expansionskärlets volym minst vara enligt regeln?<br>c) Företaget vill dessutom ha minst 20 % extra reserv utöver denna minimivolym. Kärl finns på 8, 12 och 18 liter. Vilket är det minsta som uppfyller även företagets krav?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,02·240 = <strong>4,8 L</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>4,8·1,5 = <strong>7,2 L</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Med 20 % extra reserv krävs</p><div class=\"facit-matte\">\\[7{,}2\\cdot 1{,}20=8{,}64 L\\]</div></div></li><li><p>8 L räcker inte; minsta tillgängliga storlek som klarar kravet är <strong>12 L</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>Vatten utvidgas ungefär 2 % när det värms från 10 °C till 80 °C. Ett värmesystem innehåller 240 liter vatten. Ett expansionskärl tar hand om vattnet som blir över.</p><p>a) Hur mycket ökar vattnets volym?<br>b) Enligt en branschregel ska expansionskärlet rymma minst 1,5 gånger volymökningen. Hur stort måste kärlet minst vara?<br>c) Företaget vill ha 20 % extra reserv utöver branschregelns minimivolym. Kärl finns på 8, 12 och 18 liter. Vilket är det minsta kärl som räcker?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2 % av 240 liter</p><div class=\"facit-matte\">\\[0{,}02\\cdot240=4{,}8\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,8 liter</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymökningen</p><div class=\"facit-matte\">\\[0{,}02\\cdot240=4{,}8\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Kärlet ska rymma 1,5 gånger ökningen</p><div class=\"facit-matte\">\\[1{,}5\\cdot4{,}8=7{,}2\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,2 liter</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">20 % reserv utöver minimivolymen</p><div class=\"facit-matte\">\\[7{,}2\\cdot1{,}20=8{,}64\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Välj det minsta kärl som räcker</p><p>8 liter är för litet. Det minsta kärlet som räcker är 12 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div></div></div></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -126515,7 +126516,11 @@ window.BANKMA1 = [
       7.2,
       12
     ],
-    "tolerans": null,
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -126531,7 +126536,7 @@ window.BANKMA1 = [
       false,
       true
     ],
-    "ledtrad": "<p>Skilj på volymökningen, branschregelns faktor 1,5 och företagets ytterligare 20 % reserv.</p>",
+    "ledtrad": "<p>Skilj på volymökningen, branschregelns faktor 1,5 och företagets extra 20 %.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -126539,38 +126544,49 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Vatten utvidgas ungefär 2 % när det värms från 10 °C till 80 °C. Ett värmesystem innehåller 240 liter vatten.</p><p>Hur stor blir volymökningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,02·240 = <strong>4,8 L</strong>.</p></li></ol></div>",
+        "t": "<p>Vatten utvidgas ungefär 2 % när det värms från 10 °C till 80 °C. Ett värmesystem innehåller 240 liter vatten. Ett expansionskärl tar hand om vattnet som blir över.</p><p>Hur mycket ökar vattnets volym?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2 % av 240 liter</p><div class=\"facit-matte\">\\[0{,}02\\cdot240=4{,}8\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,8 liter</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Skilj på volymökningen, branschregelns faktor 1,5 och företagets ytterligare 20 % reserv.</p>",
+        "ledtrad": "<p>Räkna ut 2 % av 240 liter.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Vatten utvidgas ungefär 2 % när det värms från 10 °C till 80 °C. Ett värmesystem innehåller 240 liter vatten.</p><p>Branschregeln säger att expansionskärlet ska rymma minst 1,5 gånger volymökningen. Hur stor ska expansionskärlets volym minst vara enligt regeln?</p><p><em>Volymökningen är 4,8 liter.</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>4,8·1,5 = <strong>7,2 L</strong>.</p></li></ol></div>",
+        "t": "<p>Vatten utvidgas ungefär 2 % när det värms från 10 °C till 80 °C. Ett värmesystem innehåller 240 liter vatten. Ett expansionskärl tar hand om vattnet som blir över.</p><p>Enligt en branschregel ska expansionskärlet rymma minst 1,5 gånger volymökningen. Hur stort måste kärlet minst vara?</p><p><em>Volymökningen är 4,8 liter.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymökningen</p><div class=\"facit-matte\">\\[0{,}02\\cdot240=4{,}8\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Kärlet ska rymma 1,5 gånger ökningen</p><div class=\"facit-matte\">\\[1{,}5\\cdot4{,}8=7{,}2\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,2 liter</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Skilj på volymökningen, branschregelns faktor 1,5 och företagets ytterligare 20 % reserv.</p>",
+        "ledtrad": "<p>Multiplicera volymökningen med 1,5.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Vatten utvidgas ungefär 2 % när det värms från 10 °C till 80 °C. Ett värmesystem innehåller 240 liter vatten.</p><p>Företaget vill dessutom ha minst 20 % extra reserv utöver denna minimivolym. Kärl finns på 8, 12 och 18 liter. Vilket är det minsta som uppfyller även företagets krav?</p><p><em>Branschregelns minimivolym är 7,2 liter.</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Med 20 % extra reserv krävs</p><div class=\"facit-matte\">\\[7{,}2\\cdot 1{,}20=8{,}64 L\\]</div></div></li><li><p>8 L räcker inte; minsta tillgängliga storlek som klarar kravet är <strong>12 L</strong>.</p></li></ol></div>",
+        "t": "<p>Vatten utvidgas ungefär 2 % när det värms från 10 °C till 80 °C. Ett värmesystem innehåller 240 liter vatten. Ett expansionskärl tar hand om vattnet som blir över.</p><p>Företaget vill ha 20 % extra reserv utöver branschregelns minimivolym. Kärl finns på 8, 12 och 18 liter. Vilket är det minsta kärl som räcker?</p><p><em>Branschregelns minimivolym är 7,2 liter.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">20 % reserv utöver minimivolymen</p><div class=\"facit-matte\">\\[7{,}2\\cdot1{,}20=8{,}64\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Välj det minsta kärl som räcker</p><p>8 liter är för litet. Det minsta kärlet som räcker är 12 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Skilj på volymökningen, branschregelns faktor 1,5 och företagets ytterligare 20 % reserv.</p>",
+        "ledtrad": "<p>Lägg till 20 % på minimivolymen och jämför med kärlen.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "liter",
+      "liter",
+      "liter"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.22",
@@ -127267,9 +127283,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "2/1/0",
-    "t": "<p>En lyftögla är märkt med brottgränsen 2 500 N. Enligt arbetsplatsens regler får man högst belasta den till 65 % av brottgränsen.</p><p>a) Hur stor last tillåter regeln?<br>b) En last väger 150 kg. Tyngdkraften beräknas med \\(F=mg\\), där \\(g=9{,}82\\) N/kg. Är lasten tillåten?<br>c) Vilken är den tyngsta last i kilogram som regeln tillåter?</p><span class=\"fig\"><svg width=\"430\" height=\"175\" viewBox=\"0 0 430 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mätare där tillåten last 1625 N markeras av maxlasten 2500 N\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"62\" y=\"65\" width=\"326\" height=\"38\" rx=\"6\" fill=\"#F3EFEC\" stroke=\"#D9D3CE\"/><rect x=\"62\" y=\"65\" width=\"211.9\" height=\"38\" rx=\"6\" fill=\"#3F7A55\" opacity=\"0.28\"/><line x1=\"273.9\" y1=\"57\" x2=\"273.9\" y2=\"111\" stroke=\"#3F7A55\" stroke-width=\"3.5\"/><line x1=\"388\" y1=\"57\" x2=\"388\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3.5\"/><text x=\"273.9\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#3F7A55\" font-weight=\"700\">tillåten gräns</text><text x=\"388\" y=\"131\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"700\">max 2500 N</text><text x=\"62\" y=\"131\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">0</text><text x=\"215\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">65 % av maxlasten</text></svg></span>",
-    "kgInstruktion": "Svara i hela kilogram.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,65·2 500 = <strong>1 625 N</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>150·9,82 = 1 473 N, vilket är under gränsen: <strong>ja</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[\\frac{1\\,625}{9{,}82}\\approx 165{,}48\\, \\mathrm{kg}\\]</div></div></li><li><p>För att säkert ligga under gränsen avrundas nedåt: <strong>165 kg</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>En lyftögla är märkt med brottgränsen 2 500 N. Enligt arbetsplatsens regler får man högst belasta den till 65 % av brottgränsen.</p><p>a) Hur stor kraft tillåter regeln?<br>b) En last väger 150 kg. Tyngdkraften är \\(F=mg\\), där \\(g=9{,}82\\) N/kg. Är lasten tillåten?<br>c) Hur tung last får lyftas som mest?</p><span class=\"fig\"><svg width=\"430\" height=\"175\" viewBox=\"0 0 430 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mätare där tillåten last 1625 N markeras av maxlasten 2500 N\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"62\" y=\"65\" width=\"326\" height=\"38\" rx=\"6\" fill=\"#F3EFEC\" stroke=\"#D9D3CE\"/><rect x=\"62\" y=\"65\" width=\"211.9\" height=\"38\" rx=\"6\" fill=\"#3F7A55\" opacity=\"0.28\"/><line x1=\"273.9\" y1=\"57\" x2=\"273.9\" y2=\"111\" stroke=\"#3F7A55\" stroke-width=\"3.5\"/><line x1=\"388\" y1=\"57\" x2=\"388\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3.5\"/><text x=\"273.9\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#3F7A55\" font-weight=\"700\">tillåten gräns</text><text x=\"388\" y=\"131\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"700\">max 2500 N</text><text x=\"62\" y=\"131\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">0</text><text x=\"215\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">65 % av maxlasten</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 625 N</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten kraft: 65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li><li><p class=\"facit-rubrik\">Lastens tyngd: F = mg</p><div class=\"facit-matte\">\\[150\\cdot9{,}82=1\\,473\\text{ N}\\]</div><p>1 473 N är mindre än 1 625 N, så lasten är tillåten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 1 473 N är mindre än 1 625 N.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten kraft: 65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li><li><p class=\"facit-rubrik\">Massan: m = F/g</p><div class=\"facit-matte\">\\[m=\\frac{1\\,625}{9{,}82}\\approx165{,}5\\text{ kg}\\]</div><p>En last på 165 kg ligger säkert under gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 165 kg.</p></div></div></div></div>",
     "familj": "Säkerhetsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -127277,9 +127292,13 @@ window.BANKMA1 = [
     "rättSvar": [
       1625,
       "ja",
-      165
+      165.4786150712831
     ],
-    "tolerans": null,
+    "tolerans": [
+      1e-09,
+      null,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -127288,41 +127307,48 @@ window.BANKMA1 = [
     "svarFormat": [
       "numeriskt",
       "kort_text",
-      "heltal"
+      "numeriskt"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
-        "t": "<p>En lyftögla är märkt med brottgränsen 2 500 N. Enligt arbetsplatsens regler får man högst belasta den till 65 % av brottgränsen.</p><div class=\"spel-en-del\">Hur stor last tillåter regeln?</div><span class=\"fig\"><svg width=\"430\" height=\"175\" viewBox=\"0 0 430 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mätare där tillåten last 1625 N markeras av maxlasten 2500 N\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"62\" y=\"65\" width=\"326\" height=\"38\" rx=\"6\" fill=\"#F3EFEC\" stroke=\"#D9D3CE\"/><rect x=\"62\" y=\"65\" width=\"211.9\" height=\"38\" rx=\"6\" fill=\"#3F7A55\" opacity=\"0.28\"/><line x1=\"273.9\" y1=\"57\" x2=\"273.9\" y2=\"111\" stroke=\"#3F7A55\" stroke-width=\"3.5\"/><line x1=\"388\" y1=\"57\" x2=\"388\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3.5\"/><text x=\"273.9\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#3F7A55\" font-weight=\"700\">tillåten gräns</text><text x=\"388\" y=\"131\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"700\">max 2500 N</text><text x=\"62\" y=\"131\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">0</text><text x=\"215\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">65 % av maxlasten</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt situationen till de matematiska storheter som ska jämföras.</p></li><li><p>Håll isär absoluta tal, andelar och procentuella förändringar innan du drar slutsatsen.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\,500\\cdot0{,}65=\\)<strong>1 625 N</strong></p></div></div>",
-        "ledtrad": "<p>Översätt situationen till de matematiska storheter som ska jämföras. Håll isär absoluta tal, andelar och procentuella förändringar innan du drar slutsatsen.</p>",
+        "t": "<p>En lyftögla är märkt med brottgränsen 2 500 N. Enligt arbetsplatsens regler får man högst belasta den till 65 % av brottgränsen.</p><p>Hur stor kraft tillåter regeln?</p><span class=\"fig\"><svg width=\"430\" height=\"175\" viewBox=\"0 0 430 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mätare där tillåten last 1625 N markeras av maxlasten 2500 N\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"62\" y=\"65\" width=\"326\" height=\"38\" rx=\"6\" fill=\"#F3EFEC\" stroke=\"#D9D3CE\"/><rect x=\"62\" y=\"65\" width=\"211.9\" height=\"38\" rx=\"6\" fill=\"#3F7A55\" opacity=\"0.28\"/><line x1=\"273.9\" y1=\"57\" x2=\"273.9\" y2=\"111\" stroke=\"#3F7A55\" stroke-width=\"3.5\"/><line x1=\"388\" y1=\"57\" x2=\"388\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3.5\"/><text x=\"273.9\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#3F7A55\" font-weight=\"700\">tillåten gräns</text><text x=\"388\" y=\"131\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"700\">max 2500 N</text><text x=\"62\" y=\"131\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">0</text><text x=\"215\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">65 % av maxlasten</text></svg></span>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 625 N</p></div>",
+        "ledtrad": "<p>Räkna ut 65 % av 2 500 N.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>En lyftögla är märkt med brottgränsen 2 500 N. Enligt arbetsplatsens regler får man högst belasta den till 65 % av brottgränsen.</p><div class=\"spel-en-del\">En last väger 150 kg. Tyngdkraften beräknas med \\(F=mg\\), där \\(g=9{,}82\\) N/kg. Är lasten tillåten?</div><span class=\"fig\"><svg width=\"430\" height=\"175\" viewBox=\"0 0 430 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mätare där tillåten last 1625 N markeras av maxlasten 2500 N\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"62\" y=\"65\" width=\"326\" height=\"38\" rx=\"6\" fill=\"#F3EFEC\" stroke=\"#D9D3CE\"/><rect x=\"62\" y=\"65\" width=\"211.9\" height=\"38\" rx=\"6\" fill=\"#3F7A55\" opacity=\"0.28\"/><line x1=\"273.9\" y1=\"57\" x2=\"273.9\" y2=\"111\" stroke=\"#3F7A55\" stroke-width=\"3.5\"/><line x1=\"388\" y1=\"57\" x2=\"388\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3.5\"/><text x=\"273.9\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#3F7A55\" font-weight=\"700\">tillåten gräns</text><text x=\"388\" y=\"131\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"700\">max 2500 N</text><text x=\"62\" y=\"131\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">0</text><text x=\"215\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">65 % av maxlasten</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt situationen till de matematiska storheter som ska jämföras.</p></li><li><p>Håll isär absoluta tal, andelar och procentuella förändringar innan du drar slutsatsen.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(F=150\\cdot9{,}82=1\\,473\\) N, vilket är mindre än 1 625 N. <strong>Ja, lasten är tillåten.</strong></p></div></div>",
-        "ledtrad": "<p>Översätt situationen till de matematiska storheter som ska jämföras. Håll isär absoluta tal, andelar och procentuella förändringar innan du drar slutsatsen.</p>",
+        "t": "<p>En lyftögla är märkt med brottgränsen 2 500 N. Enligt arbetsplatsens regler får man högst belasta den till 65 % av brottgränsen.</p><p>En last väger 150 kg. Tyngdkraften är \\(F=mg\\), där \\(g=9{,}82\\) N/kg. Är lasten tillåten?</p><span class=\"fig\"><svg width=\"430\" height=\"175\" viewBox=\"0 0 430 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mätare där tillåten last 1625 N markeras av maxlasten 2500 N\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"62\" y=\"65\" width=\"326\" height=\"38\" rx=\"6\" fill=\"#F3EFEC\" stroke=\"#D9D3CE\"/><rect x=\"62\" y=\"65\" width=\"211.9\" height=\"38\" rx=\"6\" fill=\"#3F7A55\" opacity=\"0.28\"/><line x1=\"273.9\" y1=\"57\" x2=\"273.9\" y2=\"111\" stroke=\"#3F7A55\" stroke-width=\"3.5\"/><line x1=\"388\" y1=\"57\" x2=\"388\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3.5\"/><text x=\"273.9\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#3F7A55\" font-weight=\"700\">tillåten gräns</text><text x=\"388\" y=\"131\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"700\">max 2500 N</text><text x=\"62\" y=\"131\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">0</text><text x=\"215\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">65 % av maxlasten</text></svg></span>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten kraft: 65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li><li><p class=\"facit-rubrik\">Lastens tyngd: F = mg</p><div class=\"facit-matte\">\\[150\\cdot9{,}82=1\\,473\\text{ N}\\]</div><p>1 473 N är mindre än 1 625 N, så lasten är tillåten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, 1 473 N är mindre än 1 625 N.</p></div>",
+        "ledtrad": "<p>Räkna ut lastens tyngd i newton och jämför med gränsen.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>En lyftögla är märkt med brottgränsen 2 500 N. Enligt arbetsplatsens regler får man högst belasta den till 65 % av brottgränsen.</p><div class=\"spel-en-del\">Vilken är den tyngsta last i kilogram som regeln tillåter?</div><span class=\"fig\"><svg aria-label=\"Mätare där tillåten last 1625 N markeras av maxlasten 2500 N\" height=\"175\" role=\"img\" viewBox=\"0 0 430 175\" width=\"430\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"173\" rx=\"10\" stroke=\"#E4E3E6\" width=\"428\" x=\"1\" y=\"1\"></rect><rect fill=\"#F3EFEC\" height=\"38\" rx=\"6\" stroke=\"#D9D3CE\" width=\"326\" x=\"62\" y=\"65\"></rect><rect fill=\"#3F7A55\" height=\"38\" opacity=\"0.28\" rx=\"6\" width=\"211.9\" x=\"62\" y=\"65\"></rect><line stroke=\"#3F7A55\" stroke-width=\"3.5\" x1=\"273.9\" x2=\"273.9\" y1=\"57\" y2=\"111\"></line><line stroke=\"#A6432F\" stroke-width=\"3.5\" x1=\"388\" x2=\"388\" y1=\"57\" y2=\"111\"></line><text fill=\"#3F7A55\" font-family=\"sans-serif\" font-size=\"14.11\" font-weight=\"700\" text-anchor=\"middle\" x=\"273.9\" y=\"48\">tillåten gräns</text><text fill=\"#A6432F\" font-family=\"sans-serif\" font-size=\"14.11\" font-weight=\"700\" text-anchor=\"end\" x=\"388\" y=\"131\">max 2500 N</text><text fill=\"#50494B\" font-family=\"sans-serif\" font-size=\"14.11\" x=\"62\" y=\"131\">0</text><text fill=\"#50494B\" font-family=\"sans-serif\" font-size=\"14.11\" text-anchor=\"middle\" x=\"215\" y=\"158\">65 % av maxlasten</text></svg></span>",
-        "kgInstruktion": "Svara i hela kilogram.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Översätt situationen till de matematiska storheter som ska jämföras.</p></li><li><p>Håll isär absoluta tal, andelar och procentuella förändringar innan du drar slutsatsen.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=\\frac{1\\,625}{9{,}82}\\approx165{,}5\\), alltså <strong>165 kg</strong> (avrundat nedåt, eftersom 166 kg skulle överskrida gränsen)</p></div></div>",
-        "ledtrad": "<p>Översätt situationen till de matematiska storheter som ska jämföras. Håll isär absoluta tal, andelar och procentuella förändringar innan du drar slutsatsen.</p>",
+        "t": "<p>En lyftögla är märkt med brottgränsen 2 500 N. Enligt arbetsplatsens regler får man högst belasta den till 65 % av brottgränsen.</p><p>Hur tung last får lyftas som mest?</p><span class=\"fig\"><svg width=\"430\" height=\"175\" viewBox=\"0 0 430 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mätare där tillåten last 1625 N markeras av maxlasten 2500 N\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"62\" y=\"65\" width=\"326\" height=\"38\" rx=\"6\" fill=\"#F3EFEC\" stroke=\"#D9D3CE\"/><rect x=\"62\" y=\"65\" width=\"211.9\" height=\"38\" rx=\"6\" fill=\"#3F7A55\" opacity=\"0.28\"/><line x1=\"273.9\" y1=\"57\" x2=\"273.9\" y2=\"111\" stroke=\"#3F7A55\" stroke-width=\"3.5\"/><line x1=\"388\" y1=\"57\" x2=\"388\" y2=\"111\" stroke=\"#A6432F\" stroke-width=\"3.5\"/><text x=\"273.9\" y=\"48\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#3F7A55\" font-weight=\"700\">tillåten gräns</text><text x=\"388\" y=\"131\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#A6432F\" font-weight=\"700\">max 2500 N</text><text x=\"62\" y=\"131\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">0</text><text x=\"215\" y=\"158\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"14.11\" fill=\"#50494B\">65 % av maxlasten</text></svg></span>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten kraft: 65 % av brottgränsen</p><div class=\"facit-matte\">\\[0{,}65\\cdot2\\,500=1\\,625\\text{ N}\\]</div></li><li><p class=\"facit-rubrik\">Massan: m = F/g</p><div class=\"facit-matte\">\\[m=\\frac{1\\,625}{9{,}82}\\approx165{,}5\\text{ kg}\\]</div><p>En last på 165 kg ligger säkert under gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 165 kg.</p></div>",
+        "ledtrad": "<p>Vilken massa ger den tillåtna kraften? Dela med g.</p>",
         "niva": "C",
         "poang": "0/1/0"
-      }],
+      }
+    ],
     "ledtrad": "<p>Räkna först fram tillåten kraft. Jämför sedan 150 kg-lastens tyngdkraft med den, och arbeta baklänges i c.</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "svarEnhet": [
+      "N",
+      null,
+      "kg"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.33",
@@ -128814,7 +128840,7 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p><p>Ett bageri bakar tårtor. Varje omgång har en fast kostnad på 1 800 kr, och varje tårta kostar 72 kr i råvaror. I genomsnitt blir 6 % av tårtorna fel och kan inte säljas. Kostnaden per tårta som säljs får vara högst 90 kr.</p><p>Hur många tårtor måste bakas, minst?</p></p>",
+    "t": "<p>Ett bageri bakar tårtor. Varje omgång har en fast kostnad på 1 800 kr, och varje tårta kostar 72 kr i råvaror. I genomsnitt blir 6 % av tårtorna fel och kan inte säljas. Kostnaden per tårta som säljs får vara högst 90 kr.</p><p>Hur många tårtor måste bakas, minst?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad och antal tårtor som kan säljas</p><p>Om \\(n\\) tårtor bakas blir kostnaden \\(1\\,800+72n\\) kr, men bara \\(0{,}94n\\) kan säljas.</p></li><li><p class=\"facit-rubrik\">Kostnaden per såld tårta får vara högst 90 kr</p><div class=\"facit-matte\">\\[\\frac{1\\,800+72n}{0{,}94n}\\le90\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 0,94n</p><div class=\"facit-matte\">\\[1\\,800+72n\\le84{,}6n\\]</div><div class=\"facit-matte\">\\[1\\,800\\le12{,}6n\\]</div><div class=\"facit-matte\">\\[n\\ge\\frac{1\\,800}{12{,}6}\\approx142{,}9\\]</div></li><li><p class=\"facit-rubrik\">Avrunda uppåt till ett helt antal</p><p>142 tårtor räcker inte, så det behövs minst 143.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 143 tårtor.</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
@@ -128847,8 +128873,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Beräkna den tillåtna belastningen.</p><p>a) Maxvärde 1 600 N, får belastas till 80 %<br>b) Maxvärde 250 kg, får belastas till 70 %<br>c) Maxvärde 40 liter, får fyllas till 90 %</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}80\\cdot1\\,600=1\\,280\\]</div></li><li><p class=\"facit-rubrik\">b) Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}70\\cdot250=175\\]</div></li><li><p class=\"facit-rubrik\">c) Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}90\\cdot40=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 1 280 N b) 175 kg c) 36 liter</p></div>",
+    "t": "<p>Hur mycket får man använda?</p><p>a) En lyftögla tål 1 600 N och får belastas till 80 %.<br>b) En lastpall tål 250 kg och får lastas till 70 %.<br>c) En dunk rymmer 40 liter och får fyllas till 90 %.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">80 % av 1 600 N</p><div class=\"facit-matte\">\\[0{,}80\\cdot1\\,600=1\\,280\\text{ N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 280 N</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">70 % av 250 kg</p><div class=\"facit-matte\">\\[0{,}70\\cdot250=175\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 175 kg</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">90 % av 40 liter</p><div class=\"facit-matte\">\\[0{,}90\\cdot40=36\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 liter</p></div></div></div></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -128858,7 +128884,11 @@ window.BANKMA1 = [
       175,
       36
     ],
-    "tolerans": null,
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -128868,31 +128898,31 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Beräkna den tillåtna belastningen.</p><div class=\"spel-en-del\">Maxvärde 1 600 N, får belastas till 80 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}80\\cdot1\\,600=1\\,280\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 280 N</p></div>",
-        "ledtrad": "<p>Översätt situationen till de matematiska storheter som ska jämföras. Håll isär absoluta tal, andelar och procentuella förändringar innan du drar slutsatsen.</p>",
+        "t": "<p>Hur mycket får man använda?</p><p>En lyftögla tål 1 600 N och får belastas till 80 %.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">80 % av 1 600 N</p><div class=\"facit-matte\">\\[0{,}80\\cdot1\\,600=1\\,280\\text{ N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 280 N</p></div>",
+        "ledtrad": "<p>Räkna ut 80 % av 1 600 N.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>Beräkna den tillåtna belastningen.</p><div class=\"spel-en-del\">Maxvärde 250 kg, får belastas till 70 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}70\\cdot250=175\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 175 kg</p></div>",
-        "ledtrad": "<p>Översätt situationen till de matematiska storheter som ska jämföras. Håll isär absoluta tal, andelar och procentuella förändringar innan du drar slutsatsen.</p>",
+        "t": "<p>Hur mycket får man använda?</p><p>En lastpall tål 250 kg och får lastas till 70 %.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">70 % av 250 kg</p><div class=\"facit-matte\">\\[0{,}70\\cdot250=175\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 175 kg</p></div>",
+        "ledtrad": "<p>70 % i decimalform är 0,70.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>Beräkna den tillåtna belastningen.</p><div class=\"spel-en-del\">Maxvärde 40 liter, får fyllas till 90 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}90\\cdot40=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 liter</p></div>",
-        "ledtrad": "<p>Översätt situationen till de matematiska storheter som ska jämföras. Håll isär absoluta tal, andelar och procentuella förändringar innan du drar slutsatsen.</p>",
+        "t": "<p>Hur mycket får man använda?</p><p>En dunk rymmer 40 liter och får fyllas till 90 %.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">90 % av 40 liter</p><div class=\"facit-matte\">\\[0{,}90\\cdot40=36\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 liter</p></div>",
+        "ledtrad": "<p>Hur mycket är 90 % av 40 liter?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "miniräknare": false
       }
     ],
-    "ledtrad": "<p>Multiplicera maxvärdet med den tillåtna andelen i varje del.</p>",
+    "ledtrad": "<p>Multiplicera maxvärdet med den andel som får användas.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "svarEtiketter": [
@@ -128908,7 +128938,13 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "svarEnhet": [
+      "N",
+      "kg",
+      "liter"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.73",
@@ -129627,14 +129663,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En komponent får belastas med högst 800 N. Man använder en säkerhetsmarginal på 20 % och vill därför inte belasta den över 80 % av maxvärdet. Bestäm den tillåtna arbetsbelastningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><p>20 % marginal betyder att högst 80 % får användas.</p><div class=\"facit-matte\">\\[0{,}80\\cdot800=640\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 640 N</p></div>",
+    "t": "<p>En krok i taket får belastas med högst 800 N. Man vill ha en säkerhetsmarginal på 20 % och belastar därför kroken med högst 80 % av maxvärdet. Hur stor får belastningen vara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">20 % marginal: högst 80 % får användas</p><div class=\"facit-matte\">\\[0{,}80\\cdot800=640\\text{ N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 640 N</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
     "rättSvar": 640,
-    "tolerans": null,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -129645,7 +129681,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "N",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.90",
@@ -133032,7 +133071,7 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p><p>En kund får två offerter på samma badrumsrenovering. Materialet kostar firman \\(M\\) kr, där \\(M\\) ligger mellan 5 000 och 8 000 kr. Arbetet tar \\(t\\) timmar.</p><p>A: 1 200 kr i startavgift + 395 kr/h + \\(M\\)<br>B: 480 kr/h + \\(M\\) med 12 % påslag</p><p>a) Ställ upp en olikhet som visar när A är billigare.<br>b) Hur lång måste arbetstiden vara för att A säkert ska vara billigare, oavsett vad \\(M\\) är?</p></p>",
+    "t": "<p>En kund får två offerter på samma badrumsrenovering. Materialet kostar firman \\(M\\) kr, där \\(M\\) ligger mellan 5 000 och 8 000 kr. Arbetet tar \\(t\\) timmar.</p><p>A: 1 200 kr i startavgift + 395 kr/h + \\(M\\)<br>B: 480 kr/h + \\(M\\) med 12 % påslag</p><p>a) Ställ upp en olikhet som visar när A är billigare.<br>b) Hur lång måste arbetstiden vara för att A säkert ska vara billigare, oavsett vad \\(M\\) är?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad för varje offert</p><div class=\"facit-matte\">\\[A=1\\,200+395t+M\\]</div><div class=\"facit-matte\">\\[B=480t+1{,}12M\\]</div></li><li><p class=\"facit-rubrik\">a) A är billigare när A &lt; B</p><div class=\"facit-matte\">\\[1\\,200+395t+M\\lt480t+1{,}12M\\]</div><div class=\"facit-matte\">\\[1\\,200\\lt85t+0{,}12M\\]</div></li><li><p class=\"facit-rubrik\">b) Det svåraste fallet är det minsta M</p><p>Högerledet blir minst när M = 5 000. Klarar olikheten det fallet, klarar den alla M i intervallet.</p><div class=\"facit-matte\">\\[1\\,200\\lt85t+600\\]</div><div class=\"facit-matte\">\\[t\\gt\\frac{600}{85}\\approx7{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) A är billigare när \\(1\\,200\\lt85t+0{,}12M\\).  b) Arbetet måste ta mer än ungefär 7,1 timmar.</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
@@ -135013,26 +135052,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En utrustning är godkänd för högst 1200 kg och belastas med 900 kg. Hur stor är den återstående säkerhetsmarginalen i procent av maxkapaciteten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ledig kapacitet är</p><div class=\"facit-matte\">\\[1\\,200-900=300\\, \\mathrm{kg}\\]</div></div></li><li><p>Som andel av maxkapaciteten: 300/1 200·100 = <strong>25 %</strong>.</p></li></ol></div>",
+    "t": "<p>En lastbrygga är godkänd för högst 1 250 kg och belastas med 1 000 kg. Hur stor är säkerhetsmarginalen i procent av maxkapaciteten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ledig kapacitet</p><div class=\"facit-matte\">\\[1\\,250-1\\,000=250\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Marginalen i procent av maxkapaciteten</p><div class=\"facit-matte\">\\[\\frac{250}{1\\,250}=0{,}20=20\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 %</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 25,
-    "tolerans": 0.06,
+    "rättSvar": 20,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
+    "svarFormat": "numeriskt",
     "ledtrad": "<p>Procentuell säkerhetsmarginal ska jämföras med maxkapaciteten, inte med den aktuella lasten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.215",
@@ -135044,13 +135085,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En last är 600 kg. Kravet är att 25 % av maxkapaciteten ska vara kvar som säkerhetsmarginal. Vilken minsta maxkapacitet måste utrustningen ha?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}75K=600\\quad\\Rightarrow\\quad K=\\frac{600}{0{,}75}=800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 800 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">25 % kvar: lasten får vara 75 % av maxkapaciteten</p><div class=\"facit-matte\">\\[0{,}75K=600\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,75</p><div class=\"facit-matte\">\\[K=\\frac{600}{0{,}75}=800\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 800 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 800,
-    "tolerans": 0.06,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -135062,7 +135103,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.216",
@@ -135073,8 +135116,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Utrustning A: max 2 500 kg, last 2 000 kg. Utrustning B: max 1 800 kg, last 1 350 kg.</p><p>a) Vilken har störst återstående säkerhetsmarginal i procent av maxkapaciteten?<br>b) Hur många procentenheter större är den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A har (2500−2000)/2500 = <strong>20 %</strong> kvar.</p></li><li><p>B har (1800−1350)/1800 = <strong>25 %</strong> kvar.</p></li><li><p><strong>B</strong> har alltså <strong>5 procentenheter</strong> större marginal.</p></li></ol></div>",
+    "t": "<p>Lyftbord A är godkänt för 2 500 kg och bär 2 000 kg. Lyftbord B är godkänt för 1 800 kg och bär 1 350 kg.</p><p>a) Vilket lyftbord har störst säkerhetsmarginal i procent av sin maxkapacitet?<br>b) Hur många procentenheter större är den marginalen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftbord A: ledig kapacitet i procent av max</p><div class=\"facit-matte\">\\[\\frac{2\\,500-2\\,000}{2\\,500}=0{,}20=20\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Lyftbord B: ledig kapacitet i procent av max</p><div class=\"facit-matte\">\\[\\frac{1\\,800-1\\,350}{1\\,800}=0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan marginalerna</p><div class=\"facit-matte\">\\[25-20=5\\text{ procentenheter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 procentenheter</p></div></div></div></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -135085,7 +135128,7 @@ window.BANKMA1 = [
     ],
     "tolerans": [
       null,
-      0.1
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -135108,28 +135151,29 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Utrustning A: max 2 500 kg, last 2 000 kg. Utrustning B: max 1 800 kg, last 1 350 kg.</p><p>Vilken har störst återstående säkerhetsmarginal i procent av maxkapaciteten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A har \\((2500-2000)/2500=20\\,\\%\\) kvar.</p></li><li><p>B har \\((1800-1350)/1800=25\\,\\%\\) kvar.</p></li><li><p>Alltså har B störst återstående säkerhetsmarginal.</p></li></ol></div>",
+        "t": "<p>Lyftbord A är godkänt för 2 500 kg och bär 2 000 kg. Lyftbord B är godkänt för 1 800 kg och bär 1 350 kg.</p><p>Vilket lyftbord har störst säkerhetsmarginal i procent av sin maxkapacitet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lyftbord A: ledig kapacitet i procent av max</p><div class=\"facit-matte\">\\[\\frac{2\\,500-2\\,000}{2\\,500}=0{,}20=20\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Lyftbord B: ledig kapacitet i procent av max</p><div class=\"facit-matte\">\\[\\frac{1\\,800-1\\,350}{1\\,800}=0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Beräkna ledig kapacitet som andel av respektive utrustnings egen maxkapacitet.</p>",
+        "ledtrad": "<p>Räkna ut den lediga kapaciteten som andel av varje lyftbords egen maxkapacitet.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Utrustning A: max 2 500 kg, last 2 000 kg. Utrustning B: max 1 800 kg, last 1 350 kg.</p><p>Hur många procentenheter större är den?</p><p><em>De återstående marginalerna är 20 % för A och 25 % för B.</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden är \\(25-20=5\\) procentenheter.</p></li></ol></div>",
+        "t": "<p>Lyftbord A är godkänt för 2 500 kg och bär 2 000 kg. Lyftbord B är godkänt för 1 800 kg och bär 1 350 kg.</p><p>Hur många procentenheter större är den marginalen?</p><p><em>Marginalerna är 20 % för A och 25 % för B.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan marginalerna</p><div class=\"facit-matte\">\\[25-20=5\\text{ procentenheter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 procentenheter</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Beräkna ledig kapacitet som andel av respektive utrustnings egen maxkapacitet.</p>",
+        "ledtrad": "<p>Procentenheter är skillnaden mellan två procentsatser.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.217",
@@ -135140,14 +135184,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En utrustning är godkänd för högst 500 kg. Minst 15 % ska lämnas som säkerhetsmarginal. Hur stor belastning får högst användas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}85\\cdot500=425\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 425 kg</p></div>",
+    "t": "<p>En personlyft är godkänd för högst 500 kg. Minst 15 % ska lämnas som säkerhetsmarginal. Hur stor belastning får högst användas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">15 % marginal: högst 85 % får användas</p><div class=\"facit-matte\">\\[0{,}85\\cdot500=425\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 425 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 425,
-    "tolerans": 0.06,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -135159,7 +135203,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.218",
@@ -135170,14 +135216,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En utrustning är godkänd för högst 1 500 kg och har 30 % av maxkapaciteten kvar som säkerhetsmarginal. Hur stor är den aktuella lasten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}70\\cdot1\\,500=1\\,050\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 050 kg</p></div>",
+    "t": "<p>En lyftplattform är godkänd för högst 1 500 kg. Just nu finns 30 % av maxkapaciteten kvar som säkerhetsmarginal. Hur stor är lasten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">30 % kvar betyder att 70 % används</p><div class=\"facit-matte\">\\[0{,}70\\cdot1\\,500=1\\,050\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 050 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 1050,
-    "tolerans": 0.06,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -135189,7 +135235,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.219",
@@ -135200,8 +135248,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En utrustning är godkänd för 3 200 kg och belastas med 2 560 kg. En elev räknar 640/2 560 = 25 % och säger att säkerhetsmarginalen är 25 %. Vilken bedömning är korrekt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ledig kapacitet är 640 kg, men frågan gäller andel av <em>maxkapaciteten</em>.</p></li><li><p>640/3 200·100 = <strong>20 %</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Eleven använder fel nämnare; marginalen ska jämföras med maxkapaciteten och är 640/3 200 = 20 %.</strong></p></div>",
+    "t": "<p>En utrustning är godkänd för 3 200 kg och belastas med 2 560 kg. En elev räknar 640/2 560 = 25 % och säger att säkerhetsmarginalen är 25 %. Vilken bedömning är korrekt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ledig kapacitet</p><div class=\"facit-matte\">\\[3\\,200-2\\,560=640\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Marginalen jämförs med maxkapaciteten</p><div class=\"facit-matte\">\\[\\frac{640}{3\\,200}=0{,}20=20\\,\\%\\]</div><p>Eleven delade med lasten 2 560 kg i stället för med maxkapaciteten 3 200 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Eleven använder fel nämnare; marginalen ska jämföras med maxkapaciteten och är 640/3 200 = 20 %.</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -135220,7 +135268,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
     ],
-    "alternativ": [{"txt": "Eleven använder rätt nämnare men borde subtrahera 25 från 100 och få 75 %.", "ratt": false, "kommentar": "Marginalen jämförs med maxkapaciteten, 3 200 kg."}, {"txt": "Eleven har rätt; marginalen ska alltid jämföras med den aktuella lasten och är 25 %.", "ratt": false, "kommentar": "Marginalen jämförs med maxkapaciteten, inte med lasten."}, {"txt": "Eleven använder fel nämnare; marginalen ska jämföras med maxkapaciteten och är 640/3 200 = 20 %.", "ratt": true}, {"txt": "Marginalen kan inte beräknas eftersom maxkapaciteten och lasten har samma enhet.", "ratt": false, "kommentar": "Det går bra att räkna med samma enhet."}]
+    "alternativ": [
+      {
+        "txt": "Eleven använder rätt nämnare men borde subtrahera 25 från 100 och få 75 %.",
+        "ratt": false,
+        "kommentar": "Marginalen jämförs med maxkapaciteten, 3 200 kg."
+      },
+      {
+        "txt": "Eleven har rätt; marginalen ska alltid jämföras med den aktuella lasten och är 25 %.",
+        "ratt": false,
+        "kommentar": "Marginalen jämförs med maxkapaciteten, inte med lasten."
+      },
+      {
+        "txt": "Eleven använder fel nämnare; marginalen ska jämföras med maxkapaciteten och är 640/3 200 = 20 %.",
+        "ratt": true
+      },
+      {
+        "txt": "Marginalen kan inte beräknas eftersom maxkapaciteten och lasten har samma enhet.",
+        "ratt": false,
+        "kommentar": "Det går bra att räkna med samma enhet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.220",
@@ -135231,27 +135300,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En konstruktion belastas med 960 kg. Kravet är att minst 20 % av maxkapaciteten ska vara kvar som säkerhetsmarginal. Vilken minsta maxkapacitet måste konstruktionen vara godkänd för?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}80K=960\\quad\\Rightarrow\\quad K=\\frac{960}{0{,}80}=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 kg</p></div>",
+    "t": "<p>Ett bjälklag ska bära en last på 1 120 kg. Minst 20 % av maxkapaciteten ska vara kvar som säkerhetsmarginal. Vilken maxkapacitet måste bjälklaget minst vara godkänt för?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">20 % kvar: lasten får vara 80 % av maxkapaciteten</p><div class=\"facit-matte\">\\[0{,}80K=1\\,120\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,80</p><div class=\"facit-matte\">\\[K=\\frac{1\\,120}{0{,}80}=1\\,400\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 400 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 1200,
-    "tolerans": 0,
+    "rättSvar": 1400,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
-    "ledtrad": "<p>Den givna lasten motsvarar 80 % av den minsta maxkapaciteten.</p>",
+    "ledtrad": "<p>Lasten på 1 120 kg motsvarar 80 % av den maxkapacitet som söks.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.221",
@@ -135262,27 +135332,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En utrustning är godkänd för 1500 kg. Minst 15 % av maxkapaciteten ska lämnas som säkerhetsmarginal. Hur stor belastning får man högst använda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}85\\cdot1\\,500=1\\,275\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 275 kg</p></div>",
+    "t": "<p>En gaffeltruck är godkänd för 2 500 kg. Minst 12 % av maxkapaciteten ska lämnas som säkerhetsmarginal. Hur tung last får trucken lyfta som mest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % marginal: högst 88 % får användas</p><div class=\"facit-matte\">\\[0{,}88\\cdot2\\,500=2\\,200\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 200 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 1275,
-    "tolerans": 0,
+    "rättSvar": 2200,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
-    "ledtrad": "<p>Beräkna 85 % av maxkapaciteten.</p>",
+    "ledtrad": "<p>Hur många procent av maxlasten får användas om 12 % ska vara kvar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.222",
@@ -139098,8 +139169,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En lyftanordning klarar 2 000 kg. Man får använda högst 80 % av maxlasten. Hur stor last får lyftas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}80\\cdot2\\,000=1\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 600 kg</p></div>",
+    "t": "<p>En lyftanordning klarar 2 000 kg. Man får använda högst 80 % av maxlasten. Hur stor last får lyftas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">80 % av 2 000 kg</p><div class=\"facit-matte\">\\[0{,}80\\cdot2\\,000=1\\,600\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 600 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": false,
@@ -139112,13 +139183,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Räkna ut 80 % av 2 000 kg.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.487",
@@ -139130,7 +139202,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En säkring tål 16 A. Man vill belasta den med högst 75 %. Hur många ampere är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}75\\cdot16=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 A</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">75 % av 16 A</p><div class=\"facit-matte\">\\[0{,}75\\cdot16=12\\text{ A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 A</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -139143,13 +139215,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "A",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>75 % är tre fjärdedelar.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.488",
@@ -139160,8 +139233,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En byggställning tål 300 kg/m². Säkerhetsfaktorn är 1,5, vilket betyder att den tillåtna lasten är 300 kg/m² delat med 1,5.</p><p>Hur stor last per m² får användas som mest? Svara i kg/m².</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Säkerhetsfaktor: \\(\\text{tillåten last}=\\frac{\\text{brottlast}}{\\text{säkerhetsfaktor}}\\)</p><div class=\"facit-matte\">\\[\\frac{300}{1{,}5}=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 kg/m²</p></div>",
+    "t": "<p>En byggställning tål 300 kg/m². Säkerhetsfaktorn är 1,5, vilket betyder att den tillåtna lasten är 300 kg/m² delat med 1,5.</p><p>Hur stor last per m² får användas som mest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med säkerhetsfaktorn 1,5</p><div class=\"facit-matte\">\\[\\frac{300}{1{,}5}=200\\text{ kg/m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 kg/m²</p></div>",
     "familj": "Säkerhetsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -139174,13 +139247,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg/m²",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Dela den last ställningen tål med säkerhetsfaktorn.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.489",
@@ -139191,8 +139265,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En hylla tål 90 kg. Du vill lämna 20 % marginal. Hur stor last får du lägga på?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}80\\cdot90=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 kg</p></div>",
+    "t": "<p>En cykelkärra tål 90 kg. Du vill lämna 20 % marginal. Hur mycket får du lasta i kärran?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">20 % marginal: högst 80 % får användas</p><div class=\"facit-matte\">\\[0{,}80\\cdot90=72\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": false,
@@ -139205,13 +139279,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Om 20 % ska vara kvar, hur många procent får du använda?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.490",
@@ -139223,7 +139298,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kran klarar som mest 5 ton. Säkerhetsfaktorn är 2. Det betyder att den tillåtna lasten är hälften av den största last kranen klarar.</p><p>Hur många ton får kranen lyfta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Säkerhetsfaktor: \\(\\text{tillåten last}=\\frac{\\text{brottlast}}{\\text{säkerhetsfaktor}}\\)</p><div class=\"facit-matte\">\\[\\frac{5}{2}=2{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 ton</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med säkerhetsfaktorn 2</p><div class=\"facit-matte\">\\[\\frac{5}{2}=2{,}5\\text{ ton}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 ton</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": false,
@@ -139236,13 +139311,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "ton",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Säkerhetsfaktorn 2 betyder hälften.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.491",
@@ -139253,8 +139329,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett rep går sönder vid en kraft på 12 kN. Säkerhetsfaktorn är 4, vilket betyder att den tillåtna belastningen är en fjärdedel av denna kraft.</p><p>Vilken är den största tillåtna belastningen? Svara i kN.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Säkerhetsfaktor: \\(\\text{tillåten last}=\\frac{\\text{brottlast}}{\\text{säkerhetsfaktor}}\\)</p><div class=\"facit-matte\">\\[\\frac{12}{4}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 kN</p></div>",
+    "t": "<p>Ett rep går sönder vid en kraft på 12 kN. Säkerhetsfaktorn är 4, vilket betyder att den tillåtna belastningen är en fjärdedel av denna kraft.</p><p>Vilken är den största tillåtna belastningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela brottkraften med säkerhetsfaktorn 4</p><div class=\"facit-matte\">\\[\\frac{12}{4}=3\\text{ kN}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 kN</p></div>",
     "familj": "Säkerhetsfaktor",
     "geogebra": false,
     "miniräknare": false,
@@ -139267,13 +139343,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kN",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Hur mycket är en fjärdedel av 12 kN?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.492",
@@ -139285,7 +139362,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En hiss tar högst 630 kg. Varje person räknas som 75 kg. Hur många personer får åka samtidigt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela maxlasten med vikten per person och avrunda nedåt</p><div class=\"facit-matte\">\\[\\frac{630}{75}=8{,}4\\quad\\Rightarrow\\quad8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 personer</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Maxlast delat med vikten per person</p><div class=\"facit-matte\">\\[\\frac{630}{75}=8{,}4\\]</div></li><li><p class=\"facit-rubrik\">Avrunda nedåt</p><p>9 personer skulle väga 675 kg, och det är för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 personer</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -139297,13 +139374,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Hur många gånger ryms 75 kg i 630 kg? Kan man avrunda uppåt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "svarEnhet": "personer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.493",
@@ -139314,8 +139393,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En balk ska bära 480 kg. Säkerhetsfaktorn ska vara 2,5. Det betyder att balken måste klara 2,5 gånger den last den ska bära.</p><p>Hur stor last måste balken minst klara? Svara i kg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Balken måste klara lasten gånger säkerhetsfaktorn</p><div class=\"facit-matte\">\\[480\\cdot2{,}5=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 kg</p></div>",
+    "t": "<p>En balk ska bära 480 kg. Säkerhetsfaktorn ska vara 2,5. Det betyder att balken måste klara 2,5 gånger den last den ska bära.</p><p>Hur stor last måste balken minst klara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera lasten med säkerhetsfaktorn 2,5</p><div class=\"facit-matte\">\\[480\\cdot2{,}5=1\\,200\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 200 kg</p></div>",
     "familj": "Säkerhetsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -139328,13 +139407,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Här är det balken som ska klara mer än lasten. Ska du multiplicera eller dela?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.494",
@@ -139346,7 +139426,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En elkabel tål 25 A. Anslutna apparater drar 9 A, 6 A och 4,5 A. Hur många ampere återstår innan kabeln är fullt belastad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som återstår</p><div class=\"facit-matte\">\\[25-(9+6+4{,}5)=25-19{,}5=5{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,5 A</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Apparaterna drar tillsammans</p><div class=\"facit-matte\">\\[9+6+4{,}5=19{,}5\\text{ A}\\]</div></li><li><p class=\"facit-rubrik\">Det som återstår av 25 A</p><div class=\"facit-matte\">\\[25-19{,}5=5{,}5\\text{ A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,5 A</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -139359,13 +139439,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "A",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Lägg ihop strömmen för apparaterna och dra bort från 25 A.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.495",
@@ -139376,8 +139457,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En last på 900 kg lyfts med en utrustning som klarar 1 500 kg. Hur många procent av maxlasten används?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{900}{1\\,500}=0{,}60=60\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 %</p></div>",
+    "t": "<p>En last på 900 kg lyfts med en utrustning som klarar 1 500 kg. Hur många procent av maxlasten används?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lasten som andel av maxlasten</p><div class=\"facit-matte\">\\[\\frac{900}{1\\,500}=0{,}60=60\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 %</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -139388,14 +139469,16 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Hur stor del av 1 500 kg är 900 kg?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.496",
@@ -139406,13 +139489,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En släpvagn har totalvikten 1 300 kg och tjänstevikten 420 kg. Du vill ha 10 % marginal på den tillåtna lasten. Hur många kg får du lasta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Tillåten last:</p><div class=\"facit-matte\">\\[1\\,300-420=880\\, \\mathrm{kg}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Med marginal:</p><div class=\"facit-matte\">\\[880\\cdot 0{,}90=792\\, \\mathrm{kg}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>792 kg</strong></p></div></div>",
+    "t": "<p>En pickup har totalvikten 2 800 kg och tjänstevikten 2 050 kg. Du vill ha 10 % marginal på den tillåtna lasten. Hur många kg får du lasta?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last = totalvikt − tjänstevikt</p><div class=\"facit-matte\">\\[2\\,800-2\\,050=750\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">10 % marginal: lasta högst 90 %</p><div class=\"facit-matte\">\\[0{,}90\\cdot750=675\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 675 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 792,
+    "rättSvar": 675,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -139420,13 +139503,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Hur mycket last får bilen ta enligt registreringen? Ta sedan bort 10 %.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.497",
@@ -139438,7 +139522,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En lastpall väger 25 kg och får totalt väga högst 800 kg. Varje kartong väger 18 kg. Hur många kartonger får stå på pallen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort pallen och avrunda nedåt</p><div class=\"facit-matte\">\\[\\frac{800-25}{18}\\approx43{,}1\\quad\\Rightarrow\\quad43\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 43 kartonger</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som får läggas på pallen</p><div class=\"facit-matte\">\\[800-25=775\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal kartonger, avrundat nedåt</p><div class=\"facit-matte\">\\[\\frac{775}{18}\\approx43{,}1\\]</div><p>44 kartonger skulle väga 792 kg, och med pallen blir det för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 43 kartonger</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -139450,13 +139534,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Pallen räknas också in i de 800 kg.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "svarEnhet": "kartonger",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.498",
@@ -139468,7 +139554,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En stege är märkt för 150 kg. En hantverkare väger 92 kg. Hur mycket får verktyg och material väga som mest?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som återstår</p><div class=\"facit-matte\">\\[150-92=58\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 58 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som återstår när hantverkaren står på stegen</p><div class=\"facit-matte\">\\[150-92=58\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 58 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": false,
@@ -139481,13 +139567,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Hur mycket av stegens 150 kg tar hantverkaren själv?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.499",
@@ -139499,7 +139586,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett bord tål 120 kg. Säkerhetsfaktorn är 1,6, vilket betyder att den tillåtna lasten är 120 kg delat med 1,6.</p><p>Hur många kg får bordet belastas med?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Säkerhetsfaktor: \\(\\text{tillåten last}=\\frac{\\text{brottlast}}{\\text{säkerhetsfaktor}}\\)</p><div class=\"facit-matte\">\\[\\frac{120}{1{,}6}=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela med säkerhetsfaktorn 1,6</p><div class=\"facit-matte\">\\[\\frac{120}{1{,}6}=75\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 kg</p></div>",
     "familj": "Säkerhetsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -139512,13 +139599,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
-    "ledtrad": "<p>En säkerhetsmarginal betyder att man bara använder en del av den maximala kapaciteten.</p>",
+    "ledtrad": "<p>Dela 120 kg med 1,6.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.500",
@@ -139530,7 +139618,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En hiss får ta 8,4 personer enligt beräkningen. Hur ska svaret avrundas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid säkerhetsgränser avrundar man så att gränsen inte överskrids.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nedåt till 8, eftersom maxlasten inte får överskridas.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En säkerhetsgräns får inte överskridas</p><p>Med 9 personer blir lasten större än hissens maxlast. Därför avrundar man nedåt till 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nedåt till 8, eftersom maxlasten inte får överskridas.</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -139541,14 +139629,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Tänk på vad som händer om beräkningen avrundas åt fel håll.</p>",
+    "ledtrad": "<p>Vad händer om 9 personer går in i hissen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
     ],
-    "alternativ": [{"txt": "Nedåt till 8, eftersom maxlasten inte får överskridas", "ratt": true}, {"txt": "Till närmaste heltal, alltså 8 eller 9 beroende på avrundningsregeln", "ratt": false, "kommentar": "Om man avrundar till 9 överskrids maxlasten."}, {"txt": "Det spelar ingen roll", "ratt": false, "kommentar": "Det spelar roll, eftersom maxlasten inte får överskridas."}, {"txt": "Uppåt till 9", "ratt": false, "kommentar": "Om man avrundar till 9 överskrids maxlasten."}]
+    "alternativ": [
+      {
+        "txt": "Nedåt till 8, eftersom maxlasten inte får överskridas",
+        "ratt": true
+      },
+      {
+        "txt": "Till närmaste heltal, alltså 8 eller 9 beroende på avrundningsregeln",
+        "ratt": false,
+        "kommentar": "Om man avrundar till 9 överskrids maxlasten."
+      },
+      {
+        "txt": "Det spelar ingen roll",
+        "ratt": false,
+        "kommentar": "Det spelar roll, eftersom maxlasten inte får överskridas."
+      },
+      {
+        "txt": "Uppåt till 9",
+        "ratt": false,
+        "kommentar": "Om man avrundar till 9 överskrids maxlasten."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.501",
@@ -139560,7 +139669,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Varför används säkerhetsfaktorer i byggnadskonstruktion?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Säkerhetsfaktorn ger marginal för sådant som inte går att förutse exakt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För att ta hänsyn till osäkerheter i material, laster och beräkningar.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Allt går inte att förutse exakt</p><p>Virke och stål kan vara svagare än väntat, lasten kan bli större, och beräkningarna bygger på förenklingar. Säkerhetsfaktorn ger marginal för det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För att ta hänsyn till osäkerheter i material, laster och beräkningar.</p></div>",
     "familj": "Säkerhetsfaktor",
     "geogebra": false,
     "miniräknare": true,
@@ -139572,14 +139681,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Tänk på vad som händer om beräkningen avrundas åt fel håll.</p>",
+    "ledtrad": "<p>Vad kan bli annorlunda i verkligheten än i beräkningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna kapacitet och säkerhetsmarginal"
     ],
-    "alternativ": [{"txt": "Eftersom beräkningar alltid är fel", "ratt": false, "kommentar": "Beräkningar är inte alltid fel, men det finns osäkerheter."}, {"txt": "För att göra byggnader dyrare", "ratt": false, "kommentar": "Syftet är säkerhet, inte en högre kostnad."}, {"txt": "För att slippa mäta", "ratt": false, "kommentar": "Man behöver fortfarande mäta."}, {"txt": "För att ta hänsyn till osäkerheter i material, laster och beräkningar", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Eftersom beräkningar alltid är fel",
+        "ratt": false,
+        "kommentar": "Beräkningar är inte alltid fel, men det finns osäkerheter."
+      },
+      {
+        "txt": "För att göra byggnader dyrare",
+        "ratt": false,
+        "kommentar": "Syftet är säkerhet, inte en högre kostnad."
+      },
+      {
+        "txt": "För att slippa mäta",
+        "ratt": false,
+        "kommentar": "Man behöver fortfarande mäta."
+      },
+      {
+        "txt": "För att ta hänsyn till osäkerheter i material, laster och beräkningar",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.525",
@@ -139590,8 +139720,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Två lyftband har vardera brottlasten 2 400 kg. Arbetsplatsen använder säkerhetsfaktorn 4, så ett band får belastas med högst en fjärdedel av brottlasten.</p><p>Lasten hänger snett, så det ena bandet bär 60 % av lastens vikt och det andra 40 %. Hur tung får lasten högst vara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje band får belastas med högst \\(\\frac{2\\,400}{4}=600\\) kg.</p></li><li><p>Det band som bär mest avgör: \\(0{,}60\\cdot L\\le600\\), alltså \\(L\\le1\\,000\\) kg.</p></li><li><p>Om lasten hade hängt jämnt hade varje band burit hälften, och då hade 1 200 kg varit tillåtet.</p></li><li><p>Den sneda upphängningen minskar alltså den tillåtna lasten med 200 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> högst 1 000 kg</p></div>",
+    "t": "<p>Två lyftband har vardera brottlasten 2 400 kg. Arbetsplatsen använder säkerhetsfaktorn 4, så ett band får belastas med högst en fjärdedel av brottlasten.</p><p>Lasten hänger snett, så det ena bandet bär 60 % av lastens vikt och det andra 40 %. Hur tung får lasten högst vara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det ett band får bära: dela med säkerhetsfaktorn 4</p><div class=\"facit-matte\">\\[\\frac{2\\,400}{4}=600\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Bandet som bär 60 % sätter gränsen</p><div class=\"facit-matte\">\\[0{,}60L\\le600\\]</div><div class=\"facit-matte\">\\[L\\le\\frac{600}{0{,}60}=1\\,000\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med en rak upphängning</p><p>Om lasten hade hängt jämnt hade varje band burit hälften, och då hade 1 200 kg varit tillåtet. Den sneda upphängningen minskar den tillåtna lasten med 200 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högst 1 000 kg.</p></div>",
     "familj": "Säkerhetsfaktor",
     "formaga": [
       "problemlösning",
@@ -139606,8 +139736,10 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 1000,
-    "tolerans": null,
-    "svarEnhet": "kg"
+    "tolerans": 1e-09,
+    "svarEnhet": "kg",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.535",
@@ -139619,7 +139751,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En kran får enligt tillverkaren lyfta högst 5,0 ton. På arbetsplatsen gäller att man bara får använda 80 % av maxlasten. Ett lyftok som väger 120 kg hänger alltid med i lyftet.</p><p>Hur många betongblock à 155 kg får lyftas samtidigt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tillåten last: \\(0{,}80\\cdot5\\,000=4\\,000\\) kg.</p></li><li><p>Lyftoket tar 120 kg, så blocken får väga högst \\(3\\,880\\) kg.</p></li><li><div class=\"facit-matte\">\\[\\frac{3\\,880}{155}\\approx25{,}03\\].</div></li><li><p>Det får alltså vara högst 25 block.</p></li><li><p>26 block skulle väga 4 030 kg, och med oket blir det 4 150 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 block</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">80 % av 5 000 kg får användas</p><div class=\"facit-matte\">\\[0{,}80\\cdot5\\,000=4\\,000\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort lyftoket</p><div class=\"facit-matte\">\\[4\\,000-120=3\\,880\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal block, avrundat nedåt</p><div class=\"facit-matte\">\\[\\frac{3\\,880}{155}\\approx25{,}03\\]</div><p>26 block skulle väga 4 030 kg, och med oket blir det 4 150 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 block</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
       "problemlösning",
@@ -139634,7 +139766,10 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 25,
-    "tolerans": null
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "block",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.536",
@@ -139645,8 +139780,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En lyftstropp har brottlasten 3 600 kg. Säkerhetsfaktorn är 6, så stroppen får belastas med högst en sjättedel av brottlasten.</p><p>Hur stor last får stroppen bära?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Säkerhetsfaktor: \\(\\text{tillåten last}=\\frac{\\text{brottlast}}{\\text{säkerhetsfaktor}}\\)</p><div class=\"facit-matte\">\\[\\frac{3\\,600}{6}=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 kg</p></div>",
+    "t": "<p>En lyftstropp har brottlasten 3 600 kg. Säkerhetsfaktorn är 6, så stroppen får belastas med högst en sjättedel av brottlasten.</p><p>Hur stor last får stroppen bära?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela brottlasten med säkerhetsfaktorn 6</p><div class=\"facit-matte\">\\[\\frac{3\\,600}{6}=600\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 kg</p></div>",
     "familj": "Säkerhetsfaktor",
     "formaga": [
       "procedur"
@@ -139654,14 +139789,15 @@ window.BANKMA1 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Dela brottlasten med säkerhetsfaktorn.</p>",
+    "ledtrad": "<p>Säkerhetsfaktorn 6 betyder att stroppen bara får bära en sjättedel av brottlasten.</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 600,
     "tolerans": null,
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.502",
@@ -170776,7 +170912,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En stege är märkt för högst 125 kg. En målare väger 84 kg. Hur mycket får färg och verktyg väga som mest?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som återstår</p><div class=\"facit-matte\">\\[125-84=41\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som återstår när målaren står på stegen</p><div class=\"facit-matte\">\\[125-84=41\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
       "procedur"
@@ -170792,7 +170928,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 41,
     "tolerans": 0,
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.771",
@@ -170804,7 +170941,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En hylla tål 60 kg. Du vill bara använda 80 % av maxlasten. Hur mycket får du lägga på hyllan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last: \\(\\text{andel som får användas}\\cdot\\text{maxlast}\\)</p><div class=\"facit-matte\">\\[0{,}80\\cdot60=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">80 % av 60 kg</p><div class=\"facit-matte\">\\[0{,}80\\cdot60=48\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
       "procedur"
@@ -170820,7 +170957,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 48,
     "tolerans": 0,
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.772",
@@ -170831,8 +170969,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett rep går sönder vid 4 500 N. Säkerhetsfaktorn är 3, vilket betyder att den tillåtna belastningen är brottlasten delad med 3. Hur stor får belastningen vara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Säkerhetsfaktor: \\(\\text{tillåten last}=\\frac{\\text{brottlast}}{\\text{säkerhetsfaktor}}\\)</p><div class=\"facit-matte\">\\[\\frac{4\\,500}{3}=1\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 N</p></div>",
+    "t": "<p>Ett rep går sönder vid 4 500 N. Säkerhetsfaktorn är 3, vilket betyder att den tillåtna belastningen är brottlasten delad med 3. Hur stor får belastningen vara?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela brottlasten med säkerhetsfaktorn 3</p><div class=\"facit-matte\">\\[\\frac{4\\,500}{3}=1\\,500\\text{ N}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500 N</p></div>",
     "familj": "Säkerhetsfaktor",
     "formaga": [
       "procedur"
@@ -170848,7 +170986,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 1500,
     "tolerans": 0,
-    "svarEnhet": "N"
+    "svarEnhet": "N",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.773",
@@ -170859,8 +170998,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En hiss är godkänd för 1 000 kg. Man får bara lasta 85 % av maxlasten, och varje person räknas som 80 kg. Hur många personer får åka samtidigt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}85\\cdot1\\,000=850\\ \\mathrm{kg}\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{850}{80}=10{,}6\\]</div></li><li><p>Avrunda nedåt: 10 personer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 personer.</p></div>",
+    "t": "<p>En hiss är godkänd för 1 000 kg. Man får bara lasta 85 % av maxlasten, och varje person räknas som 80 kg. Hur många personer får åka samtidigt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">85 % av 1 000 kg får användas</p><div class=\"facit-matte\">\\[0{,}85\\cdot1\\,000=850\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal personer, avrundat nedåt</p><div class=\"facit-matte\">\\[\\frac{850}{80}\\approx10{,}6\\]</div><p>11 personer skulle väga 880 kg, och det är för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 personer</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
       "procedur"
@@ -170876,7 +171015,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 10,
     "tolerans": 0,
-    "svarEnhet": "personer"
+    "svarEnhet": "personer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.774",
@@ -170888,7 +171028,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En säkring tål 10 A. En vattenkokare drar 4,5 A och en brödrost 2,3 A. Hur många ampere finns kvar innan säkringen löser ut?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som återstår</p><div class=\"facit-matte\">\\[10-4{,}5-2{,}3=3{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,2 A</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Apparaterna drar tillsammans</p><div class=\"facit-matte\">\\[4{,}5+2{,}3=6{,}8\\text{ A}\\]</div></li><li><p class=\"facit-rubrik\">Det som återstår av 10 A</p><div class=\"facit-matte\">\\[10-6{,}8=3{,}2\\text{ A}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,2 A</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
       "procedur"
@@ -170904,7 +171044,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 3.2,
     "tolerans": 1e-09,
-    "svarEnhet": "A"
+    "svarEnhet": "A",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.775",
@@ -170916,7 +171057,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En lyftanordning klarar 900 kg och lyfter just nu 720 kg. Hur många procent av maxlasten används?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{720}{900}=0{,}80=80\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lasten som andel av maxlasten</p><div class=\"facit-matte\">\\[\\frac{720}{900}=0{,}80=80\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 %</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
       "procedur"
@@ -170929,9 +171070,11 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Jämför lasten med maxlasten.</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
+    "svarFormat": "numeriskt",
     "rättSvar": 80,
-    "tolerans": 0.01
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.776",
@@ -170942,8 +171085,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kran klarar 2 000 kg och lyfter 1 700 kg. Hur stor säkerhetsmarginal i procent av maxlasten finns kvar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{2\\,000-1\\,700}{2\\,000}=\\frac{300}{2\\,000}=0{,}15=15\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
+    "t": "<p>En kran klarar 2 000 kg och lyfter 1 700 kg. Hur stor säkerhetsmarginal i procent av maxlasten finns kvar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ledig kapacitet</p><div class=\"facit-matte\">\\[2\\,000-1\\,700=300\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Marginalen i procent av maxlasten</p><div class=\"facit-matte\">\\[\\frac{300}{2\\,000}=0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
       "procedur"
@@ -170956,9 +171099,11 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur många kg återstår, och hur stor andel av maxlasten är det?</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
+    "svarFormat": "numeriskt",
     "rättSvar": 15,
-    "tolerans": 0.01
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.777",
@@ -170969,8 +171114,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>En last på 1 400 kg ska lyftas. Minst 30 % av utrustningens maxkapacitet ska finnas kvar som marginal. Vilken maxkapacitet måste utrustningen minst ha?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lasten får vara högst 70 % av maxkapaciteten.</p></li><li><div class=\"facit-matte\">\\[0{,}70x=1\\,400\\]</div></li><li><div class=\"facit-matte\">\\[x=2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 000 kg.</p></div>",
+    "t": "<p>En last på 1 400 kg ska lyftas. Minst 30 % av utrustningens maxkapacitet ska finnas kvar som marginal. Vilken maxkapacitet måste utrustningen minst ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">30 % kvar: lasten får vara 70 % av maxkapaciteten</p><div class=\"facit-matte\">\\[0{,}70x=1\\,400\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,70</p><div class=\"facit-matte\">\\[x=\\frac{1\\,400}{0{,}70}=2\\,000\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 000 kg</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
       "problemlösning"
@@ -170986,7 +171131,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 2000,
     "tolerans": 0,
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.778",
@@ -170997,8 +171143,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>En lyftstropp har brottlasten 9 000 N och får belastas med högst 1 800 N. Vilken säkerhetsfaktor används?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Säkerhetsfaktor: \\(\\text{tillåten last}=\\frac{\\text{brottlast}}{\\text{säkerhetsfaktor}}\\)</p><div class=\"facit-matte\">\\[\\frac{9\\,000}{1\\,800}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "t": "<p>En lyftstropp har brottlasten 9 000 N och får belastas med högst 1 800 N. Vilken säkerhetsfaktor används?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Säkerhetsfaktor = brottlast / tillåten last</p><div class=\"facit-matte\">\\[\\frac{9\\,000}{1\\,800}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "familj": "Säkerhetsfaktor",
     "formaga": [
       "procedur"
@@ -171013,7 +171159,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 5,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.779",
@@ -171025,7 +171172,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En beräkning visar att 23,6 kartonger ryms på en pall utan att maxlasten överskrids. Hur många kartonger får man lasta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med 24 kartonger överskrids maxlasten. Man avrundar alltid nedåt när en gräns inte får passeras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda nedåt när en gräns inte får passeras</p><p>Med 24 kartonger överskrids maxlasten, och man kan inte lasta en del av en kartong.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
       "begrepp"
@@ -171055,7 +171202,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Man kan inte lasta en del av en kartong."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.780",
@@ -171066,8 +171214,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/1",
-    "t": "<p>En släpvagn har totalvikten 1 500 kg och tjänstevikten 450 kg. Man vill ha 10 % marginal på den tillåtna lasten. Varje låda väger 35 kg. Hur många lådor får lastas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1\\,500-450=1\\,050\\ \\mathrm{kg}\\]</div></li><li><div class=\"facit-matte\">\\[0{,}90\\cdot1\\,050=945\\ \\mathrm{kg}\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{945}{35}=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 lådor.</p></div>",
+    "t": "<p>En släpvagn har totalvikten 1 500 kg och tjänstevikten 450 kg. Man vill ha 10 % marginal på den tillåtna lasten. Varje låda väger 35 kg. Hur många lådor får lastas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillåten last = totalvikt − tjänstevikt</p><div class=\"facit-matte\">\\[1\\,500-450=1\\,050\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">10 % marginal: lasta högst 90 %</p><div class=\"facit-matte\">\\[0{,}90\\cdot1\\,050=945\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Antal lådor</p><div class=\"facit-matte\">\\[\\frac{945}{35}=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 lådor</p></div>",
     "familj": "Säkerhetsmarginal i procent",
     "formaga": [
       "problemlösning"
@@ -171083,7 +171231,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 27,
     "tolerans": 0,
-    "svarEnhet": "lådor"
+    "svarEnhet": "lådor",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.770",

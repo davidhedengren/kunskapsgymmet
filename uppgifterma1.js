@@ -64580,7 +64580,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen \\(3\\cdot 9^x=27^{x-1}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv potenserna med samma bas</p><p>Eftersom \\(9=3^2\\) och \\(27=3^3\\) kan båda leden skrivas med basen 3:</p><div class=\"facit-matte\">\\[3\\cdot9^x=3^1\\cdot(3^2)^x=3^{1+2x}.\\]</div><div class=\"facit-matte\">\\[27^{x-1}=(3^3)^{x-1}=3^{3x-3}.\\]</div></li><li><p class=\"facit-rubrik\">Jämför exponenterna</p><p>Potensfunktionen \\(3^u\\) blir alltid större när u blir större. Lika potensvärden måste därför ha lika exponenter:</p><div class=\"facit-matte\">\\[1+2x=3x-3.\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[1=x-3\\quad\\Rightarrow\\quad x=4.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 9 och 27 som potenser av 3</p><div class=\"facit-matte\">\\[\\begin{aligned}&3\\cdot9^x=3^1\\cdot(3^2)^x=3^{1+2x}\\\\&27^{x-1}=(3^3)^{x-1}=3^{3x-3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas: exponenterna måste vara lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&1+2x=3x-3\\\\&x=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(3\\cdot9^4=19\\,683\\) och \\(27^3=19\\,683\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Ekvationer med okänd exponent",
     "geogebra": false,
     "miniräknare": false,
@@ -64598,7 +64598,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.03",
@@ -65148,7 +65149,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationen \\((2x-3)^4=625\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(625=5^4\\) måste \\(2x-3=5\\) eller \\(2x-3=-5\\).</p></li><li><p>Det ger \\(x=4\\) respektive \\(x=-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) eller \\(x=4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka tal har fjärdepotensen 625?</p><div class=\"facit-matte\">\\[5^4=625\\quad\\text{och}\\quad(-5)^4=625\\]</div></li><li><p class=\"facit-rubrik\">Två ekvationer</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x-3=5\\ \\Rightarrow\\ x=4\\\\&2x-3=-5\\ \\Rightarrow\\ x=-1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) eller \\(x=4\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -65170,7 +65171,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.17",
@@ -65184,7 +65186,7 @@ window.BANKMA1 = [
     "poang": "3/0/0",
     "t": "<p>Lös ekvationerna.</p><p>a) \\(x^4=16\\)<br>b) \\(x^4=81\\)<br>c) \\(x^5=32\\)</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^4=16\\Rightarrow x=\\pm2\\).<br>b) \\(x^4=81\\Rightarrow x=\\pm3\\).<br>c) \\(x^5=32\\Rightarrow x=2\\).</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämna exponenter ger här två motsatta reella lösningar; den udda exponenten ger en.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^4=a\\) ger \\(x=\\pm\\sqrt[4]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt[4]{16}=\\pm2\\]</div><p>Kontroll: \\(2^4=16\\) och \\((-2)^4=16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) eller \\(x=2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Både 3 och −3 har fjärdepotensen 81</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt[4]{81}=\\pm3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) eller \\(x=3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: bara en reell lösning</p><div class=\"facit-matte\">\\[x=\\sqrt[5]{32}=2\\]</div><p>\\((-2)^5=-32\\), så −2 är ingen lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div></div></div></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -65212,37 +65214,40 @@ window.BANKMA1 = [
       "numeriskt"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^4=16\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=\\pm2\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^4=a\\) ger \\(x=\\pm\\sqrt[4]{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt[4]{16}=\\pm2\\]</div><p>Kontroll: \\(2^4=16\\) och \\((-2)^4=16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\) eller \\(x=2\\)</p></div>",
+        "ledtrad": "<p>Vilka tal upphöjda till 4 blir 16? Glöm inte de negativa.</p>",
         "niva": "C"
       },
       {
         "etikett": "b",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^4=81\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=\\pm3\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Både 3 och −3 har fjärdepotensen 81</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt[4]{81}=\\pm3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) eller \\(x=3\\)</p></div>",
+        "ledtrad": "<p>Pröva både 3 och −3.</p>",
         "niva": "C"
       },
       {
         "etikett": "c",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^5=32\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> Exponenten är udda, så det finns bara en lösning: <strong>\\(x=2\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: bara en reell lösning</p><div class=\"facit-matte\">\\[x=\\sqrt[5]{32}=2\\]</div><p>\\((-2)^5=-32\\), så −2 är ingen lösning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+        "ledtrad": "<p>Kan ett negativt tal upphöjt till 5 bli 32?</p>",
         "niva": "C"
-      }],
+      }
+    ],
     "ledtrad": "<p>Jämför vad som händer med tecknet när exponenten är jämn respektive udda.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.18",
@@ -65255,7 +65260,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Bestäm \\(a\\) så att \\(\\frac{(x^2)^5}{x^{2a}}=x^{\\frac{1}{4}}\\) gäller för alla positiva \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För \\(x&gt;0\\) kan vänsterledet skrivas \\(x^{10-2a}\\).</p></li><li><p>För att likheten ska gälla för alla positiva x måste exponenterna vara lika:</p><div class=\"facit-matte\">\\[10-2a=\\frac14\\Rightarrow2a=\\frac{39}{4}\\Rightarrow a=\\frac{39}{8}\\].</div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla vänsterledet</p><div class=\"facit-matte\">\\[\\frac{(x^2)^5}{x^{2a}}=\\frac{x^{10}}{x^{2a}}=x^{10-2a}\\]</div></li><li><p class=\"facit-rubrik\">Lika för alla positiva x: exponenterna lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&10-2a=\\frac14\\\\&2a=\\frac{39}{4}\\\\&a=\\frac{39}{8}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=\\frac{39}{8}\\)</p></div>",
     "familj": "Ekvationer med okänd exponent",
     "geogebra": false,
     "miniräknare": false,
@@ -65272,7 +65277,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.19",
@@ -65286,13 +65292,13 @@ window.BANKMA1 = [
     "poang": "3/0/0",
     "t": "<p>En cylindrisk vattentank ska rymma 500 liter och vara 10 dm hög.</p><p>Hur många decimeter ska tankens radie vara?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>500 liter är 500 dm³.</p></li><li><p>Sätt in \\(V=500\\) och \\(h=10\\): \\(500=10\\pi r^2\\).</p></li><li><p>Då är \\(r^2=50/\\pi\\) och \\(r=\\sqrt{50/\\pi}\\approx3{,}99\\) dm.</p></li><li><p>Den negativa roten saknar betydelse eftersom en radie är positiv.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><p>500 liter är 500 dm³.</p><div class=\"facit-matte\">\\[\\pi r^2\\cdot10=500\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(r^2\\)</p><div class=\"facit-matte\">\\[r^2=\\frac{500}{10\\pi}=\\frac{50}{\\pi}\\]</div></li><li><p class=\"facit-rubrik\">Radien är positiv</p><div class=\"facit-matte\">\\[r=\\sqrt{\\frac{50}{\\pi}}\\approx3{,}99\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,99 dm</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
-    "svarstyp": "text",
-    "rättSvar": 3.99,
-    "tolerans": 0.01,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3.989422804014327,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -65307,7 +65313,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "svarEnhet": "dm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.20",
@@ -66863,7 +66871,7 @@ window.BANKMA1 = [
     "poang": "3/0/0",
     "t": "<p>Lös ekvationerna.</p><p>a) \\(x^2=49\\)<br>b) \\(x^2=100\\)<br>c) \\(x^2=\\frac14\\)</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x=\\pm7\\).<br>b) \\(x=\\pm10\\).<br>c) \\(x=\\pm\\frac12\\).</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>I alla tre fallen är exponenten jämn, så både den positiva och den negativa roten måste tas med.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: två lösningar</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{49}=\\pm7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-7\\) eller \\(x=7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Både 10 och −10 har kvadraten 100</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{100}=\\pm10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-10\\) eller \\(x=10\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten ur ett bråk</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{\\frac14}=\\pm\\frac12\\]</div><p>Kontroll: \\(\\frac12\\cdot\\frac12=\\frac14\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac12\\) eller \\(x=\\frac12\\)</p></div></div></div></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -66894,12 +66902,13 @@ window.BANKMA1 = [
       "lösningsmängd"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^2=49\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li><li><p>Jämn exponent ger två lösningar.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=\\pm7\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: två lösningar</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{49}=\\pm7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-7\\) eller \\(x=7\\)</p></div>",
+        "ledtrad": "<p>Vilka två tal har kvadraten 49?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
@@ -66907,8 +66916,8 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^2=100\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li><li><p>Jämn exponent ger två lösningar.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=\\pm10\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Både 10 och −10 har kvadraten 100</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{100}=\\pm10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-10\\) eller \\(x=10\\)</p></div>",
+        "ledtrad": "<p>Vilka två tal har kvadraten 100?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
@@ -66916,18 +66925,20 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^2=\\frac14\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li><li><p>Jämn exponent ger två lösningar.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=\\pm\\frac12\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten ur ett bråk</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{\\frac14}=\\pm\\frac12\\]</div><p>Kontroll: \\(\\frac12\\cdot\\frac12=\\frac14\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac12\\) eller \\(x=\\frac12\\)</p></div>",
+        "ledtrad": "<p>Vilket bråk gånger sig självt blir en fjärdedel?</p>",
         "niva": "C",
         "poang": "0/1/0"
-      }],
+      }
+    ],
     "ledtrad": "<p>Vilka två tal har samma kvadrat som det givna positiva talet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.53",
@@ -66940,7 +66951,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös \\(2\\cdot5^{2x}=50\\cdot5^x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(2\\cdot5^x\\)</p><div class=\"facit-matte\">\\[5^x=25\\]</div></li><li><p class=\"facit-rubrik\">Skriv 25 som en potens av 5</p><div class=\"facit-matte\">\\[5^x=5^2\\quad\\Rightarrow\\quad x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med \\(2\\cdot5^x\\)</p><p>\\(5^x\\) är aldrig noll, så divisionen är tillåten.</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{5^{2x}}{5^x}=25\\\\&5^{2x-x}=5^x=25\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv 25 som en potens av 5</p><div class=\"facit-matte\">\\[5^x=5^2\\ \\Rightarrow\\ x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "familj": "Ekvationer med okänd exponent",
     "geogebra": false,
     "miniräknare": false,
@@ -66958,7 +66969,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.54",
@@ -66971,7 +66983,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Bestäm alla reella lösningar till</p><p>\\[x^{4}=81x^2.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Flytta allt till ett led och faktorisera:</p><div class=\"facit-matte\">\\[x^4-81x^2=x^2(x^2-81)=x^2(x-9)(x+9)\\].</div></li><li><div class=\"facit-berakning\"><p>Nollprodukt ger</p><div class=\"facit-matte\">\\[x=0\\],</div></div></li><li><p>\\(x=9\\) eller \\(x=-9\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flytta allt till ett led</p><div class=\"facit-matte\">\\[x^4-81x^2=0\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2(x^2-81)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2=0\\ \\Rightarrow\\ x=0\\\\&x^2=81\\ \\Rightarrow\\ x=\\pm9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Varför inte dela med \\(x^2\\)?</p><p>Om man delar med \\(x^2\\) försvinner lösningen \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-9\\), \\(x=0\\) eller \\(x=9\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -66994,7 +67006,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.55",
@@ -67008,7 +67021,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Lös ekvationen \\(5\\cdot3^x=\\dfrac{3^{x+2}}{5}\\).</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(3^{x+2}\\) som 9 gånger \\(3^x\\)</p><div class=\"facit-matte\">\\[3^{x+2}=3^2\\cdot3^x=9\\cdot3^x\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 5</p><div class=\"facit-matte\">\\[\\begin{aligned}25\\cdot3^x&=9\\cdot3^x\\\\16\\cdot3^x&=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(3^x\\) är alltid positiv</p><p>En positiv potens kan aldrig bli 0, så inget x-värde uppfyller ekvationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen saknar lösning.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(3^{x+2}\\) som \\(9\\cdot3^x\\)</p><div class=\"facit-matte\">\\[3^{x+2}=3^2\\cdot3^x=9\\cdot3^x\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 5</p><div class=\"facit-matte\">\\[\\begin{aligned}&25\\cdot3^x=9\\cdot3^x\\\\&16\\cdot3^x=0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(3^x\\) är alltid positiv</p><p>En positiv potens kan aldrig bli 0, så inget x uppfyller ekvationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ekvationen saknar lösning.</p></div>",
     "familj": "Ekvationer med okänd exponent",
     "geogebra": false,
     "miniräknare": false,
@@ -67046,7 +67059,8 @@ window.BANKMA1 = [
         "txt": "Ekvationen saknar lösning.",
         "ratt": true
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.56",
@@ -67059,7 +67073,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Lös ekvationerna.</p><p>a) \\(x^3=125\\)<br>b) \\(x^3=8\\)<br>c) \\(x^3=-27\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x=5\\), eftersom \\(5^3=125\\).<br>b) \\(x=2\\).<br>c) \\(x=-3\\).</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>En kub bevarar tecknet, så varje ekvation har exakt en reell lösning.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: \\(x^3=a\\) ger \\(x=\\sqrt[3]{a}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{125}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 3 blir 8?</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{8}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kub kan vara negativ</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{-27}=-3\\]</div><p>Kontroll: \\((-3)^3=-27\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\)</p></div></div></div></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -67085,24 +67099,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^3=125\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li><li><p>Udda exponent ger exakt en lösning.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=5\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: \\(x^3=a\\) ger \\(x=\\sqrt[3]{a}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{125}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+        "ledtrad": "<p>Vilket tal upphöjt till 3 blir 125?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^3=8\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li><li><p>Udda exponent ger exakt en lösning.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=2\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 3 blir 8?</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{8}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+        "ledtrad": "<p>Vilket tal upphöjt till 3 blir 8?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^3=-27\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li><li><p>Udda exponent ger exakt en lösning.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=-3\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kub kan vara negativ</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{-27}=-3\\]</div><p>Kontroll: \\((-3)^3=-27\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\)</p></div>",
+        "ledtrad": "<p>En udda potens kan vara negativ. Vilket tal upphöjt till 3 blir −27?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -67113,7 +67127,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.57",
@@ -69838,7 +69853,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Adam löser \\(x^2=144\\) och svarar \\(x=12\\).</p><p>Är lösningen fullständig? Förklara och ange alla lösningar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nej.</p></li><li><p>Både \\(12^2\\) och \\((-12)^2\\) är 144.</p></li><li><p>Alla reella lösningar är därför \\(x=-12\\) och \\(x=12\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva \\(-12\\)</p><div class=\"facit-matte\">\\[(-12)^2=144\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^2=a\\) ger \\(x=\\pm\\sqrt{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{144}=\\pm12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Lösningarna är x = −12 och x = 12.</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -69860,7 +69875,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.124",
@@ -69873,7 +69889,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös:</p><p>a) \\(a^{\\frac{1}{4}}\\cdot a^{\\frac{3}{4}}=a^2\\cdot a^x\\), \\(a&gt;0, a\\ne1\\).<br>b) \\(3^x+3^x+3^x=3^{10}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vänsterledet är</p><div class=\"facit-matte\">\\[a^{1/4+3/4}=a^1\\].</div></div></li><li><p>Högerledet är \\(a^{2+x}\\).</p></li><li><p>Eftersom \\(a&gt;0\\) och \\(a\\ne1\\) måste \\(1=2+x\\), så \\(x=-1\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Tre lika termer ger</p><div class=\"facit-matte\">\\[3\\cdot3^x=3^{x+1}\\].</div></div></li><li><p>Alltså \\(x+1=10\\) och \\(x=9\\).</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla exponenterna i båda leden</p><div class=\"facit-matte\">\\[\\begin{aligned}&a^{\\frac14}\\cdot a^{\\frac34}=a^{\\frac14+\\frac34}=a^1\\\\&a^2\\cdot a^x=a^{2+x}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas \\(a\\ne1\\): exponenterna lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&1=2+x\\\\&x=-1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre lika termer</p><div class=\"facit-matte\">\\[3\\cdot3^x=3^1\\cdot3^x=3^{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Jämför exponenterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&x+1=10\\\\&x=9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\)</p></div></div></div></div>",
     "familj": "Ekvationer med okänd exponent",
     "geogebra": false,
     "miniräknare": false,
@@ -69901,27 +69917,28 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Lös:</p><p>\\(a^{\\frac{1}{4}}\\cdot a^{\\frac{3}{4}}=a^2\\cdot a^x\\), \\(a&gt;0, a\\ne1\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vänsterledet är</p><div class=\"facit-matte\">\\[a^{1/4+3/4}=a^1\\].</div></div></li><li><p>Högerledet är \\(a^{2+x}\\).</p></li><li><p>Eftersom \\(a&gt;0\\) och \\(a\\ne1\\) måste \\(1=2+x\\), så \\(x=-1\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla exponenterna i båda leden</p><div class=\"facit-matte\">\\[\\begin{aligned}&a^{\\frac14}\\cdot a^{\\frac34}=a^{\\frac14+\\frac34}=a^1\\\\&a^2\\cdot a^x=a^{2+x}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas \\(a\\ne1\\): exponenterna lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&1=2+x\\\\&x=-1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>a) Samla exponenterna i båda leden. b) Hur kan tre kopior av \\(3^x\\) skrivas som en enda trepotens?</p>",
+        "ledtrad": "<p>Samla exponenterna i varje led. Varför behövs villkoret \\(a\\ne1\\)?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Lös:</p><p>\\(3^x+3^x+3^x=3^{10}\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Tre lika termer ger</p><div class=\"facit-matte\">\\[3\\cdot3^x=3^{x+1}\\].</div></div></li><li><p>Alltså \\(x+1=10\\) och \\(x=9\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre lika termer</p><div class=\"facit-matte\">\\[3\\cdot3^x=3^1\\cdot3^x=3^{x+1}\\]</div></li><li><p class=\"facit-rubrik\">Jämför exponenterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&x+1=10\\\\&x=9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>a) Samla exponenterna i båda leden. b) Hur kan tre kopior av \\(3^x\\) skrivas som en enda trepotens?</p>",
+        "ledtrad": "<p>Hur kan tre termer \\(3^x\\) skrivas som en enda potens av 3?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.125",
@@ -71988,7 +72005,7 @@ window.BANKMA1 = [
     "poang": "3/0/0",
     "t": "<p>Lös ekvationerna.</p><p>a) \\(x^5=243\\)<br>b) \\(x^3=\\frac18\\)<br>c) \\(x^5=-32\\)</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(243=3^5\\), så \\(x=3\\).<br>b) \\(\\frac18=(\\frac12)^3\\), så \\(x=\\frac12\\).<br>c) \\(-32=(-2)^5\\), så \\(x=-2\\).</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 243 som en femtepotens</p><div class=\"facit-matte\">\\[243=3^5\\ \\Rightarrow\\ x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac18\\) som en tredjepotens</p><div class=\"facit-matte\">\\[\\frac18=\\left(\\frac12\\right)^3\\ \\Rightarrow\\ x=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac12\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: lösningen kan vara negativ</p><div class=\"facit-matte\">\\[-32=(-2)^5\\ \\Rightarrow\\ x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div></div></div></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -72010,11 +72027,12 @@ window.BANKMA1 = [
       "numeriskt"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(x^5=243\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(243=3^5\\) får vi <strong>\\(x=3\\)</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 243 som en femtepotens</p><div class=\"facit-matte\">\\[243=3^5\\ \\Rightarrow\\ x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
         "ledtrad": "<p>Vilket heltal upphöjt till 5 blir 243?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -72023,7 +72041,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(x^3=\\frac18\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(\\frac18=(\\frac12)^3\\) får vi <strong>\\(x=\\frac12\\)</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac18\\) som en tredjepotens</p><div class=\"facit-matte\">\\[\\frac18=\\left(\\frac12\\right)^3\\ \\Rightarrow\\ x=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac12\\)</p></div>",
         "ledtrad": "<p>Skriv \\(\\frac18\\) som en tredjepotens.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -72032,18 +72050,20 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Lös ekvationen.</p><div class=\"spel-en-del\">\\(x^5=-32\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(-32=(-2)^5\\) får vi <strong>\\(x=-2\\)</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: lösningen kan vara negativ</p><div class=\"facit-matte\">\\[-32=(-2)^5\\ \\Rightarrow\\ x=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
         "ledtrad": "<p>En udda potens kan vara negativ. Vilket heltal upphöjt till 5 blir −32?</p>",
         "niva": "E",
         "poang": "1/0/0"
-      }],
+      }
+    ],
     "ledtrad": "<p>Skriv högerleden som femte- eller tredjepotenser. Udda exponenter ger en reell lösning även när högerledet är negativt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.171",
@@ -72091,7 +72111,7 @@ window.BANKMA1 = [
     "poang": "1/2/0",
     "t": "<p>Lös ekvationerna.</p><p>a) \\(x^{-1}=5\\)<br>b) \\(x^{-2}=16\\)<br>c) \\(x^{-3}=\\frac{1}{27}\\)</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv negativa exponenter som bråk.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(1/x=5\\Rightarrow x=1/5\\).<br>b) \\(1/x^2=16\\Rightarrow x^2=1/16\\Rightarrow x=\\pm1/4\\).<br>c) \\(1/x^3=1/27\\Rightarrow x^3=27\\Rightarrow x=3\\).</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(x^{-1}=\\frac1x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac1x=5\\\\&x=\\frac15\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac15\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^{-2}=\\frac{1}{x^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{1}{x^2}=16\\\\&x^2=\\frac{1}{16}\\\\&x=\\pm\\frac14\\end{aligned}\\]</div><p>Jämn exponent: två lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac14\\) eller \\(x=\\frac14\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^{-3}=\\frac{1}{x^3}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{1}{x^3}=\\frac{1}{27}\\\\&x^3=27\\\\&x=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div></div></div></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -72116,12 +72136,13 @@ window.BANKMA1 = [
       "numeriskt"
     ],
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^{-1}=5\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li><li><div class=\"facit-berakning\"><p>Skriv om med bråk:</p><div class=\"facit-matte\">\\[x^{-n}=\\frac{1}{x^n}\\].</div></div></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1x=5\\Rightarrow\\)<strong>\\(x=\\frac15\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Negativ exponent: \\(x^{-1}=\\frac1x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac1x=5\\\\&x=\\frac15\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac15\\)</p></div>",
+        "ledtrad": "<p>Skriv \\(x^{-1}\\) som ett bråk.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
@@ -72129,8 +72150,8 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^{-2}=16\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li><li><div class=\"facit-berakning\"><p>Skriv om med bråk:</p><div class=\"facit-matte\">\\[x^{-n}=\\frac{1}{x^n}\\].</div></div></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{x^2}=16\\Rightarrow x^2=\\frac1{16}\\Rightarrow\\)<strong>\\(x=\\pm\\frac14\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^{-2}=\\frac{1}{x^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{1}{x^2}=16\\\\&x^2=\\frac{1}{16}\\\\&x=\\pm\\frac14\\end{aligned}\\]</div><p>Jämn exponent: två lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac14\\) eller \\(x=\\frac14\\)</p></div>",
+        "ledtrad": "<p>Skriv \\(x^{-2}\\) som ett bråk. Hur många lösningar har \\(x^2=\\frac{1}{16}\\)?</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
@@ -72138,18 +72159,20 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Lös ekvationerna.</p><div class=\"spel-en-del\">\\(x^{-3}=\\frac{1}{27}\\)</div>",
         "kgInstruktion": "Svara exakt.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Isolera först potensen eller faktorisera uttrycket om det behövs.</p></li><li><p>När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras.</p></li><li><p>Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p></li><li><div class=\"facit-berakning\"><p>Skriv om med bråk:</p><div class=\"facit-matte\">\\[x^{-n}=\\frac{1}{x^n}\\].</div></div></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{1}{x^3}=\\frac1{27}\\Rightarrow x^3=27\\Rightarrow\\)<strong>\\(x=3\\)</strong></p></div></div>",
-        "ledtrad": "<p>Isolera först potensen eller faktorisera uttrycket om det behövs. När en jämn exponent tas bort måste både den positiva och den negativa roten kontrolleras. Svara exakt när det går; använd digitalt verktyg bara när uppgiften anger eller kräver det.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^{-3}=\\frac{1}{x^3}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{1}{x^3}=\\frac{1}{27}\\\\&x^3=27\\\\&x=3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+        "ledtrad": "<p>Skriv \\(x^{-3}\\) som ett bråk och vänd på båda leden.</p>",
         "niva": "C",
         "poang": "0/1/0"
-      }],
+      }
+    ],
     "ledtrad": "<p>Börja med regeln \\(x^{-n}=1/x^n\\). I vilken deluppgift behöver du komma ihåg två rötter?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.173",
@@ -72269,26 +72292,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös exakt: \\(x^4=81\\), där \\(x&gt;0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><p>x > 0, så bara den positiva roten gäller.</p><div class=\"facit-matte\">\\[x=\\sqrt[4]{81}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "t": "<p>Ett positivt tal upphöjt till 4 blir 10 000. Vilket är talet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvationen \\(x^4=10\\,000\\) med \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[4]{10\\,000}=10\\]</div><p>Kontroll: \\(10^4=10\\,000\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 3,
+    "rättSvar": 10,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Utan villkoret \\(x&gt;0\\) skulle en jämn potens kunna ge två lösningar. Vilken av dem är tillåten här?</p>",
+    "ledtrad": "<p>Hur många nollor har 10 000? Vilket tal upphöjt till 4 ger det?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.177",
@@ -72335,7 +72359,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen \\((4x+1)^6=15625\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[15625=5^6\\].</div></li><li><p>Eftersom exponenten 6 är jämn får vi \\(4x+1=5\\) eller \\(4x+1=-5\\).</p></li><li><p>Det ger \\(x=1\\) respektive \\(x=-\\frac32\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka tal har sjättepotensen 15 625?</p><div class=\"facit-matte\">\\[5^6=15\\,625\\quad\\text{och}\\quad(-5)^6=15\\,625\\]</div></li><li><p class=\"facit-rubrik\">Två ekvationer</p><div class=\"facit-matte\">\\[\\begin{aligned}&4x+1=5\\ \\Rightarrow\\ x=1\\\\&4x+1=-5\\ \\Rightarrow\\ x=-\\frac32\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac32\\) eller \\(x=1\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -72357,7 +72381,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.179",
@@ -72371,25 +72396,29 @@ window.BANKMA1 = [
     "poang": "3/0/0",
     "t": "<p>Lös uppgifterna med en potensekvation.</p><p>a) En kvadrat har arean 180 cm². Hur lång är sidan?<br>b) En kvadrat har arean 250 cm². Hur lång är sidan?<br>c) En kub har volymen 64 cm³. Hur lång är kubens kant?</p>",
     "kgInstruktion": "Avrunda till en decimal där det behövs.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sidans längd är positiv: \\(s=\\sqrt{180}\\approx13{,}4\\) cm.<br>b) \\(s=\\sqrt{250}\\approx15{,}8\\) cm.<br>c) \\(s=\\sqrt[3]{64}=4\\) cm.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(s^2=180\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{180}\\approx13{,}4\\]</div><p>Sidan är en längd, så bara den positiva roten gäller.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13,4 cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(s^2=250\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{250}\\approx15{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,8 cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(s^3=64\\)</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{64}=4\\]</div><p>Kontroll: 4 · 4 · 4 = 64.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 cm</p></div></div></div></div>",
     "familj": "Potensekvationer i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "13.4",
-      "15.8",
+      13.416407864998739,
+      15.811388300841896,
       4
     ],
-    "tolerans": null,
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarsstruktur": "ordnad",
     "svarFormat": [
-      null,
-      null,
+      "numeriskt",
+      "numeriskt",
       "numeriskt"
     ],
     "ledtrad": "<p>Översätt area till \\(s^2\\) och volym till \\(s^3\\). I geometrin väljer du den positiva längden.</p>",
@@ -72402,10 +72431,10 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Lös uppgifterna med en potensekvation.</p><p>En kvadrat har arean 180 cm². Hur lång är sidan?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sidans längd är positiv: \\(s=\\sqrt{180}\\approx13{,}4\\) cm.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(s^2=180\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{180}\\approx13{,}4\\]</div><p>Sidan är en längd, så bara den positiva roten gäller.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13,4 cm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Översätt area till \\(s^2\\) och volym till \\(s^3\\). I geometrin väljer du den positiva längden.</p>",
+        "ledtrad": "<p>Sidan \\(s\\) uppfyller \\(s^2=180\\). Vilken rot är en längd?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
@@ -72413,27 +72442,33 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Lös uppgifterna med en potensekvation.</p><p>En kvadrat har arean 250 cm². Hur lång är sidan?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(s=\\sqrt{250}\\approx15{,}8\\) cm.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(s^2=250\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{250}\\approx15{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,8 cm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Översätt area till \\(s^2\\) och volym till \\(s^3\\). I geometrin väljer du den positiva längden.</p>",
+        "ledtrad": "<p>Ställ upp \\(s^2=250\\) och välj den positiva roten.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Lös uppgifterna med en potensekvation.</p><p>En kub har volymen 64 cm³. Hur lång är kubens kant?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(s=\\sqrt[3]{64}=4\\) cm.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(s^3=64\\)</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{64}=4\\]</div><p>Kontroll: 4 · 4 · 4 = 64.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 cm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Översätt area till \\(s^2\\) och volym till \\(s^3\\). I geometrin väljer du den positiva längden.</p>",
+        "ledtrad": "<p>Kubens volym är \\(s^3\\).</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "svarEnhet": [
+      "cm",
+      "cm",
+      "cm"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.180",
@@ -72599,7 +72634,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm \\(n\\) om \\(2^5\\cdot8^3=4^n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(8^3=(2^3)^3=2^9\\), så vänsterledet är \\(2^{5+9}=2^{14}\\).</p></li><li><div class=\"facit-berakning\"><p>Högerledet är</p><div class=\"facit-matte\">\\[4^n=2^{2n}\\].</div></div></li><li><p>Alltså \\(2n=14\\) och \\(n=7\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 8 och 4 som potenser av 2</p><div class=\"facit-matte\">\\[\\begin{aligned}&2^5\\cdot8^3=2^5\\cdot2^9=2^{14}\\\\&4^n=(2^2)^n=2^{2n}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför exponenterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&2n=14\\\\&n=7\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=7\\)</p></div>",
     "familj": "Ekvationer med okänd exponent",
     "geogebra": false,
     "miniräknare": false,
@@ -72616,7 +72651,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.184",
@@ -73173,7 +73209,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>En kubformad förpackning har volymen 512 cm³. Kantlängden är \\(s\\) cm.</p><p>a) Ställ upp en potensekvation för \\(s\\) och lös den.<br>b) Bestäm förpackningens totala area. En kub har sex lika stora sidor.<br>c) En annan kub har dubbelt så lång kant. Hur många gånger större blir volymen?</p>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym är kantlängden i tredje potens</p><div class=\"facit-matte\">\\[s\\cdot s\\cdot s=512\\quad\\Rightarrow\\quad s^3=512\\]</div></li><li><p class=\"facit-rubrik\">Ta tredje roten för att få kantlängden</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{512}=8\\]</div><p>Kontroll: \\(8\\cdot8\\cdot8=512\\) cm³.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s^3=512\\) och kantlängden är 8 cm.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm sidan i varje kvadratisk sidoyta</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{512}=8\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop kubens sex sidoytor</p><div class=\"facit-matte\">\\[A=6\\cdot8^2=6\\cdot64=384\\text{ cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 384 cm².</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tre längder i volymprodukten fördubblas</p><div class=\"facit-matte\">\\[V_{\\text{ny}}=(2x)^3=2^3x^3=8x^3\\]</div><p>Den ursprungliga volymen är \\(s^3\\), så volymfaktorn är 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen blir 8 gånger så stor.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym är kantlängden i tredje potens</p><div class=\"facit-matte\">\\[s\\cdot s\\cdot s=512\\quad\\Rightarrow\\quad s^3=512\\]</div></li><li><p class=\"facit-rubrik\">Ta tredje roten för att få kantlängden</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{512}=8\\]</div><p>Kontroll: \\(8\\cdot8\\cdot8=512\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s^3=512\\) och kantlängden är 8 cm.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm sidan i varje kvadratisk sidoyta</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{512}=8\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop kubens sex sidoytor</p><div class=\"facit-matte\">\\[A=6\\cdot8^2=6\\cdot64=384\\text{ cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 384 cm²</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tre längder i volymen fördubblas</p><div class=\"facit-matte\">\\[V_{\\text{ny}}=(2s)^3=2^3s^3=8s^3\\]</div><p>Den ursprungliga volymen är \\(s^3\\), så volymen blir 8 gånger så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen blir 8 gånger så stor.</p></div></div></div></div>",
     "familj": "Potensekvationer i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
@@ -73209,7 +73245,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En kubformad förpackning har volymen 512 cm³. Kantlängden är \\(s\\) cm.</p><p>Ställ upp en potensekvation för \\(s\\) och lös den.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym är kantlängden i tredje potens</p><div class=\"facit-matte\">\\[s\\cdot s\\cdot s=512\\quad\\Rightarrow\\quad s^3=512\\]</div></li><li><p class=\"facit-rubrik\">Ta tredje roten för att få kantlängden</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{512}=8\\]</div><p>Kontroll: \\(8\\cdot8\\cdot8=512\\) cm³.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s^3=512\\) och kantlängden är 8 cm.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym är kantlängden i tredje potens</p><div class=\"facit-matte\">\\[s\\cdot s\\cdot s=512\\quad\\Rightarrow\\quad s^3=512\\]</div></li><li><p class=\"facit-rubrik\">Ta tredje roten för att få kantlängden</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{512}=8\\]</div><p>Kontroll: \\(8\\cdot8\\cdot8=512\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(s^3=512\\) och kantlängden är 8 cm.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Hur beräknar du volymen av en kub om du känner till kantlängden?</p>",
@@ -73224,7 +73260,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En kubformad förpackning har volymen 512 cm³.</p><p>Bestäm förpackningens totala area. En kub har sex lika stora sidor.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm sidan i varje kvadratisk sidoyta</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{512}=8\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop kubens sex sidoytor</p><div class=\"facit-matte\">\\[A=6\\cdot8^2=6\\cdot64=384\\text{ cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 384 cm².</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm sidan i varje kvadratisk sidoyta</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{512}=8\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop kubens sex sidoytor</p><div class=\"facit-matte\">\\[A=6\\cdot8^2=6\\cdot64=384\\text{ cm}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 384 cm²</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Börja med att bestämma kanten ur volymen. Varje sidoyta är en kvadrat.</p>",
@@ -73234,7 +73270,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>En kubformad förpackning har volymen 512 cm³.</p><p>En annan kub har dubbelt så lång kant. Hur många gånger större blir volymen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tre längder i volymprodukten fördubblas</p><div class=\"facit-matte\">\\[V_{\\text{ny}}=(2x)^3=2^3x^3=8x^3\\]</div><p>Den ursprungliga volymen är \\(s^3\\), så volymfaktorn är 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen blir 8 gånger så stor.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla tre längder i volymen fördubblas</p><div class=\"facit-matte\">\\[V_{\\text{ny}}=(2s)^3=2^3s^3=8s^3\\]</div><p>Den ursprungliga volymen är \\(s^3\\), så volymen blir 8 gånger så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Volymen blir 8 gånger så stor.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Jämför volymen före och efter att längd, bredd och höjd fördubblas.</p>",
@@ -73260,7 +73296,8 @@ window.BANKMA1 = [
       ],
       "cm²",
       null
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.195",
@@ -73785,7 +73822,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^{1/2}=5\\), där \\(x\\ge0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^{1/2}=\\sqrt x\\): kvadrera båda leden</p><div class=\"facit-matte\">\\[x=5^2=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=25\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^{1/2}\\) är kvadratroten ur x</p><div class=\"facit-matte\">\\[\\sqrt{x}=5\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda leden</p><div class=\"facit-matte\">\\[x=5^2=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=25\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -73803,7 +73840,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.210",
@@ -73870,7 +73908,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen exakt:</p><p>\\[4^{x+1}=8^{x-1}.\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv båda led med basen 2: \\(4^{x+1}=2^{2x+2}\\) och \\(8^{x-1}=2^{3x-3}\\).</p></li><li><p>Då är \\(2x+2=3x-3\\), vilket ger \\(x=5\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda leden med basen 2</p><div class=\"facit-matte\">\\[\\begin{aligned}&4^{x+1}=(2^2)^{x+1}=2^{2x+2}\\\\&8^{x-1}=(2^3)^{x-1}=2^{3x-3}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma bas: exponenterna lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x+2=3x-3\\\\&x=5\\end{aligned}\\]</div><p>Kontroll: \\(4^6=4\\,096\\) och \\(8^4=4\\,096\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Ekvationer med okänd exponent",
     "geogebra": false,
     "miniräknare": false,
@@ -73888,7 +73926,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.212",
@@ -73975,7 +74014,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^3+1=\\frac{35}{8}\\).</p>",
     "kgInstruktion": "Svara exakt.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x^3=\\frac{35}{8}-1=\\frac{27}{8}\\]</div></li><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{\\frac{27}{8}}=\\frac32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac32\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera \\(x^3\\)</p><div class=\"facit-matte\">\\[x^3=\\frac{35}{8}-1=\\frac{27}{8}\\]</div></li><li><p class=\"facit-rubrik\">Tredje roten ur täljare och nämnare</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{\\frac{27}{8}}=\\frac32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\frac32\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -73993,7 +74032,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.214",
@@ -76182,8 +76222,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kub har volymen 343 cm³.</p><p>Hur lång är kubens sida?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Med sidan s gäller</p><div class=\"facit-matte\">\\[s^3=343\\].</div></div></li><li><p>\\(s=\\sqrt[3]{343}=7\\), eftersom 7 · 7 · 7 = 343.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>7 cm</strong></p></div></div>",
+    "t": "<p>En kubformad kartong till en laddare har volymen 343 cm³. Hur lång är kartongens kant?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(s^3=343\\)</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{343}=7\\]</div><p>Kontroll: 7 · 7 · 7 = 343.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 cm</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
@@ -76196,13 +76236,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>Kubens volym är sidan upphöjd till 3.</p>",
+    "ledtrad": "<p>Vilket tal upphöjt till 3 blir 343?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.413",
@@ -76215,7 +76256,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kvadratisk gräsmatta har arean 169 m².</p><p>Hur lång är en sida?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><p>En sida är positiv.</p><div class=\"facit-matte\">\\[s^2=169\\quad\\Rightarrow\\quad s=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(s^2=169\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{169}=13\\]</div><p>En sida är positiv, så −13 räknas inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 m</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
@@ -76234,7 +76275,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.414",
@@ -76246,8 +76288,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En bils värde minskade från 250 000 kr till 128 000 kr på tre år. Värdet minskade med lika många procent varje år.</p><p>Med hur många procent per år minskade värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Med förändringsfaktorn x gäller</p><div class=\"facit-matte\">\\[250\\,000\\cdot x^3=128\\,000\\].</div></div></li><li><p>\\(x^3=0{,}512\\) ger \\(x=\\sqrt[3]{0{,}512}=0{,}8\\).</p></li><li><p>Faktorn 0,8 betyder en minskning med 20 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>20 %</strong></p></div></div>",
+    "t": "<p>En grävmaskin köptes för 250 000 kr. Tre år senare var den värd 128 000 kr. Värdet minskade med lika många procent varje år. Med hur många procent per år minskade värdet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvation med förändringsfaktorn \\(x\\)</p><div class=\"facit-matte\">\\[250\\,000\\cdot x^3=128\\,000\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x^3\\) och ta tredje roten</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^3=0{,}512\\\\&x=\\sqrt[3]{0{,}512}=0{,}8\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 0,8 är en minskning med 20 %</p><div class=\"facit-matte\">\\[1-0{,}8=0{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 % per år</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
@@ -76265,7 +76307,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.415",
@@ -76277,27 +76320,29 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En stads befolkning ökade från 12 000 till 15 000 invånare på 10 år, med lika många procent varje år.</p><p>Hur stor var den årliga ökningen i procent?</p>",
+    "t": "<p>Antalet invånare i en kommun ökade från 40 000 till 46 000 på åtta år, med lika många procent varje år. Hur stor var den årliga ökningen i procent?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(12\\,000\\cdot x^{10}=15\\,000\\) ger \\(x^{10}=1{,}25\\).</p></li><li><div class=\"facit-matte\">\\[x=1{,}25^{1/10}\\approx1{,}0226\\].</div></li><li><p>Ökningen är ungefär 2,3 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>cirka 2,3 %</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvation med förändringsfaktorn \\(x\\)</p><div class=\"facit-matte\">\\[40\\,000\\cdot x^8=46\\,000\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x^8\\)</p><div class=\"facit-matte\">\\[x^8=\\frac{46\\,000}{40\\,000}=1{,}15\\]</div></li><li><p class=\"facit-rubrik\">Åttonde roten</p><div class=\"facit-matte\">\\[x=1{,}15^{1/8}\\approx1{,}0176\\]</div><p>Ökningen är cirka 1,8 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,8 % per år</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 2.3,
-    "tolerans": 0.06,
+    "rättSvar": 1.7623740063891224,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>Dividera först bort startvärdet. Hur löser du \\(x^{10}=a\\)?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Dela först bort startvärdet. Hur löser du \\(x^8=a\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.416",
@@ -76310,7 +76355,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Kub B har 8 gånger så stor volym som kub A.</p><p>Hur många gånger längre är sidan i kub B än i kub A?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om sidan förlängs k gånger blir volymen \\(k^3\\) gånger större.</p></li><li><p>\\(k^3=8\\) ger \\(k=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>2 gånger</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidan förlängs \\(k\\) gånger</p><div class=\"facit-matte\">\\[V_B=(k\\cdot s)^3=k^3\\cdot s^3\\]</div></li><li><p class=\"facit-rubrik\">Volymen är 8 gånger så stor</p><div class=\"facit-matte\">\\[\\begin{aligned}&k^3=8\\\\&k=2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 gånger</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "geogebra": false,
     "miniräknare": false,
@@ -76329,7 +76374,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.417",
@@ -76342,7 +76388,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En kvadrat har egenskapen att arean, mätt i cm², är 3 gånger så stor som omkretsen, mätt i cm.</p><p>Hur lång är kvadratens sida?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[s^2=3\\cdot4s=12s\\].</div></li><li><div class=\"facit-berakning\"><p>Eftersom s &gt; 0 kan båda leden divideras med s:</p><div class=\"facit-matte\">\\[s=12\\].</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll: arean 144 och omkretsen 48, och</p><div class=\"facit-matte\">\\[3\\cdot 48=144\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>12 cm</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean och omkretsen uttryckt i s</p><div class=\"facit-matte\">\\[s^2=3\\cdot4s=12s\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(s\\gt0\\)</p><div class=\"facit-matte\">\\[s=12\\]</div><p>Kontroll: arean är 144 cm² och omkretsen 48 cm, och 3 · 48 = 144.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
@@ -76362,7 +76408,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.418",
@@ -76375,7 +76422,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En kub och ett rätblock har samma volym. Rätblocket har basytan 4 cm × 9 cm och samma höjd som kubens sida.</p><p>Hur lång är kubens sida?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Med kubens sida s gäller</p><div class=\"facit-matte\">\\[s^3=4\\cdot9\\cdot s=36s\\].</div></div></li><li><p>Eftersom s &gt; 0 ger division med s att \\(s^2=36\\), så \\(s=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>6 cm</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika volymer</p><div class=\"facit-matte\">\\[s^3=4\\cdot9\\cdot s=36s\\]</div></li><li><p class=\"facit-rubrik\">Dela med \\(s\\gt0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&s^2=36\\\\&s=6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 cm</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
@@ -76394,7 +76441,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.419",
@@ -76407,7 +76455,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett klot har volymen \\(36\\pi\\) cm³. Volymen av ett klot är \\(V=\\frac{4\\pi r^3}{3}\\).</p><p>Bestäm radien.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=36\\pi\\].</div></li><li><div class=\"facit-berakning\"><p>Dividera med π och multiplicera med 3/4:</p><div class=\"facit-matte\">\\[r^3=27\\].</div></div></li><li><div class=\"facit-matte\">\\[r=3\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>3 cm</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in volymen</p><div class=\"facit-matte\">\\[\\frac{4\\pi r^3}{3}=36\\pi\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(r^3\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&4\\pi r^3=108\\pi\\\\&r^3=27\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tredje roten</p><div class=\"facit-matte\">\\[r=\\sqrt[3]{27}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 cm</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
@@ -76426,7 +76474,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.420",
@@ -76658,26 +76707,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(x^2=49\\), där \\(x&gt;0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{49}=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(x^2=289\\), där \\(x\\gt0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara den positiva roten, eftersom \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{289}=17\\]</div><p>Kontroll: 17 · 17 = 289.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=17\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 7,
+    "rättSvar": 17,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Isolera potensen först. Använd sedan roten som hör till exponenten.</p>",
+    "ledtrad": "<p>Vilket positivt tal gånger sig självt blir 289? Talet ligger mellan 10 och 20.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.427",
@@ -76689,26 +76739,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(x^3=125\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{125}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(x^3=216\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: \\(x^3=a\\) ger \\(x=\\sqrt[3]{a}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{216}=6\\]</div><p>Kontroll: 6 · 6 · 6 = 216.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 5,
+    "rättSvar": 6,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Isolera potensen först. Använd sedan roten som hör till exponenten.</p>",
+    "ledtrad": "<p>Vilket tal upphöjt till 3 blir 216? Pröva små heltal.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.428",
@@ -76720,26 +76771,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(x^4=16\\), där \\(x&gt;0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[4]{16}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "t": "<p>Vilket positivt tal \\(x\\) uppfyller \\(x^4=256\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(x^4=256\\) med den positiva fjärderoten</p><div class=\"facit-matte\">\\[x=\\sqrt[4]{256}=4\\]</div><p>Kontroll: 4 · 4 · 4 · 4 = 256.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
+    "rättSvar": 4,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Isolera potensen först. Använd sedan roten som hör till exponenten.</p>",
+    "ledtrad": "<p>Pröva små positiva heltal: 2, 3, 4 …</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.429",
@@ -76752,7 +76804,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^3=1000\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{1\\,000}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tredje roten</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{1\\,000}=10\\]</div><p>Kontroll: 10 · 10 · 10 = 1 000.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=10\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -76764,13 +76816,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Isolera potensen först. Använd sedan roten som hör till exponenten.</p>",
+    "ledtrad": "<p>Vilket tal upphöjt till 3 blir 1 000?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.430",
@@ -76783,7 +76836,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(2x^3=54\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 2</p><div class=\"facit-matte\">\\[x^3=27\\]</div></li><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera \\(x^3\\)</p><div class=\"facit-matte\">\\[x^3=\\frac{54}{2}=27\\]</div></li><li><p class=\"facit-rubrik\">Tredje roten</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{27}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -76795,13 +76848,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Isolera potensen först. Använd sedan roten som hör till exponenten.</p>",
+    "ledtrad": "<p>Dela först båda leden med 2.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.431",
@@ -76813,26 +76867,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(x^5=32\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[5]{32}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(x^5=3\\,125\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: en lösning</p><div class=\"facit-matte\">\\[x=\\sqrt[5]{3\\,125}=5\\]</div><p>Kontroll: 5 · 5 · 5 · 5 · 5 = 3 125.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
+    "rättSvar": 5,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Isolera potensen först. Använd sedan roten som hör till exponenten.</p>",
+    "ledtrad": "<p>Vilket tal upphöjt till 5 blir 3 125? Pröva små heltal.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.432",
@@ -76845,7 +76900,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2=0{,}36\\), där \\(x&gt;0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{0{,}36}=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara den positiva roten, eftersom \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{0{,}36}=0{,}6\\]</div><p>Kontroll: 0,6 · 0,6 = 0,36.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}6\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -76857,13 +76912,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Isolera potensen först. Använd sedan roten som hör till exponenten.</p>",
+    "ledtrad": "<p>Vilket tal gånger sig självt blir 0,36? Tänk på att 6 · 6 = 36.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.433",
@@ -76876,7 +76932,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^3=-8\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><p>En udda rot ur ett negativt tal är negativ.</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{-8}=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Udda exponent: lösningen kan vara negativ</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{-8}=-2\\]</div><p>Kontroll: \\((-2)^3=-8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-2\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -76888,13 +76944,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Isolera potensen först. Använd sedan roten som hör till exponenten.</p>",
+    "ledtrad": "<p>Vilket tal upphöjt till 3 blir −8? Kan det vara negativt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.434",
@@ -76907,7 +76964,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2+7=32\\), där \\(x&gt;0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort 7 i båda leden</p><div class=\"facit-matte\">\\[x^2=25\\]</div></li><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2=32-7=25\\]</div></li><li><p class=\"facit-rubrik\">Bara den positiva roten, eftersom \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{25}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -76919,13 +76976,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Isolera potensen först. Använd sedan roten som hör till exponenten.</p>",
+    "ledtrad": "<p>Dra först bort 7 från båda leden.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.435",
@@ -76937,26 +76995,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Lös ekvationen \\(3x^4=243\\), där \\(x&gt;0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[x^4=81\\]</div></li><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div>",
+    "t": "<p>Lös ekvationen \\(2x^4=32\\), där \\(x\\gt0\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera \\(x^4\\)</p><div class=\"facit-matte\">\\[x^4=\\frac{32}{2}=16\\]</div></li><li><p class=\"facit-rubrik\">Den positiva fjärderoten, eftersom \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[4]{16}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 3,
+    "rättSvar": 2,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Isolera potensen först. Använd sedan roten som hör till exponenten.</p>",
+    "ledtrad": "<p>Dela först båda leden med 2.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.436",
@@ -76970,25 +77029,26 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^5=200\\).</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=200^{1/5}\\approx2{,}89\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx2{,}89\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Upphöj båda leden till \\(\\frac15\\)</p><div class=\"facit-matte\">\\[x=200^{1/5}\\approx2{,}89\\]</div><p>Kontroll: \\(2{,}885^5\\approx200\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx2{,}89\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 2.89,
-    "tolerans": 0.006,
+    "rättSvar": 2.8853998118144273,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Upphöj båda leden till ett bråk som tar bort exponenten, t.ex. 1/5 för femte potensen.</p>",
+    "ledtrad": "<p>Upphöj båda leden till \\(\\frac15\\), eller använd femte roten på räknaren.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.437",
@@ -77002,25 +77062,26 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^3=50\\).</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=50^{1/3}\\approx3{,}68\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx3{,}68\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Upphöj båda leden till \\(\\frac13\\)</p><div class=\"facit-matte\">\\[x=50^{1/3}\\approx3{,}68\\]</div><p>Kontroll: \\(3{,}684^3\\approx50\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx3{,}68\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 3.68,
-    "tolerans": 0.006,
+    "rättSvar": 3.6840314986403864,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Upphöj båda leden till ett bråk som tar bort exponenten, t.ex. 1/5 för femte potensen.</p>",
+    "ledtrad": "<p>Upphöj båda leden till \\(\\frac13\\), eller använd tredje roten på räknaren.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.438",
@@ -77034,7 +77095,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^2=81\\).</p>",
     "kgInstruktion": "Skriv lösningarna i storleksordning, den minsta först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{81}=\\pm9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\) eller \\(x=-9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn exponent: \\(x^2=a\\) ger \\(x=\\pm\\sqrt{a}\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{81}=\\pm9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-9\\) eller \\(x=9\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -77057,13 +77118,14 @@ window.BANKMA1 = [
       "mindre lösningen",
       "större lösningen"
     ],
-    "ledtrad": "<p>En jämn potens av ett negativt tal är positiv. Hur många lösningar finns?</p>",
+    "ledtrad": "<p>Både ett positivt och ett negativt tal har kvadraten 81. Vilka?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.439",
@@ -77077,7 +77139,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(5x^2=80\\).</p>",
     "kgInstruktion": "Skriv lösningarna i storleksordning, den minsta först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 5</p><div class=\"facit-matte\">\\[x^2=16\\]</div></li><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) eller \\(x=-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera \\(x^2\\)</p><div class=\"facit-matte\">\\[x^2=\\frac{80}{5}=16\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{16}=\\pm4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-4\\) eller \\(x=4\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "geogebra": false,
     "miniräknare": false,
@@ -77100,13 +77162,14 @@ window.BANKMA1 = [
       "mindre lösningen",
       "större lösningen"
     ],
-    "ledtrad": "<p>En jämn potens av ett negativt tal är positiv. Hur många lösningar finns?</p>",
+    "ledtrad": "<p>Dela först båda leden med 5. Hur många tal har kvadraten 16?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Lösa och analysera potensekvationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.537",
@@ -77120,14 +77183,14 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Mängden av ett radioaktivt ämne i ett prov har minskat till 30 % av ursprungsmängden på 20 år. Mängden minskar med lika många procent varje år.</p><p><strong>a)</strong> Med hur många procent minskar mängden per år?</p><p><strong>b)</strong> Hur många år tar det tills hälften av ämnet finns kvar?</p>",
     "kgInstruktion": "Avrunda a) till två decimaler och b) till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringsfaktorn \\(x\\) per år uppfyller \\(x^{20}=0{,}30\\):</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[x=0{,}30^{1/20}\\approx0{,}94158.\\]</p></li><li><p>Minskningen är \\(1-0{,}94158\\approx0{,}0584\\), alltså cirka 5,84 % per år.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sök \\(t\\) så att \\(0{,}94158^t=0{,}5\\).</p></li><li><p>Prövning eller graf ger \\(t\\approx11{,}5\\) år.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Rimlighet: efter två halveringstider (23 år) är 25 % kvar.</p></li><li><p>Efter 20 år borde alltså lite mer än 25 % finnas kvar, och 30 % stämmer med det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) cirka 5,84 % per år &nbsp; b) cirka 11,5 år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvation för förändringsfaktorn \\(x\\)</p><div class=\"facit-matte\">\\[x^{20}=0{,}30\\]</div></li><li><p class=\"facit-rubrik\">Tjugonde roten</p><div class=\"facit-matte\">\\[x=0{,}30^{1/20}\\approx0{,}94158\\]</div></li><li><p class=\"facit-rubrik\">Minskningen per år</p><div class=\"facit-matte\">\\[1-0{,}94158\\approx0{,}0584=5{,}84\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,84 % per år</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften kvar: \\(0{,}94158^t=0{,}5\\)</p><p>Nu söks exponenten. Rita \\(y=0{,}94158^x\\) och \\(y=0{,}5\\) i GeoGebra och läs av skärningspunkten.</p><div class=\"facit-matte\">\\[t\\approx11{,}5\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Efter 20 år är 30 % kvar, alltså mindre än hälften. Halveringen sker därför före 20 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 11,5 år</p></div></div></div></div>",
     "familj": "Potensekvationer i tillämpningar",
     "formaga": [
       "modellering",
       "problemlösning"
     ],
     "miniräknare": true,
-    "geogebra": false,
+    "geogebra": true,
     "självrättning": true,
     "ledtrad": "<p>Ställ upp \\(x^{20}=0{,}30\\) och lös potensekvationen. I b söker du exponenten i stället för basen.</p>",
     "spel": true,
@@ -77135,18 +77198,27 @@ window.BANKMA1 = [
     "arbetsinsats": 3,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      5.84,
-      11.5
+      5.8422520147591195,
+      11.514332849868897
     ],
     "tolerans": [
-      0.01,
-      0.1
+      1e-09,
+      1e-09
     ],
     "svarEtiketter": [
       "a) Procent per år",
       "b) Halveringstid"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "%",
+      null
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.538",
@@ -77159,7 +77231,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Lös ekvationen \\(3x^4=243\\). Ange alla reella lösningar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Dela med 3:</p><div class=\"facit-matte\">\\[x^4=81\\].</div></div></li><li><p>\\(3^4=81\\) och \\((-3)^4=81\\).</p></li><li><p>Eftersom exponenten är jämn finns två reella lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) eller \\(x=-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera \\(x^4\\)</p><div class=\"facit-matte\">\\[x^4=\\frac{243}{3}=81\\]</div></li><li><p class=\"facit-rubrik\">Jämn exponent: två lösningar</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt[4]{81}=\\pm3\\]</div><p>Kontroll: \\(3^4=81\\) och \\((-3)^4=81\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) eller \\(x=3\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "formaga": [
       "procedur"
@@ -77181,7 +77253,8 @@ window.BANKMA1 = [
       "x",
       "x"
     ],
-    "svarsstruktur": "mängd"
+    "svarsstruktur": "mängd",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.546",
@@ -77193,8 +77266,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En bil tappar 15 % av sitt värde varje år.</p><p>Efter hur många hela år har bilen förlorat mer än två tredjedelar av sitt ursprungliga värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(n\\) år är värdet \\(0{,}85^n\\) av det ursprungliga.</p></li><li><p>Mer än två tredjedelar förlorat betyder att mindre än en tredjedel är kvar:</p></li><li><p>\\[0{,}85^n&lt;\\frac13\\approx0{,}333.\\]</p></li><li><p>Prövning: \\(0{,}85^6\\approx0{,}377\\) och \\(0{,}85^7\\approx0{,}321\\).</p></li><li><p>Efter 7 år har bilen alltså förlorat mer än två tredjedelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter 7 år</p></div>",
+    "t": "<p>En elcykel tappar 15 % av sitt värde varje år. Efter hur många hela år har elcykeln förlorat mer än två tredjedelar av sitt ursprungliga värde?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen av värdet som finns kvar efter n år</p><div class=\"facit-matte\">\\[0{,}85^n\\]</div></li><li><p class=\"facit-rubrik\">Mer än två tredjedelar förlorat</p><p>Då är mindre än en tredjedel kvar.</p><div class=\"facit-matte\">\\[0{,}85^n\\lt\\frac13\\approx0{,}333\\]</div></li><li><p class=\"facit-rubrik\">Pröva hela år</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}85^6\\approx0{,}377\\\\&0{,}85^7\\approx0{,}321\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 år</p></div>",
     "familj": "Ekvationer med okänd exponent",
     "formaga": [
       "problemlösning",
@@ -77209,7 +77282,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 7,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.440",
@@ -157667,7 +157741,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kubformad låda har volymen 2 744 cm³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"260\" height=\"220\" viewBox=\"0 0 260 220\" role=\"img\" aria-label=\"Kub med volymen 2 744 cm³ och okänd kantlängd s.\"><title>Kub med volymen 2 744 cm³ och okänd kantlängd s.</title><rect x=\"1\" y=\"1\" width=\"258\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"50,60 170,60 220,20 100,20\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"170,180 220,140 220,20 170,60\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"50,180 170,180 170,60 50,60\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"47.5\" y=\"112.0\" width=\"125.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"110.0\" y=\"126.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">V = 2 744 cm³</text><rect x=\"86.5\" y=\"192.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"110.0\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">s = ?</text></svg></span><p>Hur lång är en kant?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[s^3=2\\,744\\quad\\Rightarrow\\quad s=\\sqrt[3]{2\\,744}=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(s^3=2\\,744\\)</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{2\\,744}=14\\]</div><p>Kontroll: 14 · 14 · 14 = 2 744.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "formaga": [
       "procedur"
@@ -157683,7 +157757,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 14,
     "tolerans": 0,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.621",
@@ -157696,7 +157771,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^3=1\\,331\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{1\\,331}=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=11\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tredje roten</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{1\\,331}=11\\]</div><p>Kontroll: 11 · 11 · 11 = 1 331.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=11\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "formaga": [
       "procedur"
@@ -157711,7 +157786,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 11,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.622",
@@ -157725,7 +157801,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Värdet på en tavla fördubblades på 5 år. Värdet ökade med lika många procent varje år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Kurva som visar att värdet går från 1 000 till 2 000 på 5 år.\"><title>Kurva som visar att värdet går från 1 000 till 2 000 på 5 år.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"52.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"108.0\" y1=\"248.0\" x2=\"108.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"108.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"164.0\" y1=\"248.0\" x2=\"164.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"164.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"220.0\" y1=\"248.0\" x2=\"220.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"220.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"276.0\" y1=\"248.0\" x2=\"276.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"276.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"332.0\" y1=\"248.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"332.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"248.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"52.0\" y1=\"200.7\" x2=\"332.0\" y2=\"200.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"204.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">500</text><line x1=\"52.0\" y1=\"153.5\" x2=\"332.0\" y2=\"153.5\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"157.5\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">1000</text><line x1=\"52.0\" y1=\"106.2\" x2=\"332.0\" y2=\"106.2\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"110.2\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">1500</text><line x1=\"52.0\" y1=\"58.9\" x2=\"332.0\" y2=\"58.9\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"62.9\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">2000</text><line x1=\"52.0\" y1=\"248.0\" x2=\"342.0\" y2=\"248.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polyline points=\"52.0,153.5 53.4,153.1 54.8,152.8 56.2,152.5 57.6,152.1 59.0,151.8 60.4,151.5 61.8,151.1 63.2,150.8 64.6,150.5 66.0,150.1 67.4,149.8 68.8,149.4 70.2,149.1 71.6,148.8 73.0,148.4 74.4,148.1 75.8,147.7 77.2,147.4 78.6,147.0 80.0,146.7 81.4,146.3 82.8,146.0 84.2,145.6 85.6,145.3 87.0,144.9 88.4,144.5 89.8,144.2 91.2,143.8 92.6,143.5 94.0,143.1 95.4,142.7 96.8,142.4 98.2,142.0 99.6,141.6 101.0,141.3 102.4,140.9 103.8,140.5 105.2,140.1 106.6,139.8 108.0,139.4 109.4,139.0 110.8,138.6 112.2,138.3 113.6,137.9 115.0,137.5 116.4,137.1 117.8,136.7 119.2,136.3 120.6,136.0 122.0,135.6 123.4,135.2 124.8,134.8 126.2,134.4 127.6,134.0 129.0,133.6 130.4,133.2 131.8,132.8 133.2,132.4 134.6,132.0 136.0,131.6 137.4,131.2 138.8,130.8 140.2,130.4 141.6,130.0 143.0,129.6 144.4,129.2 145.8,128.7 147.2,128.3 148.6,127.9 150.0,127.5 151.4,127.1 152.8,126.7 154.2,126.2 155.6,125.8 157.0,125.4 158.4,125.0 159.8,124.5 161.2,124.1 162.6,123.7 164.0,123.2 165.4,122.8 166.8,122.4 168.2,121.9 169.6,121.5 171.0,121.1 172.4,120.6 173.8,120.2 175.2,119.7 176.6,119.3 178.0,118.8 179.4,118.4 180.8,117.9 182.2,117.5 183.6,117.0 185.0,116.6 186.4,116.1 187.8,115.7 189.2,115.2 190.6,114.8 192.0,114.3 193.4,113.8 194.8,113.4 196.2,112.9 197.6,112.4 199.0,112.0 200.4,111.5 201.8,111.0 203.2,110.5 204.6,110.1 206.0,109.6 207.4,109.1 208.8,108.6 210.2,108.1 211.6,107.6 213.0,107.2 214.4,106.7 215.8,106.2 217.2,105.7 218.6,105.2 220.0,104.7 221.4,104.2 222.8,103.7 224.2,103.2 225.6,102.7 227.0,102.2 228.4,101.7 229.8,101.2 231.2,100.7 232.6,100.2 234.0,99.6 235.4,99.1 236.8,98.6 238.2,98.1 239.6,97.6 241.0,97.0 242.4,96.5 243.8,96.0 245.2,95.5 246.6,94.9 248.0,94.4 249.4,93.9 250.8,93.3 252.2,92.8 253.6,92.3 255.0,91.7 256.4,91.2 257.8,90.6 259.2,90.1 260.6,89.5 262.0,89.0 263.4,88.4 264.8,87.9 266.2,87.3 267.6,86.8 269.0,86.2 270.4,85.7 271.8,85.1 273.2,84.5 274.6,84.0 276.0,83.4 277.4,82.8 278.8,82.2 280.2,81.7 281.6,81.1 283.0,80.5 284.4,79.9 285.8,79.3 287.2,78.8 288.6,78.2 290.0,77.6 291.4,77.0 292.8,76.4 294.2,75.8 295.6,75.2 297.0,74.6 298.4,74.0 299.8,73.4 301.2,72.8 302.6,72.2 304.0,71.6 305.4,71.0 306.8,70.3 308.2,69.7 309.6,69.1 311.0,68.5 312.4,67.9 313.8,67.2 315.2,66.6 316.6,66.0 318.0,65.4 319.4,64.7 320.8,64.1 322.2,63.4 323.6,62.8 325.0,62.2 326.4,61.5 327.8,60.9 329.2,60.2 330.6,59.6 332.0,58.9\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\"/><circle cx=\"52.0\" cy=\"153.5\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"56.0\" y=\"162.5\" width=\"44.0\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"60.0\" y=\"173.5\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">1 000</text><circle cx=\"332.0\" cy=\"58.9\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"284.0\" y=\"38.9\" width=\"44.0\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"324.0\" y=\"49.9\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">2 000</text><text x=\"342.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-style=\"italic\">år</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\" font-style=\"italic\">värde (kr)</text></svg></span><p>Hur stor var den årliga ökningen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><div class=\"facit-matte\">\\[q^5=2\\]</div></li><li><p class=\"facit-rubrik\">Ta femte roten</p><div class=\"facit-matte\">\\[q=2^{1/5}\\approx1{,}149\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 14,9 % per år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fördubbling ger faktorn 2 på fem år</p><div class=\"facit-matte\">\\[x^5=2\\]</div></li><li><p class=\"facit-rubrik\">Femte roten</p><div class=\"facit-matte\">\\[x=2^{1/5}\\approx1{,}149\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år</p><div class=\"facit-matte\">\\[1{,}149-1\\approx14{,}9\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 14,9 % per år</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "formaga": [
       "procedur"
@@ -157738,9 +157814,11 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Ställ upp \\(x^5=2\\), där \\(x\\) är förändringsfaktorn per år.</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
-    "rättSvar": 14.8698,
-    "tolerans": 0.06
+    "svarFormat": "numeriskt",
+    "rättSvar": 14.869835499703509,
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.623",
@@ -157753,7 +157831,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^4=4\\,096\\), där \\(x&gt;0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=4\\,096^{1/4}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den positiva fjärderoten, eftersom \\(x\\gt0\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[4]{4\\,096}=8\\]</div><p>Kontroll: 8 · 8 · 8 · 8 = 4 096.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "formaga": [
       "procedur"
@@ -157768,7 +157846,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 8,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.624",
@@ -157781,7 +157860,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(0{,}5x^3=2\\,048\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 0,5</p><div class=\"facit-matte\">\\[x^3=4\\,096\\]</div></li><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{4\\,096}=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=16\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera \\(x^3\\): dela med 0,5</p><div class=\"facit-matte\">\\[x^3=\\frac{2\\,048}{0{,}5}=4\\,096\\]</div></li><li><p class=\"facit-rubrik\">Tredje roten</p><div class=\"facit-matte\">\\[x=\\sqrt[3]{4\\,096}=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=16\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "formaga": [
       "procedur"
@@ -157796,7 +157875,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 16,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.625",
@@ -157809,7 +157889,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En maskin köptes för 400 000 kr. Efter tre år var den värd 245 650 kr. Värdet minskade med lika många procent varje år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"250\" viewBox=\"0 0 370 250\" role=\"img\" aria-label=\"Stapeldiagram: maskinens värde var 400 000 kr som ny och 245 650 kr efter tre år.\"><title>Stapeldiagram: maskinens värde var 400 000 kr som ny och 245 650 kr efter tre år.</title><rect x=\"1\" y=\"1\" width=\"368\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"350.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">värde (kr)</text><rect x=\"85\" y=\"62.2\" width=\"40\" height=\"147.8\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">ny</text><rect x=\"73.7\" y=\"42.2\" width=\"62.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"54.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">400 000</text><rect x=\"155\" y=\"84.3\" width=\"40\" height=\"125.7\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">1 år</text><rect x=\"225\" y=\"103.2\" width=\"40\" height=\"106.8\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"245.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2 år</text><rect x=\"295\" y=\"119.2\" width=\"40\" height=\"90.8\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"315.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">3 år</text><rect x=\"283.7\" y=\"99.2\" width=\"62.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"315.0\" y=\"111.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">245 650</text></svg></span><p>Med hur många procent minskade värdet varje år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x^3=\\frac{245\\,650}{400\\,000}=0{,}614125\\]</div></li><li><div class=\"facit-matte\">\\[x=\\sqrt[3]{0{,}614125}=0{,}85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 % per år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvation med förändringsfaktorn \\(x\\)</p><div class=\"facit-matte\">\\[400\\,000\\cdot x^3=245\\,650\\]</div></li><li><p class=\"facit-rubrik\">Tredje roten</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^3=0{,}614125\\\\&x=\\sqrt[3]{0{,}614125}=0{,}85\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minskningen per år</p><div class=\"facit-matte\">\\[1-0{,}85=0{,}15=15\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 % per år</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "formaga": [
       "procedur"
@@ -157824,7 +157904,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 15,
-    "tolerans": 0.05
+    "tolerans": 0.05,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.626",
@@ -157838,7 +157919,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Mängden av ett läkemedel i kroppen halveras på 4 timmar. Mängden minskar med lika många procent varje timme.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"300\" viewBox=\"0 0 360 300\" role=\"img\" aria-label=\"Kurva som visar att mängden går från 100 % till 50 % på 4 timmar och till 25 % på 8 timmar.\"><title>Kurva som visar att mängden går från 100 % till 50 % på 4 timmar och till 25 % på 8 timmar.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"52.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"87.0\" y1=\"248.0\" x2=\"87.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"87.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"122.0\" y1=\"248.0\" x2=\"122.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"122.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"157.0\" y1=\"248.0\" x2=\"157.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"157.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"192.0\" y1=\"248.0\" x2=\"192.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"192.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"227.0\" y1=\"248.0\" x2=\"227.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"227.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">5</text><line x1=\"262.0\" y1=\"248.0\" x2=\"262.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"262.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"297.0\" y1=\"248.0\" x2=\"297.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"297.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">7</text><line x1=\"332.0\" y1=\"248.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"332.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"248.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"52.0\" y1=\"196.0\" x2=\"332.0\" y2=\"196.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">25</text><line x1=\"52.0\" y1=\"144.0\" x2=\"332.0\" y2=\"144.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">50</text><line x1=\"52.0\" y1=\"92.0\" x2=\"332.0\" y2=\"92.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"96.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">75</text><line x1=\"52.0\" y1=\"40.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">100</text><line x1=\"52.0\" y1=\"248.0\" x2=\"342.0\" y2=\"248.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><polyline points=\"52.0,40.0 53.4,41.4 54.8,42.9 56.2,44.3 57.6,45.7 59.0,47.1 60.4,48.5 61.8,49.9 63.2,51.2 64.6,52.6 66.0,53.9 67.4,55.3 68.8,56.6 70.2,57.9 71.6,59.2 73.0,60.5 74.4,61.8 75.8,63.1 77.2,64.4 78.6,65.7 80.0,66.9 81.4,68.2 82.8,69.4 84.2,70.7 85.6,71.9 87.0,73.1 88.4,74.3 89.8,75.5 91.2,76.7 92.6,77.9 94.0,79.1 95.4,80.2 96.8,81.4 98.2,82.5 99.6,83.7 101.0,84.8 102.4,85.9 103.8,87.1 105.2,88.2 106.6,89.3 108.0,90.4 109.4,91.5 110.8,92.5 112.2,93.6 113.6,94.7 115.0,95.7 116.4,96.8 117.8,97.8 119.2,98.9 120.6,99.9 122.0,100.9 123.4,101.9 124.8,102.9 126.2,103.9 127.6,104.9 129.0,105.9 130.4,106.9 131.8,107.9 133.2,108.9 134.6,109.8 136.0,110.8 137.4,111.7 138.8,112.7 140.2,113.6 141.6,114.5 143.0,115.4 144.4,116.4 145.8,117.3 147.2,118.2 148.6,119.1 150.0,120.0 151.4,120.8 152.8,121.7 154.2,122.6 155.6,123.5 157.0,124.3 158.4,125.2 159.8,126.0 161.2,126.9 162.6,127.7 164.0,128.5 165.4,129.4 166.8,130.2 168.2,131.0 169.6,131.8 171.0,132.6 172.4,133.4 173.8,134.2 175.2,135.0 176.6,135.8 178.0,136.5 179.4,137.3 180.8,138.1 182.2,138.8 183.6,139.6 185.0,140.3 186.4,141.1 187.8,141.8 189.2,142.5 190.6,143.3 192.0,144.0 193.4,144.7 194.8,145.4 196.2,146.1 197.6,146.8 199.0,147.5 200.4,148.2 201.8,148.9 203.2,149.6 204.6,150.3 206.0,151.0 207.4,151.6 208.8,152.3 210.2,153.0 211.6,153.6 213.0,154.3 214.4,154.9 215.8,155.6 217.2,156.2 218.6,156.8 220.0,157.5 221.4,158.1 222.8,158.7 224.2,159.3 225.6,159.9 227.0,160.5 228.4,161.2 229.8,161.8 231.2,162.3 232.6,162.9 234.0,163.5 235.4,164.1 236.8,164.7 238.2,165.3 239.6,165.8 241.0,166.4 242.4,167.0 243.8,167.5 245.2,168.1 246.6,168.6 248.0,169.2 249.4,169.7 250.8,170.3 252.2,170.8 253.6,171.3 255.0,171.9 256.4,172.4 257.8,172.9 259.2,173.4 260.6,173.9 262.0,174.5 263.4,175.0 264.8,175.5 266.2,176.0 267.6,176.5 269.0,177.0 270.4,177.5 271.8,177.9 273.2,178.4 274.6,178.9 276.0,179.4 277.4,179.9 278.8,180.3 280.2,180.8 281.6,181.3 283.0,181.7 284.4,182.2 285.8,182.6 287.2,183.1 288.6,183.5 290.0,184.0 291.4,184.4 292.8,184.9 294.2,185.3 295.6,185.7 297.0,186.2 298.4,186.6 299.8,187.0 301.2,187.4 302.6,187.9 304.0,188.3 305.4,188.7 306.8,189.1 308.2,189.5 309.6,189.9 311.0,190.3 312.4,190.7 313.8,191.1 315.2,191.5 316.6,191.9 318.0,192.3 319.4,192.7 320.8,193.0 322.2,193.4 323.6,193.8 325.0,194.2 326.4,194.5 327.8,194.9 329.2,195.3 330.6,195.6 332.0,196.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><circle cx=\"52.0\" cy=\"40.0\" r=\"4.5\" fill=\"#c2410c\"/><circle cx=\"192.0\" cy=\"144.0\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"151.2\" y=\"124.0\" width=\"36.8\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"184.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">50 %</text><text x=\"342.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-style=\"italic\">timmar</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\" font-style=\"italic\">mängd (%)</text></svg></span><p>Med hur många procent minskar mängden per timme?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x^4=0{,}5\\]</div></li><li><div class=\"facit-matte\">\\[x=0{,}5^{1/4}\\approx0{,}8409\\]</div></li><li><div class=\"facit-matte\">\\[1-0{,}8409\\approx0{,}159\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,9 % per timme.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halvering ger faktorn 0,5 på fyra timmar</p><div class=\"facit-matte\">\\[x^4=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Fjärde roten</p><div class=\"facit-matte\">\\[x=0{,}5^{1/4}\\approx0{,}8409\\]</div></li><li><p class=\"facit-rubrik\">Minskningen per timme</p><div class=\"facit-matte\">\\[1-0{,}8409\\approx15{,}9\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,9 % per timme</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "formaga": [
       "procedur",
@@ -157852,9 +157933,11 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "ledtrad": "<p>Halvering betyder faktorn 0,5. Ställ upp \\(x^4=0{,}5\\).</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
-    "rättSvar": 15.9104,
-    "tolerans": 0.06
+    "svarFormat": "numeriskt",
+    "rättSvar": 15.91035847462855,
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.627",
@@ -157867,7 +157950,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En fond ökade totalt med 33,1 % på tre år, med samma procentuella ökning varje år. Vilken ekvation ger förändringsfaktorn \\(x\\) per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En ökning med 33,1 % ger totalfaktorn 1,331, och den årliga faktorn används tre gånger.</p></li><li><div class=\"facit-matte\">\\[x^3=1{,}331\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3=1{,}331\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 33,1 % ger den totala faktorn 1,331</p><div class=\"facit-matte\">\\[1+0{,}331=1{,}331\\]</div><p>Talet 33,1 är procentsatsen, inte faktorn.</p></li><li><p class=\"facit-rubrik\">Den årliga faktorn multipliceras tre gånger</p><div class=\"facit-matte\">\\[x\\cdot x\\cdot x=x^3=1{,}331\\]</div><p>Därför är \\(3x\\) och \\(x+3\\) fel: faktorn multipliceras med sig själv, inte med 3, och faktorer adderas inte.</p></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(1{,}1^3=1{,}331\\), så fonden ökade 10 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3=1{,}331\\)</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "formaga": [
       "begrepp"
@@ -157878,7 +157961,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Hur många gånger multipliceras startvärdet med \\(x\\)?</p>",
+    "ledtrad": "<p>Vilken faktor motsvarar en ökning med 33,1 %? Hur många gånger används den årliga faktorn?</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -157903,7 +157986,9 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Förändringsfaktorer multipliceras."
       }
-    ]
+    ],
+    "visaAlternativ": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.628",
@@ -157916,7 +158001,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett kubformat akvarium ska rymma 125 liter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"260\" height=\"220\" viewBox=\"0 0 260 220\" role=\"img\" aria-label=\"Kubformat akvarium med volymen 125 liter och okänd kantlängd.\"><title>Kubformat akvarium med volymen 125 liter och okänd kantlängd.</title><rect x=\"1\" y=\"1\" width=\"258\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"50,60 170,60 220,20 100,20\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"170,180 220,140 220,20 170,60\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"50,180 170,180 170,60 50,60\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"47.5\" y=\"112.0\" width=\"125.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"110.0\" y=\"126.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">V = 125 liter</text><rect x=\"86.5\" y=\"192.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"110.0\" y=\"204.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">s = ?</text></svg></span><p>Hur lång ska en kant vara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[125\\ \\text{liter}=125\\ \\mathrm{dm^3}\\]</div></li><li><div class=\"facit-matte\">\\[s=\\sqrt[3]{125}=5\\ \\mathrm{dm}=50\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En liter är en kubikdecimeter</p><div class=\"facit-matte\">\\[125\\ \\text{liter}=125\\ \\mathrm{dm^3}\\]</div></li><li><p class=\"facit-rubrik\">Kubens volym: \\(s^3=125\\)</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{125}=5\\ \\mathrm{dm}\\]</div></li><li><p class=\"facit-rubrik\">Från dm till cm</p><div class=\"facit-matte\">\\[5\\ \\mathrm{dm}=50\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 cm</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "formaga": [
       "procedur"
@@ -157932,7 +158017,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 50,
     "tolerans": 0,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.629",
@@ -157945,7 +158031,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationen \\(x^{1/3}=4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^{1/3}=\\sqrt[3]x\\): upphöj båda leden till 3</p><div class=\"facit-matte\">\\[x=4^3=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=64\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^{1/3}\\) är tredje roten ur x</p><div class=\"facit-matte\">\\[\\sqrt[3]{x}=4\\]</div></li><li><p class=\"facit-rubrik\">Upphöj båda leden till 3</p><div class=\"facit-matte\">\\[x=4^3=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=64\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "formaga": [
       "procedur"
@@ -157960,7 +158046,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 64,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.630",
@@ -157973,7 +158060,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationen \\((x-4)^4=625\\), där \\(x&gt;4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensekvation: \\(x^n=a\\) ger \\(x=a^{1/n}=\\sqrt[n]a\\)</p><div class=\"facit-matte\">\\[x-4=\\sqrt[4]{625}=5\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positiv fjärderot, eftersom \\(x\\gt4\\)</p><p>Då är \\(x-4\\gt0\\).</p><div class=\"facit-matte\">\\[x-4=\\sqrt[4]{625}=5\\]</div></li><li><p class=\"facit-rubrik\">Lös ut x</p><div class=\"facit-matte\">\\[x=5+4=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\)</p></div>",
     "familj": "Lösa potensekvationer",
     "formaga": [
       "procedur"
@@ -157988,7 +158075,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 9,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.631",
@@ -158002,7 +158090,7 @@ window.BANKMA1 = [
     "poang": "0/1/1",
     "t": "<p>Ett sparkonto växte från 20 000 kr till 25 000 kr på 4 år, med samma räntesats varje år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"280\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Linjediagram: saldot går från 20 000 kr till 25 000 kr på 4 år.\"><title>Linjediagram: saldot går från 20 000 kr till 25 000 kr på 4 år.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"372.0\" y2=\"225.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">18 000</text><line x1=\"62.0\" y1=\"178.8\" x2=\"372.0\" y2=\"178.8\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"182.8\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">20 000</text><line x1=\"62.0\" y1=\"132.5\" x2=\"372.0\" y2=\"132.5\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"136.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">22 000</text><line x1=\"62.0\" y1=\"86.2\" x2=\"372.0\" y2=\"86.2\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"90.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">24 000</text><line x1=\"62.0\" y1=\"40.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">26 000</text><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"62.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"139.5\" y1=\"225.0\" x2=\"139.5\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"139.5\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"217.0\" y1=\"225.0\" x2=\"217.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"217.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"294.5\" y1=\"225.0\" x2=\"294.5\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"294.5\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"372.0\" y1=\"225.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"372.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"62.0\" y1=\"225.0\" x2=\"380.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"62.0,178.8 139.5,152.2 217.0,124.2 294.5,94.5 372.0,63.1\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\"/><circle cx=\"62.0\" cy=\"178.8\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"66.0\" y=\"189.8\" width=\"51.2\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.16\" x=\"70.0\" y=\"200.8\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">20 000</text><circle cx=\"139.5\" cy=\"152.2\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"217.0\" cy=\"124.2\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"294.5\" cy=\"94.5\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"372.0\" cy=\"63.1\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"316.8\" y=\"42.1\" width=\"51.2\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.16\" x=\"364.0\" y=\"53.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">25 000</text><text font-size=\"14.32\" x=\"372.0\" y=\"261.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">år</text><text font-size=\"14.32\" x=\"58.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#5b6773\">saldo (kr)</text></svg></span><p>Vilken var räntesatsen per år?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[x^4=\\frac{25\\,000}{20\\,000}=1{,}25\\]</div></li><li><div class=\"facit-matte\">\\[x=1{,}25^{1/4}\\approx1{,}0574\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,7 % per år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvation med förändringsfaktorn \\(x\\)</p><div class=\"facit-matte\">\\[20\\,000\\cdot x^4=25\\,000\\]</div></li><li><p class=\"facit-rubrik\">Fjärde roten</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^4=1{,}25\\\\&x=1{,}25^{1/4}\\approx1{,}0574\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Räntesatsen</p><div class=\"facit-matte\">\\[1{,}0574-1\\approx5{,}7\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,7 % per år</p></div>",
     "familj": "Potensekvationer i tillämpningar",
     "formaga": [
       "problemlösning"
@@ -158015,9 +158103,11 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "ledtrad": "<p>Ställ upp en potensekvation för förändringsfaktorn.</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
-    "rättSvar": 5.7371,
-    "tolerans": 0.06
+    "svarFormat": "numeriskt",
+    "rättSvar": 5.737126344056409,
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.600",

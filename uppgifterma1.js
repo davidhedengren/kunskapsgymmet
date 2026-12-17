@@ -125813,9 +125813,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Material kostar 780 kr och arbetet 1 250 kr. En administrationsavgift är 6 % av summan av material och arbete.</p>\n<p>a) Bestäm summan före avgiften. Svara i kr.<br>b) Bestäm administrationsavgiften.<br>c) Bestäm totalkostnaden.</p>",
-    "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>780+1 250 = <strong>2 030 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>6 % av 2 030 är 0,06·2 030 = <strong>121,80 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2 030+121,80 = <strong>2 151,80 kr</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>På en faktura från en låssmed kostar materialet 780 kr och arbetet 1 250 kr. Dessutom tillkommer en administrationsavgift på 6 % av summan av material och arbete.</p><p>a) Vad kostar material och arbete tillsammans?<br>b) Hur stor är administrationsavgiften?<br>c) Vad blir totalkostnaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Material och arbete tillsammans</p><div class=\"facit-matte\">\\[780+1\\,250=2\\,030\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 030 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avgiften räknas på summan av material och arbete</p><div class=\"facit-matte\">\\[780+1\\,250=2\\,030\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">6 % av 2 030 kr</p><div class=\"facit-matte\">\\[0{,}06\\cdot2\\,030=121{,}80\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 121,80 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av material och arbete</p><div class=\"facit-matte\">\\[780+1\\,250=2\\,030\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till avgiften på 6 %</p><div class=\"facit-matte\">\\[0{,}06\\cdot2\\,030=121{,}80\\text{ kr}\\]</div><div class=\"facit-matte\">\\[2\\,030+121{,}80=2\\,151{,}80\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 151,80 kr</p></div></div></div></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
@@ -125826,9 +125825,9 @@ window.BANKMA1 = [
       2151.8
     ],
     "tolerans": [
-      0,
-      0.005,
-      0.005
+      1e-09,
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -125840,10 +125839,11 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "spel": true,
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
-        "t": "<p>Material kostar 780 kr och arbetet 1 250 kr.</p><p>Vad kostar material och arbete tillsammans? Svara i kr.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>780+1 250 = <strong>2 030 kr</strong>.</p></li></ol></div>",
+        "t": "<p>På en faktura från en låssmed kostar materialet 780 kr och arbetet 1 250 kr. Dessutom tillkommer en administrationsavgift på 6 % av summan av material och arbete.</p><p>Vad kostar material och arbete tillsammans?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Material och arbete tillsammans</p><div class=\"facit-matte\">\\[780+1\\,250=2\\,030\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 030 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Addera kostnaden för material och arbete.</p>",
@@ -125852,9 +125852,8 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Material kostar 780 kr och arbetet 1 250 kr. En administrationsavgift är 6 % av summan av material och arbete.</p><p>Bestäm administrationsavgiften.</p>",
-        "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>6 % av 2 030 är 0,06·2 030 = <strong>121,80 kr</strong>.</p></li></ol></div>",
+        "t": "<p>På en faktura från en låssmed kostar materialet 780 kr och arbetet 1 250 kr. Dessutom tillkommer en administrationsavgift på 6 % av summan av material och arbete.</p><p>Hur stor är administrationsavgiften?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avgiften räknas på summan av material och arbete</p><div class=\"facit-matte\">\\[780+1\\,250=2\\,030\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">6 % av 2 030 kr</p><div class=\"facit-matte\">\\[0{,}06\\cdot2\\,030=121{,}80\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 121,80 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Räkna ut 6 % av materialets och arbetets sammanlagda kostnad.</p>",
@@ -125863,15 +125862,15 @@ window.BANKMA1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Material kostar 780 kr och arbetet 1 250 kr. En administrationsavgift är 6 % av summan av material och arbete.</p><p>Bestäm totalkostnaden.</p>",
-        "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2 030+121,80 = <strong>2 151,80 kr</strong>.</p></li></ol></div>",
+        "t": "<p>På en faktura från en låssmed kostar materialet 780 kr och arbetet 1 250 kr. Dessutom tillkommer en administrationsavgift på 6 % av summan av material och arbete.</p><p>Vad blir totalkostnaden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan av material och arbete</p><div class=\"facit-matte\">\\[780+1\\,250=2\\,030\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till avgiften på 6 %</p><div class=\"facit-matte\">\\[0{,}06\\cdot2\\,030=121{,}80\\text{ kr}\\]</div><div class=\"facit-matte\">\\[2\\,030+121{,}80=2\\,151{,}80\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 151,80 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Räkna ut avgiften och lägg den till materialets och arbetets kostnad.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
-      }],
+      }
+    ],
     "familjTidigare": [
       "Kostnadsberäkningar"
     ],
@@ -125884,7 +125883,8 @@ window.BANKMA1 = [
       "numeriskt",
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.08",
@@ -126439,14 +126439,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Företag A tar 950 kr i startavgift och 410 kr per timme. Företag B tar 520 kr per timme och ingen startavgift. Efter hur många timmar kostar de lika mycket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Företagens kostnader är \\(A(t)=950+410t\\) och \\(B(t)=520t\\).</p></li><li><p>Sätt dem lika:</p><div class=\"facit-matte\">\\[950+410t=520t\\Rightarrow950=110t\\Rightarrow t\\approx8{,}64\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 8,64 timmar kostar de lika.</p></div>",
+    "t": "<p>Firma A tar 950 kr i framkörningsavgift och 410 kr per timme. Firma B tar 520 kr per timme och ingen framkörningsavgift. Efter hur många timmar kostar de lika mycket?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad för varje firma efter t timmar</p><div class=\"facit-matte\">\\[A=950+410t\\]</div><div class=\"facit-matte\">\\[B=520t\\]</div></li><li><p class=\"facit-rubrik\">Sätt kostnaderna lika</p><div class=\"facit-matte\">\\[950+410t=520t\\]</div><div class=\"facit-matte\">\\[950=110t\\]</div></li><li><p class=\"facit-rubrik\">Dela med 110</p><div class=\"facit-matte\">\\[t=\\frac{950}{110}\\approx8{,}64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter ungefär 8,6 timmar.</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "8.64",
-    "tolerans": 0.01,
+    "rättSvar": 8.636363636363637,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -126458,7 +126458,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "h",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.20",
@@ -126469,25 +126472,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Material kostar 160 kr/m². Vad kostar 14,5 m²?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[14{,}5\\cdot160=2\\,320\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 320 kr</p></div>",
+    "t": "<p>Klinker kostar 160 kr/m². Vad kostar 14,5 m² klinker?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad = area · pris per m²</p><div class=\"facit-matte\">\\[14{,}5\\cdot160=2\\,320\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 320 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "2320",
-    "tolerans": null,
+    "rättSvar": 2320,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Multiplicera area med pris per kvadratmeter.</p>",
+    "ledtrad": "<p>Varje kvadratmeter kostar 160 kr. Hur många kvadratmeter köps?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.21",
@@ -127193,8 +127199,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Ett arbete tar 4,5 timmar. Timpriset är 640 kr och materialet kostar 2 350 kr. Priserna är angivna utan moms.</p><p>a) Beräkna kostnaden utan moms.<br>b) Momsen är 25 %. Vad blir priset inklusive moms?<br>c) Kunden har fått en offert på 6 000 kr inklusive moms. Räcker offerten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>4,5·640+2 350 = <strong>5 230 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>5 230·1,25 = <strong>6 537,50 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nej</strong>.</p></li><li><p>Priset överstiger 6 000 kr med 537,50 kr.</p></li></ol></div></div></div>",
+    "t": "<p>En målare arbetar 4,5 timmar. Timpriset är 640 kr och materialet kostar 2 350 kr. Priserna är utan moms.</p><p>a) Vad kostar arbetet utan moms?<br>b) Momsen är 25 %. Vad blir priset med moms?<br>c) Kunden har räknat med att det ska kosta högst 6 000 kr med moms. Räcker det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad = timmar · timpris</p><div class=\"facit-matte\">\\[4{,}5\\cdot640=2\\,880\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till materialet</p><div class=\"facit-matte\">\\[2\\,880+2\\,350=5\\,230\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 230 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris utan moms</p><div class=\"facit-matte\">\\[4{,}5\\cdot640+2\\,350=5\\,230\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">25 % moms: multiplicera med 1,25</p><div class=\"facit-matte\">\\[5\\,230\\cdot1{,}25=6\\,537{,}50\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 537,50 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset med moms</p><div class=\"facit-matte\">\\[(4{,}5\\cdot640+2\\,350)\\cdot1{,}25\\]</div><div class=\"facit-matte\">\\[=6\\,537{,}50\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med offerten</p><p>6 537,50 kr är 537,50 kr mer än 6 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, det fattas 537,50 kr.</p></div></div></div></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
@@ -127218,38 +127224,39 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett arbete tar 4,5 timmar. Timpriset är 640 kr och materialet kostar 2 350 kr. Priserna är angivna utan moms.</p><p>Beräkna kostnaden utan moms.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>4,5·640+2 350 = <strong>5 230 kr</strong>.</p></li></ol></div>",
+        "t": "<p>En målare arbetar 4,5 timmar. Timpriset är 640 kr och materialet kostar 2 350 kr. Priserna är utan moms.</p><p>Vad kostar arbetet utan moms?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad = timmar · timpris</p><div class=\"facit-matte\">\\[4{,}5\\cdot640=2\\,880\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till materialet</p><div class=\"facit-matte\">\\[2\\,880+2\\,350=5\\,230\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 230 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna först arbetskostnad + material utan moms. Lägg därefter på 25 % moms på hela summan.</p>",
+        "ledtrad": "<p>Räkna ut vad timmarna kostar och lägg till materialet.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Ett arbete tar 4,5 timmar. Timpriset är 640 kr och materialet kostar 2 350 kr. Priserna är angivna utan moms.</p><p>Momsen är 25 %. Vad blir priset inklusive moms?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>5 230·1,25 = <strong>6 537,50 kr</strong>.</p></li></ol></div>",
+        "t": "<p>En målare arbetar 4,5 timmar. Timpriset är 640 kr och materialet kostar 2 350 kr. Priserna är utan moms.</p><p>Momsen är 25 %. Vad blir priset med moms?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris utan moms</p><div class=\"facit-matte\">\\[4{,}5\\cdot640+2\\,350=5\\,230\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">25 % moms: multiplicera med 1,25</p><div class=\"facit-matte\">\\[5\\,230\\cdot1{,}25=6\\,537{,}50\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 537,50 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna först arbetskostnad + material utan moms. Lägg därefter på 25 % moms på hela summan.</p>",
+        "ledtrad": "<p>Momsen läggs på hela summan av arbete och material.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Ett arbete tar 4,5 timmar. Timpriset är 640 kr och materialet kostar 2 350 kr. Priserna är angivna utan moms.</p><p>Kunden har fått en offert på 6 000 kr inklusive moms. Räcker offerten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nej</strong>.</p></li><li><p>Priset överstiger 6 000 kr med 537,50 kr.</p></li></ol></div>",
+        "t": "<p>En målare arbetar 4,5 timmar. Timpriset är 640 kr och materialet kostar 2 350 kr. Priserna är utan moms.</p><p>Kunden har räknat med att det ska kosta högst 6 000 kr med moms. Räcker det?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset med moms</p><div class=\"facit-matte\">\\[(4{,}5\\cdot640+2\\,350)\\cdot1{,}25\\]</div><div class=\"facit-matte\">\\[=6\\,537{,}50\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med offerten</p><p>6 537,50 kr är 537,50 kr mer än 6 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, det fattas 537,50 kr.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Räkna först arbetskostnad + material utan moms. Lägg därefter på 25 % moms på hela summan.</p>",
+        "ledtrad": "<p>Räkna ut priset med moms och jämför med 6 000 kr.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.32",
@@ -128775,14 +128782,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>12 delar kostar 38 kr styck. Vad blir kostnaden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[12\\cdot38=456\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 456 kr</p></div>",
+    "t": "<p>En fotbollsklubb köper 12 tennisbollar för 38 kr styck. Vad kostar bollarna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad = antal · pris per boll</p><div class=\"facit-matte\">\\[12\\cdot38=456\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 456 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "456",
-    "tolerans": null,
+    "rättSvar": 456,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -128793,7 +128800,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.71",
@@ -128804,14 +128814,14 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En sats har fast startkostnad 1800 kr och rörlig kostnad 72 kr per producerad enhet. I genomsnitt kasseras 6 %, så 94 % kan säljas. Den genomsnittliga kostnaden per säljbar enhet ska vara högst 90 kr.</p><p>Hur många enheter måste minst produceras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produceras n enheter blir kostnaden 1 800+72n, men bara 0,94n enheter kan säljas.</p></li><li><p>Kravet blir (1800+72n)/(0,94n) ≤ 90.</p></li><li><p>1800+72n ≤ 84,6n ⇒ 1800 ≤ 12,6n ⇒ n ≥ 142,857...</p></li><li><p>Antalet måste vara helt, alltså minst <strong>143 enheter</strong>.</p></li></ol></div>",
+    "t": "<p><p>Ett bageri bakar tårtor. Varje omgång har en fast kostnad på 1 800 kr, och varje tårta kostar 72 kr i råvaror. I genomsnitt blir 6 % av tårtorna fel och kan inte säljas. Kostnaden per tårta som säljs får vara högst 90 kr.</p><p>Hur många tårtor måste bakas, minst?</p></p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad och antal tårtor som kan säljas</p><p>Om \\(n\\) tårtor bakas blir kostnaden \\(1\\,800+72n\\) kr, men bara \\(0{,}94n\\) kan säljas.</p></li><li><p class=\"facit-rubrik\">Kostnaden per såld tårta får vara högst 90 kr</p><div class=\"facit-matte\">\\[\\frac{1\\,800+72n}{0{,}94n}\\le90\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera båda leden med 0,94n</p><div class=\"facit-matte\">\\[1\\,800+72n\\le84{,}6n\\]</div><div class=\"facit-matte\">\\[1\\,800\\le12{,}6n\\]</div><div class=\"facit-matte\">\\[n\\ge\\frac{1\\,800}{12{,}6}\\approx142{,}9\\]</div></li><li><p class=\"facit-rubrik\">Avrunda uppåt till ett helt antal</p><p>142 tårtor räcker inte, så det behövs minst 143.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minst 143 tårtor.</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "143",
-    "tolerans": null,
+    "rättSvar": 143,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "modellering",
@@ -128823,7 +128833,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "tårtor",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.72",
@@ -129406,17 +129419,20 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En vara kostar 4 200 kr. Du får 8 % rabatt.</p><p>a) Hur många kronor är rabatten?<br>b) Vad kostar varan efter rabatten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Procent av ett tal: \\(\\text{andel i decimalform}\\cdot\\text{det hela}\\)</p><div class=\"facit-matte\">\\[0{,}08\\cdot4\\,200=336\\]</div></li><li><p class=\"facit-rubrik\">b) Pris minus rabatt</p><div class=\"facit-matte\">\\[4\\,200-336=3\\,864\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 336 kr b) 3 864 kr</p></div>",
+    "t": "<p>En tvättmaskin kostar 4 200 kr. Du får 8 % rabatt.</p><p>a) Hur många kronor är rabatten?<br>b) Vad kostar tvättmaskinen efter rabatten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % av 4 200 kr</p><div class=\"facit-matte\">\\[0{,}08\\cdot4\\,200=336\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 336 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rabatten i kronor</p><div class=\"facit-matte\">\\[0{,}08\\cdot4\\,200=336\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort rabatten från priset</p><div class=\"facit-matte\">\\[4\\,200-336=3\\,864\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 864 kr</p></div></div></div></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "336",
-      "3864"
+      336,
+      3864
     ],
-    "tolerans": null,
+    "tolerans": [
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -129430,28 +129446,37 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En vara kostar 4 200 kr. Du får 8 % rabatt.</p><p>Hur många kronor är rabatten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent av ett tal: \\(\\text{andel i decimalform}\\cdot\\text{det hela}\\)</p><div class=\"facit-matte\">\\[0{,}08\\cdot4\\,200=336\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 336 kr</p></div>",
+        "t": "<p>En tvättmaskin kostar 4 200 kr. Du får 8 % rabatt.</p><p>Hur många kronor är rabatten?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % av 4 200 kr</p><div class=\"facit-matte\">\\[0{,}08\\cdot4\\,200=336\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 336 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna först 8 % av ursprungspriset och subtrahera sedan rabatten.</p>",
+        "ledtrad": "<p>Räkna ut 8 % av 4 200 kr.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En vara kostar 4 200 kr. Du får 8 % rabatt.</p><p>Vad kostar varan efter rabatten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris minus rabatt</p><div class=\"facit-matte\">\\[4\\,200-336=3\\,864\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 864 kr</p></div>",
+        "t": "<p>En tvättmaskin kostar 4 200 kr. Du får 8 % rabatt.</p><p>Vad kostar tvättmaskinen efter rabatten?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rabatten i kronor</p><div class=\"facit-matte\">\\[0{,}08\\cdot4\\,200=336\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort rabatten från priset</p><div class=\"facit-matte\">\\[4\\,200-336=3\\,864\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 864 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna först 8 % av ursprungspriset och subtrahera sedan rabatten.</p>",
+        "ledtrad": "<p>Dra bort rabatten från det ordinarie priset.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.85",
@@ -132944,14 +132969,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Ett golv har arean 46 m². Golvmaterialet kostar 285 kr per m². Du köper 7 % extra material för spill. Frakten kostar 650 kr.</p><p>Vad blir den totala kostnaden?</p>",
-    "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Med spill behövs</p><div class=\"facit-matte\">\\[46\\cdot 1{,}07=49{,}22\\, \\mathrm{m^2}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Materialet kostar</p><div class=\"facit-matte\">\\[49{,}22\\cdot 285=14\\,027{,}70 k r\\]</div></div></li><li><p>Med frakt blir totalen <strong>14 677,70 kr</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Golvmaterial med 7 % spill</p><div class=\"facit-matte\">\\[46\\cdot1{,}07=49{,}22\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Materialets pris</p><div class=\"facit-matte\">\\[49{,}22\\cdot285=14\\,027{,}70\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till frakten</p><div class=\"facit-matte\">\\[14\\,027{,}70+650=14\\,677{,}70\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 677,70 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 14677.700000000003,
-    "tolerans": 0.005,
+    "rättSvar": 14677.7,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -132964,7 +132988,8 @@ window.BANKMA1 = [
       "Kostnadsberäkningar"
     ],
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.163",
@@ -132975,14 +133000,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du beställer 18 varor som kostar 42 kr styck. Frakten kostar 295 kr.</p><p>Vad kostar beställningen inklusive frakt? Svara i kr.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalkostnad: summera alla delkostnader</p><div class=\"facit-matte\">\\[18\\cdot42+295=756+295=1\\,051\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 051 kr</p></div>",
+    "t": "<p>En idrottsförening beställer 18 vattenflaskor med tryck för 42 kr styck. Frakten kostar 295 kr. Vad kostar beställningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flaskornas pris</p><div class=\"facit-matte\">\\[18\\cdot42=756\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till frakten</p><div class=\"facit-matte\">\\[756+295=1\\,051\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 051 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "1051",
-    "tolerans": null,
+    "rättSvar": 1051,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -132995,7 +133020,8 @@ window.BANKMA1 = [
       "Kostnadsberäkningar"
     ],
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.164",
@@ -133006,8 +133032,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Två offerter gäller samma arbete. Materialets självkostnad \\(M\\) ligger mellan 5000 och 8000 kr.</p><p>A: 1200 kr start + 395 kr/h + M.<br>B: 480 kr/h + 12 % påslag på M.</p><p>a) Härled villkoret för att A ska vara billigare.<br>b) Hur lång arbetstid krävs för att A ska vara garanterat billigare oavsett M i intervallet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A kostar 1200+395t+M och B kostar 480t+1,12M.</p></li><li><p>A är billigare när 1200+395t+M &lt; 480t+1,12M, alltså när <strong>1200 &lt; 85t+0,12M</strong>.</p></li><li><p>För att A ska vara garanterat billigare för alla M mellan 5 000 och 8 000 måste villkoret klara det minst gynnsamma M, här M=5 000:</p></li><li><p>1200 &lt; 85t+600 ⇒ t &gt; 600/85 ≈ <strong>7,06 h</strong>.</p></li></ol></div>",
+    "t": "<p><p>En kund får två offerter på samma badrumsrenovering. Materialet kostar firman \\(M\\) kr, där \\(M\\) ligger mellan 5 000 och 8 000 kr. Arbetet tar \\(t\\) timmar.</p><p>A: 1 200 kr i startavgift + 395 kr/h + \\(M\\)<br>B: 480 kr/h + \\(M\\) med 12 % påslag</p><p>a) Ställ upp en olikhet som visar när A är billigare.<br>b) Hur lång måste arbetstiden vara för att A säkert ska vara billigare, oavsett vad \\(M\\) är?</p></p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad för varje offert</p><div class=\"facit-matte\">\\[A=1\\,200+395t+M\\]</div><div class=\"facit-matte\">\\[B=480t+1{,}12M\\]</div></li><li><p class=\"facit-rubrik\">a) A är billigare när A &lt; B</p><div class=\"facit-matte\">\\[1\\,200+395t+M\\lt480t+1{,}12M\\]</div><div class=\"facit-matte\">\\[1\\,200\\lt85t+0{,}12M\\]</div></li><li><p class=\"facit-rubrik\">b) Det svåraste fallet är det minsta M</p><p>Högerledet blir minst när M = 5 000. Klarar olikheten det fallet, klarar den alla M i intervallet.</p><div class=\"facit-matte\">\\[1\\,200\\lt85t+600\\]</div><div class=\"facit-matte\">\\[t\\gt\\frac{600}{85}\\approx7{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) A är billigare när \\(1\\,200\\lt85t+0{,}12M\\).  b) Arbetet måste ta mer än ungefär 7,1 timmar.</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
@@ -133026,7 +133052,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.165",
@@ -133037,19 +133064,19 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett jobb kräver 6,5 arbetstimmar à 520 kr och material för 1 850 kr. Vad blir totalkostnaden?</p><p>Svara i kr.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Arbetet kostar</p><div class=\"facit-matte\">\\[6{,}5\\cdot 520=3\\,380 k r\\]</div></div></li><li><p>Med material blir totalen 3 380+1 850 = <strong>5 230 kr</strong>.</p></li></ol></div>",
+    "t": "<p>En golvslipare arbetar 5,5 timmar för 520 kr i timmen och använder material för 1 850 kr. Vad blir totalkostnaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad = timmar · timpris</p><div class=\"facit-matte\">\\[5{,}5\\cdot520=2\\,860\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till materialet</p><div class=\"facit-matte\">\\[2\\,860+1\\,850=4\\,710\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 710 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "5230",
-    "tolerans": null,
+    "rättSvar": 4710,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Multiplicera timmar med timpris och lägg sedan till materialkostnaden.</p>",
+    "ledtrad": "<p>Räkna ut vad arbetstimmarna kostar och lägg sedan till materialet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -133057,7 +133084,8 @@ window.BANKMA1 = [
       "Kostnadsberäkningar"
     ],
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.166",
@@ -133068,8 +133096,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En fastighetsägare jämför två uppvärmningsalternativ.</p><p><strong>A:</strong> ingen installation, 18 000 kr/år i drift.<br><strong>B:</strong> installation 120 000 kr, 6 000 kr/år i drift.</p><p>a) Vilket modellpar är korrekt?<br>A. A(x)=18 000x och B(x)=120 000+6 000x<br>B. A(x)=18 000+ x och B(x)=120 000·6 000x<br>C. A(x)=120 000+18 000x och B(x)=6 000x<br>D. A(x)=18 000x och B(x)=120 000x+6 000</p><p>b) Efter hur många år är totalkostnaderna lika?<br>c) Hur mycket billigare är B efter 15 år? Räkna med oförändrade priser.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>A</strong>: A(x)=18 000x och B(x)=120 000+6 000x.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>18 000x = 120 000+6 000x ⇒ 12 000x=120 000 ⇒ <strong>x=10 år</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">A(15)=270 000 och</p><div class=\"facit-matte\">\\[B \\left(15\\right)=210\\,000\\]</div></div></li><li><p>B är <strong>60 000 kr billigare</strong>.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Modellen bygger på antagandet att årliga kostnader är oförändrade.</p></li></ol></div>",
+    "t": "<p>En fastighetsägare jämför två sätt att värma upp ett hus under \\(x\\) år.</p><p><strong>Panna:</strong> ingen installation, 18 000 kr/år i drift.<br><strong>Bergvärme:</strong> installation 120 000 kr, 6 000 kr/år i drift.</p><p>a) Vilka modeller beskriver den totala kostnaden \\(P(x)\\) för pannan och \\(B(x)\\) för bergvärmen?</p><p>A. \\(P(x)=18\\,000x\\) och \\(B(x)=120\\,000+6\\,000x\\)<br>B. \\(P(x)=18\\,000+x\\) och \\(B(x)=120\\,000\\cdot6\\,000x\\)<br>C. \\(P(x)=120\\,000+18\\,000x\\) och \\(B(x)=6\\,000x\\)<br>D. \\(P(x)=18\\,000x\\) och \\(B(x)=120\\,000x+6\\,000\\)</p><p>b) Efter hur många år är de totala kostnaderna lika?<br>c) Hur mycket billigare är bergvärmen efter 15 år? Räkna med oförändrade priser.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Installationen är startvärdet, driftkostnaden per år är lutningen</p><div class=\"facit-matte\">\\[P(x)=18\\,000x\\]</div><div class=\"facit-matte\">\\[B(x)=120\\,000+6\\,000x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt kostnaderna lika</p><div class=\"facit-matte\">\\[18\\,000x=120\\,000+6\\,000x\\]</div><div class=\"facit-matte\">\\[12\\,000x=120\\,000\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 år</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaderna efter 15 år</p><div class=\"facit-matte\">\\[P(15)=18\\,000\\cdot15=270\\,000\\]</div><div class=\"facit-matte\">\\[B(15)=120\\,000+6\\,000\\cdot15\\]</div><div class=\"facit-matte\">\\[=210\\,000\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[270\\,000-210\\,000=60\\,000\\text{ kr}\\]</div><p>Modellen förutsätter att driftkostnaderna inte ändras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 000 kr</p></div></div></div></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
@@ -133079,7 +133107,11 @@ window.BANKMA1 = [
       10,
       60000
     ],
-    "tolerans": null,
+    "tolerans": [
+      null,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -133104,38 +133136,44 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En fastighetsägare jämför två uppvärmningsalternativ.</p><p><strong>A:</strong> ingen installation, 18 000 kr/år i drift.<br><strong>B:</strong> installation 120 000 kr, 6 000 kr/år i drift.</p><p>Vilket modellpar är korrekt?<br>A. A(x)=18 000x och B(x)=120 000+6 000x<br>B. A(x)=18 000+ x och B(x)=120 000·6 000x<br>C. A(x)=120 000+18 000x och B(x)=6 000x<br>D. A(x)=18 000x och B(x)=120 000x+6 000</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>A</strong>: A(x)=18 000x och B(x)=120 000+6 000x.</p></li></ol></div>",
+        "t": "<p>En fastighetsägare jämför två sätt att värma upp ett hus under \\(x\\) år.</p><p><strong>Panna:</strong> ingen installation, 18 000 kr/år i drift.<br><strong>Bergvärme:</strong> installation 120 000 kr, 6 000 kr/år i drift.</p><p>Vilka modeller beskriver den totala kostnaden \\(P(x)\\) för pannan och \\(B(x)\\) för bergvärmen?</p><p>A. \\(P(x)=18\\,000x\\) och \\(B(x)=120\\,000+6\\,000x\\)<br>B. \\(P(x)=18\\,000+x\\) och \\(B(x)=120\\,000\\cdot6\\,000x\\)<br>C. \\(P(x)=120\\,000+18\\,000x\\) och \\(B(x)=6\\,000x\\)<br>D. \\(P(x)=18\\,000x\\) och \\(B(x)=120\\,000x+6\\,000\\)</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Installationen är startvärdet, driftkostnaden per år är lutningen</p><div class=\"facit-matte\">\\[P(x)=18\\,000x\\]</div><div class=\"facit-matte\">\\[B(x)=120\\,000+6\\,000x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>En fast installationskostnad är modellens startvärde. Den årliga driftkostnaden är lutningen.</p>",
+        "ledtrad": "<p>Vilken kostnad finns redan år 0, och vilken växer för varje år?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En fastighetsägare jämför två uppvärmningsalternativ.</p><p><strong>A:</strong> ingen installation, 18 000 kr/år i drift.<br><strong>B:</strong> installation 120 000 kr, 6 000 kr/år i drift.</p><p>Efter hur många år är totalkostnaderna lika?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>18 000x = 120 000+6 000x ⇒ 12 000x=120 000 ⇒ <strong>x=10 år</strong>.</p></li></ol></div>",
+        "t": "<p>En fastighetsägare jämför två sätt att värma upp ett hus under \\(x\\) år.</p><p><strong>Panna:</strong> ingen installation, 18 000 kr/år i drift.<br><strong>Bergvärme:</strong> installation 120 000 kr, 6 000 kr/år i drift.</p><p>Efter hur många år är de totala kostnaderna lika?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt kostnaderna lika</p><div class=\"facit-matte\">\\[18\\,000x=120\\,000+6\\,000x\\]</div><div class=\"facit-matte\">\\[12\\,000x=120\\,000\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 år</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>En fast installationskostnad är modellens startvärde. Den årliga driftkostnaden är lutningen.</p>",
+        "ledtrad": "<p>Sätt \\(P(x)=B(x)\\) och lös ut \\(x\\).</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>En fastighetsägare jämför två uppvärmningsalternativ.</p><p><strong>A:</strong> ingen installation, 18 000 kr/år i drift.<br><strong>B:</strong> installation 120 000 kr, 6 000 kr/år i drift.</p><p>Hur mycket billigare är B efter 15 år? Räkna med oförändrade priser.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">A(15)=270 000 och</p><div class=\"facit-matte\">\\[B \\left(15\\right)=210\\,000\\]</div></div></li><li><p>B är <strong>60 000 kr billigare</strong>.</p></li><li><p>Modellen bygger på antagandet att årliga kostnader är oförändrade.</p></li></ol></div>",
+        "t": "<p>En fastighetsägare jämför två sätt att värma upp ett hus under \\(x\\) år.</p><p><strong>Panna:</strong> ingen installation, 18 000 kr/år i drift.<br><strong>Bergvärme:</strong> installation 120 000 kr, 6 000 kr/år i drift.</p><p>Hur mycket billigare är bergvärmen efter 15 år? Räkna med oförändrade priser.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaderna efter 15 år</p><div class=\"facit-matte\">\\[P(15)=18\\,000\\cdot15=270\\,000\\]</div><div class=\"facit-matte\">\\[B(15)=120\\,000+6\\,000\\cdot15\\]</div><div class=\"facit-matte\">\\[=210\\,000\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[270\\,000-210\\,000=60\\,000\\text{ kr}\\]</div><p>Modellen förutsätter att driftkostnaderna inte ändras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 000 kr</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>En fast installationskostnad är modellens startvärde. Den årliga driftkostnaden är lutningen.</p>",
+        "ledtrad": "<p>Räkna ut båda kostnaderna för \\(x=15\\).</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "svarEnhet": [
+      null,
+      "år",
+      "kr"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.167",
@@ -133146,19 +133184,19 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Material kostar 245 kr per enhet och det behövs 14 enheter. Frakten är 390 kr. Bestäm totalkostnaden.</p><p>Svara i kr.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalkostnad: summera alla delkostnader</p><div class=\"facit-matte\">\\[14\\cdot245+390=3\\,430+390=3\\,820\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 820 kr</p></div>",
+    "t": "<p>En skola beställer 14 stolar för 245 kr styck. Frakten kostar 390 kr. Vad blir totalkostnaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stolarnas pris</p><div class=\"facit-matte\">\\[14\\cdot245=3\\,430\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till frakten</p><div class=\"facit-matte\">\\[3\\,430+390=3\\,820\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 820 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "3820",
-    "tolerans": null,
+    "rättSvar": 3820,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Beräkna materialkostnaden och lägg till frakten.</p>",
+    "ledtrad": "<p>Räkna ut vad stolarna kostar och lägg till frakten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -133166,7 +133204,8 @@ window.BANKMA1 = [
       "Kostnadsberäkningar"
     ],
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.168",
@@ -133177,19 +133216,19 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Du köper 24 varor som kostar 180 kr styck utan moms. Du får 12 % rabatt. Därefter läggs 25 % moms på det rabatterade priset.</p><p>Vad blir priset inklusive moms? Svara i kr.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Grundpris:</p><div class=\"facit-matte\">\\[24\\cdot 180=4\\,320 k r\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Efter 12 % rabatt:</p><div class=\"facit-matte\">\\[4\\,320\\cdot 0{,}88=3\\,801{,}60 k r\\]</div></div></li><li><p>Med 25 % moms: 3 801,60·1,25 = <strong>4 752 kr</strong>.</p></li></ol></div>",
+    "t": "<p>En restaurang köper 24 tallrikar för 180 kr styck utan moms. Restaurangen får 12 % rabatt. Därefter läggs 25 % moms på det rabatterade priset. Vad blir priset med moms?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris utan rabatt och moms</p><div class=\"facit-matte\">\\[24\\cdot180=4\\,320\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">12 % rabatt: man betalar 88 %</p><div class=\"facit-matte\">\\[4\\,320\\cdot0{,}88=3\\,801{,}60\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">25 % moms på det rabatterade priset</p><div class=\"facit-matte\">\\[3\\,801{,}60\\cdot1{,}25=4\\,752\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 752 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "4752",
-    "tolerans": null,
+    "rättSvar": 4752,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Rabatten sker före momsen: multiplicera därför i ordningen 24·180·0,88·1,25.</p>",
+    "ledtrad": "<p>Gör rabatten först och lägg sedan på momsen på det rabatterade priset.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -133197,7 +133236,8 @@ window.BANKMA1 = [
       "Kostnadsberäkningar"
     ],
     "svarEnhet": "kr",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.169",
@@ -133208,18 +133248,22 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Ett VVS-arbete tar 3 timmar. Timpriset är 620 kr och materialet kostar 940 kr. Priserna är utan moms.</p><p>a) Vad kostar arbetstiden?<br>b) Vad blir totalkostnaden utan moms?<br>c) Vad blir priset med 25 % moms?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Antal gånger pris per styck</p><div class=\"facit-matte\">\\[3\\cdot620=1\\,860\\]</div></li><li><p class=\"facit-rubrik\">b) Totalkostnad: summera alla delkostnader</p><div class=\"facit-matte\">\\[1\\,860+940=2\\,800\\]</div></li><li><p class=\"facit-rubrik\">c) Moms: \\(\\text{pris inkl. moms}=\\text{pris exkl. moms}\\cdot(1+\\text{momssats})\\)</p><div class=\"facit-matte\">\\[2\\,800\\cdot1{,}25=3\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 1 860 kr b) 2 800 kr c) 3 500 kr</p></div>",
+    "t": "<p>En rörmokare byter en blandare. Arbetet tar 3 timmar, timpriset är 620 kr och materialet kostar 940 kr. Priserna är utan moms.</p><p>a) Vad kostar arbetstiden?<br>b) Vad blir totalkostnaden utan moms?<br>c) Vad blir priset med 25 % moms?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad = timmar · timpris</p><div class=\"facit-matte\">\\[3\\cdot620=1\\,860\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 860 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetstiden kostar</p><div class=\"facit-matte\">\\[3\\cdot620=1\\,860\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till materialet</p><div class=\"facit-matte\">\\[1\\,860+940=2\\,800\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 800 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris utan moms</p><div class=\"facit-matte\">\\[3\\cdot620+940=2\\,800\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">25 % moms: multiplicera med 1,25</p><div class=\"facit-matte\">\\[2\\,800\\cdot1{,}25=3\\,500\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 500 kr</p></div></div></div></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "1860",
-      "2800",
-      "3500"
+      1860,
+      2800,
+      3500
     ],
-    "tolerans": null,
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -133233,38 +133277,49 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett VVS-arbete tar 3 timmar. Timpriset är 620 kr och materialet kostar 940 kr. Priserna är utan moms.</p><p>Vad kostar arbetstiden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[3\\cdot620=1\\,860\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 860 kr</p></div>",
+        "t": "<p>En rörmokare byter en blandare. Arbetet tar 3 timmar, timpriset är 620 kr och materialet kostar 940 kr. Priserna är utan moms.</p><p>Vad kostar arbetstiden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad = timmar · timpris</p><div class=\"facit-matte\">\\[3\\cdot620=1\\,860\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 860 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Arbetstid + material ger pris före moms. Momsen läggs på hela den summan.</p>",
+        "ledtrad": "<p>Varje timme kostar 620 kr.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Ett VVS-arbete tar 3 timmar. Timpriset är 620 kr och materialet kostar 940 kr. Priserna är utan moms.</p><p>Vad blir totalkostnaden utan moms?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalkostnad: summera alla delkostnader</p><div class=\"facit-matte\">\\[1\\,860+940=2\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 800 kr</p></div>",
+        "t": "<p>En rörmokare byter en blandare. Arbetet tar 3 timmar, timpriset är 620 kr och materialet kostar 940 kr. Priserna är utan moms.</p><p>Vad blir totalkostnaden utan moms?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetstiden kostar</p><div class=\"facit-matte\">\\[3\\cdot620=1\\,860\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till materialet</p><div class=\"facit-matte\">\\[1\\,860+940=2\\,800\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 800 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Arbetstid + material ger pris före moms. Momsen läggs på hela den summan.</p>",
+        "ledtrad": "<p>Lägg ihop arbetstiden och materialet.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Ett VVS-arbete tar 3 timmar. Timpriset är 620 kr och materialet kostar 940 kr. Priserna är utan moms.</p><p>Vad blir priset med 25 % moms?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Moms: \\(\\text{pris inkl. moms}=\\text{pris exkl. moms}\\cdot(1+\\text{momssats})\\)</p><div class=\"facit-matte\">\\[2\\,800\\cdot1{,}25=3\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 500 kr</p></div>",
+        "t": "<p>En rörmokare byter en blandare. Arbetet tar 3 timmar, timpriset är 620 kr och materialet kostar 940 kr. Priserna är utan moms.</p><p>Vad blir priset med 25 % moms?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris utan moms</p><div class=\"facit-matte\">\\[3\\cdot620+940=2\\,800\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">25 % moms: multiplicera med 1,25</p><div class=\"facit-matte\">\\[2\\,800\\cdot1{,}25=3\\,500\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 500 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Arbetstid + material ger pris före moms. Momsen läggs på hela den summan.</p>",
+        "ledtrad": "<p>Momsen läggs på hela summan av arbete och material.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr",
+      "kr"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.170",
@@ -133275,24 +133330,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>En förpackning förbrukningsmaterial kostar 189 kr.</p><p>a) Vad kostar 5 förpackningar?<br>b) Vad kostar 12 förpackningar?<br>c) Vid köp av 12 förpackningar ges 10 % rabatt. Vad blir priset då?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Antal gånger pris per styck</p><div class=\"facit-matte\">\\[5\\cdot189=945\\]</div></li><li><p class=\"facit-rubrik\">b) Antal gånger pris per styck</p><div class=\"facit-matte\">\\[12\\cdot189=2\\,268\\]</div></li><li><p class=\"facit-rubrik\">c) Rabatt: multiplicera med förändringsfaktorn</p><div class=\"facit-matte\">\\[2\\,268\\cdot0{,}90=2\\,041{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 945 kr b) 2 268 kr c) 2 041,20 kr</p></div>",
+    "t": "<p>Ett paket med skyddshandskar kostar 189 kr.</p><p>a) Vad kostar 5 paket?<br>b) Vad kostar 12 paket?<br>c) Den som köper 12 paket får 10 % rabatt. Vad blir priset då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris för 5 paket</p><div class=\"facit-matte\">\\[5\\cdot189=945\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 945 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris för 12 paket</p><div class=\"facit-matte\">\\[12\\cdot189=2\\,268\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 268 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för 12 paket utan rabatt</p><div class=\"facit-matte\">\\[12\\cdot189=2\\,268\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">10 % rabatt: man betalar 90 %</p><div class=\"facit-matte\">\\[2\\,268\\cdot0{,}90=2\\,041{,}20\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 041,20 kr</p></div></div></div></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "945",
-      "2268",
-      "2041.20"
+      945,
+      2268,
+      2041.2
     ],
-    "tolerans": null,
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>10 % rabatt innebär att 90 % av ordinarie pris betalas.</p>",
+    "ledtrad": "<p>10 % rabatt betyder att man betalar 90 % av ordinarie pris.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -133300,38 +133359,49 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En förpackning förbrukningsmaterial kostar 189 kr.</p><p>Vad kostar 5 förpackningar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[5\\cdot189=945\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 945 kr</p></div>",
+        "t": "<p>Ett paket med skyddshandskar kostar 189 kr.</p><p>Vad kostar 5 paket?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris för 5 paket</p><div class=\"facit-matte\">\\[5\\cdot189=945\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 945 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>10 % rabatt innebär att 90 % av ordinarie pris betalas.</p>",
+        "ledtrad": "<p>Multiplicera priset för ett paket med antalet.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En förpackning förbrukningsmaterial kostar 189 kr.</p><p>Vad kostar 12 förpackningar?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[12\\cdot189=2\\,268\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 268 kr</p></div>",
+        "t": "<p>Ett paket med skyddshandskar kostar 189 kr.</p><p>Vad kostar 12 paket?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris för 12 paket</p><div class=\"facit-matte\">\\[12\\cdot189=2\\,268\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 268 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>10 % rabatt innebär att 90 % av ordinarie pris betalas.</p>",
+        "ledtrad": "<p>Multiplicera priset för ett paket med antalet.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>En förpackning förbrukningsmaterial kostar 189 kr.</p><p>Vid köp av 12 förpackningar ges 10 % rabatt. Vad blir priset då?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rabatt: multiplicera med förändringsfaktorn</p><div class=\"facit-matte\">\\[2\\,268\\cdot0{,}90=2\\,041{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 041,20 kr</p></div>",
+        "t": "<p>Ett paket med skyddshandskar kostar 189 kr.</p><p>Den som köper 12 paket får 10 % rabatt. Vad blir priset då?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för 12 paket utan rabatt</p><div class=\"facit-matte\">\\[12\\cdot189=2\\,268\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">10 % rabatt: man betalar 90 %</p><div class=\"facit-matte\">\\[2\\,268\\cdot0{,}90=2\\,041{,}20\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 041,20 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>10 % rabatt innebär att 90 % av ordinarie pris betalas.</p>",
+        "ledtrad": "<p>10 % rabatt betyder att man betalar 90 % av priset.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr",
+      "kr"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.171",
@@ -133342,18 +133412,22 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Ett jobb tar 7 timmar och timpriset är 480 kr. Materialet kostar 2 350 kr.</p><p>a) Vad kostar arbetet?<br>b) Vad blir den totala kostnaden?<br>c) Vad blir den totala kostnaden om du får 10 % rabatt på materialet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>7·480 = <strong>3 360 kr</strong>.<br>b) 3 360+2 350 = <strong>5 710 kr</strong>.<br>c) Material efter 10 % rabatt: 2 350·0,90 = 2 115 kr.</p></li><li><p>Totalen blir 3 360+2 115 = <strong>5 475 kr</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>En plattsättare arbetar 7 timmar för 480 kr i timmen. Materialet kostar 2 350 kr.</p><p>a) Vad kostar arbetet?<br>b) Vad blir den totala kostnaden?<br>c) Plattsättaren ger 10 % rabatt på materialet. Vad blir då den totala kostnaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad = timmar · timpris</p><div class=\"facit-matte\">\\[7\\cdot480=3\\,360\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 360 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetet kostar</p><div class=\"facit-matte\">\\[7\\cdot480=3\\,360\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till materialet</p><div class=\"facit-matte\">\\[3\\,360+2\\,350=5\\,710\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 710 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rabatten gäller bara materialet</p><div class=\"facit-matte\">\\[2\\,350\\cdot0{,}90=2\\,115\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Arbete + rabatterat material</p><div class=\"facit-matte\">\\[7\\cdot480+2\\,115=5\\,475\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 475 kr</p></div></div></div></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "3360",
-      "5710",
-      "5475"
+      3360,
+      5710,
+      5475
     ],
-    "tolerans": null,
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -133367,38 +133441,49 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett jobb tar 7 timmar och timpriset är 480 kr. Materialet kostar 2 350 kr.</p><p>Vad kostar arbetet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>7·480 = <strong>3 360 kr</strong>.</p></li></ol></div>",
+        "t": "<p>En plattsättare arbetar 7 timmar för 480 kr i timmen. Materialet kostar 2 350 kr.</p><p>Vad kostar arbetet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad = timmar · timpris</p><div class=\"facit-matte\">\\[7\\cdot480=3\\,360\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 360 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I c gäller rabatten bara materialet, inte arbetskostnaden.</p>",
+        "ledtrad": "<p>Varje timme kostar 480 kr.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Ett jobb tar 7 timmar och timpriset är 480 kr. Materialet kostar 2 350 kr.</p><p>Vad blir den totala kostnaden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>3 360+2 350 = <strong>5 710 kr</strong>.</p></li></ol></div>",
+        "t": "<p>En plattsättare arbetar 7 timmar för 480 kr i timmen. Materialet kostar 2 350 kr.</p><p>Vad blir den totala kostnaden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetet kostar</p><div class=\"facit-matte\">\\[7\\cdot480=3\\,360\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till materialet</p><div class=\"facit-matte\">\\[3\\,360+2\\,350=5\\,710\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 710 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I c gäller rabatten bara materialet, inte arbetskostnaden.</p>",
+        "ledtrad": "<p>Lägg ihop arbete och material.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Ett jobb tar 7 timmar och timpriset är 480 kr. Materialet kostar 2 350 kr.</p><p>Vad blir den totala kostnaden om du får 10 % rabatt på materialet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Material efter 10 % rabatt:</p><div class=\"facit-matte\">\\[2\\,350\\cdot 0{,}90=2\\,115 k r\\]</div></div></li><li><p>Totalen blir 3 360+2 115 = <strong>5 475 kr</strong>.</p></li></ol></div>",
+        "t": "<p>En plattsättare arbetar 7 timmar för 480 kr i timmen. Materialet kostar 2 350 kr.</p><p>Plattsättaren ger 10 % rabatt på materialet. Vad blir då den totala kostnaden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rabatten gäller bara materialet</p><div class=\"facit-matte\">\\[2\\,350\\cdot0{,}90=2\\,115\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Arbete + rabatterat material</p><div class=\"facit-matte\">\\[7\\cdot480+2\\,115=5\\,475\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 475 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I c gäller rabatten bara materialet, inte arbetskostnaden.</p>",
+        "ledtrad": "<p>Rabatten gäller bara materialet, inte arbetet.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "kr",
+      "kr",
+      "kr"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.172",
@@ -138442,8 +138527,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Material kostar 185 kr/m². Hur mycket kostar 12 m²?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[12\\cdot185=2\\,220\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 220 kr</p></div>",
+    "t": "<p>En heltäckningsmatta kostar 185 kr/m². Vad kostar 12 m² matta?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad = area · pris per m²</p><div class=\"facit-matte\">\\[12\\cdot185=2\\,220\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 220 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
@@ -138456,13 +138541,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Varje kvadratmeter matta kostar 185 kr.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.471",
@@ -138474,7 +138560,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En hantverkare tar 550 kr/timme och arbetar 6 timmar. Hur mycket kostar arbetet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[6\\cdot550=3\\,300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 300 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad = antal timmar · timpris</p><div class=\"facit-matte\">\\[6\\cdot550=3\\,300\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 300 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
@@ -138487,13 +138573,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Varje timme kostar 550 kr.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.472",
@@ -138504,8 +138591,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vara kostar 240 kr exklusive moms. Momsen är 25 %. Vad kostar varan inklusive moms?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Moms: \\(\\text{pris inkl. moms}=\\text{pris exkl. moms}\\cdot(1+\\text{momssats})\\)</p><div class=\"facit-matte\">\\[240\\cdot1{,}25=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 kr</p></div>",
+    "t": "<p>Ett par hörlurar kostar 240 kr utan moms. Momsen är 25 %. Vad kostar hörlurarna med moms?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">25 % moms: priset blir 125 %</p><div class=\"facit-matte\">\\[240\\cdot1{,}25=300\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
@@ -138518,13 +138605,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Med moms betalar man 100 % + 25 % av priset.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.473",
@@ -138535,8 +138623,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vara kostar 500 kr inklusive 25 % moms. Vad kostar den exklusive moms?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Moms: \\(\\text{pris inkl. moms}=\\text{pris exkl. moms}\\cdot(1+\\text{momssats})\\)</p><div class=\"facit-matte\">\\[\\frac{500}{1{,}25}=400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kr</p></div>",
+    "t": "<p>En brödrost kostar 500 kr med 25 % moms. Vad kostar den utan moms?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">500 kr är 125 % av priset utan moms</p><div class=\"facit-matte\">\\[x\\cdot1{,}25=500\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,25</p><div class=\"facit-matte\">\\[x=\\frac{500}{1{,}25}=400\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
@@ -138549,13 +138637,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Priset med moms är 125 % av priset utan moms. Gå baklänges.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.474",
@@ -138567,7 +138656,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett jobb kostar 4 200 kr i arbete och 1 850 kr i material. Dessutom tillkommer en framkörningsavgift på 395 kr. Vad blir totalkostnaden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalkostnad: summera alla delkostnader</p><div class=\"facit-matte\">\\[4\\,200+1\\,850+395=6\\,445\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 445 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbete + material + framkörning</p><div class=\"facit-matte\">\\[4\\,200+1\\,850+395=6\\,445\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 445 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
@@ -138580,13 +138669,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Alla tre kostnaderna ska betalas. Lägg ihop dem.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.475",
@@ -138598,7 +138688,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En frisör tar 450 kr för en klippning. Materialet kostar 35 kr per kund. Hur stor är intäkten minus materialkostnad för 8 kunder?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intäkt minus materialkostnad per kund, gånger antalet kunder</p><div class=\"facit-matte\">\\[8\\cdot(450-35)=8\\cdot415=3\\,320\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 320 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som blir kvar per kund</p><div class=\"facit-matte\">\\[450-35=415\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">För 8 kunder</p><div class=\"facit-matte\">\\[8\\cdot415=3\\,320\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 320 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
@@ -138611,13 +138701,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Hur mycket blir kvar för en kund när materialet är betalt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.476",
@@ -138629,7 +138720,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En restaurang köper in en rätt för 42 kr och säljer den för 145 kr. Hur stor är bruttovinsten per rätt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bruttovinst: försäljningspris minus inköpspris</p><div class=\"facit-matte\">\\[145-42=103\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 103 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bruttovinst = försäljningspris − inköpspris</p><div class=\"facit-matte\">\\[145-42=103\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 103 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": false,
@@ -138642,13 +138733,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Bruttovinsten är skillnaden mellan vad restaurangen får och vad den betalar.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.477",
@@ -138659,8 +138751,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vara köps in för 80 kr. Butiken lägger på 60 %. Vad blir försäljningspriset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påslag: multiplicera med förändringsfaktorn</p><div class=\"facit-matte\">\\[80\\cdot1{,}60=128\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 128 kr</p></div>",
+    "t": "<p>En butik köper in en mössa för 80 kr och lägger på 60 %. Vad blir försäljningspriset?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">60 % påslag: priset blir 160 %</p><div class=\"facit-matte\">\\[80\\cdot1{,}60=128\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 128 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
@@ -138673,13 +138765,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Påslaget läggs till inköpspriset: 100 % + 60 %.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.478",
@@ -138690,8 +138783,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bensin kostar 18,90 kr/liter. Hur mycket kostar 42 liter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[42\\cdot18{,}90=793{,}80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 793,80 kr</p></div>",
+    "t": "<p>Pellets till en villapanna kostar 3,78 kr/kg. Vad kostar 210 kg pellets?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad = vikt · pris per kg</p><div class=\"facit-matte\">\\[210\\cdot3{,}78=793{,}80\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 793,80 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
@@ -138704,13 +138797,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Multiplicera antalet kilogram med priset per kilogram.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.479",
@@ -138722,7 +138816,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En elektriker arbetar 3,5 timmar à 620 kr/timme och använder material för 1 280 kr. Beräkna totalkostnaden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalkostnad: summera alla delkostnader</p><div class=\"facit-matte\">\\[3{,}5\\cdot620+1\\,280=2\\,170+1\\,280=3\\,450\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 450 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad = timmar · timpris</p><div class=\"facit-matte\">\\[3{,}5\\cdot620=2\\,170\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till materialet</p><div class=\"facit-matte\">\\[2\\,170+1\\,280=3\\,450\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 450 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
@@ -138735,13 +138829,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Vad kostar 3,5 timmar? Lägg sedan till materialet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.480",
@@ -138753,7 +138848,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett företag har rabatt 15 % på material. Listpriset är 6 400 kr. Vad betalar företaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rabatt: multiplicera med förändringsfaktorn</p><div class=\"facit-matte\">\\[6\\,400\\cdot0{,}85=5\\,440\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 440 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">15 % rabatt: man betalar 85 %</p><div class=\"facit-matte\">\\[6\\,400\\cdot0{,}85=5\\,440\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 440 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
@@ -138766,13 +138861,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Hur många procent av listpriset betalar företaget?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.481",
@@ -138784,7 +138880,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En målare offererar 12 000 kr exklusive moms för ett jobb. Vad blir priset inklusive 25 % moms?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Moms: \\(\\text{pris inkl. moms}=\\text{pris exkl. moms}\\cdot(1+\\text{momssats})\\)</p><div class=\"facit-matte\">\\[12\\,000\\cdot1{,}25=15\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 000 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">25 % moms: multiplicera med 1,25</p><div class=\"facit-matte\">\\[12\\,000\\cdot1{,}25=15\\,000\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 000 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
@@ -138797,13 +138893,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till 25 % mer?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.482",
@@ -138815,7 +138912,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hyra av en släpvagn kostar 250 kr per dygn plus 3 kr per km. Vad kostar hyra i 2 dygn med 140 km körning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalkostnad: summera alla delkostnader</p><div class=\"facit-matte\">\\[2\\cdot250+140\\cdot3=500+420=920\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 920 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hyra för 2 dygn</p><div class=\"facit-matte\">\\[2\\cdot250=500\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Kostnad för 140 km</p><div class=\"facit-matte\">\\[140\\cdot3=420\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Total hyra</p><div class=\"facit-matte\">\\[500+420=920\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 920 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
@@ -138828,13 +138925,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Räkna ut dygnshyran och kilometerkostnaden var för sig.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.483",
@@ -138845,8 +138943,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kaffe kostar 32 kr i försäljningspris och 7 kr att tillverka. Hur många koppar måste säljas för att täcka en fast kostnad på 1 500 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som varje kopp bidrar med</p><div class=\"facit-matte\">\\[32-7=25\\]</div></li><li><p class=\"facit-rubrik\">Dela den fasta kostnaden</p><div class=\"facit-matte\">\\[\\frac{1\\,500}{25}=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 koppar</p></div>",
+    "t": "<p>En glasskiosk säljer en glass för 32 kr, och den kostar 7 kr att tillverka. Kiosken har en fast kostnad på 1 500 kr per dag. Hur många glassar måste säljas för att täcka den fasta kostnaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som varje glass ger</p><div class=\"facit-matte\">\\[32-7=25\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Så många glassar betalar den fasta kostnaden</p><div class=\"facit-matte\">\\[\\frac{1\\,500}{25}=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 glassar</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
@@ -138858,13 +138956,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Hur mycket blir kvar av varje glass när tillverkningen är betald?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "svarEnhet": "glassar",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.484",
@@ -138876,7 +138976,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En lampa drar 60 W och lyser 5 timmar om dagen i 30 dagar. Elen kostar 1,50 kr/kWh. Vad kostar det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[60 W=0{,}06\\, \\mathrm{kW}\\]</div></div></li><li><p>0,06 · 5 · 30 = 9 kWh.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[9\\cdot 1{,}50=13{,}50 k r\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>13,5 kr</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Effekten i kilowatt</p><div class=\"facit-matte\">\\[60\\text{ W}=0{,}06\\text{ kW}\\]</div></li><li><p class=\"facit-rubrik\">Energi = effekt · tid</p><div class=\"facit-matte\">\\[0{,}06\\cdot5\\cdot30=9\\text{ kWh}\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = energi · pris per kWh</p><div class=\"facit-matte\">\\[9\\cdot1{,}50=13{,}50\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,50 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "geogebra": false,
     "miniräknare": true,
@@ -138889,13 +138989,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>Gör om 60 W till kW. Hur många timmar lyser lampan sammanlagt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.485",
@@ -138906,8 +139007,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En timlön är 165 kr. OB-tillägget är 40 % på kvällar. Vilken timlön gäller på kvällen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tillägg: multiplicera med förändringsfaktorn</p><div class=\"facit-matte\">\\[165\\cdot1{,}40=231\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 231 kr</p></div>",
+    "t": "<p>Ett butiksbiträde har timlönen 165 kr. På kvällar är OB-tillägget 40 %. Vilken timlön gäller på kvällen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">40 % tillägg: lönen blir 140 %</p><div class=\"facit-matte\">\\[165\\cdot1{,}40=231\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 231 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "geogebra": false,
     "miniräknare": true,
@@ -138920,13 +139021,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Dela upp kostnaden i delar: material, arbete och eventuella fasta avgifter. Beräkna varje del och addera.</p>",
+    "ledtrad": "<p>På kvällen får man 100 % + 40 % av den vanliga timlönen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Kostnadsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.531",
@@ -138938,7 +139040,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/3",
     "t": "<p>En hantverkare renoverar ett badrum. Materialet köps in för 8 000 kr exklusive moms, och hantverkaren tar 15 % påslag på materialet. Arbetet tar 12 timmar à 450 kr exklusive moms. Momsen är 25 % på både material och arbete.</p><p>Kunden får ROT-avdrag med 30 % av arbetskostnaden inklusive moms. Vad betalar kunden totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Material med påslag och moms: \\(8\\,000\\cdot1{,}15\\cdot1{,}25=11\\,500\\) kr.</p></li><li><p>Arbete med moms: \\(12\\cdot450\\cdot1{,}25=6\\,750\\) kr.</p></li><li><p>ROT-avdrag: \\(0{,}30\\cdot6\\,750=2\\,025\\) kr.</p></li><li><p>Avdraget gäller bara arbetet, inte materialet.</p></li><li><p>Att betala: \\(11\\,500+6\\,750-2\\,025=16\\,225\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 225 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Material med 15 % påslag och 25 % moms</p><div class=\"facit-matte\">\\[8\\,000\\cdot1{,}15\\cdot1{,}25=11\\,500\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Arbete med 25 % moms</p><div class=\"facit-matte\">\\[12\\cdot450\\cdot1{,}25=6\\,750\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">ROT-avdraget gäller bara arbetet</p><div class=\"facit-matte\">\\[0{,}30\\cdot6\\,750=2\\,025\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Det kunden betalar</p><div class=\"facit-matte\">\\[11\\,500+6\\,750-2\\,025=16\\,225\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 225 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "formaga": [
       "problemlösning",
@@ -138953,8 +139055,10 @@ window.BANKMA1 = [
     "arbetsinsats": 3,
     "svarstyp": "numeriskt",
     "rättSvar": 16225,
-    "tolerans": null,
-    "svarEnhet": "kr"
+    "tolerans": 1e-09,
+    "svarEnhet": "kr",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.532",
@@ -138966,8 +139070,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett golv på 24 m² ska läggas med laminat som kostar 189 kr/m². Man räknar med 8 % spill. Dessutom behövs 20 m golvlist som kostar 45 kr/m.</p><p>Vad kostar materialet?</p>",
-    "kgInstruktion": "Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Laminat med spill: \\(24\\cdot1{,}08=25{,}92\\) m², som kostar \\(25{,}92\\cdot189\\approx4\\,898{,}88\\) kr.</p></li><li><p>Golvlist: \\(20\\cdot45=900\\) kr.</p></li><li><p>Totalt: \\(4\\,898{,}88+900\\approx5\\,799\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 5 799 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laminat med 8 % spill</p><div class=\"facit-matte\">\\[24\\cdot1{,}08=25{,}92\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Laminatets pris</p><div class=\"facit-matte\">\\[25{,}92\\cdot189=4\\,898{,}88\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Golvlistens pris</p><div class=\"facit-matte\">\\[20\\cdot45=900\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Allt material</p><div class=\"facit-matte\">\\[4\\,898{,}88+900=5\\,798{,}88\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 5 799 kr.</p></div>",
     "familj": "Kostnad för material och arbete",
     "formaga": [
       "procedur"
@@ -138980,9 +139083,11 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
-    "rättSvar": 5799,
-    "tolerans": 1,
-    "svarEnhet": "kr"
+    "rättSvar": 5798.88,
+    "tolerans": 1e-09,
+    "svarEnhet": "kr",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.486",
@@ -166456,7 +166561,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En elektriker lämnar en offert.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"136\" viewBox=\"0 0 300 136\" role=\"img\" aria-label=\"Offert exklusive moms: arbete 4 timmar à 560 kr och material 1 950 kr.\"><title>Offert exklusive moms: arbete 4 timmar à 560 kr och material 1 950 kr.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"134\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"16\" width=\"260\" height=\"104\" rx=\"10\" fill=\"#f4f8fb\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"150.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Offert, exkl. moms</text><line x1=\"36.0\" y1=\"54.0\" x2=\"264.0\" y2=\"54.0\" stroke=\"#2f6fca\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Arbete: 4 h à 560 kr</text><text x=\"40.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Material: 1 950 kr</text></svg></span><p>Vad är totalpriset exklusive moms?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalkostnad: summera alla delkostnader</p><p>Läs av timmar, timpris och material i offerten.</p><div class=\"facit-matte\">\\[4\\cdot560+1\\,950=2\\,240+1\\,950=4\\,190\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 190 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad: 4 timmar à 560 kr</p><p>Läs av timmar, timpris och material i offerten.</p><div class=\"facit-matte\">\\[4\\cdot560=2\\,240\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till materialet</p><div class=\"facit-matte\">\\[2\\,240+1\\,950=4\\,190\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 190 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "formaga": [
       "procedur"
@@ -166472,7 +166577,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 4190,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.741",
@@ -166484,7 +166590,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På ett kvitto står att totalpriset är 1 250 kr inklusive 25 % moms.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"136\" viewBox=\"0 0 300 136\" role=\"img\" aria-label=\"Kvitto: summa 1 250 kr inklusive 25 % moms. Momsbeloppet saknas.\"><title>Kvitto: summa 1 250 kr inklusive 25 % moms. Momsbeloppet saknas.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"134\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"16\" width=\"260\" height=\"104\" rx=\"10\" fill=\"#fff\" stroke=\"#9aa5b1\" stroke-width=\"2\"/><text x=\"150.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">KVITTO</text><line x1=\"36.0\" y1=\"54.0\" x2=\"264.0\" y2=\"54.0\" stroke=\"#9aa5b1\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Summa att betala: 1 250 kr</text><text x=\"40.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">varav moms 25 %: ? kr</text></svg></span><p>Hur mycket av beloppet är moms?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Moms: \\(\\text{pris inkl. moms}=\\text{pris exkl. moms}\\cdot(1+\\text{momssats})\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,250}{1{,}25}=1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Momsen är skillnaden</p><div class=\"facit-matte\">\\[1\\,250-1\\,000=250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset utan moms: 1 250 kr är 125 %</p><div class=\"facit-matte\">\\[\\frac{1\\,250}{1{,}25}=1\\,000\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Momsen är skillnaden</p><div class=\"facit-matte\">\\[1\\,250-1\\,000=250\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 250 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "formaga": [
       "procedur"
@@ -166500,7 +166606,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 250,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.742",
@@ -166512,7 +166619,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En verktygsuthyrning har prislistan nedan. Ali vill hyra en kakelsåg från fredag eftermiddag till måndag morgon.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"162\" viewBox=\"0 0 300 162\" role=\"img\" aria-label=\"Prislista: 320 kr per dygn, helg från fredag 16 till måndag 9 för 550 kr, vecka 1 400 kr.\"><title>Prislista: 320 kr per dygn, helg från fredag 16 till måndag 9 för 550 kr, vecka 1 400 kr.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"160\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"20\" y=\"16\" width=\"260\" height=\"130\" rx=\"10\" fill=\"#fff7e6\" stroke=\"#d4a017\" stroke-width=\"2\"/><text x=\"150.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Prislista kakelsåg</text><line x1=\"36.0\" y1=\"54.0\" x2=\"264.0\" y2=\"54.0\" stroke=\"#d4a017\" stroke-width=\"1.2\"/><text x=\"40.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Per dygn: 320 kr</text><text x=\"40.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Helg (fre 16 – mån 9): 550 kr</text><text x=\"40.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\">Vecka: 1 400 kr</text></svg></span><p>Vad blir billigast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför de två alternativen</p><div class=\"facit-matte\">\\[3\\cdot320=960>550\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Helgpriset, 550 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fredag eftermiddag till måndag morgon är tre dygn</p><div class=\"facit-matte\">\\[3\\cdot320=960\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med helgpriset</p><p>Helgpriset 550 kr är billigare än 960 kr, och veckopriset 1 400 kr är dyrast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Helgpriset, 550 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "formaga": [
       "problemlösning"
@@ -166543,7 +166650,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "1 400 kr är dyrast."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.743",
@@ -166555,7 +166663,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Grafen visar priset för två taxibolag beroende på hur lång resan är.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"310\" viewBox=\"0 0 360 310\" role=\"img\" aria-label=\"Två räta linjer: taxi A börjar på 50 kr och slutar på 230 kr vid 12 km, taxi B börjar på 90 kr och slutar på 210 kr vid 12 km. Linjerna korsar varandra.\"><title>Två räta linjer: taxi A börjar på 50 kr och slutar på 230 kr vid 12 km, taxi B börjar på 90 kr och slutar på 210 kr vid 12 km. Linjerna korsar varandra.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"308\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"52.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"98.7\" y1=\"248.0\" x2=\"98.7\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"98.7\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"145.3\" y1=\"248.0\" x2=\"145.3\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"145.3\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">4</text><line x1=\"192.0\" y1=\"248.0\" x2=\"192.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"192.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">6</text><line x1=\"238.7\" y1=\"248.0\" x2=\"238.7\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"238.7\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">8</text><line x1=\"285.3\" y1=\"248.0\" x2=\"285.3\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"285.3\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">10</text><line x1=\"332.0\" y1=\"248.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"332.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">12</text><line x1=\"52.0\" y1=\"248.0\" x2=\"332.0\" y2=\"248.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"252.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"52.0\" y1=\"213.3\" x2=\"332.0\" y2=\"213.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"217.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">40</text><line x1=\"52.0\" y1=\"178.7\" x2=\"332.0\" y2=\"178.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"182.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">80</text><line x1=\"52.0\" y1=\"144.0\" x2=\"332.0\" y2=\"144.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"148.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">120</text><line x1=\"52.0\" y1=\"109.3\" x2=\"332.0\" y2=\"109.3\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"113.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">160</text><line x1=\"52.0\" y1=\"74.7\" x2=\"332.0\" y2=\"74.7\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"78.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">200</text><line x1=\"52.0\" y1=\"40.0\" x2=\"332.0\" y2=\"40.0\" stroke=\"#e6ebf0\" stroke-width=\"1\"/><text x=\"46.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">240</text><line x1=\"52.0\" y1=\"248.0\" x2=\"342.0\" y2=\"248.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"248.0\" x2=\"52.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"52.0\" y1=\"204.7\" x2=\"332.0\" y2=\"48.7\" stroke=\"#2f6fca\" stroke-width=\"2.6\"/><line x1=\"52.0\" y1=\"170.0\" x2=\"332.0\" y2=\"66.0\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><rect x=\"315.6\" y=\"25.7\" width=\"16.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"328.0\" y=\"38.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><rect x=\"315.6\" y=\"75.0\" width=\"16.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"328.0\" y=\"88.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">B</text><text x=\"342.0\" y=\"284.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">sträcka (km)</text><text x=\"46.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">pris (kr)</text></svg></span><p>Vid hur många kilometer kostar resorna lika mycket?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp kostnaderna</p><p>Läs av startavgift och pris per km i grafen.</p><div class=\"facit-matte\">\\[A:\\ 50+15x,\\qquad B:\\ 90+10x\\]</div></li><li><p class=\"facit-rubrik\">Sätt dem lika</p><div class=\"facit-matte\">\\[50+15x=90+10x\\quad\\Rightarrow\\quad5x=40\\quad\\Rightarrow\\quad x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 km</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp kostnaderna</p><p>Läs av startavgift och pris per km i grafen.</p><div class=\"facit-matte\">\\[A=50+15x\\]</div><div class=\"facit-matte\">\\[B=90+10x\\]</div></li><li><p class=\"facit-rubrik\">Sätt dem lika</p><div class=\"facit-matte\">\\[50+15x=90+10x\\]</div><div class=\"facit-matte\">\\[5x=40\\]</div><div class=\"facit-matte\">\\[x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 km</p></div>",
     "familj": "Kostnad för material och arbete",
     "formaga": [
       "procedur"
@@ -166571,7 +166679,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 8,
     "tolerans": 0,
-    "svarEnhet": "km"
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.744",
@@ -166583,7 +166692,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En butik köper in en lampa för 200 kr. Butiken gör ett påslag på 40 %, och därefter läggs 25 % moms till. Vad blir priset för kunden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påslag 40 %</p><div class=\"facit-matte\">\\[200\\cdot1{,}40=280\\]</div></li><li><p class=\"facit-rubrik\">Moms: \\(\\text{pris inkl. moms}=\\text{pris exkl. moms}\\cdot(1+\\text{momssats})\\)</p><div class=\"facit-matte\">\\[280\\cdot1{,}25=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">40 % påslag: multiplicera med 1,40</p><div class=\"facit-matte\">\\[200\\cdot1{,}40=280\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">25 % moms: multiplicera med 1,25</p><div class=\"facit-matte\">\\[280\\cdot1{,}25=350\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "formaga": [
       "procedur"
@@ -166599,7 +166708,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 350,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.745",
@@ -166611,7 +166721,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du har en rabattkupong.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"110\" viewBox=\"0 0 300 110\" role=\"img\" aria-label=\"Prislapp: cykelhjälm 1 499 kr och en kupong på 20 % rabatt.\"><title>Prislapp: cykelhjälm 1 499 kr och en kupong på 20 % rabatt.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"108\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M40 20 H270 V90 H40 L18 55.0 Z\" fill=\"#fff3c4\" stroke=\"#c99a06\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"55.0\" r=\"5\" fill=\"#fff\" stroke=\"#c99a06\"/><text x=\"160.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">Cykelhjälm 1 499 kr</text><text x=\"160.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">KUPONG: −20 %</text></svg></span><p>Vad kostar hjälmen med kupongen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rabatt: multiplicera med förändringsfaktorn</p><p>Kupongen ger 20 % rabatt.</p><div class=\"facit-matte\">\\[1\\,499\\cdot0{,}80=1\\,199{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 199,20 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">20 % rabatt: man betalar 80 %</p><p>Kupongen ger 20 % rabatt på hjälmen.</p><div class=\"facit-matte\">\\[1\\,499\\cdot0{,}80=1\\,199{,}20\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 199,20 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "formaga": [
       "procedur"
@@ -166627,7 +166737,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 1199.2,
     "tolerans": 0.01,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.746",
@@ -166639,7 +166750,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En varmvattenberedare har effekten 3 kW och är igång 2 timmar per dygn. Elen kostar 1,80 kr/kWh. Vad kostar det under 30 dygn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin</p><div class=\"facit-matte\">\\[3\\cdot2\\cdot30=180\\ \\mathrm{kWh}\\]</div></li><li><p class=\"facit-rubrik\">Kostnaden</p><div class=\"facit-matte\">\\[180\\cdot1{,}80=324\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 324 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energi = effekt · tid</p><div class=\"facit-matte\">\\[3\\cdot2\\cdot30=180\\text{ kWh}\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = energi · pris per kWh</p><div class=\"facit-matte\">\\[180\\cdot1{,}80=324\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 324 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "formaga": [
       "procedur"
@@ -166655,7 +166766,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 324,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.747",
@@ -166667,8 +166779,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Displayen på en bensinpump visar mängd och literpris.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"160\" viewBox=\"0 0 320 160\" role=\"img\" aria-label=\"Bensinpump som visar 45,30 liter och 19,40 kr per liter.\"><title>Bensinpump som visar 45,30 liter och 19,40 kr per liter.</title><rect x=\"1\" y=\"1\" width=\"318\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"20\" width=\"240\" height=\"120\" rx=\"10\" fill=\"#1f2937\"/><text x=\"60.0\" y=\"58.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#9ca3af\">LITER</text><text x=\"260.0\" y=\"60.0\" font-family=\"Arial,sans-serif\" font-size=\"24\" text-anchor=\"end\" fill=\"#a7f3d0\" font-weight=\"bold\">45,30</text><text x=\"60.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#9ca3af\">KR/LITER</text><text x=\"260.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"24\" text-anchor=\"end\" fill=\"#a7f3d0\" font-weight=\"bold\">19,40</text></svg></span><p>Vad kostar tankningen?</p>",
-    "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><p>Läs av mängd och literpris på displayen.</p><div class=\"facit-matte\">\\[45{,}30\\cdot19{,}40=878{,}82\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 878,82 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad = antal liter · literpris</p><p>Läs av mängd och literpris på displayen.</p><div class=\"facit-matte\">\\[45{,}30\\cdot19{,}40=878{,}82\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 878,82 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "formaga": [
       "procedur"
@@ -166683,8 +166794,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 878.82,
-    "tolerans": 0.006,
-    "svarEnhet": "kr"
+    "tolerans": 1e-09,
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.748",
@@ -166696,7 +166808,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En snickare tar 600 kr per timme exklusive moms och arbetar 7 timmar. Materialet kostar 2 400 kr exklusive moms. Moms 25 % läggs på hela beloppet. Vad blir fakturans totalbelopp?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalkostnad: summera alla delkostnader</p><div class=\"facit-matte\">\\[7\\cdot600+2\\,400=6\\,600\\]</div></li><li><p class=\"facit-rubrik\">Moms: \\(\\text{pris inkl. moms}=\\text{pris exkl. moms}\\cdot(1+\\text{momssats})\\)</p><div class=\"facit-matte\">\\[6\\,600\\cdot1{,}25=8\\,250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 250 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbete och material utan moms</p><div class=\"facit-matte\">\\[7\\cdot600+2\\,400=6\\,600\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">25 % moms på hela beloppet</p><div class=\"facit-matte\">\\[6\\,600\\cdot1{,}25=8\\,250\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 250 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "formaga": [
       "procedur"
@@ -166712,7 +166824,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 8250,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.749",
@@ -166724,7 +166837,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En matbil har fasta kostnader på 1 500 kr per dag. Varje portion som säljs ger 45 kr i täckning, alltså intäkt minus råvarukostnad. Hur många portioner måste säljas per dag för att inte gå med förlust?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{1\\,500}{45}\\approx33{,}3\\]</div></li><li><p>33 portioner räcker inte, så det behövs 34.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 portioner.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal portioner = fasta kostnader / täckning per portion</p><div class=\"facit-matte\">\\[\\frac{1\\,500}{45}\\approx33{,}3\\]</div></li><li><p class=\"facit-rubrik\">Avrunda uppåt</p><p>33 portioner räcker inte, så det behövs 34.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 portioner</p></div>",
     "familj": "Kostnad för material och arbete",
     "formaga": [
       "problemlösning"
@@ -166739,7 +166852,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 34,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.750",
@@ -166751,7 +166865,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två förpackningar av samma kaffe säljs i butiken.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"205\" viewBox=\"0 0 360 205\" role=\"img\" aria-label=\"Två kaffepaket: 450 g för 54,90 kr och 1 kg för 109 kr.\"><title>Två kaffepaket: 450 g för 54,90 kr och 1 kg för 109 kr.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"40\" y=\"40\" width=\"90\" height=\"120\" rx=\"8\" fill=\"#7c4a2d\"/><rect x=\"200\" y=\"20\" width=\"120\" height=\"140\" rx=\"8\" fill=\"#7c4a2d\"/><rect x=\"60.0\" y=\"87.0\" width=\"50.0\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"85.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#7c4a2d\" font-weight=\"bold\">450 g</text><rect x=\"239.2\" y=\"82.0\" width=\"41.6\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"260.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#7c4a2d\" font-weight=\"bold\">1 kg</text><rect x=\"47.4\" y=\"173.0\" width=\"75.2\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"85.0\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">54,90 kr</text><rect x=\"230.8\" y=\"173.0\" width=\"58.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"260.0\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">109 kr</text></svg></span><p>Vilken förpackning har lägst kilopris?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{54{,}90}{0{,}45}=122\\ \\text{kr/kg}\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{109}{1}=109\\ \\text{kr/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 kg-paketet.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilopris för 450 g-paketet</p><div class=\"facit-matte\">\\[\\frac{54{,}90}{0{,}45}=122\\text{ kr/kg}\\]</div></li><li><p class=\"facit-rubrik\">Kilopris för 1 kg-paketet</p><div class=\"facit-matte\">\\[\\frac{109}{1}=109\\text{ kr/kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 kg-paketet.</p></div>",
     "familj": "Moms, rabatt och påslag",
     "formaga": [
       "procedur"
@@ -166782,7 +166896,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Räkna om till kronor per kilogram."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.751",
@@ -166794,7 +166909,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Livsmedel har 12 % moms. En matkasse kostar 240 kr exklusive moms. Vad kostar den inklusive moms?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Moms: \\(\\text{pris inkl. moms}=\\text{pris exkl. moms}\\cdot(1+\\text{momssats})\\)</p><div class=\"facit-matte\">\\[240\\cdot1{,}12=268{,}80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 268,80 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % moms: multiplicera med 1,12</p><div class=\"facit-matte\">\\[240\\cdot1{,}12=268{,}80\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 268,80 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "formaga": [
       "procedur"
@@ -166810,7 +166925,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 268.8,
     "tolerans": 0.01,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1520",
@@ -176279,7 +176395,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "typ": "moms efter rabatt",
-    "t": "<p>En cykel kostar 2 250 kr inklusive 25 % moms. Butiken ger 20 % rabatt på priset.</p><p>Hur många kronor av det rabatterade priset är moms? Svara i kronor.</p>",
+    "t": "<p>En cykel kostar 2 250 kr inklusive 25 % moms. Butiken ger 20 % rabatt på priset.</p><p>Hur många kronor av det rabatterade priset är moms?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pris efter rabatt</p><div class=\"facit-matte\">\\[0{,}80\\cdot2250=1800\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Priset utan moms</p><div class=\"facit-matte\">\\[\\frac{1800}{1{,}25}=1440\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Momsen är skillnaden mellan priset med och utan moms</p><div class=\"facit-matte\">\\[1800-1440=360\\text{ kr}\\]</div><p>Observera att momsen inte är 25 % av 1 800 kr utan 20 % av priset inklusive moms.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "formaga": [
@@ -176296,7 +176412,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 360,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.790",
@@ -176309,7 +176426,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "offert för ett snickeriarbete",
     "t": "<p>En snickare räknar med 3 arbetsdagar à 7,5 timmar. Timpriset är 520 kr och materialet kostar 4 800 kr, båda utan moms. Kunden betalar 25 % moms på allt. Vad blir totalpriset för kunden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad</p><div class=\"facit-matte\">\\[3\\cdot7{,}5\\cdot520=11\\,700\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Summa utan moms</p><div class=\"facit-matte\">\\[11\\,700+4800=16\\,500\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg på 25 % moms: multiplicera med 1,25</p><div class=\"facit-matte\">\\[16\\,500\\cdot1{,}25=20\\,625\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 625 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetskostnad: 3 dagar à 7,5 timmar</p><div class=\"facit-matte\">\\[3\\cdot7{,}5\\cdot520=11\\,700\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg till materialet</p><div class=\"facit-matte\">\\[11\\,700+4\\,800=16\\,500\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Lägg på 25 % moms: multiplicera med 1,25</p><div class=\"facit-matte\">\\[16\\,500\\cdot1{,}25=20\\,625\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 625 kr</p></div>",
     "familj": "Kostnad för material och arbete",
     "formaga": [
       "problemlösning"
@@ -176325,7 +176442,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 20625,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.791",
@@ -176338,7 +176456,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "inköpspris ur pris med påslag och moms",
     "t": "<p>En butik säljer en jacka för 1 495 kr inklusive 25 % moms. Butiken har lagt på 130 % på inköpspriset för att få priset utan moms. Vad var inköpspriset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort momsen</p><div class=\"facit-matte\">\\[\\frac{1495}{1{,}25}=1196\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Ta bort påslaget</p><p>Ett påslag på 130 % betyder att priset utan moms är 230 % av inköpspriset.</p><div class=\"facit-matte\">\\[\\frac{1196}{2{,}30}=520\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 520 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta bort momsen: dela med 1,25</p><div class=\"facit-matte\">\\[\\frac{1\\,495}{1{,}25}=1\\,196\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Ta bort påslaget: 130 % påslag ger 230 %</p><div class=\"facit-matte\">\\[\\frac{1\\,196}{2{,}30}=520\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 520 kr</p></div>",
     "familj": "Moms, rabatt och påslag",
     "formaga": [
       "problemlösning"
@@ -176354,7 +176472,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 520,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.792",
@@ -176367,7 +176486,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "när kaffemaskinen har betalat sig",
     "t": "<p>Ett kafé köper en kaffemaskin för 18 000 kr. Varje kopp kaffe kostar 3,50 kr i råvaror och säljs för 25 kr. Hur många koppar måste kaféet sälja för att maskinen ska vara betald?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinst per kopp</p><div class=\"facit-matte\">\\[25-3{,}50=21{,}50\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Dela maskinens pris med vinsten per kopp och avrunda uppåt</p><div class=\"facit-matte\">\\[\\frac{18\\,000}{21{,}50}\\approx837{,}2\\]</div><p>Efter 837 koppar saknas fortfarande några kronor, så det behövs 838 koppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 838 koppar</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som varje kopp ger</p><div class=\"facit-matte\">\\[25-3{,}50=21{,}50\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Dela maskinens pris med det och avrunda uppåt</p><div class=\"facit-matte\">\\[\\frac{18\\,000}{21{,}50}\\approx837{,}2\\]</div><p>Efter 837 koppar saknas fortfarande några kronor, så det behövs 838 koppar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 838 koppar</p></div>",
     "familj": "Kostnad för material och arbete",
     "formaga": [
       "problemlösning"
@@ -176383,7 +176502,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 838,
     "tolerans": 0,
-    "svarEnhet": "koppar"
+    "svarEnhet": "koppar",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.793",

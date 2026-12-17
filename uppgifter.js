@@ -65825,16 +65825,16 @@ window.BANK = [
     "niva": "E",
     "typ": "densitet från vätsketryck",
     "poang": "(2/0/0)",
-    "t": "<p>I en stillastående vätska på 2,5 m djup är trycket 24,55 kPa högre än vid ytan.</p><p>Bestäm vätskans densitet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lös ut densiteten ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=24550\\,\\mathrm{Pa}.\\]\\[\\rho=\\frac{\\Delta p}{gh}=\\frac{24550}{9{,}82\\cdot2{,}5}\\approx1000\\,\\mathrm{kg/m^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1000\\,\\mathrm{kg/m^3}\\).</p></div>",
+    "t": "<p>I en stillastående vätska på 2,5 m djup är trycket 24,6 kPa högre än vid ytan.</p><p>Bestäm vätskans densitet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lös ut densiteten ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=24\\,600\\,\\mathrm{Pa}.\\]\\[\\rho=\\frac{\\Delta p}{gh}=\\frac{24\\,600}{9{,}82\\cdot2{,}5}\\approx1000\\,\\mathrm{kg/m^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(1000\\,\\mathrm{kg/m^3}\\).</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "vatsketryck__densitet_fran_vatsketryck",
     "svarstyp": "numeriskt",
-    "rättSvar": 1000,
-    "tolerans": 0,
+    "rättSvar": 1002.0366598778004,
+    "tolerans": 10,
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
@@ -65847,14 +65847,14 @@ window.BANK = [
     "familjTidigare": [
       "Densitet från vätsketryck"
     ],
-    "svarVardesiffror": 1
+    "svarVardesiffror": 2
   },
   {
     "id": "6.306",
     "kap": 6,
     "omr": "vatsketryck",
-    "t": "<p>En stillastående vätska ger tryckökningen 17 676 Pa över en vertikal höjdskillnad på 2,0 m.</p><p>Bestäm densiteten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lös ut densiteten ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=17676\\,\\mathrm{Pa}.\\]\\[\\rho=\\frac{\\Delta p}{gh}=\\frac{17676}{9{,}82\\cdot2}\\approx900\\,\\mathrm{kg/m^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(900\\,\\mathrm{kg/m^3}\\).</p></div>",
+    "t": "<p>En stillastående vätska ger tryckökningen 17,7 kPa över en vertikal höjdskillnad på 2,0 m.</p><p>Bestäm densiteten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lös ut densiteten ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=17\\,700\\,\\mathrm{Pa}.\\]\\[\\rho=\\frac{\\Delta p}{gh}=\\frac{17\\,700}{9{,}82\\cdot2{,}0}\\approx900\\,\\mathrm{kg/m^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(900\\,\\mathrm{kg/m^3}\\).</p></div>",
     "niva": "E",
     "traningsniva": 2,
     "familj": "Vätsketryck p = ρgh",
@@ -65869,8 +65869,8 @@ window.BANK = [
     ],
     "spel": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 900,
-    "tolerans": 0,
+    "rättSvar": 901.2219959266802,
+    "tolerans": 10,
     "självrättning": true,
     "svarEnhet": "kg/m³",
     "svarFormat": "numeriskt",
@@ -65878,7 +65878,7 @@ window.BANK = [
     "familjTidigare": [
       "Densitet från vätsketryck"
     ],
-    "svarVardesiffror": 1
+    "svarVardesiffror": 2
   },
   {
     "id": "6.11",
@@ -67390,16 +67390,16 @@ window.BANK = [
     "niva": "E",
     "typ": "djup från vätsketryck",
     "poang": "(2/0/0)",
-    "t": "<p>I vatten är trycket 29,46 kPa högre än vid ytan.</p><p>Bestäm djupet.</p>",
+    "t": "<p>I vatten är trycket 29,5 kPa högre än vid ytan.</p><p>Bestäm djupet.</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd tryckskillnaden från ytan och lös ut djupet ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=29460\\,\\mathrm{Pa}.\\]\\[h=\\frac{\\Delta p}{\\rho g}=\\frac{29460}{1000\\cdot9{,}82}\\approx3\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}0\\,\\mathrm{m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd tryckskillnaden från ytan och lös ut djupet ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=29\\,500\\,\\mathrm{Pa}.\\]\\[h=\\frac{\\Delta p}{\\rho g}=\\frac{29\\,500}{1000\\cdot9{,}82}\\approx3{,}0\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}0\\,\\mathrm{m}\\).</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "vatsketryck__djup_fran_vatsketryck",
     "svarstyp": "numeriskt",
-    "rättSvar": 3,
+    "rättSvar": 3.0040733197556007,
     "tolerans": 0.05,
     "självrättning": true,
     "miniräknare": true,
@@ -67413,15 +67413,15 @@ window.BANK = [
     "familjTidigare": [
       "Djup från vätsketryck"
     ],
-    "svarVardesiffror": 1
+    "svarVardesiffror": 2
   },
   {
     "id": "6.305",
     "kap": 6,
     "omr": "vatsketryck",
-    "t": "<p>Trycket ökar med 3928 Pa från ytan till en punkt i vatten.</p><p>Bestäm punktens djup.</p>",
+    "t": "<p>Trycket ökar med 3,9 kPa från ytan till en punkt i vatten.</p><p>Bestäm punktens djup.</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd tryckskillnaden från ytan och lös ut djupet ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=3928\\,\\mathrm{Pa}.\\]\\[h=\\frac{\\Delta p}{\\rho g}=\\frac{3928}{1000\\cdot9{,}82}\\approx0{,}4\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}40\\,\\mathrm{m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd tryckskillnaden från ytan och lös ut djupet ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=3900\\,\\mathrm{Pa}.\\]\\[h=\\frac{\\Delta p}{\\rho g}=\\frac{3900}{1000\\cdot9{,}82}\\approx0{,}40\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}40\\,\\mathrm{m}\\).</p></div>",
     "niva": "E",
     "traningsniva": 2,
     "familj": "Vätsketryck p = ρgh",
@@ -67436,7 +67436,7 @@ window.BANK = [
     ],
     "spel": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.4,
+    "rättSvar": 0.3971486761710794,
     "tolerans": 0.005,
     "självrättning": true,
     "svarEnhet": "m",
@@ -67445,7 +67445,7 @@ window.BANK = [
     "familjTidigare": [
       "Djup från vätsketryck"
     ],
-    "svarVardesiffror": 1
+    "svarVardesiffror": 2
   },
   {
     "id": "6.31",
@@ -69968,16 +69968,16 @@ window.BANK = [
     "niva": "E",
     "typ": "area från kontakttryck",
     "poang": "(1/0/0)",
-    "t": "<p>En person med massan 75 kg står stilla på ett ben. Trycket mot golvet är 36,825 kPa. Bestäm skons kontaktyta.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla trycket till 36 825 Pa och beräkna tyngdkraften.\\[F=75\\cdot9{,}82=736{,}5\\,\\mathrm N\\]\\[A=\\frac{736{,}5}{36825}=0{,}0200\\,\\mathrm{m^2}\\]Omvandla till cm²: 0,0200 · 10 000 = 200.</p><p class=\"facit-svar\"><strong>Svar:</strong> 200 cm².</p></div>",
+    "t": "<p>En person med massan 75 kg står stilla på ett ben. Trycket mot golvet är 37 kPa. Bestäm skons kontaktyta.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla trycket till 37 000 Pa och beräkna tyngdkraften.\\[F=75\\cdot9{,}82=736{,}5\\,\\mathrm N\\]\\[A=\\frac{736{,}5}{37\\,000}\\approx0{,}0199\\,\\mathrm{m^2}\\]Omvandla till cm²: 0,0199 · 10 000 ≈ 199.</p><p class=\"facit-svar\"><strong>Svar:</strong> 200 cm².</p></div>",
     "familj": "Tryck p = F/A",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "tryck__area_fran_kontakttryck",
     "svarstyp": "numeriskt",
-    "rättSvar": 200,
-    "tolerans": 0,
+    "rättSvar": 199.05405405405403,
+    "tolerans": 2,
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
@@ -69990,7 +69990,7 @@ window.BANK = [
     "familjTidigare": [
       "Area från kontakttryck"
     ],
-    "svarVardesiffror": 1
+    "svarVardesiffror": 2
   },
   {
     "id": "6.61",
@@ -72539,16 +72539,16 @@ window.BANK = [
     "niva": "E",
     "typ": "massa från kontakttryck",
     "poang": "(1/0/0)",
-    "t": "<p>En last står stilla på en horisontell yta med kontaktytan 240 cm². Trycket är 19,64 kPa. Bestäm lastens massa.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla arean till 0,0240 m² och trycket till 19 640 Pa. Tryckkraften motsvarar lastens tyngdkraft.\\[F=pA=19640\\cdot0{,}0240=471{,}36\\,\\mathrm N\\]\\[m=\\frac{F}{g}=\\frac{471{,}36}{9{,}82}=48\\,\\mathrm{kg}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 48,0 kg.</p></div>",
+    "t": "<p>En last står stilla på en horisontell yta med kontaktytan 240 cm². Trycket är 20 kPa. Bestäm lastens massa.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Omvandla arean till 0,0240 m² och trycket till 20 000 Pa. Tryckkraften motsvarar lastens tyngdkraft.\\[F=pA=20\\,000\\cdot0{,}0240=480\\,\\mathrm N\\]\\[m=\\frac{F}{g}=\\frac{480}{9{,}82}\\approx48{,}9\\,\\mathrm{kg}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 49 kg.</p></div>",
     "familj": "Tryck p = F/A",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "tryck__massa_fran_kontakttryck",
     "svarstyp": "numeriskt",
-    "rättSvar": 48,
-    "tolerans": 0.05,
+    "rättSvar": 48.87983706720978,
+    "tolerans": 0.5,
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
@@ -72693,16 +72693,16 @@ window.BANK = [
     "niva": "E",
     "typ": "tryck från uppmätt kraft",
     "poang": "(1/0/0)",
-    "t": "<p>En maskins stödfot trycker med 687,4 N mot golvet. Kontaktytan är 180 cm². Bestäm trycket mot golvet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kontaktytan är 180/10 000 = 0,0180 m².\\[p=\\frac{687{,}4}{0{,}0180}=38188{,}888\\ldots\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 38,19 kPa.</p></div>",
+    "t": "<p>En maskins stödfot trycker med 690 N mot golvet. Kontaktytan är 180 cm². Bestäm trycket mot golvet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kontaktytan är 180/10 000 = 0,0180 m².\\[p=\\frac{690}{0{,}0180}\\approx38\\,300\\,\\mathrm{Pa}\\]</p><p class=\"facit-svar\"><strong>Svar:</strong> 38 kPa.</p></div>",
     "familj": "Tryck p = F/A",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "tryck__kontakttryck_fran_tyngd",
     "svarstyp": "numeriskt",
-    "rättSvar": 38.18888888888888,
-    "tolerans": 0.005,
+    "rättSvar": 38.333333333333336,
+    "tolerans": 0.4,
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
@@ -72715,7 +72715,7 @@ window.BANK = [
     "familjTidigare": [
       "Kontakttryck från tyngd"
     ],
-    "svarVardesiffror": 4
+    "svarVardesiffror": 2
   },
   {
     "id": "6.95",
@@ -73945,8 +73945,8 @@ window.BANK = [
     "niva": "C",
     "typ": "okänt vätskeskikt",
     "poang": "(0/2/0)",
-    "t": "<p>En öppen tank innehåller ett 1,0 m tjockt oljelager ovanpå vatten. Oljans densitet är 800 kg/m³. Övertrycket vid botten är 27,496 kPa.</p><p>Bestäm vattenlagrets tjocklek.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Oljan och vattnet bidrar tillsammans till tryckökningen 27,496 kPa = 27496 Pa.</p>\\[27496=(800\\cdot1{,}0+1000h)\\cdot9{,}82.\\]<p>Dividera först med g. Dra bort oljans bidrag och dividera sedan med vattnets densitet.</p>\\[h=\\frac{27496/9{,}82-800}{1000}=2{,}0\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}0\\,\\mathrm{m}\\).</p></div>",
+    "t": "<p>En öppen tank innehåller ett 1,0 m tjockt oljelager ovanpå vatten. Oljans densitet är 800 kg/m³. Övertrycket vid botten är 27,5 kPa.</p><p>Bestäm vattenlagrets tjocklek.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Oljan och vattnet bidrar tillsammans till tryckökningen 27,5 kPa = 27 500 Pa.</p>\\[27\\,500=(800\\cdot1{,}0+1000h)\\cdot9{,}82.\\]<p>Dividera först med g. Dra bort oljans bidrag och dividera sedan med vattnets densitet.</p>\\[h=\\frac{27\\,500/9{,}82-800}{1000}\\approx2{,}0\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}0\\,\\mathrm{m}\\).</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
       "modellering",
@@ -73954,7 +73954,7 @@ window.BANK = [
     ],
     "familjNyckel": "vatsketryck__okant_vatskeskikt",
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
+    "rättSvar": 2.00040733197556,
     "tolerans": 0.05,
     "självrättning": true,
     "miniräknare": true,
@@ -73968,7 +73968,7 @@ window.BANK = [
     "familjTidigare": [
       "Okänt vätskeskikt"
     ],
-    "svarVardesiffror": 1,
+    "svarVardesiffror": 2,
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³."
   },
   {
@@ -75441,16 +75441,16 @@ window.BANK = [
     "niva": "E",
     "typ": "densitet från vätsketryck",
     "poang": "(2/0/0)",
-    "t": "<p>En sensor sitter 2,5 m under ytan i en öppen tank med okänd vätska. Sensorn visar övertrycket 21,3585 kPa.</p><p>Bestäm vätskans densitet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lös ut densiteten ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=21358{,}5\\,\\mathrm{Pa}.\\]\\[\\rho=\\frac{\\Delta p}{gh}=\\frac{21358{,}5}{9{,}82\\cdot2{,}5}\\approx870\\,\\mathrm{kg/m^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(870\\,\\mathrm{kg/m^3}\\).</p></div>",
+    "t": "<p>En sensor sitter 2,5 m under ytan i en öppen tank med okänd vätska. Sensorn visar övertrycket 21,4 kPa.</p><p>Bestäm vätskans densitet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lös ut densiteten ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=21\\,400\\,\\mathrm{Pa}.\\]\\[\\rho=\\frac{\\Delta p}{gh}=\\frac{21\\,400}{9{,}82\\cdot2{,}5}\\approx870\\,\\mathrm{kg/m^3}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(870\\,\\mathrm{kg/m^3}\\).</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "vatsketryck__densitet_fran_vatsketryck",
     "svarstyp": "numeriskt",
-    "rättSvar": 870,
-    "tolerans": 0,
+    "rättSvar": 871.6904276985744,
+    "tolerans": 10,
     "självrättning": true,
     "miniräknare": true,
     "geogebra": false,
@@ -169005,17 +169005,17 @@ window.BANK = [
     "niva": "E",
     "typ": "djup från tryckökning",
     "poang": "(1/0/0)",
-    "t": "<p>I vatten är tryckökningen 19,64 kPa på ett visst djup.</p><p>Bestäm djupet.</p>",
+    "t": "<p>I vatten är tryckökningen 19,6 kPa på ett visst djup.</p><p>Bestäm djupet.</p>",
     "kgInstruktion": "Vattnets densitet är 1000 kg/m³.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd tryckskillnaden från ytan och lös ut djupet ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=19640\\,\\mathrm{Pa}.\\]\\[h=\\frac{\\Delta p}{\\rho g}=\\frac{19640}{1000\\cdot9{,}82}\\approx2\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}00\\,\\mathrm{m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Använd tryckskillnaden från ytan och lös ut djupet ur \\(\\Delta p=\\rho gh\\).</p>\\[\\Delta p=19\\,600\\,\\mathrm{Pa}.\\]\\[h=\\frac{\\Delta p}{\\rho g}=\\frac{19\\,600}{1000\\cdot9{,}82}\\approx2{,}0\\,\\mathrm m.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}0\\,\\mathrm{m}\\).</p></div>",
     "familj": "Vätsketryck p = ρgh",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "vatsketryck__djup_fran_vatsketryck",
     "svarstyp": "numeriskt",
-    "rättSvar": 2,
-    "tolerans": 0.005,
+    "rättSvar": 1.9959266802443991,
+    "tolerans": 0.02,
     "självrättning": true,
     "ledtrad": "<p>Omvandla kPa till Pa innan du löser ut djupet.</p>",
     "traningsniva": 2,
@@ -169028,7 +169028,7 @@ window.BANK = [
     "familjTidigare": [
       "Djup från vätsketryck"
     ],
-    "svarVardesiffror": 3
+    "svarVardesiffror": 2
   },
   {
     "id": "6.357",

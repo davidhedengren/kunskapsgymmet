@@ -97696,26 +97696,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Risken för ett fel är 0,5 % per enhet. Hur många fel förväntas ungefär bland 2 000 enheter om risken är lika för alla?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}005\\cdot2\\,000=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ungefär 10 fel</p></div>",
+    "t": "<p>En tillverkare räknar med att 0,5 % av alla hörlurar är trasiga redan vid leveransen. En butik beställer 2 000 hörlurar. Hur många trasiga hörlurar kan butiken räkna med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör om 0,5 % till decimalform</p><div class=\"facit-matte\">\\[0{,}5\\,\\%=0{,}005\\]</div></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[0{,}005\\cdot2\\,000=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ungefär 10 trasiga hörlurar</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
     "rättSvar": "10",
-    "tolerans": 1,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Gör först om 0,5 % till decimalform och multiplicera med antalet enheter.</p>",
+    "ledtrad": "<p>Hur många är 1 % av 2 000? Hur många är då 0,5 %?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.07",
@@ -98306,7 +98307,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett larmsystem har tre oberoende sensorer. Varje sensor upptäcker ett inbrott med sannolikheten 0,8. Larmet utlöses om <strong>minst en</strong> av sensorerna upptäcker inbrottet.</p><p>Bestäm sannolikheten att larmet <em>inte</em> utlöses vid ett inbrott, och sannolikheten att larmet utlöses.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>En sensor missar med sannolikheten</p><div class=\"facit-matte\">\\[1-0{,}8=0,2\\].</div></div></li><li><p>Larmet uteblir bara om alla tre missar:</p><div class=\"facit-matte\">\\[P(\\text{inget larm})=0{,}2^3=0{,}008\\].</div></li><li><div class=\"facit-berakning\"><p>Larm är komplementet:</p><div class=\"facit-matte\">\\[1-0{,}008=0{,}992\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: inget larm 0,008 (0,8 %); larm 0,992 (99,2 %).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: \\(P(\\text{inte }A)=1-P(A)\\) för en sensor</p><div class=\"facit-matte\">\\[P(\\text{missar})=1-0{,}8=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Inget larm: alla tre sensorer missar</p><div class=\"facit-matte\">\\[0{,}2\\cdot0{,}2\\cdot0{,}2=0{,}008\\]</div></li><li><p class=\"facit-rubrik\">Larm är motsatsen till inget larm</p><div class=\"facit-matte\">\\[1-0{,}008=0{,}992\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> inget larm 0,008 (0,8 %) och larm 0,992 (99,2 %)</p></div>",
     "familj": "Bedöma risk och säkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -98316,8 +98317,8 @@ window.BANKMA1 = [
       0.992
     ],
     "tolerans": [
-      0.0001,
-      0.0001
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -98335,7 +98336,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.23",
@@ -98348,25 +98350,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Risken för ett visst fel är 1 på 500 försök. Skriv risken i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv risken som ett bråk och sedan i procent</p><div class=\"facit-matte\">\\[\\frac1{500}=0{,}002=0{,}2\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,2 %</p></div>",
+    "t": "<p>Ungefär 1 av 500 incheckade väskor kommer inte fram samtidigt som resenären. Hur stor är risken i procent att en incheckad väska inte kommer fram i tid?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”1 av 500” är bråket \\(\\frac1{500}\\)</p><div class=\"facit-matte\">\\[\\frac1{500}=0{,}002\\]</div></li><li><p class=\"facit-rubrik\">Decimalform till procent: multiplicera med 100</p><div class=\"facit-matte\">\\[0{,}002=0{,}2\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,2 %</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "0.2",
-    "tolerans": null,
+    "rättSvar": 0.2,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>”1 på 500” betyder bråket \\(1/500\\). Gör om bråket till procent.</p>",
+    "ledtrad": "<p>Skriv \\(\\frac1{500}\\) i decimalform. Hur många procent är det?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "svarFormat": "procent",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.24",
@@ -98967,15 +98972,15 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Risken att en viss komponent går sönder är 1 på 2 500 under komponentens livstid. En maskin innehåller 10 000 sådana komponenter.</p><p>a) Hur många komponenter förväntas gå sönder?<br>b) Om varje trasig komponent kostar 450 kr att byta, vad blir den förväntade totala kostnaden?<br>c) Vilken tolkning av svaret i a är riktig?<br>A. Exakt så många måste gå sönder i varje maskin.<br>B. Högst så många kan gå sönder i en maskin.<br>C. Det är ett genomsnitt som väntas över många liknande maskiner.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[10\\,000\\cdot1/2500=4\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(4\\cdot450=1800\\) kr.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett förväntat värde är ett långsiktigt genomsnitt, inte ett löfte om utfallet i en enskild maskin.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar: 4; 1 800 kr; C.</strong></p></div>",
+    "t": "<p>En solcellspark har 10 000 solpaneler. Risken att en viss panel går sönder under ett år är 1 på 2 500.</p><p>a) Hur många paneler kan väntas gå sönder under ett år?<br>b) Det kostar 4 500 kr att byta en trasig panel. Hur stor kostnad för byten kan parken räkna med under ett år?<br>c) Vilken tolkning av det förväntade antalet trasiga paneler är riktig?<br>A. Exakt så många paneler går sönder varje år.<br>B. Fler paneler än så kan inte gå sönder under ett år.<br>C. Sett över många år går i genomsnitt ungefär så många paneler sönder per år.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac1{2\\,500}\\cdot10\\,000\\\\&=\\frac{10\\,000}{2\\,500}=4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 paneler</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal trasiga paneler</p><div class=\"facit-matte\">\\[\\frac{10\\,000}{2\\,500}=4\\]</div></li><li><p class=\"facit-rubrik\">Förväntad kostnad: \\(\\text{förväntat antal}\\cdot\\text{kostnad per gång}\\)</p><div class=\"facit-matte\">\\[4\\cdot4\\,500=18\\,000\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett förväntat antal är ett genomsnitt</p><p>Ett år kan två paneler gå sönder, ett annat år sex. Över många år hamnar medelvärdet nära det förväntade antalet.</p></li><li><p class=\"facit-rubrik\">Därför stämmer inte A och B</p><p>A påstår att antalet alltid blir exakt så stort och B att det aldrig kan bli större. Båda är fel, eftersom antalet varierar från år till år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C</p></div></div></div></div>",
     "familj": "Bedöma risk och säkerhet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
       4,
-      1800,
+      18000,
       "C"
     ],
     "tolerans": [
@@ -98988,7 +98993,7 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Förväntat antal är antal komponenter gånger risk per komponent. Fundera sedan på vad ordet ”förväntat” betyder statistiskt.</p>",
+    "ledtrad": "<p>Förväntat antal är risken gånger antalet paneler. Fundera sedan på vad ordet ”förväntat” betyder.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -99002,38 +99007,39 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Risken att en viss komponent går sönder är 1 på 2 500 under komponentens livstid. En maskin innehåller 10 000 sådana komponenter.</p><p>Hur många komponenter förväntas gå sönder?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[10\\,000\\cdot1/2500=4\\].</div></li></ol></div>",
+        "t": "<p>En solcellspark har 10 000 solpaneler. Risken att en viss panel går sönder under ett år är 1 på 2 500.</p><p>Hur många paneler kan väntas gå sönder under ett år?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac1{2\\,500}\\cdot10\\,000\\\\&=\\frac{10\\,000}{2\\,500}=4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 paneler</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Förväntat antal är antal komponenter gånger risk per komponent. Fundera sedan på vad ordet ”förväntat” betyder statistiskt.</p>",
+        "ledtrad": "<p>Hur många gånger går 2 500 in i 10 000?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Risken att en viss komponent går sönder är 1 på 2 500 under komponentens livstid. En maskin innehåller 10 000 sådana komponenter.</p><p>Om varje trasig komponent kostar 450 kr att byta, vad blir den förväntade totala kostnaden?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(4\\cdot450=1800\\) kr.</p></li></ol></div>",
+        "t": "<p>En solcellspark har 10 000 solpaneler. Risken att en viss panel går sönder under ett år är 1 på 2 500.</p><p>Det kostar 4 500 kr att byta en trasig panel. Hur stor kostnad för byten kan parken räkna med under ett år?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal trasiga paneler</p><div class=\"facit-matte\">\\[\\frac{10\\,000}{2\\,500}=4\\]</div></li><li><p class=\"facit-rubrik\">Förväntad kostnad: \\(\\text{förväntat antal}\\cdot\\text{kostnad per gång}\\)</p><div class=\"facit-matte\">\\[4\\cdot4\\,500=18\\,000\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 000 kr</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Förväntat antal är antal komponenter gånger risk per komponent. Fundera sedan på vad ordet ”förväntat” betyder statistiskt.</p>",
+        "ledtrad": "<p>Räkna först hur många paneler som väntas gå sönder. Vad kostar de tillsammans?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Risken att en viss komponent går sönder är 1 på 2 500 under komponentens livstid. En maskin innehåller 10 000 sådana komponenter.</p><p>Vilken tolkning av det förväntade antalet trasiga komponenter i en maskin är riktig?<br>A. Exakt så många måste gå sönder i varje maskin.<br>B. Högst så många kan gå sönder i en maskin.<br>C. Det är ett genomsnitt som väntas över många liknande maskiner.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett förväntat värde är ett långsiktigt genomsnitt, inte ett löfte om utfallet i en enskild maskin.</p></li></ol></div>",
+        "t": "<p>En solcellspark har 10 000 solpaneler. Risken att en viss panel går sönder under ett år är 1 på 2 500.</p><p>Vilken tolkning av det förväntade antalet trasiga paneler är riktig?<br>A. Exakt så många paneler går sönder varje år.<br>B. Fler paneler än så kan inte gå sönder under ett år.<br>C. Sett över många år går i genomsnitt ungefär så många paneler sönder per år.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett förväntat antal är ett genomsnitt</p><p>Ett år kan två paneler gå sönder, ett annat år sex. Över många år hamnar medelvärdet nära det förväntade antalet.</p></li><li><p class=\"facit-rubrik\">Därför stämmer inte A och B</p><p>A påstår att antalet alltid blir exakt så stort och B att det aldrig kan bli större. Båda är fel, eftersom antalet varierar från år till år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Förväntat antal är antal komponenter gånger risk per komponent. Fundera sedan på vad ordet ”förväntat” betyder statistiskt.</p>",
+        "ledtrad": "<p>Kan antalet trasiga paneler bli olika stort olika år?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.41",
@@ -100051,27 +100057,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Två oberoende säkerhetssystem misslyckas med sannolikheterna 0,02 respektive 0,03. Hur stor är sannolikheten att båda misslyckas samtidigt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För att båda oberoende systemen ska misslyckas måste båda felhändelserna inträffa:</p><div class=\"facit-matte\">\\[0{,}02\\cdot0{,}03=0{,}0006=0{,}06\\%\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 0,0006.</strong></p></div>",
+    "t": "<p>En server har två strömförsörjningar som fungerar oberoende av varandra. Under en månad slutar den ena att fungera med sannolikheten 0,05 och den andra med sannolikheten 0,04. Servern stängs av bara om båda slutar fungera. Hur stor är sannolikheten att servern stängs av under en månad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Servern stängs av bara om båda strömförsörjningarna slutar fungera</p><p>Det är två oberoende händelser som båda ska inträffa.</p></li><li><p class=\"facit-rubrik\">Båda inträffar: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}05\\cdot0{,}04=0{,}002\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,002 (0,2 %)</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "0.0006",
-    "tolerans": null,
+    "rättSvar": "0.002",
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>”Båda” och oberoende händelser leder till multiplikation av de två riskerna.</p>",
+    "ledtrad": "<p>Vilken räkneregel gäller när två oberoende händelser båda ska inträffa?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.68",
@@ -100085,7 +100092,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I ett spel kastas tre tärningar. Tre sexor ger +240 kr, exakt två +140 kr, exakt en +40 kr och ingen sexa −60 kr. Om spelet spelas 1 000 gånger, ungefär vilken vinst eller förlust kan man förvänta sig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheterna för 0, 1, 2 och 3 sexor är \\(125/216\\),</p></li><li><p>\\(75/216\\),</p></li><li><p>\\(15/216\\) och \\(1/216\\).</p></li><li><p>Förväntat resultat per spel blir</p></li><li><p>\\((-60)\\frac{125}{216}+40\\frac{75}{216}+140\\frac{15}{216}+240\\frac1{216}=-10\\) kr.</p></li><li><p>På 1 000 spel är det \\(-10\\cdot1000=-10\\,000\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar: cirka 10 000 kr i förlust.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sexa har sannolikheten 1/6 och annat tal 5/6 på varje tärning</p><p>Tärningarna påverkar inte varandra, så sannolikheterna multipliceras.</p></li><li><p class=\"facit-rubrik\">Ingen sexa och tre sexor: en väg var</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(0)=\\left(\\tfrac56\\right)^3=\\tfrac{125}{216}\\\\&P(3)=\\left(\\tfrac16\\right)^3=\\tfrac1{216}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Exakt en sexa: den kan komma på första, andra eller tredje tärningen</p><div class=\"facit-matte\">\\[P(1)=3\\cdot\\tfrac16\\cdot\\tfrac56\\cdot\\tfrac56=\\tfrac{75}{216}\\]</div></li><li><p class=\"facit-rubrik\">Exakt två sexor: tärningen utan sexa kan vara vilken som helst av de tre</p><div class=\"facit-matte\">\\[P(2)=3\\cdot\\tfrac16\\cdot\\tfrac16\\cdot\\tfrac56=\\tfrac{15}{216}\\]</div></li><li><p class=\"facit-rubrik\">Förväntat resultat per spel: summan av \\(\\text{utbetalning}\\cdot\\text{sannolikhet}\\)</p><p>Räkna först utbetalningen gånger antalet utfall av de 216:</p><div class=\"facit-matte\">\\[\\begin{aligned}&-60\\cdot125=-7\\,500\\\\&40\\cdot75=3\\,000\\\\&140\\cdot15=2\\,100\\\\&240\\cdot1=240\\end{aligned}\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{-7\\,500+3\\,000+2\\,100+240}{216}\\\\&=\\frac{-2\\,160}{216}=-10\\text{ kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förväntat resultat på 1 000 spel</p><div class=\"facit-matte\">\\[-10\\cdot1\\,000=-10\\,000\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> en förlust på ungefär 10 000 kr</p></div>",
     "familj": "Bedöma risk och säkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -100109,7 +100116,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.69",
@@ -105899,26 +105907,28 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En fabrik provar 800 likadana lampor. I genomsnitt går 12 av lamporna sönder under provet. Uppskatta risken i procent att en lampa går sönder.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\frac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{12}{800}=0{,}015=1{,}5\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\dfrac{\\text{antal trasiga}}{\\text{antal provade}}\\)</p><div class=\"facit-matte\">\\[\\frac{12}{800}=0{,}015\\]</div></li><li><p class=\"facit-rubrik\">Decimalform till procent: multiplicera med 100</p><div class=\"facit-matte\">\\[0{,}015=1{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 %</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 1.5,
-    "tolerans": 0.01,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Förväntat antal = antal försök · sannolikhet. Här är sannolikheten den okända faktorn.</p>",
+    "ledtrad": "<p>Hur stor andel av de provade lamporna gick sönder?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "svarFormat": "procent"
+    "svarFormat": "procent",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.227",
@@ -105932,7 +105942,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>System A har haft 6 fel på 1 200 användningar. System B har haft 8 fel på 2 000 användningar. Vilket system har lägst observerad felrisk?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>System A:</p><div class=\"facit-matte\">\\[6/1200=0{,}005=0{,}5\\%\\].</div></div></li><li><div class=\"facit-berakning\"><p>System B:</p><div class=\"facit-matte\">\\[8/2000=0{,}004=0{,}4\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: System B.</strong> Man ska jämföra andelar, inte bara antal fel.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen fel i system A</p><div class=\"facit-matte\">\\[\\frac{6}{1\\,200}=0{,}005=0{,}5\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Andelen fel i system B</p><div class=\"facit-matte\">\\[\\frac{8}{2\\,000}=0{,}004=0{,}4\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Jämför andelarna, inte antalen</p><p>B har fler fel men har också använts många fler gånger. Andelen fel är lägst i B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> System B</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -105951,7 +105961,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "alternativ": [{"txt": "System A", "ratt": false, "kommentar": "A: 6/1 200 = 0,5 %. B: 8/2 000 = 0,4 %."}, {"txt": "System B", "ratt": true}, {"txt": "De har samma felrisk", "ratt": false, "kommentar": "A: 6/1 200 = 0,5 %. B: 8/2 000 = 0,4 %."}, {"txt": "Det går inte att jämföra eftersom antalet användningar skiljer sig", "ratt": false, "kommentar": "Det går att jämföra genom att räkna andelen fel i varje system."}]
+    "alternativ": [
+      {
+        "txt": "System A",
+        "ratt": false,
+        "kommentar": "A: 6/1 200 = 0,5 %. B: 8/2 000 = 0,4 %."
+      },
+      {
+        "txt": "System B",
+        "ratt": true
+      },
+      {
+        "txt": "De har samma felrisk",
+        "ratt": false,
+        "kommentar": "A: 6/1 200 = 0,5 %. B: 8/2 000 = 0,4 %."
+      },
+      {
+        "txt": "Det går inte att jämföra eftersom antalet användningar skiljer sig",
+        "ratt": false,
+        "kommentar": "Det går att jämföra genom att räkna andelen fel i varje system."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.228",
@@ -105965,7 +105996,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En händelse har risk 12 % och 250 personer utsätts för samma risk. Det förväntade antalet händelser är 30. Vad betyder detta bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett förväntat värde beskriver ett långsiktigt genomsnitt.</p></li><li><p>Det är inte ett exakt utfall för en enskild grupp.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Över många lika stora grupper väntas genomsnittet ligga nära 30, men en enskild grupp kan få fler eller färre.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[0{,}12\\cdot250=30\\]</div></li><li><p class=\"facit-rubrik\">Ett förväntat antal är ett genomsnitt</p><p>I en viss grupp på 250 personer kan det bli 25 eller 36 händelser. Tittar man på många lika stora grupper hamnar medelvärdet nära 30.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Över många lika stora grupper väntas genomsnittet ligga nära 30, men en enskild grupp kan få fler eller färre.</p></div>",
     "familj": "Bedöma risk och säkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -105983,7 +106014,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "alternativ": [{"txt": "Exakt 30 händelser måste inträffa bland de 250 personerna.", "ratt": false, "kommentar": "30 är ett förväntat värde. Det verkliga antalet kan bli fler eller färre."}, {"txt": "Varje person får 30 händelser med sannolikheten 12 %.", "ratt": false, "kommentar": "Det är hela gruppen som väntas få ungefär 30 händelser, inte varje person."}, {"txt": "Minst 30 händelser kommer att inträffa eftersom risken är 12 %.", "ratt": false, "kommentar": "Det kan också bli färre än 30."}, {"txt": "Över många lika stora grupper väntas genomsnittet ligga nära 30, men en enskild grupp kan få fler eller färre.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Exakt 30 händelser måste inträffa bland de 250 personerna.",
+        "ratt": false,
+        "kommentar": "30 är ett förväntat värde. Det verkliga antalet kan bli fler eller färre."
+      },
+      {
+        "txt": "Varje person får 30 händelser med sannolikheten 12 %.",
+        "ratt": false,
+        "kommentar": "Det är hela gruppen som väntas få ungefär 30 händelser, inte varje person."
+      },
+      {
+        "txt": "Minst 30 händelser kommer att inträffa eftersom risken är 12 %.",
+        "ratt": false,
+        "kommentar": "Det kan också bli färre än 30."
+      },
+      {
+        "txt": "Över många lika stora grupper väntas genomsnittet ligga nära 30, men en enskild grupp kan få fler eller färre.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.229",
@@ -105997,7 +106049,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En cykeluthyrning hyr ut cyklar 600 gånger under en säsong. Vid varje uthyrning är risken 8 % att cykeln skadas. En skada kostar i genomsnitt 250 kr att laga. Vilken total kostnad för skador kan uthyrningen räkna med?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Förväntat antal skador är</p><div class=\"facit-matte\">\\[600\\cdot0{,}08=48\\].</div></div></li><li><p>Förväntad total kostnad blir \\(48\\cdot250=12\\,000\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 12 000 kr.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[0{,}08\\cdot600=48\\text{ skador}\\]</div></li><li><p class=\"facit-rubrik\">Förväntad kostnad: \\(\\text{förväntat antal}\\cdot\\text{kostnad per gång}\\)</p><div class=\"facit-matte\">\\[48\\cdot250=12\\,000\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 000 kr</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -106014,7 +106066,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.230",
@@ -106028,26 +106081,27 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Risken att tåget är försenat är 10 % och risken att bussen är försenad är 20 %. Förseningarna är oberoende av varandra. Hur stor är sannolikheten att minst ett av fordonen är försenat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Ingen av riskerna inträffar med sannolikheten</p><div class=\"facit-matte\">\\[0{,}90\\cdot0{,}80=0{,}72\\].</div></div></li><li><div class=\"facit-berakning\"><p>Minst en inträffar därför med sannolikheten</p><div class=\"facit-matte\">\\[1-0{,}72=0{,}28\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: 28 %.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inget fordon är försenat: båda är i tid</p><div class=\"facit-matte\">\\[0{,}90\\cdot0{,}80=0{,}72\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}72=0{,}28=28\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,28 (28 %)</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 28,
-    "tolerans": 0.01,
+    "rättSvar": 0.28,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "procent",
+    "svarFormat": "sannolikhet",
     "ledtrad": "<p>Det är enklast att räkna sannolikheten att ingen av de två oberoende händelserna inträffar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.231",
@@ -106061,7 +106115,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Risken för regn är 5 % på lördag och 10 % på söndag. Vädret de två dagarna är oberoende av varandra. Hur stor är sannolikheten att det <strong>inte</strong> regnar någon av dagarna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheterna att respektive händelse inte inträffar är 0,95 och 0,90.</p></li><li><p>Oberoende ger</p></li><li><div class=\"facit-matte\">\\[0{,}95\\cdot0{,}90=0{,}855\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 0,855 (85,5 %).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: \\(P(\\text{inte }A)=1-P(A)\\) för varje dag</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{uppehåll lördag})=0{,}95\\\\&P(\\text{uppehåll söndag})=0{,}90\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda inträffar: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}95\\cdot0{,}90=0{,}855\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,855 (85,5 %)</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -106080,7 +106134,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.232",
@@ -106094,7 +106149,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett fel upptäcks av två larm som fungerar oberoende av varandra. Det första larmet missar felet med sannolikheten 2 % och det andra med sannolikheten 3 %.</p><p>a) Hur stor är sannolikheten att båda larmen missar felet?<br>b) Hur stor är sannolikheten att minst ett av larmen missar felet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Båda:</p><div class=\"facit-matte\">\\[0{,}02\\cdot0{,}03=0{,}0006=0{,}06\\%\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Minst en:</p><div class=\"facit-matte\">\\[1-0{,}98\\cdot0{,}97=0{,}0494=4{,}94\\%\\].</div></div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar: 0,06 % och 4,94 %.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda inträffar: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}02\\cdot0{,}03=0{,}0006=0{,}06\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0006 (0,06 %)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inget larm missar: båda upptäcker felet</p><div class=\"facit-matte\">\\[0{,}98\\cdot0{,}97=0{,}9506\\]</div></li><li><p class=\"facit-rubrik\">Minst ett missar: \\(1-P(\\text{inget missar})\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1-0{,}9506\\\\&=0{,}0494=4{,}94\\,\\%\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0494 (4,94 %)</p></div></div></div></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -106104,15 +106159,15 @@ window.BANKMA1 = [
       0.0494
     ],
     "tolerans": [
-      null,
-      null
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>I a använder du ”båda”. I b är komplementet ”ingen”, vilket undviker dubbelräkning.</p>",
+    "ledtrad": "<p>I a ska båda larmen missa. I b är det lättare att räkna motsatsen: att inget larm missar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -106126,20 +106181,20 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett fel upptäcks av två larm som fungerar oberoende av varandra. Det första larmet missar felet med sannolikheten 2 % och det andra med sannolikheten 3 %.</p><p>Hur stor är sannolikheten att båda larmen missar felet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Båda:</p><div class=\"facit-matte\">\\[0{,}02\\cdot0{,}03=0{,}0006=0{,}06\\%\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda inträffar: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}02\\cdot0{,}03=0{,}0006=0{,}06\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0006 (0,06 %)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I a använder du ”båda”. I b är komplementet ”ingen”, vilket undviker dubbelräkning.</p>",
+        "ledtrad": "<p>Båda larmen ska missa. Hur kombinerar man två oberoende sannolikheter som båda ska inträffa?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Ett fel upptäcks av två larm som fungerar oberoende av varandra. Det första larmet missar felet med sannolikheten 2 % och det andra med sannolikheten 3 %.</p><p>Hur stor är sannolikheten att minst ett av larmen missar felet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Minst en:</p><div class=\"facit-matte\">\\[1-0{,}98\\cdot0{,}97=0{,}0494=4{,}94\\%\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inget larm missar: båda upptäcker felet</p><div class=\"facit-matte\">\\[0{,}98\\cdot0{,}97=0{,}9506\\]</div></li><li><p class=\"facit-rubrik\">Minst ett missar: \\(1-P(\\text{inget missar})\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&1-0{,}9506\\\\&=0{,}0494=4{,}94\\,\\%\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0494 (4,94 %)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I a använder du ”båda”. I b är komplementet ”ingen”, vilket undviker dubbelräkning.</p>",
+        "ledtrad": "<p>Motsatsen till att minst ett larm missar är att båda upptäcker felet.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
@@ -106150,7 +106205,8 @@ window.BANKMA1 = [
     "svarFormat": [
       "sannolikhet",
       "sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.233",
@@ -106164,7 +106220,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Två händelser är oberoende av varandra och har risken 15 % respektive 25 %. Wilma säger att risken att minst en av dem inträffar är \\(15\\%+25\\%=40\\%\\). Vilken bedömning är riktig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Via komplementet: \\(1-0{,}85\\cdot0{,}75=1-0{,}6375=0{,}3625\\), alltså 36,25 %.</p></li><li><p>Summan 40 % dubbelräknar utfallet där båda riskerna inträffar.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 36,25 % är rätt, eftersom fallet där båda inträffar annars räknas två gånger.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen av händelserna inträffar</p><div class=\"facit-matte\">\\[0{,}85\\cdot0{,}75=0{,}6375\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}6375=0{,}3625=36{,}25\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Varför summan blir för stor</p><p>När 15 % och 25 % läggs ihop räknas fallet där båda inträffar två gånger. Det fallet har sannolikheten</p><div class=\"facit-matte\">\\[0{,}15\\cdot0{,}25=0{,}0375\\]</div><p>och dras bort en gång:</p><div class=\"facit-matte\">\\[40\\,\\%-3{,}75\\,\\%=36{,}25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36,25 % är rätt, eftersom fallet där båda inträffar annars räknas två gånger.</p></div>",
     "familj": "Bedöma risk och säkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106183,7 +106239,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "alternativ": [{"txt": "40 % är rätt, eftersom oberoende risker alltid kan adderas.", "ratt": false, "kommentar": "Summan räknar fallet där båda inträffar två gånger."}, {"txt": "60 % är rätt, eftersom komplementet till 40 % är 60 %.", "ratt": false, "kommentar": "60 % är komplementet till 40 %, men 40 % var redan fel."}, {"txt": "3,75 % är rätt, eftersom oberoende risker alltid ska multipliceras.", "ratt": false, "kommentar": "3,75 % är sannolikheten att båda inträffar, inte minst en."}, {"txt": "36,25 % är rätt, eftersom fallet där båda inträffar annars räknas två gånger.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "40 % är rätt, eftersom oberoende risker alltid kan adderas.",
+        "ratt": false,
+        "kommentar": "Summan räknar fallet där båda inträffar två gånger."
+      },
+      {
+        "txt": "60 % är rätt, eftersom komplementet till 40 % är 60 %.",
+        "ratt": false,
+        "kommentar": "60 % är komplementet till 40 %, men 40 % var redan fel."
+      },
+      {
+        "txt": "3,75 % är rätt, eftersom oberoende risker alltid ska multipliceras.",
+        "ratt": false,
+        "kommentar": "3,75 % är sannolikheten att båda inträffar, inte minst en."
+      },
+      {
+        "txt": "36,25 % är rätt, eftersom fallet där båda inträffar annars räknas två gånger.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.234",
@@ -107702,7 +107779,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>System A har felrisk 0,8 % vid 1 500 användningar. System B har felrisk 1,5 % vid 800 användningar. Vilket system ger störst <strong>förväntat antal fel</strong>?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>A:</p><div class=\"facit-matte\">\\[1500\\cdot0{,}008=12\\].</div></div></li><li><div class=\"facit-berakning\"><p>B:</p><div class=\"facit-matte\">\\[800\\cdot0{,}015=12\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: Samma förväntade antal.</strong> Risk per användning och förväntat antal är inte samma sak.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\) för system A</p><div class=\"facit-matte\">\\[0{,}008\\cdot1\\,500=12\\]</div></li><li><p class=\"facit-rubrik\">Samma beräkning för system B</p><div class=\"facit-matte\">\\[0{,}015\\cdot800=12\\]</div></li><li><p class=\"facit-rubrik\">Högre risk men färre användningar</p><p>B har nästan dubbelt så hög risk per användning men används ungefär hälften så många gånger. Det förväntade antalet fel blir lika stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Samma förväntade antal</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -107721,7 +107798,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "alternativ": [{"txt": "System A", "ratt": false, "kommentar": "A: 0,008 · 1 500 = 12 fel. B: 0,015 · 800 = 12 fel."}, {"txt": "System B", "ratt": false, "kommentar": "A: 0,008 · 1 500 = 12 fel. B: 0,015 · 800 = 12 fel."}, {"txt": "Samma förväntade antal", "ratt": true}, {"txt": "Det går inte att jämföra", "ratt": false, "kommentar": "Det förväntade antalet är risk gånger antal användningar."}]
+    "alternativ": [
+      {
+        "txt": "System A",
+        "ratt": false,
+        "kommentar": "A: 0,008 · 1 500 = 12 fel. B: 0,015 · 800 = 12 fel."
+      },
+      {
+        "txt": "System B",
+        "ratt": false,
+        "kommentar": "A: 0,008 · 1 500 = 12 fel. B: 0,015 · 800 = 12 fel."
+      },
+      {
+        "txt": "Samma förväntade antal",
+        "ratt": true
+      },
+      {
+        "txt": "Det går inte att jämföra",
+        "ratt": false,
+        "kommentar": "Det förväntade antalet är risk gånger antal användningar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.271",
@@ -107734,26 +107832,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En risk anges som 1 på 250. Skriv risken i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv risken som ett bråk och sedan i procent</p><div class=\"facit-matte\">\\[\\frac1{250}=0{,}004=0{,}4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,4 %</p></div>",
+    "t": "<p>Ett försäkringsbolag uppger att risken för inbrott i en villa är 1 på 125 per år. Skriv risken i procent.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”1 på 125” är bråket \\(\\frac1{125}\\)</p><p>125 · 8 = 1 000, så förläng med 8.</p><div class=\"facit-matte\">\\[\\frac1{125}=\\frac8{1\\,000}=0{,}008\\]</div></li><li><p class=\"facit-rubrik\">Decimalform till procent: multiplicera med 100</p><div class=\"facit-matte\">\\[0{,}008=0{,}8\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,8 %</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.4,
+    "rättSvar": 0.8,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna \\(1/250\\) och multiplicera decimalformen med 100.</p>",
+    "svarFormat": "procent",
+    "ledtrad": "<p>125 går jämnt upp i 1 000. Hur många av 1 000 villor drabbas då?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.272",
@@ -107767,7 +107867,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En fabrik tillverkar komponenter. I genomsnitt är 3 % av komponenterna felaktiga. Hur många komponenter behöver fabriken tillverka för att det i genomsnitt ska bli 24 felaktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Låt antalet komponenter vara n</strong></p><p>Tre procent av antalet ska motsvara 24 felaktiga komponenter.</p>\\[0{,}03n=24\\quad\\Rightarrow\\quad n=\\frac{24}{0{,}03}=800.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 800 komponenter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt \\(n\\) vara antalet tillverkade komponenter</p><p>3 % av dem ska vara 24 stycken.</p><div class=\"facit-matte\">\\[0{,}03n=24\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med 0,03</p><div class=\"facit-matte\">\\[n=\\frac{24}{0{,}03}=800\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[0{,}03\\cdot800=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 800 komponenter</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -107786,7 +107886,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.273",
@@ -107799,8 +107900,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Risken för ett fel minskar från 2,0 % till 1,2 %. Hur stor är minskningen i procent räknat från den ursprungliga risken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Risken minskar med \\(2{,}0-1{,}2=0,8\\) procentenheter.</p></li><li><p>Relativt den ursprungliga risken 2,0 % är minskningen</p></li><li><div class=\"facit-matte\">\\[0{,}8/2{,}0=0{,}40=40\\%\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 40 %.</strong></p></div>",
+    "t": "<p>När en butik bytte kassasystem minskade risken för ett felaktigt kvitto från 2,0 % till 1,2 %. Med hur många procent minskade risken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen i procentenheter</p><div class=\"facit-matte\">\\[2{,}0-1{,}2=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Relativ förändring: \\(\\dfrac{\\text{förändringen}}{\\text{ursprungliga risken}}\\)</p><div class=\"facit-matte\">\\[\\frac{0{,}8}{2{,}0}=0{,}40=40\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 %</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
@@ -107812,14 +107913,16 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skilj på 0,8 procentenheter och procentuell minskning. Dividera förändringen med ursprungsrisken.</p>",
+    "svarFormat": "procent",
+    "ledtrad": "<p>Skilj på procentenheter och procent. Jämför minskningen med den ursprungliga risken.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.274",
@@ -107833,7 +107936,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>System A har felrisk 0,5 % och system B 0,7 % per användning. Vilket har lägst risk?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Riskerna är angivna i samma enhet och kan jämföras direkt.</p></li><li><p>Eftersom \\(0{,}5\\%&lt;0{,}7\\%\\) har system A lägre risk per användning.</p></li></ol><p class=\"facit-svar\"><strong>Svar: System A.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda riskerna anges i procent per användning</p><p>Då kan de jämföras direkt.</p></li><li><p class=\"facit-rubrik\">Den mindre procentsatsen är den lägre risken</p><div class=\"facit-matte\">\\[0{,}5\\,\\%\\lt0{,}7\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> System A</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -107851,7 +107954,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "alternativ": [{"txt": "System A", "ratt": true}, {"txt": "System B", "ratt": false, "kommentar": "0,7 % är en större risk än 0,5 %."}, {"txt": "Samma risk", "ratt": false, "kommentar": "Riskerna är olika, 0,5 % och 0,7 %."}]
+    "alternativ": [
+      {
+        "txt": "System A",
+        "ratt": true
+      },
+      {
+        "txt": "System B",
+        "ratt": false,
+        "kommentar": "0,7 % är en större risk än 0,5 %."
+      },
+      {
+        "txt": "Samma risk",
+        "ratt": false,
+        "kommentar": "Riskerna är olika, 0,5 % och 0,7 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.275",
@@ -111034,7 +111153,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Risken för en viss biverkning är 1 på 250. Skriv risken i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv risken som ett bråk och sedan i procent</p><div class=\"facit-matte\">\\[\\frac1{250}=0{,}004=0{,}4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,4 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”1 på 250” är bråket \\(\\frac1{250}\\)</p><p>Förläng med 4, så att nämnaren blir 1 000.</p><div class=\"facit-matte\">\\[\\frac1{250}=\\frac4{1\\,000}=0{,}004\\]</div></li><li><p class=\"facit-rubrik\">Decimalform till procent: multiplicera med 100</p><div class=\"facit-matte\">\\[0{,}004=0{,}4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,4 %</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
@@ -111046,13 +111165,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>”1 på N” betyder sannolikheten 1/N. Förväntat antal = sannolikhet · antal.</p>",
+    "ledtrad": "<p>Om 1 av 250 får biverkningen, hur många av 1 000 får den?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.480",
@@ -111066,7 +111187,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Risken för en viss olycka är 1 på 20 000 per år. Skriv risken i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv risken som ett bråk och sedan i procent</p><div class=\"facit-matte\">\\[\\frac1{20\\,000}=0{,}00005=0{,}005\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”1 på 20 000” är bråket \\(\\frac1{20\\,000}\\)</p><p>Det är samma sak som 5 på 100 000.</p><div class=\"facit-matte\">\\[\\frac1{20\\,000}=0{,}00005\\]</div></li><li><p class=\"facit-rubrik\">Decimalform till procent: multiplicera med 100</p><div class=\"facit-matte\">\\[0{,}00005=0{,}005\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005 %</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
@@ -111078,13 +111199,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>”1 på N” betyder sannolikheten 1/N. Förväntat antal = sannolikhet · antal.</p>",
+    "ledtrad": "<p>Hur många av 100 000 personer drabbas? Gå sedan vidare till ett decimaltal och procent.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.481",
@@ -111098,7 +111221,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Risken att drabbas av en viss sjukdom är 0,3 %. Hur många av 10 000 personer kan förväntas drabbas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}003\\cdot10\\,000=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör om 0,3 % till decimalform</p><div class=\"facit-matte\">\\[0{,}3\\,\\%=0{,}003\\]</div></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[0{,}003\\cdot10\\,000=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 personer</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
@@ -111110,13 +111233,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>”1 på N” betyder sannolikheten 1/N. Förväntat antal = sannolikhet · antal.</p>",
+    "ledtrad": "<p>1 % av 10 000 är 100. Hur många är då 0,3 %?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.482",
@@ -111130,7 +111254,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Risken för en cykelstöld är 2 % per år. En förening har 1 250 cyklar. Hur många stölder kan förväntas under ett år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}02\\cdot1\\,250=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2 % betyder 2 av 100 cyklar</p><p>Föreningens 1 250 cyklar är 12,5 hundratal.</p></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[0{,}02\\cdot1\\,250=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 stölder</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -111142,13 +111266,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>”1 på N” betyder sannolikheten 1/N. Förväntat antal = sannolikhet · antal.</p>",
+    "ledtrad": "<p>Hur många av varje 100 cyklar blir stulna? Hur många hundratal cyklar har föreningen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.483",
@@ -111161,8 +111286,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En risk anges som 0,8 %. Hur många fall motsvarar det på 1 000 personer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}008\\cdot1\\,000=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
+    "t": "<p>Ungefär 0,8 % av dem som får ett visst vaccin får hög feber dagen efter. En vårdcentral vaccinerar 1 000 personer. Hur många kan väntas få hög feber?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,8 % är 0,8 av 100 personer</p><p>1 000 personer är tio gånger så många som 100.</p></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[0{,}008\\cdot1\\,000=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 personer</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
@@ -111174,13 +111299,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>”1 på N” betyder sannolikheten 1/N. Förväntat antal = sannolikhet · antal.</p>",
+    "ledtrad": "<p>Hur många av 100 personer får feber? Hur många blir det då av 1 000?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.484",
@@ -111194,7 +111320,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken risk är störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">I decimalform: 0,003; 1/400 = 0,0025; 0,2 % = 0,002;</p><div class=\"facit-matte\">\\[\\frac{3}{2\\,000}=0{,}0015\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,003.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv alla risker i decimalform</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{3}{2\\,000}=0{,}0015\\\\&\\frac1{400}=0{,}0025\\\\&0{,}2\\,\\%=0{,}002\\\\&0{,}003\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Största decimaltalet är den största risken</p><div class=\"facit-matte\">\\[0{,}003\\gt0{,}0025\\gt0{,}002\\gt0{,}0015\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,003</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -111213,7 +111339,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "alternativ": [{"txt": "3 på 2 000", "ratt": false, "kommentar": "3/2 000 = 0,15 %."}, {"txt": "1 på 400", "ratt": false, "kommentar": "1/400 = 0,25 %."}, {"txt": "0,2 %", "ratt": false, "kommentar": "0,2 % är mindre än 0,003 = 0,3 %."}, {"txt": "0,003", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "3 på 2 000",
+        "ratt": false,
+        "kommentar": "3/2 000 = 0,15 %."
+      },
+      {
+        "txt": "1 på 400",
+        "ratt": false,
+        "kommentar": "1/400 = 0,25 %."
+      },
+      {
+        "txt": "0,2 %",
+        "ratt": false,
+        "kommentar": "0,2 % är mindre än 0,003 = 0,3 %."
+      },
+      {
+        "txt": "0,003",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.485",
@@ -111227,7 +111374,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett försäkringsbolag har många likadana försäkringar. Under ett år får i genomsnitt 0,5 % av kunderna en vattenskada, och ersättningen för varje skada är i genomsnitt 80 000 kr. Hur stor är den genomsnittliga ersättningen per försäkring och år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Fördela den genomsnittliga ersättningen</strong></p><p>Andelen skador är \\(0{,}5\\,\\%=0{,}005\\). Multiplicera andelen med den genomsnittliga ersättningen per skada.</p>\\[0{,}005\\cdot80\\,000=400\\ \\text{kr}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 400 kr per försäkring och år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen kunder som får en skada</p><div class=\"facit-matte\">\\[0{,}5\\,\\%=0{,}005\\]</div></li><li><p class=\"facit-rubrik\">Ersättning per försäkring: \\(\\text{andel}\\cdot\\text{ersättning per skada}\\)</p><div class=\"facit-matte\">\\[0{,}005\\cdot80\\,000=400\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med 1 000 försäkringar</p><p>5 skador på 80 000 kr ger 400 000 kr, alltså 400 kr per försäkring.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 kr per försäkring och år</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -111246,7 +111393,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.486",
@@ -111260,7 +111408,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett försäkringsbolag försäkrar många cyklar som var och en är värd 12 000 kr. Under ett år blir i genomsnitt 3 % av cyklarna stulna. Bolaget ersätter hela värdet för varje stulen cykel. Hur stor är bolagets genomsnittliga utbetalning per försäkrad cykel och år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Fördela ersättningen på alla cyklar</strong></p><p>Andelen stölder är \\(3\\,\\%=0{,}03\\). Multiplicera andelen med ersättningen för en stulen cykel.</p>\\[0{,}03\\cdot12\\,000=360\\ \\text{kr}.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 360 kr per cykel och år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tänk dig 100 försäkrade cyklar</p><p>3 av dem blir stulna, och bolaget betalar 12 000 kr för var och en.</p><div class=\"facit-matte\">\\[3\\cdot12\\,000=36\\,000\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Fördela utbetalningen på alla 100 cyklar</p><div class=\"facit-matte\">\\[\\frac{36\\,000}{100}=360\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 360 kr per cykel och år</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -111272,14 +111420,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk dig 100 försäkrade cyklar. Hur många ersättningar betalas i genomsnitt ut och hur fördelas summan per cykel?</p>",
+    "ledtrad": "<p>Tänk dig 100 försäkrade cyklar. Hur mycket betalar bolaget ut för dem, och hur mycket blir det per cykel?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.487",
@@ -111293,7 +111442,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Risken för en sjukdom ökar från 2 på 1 000 till 3 på 1 000. Med hur många procent har risken ökat (relativ riskökning)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ förändring: \\(\\frac{\\text{förändringen}}{\\text{ursprungligt värde}}\\)</p><div class=\"facit-matte\">\\[\\frac{3-2}{2}=0{,}5=50\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen</p><div class=\"facit-matte\">\\[3-2=1\\text{ fall per }1\\,000\\]</div></li><li><p class=\"facit-rubrik\">Relativ förändring: \\(\\dfrac{\\text{förändringen}}{\\text{ursprungliga risken}}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{2}=0{,}5=50\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 %</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
@@ -111305,13 +111454,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Skilj på absolut risk (skillnad) och relativ risk (skillnad jämfört med ursprunglig risk).</p>",
+    "ledtrad": "<p>Jämför ökningen med den gamla risken, 2 på 1 000.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.488",
@@ -111324,26 +111475,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Risken för en sjukdom ökar från 2 på 1 000 till 3 på 1 000. Hur många procentenheter är den absoluta riskökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan två procentsatser mäts i procentenheter</p><div class=\"facit-matte\">\\[\\frac3{1\\,000}-\\frac2{1\\,000}=0{,}3\\ \\%-0{,}2\\ \\%=0{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,1 procentenheter</p></div>",
+    "t": "<p>När det blev isigt ökade risken för en cykelolycka under en månad från 5 på 1 000 till 12 på 1 000 cyklister. Hur många procentenheter ökade risken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv riskerna i procent</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{5}{1\\,000}=0{,}5\\,\\%\\\\&\\frac{12}{1\\,000}=1{,}2\\,\\%\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Procentenheter: skillnaden mellan procenttalen</p><div class=\"facit-matte\">\\[1{,}2-0{,}5=0{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,7 procentenheter</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.1,
+    "rättSvar": 0.7,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skilj på absolut risk (skillnad) och relativ risk (skillnad jämfört med ursprunglig risk).</p>",
+    "ledtrad": "<p>Gör först om båda riskerna till procent. Hur många av 100 är 5 av 1 000?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "svarEnhet": "procentenheter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.489",
@@ -111356,8 +111509,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En åtgärd halverar risken för en skada från 0,8 % till 0,4 %. Hur många färre skador kan förväntas bland 50 000 personer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}008\\cdot50\\,000=400,\\qquad0{,}004\\cdot50\\,000=200\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[400-200=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200</p></div>",
+    "t": "<p>När kommunen sandar gångvägarna oftare halveras risken för en halkolycka under vintern från 0,8 % till 0,4 %. Hur många färre halkolyckor kan förväntas bland kommunens 50 000 invånare under en vinter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal halkolyckor med den gamla risken</p><div class=\"facit-matte\">\\[0{,}008\\cdot50\\,000=400\\]</div></li><li><p class=\"facit-rubrik\">Förväntat antal halkolyckor med den nya risken</p><div class=\"facit-matte\">\\[0{,}004\\cdot50\\,000=200\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[400-200=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200 färre halkolyckor</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -111369,13 +111522,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skilj på absolut risk (skillnad) och relativ risk (skillnad jämfört med ursprunglig risk).</p>",
+    "ledtrad": "<p>Räkna det förväntade antalet halkolyckor med den gamla och med den nya risken.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.490",
@@ -111390,7 +111544,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Risken för en olycka är 1 på 1 000 000 per resa. En person gör 500 resor under ett år. Antag att risken är lika stor och oberoende för varje resa. Ungefär hur stor är risken för minst en olycka under året?</p>",
     "kgInstruktion": "Avrunda till fyra decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Beräkna risken under året</strong></p><p>Sannolikheten för minst en olycka är ett minus sannolikheten att undvika olyckor på alla 500 oberoende resor.</p>\\[1-(1-0{,}000001)^{500}\\approx0{,}000499875.\\]<p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0005\\) med fyra decimaler.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: \\(P(\\text{inte }A)=1-P(A)\\) för en resa</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{ingen olycka})\\\\&=1-0{,}000001\\\\&=0{,}999999\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ingen olycka på någon av de 500 resorna</p><div class=\"facit-matte\">\\[0{,}999999^{500}\\approx0{,}99950\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}999999^{500}\\approx0{,}0005\\]</div></li><li><p class=\"facit-rubrik\">Jämför med en snabb uppskattning</p><p>500 resor med risken en på en miljon ger ungefär</p><div class=\"facit-matte\">\\[500\\cdot0{,}000001=0{,}0005\\]</div><p>När risken per resa är så liten blir uppskattningen nästan exakt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0005\\)</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -111408,7 +111562,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.491",
@@ -111422,7 +111577,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En medicin minskar risken för en komplikation från 5 % till 4 %. Med hur många procent minskade risken relativt sett?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ förändring: \\(\\frac{\\text{förändringen}}{\\text{ursprungligt värde}}\\)</p><div class=\"facit-matte\">\\[\\frac{5-4}{5}=0{,}2=20\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen i procentenheter</p><div class=\"facit-matte\">\\[5-4=1\\]</div></li><li><p class=\"facit-rubrik\">Relativ förändring: \\(\\dfrac{\\text{förändringen}}{\\text{ursprungliga risken}}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{5}=0{,}2=20\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 %</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": false,
@@ -111434,13 +111589,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Skilj på absolut risk (skillnad) och relativ risk (skillnad jämfört med ursprunglig risk).</p>",
+    "ledtrad": "<p>Jämför minskningen med den ursprungliga risken, 5 %.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.492",
@@ -111454,7 +111611,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rubrik säger ”Risken fördubblas!”. Risken att drabbas ökade från 1 på 100 000 till 2 på 100 000.</p><p>Den <em>relativa</em> risken jämför den nya risken med den gamla, alltså hur många gånger större den blev. Den <em>absoluta</em> risken är hur stor risken faktiskt är, alltså hur stor andel av alla som drabbas.</p><p>Vilket påstående stämmer bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från 1 på 100 000 till 2 på 100 000 är dubbelt så mycket, så den relativa risken fördubblades.</p></li><li><p>Men den absoluta risken är fortfarande bara 2 på 100 000, alltså 0,002 %.</p></li><li><p>Det är mycket få som drabbas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den relativa risken fördubblades, men den absoluta risken är fortfarande mycket liten.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ risk: hur många gånger större</p><div class=\"facit-matte\">\\[\\frac{2}{1}=2\\]</div><p>Risken har fördubblats, så rubriken stämmer.</p></li><li><p class=\"facit-rubrik\">Absolut risk: hur stor andel som drabbas</p><div class=\"facit-matte\">\\[\\frac{2}{100\\,000}=0{,}002\\,\\%\\]</div><p>Det är fortfarande mycket få som drabbas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den relativa risken fördubblades, men den absoluta risken är fortfarande mycket liten.</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -111473,7 +111630,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "alternativ": [{"txt": "Rubriken är fel eftersom risken inte ändrades", "ratt": false, "kommentar": "Risken ändrades från 1 till 2 på 100 000."}, {"txt": "Nu drabbas 2 av 100 personer", "ratt": false, "kommentar": "Det är 2 av 100 000 personer, inte 2 av 100."}, {"txt": "Den relativa risken fördubblades, men den absoluta risken är fortfarande mycket liten", "ratt": true}, {"txt": "Nu drabbas hälften av alla", "ratt": false, "kommentar": "Det är 2 av 100 000 personer, långt ifrån hälften."}]
+    "alternativ": [
+      {
+        "txt": "Rubriken är fel eftersom risken inte ändrades",
+        "ratt": false,
+        "kommentar": "Risken ändrades från 1 till 2 på 100 000."
+      },
+      {
+        "txt": "Nu drabbas 2 av 100 personer",
+        "ratt": false,
+        "kommentar": "Det är 2 av 100 000 personer, inte 2 av 100."
+      },
+      {
+        "txt": "Den relativa risken fördubblades, men den absoluta risken är fortfarande mycket liten",
+        "ratt": true
+      },
+      {
+        "txt": "Nu drabbas hälften av alla",
+        "ratt": false,
+        "kommentar": "Det är 2 av 100 000 personer, långt ifrån hälften."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.493",
@@ -111487,7 +111665,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket mått beskriver bäst hur många fler personer som drabbas i en grupp?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den absoluta ökningen talar om hur många fler per antal personer som drabbas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Absolut riskökning.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut riskökning: skillnaden mellan riskerna</p><p>Om risken ökar från 2 på 1 000 till 5 på 1 000 drabbas 3 fler av varje 1 000 personer.</p></li><li><p class=\"facit-rubrik\">Relativ riskökning jämför med den gamla risken</p><div class=\"facit-matte\">\\[\\frac{5-2}{2}=1{,}5=150\\,\\%\\]</div><p>Det säger hur mycket större risken blev, men inte hur många fler som drabbas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Absolut riskökning</p></div>",
     "familj": "Beräkna risker",
     "geogebra": false,
     "miniräknare": true,
@@ -111498,14 +111676,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Tänk på skillnaden mellan hur mycket risken ändras i procentenheter och i procent.</p>",
+    "ledtrad": "<p>Vilket av måtten är en skillnad mellan två risker, och vilket jämför i procent med den gamla risken?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Risk och sannolikhet"
     ],
-    "alternativ": [{"txt": "Relativ riskökning", "ratt": false, "kommentar": "Den relativa ökningen anger hur många gånger större risken blev, inte hur många fler som drabbas."}, {"txt": "Absolut riskökning", "ratt": true}, {"txt": "Riskens förändringsfaktor", "ratt": false, "kommentar": "Förändringsfaktorn anger hur många gånger större risken blev."}, {"txt": "Antalet undersökta personer", "ratt": false, "kommentar": "Antalet undersökta säger inget om hur många fler som drabbas."}]
+    "alternativ": [
+      {
+        "txt": "Relativ riskökning",
+        "ratt": false,
+        "kommentar": "Den relativa ökningen anger hur många gånger större risken blev, inte hur många fler som drabbas."
+      },
+      {
+        "txt": "Absolut riskökning",
+        "ratt": true
+      },
+      {
+        "txt": "Riskens förändringsfaktor",
+        "ratt": false,
+        "kommentar": "Förändringsfaktorn anger hur många gånger större risken blev."
+      },
+      {
+        "txt": "Antalet undersökta personer",
+        "ratt": false,
+        "kommentar": "Antalet undersökta säger inget om hur många fler som drabbas."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.570",
@@ -111519,8 +111718,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/3",
     "t": "<p>En sjukdom finns hos 1 % av befolkningen. Ett test upptäcker 95 % av dem som är sjuka. Men testet visar också positivt för 5 % av dem som är friska.</p><p>En slumpvis vald person testar positivt. Hur stor är sannolikheten att personen verkligen är sjuk?</p>",
-    "kgInstruktion": "Svara i procent, avrundat till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tänk dig 10 000 personer:</p></li></ol><ul><li>100 är sjuka. Av dem testar \\(0{,}95\\cdot100=95\\) positivt.</li><li>9 900 är friska. Av dem testar \\(0{,}05\\cdot9\\,900=495\\) positivt.</li></ul><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt testar \\(95+495=590\\) positivt, och 95 av dem är sjuka:</p></li><li><p>\\[\\frac{95}{590}\\approx0{,}16.\\]</p></li><li><p>Trots att testet verkar bra är bara cirka 16 % av de positiva sjuka.</p></li><li><p>Det beror på att sjukdomen är ovanlig, så de falskt positiva blir många fler än de sant positiva.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 16 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tänk dig 10 000 personer</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{sjuka: }0{,}01\\cdot10\\,000=100\\\\&\\text{friska: }10\\,000-100=9\\,900\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sjuka som testar positivt</p><div class=\"facit-matte\">\\[0{,}95\\cdot100=95\\]</div></li><li><p class=\"facit-rubrik\">Friska som ändå testar positivt</p><div class=\"facit-matte\">\\[0{,}05\\cdot9\\,900=495\\]</div></li><li><p class=\"facit-rubrik\">Andelen sjuka bland de positiva: \\(\\dfrac{\\text{sjuka positiva}}{\\text{alla positiva}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{95}{95+495}=\\frac{95}{590}\\\\&\\approx0{,}161=16\\,\\%\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Varför andelen blir så liten</p><p>Sjukdomen är ovanlig. Några procent falskt positiva bland alla friska blir därför många fler än de sjuka som testar positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ungefär 16 %</p></div>",
     "familj": "Bedöma risk och säkerhet",
     "formaga": [
       "problemlösning",
@@ -111534,10 +111732,10 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "arbetsinsats": 3,
     "svarstyp": "numeriskt",
-    "rättSvar": 16,
-    "tolerans": 0.6,
-    "svarEnhet": "%",
-    "svarFormat": "procent"
+    "rättSvar": "19/118",
+    "tolerans": 1e-09,
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.494",
@@ -164864,7 +165062,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar 100 personer. De orange har drabbats av en viss skada under ett år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"384\" height=\"150\" viewBox=\"0 0 384 150\" role=\"img\" aria-label=\"100 personer, varav 4 är orange.\"><title>100 personer, varav 4 är orange.</title><rect x=\"1\" y=\"1\" width=\"382\" height=\"148\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"24\" cy=\"22\" r=\"4\" fill=\"#c2410c\"/><path d=\"M19 36 Q24 24 29 36 Z\" fill=\"#c2410c\"/><circle cx=\"42\" cy=\"22\" r=\"4\" fill=\"#c2410c\"/><path d=\"M37 36 Q42 24 47 36 Z\" fill=\"#c2410c\"/><circle cx=\"60\" cy=\"22\" r=\"4\" fill=\"#c2410c\"/><path d=\"M55 36 Q60 24 65 36 Z\" fill=\"#c2410c\"/><circle cx=\"78\" cy=\"22\" r=\"4\" fill=\"#c2410c\"/><path d=\"M73 36 Q78 24 83 36 Z\" fill=\"#c2410c\"/><circle cx=\"96\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M91 36 Q96 24 101 36 Z\" fill=\"#c9d1da\"/><circle cx=\"114\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M109 36 Q114 24 119 36 Z\" fill=\"#c9d1da\"/><circle cx=\"132\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M127 36 Q132 24 137 36 Z\" fill=\"#c9d1da\"/><circle cx=\"150\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M145 36 Q150 24 155 36 Z\" fill=\"#c9d1da\"/><circle cx=\"168\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M163 36 Q168 24 173 36 Z\" fill=\"#c9d1da\"/><circle cx=\"186\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M181 36 Q186 24 191 36 Z\" fill=\"#c9d1da\"/><circle cx=\"204\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M199 36 Q204 24 209 36 Z\" fill=\"#c9d1da\"/><circle cx=\"222\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M217 36 Q222 24 227 36 Z\" fill=\"#c9d1da\"/><circle cx=\"240\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M235 36 Q240 24 245 36 Z\" fill=\"#c9d1da\"/><circle cx=\"258\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M253 36 Q258 24 263 36 Z\" fill=\"#c9d1da\"/><circle cx=\"276\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M271 36 Q276 24 281 36 Z\" fill=\"#c9d1da\"/><circle cx=\"294\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M289 36 Q294 24 299 36 Z\" fill=\"#c9d1da\"/><circle cx=\"312\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M307 36 Q312 24 317 36 Z\" fill=\"#c9d1da\"/><circle cx=\"330\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M325 36 Q330 24 335 36 Z\" fill=\"#c9d1da\"/><circle cx=\"348\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M343 36 Q348 24 353 36 Z\" fill=\"#c9d1da\"/><circle cx=\"366\" cy=\"22\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M361 36 Q366 24 371 36 Z\" fill=\"#c9d1da\"/><circle cx=\"24\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M19 60 Q24 48 29 60 Z\" fill=\"#c9d1da\"/><circle cx=\"42\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M37 60 Q42 48 47 60 Z\" fill=\"#c9d1da\"/><circle cx=\"60\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M55 60 Q60 48 65 60 Z\" fill=\"#c9d1da\"/><circle cx=\"78\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M73 60 Q78 48 83 60 Z\" fill=\"#c9d1da\"/><circle cx=\"96\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M91 60 Q96 48 101 60 Z\" fill=\"#c9d1da\"/><circle cx=\"114\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M109 60 Q114 48 119 60 Z\" fill=\"#c9d1da\"/><circle cx=\"132\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M127 60 Q132 48 137 60 Z\" fill=\"#c9d1da\"/><circle cx=\"150\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M145 60 Q150 48 155 60 Z\" fill=\"#c9d1da\"/><circle cx=\"168\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M163 60 Q168 48 173 60 Z\" fill=\"#c9d1da\"/><circle cx=\"186\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M181 60 Q186 48 191 60 Z\" fill=\"#c9d1da\"/><circle cx=\"204\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M199 60 Q204 48 209 60 Z\" fill=\"#c9d1da\"/><circle cx=\"222\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M217 60 Q222 48 227 60 Z\" fill=\"#c9d1da\"/><circle cx=\"240\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M235 60 Q240 48 245 60 Z\" fill=\"#c9d1da\"/><circle cx=\"258\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M253 60 Q258 48 263 60 Z\" fill=\"#c9d1da\"/><circle cx=\"276\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M271 60 Q276 48 281 60 Z\" fill=\"#c9d1da\"/><circle cx=\"294\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M289 60 Q294 48 299 60 Z\" fill=\"#c9d1da\"/><circle cx=\"312\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M307 60 Q312 48 317 60 Z\" fill=\"#c9d1da\"/><circle cx=\"330\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M325 60 Q330 48 335 60 Z\" fill=\"#c9d1da\"/><circle cx=\"348\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M343 60 Q348 48 353 60 Z\" fill=\"#c9d1da\"/><circle cx=\"366\" cy=\"46\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M361 60 Q366 48 371 60 Z\" fill=\"#c9d1da\"/><circle cx=\"24\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M19 84 Q24 72 29 84 Z\" fill=\"#c9d1da\"/><circle cx=\"42\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M37 84 Q42 72 47 84 Z\" fill=\"#c9d1da\"/><circle cx=\"60\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M55 84 Q60 72 65 84 Z\" fill=\"#c9d1da\"/><circle cx=\"78\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M73 84 Q78 72 83 84 Z\" fill=\"#c9d1da\"/><circle cx=\"96\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M91 84 Q96 72 101 84 Z\" fill=\"#c9d1da\"/><circle cx=\"114\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M109 84 Q114 72 119 84 Z\" fill=\"#c9d1da\"/><circle cx=\"132\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M127 84 Q132 72 137 84 Z\" fill=\"#c9d1da\"/><circle cx=\"150\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M145 84 Q150 72 155 84 Z\" fill=\"#c9d1da\"/><circle cx=\"168\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M163 84 Q168 72 173 84 Z\" fill=\"#c9d1da\"/><circle cx=\"186\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M181 84 Q186 72 191 84 Z\" fill=\"#c9d1da\"/><circle cx=\"204\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M199 84 Q204 72 209 84 Z\" fill=\"#c9d1da\"/><circle cx=\"222\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M217 84 Q222 72 227 84 Z\" fill=\"#c9d1da\"/><circle cx=\"240\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M235 84 Q240 72 245 84 Z\" fill=\"#c9d1da\"/><circle cx=\"258\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M253 84 Q258 72 263 84 Z\" fill=\"#c9d1da\"/><circle cx=\"276\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M271 84 Q276 72 281 84 Z\" fill=\"#c9d1da\"/><circle cx=\"294\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M289 84 Q294 72 299 84 Z\" fill=\"#c9d1da\"/><circle cx=\"312\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M307 84 Q312 72 317 84 Z\" fill=\"#c9d1da\"/><circle cx=\"330\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M325 84 Q330 72 335 84 Z\" fill=\"#c9d1da\"/><circle cx=\"348\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M343 84 Q348 72 353 84 Z\" fill=\"#c9d1da\"/><circle cx=\"366\" cy=\"70\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M361 84 Q366 72 371 84 Z\" fill=\"#c9d1da\"/><circle cx=\"24\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M19 108 Q24 96 29 108 Z\" fill=\"#c9d1da\"/><circle cx=\"42\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M37 108 Q42 96 47 108 Z\" fill=\"#c9d1da\"/><circle cx=\"60\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M55 108 Q60 96 65 108 Z\" fill=\"#c9d1da\"/><circle cx=\"78\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M73 108 Q78 96 83 108 Z\" fill=\"#c9d1da\"/><circle cx=\"96\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M91 108 Q96 96 101 108 Z\" fill=\"#c9d1da\"/><circle cx=\"114\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M109 108 Q114 96 119 108 Z\" fill=\"#c9d1da\"/><circle cx=\"132\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M127 108 Q132 96 137 108 Z\" fill=\"#c9d1da\"/><circle cx=\"150\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M145 108 Q150 96 155 108 Z\" fill=\"#c9d1da\"/><circle cx=\"168\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M163 108 Q168 96 173 108 Z\" fill=\"#c9d1da\"/><circle cx=\"186\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M181 108 Q186 96 191 108 Z\" fill=\"#c9d1da\"/><circle cx=\"204\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M199 108 Q204 96 209 108 Z\" fill=\"#c9d1da\"/><circle cx=\"222\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M217 108 Q222 96 227 108 Z\" fill=\"#c9d1da\"/><circle cx=\"240\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M235 108 Q240 96 245 108 Z\" fill=\"#c9d1da\"/><circle cx=\"258\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M253 108 Q258 96 263 108 Z\" fill=\"#c9d1da\"/><circle cx=\"276\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M271 108 Q276 96 281 108 Z\" fill=\"#c9d1da\"/><circle cx=\"294\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M289 108 Q294 96 299 108 Z\" fill=\"#c9d1da\"/><circle cx=\"312\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M307 108 Q312 96 317 108 Z\" fill=\"#c9d1da\"/><circle cx=\"330\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M325 108 Q330 96 335 108 Z\" fill=\"#c9d1da\"/><circle cx=\"348\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M343 108 Q348 96 353 108 Z\" fill=\"#c9d1da\"/><circle cx=\"366\" cy=\"94\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M361 108 Q366 96 371 108 Z\" fill=\"#c9d1da\"/><circle cx=\"24\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M19 132 Q24 120 29 132 Z\" fill=\"#c9d1da\"/><circle cx=\"42\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M37 132 Q42 120 47 132 Z\" fill=\"#c9d1da\"/><circle cx=\"60\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M55 132 Q60 120 65 132 Z\" fill=\"#c9d1da\"/><circle cx=\"78\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M73 132 Q78 120 83 132 Z\" fill=\"#c9d1da\"/><circle cx=\"96\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M91 132 Q96 120 101 132 Z\" fill=\"#c9d1da\"/><circle cx=\"114\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M109 132 Q114 120 119 132 Z\" fill=\"#c9d1da\"/><circle cx=\"132\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M127 132 Q132 120 137 132 Z\" fill=\"#c9d1da\"/><circle cx=\"150\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M145 132 Q150 120 155 132 Z\" fill=\"#c9d1da\"/><circle cx=\"168\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M163 132 Q168 120 173 132 Z\" fill=\"#c9d1da\"/><circle cx=\"186\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M181 132 Q186 120 191 132 Z\" fill=\"#c9d1da\"/><circle cx=\"204\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M199 132 Q204 120 209 132 Z\" fill=\"#c9d1da\"/><circle cx=\"222\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M217 132 Q222 120 227 132 Z\" fill=\"#c9d1da\"/><circle cx=\"240\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M235 132 Q240 120 245 132 Z\" fill=\"#c9d1da\"/><circle cx=\"258\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M253 132 Q258 120 263 132 Z\" fill=\"#c9d1da\"/><circle cx=\"276\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M271 132 Q276 120 281 132 Z\" fill=\"#c9d1da\"/><circle cx=\"294\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M289 132 Q294 120 299 132 Z\" fill=\"#c9d1da\"/><circle cx=\"312\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M307 132 Q312 120 317 132 Z\" fill=\"#c9d1da\"/><circle cx=\"330\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M325 132 Q330 120 335 132 Z\" fill=\"#c9d1da\"/><circle cx=\"348\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M343 132 Q348 120 353 132 Z\" fill=\"#c9d1da\"/><circle cx=\"366\" cy=\"118\" r=\"4\" fill=\"#c9d1da\"/><path d=\"M361 132 Q366 120 371 132 Z\" fill=\"#c9d1da\"/></svg></span><p>Hur stor är risken att drabbas, i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv risken som ett bråk och sedan i procent</p><p>Räkna de orange personerna i figuren.</p><div class=\"facit-matte\">\\[\\frac4{100}=4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de orange personerna</p><p>4 av de 100 personerna i figuren är orange.</p></li><li><p class=\"facit-rubrik\">Antal av 100 är procenten</p><div class=\"facit-matte\">\\[\\frac4{100}=4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 %</p></div>",
     "familj": "Beräkna risker",
     "formaga": [
       "begrepp"
@@ -164879,7 +165077,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 4,
-    "tolerans": 0.01
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.631",
@@ -164893,7 +165093,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Risken för en viss biverkning är 3 på 1 000. Hur många av 5 000 patienter kan väntas få biverkningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[\\frac{3}{1\\,000}\\cdot5\\,000=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 patienter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Risken är \\(\\frac3{1\\,000}\\) per patient</p><p>5 000 patienter är fem gånger så många som 1 000.</p></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[\\frac3{1\\,000}\\cdot5\\,000=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 patienter</p></div>",
     "familj": "Beräkna risker",
     "formaga": [
       "procedur"
@@ -164909,7 +165109,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 15,
     "tolerans": 0,
-    "svarEnhet": "patienter"
+    "svarEnhet": "patienter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.632",
@@ -164923,8 +165124,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Diagrammet visar ungefärliga antal dödsfall per miljard resta kilometer för tre färdsätt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"250\" viewBox=\"0 0 300 250\" role=\"img\" aria-label=\"Stapeldiagram: bil 3, buss 0,4 och tåg 0,1 dödsfall per miljard kilometer.\"><title>Stapeldiagram: bil 3, buss 0,4 och tåg 0,1 dödsfall per miljard kilometer.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"280.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">dödsfall per miljard km</text><rect x=\"85\" y=\"68.3\" width=\"40\" height=\"141.7\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">bil</text><rect x=\"97.1\" y=\"48.3\" width=\"15.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"60.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">3</text><rect x=\"155\" y=\"191.1\" width=\"40\" height=\"18.9\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">buss</text><rect x=\"159.3\" y=\"171.1\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"183.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">0,4</text><rect x=\"225\" y=\"205.3\" width=\"40\" height=\"4.7\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"245.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">tåg</text><rect x=\"229.3\" y=\"185.3\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"245.0\" y=\"197.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">0,1</text></svg></span><p>Hur många gånger högre är risken per kilometer med bil än med buss?</p>",
-    "kgInstruktion": "Svara i decimalform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela de två riskerna</p><p>Läs av bil 3 och buss 0,4 i diagrammet.</p><div class=\"facit-matte\">\\[\\frac{3}{0{,}4}=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 gånger</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av diagrammet</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{bil: }3\\\\&\\text{buss: }0{,}4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Hur många gånger större: dela värdena</p><div class=\"facit-matte\">\\[\\frac{3}{0{,}4}=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 gånger</p></div>",
     "familj": "Bedöma risk och säkerhet",
     "formaga": [
       "procedur",
@@ -164940,7 +165140,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 7.5,
-    "tolerans": 1e-09
+    "tolerans": 1e-09,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.633",
@@ -164954,7 +165155,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Risken att en mobilskärm går sönder under ett år är 15 %. En reparation kostar 1 800 kr. Vad är den förväntade kostnaden per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntad kostnad: sannolikhet gånger kostnad</p><div class=\"facit-matte\">\\[0{,}15\\cdot1\\,800=270\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 270 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntad kostnad per år: \\(\\text{risk}\\cdot\\text{kostnad}\\)</p><div class=\"facit-matte\">\\[0{,}15\\cdot1\\,800=270\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Vad betyder svaret?</p><p>De flesta år går skärmen inte sönder. Men i genomsnitt över många år kostar skärmskadorna 270 kr per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 270 kr</p></div>",
     "familj": "Beräkna risker",
     "formaga": [
       "procedur"
@@ -164965,12 +165166,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Förväntad kostnad = sannolikhet · kostnad.</p>",
+    "ledtrad": "<p>Tänk dig 100 mobiler. Hur många skärmar går sönder, och vad kostar det per mobil?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 270,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.634",
@@ -164984,7 +165186,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En cykelförsäkring kostar 300 kr per år. Risken att cykeln blir stulen är 2 % per år, och en ny cykel kostar 12 000 kr.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"110\" viewBox=\"0 0 360 110\" role=\"img\" aria-label=\"Försäkring 300 kr per år. Stöldrisk 2 % per år och cykelns värde 12 000 kr.\"><title>Försäkring 300 kr per år. Stöldrisk 2 % per år och cykelns värde 12 000 kr.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"108\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M40 20 H330 V90 H40 L18 55.0 Z\" fill=\"#fff3c4\" stroke=\"#c99a06\" stroke-width=\"2\"/><circle cx=\"36\" cy=\"55.0\" r=\"5\" fill=\"#fff\" stroke=\"#c99a06\"/><text x=\"190.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">Försäkring 300 kr/år</text><text x=\"190.0\" y=\"80.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\">Stöldrisk 2 %, cykel 12 000 kr</text></svg></span><p>Vilket påstående stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}02\\cdot12\\,000=240\\]</div></li><li><p>Den förväntade förlusten är 240 kr per år, alltså mindre än försäkringens pris.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Försäkringen kostar mer än den förväntade förlusten.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntad förlust utan försäkring: \\(\\text{risk}\\cdot\\text{cykelns pris}\\)</p><div class=\"facit-matte\">\\[0{,}02\\cdot12\\,000=240\\text{ kr per år}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med vad försäkringen kostar</p><div class=\"facit-matte\">\\[300\\text{ kr}\\gt240\\text{ kr}\\]</div><p>Försäkringen kostar mer än den förväntade förlusten. Därför kan försäkringsbolaget gå med vinst. Den som inte har råd att köpa en ny cykel kan ändå vilja ha försäkringen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Försäkringen kostar mer än den förväntade förlusten.</p></div>",
     "familj": "Bedöma risk och säkerhet",
     "formaga": [
       "resonemang",
@@ -165016,7 +165218,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Räkna 2 % av 12 000 kr."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.635",
@@ -165029,9 +165232,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Ett larm består av två oberoende system. Det första missar ett fel med sannolikheten 4 % och det andra med 3 %. Hur stor är risken att båda missar?</p>",
-    "kgInstruktion": "Svara i procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}04\\cdot0{,}03=0{,}0012=0{,}12\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,12 %</p></div>",
+    "t": "<p>En bank granskar stora betalningar med två oberoende kontroller. Den första kontrollen missar ett bedrägeri med sannolikheten 4 % och den andra med sannolikheten 3 %. Hur stor är risken att ett bedrägeri slinker igenom båda kontrollerna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bedrägeriet slinker igenom bara om båda kontrollerna missar</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{första missar})=0{,}04\\\\&P(\\text{andra missar})=0{,}03\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Båda inträffar: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}04\\cdot0{,}03=0{,}0012=0{,}12\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,12 %</p></div>",
     "familj": "Beräkna risker",
     "formaga": [
       "procedur"
@@ -165042,11 +165244,12 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Båda missar betyder att sannolikheterna multipliceras.</p>",
+    "ledtrad": "<p>Gör om procenten till decimalform. Båda kontrollerna ska missa.</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
-    "rättSvar": 0.12,
-    "tolerans": 0.0001
+    "svarFormat": "sannolikhet",
+    "rättSvar": 0.0012,
+    "tolerans": 1e-09,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.636",
@@ -165060,7 +165263,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Risken för en sjukdom ökar från 5 på 10 000 till 8 på 10 000. Med hur många procent har risken ökat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ förändring: \\(\\frac{\\text{förändringen}}{\\text{ursprungligt värde}}\\)</p><div class=\"facit-matte\">\\[\\frac{8-5}{5}=0{,}6=60\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen</p><div class=\"facit-matte\">\\[8-5=3\\text{ fall per }10\\,000\\]</div></li><li><p class=\"facit-rubrik\">Relativ förändring: \\(\\dfrac{\\text{förändringen}}{\\text{ursprungliga risken}}\\)</p><div class=\"facit-matte\">\\[\\frac{3}{5}=0{,}6=60\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 %</p></div>",
     "familj": "Bedöma risk och säkerhet",
     "formaga": [
       "procedur",
@@ -165072,11 +165275,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Jämför ökningen med det gamla värdet.</p>",
+    "ledtrad": "<p>Hur många fler fall per 10 000 blev det? Jämför med det gamla antalet.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 60,
-    "tolerans": 0.05
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.637",
@@ -165089,8 +165294,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Risken för en skada minskar från 1,2 % till 0,9 %. Hur många procentenheter har risken minskat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan två procentsatser mäts i procentenheter</p><div class=\"facit-matte\">\\[1{,}2-0{,}9=0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,3 procentenheter</p></div>",
+    "t": "<p>Efter att en skola satt upp skyddsnät i idrottshallen minskade risken för en skada under en lektion från 1,2 % till 0,9 %. Hur många procentenheter minskade risken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procentenheter: skillnaden mellan procenttalen</p><div class=\"facit-matte\">\\[1{,}2-0{,}9=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Jämför med minskningen i procent</p><p>Räknat från 1,2 % är minskningen</p><div class=\"facit-matte\">\\[\\frac{0{,}3}{1{,}2}=0{,}25=25\\,\\%\\]</div><p>Frågan gäller procentenheter, så svaret är 0,3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,3 procentenheter</p></div>",
     "familj": "Bedöma risk och säkerhet",
     "formaga": [
       "begrepp"
@@ -165106,7 +165311,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 0.3,
     "tolerans": 1e-09,
-    "svarEnhet": "procentenheter"
+    "svarEnhet": "procentenheter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.638",
@@ -165120,7 +165326,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En kontroll upptäcker 98 % av alla felaktiga varor. En dag finns 1 200 felaktiga varor. Hur många av dem kan väntas slinka igenom kontrollen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelse: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[1-0{,}98=0{,}02\\]</div></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}02\\cdot1\\,200=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 varor</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementet: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[1-0{,}98=0{,}02\\]</div><p>2 % av de felaktiga varorna upptäcks inte.</p></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{risk}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[0{,}02\\cdot1\\,200=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 varor</p></div>",
     "familj": "Beräkna risker",
     "formaga": [
       "procedur"
@@ -165136,7 +165342,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 24,
     "tolerans": 0,
-    "svarEnhet": "varor"
+    "svarEnhet": "varor",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.639",
@@ -165150,8 +165357,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en stad blir var 50:e cykel stulen varje år. Hur stor är risken att en viss cykel blir stulen under ett år?</p>",
-    "kgInstruktion": "Svara i procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv risken som ett bråk och sedan i procent</p><div class=\"facit-matte\">\\[\\frac1{50}=0{,}02=2\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”Var 50:e” är bråket \\(\\frac1{50}\\)</p><p>Förläng med 2, så att nämnaren blir 100.</p><div class=\"facit-matte\">\\[\\frac1{50}=\\frac2{100}=2\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 %</p></div>",
     "familj": "Beräkna risker",
     "formaga": [
       "begrepp"
@@ -165164,9 +165370,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>1 av 50 är lika mycket som 2 av 100.</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
-    "rättSvar": 2,
-    "tolerans": 0.001
+    "svarFormat": "sannolikhet",
+    "rättSvar": 0.02,
+    "tolerans": 1e-09,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.640",
@@ -165181,7 +165388,7 @@ window.BANKMA1 = [
     "poang": "0/1/1",
     "t": "<p>Ett lotteri kostar 20 kr per lott. Med sannolikheten 0,1 vinner man 100 kr och med sannolikheten 0,1 vinner man 50 kr. Annars vinner man ingenting.</p><p>Hur mycket vinner eller förlorar man i genomsnitt per lott?</p>",
     "kgInstruktion": "En förlust skrivs som ett negativt tal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}1\\cdot100+0{,}1\\cdot50=15\\]</div></li><li><div class=\"facit-matte\">\\[15-20=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −5 kr, alltså en förlust på 5 kr per lott.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntad vinst per lott: summan av \\(\\text{vinst}\\cdot\\text{sannolikhet}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}1\\cdot100+0{,}1\\cdot50+0{,}8\\cdot0\\\\&=15\\text{ kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort vad lotten kostar</p><div class=\"facit-matte\">\\[15-20=-5\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> en förlust på 5 kr per lott i genomsnitt</p></div>",
     "familj": "Beräkna risker",
     "formaga": [
       "problemlösning"
@@ -165194,10 +165401,11 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "ledtrad": "<p>Räkna ut den förväntade vinsten och dra bort priset för lotten.</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "numeriskt",
+    "svarFormat": "vinst_forlust",
     "rättSvar": -5,
     "tolerans": 0,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1540",

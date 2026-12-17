@@ -95702,7 +95702,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(\\sqrt{144}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><div class=\"facit-matte\">\\[12\\cdot12=144\\quad\\Rightarrow\\quad\\sqrt{144}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sök det positiva tal som gånger sig självt blir 144</p><div class=\"facit-matte\">\\[12\\cdot12=144\\]</div></li><li><p class=\"facit-rubrik\">Det talet är roten</p><div class=\"facit-matte\">\\[\\sqrt{144}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
     "familj": "Kvadratrötter",
     "geogebra": false,
     "miniräknare": false,
@@ -95717,7 +95717,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.552",
@@ -95729,7 +95730,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Mellan vilka två heltal som följer direkt på varandra ligger \\(\\sqrt{50}\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med närmaste kvadrattal</p><div class=\"facit-matte\">\\[7^2=49<50<64=8^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 7 och 8</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrattalen närmast 50</p><div class=\"facit-matte\">\\[7^2=49\\lt50\\lt64=8^2\\]</div></li><li><p class=\"facit-rubrik\">Roten ligger mellan rötterna ur kvadrattalen</p><div class=\"facit-matte\">\\[7\\lt\\sqrt{50}\\lt8\\]</div><p>Eftersom 50 ligger mycket nära 49 är \\(\\sqrt{50}\\) bara lite större än 7.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mellan 7 och 8</p></div>",
     "familj": "Kvadratrötter",
     "geogebra": false,
     "miniräknare": false,
@@ -95744,7 +95745,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "7 och 8", "ratt": true}, {"txt": "6 och 7", "ratt": false, "kommentar": "7² = 49, som är mindre än 50."}, {"txt": "24 och 26", "ratt": false, "kommentar": "Kvadratroten är inte hälften av talet."}, {"txt": "8 och 9", "ratt": false, "kommentar": "8² = 64, som är större än 50."}]
+    "alternativ": [
+      {
+        "txt": "7 och 8",
+        "ratt": true
+      },
+      {
+        "txt": "6 och 7",
+        "ratt": false,
+        "kommentar": "7² = 49, som är mindre än 50."
+      },
+      {
+        "txt": "24 och 26",
+        "ratt": false,
+        "kommentar": "Kvadratroten är inte hälften av talet."
+      },
+      {
+        "txt": "8 och 9",
+        "ratt": false,
+        "kommentar": "8² = 64, som är större än 50."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.553",
@@ -95755,8 +95777,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kvadratisk tomt har arean 625 m². Hur lång är en sida?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><p>Kvadratens sida är roten ur arean.</p><div class=\"facit-matte\">\\[\\sqrt{625}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 m</p></div>",
+    "t": "<p>Ett kvadratiskt schackbräde har arean 625 cm². Hur lång är en sida av brädet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens sida är roten ur arean: \\(s=\\sqrt{A}\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{625}=25\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[25\\cdot25=625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 cm</p></div>",
     "familj": "Kvadratrötter",
     "geogebra": false,
     "miniräknare": true,
@@ -95767,12 +95789,13 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Sidan i en kvadrat är kvadratroten ur arean.</p>",
+    "ledtrad": "<p>Vilket tal gånger sig självt blir 625? Talet slutar på 5.</p>",
     "svarFormat": "heltal",
-    "svarEnhet": "m",
+    "svarEnhet": "cm",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.554",
@@ -95784,7 +95807,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(\\sqrt{0{,}49}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><div class=\"facit-matte\">\\[0{,}7\\cdot0{,}7=0{,}49\\quad\\Rightarrow\\quad\\sqrt{0{,}49}=0{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,7</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med heltalen: \\(7\\cdot7=49\\)</p><p>Med en decimal i varje faktor får produkten två decimaler.</p><div class=\"facit-matte\">\\[0{,}7\\cdot0{,}7=0{,}49\\]</div></li><li><p class=\"facit-rubrik\">Roten är det positiva talet</p><div class=\"facit-matte\">\\[\\sqrt{0{,}49}=0{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,7</p></div>",
     "familj": "Kvadratrötter",
     "geogebra": false,
     "miniräknare": false,
@@ -95799,7 +95822,8 @@ window.BANKMA1 = [
     "svarFormat": "decimalform",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.555",
@@ -95810,23 +95834,24 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna \\(\\sqrt{9\\cdot16}\\) utan räknare.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\sqrt{9\\cdot16}=\\sqrt{144}=12\\]</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Det är samma sak som</p><div class=\"facit-matte\">\\[\\sqrt{9}\\cdot \\sqrt{16}=3\\cdot 4\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div></div>",
+    "t": "<p>Beräkna \\(\\sqrt{4\\cdot81}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten ur en produkt: \\(\\sqrt{a\\cdot b}=\\sqrt a\\cdot\\sqrt b\\)</p><div class=\"facit-matte\">\\[\\sqrt{4\\cdot81}=\\sqrt4\\cdot\\sqrt{81}=2\\cdot9=18\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: räkna ut produkten först</p><div class=\"facit-matte\">\\[\\sqrt{324}=18\\]</div><p>eftersom 18 · 18 = 324.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18</p></div>",
     "familj": "Kvadratrötter",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 12,
+    "rättSvar": 18,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Räkna ut produkten under rottecknet först, eller ta roten ur varje faktor.</p>",
+    "ledtrad": "<p>Ta roten ur varje faktor för sig, eller räkna ut produkten först.</p>",
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.556",
@@ -95837,8 +95862,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilka lösningar har ekvationen \\(x^2=81\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{81}=\\pm9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-9\\) och \\(x=9\\)</p></div>",
+    "t": "<p>Vilka lösningar har ekvationen \\(x^2=121\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratrotsmetoden: \\(x^2=a\\) ger \\(x=\\pm\\sqrt a\\)</p><div class=\"facit-matte\">\\[x=\\pm\\sqrt{121}=\\pm11\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av den negativa lösningen</p><div class=\"facit-matte\">\\[(-11)^2=(-11)\\cdot(-11)=121\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-11\\) och \\(x=11\\)</p></div>",
     "familj": "Ekvationen x² = a",
     "geogebra": false,
     "miniräknare": true,
@@ -95850,11 +95875,32 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Vad blir (−9)²?</p>",
+    "ledtrad": "<p>Vad blir (−11)²?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "\\(x=9\\)", "ratt": false, "kommentar": "(−9)² = 81 också."}, {"txt": "\\(x=-9\\) och \\(x=9\\)", "ratt": true}, {"txt": "\\(x=40{,}5\\)", "ratt": false, "kommentar": "x² betyder x · x, inte 2x."}, {"txt": "\\(x=-81\\) och \\(x=81\\)", "ratt": false, "kommentar": "81² = 6 561, inte 81."}]
+    "alternativ": [
+      {
+        "txt": "\\(x=11\\)",
+        "ratt": false,
+        "kommentar": "(−11)² = 121 också."
+      },
+      {
+        "txt": "\\(x=-11\\) och \\(x=11\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x=60{,}5\\)",
+        "ratt": false,
+        "kommentar": "x² betyder x · x, inte 2x."
+      },
+      {
+        "txt": "\\(x=-121\\) och \\(x=121\\)",
+        "ratt": false,
+        "kommentar": "121² = 14 641, inte 121."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.557",
@@ -95867,22 +95913,23 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilken är den positiva lösningen till \\(x^2=20\\)?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{20}\\approx4{,}47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 4,47</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den positiva lösningen är \\(\\sqrt{20}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{20}\\approx4{,}47\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>\\(4^2=16\\) och \\(5^2=25\\), så x ligger mellan 4 och 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\approx4{,}47\\)</p></div>",
     "familj": "Ekvationen x² = a",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 4.4721,
-    "tolerans": 0.006,
+    "rättSvar": 4.47213595499958,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "ledtrad": "<p>Den positiva lösningen är kvadratroten ur 20.</p>",
-    "svarFormat": "decimalform",
+    "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.558",
@@ -95894,23 +95941,24 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett förråd ska få ett kvadratiskt golv med arean 30 m². Hur lång blir varje sida?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><p>Kvadratens sida är roten ur arean.</p><div class=\"facit-matte\">\\[s=\\sqrt{30}\\approx5{,}48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 5,48 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Golvets area: \\(s^2=30\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{30}\\approx5{,}48\\]</div><p>Sidan är en längd, så bara den positiva roten gäller.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,48 m</p></div>",
     "familj": "Ekvationen x² = a",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 5.4772,
-    "tolerans": 0.06,
+    "rättSvar": 5.477225575051661,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "ledtrad": "<p>Teckna en ekvation för arean och lös den.</p>",
-    "svarFormat": "decimalform",
+    "svarFormat": "numeriskt",
     "svarEnhet": "m",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.559",
@@ -95922,7 +95970,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket positivt värde på \\(x\\) löser ekvationen \\(3x^2=75\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela båda leden med 3</p><div class=\"facit-matte\">\\[x^2=25\\]</div></li><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><div class=\"facit-matte\">\\[x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera \\(x^2\\): dela båda leden med 3</p><div class=\"facit-matte\">\\[x^2=25\\]</div></li><li><p class=\"facit-rubrik\">Den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{25}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\)</p></div>",
     "familj": "Ekvationen x² = a",
     "geogebra": false,
     "miniräknare": false,
@@ -95937,7 +95985,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.560",
@@ -95949,7 +95998,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många reella lösningar har ekvationen \\(x^2=-4\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett tal i kvadrat kan aldrig bli negativt, så ekvationen saknar reella lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal i kvadrat är aldrig negativt</p><div class=\"facit-matte\">\\[2^2=4\\quad\\text{och}\\quad(-2)^2=4\\]</div><p>Både positiva och negativa tal ger en positiv kvadrat, och \\(0^2=0\\).</p></li><li><p class=\"facit-rubrik\">Därför kan \\(x^2\\) aldrig bli \\(-4\\)</p><p>Ekvationen saknar reella lösningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ingen</p></div>",
     "familj": "Ekvationen x² = a",
     "geogebra": false,
     "miniräknare": true,
@@ -95964,7 +96013,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Två", "ratt": false, "kommentar": "Ett tal i kvadrat kan aldrig bli negativt."}, {"txt": "En", "ratt": false, "kommentar": "Ett tal i kvadrat kan aldrig bli negativt."}, {"txt": "Ingen", "ratt": true}, {"txt": "Oändligt många", "ratt": false, "kommentar": "Ett tal i kvadrat kan aldrig bli negativt."}]
+    "alternativ": [
+      {
+        "txt": "Två",
+        "ratt": false,
+        "kommentar": "Ett tal i kvadrat kan aldrig bli negativt."
+      },
+      {
+        "txt": "En",
+        "ratt": false,
+        "kommentar": "Ett tal i kvadrat kan aldrig bli negativt."
+      },
+      {
+        "txt": "Ingen",
+        "ratt": true
+      },
+      {
+        "txt": "Oändligt många",
+        "ratt": false,
+        "kommentar": "Ett tal i kvadrat kan aldrig bli negativt."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.561",
@@ -95976,7 +96046,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken är den positiva lösningen till \\(x^2+11=60\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra bort 11 i båda leden</p><div class=\"facit-matte\">\\[x^2=49\\]</div></li><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><div class=\"facit-matte\">\\[x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Isolera \\(x^2\\): dra bort 11 i båda leden</p><div class=\"facit-matte\">\\[x^2=49\\]</div></li><li><p class=\"facit-rubrik\">Den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{49}=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\)</p></div>",
     "familj": "Ekvationen x² = a",
     "geogebra": false,
     "miniräknare": false,
@@ -95991,7 +96061,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.565",
@@ -96004,7 +96075,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>En kvadratisk tomt har arean 1 200 m². Hur lång är en sida av tomten?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om sidan är \\(x\\) m gäller \\(x^2=1200\\).</p></li><li><p>Sidan är positiv, så</p></li><li><p>\\[x=\\sqrt{1200}\\approx34{,}6\\text{ m}.\\]</p></li><li><p>Rimlighet: \\(35^2=1225\\), så sidan ska vara strax under 35 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 34,6 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tomtens area: \\(x^2=1\\,200\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{1\\,200}\\approx34{,}6\\]</div><p>Sidan är positiv, så bara den positiva roten gäller.</p></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>\\(35^2=1\\,225\\), så sidan ska vara strax under 35 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 34,6 m</p></div>",
     "familj": "Ekvationen x² = a",
     "formaga": [
       "procedur"
@@ -96017,9 +96088,10 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
-    "rättSvar": 34.6,
-    "tolerans": 0.05,
-    "svarEnhet": "m"
+    "rättSvar": 34.64101615137755,
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.566",
@@ -96031,7 +96103,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ett kvadratiskt golv täcks av 400 kvadratiska plattor med sidan 30 cm. Hur många kvadratiska plattor med sidan 20 cm skulle behövas till samma golv? Bortse från fogarna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Golvets area är \\(400\\cdot0{,}30^2=400\\cdot0{,}09=36\\) m².</p></li><li><p>Golvet är kvadratiskt, så sidan är \\(\\sqrt{36}=6\\) m.</p></li><li><p>Längs en sida får det plats \\(\\frac{6}{0{,}20}=30\\) plattor, så det går åt \\(30\\cdot30=900\\) plattor.</p></li><li><p>Snabbare: varje platta får \\(\\left(\\frac{20}{30}\\right)^2=\\frac49\\) av arean, så det går åt \\(400\\cdot\\frac94=900\\) plattor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 900 plattor</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plattor längs en sida: \\(\\sqrt{400}=20\\)</p><p>Golvet är kvadratiskt, så det är lika många plattor längs varje sida.</p><div class=\"facit-matte\">\\[20\\cdot0{,}30\\text{ m}=6\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Små plattor längs en sida</p><div class=\"facit-matte\">\\[\\frac{6}{0{,}20}=30\\]</div></li><li><p class=\"facit-rubrik\">Antal små plattor</p><div class=\"facit-matte\">\\[30\\cdot30=900\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med areaskala</p><p>En liten platta har \\(\\left(\\frac{20}{30}\\right)^2=\\frac49\\) av en stor plattas area, så det behövs \\(400\\cdot\\frac94=900\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 900 plattor</p></div>",
     "familj": "Kvadratrötter",
     "formaga": [
       "problemlösning"
@@ -96045,7 +96117,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 900,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.581",
@@ -96057,7 +96130,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Beräkna båda uttrycken.</p><p><strong>a)</strong> \\(\\sqrt{16+9}\\)</p><p><strong>b)</strong> \\(\\sqrt{16}+\\sqrt{9}\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sqrt{25}=5\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4+3=7\\].</div></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Svaren är olika.</p></li><li><p>Man kan alltså inte dra roten ur varje term i en summa för sig: \\(\\sqrt{a+b}\\ne\\sqrt a+\\sqrt b\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 5 &nbsp; b) 7</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut summan under rottecknet först</p><div class=\"facit-matte\">\\[\\sqrt{16+9}=\\sqrt{25}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ta roten ur varje tal och addera</p><div class=\"facit-matte\">\\[\\sqrt{16}+\\sqrt{9}=4+3=7\\]</div></li><li><p class=\"facit-rubrik\">Jämför med a</p><p>Svaren är olika. Roten ur en summa får inte delas upp: \\(\\sqrt{a+b}\\ne\\sqrt a+\\sqrt b\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div></div></div></div>",
     "familj": "Kvadratrötter",
     "formaga": [
       "procedur",
@@ -96066,7 +96139,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>I a ska du räkna ut summan under rottecknet först.</p>",
+    "ledtrad": "<p>I a räknar du ut summan under rottecknet först. Jämför sedan svaren.</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
@@ -96080,7 +96153,8 @@ window.BANKMA1 = [
       "a)",
       "b)"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.585",
@@ -96092,7 +96166,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En cirkelformad rabatt ska förstoras så att arean blir dubbelt så stor. Med hur många procent behöver radien öka?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Arean är \\(\\pi r^2\\).</p></li><li><p>Om den nya radien är \\(k\\cdot r\\) blir arean \\(\\pi k^2r^2\\).</p></li><li><p>Dubbel area kräver \\(k^2=2\\), alltså \\(k=\\sqrt2\\approx1{,}414\\).</p></li><li><p>Radien ska öka med cirka 41,4 %, inte med 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 41,4 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><p>Om radien multipliceras med \\(k\\) blir arean</p><div class=\"facit-matte\">\\[\\pi(kr)^2=k^2\\cdot\\pi r^2\\]</div></li><li><p class=\"facit-rubrik\">Dubbel area: \\(k^2=2\\)</p><div class=\"facit-matte\">\\[k=\\sqrt2\\approx1{,}414\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,414 är en ökning med 41,4 %</p><p>Radien ska alltså inte fördubblas. Då skulle arean bli fyra gånger så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 41,4 %</p></div>",
     "familj": "Ekvationen x² = a",
     "formaga": [
       "problemlösning",
@@ -96107,8 +96181,9 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 41.42135623730952,
-    "tolerans": 0.1,
-    "svarEnhet": "%"
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.562",
@@ -148979,7 +149054,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "stege mot en vägg",
   "t": "<p>En 5,0 m lång stege lutar mot en vertikal vägg. Stegens fot står 1,4 m från väggen. Hur högt upp på väggen når stegen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 240\" role=\"img\" aria-label=\"En stege lutad mot en lodrät vägg. Stegen är 5,0 m lång och dess fot står 1,4 m från väggen. Höjden h längs väggen är okänd.\" style=\"width:100%;max-width:320px\"><rect x=\"1\" y=\"1\" width=\"318\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"200\" y=\"20\" width=\"16\" height=\"190\" fill=\"#e6dccb\" stroke=\"#172b3a\"/><line x1=\"40\" y1=\"210\" x2=\"300\" y2=\"210\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"148\" y1=\"210\" x2=\"200\" y2=\"30\" stroke=\"#d9622b\" stroke-width=\"6\" stroke-linecap=\"round\"/><polyline points=\"188,210 188,198 200,198\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"170.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">1,4 m</text><text x=\"160.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#d9622b\" text-anchor=\"end\">5,0 m</text><text x=\"228.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#172b3a\" text-anchor=\"start\">h</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Stegen, väggen och marken bildar en rätvinklig triangel där stegen är hypotenusan.</p><p>\\(h^2+1{,}4^2=5{,}0^2\\) ger \\(h^2=25-1{,}96=23{,}04\\) och \\(h=\\sqrt{23{,}04}=4{,}80\\) m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen är hypotenusan</p><p>Stegen, väggen och marken bildar en rätvinklig triangel.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h^2+1{,}4^2=5{,}0^2\\\\&h^2=25-1{,}96=23{,}04\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Höjden är den positiva roten</p><div class=\"facit-matte\">\\[h=\\sqrt{23{,}04}=4{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,8 m</p></div>",
   "familj": "Pythagoras och kvadratrötter i arbetslivet",
   "formaga": [
     "procedur"
@@ -148995,7 +149070,8 @@ window.BANKMA1 = [
   "rättSvar": 4.8,
   "tolerans": 0.005,
   "svarFormat": "numeriskt",
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.599",
@@ -149008,7 +149084,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "kontrollera rät vinkel på bygget",
   "t": "<p>En snickare mäter från ett hörn och gör ett märke 1,2 m ut på den ena väggen och ett annat 1,6 m ut på den andra. Hur långt ska det vara mellan märkena om hörnet är rätvinkligt?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 300 240\" role=\"img\" aria-label=\"En rätvinklig triangel i ett hörn. Kateterna är 1,2 m och 1,6 m. Avståndet mellan ändpunkterna är okänt.\" style=\"width:100%;max-width:300px\"><rect x=\"1\" y=\"1\" width=\"298\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60,200 60,60 240,200\" fill=\"#f3ede2\" stroke=\"#172b3a\" stroke-width=\"2\"/><polyline points=\"74,200 74,186 60,186\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"52.0\" y=\"132.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"end\">1,2 m</text><text x=\"150.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">1,6 m</text><text x=\"162.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"18\" fill=\"#d9622b\" text-anchor=\"start\">?</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>\\(\\sqrt{1{,}2^2+1{,}6^2}=\\sqrt{1{,}44+2{,}56}=\\sqrt{4}=2{,}0\\) m.</p><p>Det är samma sak som 3–4–5-regeln, skalad med 0,4.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkena och hörnet bildar en rätvinklig triangel</p><p>Avståndet mellan märkena är hypotenusan.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&c=\\sqrt{1{,}2^2+1{,}6^2}\\\\&=\\sqrt{1{,}44+2{,}56}\\\\&=\\sqrt{4}=2{,}0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma som 3–4–5-regeln</p><p>Sidorna 1,2, 1,6 och 2,0 m är 3, 4 och 5 gånger 0,4 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,0 m</p></div>",
   "familj": "Pythagoras och kvadratrötter i arbetslivet",
   "formaga": [
     "procedur"
@@ -149024,7 +149100,8 @@ window.BANKMA1 = [
   "rättSvar": 2.0,
   "tolerans": 0.005,
   "svarFormat": "numeriskt",
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.600",
@@ -149037,7 +149114,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "diagonal på en tv-skärm",
   "t": "<p>En tv-skärm är 121 cm bred och 68 cm hög. Hur lång är skärmens diagonal?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 200\" role=\"img\" aria-label=\"En rektangulär tv-skärm, 121 cm bred och 68 cm hög, med en streckad diagonal.\" style=\"width:100%;max-width:330px\"><rect x=\"1\" y=\"1\" width=\"328\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"50\" y=\"40\" width=\"220\" height=\"124\" rx=\"4\" fill=\"#2b3440\" stroke=\"#172b3a\" stroke-width=\"3\"/><line x1=\"50\" y1=\"164\" x2=\"270\" y2=\"40\" stroke=\"#d9622b\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/><text x=\"160.0\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">121 cm</text><text x=\"282.0\" y=\"106.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"start\">68 cm</text><text x=\"150.0\" y=\"92.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#d9622b\" text-anchor=\"middle\">diagonal</text></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>\\(d=\\sqrt{121^2+68^2}=\\sqrt{14\\,641+4\\,624}=\\sqrt{19\\,265}\\approx139\\) cm.</p><p>Det motsvarar ungefär 55 tum, eftersom 1 tum = 2,54 cm.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan</p><p>Bredden och höjden är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{121^2+68^2}\\\\&=\\sqrt{14\\,641+4\\,624}\\\\&=\\sqrt{19\\,265}\\approx139\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">I tum</p><p>Med 1 tum = 2,54 cm blir diagonalen ungefär 55 tum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 139 cm</p></div>",
   "familj": "Pythagoras och kvadratrötter i arbetslivet",
   "formaga": [
     "procedur"
@@ -149050,10 +149127,11 @@ window.BANKMA1 = [
   "arbetsinsats": 1,
   "ledtrad": "<p>Diagonalen är hypotenusan i en rätvinklig triangel.</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 139,
-  "tolerans": 0.5,
+  "rättSvar": 138.7984149765407,
+  "tolerans": 1e-09,
   "svarFormat": "numeriskt",
-  "svarEnhet": "cm"
+  "svarEnhet": "cm",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.601",
@@ -149067,7 +149145,7 @@ window.BANKMA1 = [
   "typ": "takstolens längd",
   "t": "<p>Ett tak är 8,0 m brett. Nocken ligger mitt över huset, 1,5 m högre än takfoten. Hur långt är det längs takets lutning från takfoten till nocken?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 205\" role=\"img\" aria-label=\"Ett tak i genomskärning: en likbent triangel som är 8,0 m bred. Från mitten går en streckad höjd på 1,5 m upp till nocken. Halva bredden, 4,0 m, är markerad.\" style=\"width:100%;max-width:340px\"><rect x=\"1\" y=\"1\" width=\"338\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,170 300,170 170,90\" fill=\"#f3e3cf\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"90\" x2=\"170\" y2=\"170\" stroke=\"#9aa7b4\" stroke-dasharray=\"5 4\"/><polyline points=\"180,170 180,160 170,160\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"105.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">4,0 m</text><text x=\"178.0\" y=\"136.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"start\">1,5 m</text><text x=\"96.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#d9622b\" text-anchor=\"end\">takstol</text><line x1=\"100\" y1=\"124\" x2=\"110\" y2=\"132\" stroke=\"#d9622b\"/></svg></span>",
   "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2\"><p>Takstolen är hypotenusan i en rätvinklig triangel med kateterna 4,0 m (halva bredden) och 1,5 m.</p><p>\\(\\sqrt{4{,}0^2+1{,}5^2}=\\sqrt{18{,}25}\\approx4{,}27\\) m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva bredden är ena kateten</p><p>Nocken ligger mitt över huset.</p><div class=\"facit-matte\">\\[\\frac{8{,}0}{2}=4{,}0\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&c=\\sqrt{4{,}0^2+1{,}5^2}\\\\&=\\sqrt{18{,}25}\\approx4{,}27\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,27 m</p></div>",
   "familj": "Pythagoras och kvadratrötter i arbetslivet",
   "formaga": [
     "procedur"
@@ -149080,10 +149158,11 @@ window.BANKMA1 = [
   "arbetsinsats": 1,
   "ledtrad": "<p>Använd halva takets bredd som ena kateten.</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 4.27,
-  "tolerans": 0.005,
+  "rättSvar": 4.272001872658765,
+  "tolerans": 1e-09,
   "svarFormat": "numeriskt",
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.602",
@@ -149097,7 +149176,7 @@ window.BANKMA1 = [
   "typ": "radie ur area",
   "t": "<p>En rund bordsskiva ska ha arean 1,13 m². Vilken radie ska skivan ha?</p>",
   "kgInstruktion": "Avrunda till två decimaler.",
-  "s": "<div class=\"facit-v2\"><p>\\(\\pi r^2=1{,}13\\) ger \\(r^2=\\dfrac{1{,}13}{\\pi}\\approx0{,}360\\) och \\(r=\\sqrt{0{,}360}\\approx0{,}60\\) m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi r^2=1{,}13\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(r^2\\)</p><div class=\"facit-matte\">\\[r^2=\\frac{1{,}13}{\\pi}\\approx0{,}360\\]</div></li><li><p class=\"facit-rubrik\">Radien är den positiva roten</p><div class=\"facit-matte\">\\[r=\\sqrt{0{,}360}\\approx0{,}60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,60 m</p></div>",
   "familj": "Pythagoras och kvadratrötter i arbetslivet",
   "formaga": [
     "procedur"
@@ -149110,10 +149189,11 @@ window.BANKMA1 = [
   "arbetsinsats": 1,
   "ledtrad": "<p>Lös ut r² ur formeln för cirkelns area och dra roten ur.</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 0.6,
-  "tolerans": 0.005,
+  "rättSvar": 0.5997417539138687,
+  "tolerans": 1e-09,
   "svarFormat": "numeriskt",
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.603",
@@ -149126,7 +149206,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "kvadratens sida ur diagonalen",
   "t": "<p>Diagonalen i ett kvadratiskt golv är 8,5 m. Hur lång är en sida av golvet?</p>",
-  "s": "<div class=\"facit-v2\"><p>Med sidan \\(x\\) ger Pythagoras sats \\(x^2+x^2=8{,}5^2\\), alltså \\(2x^2=72{,}25\\).</p><p>\\(x^2=36{,}125\\) och \\(x=\\sqrt{36{,}125}\\approx6{,}0\\) m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen delar golvet i två rätvinkliga trianglar</p><p>Kateterna är golvets sidor, och de är lika långa.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\) med \\(a=b=x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+x^2=8{,}5^2\\\\&2x^2=72{,}25\\\\&x^2=36{,}125\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sidan är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{36{,}125}\\approx6{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,0 m</p></div>",
   "familj": "Pythagoras och kvadratrötter i arbetslivet",
   "formaga": [
     "procedur"
@@ -149139,10 +149219,11 @@ window.BANKMA1 = [
   "arbetsinsats": 2,
   "ledtrad": "<p>Båda kateterna är lika långa. Kalla dem x.</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 6.0,
-  "tolerans": 0.05,
+  "rättSvar": 6.010407640085654,
+  "tolerans": 1e-09,
   "svarFormat": "numeriskt",
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.1300",
@@ -156983,7 +157064,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kvadratisk sandlåda har arean 64 m².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"270\" height=\"235\" viewBox=\"0 0 270 235\" role=\"img\" aria-label=\"Kvadrat med arean 64 m² och okänd sida s.\"><title>Kvadrat med arean 64 m² och okänd sida s.</title><rect x=\"1\" y=\"1\" width=\"268\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"30\" width=\"150\" height=\"150\" fill=\"#f3e6c8\" stroke=\"#9a7b4f\" stroke-width=\"2.5\"/><rect x=\"87.8\" y=\"97.0\" width=\"94.4\" height=\"21\" rx=\"3\" fill=\"#fff\"/><text x=\"135.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#9a7b4f\" font-weight=\"bold\">A = 64 m²</text><line x1=\"60.0\" y1=\"196.0\" x2=\"210.0\" y2=\"196.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"191.0\" x2=\"60.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"210.0\" y1=\"191.0\" x2=\"210.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"110.0\" y=\"203.0\" width=\"50.0\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"135.0\" y=\"216.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">s = ?</text></svg></span><p>Hur lång är en sida av sandlådan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><p>Kvadratens sida är roten ur arean.</p><div class=\"facit-matte\">\\[\\sqrt{64}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens sida är roten ur arean: \\(s=\\sqrt{A}\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{64}=8\\]</div><p>Kontroll: 8 m · 8 m = 64 m².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m</p></div>",
     "familj": "Kvadratrötter",
     "formaga": [
       "procedur"
@@ -156999,7 +157080,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 8,
     "tolerans": 0,
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.751",
@@ -157011,7 +157093,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På tallinjen är fyra punkter markerade.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"120\" viewBox=\"0 0 420 120\" role=\"img\" aria-label=\"Tallinje från 4 till 7 med punkterna A vid 5,2, B vid 5,6, C vid 6 och D vid 6,4.\"><title>Tallinje från 4 till 7 med punkterna A vid 5,2, B vid 5,6, C vid 6 och D vid 6,4.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"118\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"70.0\" x2=\"394.0\" y2=\"70.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M400 70 l-10 -5 v10 z\" fill=\"#172b3a\"/><line x1=\"40.0\" y1=\"60.0\" x2=\"40.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"40.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">4</text><line x1=\"62.7\" y1=\"64.0\" x2=\"62.7\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"85.3\" y1=\"64.0\" x2=\"85.3\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"108.0\" y1=\"64.0\" x2=\"108.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"130.7\" y1=\"64.0\" x2=\"130.7\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"153.3\" y1=\"60.0\" x2=\"153.3\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"153.3\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">5</text><line x1=\"176.0\" y1=\"64.0\" x2=\"176.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"198.7\" y1=\"64.0\" x2=\"198.7\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"221.3\" y1=\"64.0\" x2=\"221.3\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"244.0\" y1=\"64.0\" x2=\"244.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"266.7\" y1=\"60.0\" x2=\"266.7\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"266.7\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">6</text><line x1=\"289.3\" y1=\"64.0\" x2=\"289.3\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"312.0\" y1=\"64.0\" x2=\"312.0\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"334.7\" y1=\"64.0\" x2=\"334.7\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"357.3\" y1=\"64.0\" x2=\"357.3\" y2=\"76.0\" stroke=\"#172b3a\" stroke-width=\"1.4\"/><line x1=\"380.0\" y1=\"60.0\" x2=\"380.0\" y2=\"80.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"380.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">7</text><circle cx=\"176.0\" cy=\"70\" r=\"6\" fill=\"#2f6fca\"/><text x=\"176.0\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">A</text><circle cx=\"221.3\" cy=\"70\" r=\"6\" fill=\"#2f6fca\"/><text x=\"221.3\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">B</text><circle cx=\"266.7\" cy=\"70\" r=\"6\" fill=\"#2f6fca\"/><text x=\"266.7\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">C</text><circle cx=\"312.0\" cy=\"70\" r=\"6\" fill=\"#2f6fca\"/><text x=\"312.0\" y=\"54.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">D</text></svg></span><p>Vilken punkt ligger närmast \\(\\sqrt{30}\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(5^2=25\\) och \\(6^2=36\\), så \\(\\sqrt{30}\\) ligger mellan 5 och 6.</p></li><li><div class=\"facit-matte\">\\[\\sqrt{30}\\approx5{,}48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrattalen närmast 30</p><div class=\"facit-matte\">\\[5^2=25\\lt30\\lt36=6^2\\]</div><p>Alltså ligger \\(\\sqrt{30}\\) mellan 5 och 6.</p></li><li><p class=\"facit-rubrik\">Närmare 5 eller 6?</p><p>30 ligger 5 från 25 och 6 från 36, så roten ligger nära mitten, lite närmare 5. Räknaren ger \\(\\sqrt{30}\\approx5{,}48\\).</p></li><li><p class=\"facit-rubrik\">Läs av tallinjen</p><p>Punkten B ligger vid 5,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
     "familj": "Kvadratrötter",
     "formaga": [
       "begrepp"
@@ -157047,7 +157129,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "6,4² ≈ 41."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.752",
@@ -157059,7 +157142,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(\\sqrt{3\\,600}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><div class=\"facit-matte\">\\[60\\cdot60=3\\,600\\quad\\Rightarrow\\quad\\sqrt{3\\,600}=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp: \\(3\\,600=36\\cdot100\\)</p><div class=\"facit-matte\">\\[\\sqrt{3\\,600}=\\sqrt{36}\\cdot\\sqrt{100}=6\\cdot10=60\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[60\\cdot60=3\\,600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60</p></div>",
     "familj": "Kvadratrötter",
     "formaga": [
       "procedur"
@@ -157074,7 +157157,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 60,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.753",
@@ -157086,7 +157170,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kvadratisk gräsmatta har arean 200 m².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"270\" height=\"235\" viewBox=\"0 0 270 235\" role=\"img\" aria-label=\"Kvadratisk gräsmatta med arean 200 m² och okänd sida s.\"><title>Kvadratisk gräsmatta med arean 200 m² och okänd sida s.</title><rect x=\"1\" y=\"1\" width=\"268\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"30\" width=\"150\" height=\"150\" fill=\"#d9efd2\" stroke=\"#2f7d4a\" stroke-width=\"2.5\"/><rect x=\"83.0\" y=\"97.0\" width=\"104.0\" height=\"21\" rx=\"3\" fill=\"#fff\"/><text x=\"135.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">A = 200 m²</text><line x1=\"60.0\" y1=\"196.0\" x2=\"210.0\" y2=\"196.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"191.0\" x2=\"60.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"210.0\" y1=\"191.0\" x2=\"210.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"110.0\" y=\"203.0\" width=\"50.0\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"135.0\" y=\"216.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">s = ?</text></svg></span><p>Hur lång är en sida av gräsmattan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><p>Kvadratens sida är roten ur arean.</p><div class=\"facit-matte\">\\[\\sqrt{200}\\approx14{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 14,1 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens sida är roten ur arean: \\(s=\\sqrt{A}\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{200}\\approx14{,}1\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>\\(14^2=196\\) och \\(15^2=225\\), så sidan är lite längre än 14 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 14,1 m</p></div>",
     "familj": "Kvadratrötter",
     "formaga": [
       "procedur"
@@ -157101,8 +157185,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 14.142135623730951,
-    "tolerans": 0.05,
-    "svarEnhet": "m"
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.754",
@@ -157114,7 +157199,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket positivt värde på \\(x\\) uppfyller \\(x^2=1{,}44\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{1{,}44}=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1{,}2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja med heltalen: \\(12\\cdot12=144\\)</p><div class=\"facit-matte\">\\[1{,}2\\cdot1{,}2=1{,}44\\]</div></li><li><p class=\"facit-rubrik\">Den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{1{,}44}=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1{,}2\\)</p></div>",
     "familj": "Ekvationen x² = a",
     "formaga": [
       "procedur"
@@ -157129,7 +157214,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 1.2,
-    "tolerans": 1e-09
+    "tolerans": 1e-09,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.755",
@@ -157141,7 +157227,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Triangeln är rätvinklig.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"240\" viewBox=\"0 0 340 240\" role=\"img\" aria-label=\"Rätvinklig triangel med kateterna 12 cm och 5 cm och hypotenusan x.\"><title>Rätvinklig triangel med kateterna 12 cm och 5 cm och hypotenusan x.</title><rect x=\"1\" y=\"1\" width=\"338\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"72,117.5 282.0,117.5 72,30\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M86 117.5 V103.5 H72\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><rect x=\"152.0\" y=\"126.5\" width=\"50.0\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"177.0\" y=\"139.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">12 cm</text><rect x=\"28.4\" y=\"65.8\" width=\"41.6\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"66.0\" y=\"78.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">5 cm</text><rect x=\"187.0\" y=\"56.8\" width=\"16.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"191.0\" y=\"69.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">x</text></svg></span><p>Hur lång är hypotenusan \\(x\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{12^2+5^2}=\\sqrt{169}=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><div class=\"facit-matte\">\\[x^2=12^2+5^2=144+25=169\\]</div></li><li><p class=\"facit-rubrik\">Hypotenusan är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{169}=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 cm</p></div>",
     "familj": "Pythagoras och kvadratrötter i arbetslivet",
     "formaga": [
       "procedur"
@@ -157157,7 +157243,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 13,
     "tolerans": 0,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.756",
@@ -157169,7 +157256,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rak ramp leder upp till en dörr som ligger 1,5 m över marken. Från rampens början till dörren är det 3,6 m mätt längs marken.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"240\" viewBox=\"0 0 340 240\" role=\"img\" aria-label=\"Rätvinklig triangel: 3,6 m i sidled, 1,5 m i höjd och rampen som lutande sida.\"><title>Rätvinklig triangel: 3,6 m i sidled, 1,5 m i höjd och rampen som lutande sida.</title><rect x=\"1\" y=\"1\" width=\"338\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"72,117.5 282.0,117.5 72,30\" fill=\"#eadfcf\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M86 117.5 V103.5 H72\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><rect x=\"152.0\" y=\"126.5\" width=\"50.0\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"177.0\" y=\"139.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">3,6 m</text><rect x=\"20.0\" y=\"65.8\" width=\"50.0\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"66.0\" y=\"78.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">1,5 m</text><rect x=\"187.0\" y=\"56.8\" width=\"58.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"191.0\" y=\"69.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">rampen</text></svg></span><p>Hur lång är rampen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><p>Rampen är hypotenusa.</p><div class=\"facit-matte\">\\[x=\\sqrt{3{,}6^2+1{,}5^2}=\\sqrt{15{,}21}=3{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,9 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rampen är hypotenusan</p><p>Höjden 1,5 m och sträckan 3,6 m längs marken är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x=\\sqrt{3{,}6^2+1{,}5^2}\\\\&=\\sqrt{12{,}96+2{,}25}\\\\&=\\sqrt{15{,}21}=3{,}9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,9 m</p></div>",
     "familj": "Pythagoras och kvadratrötter i arbetslivet",
     "formaga": [
       "procedur"
@@ -157185,7 +157272,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 3.9,
     "tolerans": 0.01,
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.757",
@@ -157197,7 +157285,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kvadratisk duk ska ha arean 2,25 m².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"270\" height=\"235\" viewBox=\"0 0 270 235\" role=\"img\" aria-label=\"Kvadratisk duk med arean 2,25 m² och okänd sida s.\"><title>Kvadratisk duk med arean 2,25 m² och okänd sida s.</title><rect x=\"1\" y=\"1\" width=\"268\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"30\" width=\"150\" height=\"150\" fill=\"#fbe3ef\" stroke=\"#b0417a\" stroke-width=\"2.5\"/><rect x=\"78.2\" y=\"97.0\" width=\"113.6\" height=\"21\" rx=\"3\" fill=\"#fff\"/><text x=\"135.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#b0417a\" font-weight=\"bold\">A = 2,25 m²</text><line x1=\"60.0\" y1=\"196.0\" x2=\"210.0\" y2=\"196.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"191.0\" x2=\"60.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"210.0\" y1=\"191.0\" x2=\"210.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"110.0\" y=\"203.0\" width=\"50.0\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"135.0\" y=\"216.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">s = ?</text></svg></span><p>Hur lång ska varje sida vara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><p>Kvadratens sida är roten ur arean.</p><div class=\"facit-matte\">\\[\\sqrt{2{,}25}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens sida är roten ur arean: \\(s=\\sqrt{A}\\)</p><div class=\"facit-matte\">\\[s=\\sqrt{2{,}25}=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[1{,}5\\cdot1{,}5=2{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 m</p></div>",
     "familj": "Kvadratrötter",
     "formaga": [
       "procedur"
@@ -157208,12 +157296,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>\\(15\\cdot15=225\\).</p>",
+    "ledtrad": "<p>Vilket tal gånger sig självt blir 2,25? Tänk på att 15 · 15 = 225.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 1.5,
     "tolerans": 1e-09,
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.758",
@@ -157225,7 +157314,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En mobilskärm är 7,0 cm bred och 15,0 cm hög.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"240\" viewBox=\"0 0 300 240\" role=\"img\" aria-label=\"Mobilskärm 7,0 cm bred och 15,0 cm hög med den streckade diagonalen d.\"><title>Mobilskärm 7,0 cm bred och 15,0 cm hög med den streckade diagonalen d.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"110\" y=\"20\" width=\"84\" height=\"180\" rx=\"12\" fill=\"#1f2937\"/><rect x=\"116\" y=\"30\" width=\"72\" height=\"160\" rx=\"4\" fill=\"#cfe6f7\"/><line x1=\"116.0\" y1=\"190.0\" x2=\"188.0\" y2=\"30.0\" stroke=\"#c2410c\" stroke-width=\"2.2\" stroke-dasharray=\"5 4\"/><rect x=\"201.0\" y=\"97.0\" width=\"17.6\" height=\"21\" rx=\"3\" fill=\"#fff\"/><text x=\"205.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">d</text><rect x=\"124.6\" y=\"210.0\" width=\"54.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"152.0\" y=\"222.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">7,0 cm</text><rect x=\"41.4\" y=\"100.0\" width=\"62.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"100.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-weight=\"bold\">15,0 cm</text></svg></span><p>Hur lång är skärmens diagonal \\(d\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{7{,}0^2+15{,}0^2}=\\sqrt{274}\\approx16{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 16,6 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan</p><p>Bredden och höjden är kateter i en rätvinklig triangel.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(a^2+b^2=c^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{7{,}0^2+15{,}0^2}\\\\&=\\sqrt{49+225}\\\\&=\\sqrt{274}\\approx16{,}6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 16,6 cm</p></div>",
     "familj": "Pythagoras och kvadratrötter i arbetslivet",
     "formaga": [
       "procedur"
@@ -157240,8 +157329,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 16.55294535724685,
-    "tolerans": 0.05,
-    "svarEnhet": "cm"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.759",
@@ -157252,8 +157342,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>En cirkelformad rabatt ska ha arean 50 m².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"270\" height=\"220\" viewBox=\"0 0 270 220\" role=\"img\" aria-label=\"Cirkel med arean 50 m² och okänd radie r.\"><title>Cirkel med arean 50 m² och okänd radie r.</title><rect x=\"1\" y=\"1\" width=\"268\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"130\" cy=\"110\" r=\"80\" fill=\"#d9efd2\" stroke=\"#2f7d4a\" stroke-width=\"2.5\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"110\" r=\"3.5\" fill=\"#172b3a\"/><rect x=\"161.2\" y=\"87.0\" width=\"17.6\" height=\"21\" rx=\"3\" fill=\"#fff\"/><text x=\"170.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">r</text><rect x=\"88.2\" y=\"137.0\" width=\"83.6\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"130.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">A = 50 m²</text></svg></span><p>Vilken radie ska rabatten ha?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\pi r^2=50\\]</div></li><li><div class=\"facit-matte\">\\[r^2=\\frac{50}{\\pi}\\approx15{,}92\\]</div></li><li><div class=\"facit-matte\">\\[r=\\sqrt{15{,}92}\\approx4{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,0 m.</p></div>",
+    "t": "<p>En rund dansbana ska ha arean 50 m².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"270\" height=\"220\" viewBox=\"0 0 270 220\" role=\"img\" aria-label=\"Cirkel med arean 50 m² och okänd radie r.\"><title>Cirkel med arean 50 m² och okänd radie r.</title><rect x=\"1\" y=\"1\" width=\"268\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"130\" cy=\"110\" r=\"80\" fill=\"#d9efd2\" stroke=\"#2f7d4a\" stroke-width=\"2.5\"/><line x1=\"130.0\" y1=\"110.0\" x2=\"210.0\" y2=\"110.0\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"130\" cy=\"110\" r=\"3.5\" fill=\"#172b3a\"/><rect x=\"161.2\" y=\"87.0\" width=\"17.6\" height=\"21\" rx=\"3\" fill=\"#fff\"/><text x=\"170.0\" y=\"102.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">r</text><rect x=\"88.2\" y=\"137.0\" width=\"83.6\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"130.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">A = 50 m²</text></svg></span><p>Vilken radie ska dansbanan ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi r^2=50\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(r^2\\)</p><div class=\"facit-matte\">\\[r^2=\\frac{50}{\\pi}\\approx15{,}92\\]</div></li><li><p class=\"facit-rubrik\">Radien är den positiva roten</p><div class=\"facit-matte\">\\[r=\\sqrt{15{,}92}\\approx4{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,0 m</p></div>",
     "familj": "Ekvationen x² = a",
     "formaga": [
       "procedur"
@@ -157264,12 +157354,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Ställ upp \\(\\pi r^2=50\\), lös ut \\(r^2\\) och dra roten ur.</p>",
+    "ledtrad": "<p>Ställ upp \\(\\pi r^2=50\\) och lös ut \\(r^2\\).</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 3.989422804014327,
-    "tolerans": 0.05,
-    "svarEnhet": "m"
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.760",
@@ -157281,7 +157372,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket positivt tal blir 196 när du multiplicerar det med sig självt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratroten: \\(\\sqrt a\\) är det positiva tal vars kvadrat är \\(a\\)</p><div class=\"facit-matte\">\\[14\\cdot14=196\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ringa in talet: \\(13^2=169\\) och \\(15^2=225\\)</p><p>Talet ligger mellan 13 och 15.</p></li><li><p class=\"facit-rubrik\">Pröva 14</p><div class=\"facit-matte\">\\[14\\cdot14=196\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14</p></div>",
     "familj": "Kvadratrötter",
     "formaga": [
       "procedur"
@@ -157296,7 +157387,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 14,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.761",
@@ -157309,7 +157401,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket av uttrycken nedan har samma värde som \\(\\sqrt{16\\cdot9}\\)?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\sqrt{ab}=\\sqrt a\\cdot\\sqrt b\\)</p><div class=\"facit-matte\">\\[\\sqrt{16\\cdot9}=\\sqrt{16}\\cdot\\sqrt9=4\\cdot3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\cdot3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Roten ur en produkt: \\(\\sqrt{a\\cdot b}=\\sqrt a\\cdot\\sqrt b\\)</p><div class=\"facit-matte\">\\[\\sqrt{16\\cdot9}=\\sqrt{16}\\cdot\\sqrt9=4\\cdot3=12\\]</div></li><li><p class=\"facit-rubrik\">Pröva de andra uttrycken</p><p>\\(16+9=25\\) och \\(\\sqrt{16}+\\sqrt9=7\\). Roten ur en produkt får delas upp, men inte roten ur en summa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\cdot3\\)</p></div>",
     "familj": "Kvadratrötter",
     "formaga": [
       "begrepp"
@@ -157344,7 +157436,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Bara 9 har dragits roten ur."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.720",

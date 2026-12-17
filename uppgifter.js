@@ -60321,7 +60321,7 @@ window.BANK = [
     "niva": "C",
     "typ": "energiöverföring vid elastisk stöt",
     "poang": "(0/2/0)",
-    "t": "<p>En hockeypuck som har massan 0,25 kg och har farten 3,2 m/s krockar rakt med en puck som har massan 0,40 kg och ligger stilla. Stöten är elastisk.</p><p>Hur många procent av den ursprungliga rörelseenergin får den andra pucken?</p>",
+    "t": "<p>En hockeypuck med massan 0,25 kg och farten 3,2 m/s krockar rakt med en puck som har massan 0,40 kg och ligger stilla. Stöten är elastisk.</p><p>Hur många procent av den ursprungliga rörelseenergin får den andra pucken?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elastisk stöt: rörelsemängd och rörelseenergi bevaras</p><div class=\"facit-matte\">\\[v_2=\\frac{2m_1u}{m_1+m_2}=\\frac{2\\cdot0{,}25\\cdot3{,}2}{0{,}65}\\approx2{,}462\\ \\mathrm{m/s}\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{m_2v_2^2}{m_1u^2}\\)</p><div class=\"facit-matte\">\\[\\frac{m_2v_2^2}{m_1u^2}=\\frac{4m_{1}m_{2}}{(m_{1}+m_{2})^2}\\]</div><div class=\"facit-matte\">\\[\\frac{0{,}40\\cdot2{,}462^2}{0{,}25\\cdot3{,}2^2}\\approx0{,}947=94{,}7\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 94,7 %.</p></div>",
     "familj": "Blandat – energi och rörelsemängd",
     "formaga": [
@@ -270958,8 +270958,8 @@ window.BANK = [
     "niva": "E",
     "poang": "1/0/0",
     "typ": "elbilen laddas",
-    "t": "<p>En elbil laddas med effekten 11 kW i 4,0 timmar.</p><p>Hur många kilowattimmar energi tar batteriet emot?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(P=11\\) kW, \\(t=4{,}0\\) h. Sökt: energin \\(E\\) i kWh.</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=P\\cdot t\\)</p><p>Med effekten i kW och tiden i timmar blir energin i kWh.</p><div class=\"facit-matte\">\\[E=11\\ \\text{kW}\\cdot4{,}0\\ \\text{h}=44\\ \\text{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Batteriet tar emot 44 kWh.</p></div>",
+    "t": "<p>En elbil laddas hemma med effekten 7,4 kW i 5,0 timmar.</p><p>Hur många kilowattimmar energi tar batteriet emot?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Givet och sökt</p><p>\\(P=7{,}4\\) kW, \\(t=5{,}0\\) h. Sökt: energin \\(E\\) i kWh.</p></li><li><p class=\"facit-rubrik\">Energi: \\(E=P\\cdot t\\)</p><p>Med effekten i kW och tiden i timmar blir energin i kWh.</p><div class=\"facit-matte\">\\[E=7{,}4\\ \\text{kW}\\cdot5{,}0\\ \\text{h}=37\\ \\text{kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Batteriet tar emot 37 kWh.</p></div>",
     "familj": "Blandat – energi och rörelsemängd",
     "formaga": [
       "procedur"
@@ -270970,8 +270970,8 @@ window.BANK = [
     "självrättning": true,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 44,
-    "tolerans": 0.44,
+    "rättSvar": 37,
+    "tolerans": 0.37,
     "svarEnhet": "kWh",
     "svarVardesiffror": 2,
     "traningsniva": 1,

@@ -97474,7 +97474,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Tre av de 12 lotterna i en låda ger vinst. Du drar en lott utan att titta. Hur stor är sannolikheten att du får en nitlott?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen.</p></li><li><p>Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p></li><li><p><strong>\\(\\frac{9}{12}=\\frac{3}{4}=75\\%\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna nitlotterna</p><div class=\"facit-matte\">\\[12-3=9\\]</div></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{nitlott})=\\frac{9}{12}=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac34\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -97486,13 +97486,15 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>9 av de 12 lotterna ger inte vinst.</p>",
+    "ledtrad": "<p>Hur många av lotterna ger inte vinst?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.02",
@@ -97880,7 +97882,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Du ska rita ett lyckohjul med lika stora fält. Sannolikheten för rött ska vara \\(\\frac{1}{3}\\) och för blått \\(\\frac{1}{4}\\). Hur få fält kan hjulet ha? Hur många av dem ska vara röda, hur många ska vara blå och hur många får en annan färg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen.</p></li><li><p>Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p></li><li><p>Minsta gemensamma multipel av 3 och 4 är 12.</p></li></ol><p class=\"facit-svar\"><strong>12 fält: 4 röda, 3 blå och 5 övriga.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet fält ska gå att dela både i tredjedelar och fjärdedelar</p><p>Det minsta tal som är delbart med både 3 och 4 är 12.</p></li><li><p class=\"facit-rubrik\">Röda fält: \\(\\frac13\\) av 12</p><div class=\"facit-matte\">\\[\\frac13\\cdot12=4\\]</div></li><li><p class=\"facit-rubrik\">Blå fält: \\(\\frac14\\) av 12</p><div class=\"facit-matte\">\\[\\frac14\\cdot12=3\\]</div></li><li><p class=\"facit-rubrik\">Resten får en annan färg</p><div class=\"facit-matte\">\\[12-4-3=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 fält: 4 röda, 3 blå och 5 med en annan färg</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -97914,7 +97916,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.13",
@@ -97928,7 +97931,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En vanlig tärning kastas. Hur stor är sannolikheten att få ett jämnt tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\frac{\\text{antal gynnsamma utfall}}{\\text{antal möjliga utfall}}\\)</p><p>De jämna utfallen är 2, 4 och 6.</p><div class=\"facit-matte\">\\[P(\\text{jämnt})=\\frac36=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De jämna utfallen</p><p>Av 1, 2, 3, 4, 5 och 6 är 2, 4 och 6 jämna, alltså 3 av 6 utfall.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{jämnt})=\\frac36=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac12\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -97939,13 +97942,15 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>De jämna tärningsutfallen är 2, 4 och 6 av totalt sex utfall.</p>",
+    "ledtrad": "<p>Vilka av talen 1–6 är jämna?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.14",
@@ -99009,7 +99014,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Du kastar två vanliga tärningar. Hur stor är sannolikheten att den ena visar exakt två prickar mer än den andra?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen.</p></li><li><p>Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p></li><li><p>Gynnsamma ordnade utfall: (1,3),(2,4),(3,1),(3,5),(4,2),(4,6),(5,3),(6,4): 8 st.</p></li><li><p><strong>\\(\\frac{8}{36}=\\frac{2}{9}\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla utfall med två tärningar</p><p>Varje tärning har 6 sidor, så det finns \\(6\\cdot6=36\\) lika sannolika par (första, andra).</p></li><li><p class=\"facit-rubrik\">Par där skillnaden är 2</p><p>(1, 3), (2, 4), (3, 5), (4, 6) och omvänt (3, 1), (4, 2), (5, 3), (6, 4): 8 par.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P=\\frac{8}{36}=\\frac29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac29\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -99027,7 +99032,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.43",
@@ -99041,7 +99048,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>När Nora kastar en vanlig sexsidig tärning vill hon få mer än 4. Hon tror att chansen är \\(1/2\\) eftersom två sidor ger vinst och fyra ger förlust. Hur stor är hennes vinstchans?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla sex tärningssidor är lika sannolika.</p></li><li><div class=\"facit-berakning\"><p>De gynnsamma utfallen är 5 och 6, alltså</p><div class=\"facit-matte\">\\[2/6=1/3\\].</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna är lika sannolika, inte vinst och förlust</p><p>Vinst och förlust är inte lika sannolika, eftersom fyra sidor ger förlust och bara två ger vinst.</p></li><li><p class=\"facit-rubrik\">Gynnsamma utfall</p><p>Mer än 4 betyder 5 eller 6, alltså 2 av 6 sidor.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{mer än 4})=\\frac26=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac13\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -99052,13 +99059,15 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Räkna gynnsamma tärningssidor och dividera med alla sex sidor.</p>",
+    "ledtrad": "<p>Vilka sidor ger vinst? Är vinst och förlust lika sannolika?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.44",
@@ -99073,7 +99082,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>Kan du färglägga ett lyckohjul med 15 lika stora fält så att en tredjedel är gröna och de röda är dubbelt så många som de blå? Varje fält ska vara rött, blått eller grönt. Vilket påstående stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Grönt måste ha 5 fält, så 10 fält återstår.</p></li><li><p>Om blått har \\(b\\) fält måste rött ha \\(2b\\), vilket kräver \\(3b=10\\).</p></li><li><p>Det ger inget heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Det går inte, eftersom de 10 icke-gröna fälten inte kan delas i förhållandet 2:1 med helt antal fält.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gröna fält: \\(\\frac13\\) av 15</p><div class=\"facit-matte\">\\[\\frac13\\cdot15=5\\]</div></li><li><p class=\"facit-rubrik\">Resten ska delas så att de röda är dubbelt så många som de blå</p><p>Med \\(b\\) blå fält finns \\(2b\\) röda.</p><div class=\"facit-matte\">\\[\\begin{aligned}&15-5=10\\\\&2b+b=10\\ \\Rightarrow\\ 3b=10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Inget helt antal fält</p><p>10 är inte delbart med 3, så \\(b\\) blir inte ett heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det går inte, eftersom de 10 fält som inte är gröna inte kan delas i förhållandet 2 : 1.</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -99091,7 +99100,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Grundläggande sannolikhet"
     ],
-    "alternativ": [{"txt": "Det går: 5 gröna, 6 röda och 4 blå.", "ratt": false, "kommentar": "Med 6 röda och 4 blå är antalet röda inte dubbelt så stort."}, {"txt": "Det går inte, eftersom 15 inte är delbart med 3.", "ratt": false, "kommentar": "15 är delbart med 3. Hindret är att de 10 återstående fälten inte kan delas i hela grupper om tre."}, {"txt": "Det går: 5 gröna, 5 röda och 5 blå.", "ratt": false, "kommentar": "Då är antalet röda lika stort som antalet blå, inte dubbelt så stort."}, {"txt": "Det går inte, eftersom de 10 icke-gröna fälten inte kan delas i förhållandet 2:1 med helt antal fält.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Det går: 5 gröna, 6 röda och 4 blå.",
+        "ratt": false,
+        "kommentar": "Med 6 röda och 4 blå är antalet röda inte dubbelt så stort."
+      },
+      {
+        "txt": "Det går inte, eftersom 15 inte är delbart med 3.",
+        "ratt": false,
+        "kommentar": "15 är delbart med 3. Hindret är att de 10 återstående fälten inte kan delas i hela grupper om tre."
+      },
+      {
+        "txt": "Det går: 5 gröna, 5 röda och 5 blå.",
+        "ratt": false,
+        "kommentar": "Då är antalet röda lika stort som antalet blå, inte dubbelt så stort."
+      },
+      {
+        "txt": "Det går inte, eftersom de 10 icke-gröna fälten inte kan delas i förhållandet 2:1 med helt antal fält.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.45",
@@ -99105,7 +99135,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Fem kort är numrerade från 1 till 5. Du drar ett kort på måfå. Hur stor är sannolikheten att du får ett primtal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen.</p></li><li><p>Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p></li><li><p>2, 3 och 5 är primtal.</p></li><li><p><strong>\\(\\frac{3}{5}=60\\%\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primtalen bland 1–5</p><p>2, 3 och 5. Talet 1 är inte ett primtal.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{primtal})=\\frac35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac35\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -99116,13 +99146,15 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Primtalen bland 1,2,3,4,5 är 2, 3 och 5.</p>",
+    "ledtrad": "<p>Vilka av talen 1–5 är primtal? Kom ihåg att 1 inte är ett primtal.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.46",
@@ -99136,7 +99168,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I en ask ligger två lika stora karameller. Den ena är grön. Den andra är antingen grön eller röd, och de två möjligheterna är lika sannolika.</p><p>Du väljer en karamell slumpmässigt. Hur stor är sannolikheten att den är grön?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Om den andra också är grön (sannolikhet 1/2) är vinstsannolikheten 1.</p></li><li><p>Om den är röd (1/2) är den 1/2.</p></li><li><p>\\(\\frac12\\cdot1+\\frac12\\cdot\\frac12=\\)<strong>\\(\\frac{3}{4}\\)</strong>.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två lika sannolika fall för den okända karamellen</p><p>Grön med sannolikheten \\(\\frac12\\) och röd med sannolikheten \\(\\frac12\\).</p></li><li><p class=\"facit-rubrik\">Fall 1: båda är gröna</p><p>Då blir karamellen du väljer grön med sannolikheten 1.</p></li><li><p class=\"facit-rubrik\">Fall 2: den andra är röd</p><p>Då är en av två karameller grön, sannolikheten \\(\\frac12\\).</p></li><li><p class=\"facit-rubrik\">Väg ihop fallen</p><div class=\"facit-matte\">\\[P(\\text{grön})=\\frac12\\cdot1+\\frac12\\cdot\\frac12=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac34\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -99153,7 +99185,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.47",
@@ -99167,7 +99201,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En påse innehåller 4 röda och 6 blå kulor. Hur stor är sannolikheten att en slumpmässigt vald kula är blå?</p><span class=\"fig\"><svg width=\"380\" height=\"245\" viewBox=\"0 0 380 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"påse med kulor\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"243\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><path d=\"M90 55 Q190 25 290 55 L310 195 Q190 225 70 195 Z\" fill=\"#F7F5F2\" stroke=\"#2B2527\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"95\" r=\"18\" fill=\"#fff\" stroke=\"#315F91\" stroke-width=\"2\"/><text x=\"120\" y=\"99\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">R</text><circle cx=\"175\" cy=\"85\" r=\"18\" fill=\"#fff\" stroke=\"#315F91\" stroke-width=\"2\"/><text x=\"175\" y=\"89\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">R</text><circle cx=\"230\" cy=\"98\" r=\"18\" fill=\"#fff\" stroke=\"#315F91\" stroke-width=\"2\"/><text x=\"230\" y=\"102\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">R</text><circle cx=\"145\" cy=\"135\" r=\"18\" fill=\"#fff\" stroke=\"#315F91\" stroke-width=\"2\"/><text x=\"145\" y=\"139\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">R</text><circle cx=\"205\" cy=\"138\" r=\"18\" fill=\"#fff\" stroke=\"#315F91\" stroke-width=\"2\"/><text x=\"205\" y=\"142\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">B</text><circle cx=\"260\" cy=\"130\" r=\"18\" fill=\"#fff\" stroke=\"#315F91\" stroke-width=\"2\"/><text x=\"260\" y=\"134\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">B</text><circle cx=\"175\" cy=\"170\" r=\"18\" fill=\"#fff\" stroke=\"#315F91\" stroke-width=\"2\"/><text x=\"175\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">B</text><circle cx=\"235\" cy=\"170\" r=\"18\" fill=\"#fff\" stroke=\"#315F91\" stroke-width=\"2\"/><text x=\"235\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">B</text><circle cx=\"105\" cy=\"155\" r=\"18\" fill=\"#fff\" stroke=\"#315F91\" stroke-width=\"2\"/><text x=\"105\" y=\"159\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">B</text><circle cx=\"275\" cy=\"165\" r=\"18\" fill=\"#fff\" stroke=\"#315F91\" stroke-width=\"2\"/><text x=\"275\" y=\"169\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">B</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen.</p></li><li><p>Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p></li><li><p><strong>\\(\\frac{6}{10}=60\\%\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Det finns 4 + 6 = 10 kulor, och 6 av dem är blå.</p><div class=\"facit-matte\">\\[P(\\text{blå})=\\frac{6}{10}=\\frac35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac35\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -99178,13 +99212,15 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Det finns 6 blå av totalt 10 kulor.</p>",
+    "ledtrad": "<p>Hur många kulor finns det sammanlagt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.48",
@@ -99198,7 +99234,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I en korg finns tre gånger så många röda bollar som vita. Hur stor är sannolikheten att en slumpvis vald boll är vit?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\frac{\\text{antal gynnsamma utfall}}{\\text{antal möjliga utfall}}\\)</p><p>För varje vit boll finns tre röda, så en av fyra lika delar är vit.</p><div class=\"facit-matte\">\\[P(\\text{vit})=\\frac{1}{1+3}=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac14\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj ett exempel som passar</p><p>Om det finns 1 vit boll finns det 3 röda, alltså 4 bollar. Andelen vita blir densamma med till exempel 5 vita och 15 röda.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{vit})=\\frac{1}{1+3}=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac14\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -99215,7 +99251,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.49",
@@ -99229,7 +99267,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du drar en lott på måfå ur en låda med 20 lotter. Vinstchansen är 0,35. Hur många av lotterna ger vinst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen.</p></li><li><p>Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p></li><li><div class=\"facit-matte\">\\[x/20=0{,}35\\].</div></li><li><p><strong>7 vinstlotter</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är andelen vinstlotter</p><div class=\"facit-matte\">\\[\\frac{x}{20}=0{,}35\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=0{,}35\\cdot20=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 lotter</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": false,
@@ -99246,7 +99284,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.50",
@@ -99260,7 +99299,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>På fyra kort står talen 1, 1, 2 och 3. Amir drar ett kort utan att titta. Han tror att sannolikheten för ett jämnt tal är \\(\\frac{1}{3}\\) eftersom det finns tre olika tal på korten. Vilken är sannolikheten? Förklara vad Amir har missat.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen.</p></li><li><p>Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p></li><li><p>De fyra korten är de lika sannolika utfallen.</p></li><li><p>Bara ett kort är jämnt.</p></li><li><p><strong>\\(\\frac{1}{4}\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad väljs slumpmässigt?</p><p>Amir drar ett av fyra kort. Det är korten som är lika sannolika, inte de tre olika talen.</p></li><li><p class=\"facit-rubrik\">Gynnsamma kort</p><p>Bara kortet med 2 är jämnt.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{jämnt})=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Amirs misstag</p><p>Talet 1 finns på två kort, så talen 1, 2 och 3 är inte lika sannolika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac14\\). Amir har räknat de tre olika talen som lika sannolika, men talet 1 finns på två kort.</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -99301,7 +99340,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.51",
@@ -99315,7 +99355,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lyckohjulet har åtta lika stora fält. Hur stor är sannolikheten att få A?</p><span class=\"fig\"><svg width=\"380\" height=\"235\" viewBox=\"0 0 380 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"lyckohjul\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><circle cx=\"190\" cy=\"115\" r=\"78\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"190\" y1=\"115\" x2=\"190.0\" y2=\"37.0\" stroke=\"#777\"/><text x=\"208.4\" y=\"74.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">A</text><line x1=\"190\" y1=\"115\" x2=\"245.2\" y2=\"59.8\" stroke=\"#777\"/><text x=\"234.3\" y=\"100.6\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">B</text><line x1=\"190\" y1=\"115\" x2=\"268.0\" y2=\"115.0\" stroke=\"#777\"/><text x=\"234.3\" y=\"137.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">A</text><line x1=\"190\" y1=\"115\" x2=\"245.2\" y2=\"170.2\" stroke=\"#777\"/><text x=\"208.4\" y=\"163.3\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">C</text><line x1=\"190\" y1=\"115\" x2=\"190.0\" y2=\"193.0\" stroke=\"#777\"/><text x=\"171.6\" y=\"163.3\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">B</text><line x1=\"190\" y1=\"115\" x2=\"134.8\" y2=\"170.2\" stroke=\"#777\"/><text x=\"145.7\" y=\"137.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">A</text><line x1=\"190\" y1=\"115\" x2=\"112.0\" y2=\"115.0\" stroke=\"#777\"/><text x=\"145.7\" y=\"100.6\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">C</text><line x1=\"190\" y1=\"115\" x2=\"134.8\" y2=\"59.8\" stroke=\"#777\"/><text x=\"171.6\" y=\"74.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">B</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen.</p></li><li><p>Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p></li><li><p><strong>\\(\\frac{3}{8}=37{,}5\\%\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Tre av de åtta lika stora fälten har A.</p><div class=\"facit-matte\">\\[P(A)=\\frac38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac38\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -99326,13 +99366,15 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen. Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p>",
+    "ledtrad": "<p>Räkna fälten med A. Alla fält är lika stora.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.52",
@@ -103010,7 +103052,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>I en påse finns bara röda och blå kulor. Chansen att dra en röd kula är \\(\\frac{1}{3}\\). Om du lägger två röda kulor till i påsen ökar chansen till \\(\\frac{3}{7}\\). Hur många kulor av varje färg fanns i påsen från början?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen.</p></li><li><p>Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p></li><li><p>Låt röda vara \\(r\\).</p></li><li><p>Då är blå \\(2r\\).</p></li><li><p>Efter tillskottet: \\((r+2)/(3r+2)=\\frac{3}{7}\\), vilket ger \\(r=4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4 röda och 8 blå.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck de blå med antalet röda \\(r\\)</p><p>Om chansen för rött är \\(\\frac13\\) är \\(\\frac23\\) av kulorna blå, alltså dubbelt så många som de röda: \\(2r\\) blå.</p></li><li><p class=\"facit-rubrik\">Efter två nya röda kulor</p><div class=\"facit-matte\">\\[P(\\text{röd})=\\frac{r+2}{3r+2}=\\frac37\\]</div></li><li><p class=\"facit-rubrik\">Korsmultiplicera och lös</p><div class=\"facit-matte\">\\[\\begin{aligned}&7(r+2)=3(3r+2)\\\\&7r+14=9r+6\\\\&r=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>4 röda och 8 blå ger \\(\\frac{4}{12}=\\frac13\\). Med två röda till blir det \\(\\frac{6}{14}=\\frac37\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 röda och 8 blå kulor</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -103038,7 +103080,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.152",
@@ -103107,7 +103150,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>I en låda finns 5 röda, 3 blå och 2 gröna kulor. Hur stor är sannolikheten att du får en blå kula om du drar en utan att titta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen.</p></li><li><p>Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p></li><li><p><strong>\\(\\frac{3}{10}=30\\%\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Det finns 5 + 3 + 2 = 10 kulor, och 3 av dem är blå.</p><div class=\"facit-matte\">\\[P(\\text{blå})=\\frac{3}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{10}\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -103118,13 +103161,15 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Det finns 3 blå kulor av totalt 10.</p>",
+    "ledtrad": "<p>Lägg ihop alla kulor för att få antalet möjliga utfall.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.154",
@@ -103378,26 +103423,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du drar en kula på måfå ur en påse med 3 röda och 7 blå kulor. Hur stor är sannolikheten att du får en röd kula?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Identifiera först de lika sannolika möjliga utfallen och de gynnsamma utfallen.</p></li><li><p>Sannolikheten är gynnsamma utfall dividerat med antal möjliga utfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{3}{10}=0{,}30=30\\%\\)</strong></p></div>",
+    "t": "<p>I en klass med 28 elever har 8 elever glasögon. Läraren lottar ut en biobiljett i klassen. Hur stor är sannolikheten att vinnaren har glasögon?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Alla 28 elever har samma chans att vinna, och 8 av dem har glasögon.</p><div class=\"facit-matte\">\\[P(\\text{glasögon})=\\frac{8}{28}=\\frac27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac27\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "3/10",
+    "rättSvar": "2/7",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>3 av de 10 kulorna är röda.</p>",
+    "ledtrad": "<p>Hur många elever kan vinna, och hur många av dem har glasögon?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.159",
@@ -103626,7 +103673,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett lyckohjul har lika stora fält. Tre fält är gröna och sannolikheten för grönt är \\(3/8\\). Hur många fält har hjulet totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\frac{\\text{antal gynnsamma utfall}}{\\text{antal möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[\\frac3n=\\frac38\\quad\\Rightarrow\\quad n=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 fält</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Med \\(n\\) fält är</p><div class=\"facit-matte\">\\[\\frac{3}{n}=\\frac38\\]</div></li><li><p class=\"facit-rubrik\">Jämför nämnarna</p><p>Täljarna är lika, så nämnarna är också lika: \\(n=8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 fält</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": false,
@@ -103643,7 +103690,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.165",
@@ -105894,27 +105942,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vanlig sexsidig tärning kastas. Hur stor är sannolikheten att få ett tal större än 4?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid lika sannolika utfall är</p><div class=\"facit-matte\">\\[P=\\frac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Här blir</p><div class=\"facit-matte\">\\[P=\\frac{2}{6}=1/3\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1/3\\).</p></div></div>",
+    "t": "<p>En åttasidig tärning har talen 1–8. Hur stor är sannolikheten att få ett tal som är större än 6?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gynnsamma utfall</p><p>7 och 8, alltså 2 av 8 sidor.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{större än 6})=\\frac28=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac14\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "1/3",
+    "rättSvar": "1/4",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "begrepp",
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Gynnsamma utfall är 5 och 6 av sex lika sannolika sidor.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Vilka av talen 1–8 är större än 6?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.235",
@@ -105928,7 +105977,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Leo räknar ut sannolikheten att få ett jämnt tal med en vanlig sexsidig tärning. Han räknar med 2 och 4 och får svaret \\(2/6\\). Vilket tal har han glömt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\frac{\\text{antal gynnsamma utfall}}{\\text{antal möjliga utfall}}\\)</p><p>De jämna utfallen på en tärning är 2, 4 och 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lista de jämna utfallen</p><p>Av 1, 2, 3, 4, 5 och 6 är 2, 4 och 6 jämna.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{jämnt})=\\frac36=\\frac12\\]</div><p>Leo har glömt 6 och fick därför \\(\\frac26\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -105947,7 +105996,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.236",
@@ -105961,7 +106011,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett hjul har 10 lika stora fält, varav 4 är blå. Hur stor är sannolikheten att pilen stannar på blått?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid lika sannolika utfall är</p><div class=\"facit-matte\">\\[P=\\frac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Här blir</p><div class=\"facit-matte\">\\[P=\\frac{4}{10}=2/5\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2/5\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{blått})=\\frac{4}{10}=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac25\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -105973,14 +106023,15 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>4 av 10 lika stora fält är blå.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur stor del av hjulet är blått?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.237",
@@ -105993,13 +106044,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse finns 5 röda kulor. Sannolikheten att dra rött är \\(5/12\\). Hur många kulor finns totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\frac{\\text{antal gynnsamma utfall}}{\\text{antal möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[\\frac5n=\\frac5{12}\\quad\\Rightarrow\\quad n=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 kulor</p></div>",
+    "t": "<p>I en påse finns 5 röda kulor. Sannolikheten att dra en röd kula är \\(\\frac14\\). Hur många kulor finns det i påsen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Med \\(n\\) kulor är</p><div class=\"facit-matte\">\\[\\frac{5}{n}=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(n\\)</p><p>De 5 röda kulorna är en fjärdedel av alla kulor.</p><div class=\"facit-matte\">\\[n=4\\cdot5=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 kulor</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 12,
+    "rättSvar": 20,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -106007,13 +106058,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "bråk",
-    "ledtrad": "<p>Skriv sannolikheten som antal röda dividerat med totalantalet.</p>",
+    "ledtrad": "<p>De röda kulorna är en fjärdedel av alla kulor.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.238",
@@ -106028,7 +106080,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Lotteri A har 3 vinstlotter av 8. Lotteri B har 4 vinstlotter av 10. I vilket lotteri är vinstchansen störst?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>A:</p><div class=\"facit-matte\">\\[3/8=0{,}375\\].</div></div></li><li><div class=\"facit-berakning\"><p>B:</p><div class=\"facit-matte\">\\[4/10=0{,}40\\].</div></div></li><li><p>Därför är vinstchansen störst i lotteri B.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Lotteri B.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinstchansen är \\(P=\\dfrac{\\text{vinstlotter}}{\\text{alla lotter}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(A)=\\frac38=0{,}375=37{,}5\\ \\%\\\\&P(B)=\\frac{4}{10}=0{,}40=40\\ \\%\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>40 % är mer än 37,5 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lotteri B</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106047,7 +106099,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Grundläggande sannolikhet"
     ],
-    "alternativ": [{"txt": "Lotteri A", "ratt": false, "kommentar": "A ger 3/8 = 37,5 %, B ger 4/10 = 40 %."}, {"txt": "Lotteri B", "ratt": true}, {"txt": "Samma i båda", "ratt": false, "kommentar": "A ger 3/8 = 37,5 %, B ger 4/10 = 40 %."}]
+    "alternativ": [
+      {
+        "txt": "Lotteri A",
+        "ratt": false,
+        "kommentar": "A ger 3/8 = 37,5 %, B ger 4/10 = 40 %."
+      },
+      {
+        "txt": "Lotteri B",
+        "ratt": true
+      },
+      {
+        "txt": "Samma i båda",
+        "ratt": false,
+        "kommentar": "A ger 3/8 = 37,5 %, B ger 4/10 = 40 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.239",
@@ -106061,7 +106129,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Av 20 kort är 7 märkta med bokstaven A. Du drar ett kort på måfå. Hur stor är sannolikheten att du får ett kort utan A?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\frac{\\text{antal gynnsamma utfall}}{\\text{antal möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{utan A})=\\frac{20-7}{20}=\\frac{13}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{13}{20}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna korten utan A</p><div class=\"facit-matte\">\\[20-7=13\\]</div></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{utan A})=\\frac{13}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{13}{20}\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106073,14 +106141,15 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "ledtrad": "<p>Räkna först hur många av de 20 korten som inte är märkta A.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.240",
@@ -106094,7 +106163,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett kort dras ur en vanlig kortlek. Hur stor är sannolikheten att få hjärter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid lika sannolika utfall är</p><div class=\"facit-matte\">\\[P=\\frac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Här blir</p><div class=\"facit-matte\">\\[P=\\frac{13}{52}=1/4\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1/4\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En vanlig kortlek</p><p>52 kort i fyra färger, 13 av varje färg.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{hjärter})=\\frac{13}{52}=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac14\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106106,14 +106175,15 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "ledtrad": "<p>En vanlig kortlek har 52 kort och 13 hjärter.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.241",
@@ -106127,7 +106197,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett kort dras ur en vanlig kortlek. Hur stor är sannolikheten att få ett ess?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid lika sannolika utfall är</p><div class=\"facit-matte\">\\[P=\\frac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\].</div></div></li><li><div class=\"facit-berakning\"><p>Här blir</p><div class=\"facit-matte\">\\[P=\\frac{4}{52}=1/13\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1/13\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Det finns ett ess i varje färg, alltså 4 ess bland 52 kort.</p><div class=\"facit-matte\">\\[P(\\text{ess})=\\frac{4}{52}=\\frac{1}{13}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{13}\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106139,14 +106209,15 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "ledtrad": "<p>Det finns fyra ess bland 52 kort. Förkorta bråket.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.242",
@@ -106192,8 +106263,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett lotteri har 30 lotter. Chansen att vinna när du drar en lott på måfå är 0,40. Hur många av lotterna ger vinst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om 40 % av 30 lika sannolika utfall är gynnsamma blir antalet</p></li><li><div class=\"facit-matte\">\\[0{,}40\\cdot30=12\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 12.</strong></p></div></div>",
+    "t": "<p>I en skål ligger 30 godisbitar. Sannolikheten att en bit du tar utan att titta är sur är 0,40. Hur många sura godisbitar finns det i skålen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten är andelen sura bitar</p><div class=\"facit-matte\">\\[\\frac{x}{30}=0{,}40\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=0{,}40\\cdot30=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 sura bitar</p></div>",
     "familj": "Sannolikhet och relativ frekvens",
     "geogebra": false,
     "miniräknare": false,
@@ -106206,13 +106277,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "heltal",
-    "ledtrad": "<p>Antal gynnsamma = sannolikhet × totalantal.</p>",
+    "ledtrad": "<p>Sannolikheten 0,40 betyder att 40 % av bitarna är sura.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.244",
@@ -106225,8 +106297,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett lyckohjul har 9 röda fält. Alla fält är lika stora och chansen att pilen stannar på rött är \\(3/8\\). Hur många fält har hjulet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om totalantalet är \\(n\\) gäller \\(9/n=3/8\\).</p></li><li><p>Korsmultiplikation ger \\(72=3n\\), alltså \\(n=24\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: 24.</strong></p></div></div>",
+    "t": "<p>I en burk med knappar är 9 knappar röda. Du tar en knapp utan att titta, och sannolikheten att den är röd är \\(\\frac38\\). Hur många knappar finns det i burken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Med \\(n\\) knappar är</p><div class=\"facit-matte\">\\[\\frac{9}{n}=\\frac38\\]</div></li><li><p class=\"facit-rubrik\">Förläng bråket så att täljaren blir 9</p><div class=\"facit-matte\">\\[\\frac38=\\frac{3\\cdot3}{8\\cdot3}=\\frac{9}{24}\\]</div></li><li><p class=\"facit-rubrik\">Jämför nämnarna</p><div class=\"facit-matte\">\\[n=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 knappar</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": false,
@@ -106239,13 +106311,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "heltal",
-    "ledtrad": "<p>Skriv \\(9/n=3/8\\), där \\(n\\) är det totala antalet möjliga utfall.</p>",
+    "ledtrad": "<p>Med vilket tal ska du förlänga \\(\\frac38\\) för att täljaren ska bli 9?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.245",
@@ -106260,7 +106333,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>Du drar en kula på måfå ur en påse med 20 kulor. Vilket av talen kan vara den exakta sannolikheten att du får en röd kula?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med 20 kulor måste \\(20p\\) vara ett heltal.</p></li><li><p>Bara \\(20\\cdot0{,}35=7\\) ger ett helt antal röda kulor.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 0,35.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet röda kulor är sannolikheten gånger 20</p><p>Det antalet måste vara ett heltal.</p></li><li><p class=\"facit-rubrik\">Pröva alternativen</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}33\\cdot20=6{,}6\\\\&0{,}35\\cdot20=7\\\\&0{,}36\\cdot20=7{,}2\\\\&0{,}37\\cdot20=7{,}4\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,35</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106279,7 +106352,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Grundläggande sannolikhet"
     ],
-    "alternativ": [{"txt": "0,35", "ratt": true}, {"txt": "0,33", "ratt": false, "kommentar": "20·0,33=6,6, men antalet röda kulor måste vara ett heltal."}, {"txt": "0,36", "ratt": false, "kommentar": "20·0,36=7,2, men antalet röda kulor måste vara ett heltal."}, {"txt": "0,37", "ratt": false, "kommentar": "20·0,37=7,4, men antalet röda kulor måste vara ett heltal."}]
+    "alternativ": [
+      {
+        "txt": "0,35",
+        "ratt": true
+      },
+      {
+        "txt": "0,33",
+        "ratt": false,
+        "kommentar": "20·0,33=6,6, men antalet röda kulor måste vara ett heltal."
+      },
+      {
+        "txt": "0,36",
+        "ratt": false,
+        "kommentar": "20·0,36=7,2, men antalet röda kulor måste vara ett heltal."
+      },
+      {
+        "txt": "0,37",
+        "ratt": false,
+        "kommentar": "20·0,37=7,4, men antalet röda kulor måste vara ett heltal."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.246",
@@ -107936,8 +108030,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du kastar en vanlig tärning. Hur stor är sannolikheten att få en sexa?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheten är antalet gynnsamma utfall delat med antalet möjliga utfall.</p></li><li><p>Ett gynnsamt utfall av sex lika sannolika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{6}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>En av tärningens sex sidor visar en sexa.</p><div class=\"facit-matte\">\\[P(\\text{sexa})=\\frac16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac16\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -107948,14 +108041,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många utfall är gynnsamma, och hur många är möjliga totalt?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur många av tärningens sidor visar en sexa?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.409",
@@ -107968,27 +108062,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En vanlig tärning kastas. Hur stor är sannolikheten att den visar ett jämnt tal?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheten är antalet gynnsamma utfall delat med antalet möjliga utfall.</p></li><li><p>De jämna talen är 2, 4 och 6, alltså 3 av 6 utfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{2}\\)</strong></p></div></div>",
+    "t": "<p>En tolvsidig tärning har talen 1–12. Hur stor är sannolikheten att den visar ett tal som är delbart med 3?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tal som är delbara med 3</p><p>3, 6, 9 och 12, alltså 4 av 12 sidor.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{delbart med 3})=\\frac{4}{12}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac13\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "1/2",
+    "rättSvar": "1/3",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många utfall är gynnsamma, och hur många är möjliga totalt?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Skriv upp talen mellan 1 och 12 som 3 går jämnt upp i.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.410",
@@ -108001,27 +108095,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en påse ligger 3 röda, 5 blå och 2 gröna kulor. Du tar en kula utan att titta. Hur stor är sannolikheten att du får en blå kula?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheten är antalet gynnsamma utfall delat med antalet möjliga utfall.</p></li><li><p>5 blå av totalt 10 kulor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{2}\\)</strong></p></div></div>",
+    "t": "<p>I en godispåse finns 6 jordgubbsbitar, 5 lakritsbitar och 9 citronbitar. Du tar en bit utan att titta. Hur stor är sannolikheten att du får en citronbit?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Det finns 6 + 5 + 9 = 20 bitar, och 9 av dem smakar citron.</p><div class=\"facit-matte\">\\[P(\\text{citron})=\\frac{9}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{9}{20}\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "1/2",
+    "rättSvar": "9/20",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många utfall är gynnsamma, och hur många är möjliga totalt?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Börja med att räkna alla bitar i påsen.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.411",
@@ -108034,27 +108128,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kortlek har 52 kort, 13 av varje färg. Du drar ett kort på måfå. Hur stor är sannolikheten att du får hjärter?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheten är antalet gynnsamma utfall delat med antalet möjliga utfall.</p></li><li><p>Det finns 13 hjärter bland 52 kort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{4}\\)</strong></p></div></div>",
+    "t": "<p>Ett frågespel har 40 kort: 10 om sport, 14 om musik och 16 om historia. Du drar ett kort på måfå. Hur stor är sannolikheten att det handlar om musik?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Alla 40 kort är lika sannolika, och 14 av dem handlar om musik.</p><div class=\"facit-matte\">\\[P(\\text{musik})=\\frac{14}{40}=\\frac{7}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{7}{20}\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "1/4",
+    "rättSvar": "7/20",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många utfall är gynnsamma, och hur många är möjliga totalt?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Förkorta bråket om det går.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.412",
@@ -108067,27 +108161,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du drar ett kort på måfå ur en vanlig kortlek med 52 kort. Hur stor är sannolikheten att du får ett ess?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheten är antalet gynnsamma utfall delat med antalet möjliga utfall.</p></li><li><p>Det finns 4 ess bland 52 kort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{13}\\)</strong></p></div></div>",
+    "t": "<p>En vanlig kortlek har 52 kort i fyra färger. I varje färg finns en knekt, en dam och en kung. Du drar ett kort på måfå. Hur stor är sannolikheten att du får en knekt, en dam eller en kung?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gynnsamma kort</p><p>Tre klädda kort i var och en av de fyra färgerna:</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P=\\frac{12}{52}=\\frac{3}{13}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{13}\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "1/13",
+    "rättSvar": "3/13",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många utfall är gynnsamma, och hur många är möjliga totalt?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur många knektar, damer och kungar finns det sammanlagt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.413",
@@ -108100,27 +108194,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur stor är sannolikheten att få minst 5 när du kastar en vanlig tärning?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheten är antalet gynnsamma utfall delat med antalet möjliga utfall.</p></li><li><p>Utfallen 5 och 6 är gynnsamma, alltså 2 av 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{3}\\)</strong></p></div></div>",
+    "t": "<p>På en parkering står 30 bilar, och 11 av dem är elbilar. En kontrollant väljer en bil på måfå. Hur stor är sannolikheten att det är en elbil?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Alla 30 bilar har samma chans att väljas, och 11 av dem är elbilar.</p><div class=\"facit-matte\">\\[P(\\text{elbil})=\\frac{11}{30}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{11}{30}\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "1/3",
+    "rättSvar": "11/30",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många utfall är gynnsamma, och hur många är möjliga totalt?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Alla bilar har samma chans att väljas. Hur många av dem är elbilar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.414",
@@ -108133,27 +108227,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Tre av de åtta lika stora fälten på ett lyckohjul är blå. Hur stor är sannolikheten att pilen stannar på blått?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheten är antalet gynnsamma utfall delat med antalet möjliga utfall.</p></li><li><p>3 gynnsamma sektorer av 8 lika stora.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{3}{8}\\)</strong></p></div></div>",
+    "t": "<p>Ett lyckohjul har 12 lika stora fält: 5 röda, 4 gula och 3 gröna. Hur stor är sannolikheten att pilen stannar på gult?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><p>Hjulet har 5 + 4 + 3 = 12 fält, och 4 av dem är gula.</p><div class=\"facit-matte\">\\[P(\\text{gult})=\\frac{4}{12}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac13\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "3/8",
+    "rättSvar": "1/3",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många utfall är gynnsamma, och hur många är möjliga totalt?</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Vilken andel av fälten är gula?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.415",
@@ -108167,7 +108261,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I ett lotteri är sannolikheten för vinst 0,15. Hur många vinstlotter kan du förvänta dig om du köper 200 lotter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}15\\cdot200=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}15\\cdot200=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 vinstlotter</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": false,
@@ -108185,7 +108279,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Grundläggande sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.416",
@@ -108200,7 +108295,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket av talen kan <strong>inte</strong> vara en sannolikhet?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En sannolikhet ligger mellan 0 och 1</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En sannolikhet ligger mellan 0 och 1: \\(0\\le P\\le1\\)</p><p>0 betyder att händelsen är omöjlig och 1 att den är säker.</p></li><li><p class=\"facit-rubrik\">Pröva alternativen</p><p>0, 0,99 och 1 ligger alla mellan 0 och 1. Men 1,2 är större än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2</p></div>",
     "familj": "Klassisk sannolikhet",
     "geogebra": false,
     "miniräknare": true,
@@ -108218,7 +108313,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Grundläggande sannolikhet"
     ],
-    "alternativ": [{"txt": "1", "ratt": false, "kommentar": "1 är en möjlig sannolikhet och innebär att händelsen är säker."}, {"txt": "0,99", "ratt": false, "kommentar": "0,99 är mellan 0 och 1 och är därför en möjlig sannolikhet."}, {"txt": "0", "ratt": false, "kommentar": "0 är en möjlig sannolikhet och innebär att händelsen är omöjlig."}, {"txt": "1,2", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "1",
+        "ratt": false,
+        "kommentar": "1 är en möjlig sannolikhet och innebär att händelsen är säker."
+      },
+      {
+        "txt": "0,99",
+        "ratt": false,
+        "kommentar": "0,99 är mellan 0 och 1 och är därför en möjlig sannolikhet."
+      },
+      {
+        "txt": "0",
+        "ratt": false,
+        "kommentar": "0 är en möjlig sannolikhet och innebär att händelsen är omöjlig."
+      },
+      {
+        "txt": "1,2",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.417",
@@ -112867,23 +112983,23 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Under säsongen har en basketspelare satt 36 av 48 straffkast. Hur stor är den relativa frekvensen för träff?</p>",
-    "kgInstruktion": "Svara i decimalform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\frac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{36}{48}=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,75</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\dfrac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{36}{48}=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,75, alltså 75 %</p></div>",
     "familj": "Sannolikhet och relativ frekvens",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 0.75,
+    "rättSvar": "3/4",
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "ledtrad": "<p>Relativ frekvens är antalet träffar delat med antalet försök.</p>",
-    "svarFormat": "decimalform",
+    "svarFormat": "sannolikhet",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.557",
@@ -112897,23 +113013,23 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du kastar en kapsyl 200 gånger. I 74 av kasten landar den med öppningen uppåt. Använd försöket för att uppskatta sannolikheten att öppningen hamnar uppåt vid nästa kast.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\frac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{74}{200}=0{,}37=37\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\dfrac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{74}{200}=0{,}37\\]</div></li><li><p class=\"facit-rubrik\">Den relativa frekvensen uppskattar sannolikheten</p><p>En kapsyl är inte symmetrisk, så sannolikheten kan bara uppskattas med försök.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,37, alltså 37 %</p></div>",
     "familj": "Sannolikhet och relativ frekvens",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 37,
+    "rättSvar": "37/100",
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "ledtrad": "<p>En kapsyl är inte symmetrisk. Använd försöken för att uppskatta sannolikheten.</p>",
-    "svarFormat": "heltal",
-    "svarEnhet": "%",
+    "svarFormat": "sannolikhet",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.558",
@@ -112927,7 +113043,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En fabrik kontrollerar 1 250 glödlampor och hittar 15 trasiga. Uppskatta hur många trasiga lampor det finns i en leverans på 6 000 lampor.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\frac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{15}{1\\,250}=0{,}012\\]</div></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}012\\cdot6\\,000=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\dfrac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{15}{1\\,250}=0{,}012\\]</div></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}012\\cdot6\\,000=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72 trasiga lampor</p></div>",
     "familj": "Sannolikhet och relativ frekvens",
     "geogebra": false,
     "miniräknare": true,
@@ -112942,7 +113058,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.559",
@@ -112957,7 +113074,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Av 10 kast med ett mynt gav 7 krona. Vilken slutsats kan du dra av försöket?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med bara 10 kast varierar resultatet mycket av en slump.</p></li><li><p>7 kronor är inte ovanligt för ett vanligt mynt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tio kast är för få för att dra säkra slutsatser om myntet.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\dfrac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{7}{10}=0{,}7\\]</div></li><li><p class=\"facit-rubrik\">Få försök varierar mycket</p><p>Med ett vanligt mynt är 7 krona på 10 kast inte ovanligt. Först efter många kast blir den relativa frekvensen stabil.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tio kast är för få för att dra säkra slutsatser om myntet.</p></div>",
     "familj": "Sannolikhet och relativ frekvens",
     "geogebra": false,
     "miniräknare": true,
@@ -112972,7 +113089,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Myntet är falskt.", "ratt": false, "kommentar": "7 krona på 10 kast kan lätt hända med ett vanligt mynt."}, {"txt": "Tio kast är för få för att dra säkra slutsatser om myntet.", "ratt": true}, {"txt": "Sannolikheten för krona är 0,7.", "ratt": false, "kommentar": "0,7 är den relativa frekvensen i försöket, inte sannolikheten."}, {"txt": "Nästa kast blir troligen klave.", "ratt": false, "kommentar": "Myntet har inget minne. Nästa kast är oberoende av de tidigare."}]
+    "alternativ": [
+      {
+        "txt": "Myntet är falskt.",
+        "ratt": false,
+        "kommentar": "7 krona på 10 kast kan lätt hända med ett vanligt mynt."
+      },
+      {
+        "txt": "Tio kast är för få för att dra säkra slutsatser om myntet.",
+        "ratt": true
+      },
+      {
+        "txt": "Sannolikheten för krona är 0,7.",
+        "ratt": false,
+        "kommentar": "0,7 är den relativa frekvensen i försöket, inte sannolikheten."
+      },
+      {
+        "txt": "Nästa kast blir troligen klave.",
+        "ratt": false,
+        "kommentar": "Myntet har inget minne. Nästa kast är oberoende av de tidigare."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.560",
@@ -112987,7 +113125,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Du kastar en vanlig tärning och antecknar hur ofta du får en sexa. Vad brukar hända med den relativa frekvensen för sexa när du gör fler och fler kast?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Enligt de stora talens lag närmar sig den relativa frekvensen den teoretiska sannolikheten 1/6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den närmar sig 1/6.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma utfall}}{\\text{möjliga utfall}}\\)</p><div class=\"facit-matte\">\\[P(\\text{sexa})=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Många kast</p><p>Den relativa frekvensen varierar mycket i början, men med fler kast hamnar den allt närmare \\(\\frac16\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den närmar sig \\(\\frac16\\).</p></div>",
     "familj": "Sannolikhet och relativ frekvens",
     "geogebra": false,
     "miniräknare": true,
@@ -113002,7 +113140,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Den blir exakt 1/6 efter 60 kast.", "ratt": false, "kommentar": "Den relativa frekvensen blir sällan exakt 1/6."}, {"txt": "Den blir allt mer slumpmässig.", "ratt": false, "kommentar": "Den blir mer stabil, inte mer slumpmässig."}, {"txt": "Den växer hela tiden.", "ratt": false, "kommentar": "Den kan både öka och minska, men den hamnar nära 1/6."}, {"txt": "Den närmar sig 1/6.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Den blir exakt 1/6 efter 60 kast.",
+        "ratt": false,
+        "kommentar": "Den relativa frekvensen blir sällan exakt 1/6."
+      },
+      {
+        "txt": "Den blir allt mer slumpmässig.",
+        "ratt": false,
+        "kommentar": "Den blir mer stabil, inte mer slumpmässig."
+      },
+      {
+        "txt": "Den växer hela tiden.",
+        "ratt": false,
+        "kommentar": "Den kan både öka och minska, men den hamnar nära 1/6."
+      },
+      {
+        "txt": "Den närmar sig 1/6.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.561",
@@ -113017,7 +113176,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vid en trafikräkning var 132 av de 480 fordonen lastbilar. Uppskatta sannolikheten att nästa fordon är en lastbil.</p>",
     "kgInstruktion": "Svara i decimalform. Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\frac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{132}{480}=0{,}275\\approx0{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,28</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\dfrac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{132}{480}=0{,}275\\approx0{,}28\\]</div></li><li><p class=\"facit-rubrik\">Den relativa frekvensen uppskattar sannolikheten</p><p>Ungefär 28 % av fordonen var lastbilar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,28</p></div>",
     "familj": "Sannolikhet och relativ frekvens",
     "geogebra": false,
     "miniräknare": true,
@@ -113032,7 +113191,8 @@ window.BANKMA1 = [
     "svarFormat": "decimalform",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.562",
@@ -113046,7 +113206,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Maja har vunnit 18 av sina 60 senaste matcher i ett onlinespel. Hur många av de kommande 250 matcherna kan hon förvänta sig att vinna om vinstchansen är densamma?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\frac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{18}{60}=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}3\\cdot250=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\dfrac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{18}{60}=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}3\\cdot250=75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 matcher</p></div>",
     "familj": "Sannolikhet och relativ frekvens",
     "geogebra": false,
     "miniräknare": true,
@@ -113061,7 +113221,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.568",
@@ -113076,7 +113237,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>På 1600-talet undrade spelare i Florens varför summan 10 verkade komma oftare än summan 9 när man kastar tre tärningar. För varje summa finns sex sätt att välja de tre talen om ordningen saknar betydelse.</p><ul><li>9: 1+2+6, 1+3+5, 1+4+4, 2+2+5, 2+3+4, 3+3+3</li><li>10: 1+3+6, 1+4+5, 2+2+6, 2+3+5, 2+4+4, 3+3+4</li></ul><p>Hur stor är sannolikheten för vardera summan när du kastar tre vanliga tärningar?</p>",
     "kgInstruktion": "Svara med tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det finns \\(6^3=216\\) lika sannolika utfall om man håller isär tärningarna.</p></li><li><p>Uppdelningarna är inte lika sannolika, eftersom de kan ordnas på olika många sätt:</p></li></ol><ul><li>tre olika tal (t.ex. 1+2+6): \\(3\\cdot2\\cdot1=6\\) ordningar</li><li>två lika (t.ex. 1+4+4): 3 ordningar</li><li>tre lika (3+3+3): 1 ordning</li></ul><ol class=\"facit-steglista\" role=\"list\"><li><p>Summa 9: \\(6+6+3+3+6+1=25\\) utfall, så \\(P=\\frac{25}{216}\\approx0{,}116\\).</p></li><li><p>Summa 10: \\(6+6+3+6+3+3=27\\) utfall, så \\(P=\\frac{27}{216}=0{,}125\\).</p></li><li><p>Summan 10 är alltså lite vanligare.</p></li><li><p>Galileo Galilei förklarade detta just på det här sättet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(9)\\approx0{,}116\\) och \\(P(10)=0{,}125\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Håll isär de tre tärningarna</p><p>Varje tärning har 6 sidor, så det finns \\(6^3=216\\) lika sannolika utfall.</p></li><li><p class=\"facit-rubrik\">Uppdelningarna kan ordnas på olika många sätt</p><p>Tre olika tal, till exempel 1 + 2 + 6, kan komma i \\(3\\cdot2\\cdot1=6\\) ordningar. Två lika tal, till exempel 1 + 4 + 4, kan komma i 3 ordningar. Tre lika tal, 3 + 3 + 3, kan bara komma på ett sätt.</p></li><li><p class=\"facit-rubrik\">Summan 9</p><div class=\"facit-matte\">\\[\\begin{aligned}&6+6+3+3+6+1=25\\text{ utfall}\\\\&P(9)=\\frac{25}{216}\\approx0{,}116\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Summan 10</p><div class=\"facit-matte\">\\[\\begin{aligned}&6+6+3+6+3+3=27\\text{ utfall}\\\\&P(10)=\\frac{27}{216}=0{,}125\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>Summan 10 är lite vanligare, fast båda summorna har sex uppdelningar. Galileo Galilei förklarade det på det här sättet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(9)\\approx0{,}116\\) och \\(P(10)=0{,}125\\)</p></div>",
     "familj": "Klassisk sannolikhet",
     "formaga": [
       "problemlösning",
@@ -113102,7 +113263,8 @@ window.BANKMA1 = [
       "P(summa 9)",
       "P(summa 10)"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.569",
@@ -113117,7 +113279,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>Av 600 kast med en tärning gav 130 en sexa.</p><p><strong>a)</strong> Hur stor var den relativa frekvensen för sexa?</p><p><strong>b)</strong> Hur många sexor kan du förvänta dig vid 600 kast med en symmetrisk sexsidig tärning?</p>",
     "kgInstruktion": "Avrunda svaret i a till tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{130}{600}\\approx0{,}217\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[600\\cdot\\frac16=100\\].</div></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>130 är betydligt fler än 100 på så många kast.</p></li><li><p>Det tyder på att tärningen kanske inte är symmetrisk.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) cirka 0,217 &nbsp; b) 100 sexor</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\dfrac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{130}{600}\\approx0{,}217\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 0,217</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><p>Med en symmetrisk tärning är \\(P(\\text{sexa})=\\frac16\\).</p><div class=\"facit-matte\">\\[600\\cdot\\frac16=100\\]</div></li><li><p class=\"facit-rubrik\">Jämför med försöket</p><p>130 sexor är betydligt fler än 100. Det tyder på att tärningen kanske inte är symmetrisk.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 sexor</p></div></div></div></div>",
     "familj": "Sannolikhet och relativ frekvens",
     "formaga": [
       "procedur",
@@ -113143,7 +113305,8 @@ window.BANKMA1 = [
       "a) Relativ frekvens",
       "b) Väntat antal"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.575",
@@ -113157,7 +113320,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I en påse finns 15 blå kulor och ett okänt antal röda. Du drar en kula på måfå, antecknar färgen och lägger tillbaka kulan. Efter 200 dragningar har du fått rött 72 gånger. Ungefär hur många röda kulor finns i påsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den relativa frekvensen för röd är</p><div class=\"facit-matte\">\\[\\frac{72}{200}=0{,}36\\].</div></div></li><li><p>Det används som uppskattning av sannolikheten.</p></li><li><p>Med \\(r\\) röda kulor är \\(P(\\text{röd})=\\frac{r}{r+15}\\):</p></li><li><p>\\[\\frac{r}{r+15}=0{,}36\\;\\Leftrightarrow\\;r=0{,}36r+5{,}4\\;\\Leftrightarrow\\;0{,}64r=5{,}4\\;\\Leftrightarrow\\;r\\approx8{,}4.\\]</p></li><li><p>Antalet måste vara ett heltal, så det finns troligen ungefär 8 röda kulor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ungefär 8 röda kulor</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Relativ frekvens: \\(\\dfrac{\\text{antal gånger det inträffade}}{\\text{antal försök}}\\)</p><div class=\"facit-matte\">\\[\\frac{72}{200}=0{,}36\\]</div><p>Den används som uppskattning av sannolikheten för rött.</p></li><li><p class=\"facit-rubrik\">Ställ upp en ekvation för antalet röda</p><p>Med \\(r\\) röda kulor finns \\(r+15\\) kulor.</p><div class=\"facit-matte\">\\[\\frac{r}{r+15}=0{,}36\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[\\begin{aligned}&r=0{,}36(r+15)\\\\&r=0{,}36r+5{,}4\\\\&0{,}64r=5{,}4\\\\&r\\approx8{,}4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Antalet är ett heltal</p><p>Det finns troligen ungefär 8 röda kulor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ungefär 8 röda kulor</p></div>",
     "familj": "Sannolikhet och relativ frekvens",
     "formaga": [
       "problemlösning",
@@ -113172,7 +113335,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 8,
-    "tolerans": 0.5
+    "tolerans": 0.5,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.563",

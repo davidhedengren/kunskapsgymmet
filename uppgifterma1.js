@@ -97815,7 +97815,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett företag vill uttala sig om alla dagens kunder men frågar endast de första 30 kunderna som kommer in på morgonen. Vilket problem är mest relevant?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Morgontid är en systematisk avgränsning.</p></li><li><p>Om morgonkunder skiljer sig från andra kunder riskerar urvalet att inte representera hela dagens kundgrupp.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Urvalet kan bli snedvridet eftersom morgonkunder kan skilja sig från kunder senare på dagen.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka kan inte komma med i urvalet?</p><p>Kunder som kommer senare på dagen kan inte bli valda.</p></li><li><p class=\"facit-rubrik\">Morgonkunder kan skilja sig från andra</p><p>De kan till exempel vara äldre eller handla på väg till jobbet. Då speglar urvalet inte alla dagens kunder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalet kan bli snedvridet eftersom morgonkunder kan skilja sig från kunder senare på dagen.</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -97833,7 +97833,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Urvalet saknar felkällor eftersom kunderna väljs i ankomstordning.", "ratt": false, "kommentar": "Att kunderna väljs i ankomstordning är just en felkälla."}, {"txt": "Urvalet blir automatiskt slumpmässigt eftersom exakt 30 personer frågas.", "ratt": false, "kommentar": "Urvalet blir inte slumpmässigt för att antalet är bestämt. De första kunderna väljs alltid."}, {"txt": "Urvalet är en totalundersökning eftersom alla 30 tillfrågade får svara.", "ratt": false, "kommentar": "En totalundersökning omfattar alla dagens kunder, inte bara 30 av dem."}, {"txt": "Urvalet kan bli snedvridet eftersom morgonkunder kan skilja sig från kunder senare på dagen.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Urvalet saknar felkällor eftersom kunderna väljs i ankomstordning.",
+        "ratt": false,
+        "kommentar": "Att kunderna väljs i ankomstordning är just en felkälla."
+      },
+      {
+        "txt": "Urvalet blir automatiskt slumpmässigt eftersom exakt 30 personer frågas.",
+        "ratt": false,
+        "kommentar": "Urvalet blir inte slumpmässigt för att antalet är bestämt. De första kunderna väljs alltid."
+      },
+      {
+        "txt": "Urvalet är en totalundersökning eftersom alla 30 tillfrågade får svara.",
+        "ratt": false,
+        "kommentar": "En totalundersökning omfattar alla dagens kunder, inte bara 30 av dem."
+      },
+      {
+        "txt": "Urvalet kan bli snedvridet eftersom morgonkunder kan skilja sig från kunder senare på dagen.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.10",
@@ -98554,7 +98575,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett köpcentrum vill undersöka alla besökares nöjdhet. En undersökare frågar var tionde person som passerar huvudingången mellan 12 och 13.</p><p>Beskriv en styrka och en svaghet med metoden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Styrka: urvalet görs enligt en tydlig regel och väljer inte bara personer undersökaren själv föredrar.</p></li><li><p>Svaghet: endast en ingång och en timme täcks.</p></li><li><p>Besökare vid andra tider eller ingångar kan skilja sig.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Styrka: en fast regel väljer personerna</p><p>Undersökaren kan inte själv välja dem som verkar trevliga.</p></li><li><p class=\"facit-rubrik\">Svaghet: bara en ingång och en timme</p><p>Besökare som kommer på kvällen eller genom en annan ingång kan inte väljas. De kan tycka annorlunda.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Styrka: undersökaren väljer inte själv. Svaghet: bara en ingång och en timme ingår.</p></div>",
     "familj": "Bedöma urval och representativitet",
     "geogebra": false,
     "miniräknare": true,
@@ -98571,7 +98592,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Urval och urvalsmetoder"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.29",
@@ -98585,7 +98607,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kommun vill veta vad alla 16–19-åringar tycker om kollektivtrafiken. Vad är populationen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Populationen är hela den grupp undersökningen vill uttala sig om: alla 16–19-åringar i kommunen.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Alla 16–19-åringar i kommunen.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Populationen: hela gruppen man vill uttala sig om</p><p>Kommunen vill veta vad alla 16–19-åringar tycker, inte bara de som åker buss eller svarar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla 16–19-åringar i kommunen</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -98603,7 +98625,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Alla som använder kollektivtrafik i kommunen", "ratt": false, "kommentar": "Populationen är 16–19-åringarna, inte alla som åker kollektivt."}, {"txt": "Bara de 16–19-åringar som svarar på enkäten", "ratt": false, "kommentar": "De som svarar är urvalet. Populationen är alla man vill uttala sig om."}, {"txt": "Alla 16–19-åringar i kommunen", "ratt": true}, {"txt": "Bara de ungdomar som har busskort", "ratt": false, "kommentar": "Kommunen vill veta vad alla 16–19-åringar tycker, inte bara de som har busskort."}]
+    "alternativ": [
+      {
+        "txt": "Alla som använder kollektivtrafik i kommunen",
+        "ratt": false,
+        "kommentar": "Populationen är 16–19-åringarna, inte alla som åker kollektivt."
+      },
+      {
+        "txt": "Bara de 16–19-åringar som svarar på enkäten",
+        "ratt": false,
+        "kommentar": "De som svarar är urvalet. Populationen är alla man vill uttala sig om."
+      },
+      {
+        "txt": "Alla 16–19-åringar i kommunen",
+        "ratt": true
+      },
+      {
+        "txt": "Bara de ungdomar som har busskort",
+        "ratt": false,
+        "kommentar": "Kommunen vill veta vad alla 16–19-åringar tycker, inte bara de som har busskort."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.30",
@@ -100026,7 +100069,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>En forskare vill undersöka medelvikten hos alla 15-åringar i Sverige. Hen väljer att mäta vikten hos 200 slumpmässigt utvalda 15-åringar.</p><p>a) Vad kallas hela gruppen forskaren egentligen är intresserad av?<br>b) Vad kallas de 200 personer som faktiskt mäts?<br>c) Varför används ofta ett urval i stället för att mäta alla i populationen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Populationen</strong> (här: alla 15-åringar i Sverige)</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Urvalet</strong> eller stickprovet</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Att mäta hela populationen är oftast <strong>alldeles för tids- och kostnadskrävande</strong> eller rentav omöjligt.</p></li><li><p>Ett tillräckligt stort och slumpmässigt urval ger en god uppskattning av populationen till en bråkdel av kostnaden</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Populationen: hela gruppen man vill uttala sig om</p><p>Här är det alla 15-åringar i Sverige.</p></li><li><p class=\"facit-rubrik\">b) Urvalet (stickprovet): de som faktiskt undersöks</p><p>De 200 som mäts är urvalet.</p></li><li><p class=\"facit-rubrik\">c) Varför man väljer ett urval</p><p>Att mäta alla 15-åringar i landet tar för lång tid och kostar för mycket. Ett tillräckligt stort, slumpmässigt urval ger en bra uppskattning till en bråkdel av kostnaden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) populationen, b) urvalet (stickprovet), c) det är billigare och går snabbare än att mäta alla.</p></div>",
     "familj": "Bedöma urval och representativitet",
     "geogebra": false,
     "miniräknare": true,
@@ -100059,7 +100102,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Urval och urvalsmetoder"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.66",
@@ -100073,7 +100117,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En skola vill undersöka skolmaten. Vilket alternativ ger sannolikt ett mer representativt urval?</p><p>Motivera kort.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det slumpade urvalet från elevregistret ger elever från hela skolan möjlighet att bli valda.</p></li><li><p>Självurval på ett socialt konto kan både missa elever och gynna dem som själva vill svara.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 80 elever som slumpas från skolans elevregister.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Instagram ger självurval</p><p>Alla följer inte skolans konto, och de som svarar är ofta de mest engagerade.</p></li><li><p class=\"facit-rubrik\">Obundet slumpmässigt urval: alla har samma chans att väljas</p><p>Med lottning ur elevregistret kan alla elever komma med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 80 elever som slumpas från skolans elevregister.</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -100092,7 +100136,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "80 elever som frivilligt svarar på skolans Instagramkonto.", "ratt": false, "kommentar": "De som frivilligt svarar är ofta mer engagerade, och alla följer inte skolans Instagram."}, {"txt": "80 elever som slumpas från skolans elevregister.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "80 elever som frivilligt svarar på skolans Instagramkonto.",
+        "ratt": false,
+        "kommentar": "De som frivilligt svarar är ofta mer engagerade, och alla följer inte skolans Instagram."
+      },
+      {
+        "txt": "80 elever som slumpas från skolans elevregister.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.67",
@@ -101391,7 +101446,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>En gymnasieskola har 900 elever: 300 i årskurs 1, 330 i årskurs 2 och 270 i årskurs 3. Man vill göra ett urval på 90 elever som har samma årskursfördelning som hela skolan.</p><p>Hur många bör väljas från varje årskurs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Urvalet är 10 % av skolan.</p></li><li><p>Åk 1: \\(300\\cdot0{,}10=30\\).<br>Åk 2: \\(330\\cdot0{,}10=33\\).<br>Åk 3: \\(270\\cdot0{,}10=27\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>30, 33 och 27 elever.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur stor del av skolan ingår i urvalet?</p><div class=\"facit-matte\">\\[\\frac{90}{900}=\\frac1{10}\\]</div></li><li><p class=\"facit-rubrik\">Samma andel i varje årskurs</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{åk 1: }\\tfrac1{10}\\cdot300=30\\\\&\\text{åk 2: }\\tfrac1{10}\\cdot330=33\\\\&\\text{åk 3: }\\tfrac1{10}\\cdot270=27\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera summan</p><div class=\"facit-matte\">\\[30+33+27=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30, 33 och 27 elever</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -101428,7 +101483,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Urval och urvalsmetoder"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.100",
@@ -101442,7 +101498,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En skola har tre program med mycket olika storlek. Man vill att ett urval säkert ska innehålla elever från alla tre program och samtidigt väljas slumpmässigt inom programmen. Vilken metod passar bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Genom att dela populationen i relevanta grupper och sedan slumpa inom varje grupp säkerställer man representation samtidigt som urvalet fortfarande bygger på slumpning.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Dela först eleverna efter program och slumpa sedan ett bestämt antal inom varje program.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med en gemensam lottning kan ett litet program missas helt</p><p>Det är just det man vill undvika.</p></li><li><p class=\"facit-rubrik\">Stratifierat urval: dela i grupper och lotta inom varje grupp</p><p>Dela eleverna efter program och lotta ett bestämt antal i varje program. Då kommer alla program med, och urvalet bygger ändå på slumpen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dela först eleverna efter program och slumpa sedan ett bestämt antal inom varje program.</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -101460,7 +101516,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Slumpa alla elever i en enda gemensam lista och hoppas att alla program kommer med.", "ratt": false, "kommentar": "Med en gemensam lista kan ett litet program bli helt utan elever i urvalet."}, {"txt": "Låta elever från varje program själva anmäla sig tills platserna är fyllda.", "ratt": false, "kommentar": "Om eleverna anmäler sig själva blir det självurval, inte ett slumpmässigt urval."}, {"txt": "Fråga de första eleverna som kommer till matsalen från varje program.", "ratt": false, "kommentar": "De som kommer först till matsalen är ett bekvämlighetsurval, inte ett slumpmässigt urval."}, {"txt": "Dela först eleverna efter program och slumpa sedan ett bestämt antal inom varje program.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Slumpa alla elever i en enda gemensam lista och hoppas att alla program kommer med.",
+        "ratt": false,
+        "kommentar": "Med en gemensam lista kan ett litet program bli helt utan elever i urvalet."
+      },
+      {
+        "txt": "Låta elever från varje program själva anmäla sig tills platserna är fyllda.",
+        "ratt": false,
+        "kommentar": "Om eleverna anmäler sig själva blir det självurval, inte ett slumpmässigt urval."
+      },
+      {
+        "txt": "Fråga de första eleverna som kommer till matsalen från varje program.",
+        "ratt": false,
+        "kommentar": "De som kommer först till matsalen är ett bekvämlighetsurval, inte ett slumpmässigt urval."
+      },
+      {
+        "txt": "Dela först eleverna efter program och slumpa sedan ett bestämt antal inom varje program.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.101",
@@ -101474,7 +101551,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En enkät skickas till ett slumpmässigt urval av 600 personer. Svarsfrekvensen blir 80 % bland personer under 40 år men bara 35 % bland personer över 65 år.</p><p>Kan man fortfarande utgå från att de inkomna svaren är representativa bara för att det ursprungliga urvalet var slumpmässigt? Resonera och föreslå en förbättring.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nej.</strong> Det ursprungliga urvalet kan vara bra, men olika svarsfrekvens skapar snedvridning på grund av bortfall.</p></li><li><p>Äldre personer riskerar att bli underrepresenterade bland de faktiska svaren.</p></li><li><p>En förbättring är att följa upp grupper med lågt deltagande, använda flera svarssätt och kontrollera hur de svarande fördelar sig jämfört med hela gruppen som undersökningen ska uttala sig om.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det lottade urvalet var bra, men bortfallet är ojämnt</p><p>80 % av de unga svarar men bara 35 % av de äldre.</p></li><li><p class=\"facit-rubrik\">De äldre blir för få bland svaren</p><p>Om de äldre tycker annorlunda blir resultatet snedvridet.</p></li><li><p class=\"facit-rubrik\">Förbättringar</p><p>Påminn dem som inte svarat, erbjud fler sätt att svara (telefon, papper) och jämför åldersfördelningen bland svaren med hela urvalet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Det ojämna bortfallet gör att äldre blir underrepresenterade. Följ upp dem som inte svarat.</p></div>",
     "familj": "Bedöma urval och representativitet",
     "geogebra": false,
     "miniräknare": true,
@@ -101491,7 +101568,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Urval och urvalsmetoder"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.102",
@@ -101506,7 +101584,7 @@ window.BANKMA1 = [
     "poang": "3/0/0",
     "t": "<p>Avgör om urvalet är sannolikt representativt för hela populationen som undersöks. Motivera kort för varje fall.</p><p>a) Ett företag vill veta vad alla anställda tycker om lönerna. Alla anställda får enkäten och alla svarar.<br>b) En skola vill veta vad eleverna tycker om skolmaten. Man frågar bara de elever som äter i matsalen just den dagen enkäten delas ut.<br>c) En kommun vill veta invånarnas åsikt om ett nytt bygge. Man drar ett slumpmässigt urval av 500 personer ur folkbokföringsregistret.</p>",
     "kgInstruktion": "Svara ja eller nej för varje fall.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Ja.</strong> Alla i populationen svarar. Det är en totalundersökning utan bortfall.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nej.</strong> Elever som inte äter i matsalen den dagen kan skilja sig systematiskt från dem som gör det.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Ja, sannolikt.</strong> Ett slumpmässigt urval ur ett register som täcker populationen ger goda förutsättningar för representativitet.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalundersökning: hela populationen undersöks</p><p>Alla anställda svarar, så det finns inget bortfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka kan inte komma med i urvalet?</p><p>Elever som inte äter i matsalen just den dagen. De kan tycka annorlunda om maten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Obundet slumpmässigt urval: alla har samma chans att väljas</p><p>Folkbokföringen omfattar alla invånare, så alla har samma chans att väljas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div></div></div></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -101525,7 +101603,7 @@ window.BANKMA1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Fråga för varje fall om alla i målgruppen har rimlig möjlighet att ingå och om någon särskild grupp systematiskt missas.</p>",
+    "ledtrad": "<p>Fråga för varje fall om alla i populationen kan komma med och om någon grupp missas.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -101546,10 +101624,10 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Avgör om urvalet är sannolikt representativt för hela populationen som undersöks. Motivera kort.</p><p>Ett företag vill veta vad alla anställda tycker om lönerna. Alla anställda får enkäten och alla svarar.</p>",
         "kgInstruktion": "Svara ja eller nej.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Ja.</strong> Alla i populationen svarar. Det är en totalundersökning utan bortfall.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalundersökning: hela populationen undersöks</p><p>Alla anställda svarar, så det finns inget bortfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Fråga för varje fall om alla i målgruppen har rimlig möjlighet att ingå och om någon särskild grupp systematiskt missas.</p>",
+        "ledtrad": "<p>Får alla anställda svara, och svarar alla?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
@@ -101557,10 +101635,10 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Avgör om urvalet är sannolikt representativt för hela populationen som undersöks. Motivera kort.</p><p>En skola vill veta vad eleverna tycker om skolmaten. Man frågar bara de elever som äter i matsalen just den dagen enkäten delas ut.</p>",
         "kgInstruktion": "Svara ja eller nej.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nej.</strong> Elever som inte äter i matsalen den dagen kan skilja sig systematiskt från dem som gör det.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka kan inte komma med i urvalet?</p><p>Elever som inte äter i matsalen just den dagen. De kan tycka annorlunda om maten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Fråga för varje fall om alla i målgruppen har rimlig möjlighet att ingå och om någon särskild grupp systematiskt missas.</p>",
+        "ledtrad": "<p>Vilka elever kan inte komma med?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
@@ -101568,17 +101646,18 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Avgör om urvalet är sannolikt representativt för hela populationen som undersöks. Motivera kort.</p><p>En kommun vill veta invånarnas åsikt om ett nytt bygge. Man drar ett slumpmässigt urval av 500 personer ur folkbokföringsregistret.</p>",
         "kgInstruktion": "Svara ja eller nej.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Ja, sannolikt.</strong> Ett slumpmässigt urval ur ett register som täcker populationen ger goda förutsättningar för representativitet.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Obundet slumpmässigt urval: alla har samma chans att väljas</p><p>Folkbokföringen omfattar alla invånare, så alla har samma chans att väljas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Fråga för varje fall om alla i målgruppen har rimlig möjlighet att ingå och om någon särskild grupp systematiskt missas.</p>",
+        "ledtrad": "<p>Vilka invånare finns i folkbokföringsregistret?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Urval och urvalsmetoder"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.103",
@@ -101592,7 +101671,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En kommun vill undersöka motionsvanor hos invånare i åldrarna 15–24, 25–64 och 65+. Förklara varför det kan vara bättre att slumpa personer inom varje åldersgrupp än att göra en enda slumpning från hela befolkningen om gruppen 65+ är liten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Med en enda slumpning finns risk att den lilla gruppen 65+ får mycket få deltagare.</p></li><li><p>Genom att välja personer inom varje åldersgrupp säkerställer man att <strong>alla viktiga grupper finns representerade</strong> och kan jämföras.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En enda slumpning kan ge få personer över 65</p><p>Gruppen är liten, så av en slump kan bara ett fåtal komma med. Då går det inte att säga något säkert om gruppen.</p></li><li><p class=\"facit-rubrik\">Stratifierat urval: dela i grupper och lotta inom varje grupp</p><p>Med en lottning i varje åldersgrupp bestämmer man själv hur många som väljs. Alla grupper kommer med och kan jämföras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Med en slumpning inom varje åldersgrupp blir även gruppen 65+ så stor att den kan jämföras med de andra.</p></div>",
     "familj": "Bedöma urval och representativitet",
     "geogebra": false,
     "miniräknare": true,
@@ -101609,7 +101688,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Urval och urvalsmetoder"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.104",
@@ -101623,7 +101703,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En skola vill undersöka alla elevers resvanor men frågar bara elever som cyklar till skolan. Vilken bedömning är bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Urvalsmetoden utesluter elever som går, åker buss eller bil.</p></li><li><p>Därför kan den inte representera hela skolans resvanor.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Urvalet är snedvridet eftersom elever med andra färdsätt inte kan bli valda.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka kan inte komma med i urvalet?</p><p>Elever som går, åker buss eller blir skjutsade.</p></li><li><p class=\"facit-rubrik\">Urvalet är snedvridet</p><p>Det kan inte visa hur hela skolan tar sig till skolan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalet är snedvridet eftersom elever med andra färdsätt inte kan bli valda.</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -101641,7 +101721,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Urvalet är snedvridet eftersom elever med andra färdsätt inte kan bli valda.", "ratt": true}, {"txt": "Urvalet är representativt eftersom cyklister är lätta att hitta.", "ratt": false, "kommentar": "Att en grupp är lätt att hitta gör den inte representativ för alla elever."}, {"txt": "Urvalet är slumpmässigt eftersom cyklisterna kommer vid olika tider.", "ratt": false, "kommentar": "Det är inte slumpmässigt när bara elever som cyklar kan väljas."}, {"txt": "Urvalet är en totalundersökning eftersom alla tillfrågade cyklar.", "ratt": false, "kommentar": "En totalundersökning omfattar alla elever på skolan, inte bara de som cyklar."}]
+    "alternativ": [
+      {
+        "txt": "Urvalet är snedvridet eftersom elever med andra färdsätt inte kan bli valda.",
+        "ratt": true
+      },
+      {
+        "txt": "Urvalet är representativt eftersom cyklister är lätta att hitta.",
+        "ratt": false,
+        "kommentar": "Att en grupp är lätt att hitta gör den inte representativ för alla elever."
+      },
+      {
+        "txt": "Urvalet är slumpmässigt eftersom cyklisterna kommer vid olika tider.",
+        "ratt": false,
+        "kommentar": "Det är inte slumpmässigt när bara elever som cyklar kan väljas."
+      },
+      {
+        "txt": "Urvalet är en totalundersökning eftersom alla tillfrågade cyklar.",
+        "ratt": false,
+        "kommentar": "En totalundersökning omfattar alla elever på skolan, inte bara de som cyklar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.105",
@@ -101655,7 +101756,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En skola har 420 elever på program A, 300 på program B och 180 på program C. Man vill välja 90 elever.</p>\n<p>Två krav diskuteras:</p>\n<p>1. Urvalet ska ha exakt samma programfördelning som skolan.<br>\n2. Minst 25 elever från varje program ska ingå för att programmen ska kunna jämföras.</p>\n<p>Kan båda kraven uppfyllas samtidigt? Om inte, visa konflikten och föreslå ett rimligt sätt att hantera den.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Totalt finns 900 elever.</p></li><li><p>Ett proportionellt urval på 90 är 10 % av varje program:</p></li><li><p>A: 42, B: 30, C: 18.</p></li><li><p>Då uppfylls inte kravet på minst 25 från program C.</p></li><li><p>Om man i stället tar minst 25 från C blir urvalet inte längre exakt proportionellt.</p></li></ol>\n\n\n<p class=\"facit-svar\"><strong>Kraven kan alltså inte uppfyllas samtidigt.</strong></p>\n<ol class=\"facit-steglista\" role=\"list\"><li><p>Ett rimligt upplägg är att välja fler än proportionellt från program C för att kunna jämföra programmen, men då måste man vara tydlig med att urvalet inte speglar skolans programfördelning direkt när resultat för hela skolan sammanfattas.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt samma programfördelning: 10 % av varje program</p><div class=\"facit-matte\">\\[\\frac{90}{900}=10\\,\\%\\]</div><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{A: }0{,}10\\cdot420=42\\\\&\\text{B: }0{,}10\\cdot300=30\\\\&\\text{C: }0{,}10\\cdot180=18\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Konflikten: C får bara 18 elever</p><div class=\"facit-matte\">\\[18\\lt25\\]</div><p>Tar man 25 från C blir fördelningen inte längre proportionell. Kraven går inte att uppfylla samtidigt.</p></li><li><p class=\"facit-rubrik\">Ett rimligt sätt att hantera konflikten</p><p>Välj minst 25 från varje program så att programmen kan jämföras. När man sammanfattar för hela skolan väger man svaren efter hur stort varje program är.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Det proportionella urvalet ger bara 18 elever från C. Välj fler från C och väg svaren efter programmens storlek.</p></div>",
     "familj": "Bedöma urval och representativitet",
     "geogebra": false,
     "miniräknare": true,
@@ -101673,7 +101774,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Urval och urvalsmetoder"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.106",
@@ -101688,7 +101790,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En förening skickar en enkät till alla sina 350 medlemmar, men bara 210 svarar. Vilken beskrivning är mest korrekt?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla medlemmar tillfrågades, så avsikten var en totalundersökning.</p></li><li><p>Men 140 personer svarade inte, och om deras åsikter skiljer sig från de svarandes kan resultatet bli snedvridet.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Man försökte göra en totalundersökning, men bortfallet gör att de inkomna svaren ändå kan bli snedvridna.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avsikten var en totalundersökning</p><p>Alla 350 medlemmar fick enkäten.</p></li><li><p class=\"facit-rubrik\">Bortfall: utvalda som inte svarar</p><div class=\"facit-matte\">\\[350-210=140\\]</div><p>Om de 140 tycker annorlunda än de som svarade blir resultatet snedvridet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man försökte göra en totalundersökning, men bortfallet gör att de inkomna svaren ändå kan bli snedvridna.</p></div>",
     "familj": "Bedöma urval och representativitet",
     "geogebra": false,
     "miniräknare": true,
@@ -101706,7 +101808,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Det är ett vanligt slumpmässigt stickprov, eftersom 210 personer svarade.", "ratt": false, "kommentar": "Antalet som svarar gör inte svaren slumpmässigt utvalda; alla tillfrågades."}, {"txt": "Man försökte göra en totalundersökning, men bortfallet gör att de inkomna svaren ändå kan bli snedvridna.", "ratt": true}, {"txt": "Det är en fullständig totalundersökning, eftersom enkäten skickades till alla.", "ratt": false, "kommentar": "140 personer svarade inte, så de inkomna svaren täcker inte alla medlemmar."}, {"txt": "Bortfall kan inte påverka representativiteten när alla först fick enkäten.", "ratt": false, "kommentar": "Bortfall kan snedvrida resultatet om de som inte svarar skiljer sig från dem som svarar."}]
+    "alternativ": [
+      {
+        "txt": "Det är ett vanligt slumpmässigt stickprov, eftersom 210 personer svarade.",
+        "ratt": false,
+        "kommentar": "Antalet som svarar gör inte svaren slumpmässigt utvalda; alla tillfrågades."
+      },
+      {
+        "txt": "Man försökte göra en totalundersökning, men bortfallet gör att de inkomna svaren ändå kan bli snedvridna.",
+        "ratt": true
+      },
+      {
+        "txt": "Det är en fullständig totalundersökning, eftersom enkäten skickades till alla.",
+        "ratt": false,
+        "kommentar": "140 personer svarade inte, så de inkomna svaren täcker inte alla medlemmar."
+      },
+      {
+        "txt": "Bortfall kan inte påverka representativiteten när alla först fick enkäten.",
+        "ratt": false,
+        "kommentar": "Bortfall kan snedvrida resultatet om de som inte svarar skiljer sig från dem som svarar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.107",
@@ -101720,7 +101843,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kommun vill uppskatta hur ofta invånarna motionerar men frågar bara personer som besöker simhallen. Vilken förklaring beskriver bäst problemet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Platsen där urvalet görs gynnar personer som redan ägnar sig åt en fysisk aktivitet.</p></li><li><p>Det kan ge en systematisk överskattning av motionsvanorna.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Simhallsbesökare kan vara mer fysiskt aktiva än invånare i genomsnitt, så motion riskerar att överskattas.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Simhallsbesökare motionerar redan</p><p>De liknar inte invånarna i allmänhet just i det som mäts.</p></li><li><p class=\"facit-rubrik\">Resultatet blir för högt</p><p>Undersökningen överskattar troligen hur mycket invånarna motionerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Simhallsbesökare kan vara mer fysiskt aktiva än invånare i genomsnitt, så motion riskerar att överskattas.</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -101738,7 +101861,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Problemet är bara att simhallen har för få omklädningsrum, inte vilka personer som väljs.", "ratt": false, "kommentar": "Problemet är vilka som tillfrågas. Simhallsbesökare motionerar troligen mer än andra."}, {"txt": "Simhallsbesökare är alltid exakt lika aktiva som övriga invånare, så urvalet blir slumpmässigt.", "ratt": false, "kommentar": "Simhallsbesökare motionerar troligen mer än andra invånare. Därför blir urvalet snedvridet."}, {"txt": "Simhallsbesökare kan vara mer fysiskt aktiva än invånare i genomsnitt, så motion riskerar att överskattas.", "ratt": true}, {"txt": "Urvalet blir automatiskt representativt så länge tillräckligt många personer i simhallen frågas.", "ratt": false, "kommentar": "Fler svar hjälper inte när alla svar kommer från samma typ av personer."}]
+    "alternativ": [
+      {
+        "txt": "Problemet är bara att simhallen har för få omklädningsrum, inte vilka personer som väljs.",
+        "ratt": false,
+        "kommentar": "Problemet är vilka som tillfrågas. Simhallsbesökare motionerar troligen mer än andra."
+      },
+      {
+        "txt": "Simhallsbesökare är alltid exakt lika aktiva som övriga invånare, så urvalet blir slumpmässigt.",
+        "ratt": false,
+        "kommentar": "Simhallsbesökare motionerar troligen mer än andra invånare. Därför blir urvalet snedvridet."
+      },
+      {
+        "txt": "Simhallsbesökare kan vara mer fysiskt aktiva än invånare i genomsnitt, så motion riskerar att överskattas.",
+        "ratt": true
+      },
+      {
+        "txt": "Urvalet blir automatiskt representativt så länge tillräckligt många personer i simhallen frågas.",
+        "ratt": false,
+        "kommentar": "Fler svar hjälper inte när alla svar kommer från samma typ av personer."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.108",
@@ -101753,7 +101897,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En skola har 1 200 elever och lottar fram 100 elevnummer ur hela elevregistret. Vilket påstående är mest korrekt?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett slumpmässigt urval ger alla elever möjlighet att bli valda och minskar systematisk snedvridning.</p></li><li><p>Det garanterar däremot inte att ett enskilt stickprov exakt speglar varje egenskap i populationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Slumpningen minskar risken för systematiskt urval, men urvalet kan ändå av slump avvika något från hela skolan.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Obundet slumpmässigt urval: alla har samma chans att väljas</p><p>Lottningen tar bort systematiska fel, eftersom ingen grupp gynnas.</p></li><li><p class=\"facit-rubrik\">Slumpen kan ändå ge små avvikelser</p><p>Av en slump kan ett program få några fler elever än sin andel. Det är slumpvariation.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slumpningen minskar risken för systematiskt urval, men urvalet kan ändå av slump avvika något från hela skolan.</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -101771,7 +101915,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Slumpningen garanterar att exakt 1/12 av varje program, kön och årskurs kommer med.", "ratt": false, "kommentar": "Slumpen kan ge olika andelar i ett enskilt urval, även när alla har chans att väljas."}, {"txt": "Slumpningen minskar risken för systematiskt urval, men urvalet kan ändå av slump avvika något från hela skolan.", "ratt": true}, {"txt": "Slumpningen gör bortfall omöjligt eftersom de utvalda eleverna måste svara.", "ratt": false, "kommentar": "Utvalda elever kan fortfarande välja att inte svara, vilket ger bortfall."}, {"txt": "Slumpningen är sämre än att bara fråga elever i cafeterian eftersom den inte väljer de mest lättillgängliga.", "ratt": false, "kommentar": "Att välja lättillgängliga elever kan ge ett systematiskt snett urval."}]
+    "alternativ": [
+      {
+        "txt": "Slumpningen garanterar att exakt 1/12 av varje program, kön och årskurs kommer med.",
+        "ratt": false,
+        "kommentar": "Slumpen kan ge olika andelar i ett enskilt urval, även när alla har chans att väljas."
+      },
+      {
+        "txt": "Slumpningen minskar risken för systematiskt urval, men urvalet kan ändå av slump avvika något från hela skolan.",
+        "ratt": true
+      },
+      {
+        "txt": "Slumpningen gör bortfall omöjligt eftersom de utvalda eleverna måste svara.",
+        "ratt": false,
+        "kommentar": "Utvalda elever kan fortfarande välja att inte svara, vilket ger bortfall."
+      },
+      {
+        "txt": "Slumpningen är sämre än att bara fråga elever i cafeterian eftersom den inte väljer de mest lättillgängliga.",
+        "ratt": false,
+        "kommentar": "Att välja lättillgängliga elever kan ge ett systematiskt snett urval."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.109",
@@ -106295,7 +106460,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En skola vill att elever från alla tre program ska finnas med i undersökningen. Eleverna delas först efter program och sedan lottas ett antal elever inom varje program. Vilken urvalsmetod beskrivs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När populationen först delas i relevanta grupper och man sedan gör slumpurval inom varje grupp kallas det <strong>stratifierat urval</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Stratifierat urval.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stratifierat urval: dela i grupper och lotta inom varje grupp</p><p>Programmen är grupperna (strata). Inom varje program lottas eleverna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stratifierat urval</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -106313,7 +106478,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Bekvämlighetsurval", "ratt": false, "kommentar": "Vid ett bekvämlighetsurval väljer man de som är lättast att nå. Här lottas eleverna."}, {"txt": "Totalundersökning", "ratt": false, "kommentar": "I en totalundersökning tillfrågas alla elever, men här lottas bara ett antal."}, {"txt": "Självurval", "ratt": false, "kommentar": "Vid självurval anmäler eleverna sig själva. Här lottas de."}, {"txt": "Stratifierat urval", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Bekvämlighetsurval",
+        "ratt": false,
+        "kommentar": "Vid ett bekvämlighetsurval väljer man de som är lättast att nå. Här lottas eleverna."
+      },
+      {
+        "txt": "Totalundersökning",
+        "ratt": false,
+        "kommentar": "I en totalundersökning tillfrågas alla elever, men här lottas bara ett antal."
+      },
+      {
+        "txt": "Självurval",
+        "ratt": false,
+        "kommentar": "Vid självurval anmäler eleverna sig själva. Här lottas de."
+      },
+      {
+        "txt": "Stratifierat urval",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.217",
@@ -106327,7 +106513,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Alla elever på en skola får svara på en enkät. Vad kallas undersökningen om alla faktiskt svarar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om alla individer i populationen faktiskt undersöks är det en <strong>totalundersökning</strong>, inte ett stickprov.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Totalundersökning.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalundersökning: hela populationen undersöks</p><p>Alla elever svarar, så hela populationen undersöks. Det är inget stickprov och inget bortfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Totalundersökning</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -106345,7 +106531,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Stickprov", "ratt": false, "kommentar": "Ett stickprov är bara en del av populationen. Här undersöks alla."}, {"txt": "Bortfall", "ratt": false, "kommentar": "Bortfall är de som inte svarar, men här svarar alla."}, {"txt": "Totalundersökning", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Stickprov",
+        "ratt": false,
+        "kommentar": "Ett stickprov är bara en del av populationen. Här undersöks alla."
+      },
+      {
+        "txt": "Bortfall",
+        "ratt": false,
+        "kommentar": "Bortfall är de som inte svarar, men här svarar alla."
+      },
+      {
+        "txt": "Totalundersökning",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.218",
@@ -106359,7 +106561,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kommun vill undersöka alla invånare över 18 år. Vad kallas hela gruppen man vill uttala sig om?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Populationen är hela den grupp som undersökningen vill kunna säga något om.</p></li><li><p>Här är det alla kommuninvånare över 18 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Population.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gruppen som slutsatsen ska gälla för</p><p>Här är det alla kommuninvånare över 18 år.</p></li><li><p class=\"facit-rubrik\">Populationen: hela gruppen man vill uttala sig om</p><p>Urvalet är bara de som faktiskt tillfrågas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Population</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -106377,7 +106579,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Variabel", "ratt": false, "kommentar": "En variabel är det man mäter, till exempel ålder eller åsikt."}, {"txt": "Urval", "ratt": false, "kommentar": "Urvalet är de som faktiskt undersöks, inte hela gruppen."}, {"txt": "Population", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Variabel",
+        "ratt": false,
+        "kommentar": "En variabel är det man mäter, till exempel ålder eller åsikt."
+      },
+      {
+        "txt": "Urval",
+        "ratt": false,
+        "kommentar": "Urvalet är de som faktiskt undersöks, inte hela gruppen."
+      },
+      {
+        "txt": "Population",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.219",
@@ -106391,7 +106609,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>200 personer väljs från populationen och intervjuas. Vad kallas de 200?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Urvalet är de som faktiskt väljs ut ur populationen</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalet</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Urvalet (stickprovet): de som faktiskt undersöks</p><p>De 200 är den del av populationen som faktiskt intervjuas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalet</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -106409,7 +106627,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Populationen", "ratt": false, "kommentar": "Populationen är hela gruppen man vill uttala sig om."}, {"txt": "Bortfallet", "ratt": false, "kommentar": "Bortfallet är de som inte svarar."}, {"txt": "Urvalet", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Populationen",
+        "ratt": false,
+        "kommentar": "Populationen är hela gruppen man vill uttala sig om."
+      },
+      {
+        "txt": "Bortfallet",
+        "ratt": false,
+        "kommentar": "Bortfallet är de som inte svarar."
+      },
+      {
+        "txt": "Urvalet",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.220",
@@ -106423,7 +106657,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket urval är mest representativt för hela skolan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett slumpmässigt urval från hela elevregistret ger elever från hela skolan möjlighet att väljas och minskar risken för självselektion.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 50 slumpade elever från elevregistret.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Biblioteket och lappen ger skeva urval</p><p>Biblioteksbesökare läser mer än andra, och de som fyller i lappen har själva valt att svara.</p></li><li><p class=\"facit-rubrik\">Obundet slumpmässigt urval: alla har samma chans att väljas</p><p>Slumpade elever ur elevregistret kan komma från hela skolan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 slumpade elever från elevregistret</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -106434,14 +106668,30 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilket alternativ ger elever från hela skolan möjlighet att väljas utan självselektion?</p>",
+    "ledtrad": "<p>Vilket urval låter slumpen bestämma vilka som kommer med?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "De 50 första som kommer till gymmet", "ratt": false, "kommentar": "De som går till gymmet tränar troligen mer än andra elever."}, {"txt": "50 frivilliga från skolans Instagram", "ratt": false, "kommentar": "Frivilliga svar ger självurval. Alla följer inte heller skolans Instagram."}, {"txt": "50 slumpade elever från elevregistret", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "De 50 första som kommer till biblioteket",
+        "ratt": false,
+        "kommentar": "Biblioteksbesökare är inte som skolans elever i allmänhet."
+      },
+      {
+        "txt": "50 frivilliga som fyller i en lapp i matsalen",
+        "ratt": false,
+        "kommentar": "Frivilliga svar ger självurval."
+      },
+      {
+        "txt": "50 slumpade elever från elevregistret",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.221",
@@ -106455,7 +106705,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kommun vill veta hur nöjda invånarna är med kommunens service. Man frågar bara personer på ett köpcentrum mitt på dagen. Vilken felkälla riskerar man främst?</p>",
-    "s": "<div class=\"facit-v2\"><p>Personer som arbetar eller går i skolan vid den tiden kan missas. Urvalet kan därför ge en annan bild än om personer från hela kommunen tillfrågas.</p><p><strong>Svar: Urvalsfel.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka kan inte komma med i urvalet?</p><p>Personer som arbetar eller går i skolan mitt på dagen.</p></li><li><p class=\"facit-rubrik\">Det kallas urvalsfel</p><p>Felet beror på vilka som tillfrågas, inte på hur svaren räknas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalsfel</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -106473,7 +106723,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Urvalsfel", "ratt": true}, {"txt": "Räknefel", "ratt": false, "kommentar": "Problemet är vilka som tillfrågas, inte hur svaren räknas."}, {"txt": "Enhetsfel", "ratt": false, "kommentar": "Problemet är vilka som tillfrågas, inte vilka enheter som används."}]
+    "alternativ": [
+      {
+        "txt": "Urvalsfel",
+        "ratt": true
+      },
+      {
+        "txt": "Räknefel",
+        "ratt": false,
+        "kommentar": "Problemet är vilka som tillfrågas, inte hur svaren räknas."
+      },
+      {
+        "txt": "Enhetsfel",
+        "ratt": false,
+        "kommentar": "Problemet är vilka som tillfrågas, inte vilka enheter som används."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.222",
@@ -106487,7 +106753,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ur en lista över alla invånare väljs först ett slumpmässigt startnummer mellan 1 och 20. Därefter väljs var 20:e person på listan. Vilken urvalsmetod beskrivs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Att välja var k:te person efter en startpunkt är ett <strong>systematiskt urval</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Systematiskt urval.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systematiskt urval: var \\(k\\):te i en lista efter en slumpad start</p><p>Startnumret lottas, och sedan väljs var 20:e person på listan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systematiskt urval</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -106505,7 +106771,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Totalundersökning", "ratt": false, "kommentar": "I en totalundersökning tillfrågas alla, inte var 20:e person."}, {"txt": "Självurval", "ratt": false, "kommentar": "Vid självurval anmäler personerna sig själva."}, {"txt": "Bekvämlighetsurval", "ratt": false, "kommentar": "Vid ett bekvämlighetsurval väljer man de som är lättast att nå, inte enligt ett system."}, {"txt": "Systematiskt urval", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Totalundersökning",
+        "ratt": false,
+        "kommentar": "I en totalundersökning tillfrågas alla, inte var 20:e person."
+      },
+      {
+        "txt": "Självurval",
+        "ratt": false,
+        "kommentar": "Vid självurval anmäler personerna sig själva."
+      },
+      {
+        "txt": "Bekvämlighetsurval",
+        "ratt": false,
+        "kommentar": "Vid ett bekvämlighetsurval väljer man de som är lättast att nå, inte enligt ett system."
+      },
+      {
+        "txt": "Systematiskt urval",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.223",
@@ -106519,7 +106806,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En webbenkät där deltagare själva väljer att klicka in och svara är exempel på vad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När personer själva bestämmer om de vill gå in och svara får man ett <strong>självurval</strong>.</p></li><li><p>Sådana deltagare kan skilja sig systematiskt från dem som inte svarar.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Självurval.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Självurval: deltagarna väljer själva att svara</p><p>Deltagarna bestämmer själva om de vill svara.</p></li><li><p class=\"facit-rubrik\">Risken</p><p>De som svarar är ofta mer intresserade eller har starkare åsikter än andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Självurval</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -106537,7 +106824,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Systematiskt mätfel", "ratt": false, "kommentar": "Ett systematiskt mätfel är när ett mätinstrument visar fel åt samma håll varje gång."}, {"txt": "Totalundersökning", "ratt": false, "kommentar": "I en totalundersökning tillfrågas alla, inte bara de som själva klickar in."}, {"txt": "Självurval", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Systematiskt mätfel",
+        "ratt": false,
+        "kommentar": "Ett systematiskt mätfel är när ett mätinstrument visar fel åt samma håll varje gång."
+      },
+      {
+        "txt": "Totalundersökning",
+        "ratt": false,
+        "kommentar": "I en totalundersökning tillfrågas alla, inte bara de som själva klickar in."
+      },
+      {
+        "txt": "Självurval",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.224",
@@ -106551,7 +106854,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Varför används ofta stickprov?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett välgjort stickprov kan ge användbar information om populationen med betydligt mindre tid och kostnad än att undersöka alla.</p></li><li><p>Det eliminerar däremot inte alla felkällor.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Det är ofta billigare och snabbare än att undersöka alla.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att fråga alla tar tid och kostar mycket</p><p>Ett välgjort stickprov ger användbar information med mycket mindre arbete.</p></li><li><p class=\"facit-rubrik\">Felkällor finns kvar</p><p>Bortfall och snedvridna urval kan fortfarande ge fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är ofta billigare och snabbare än att undersöka alla</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -106569,7 +106872,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Det eliminerar alla felkällor", "ratt": false, "kommentar": "Det finns fortfarande felkällor, till exempel bortfall och urvalsfel."}, {"txt": "Det är ofta billigare och snabbare än att undersöka alla", "ratt": true}, {"txt": "Det ger alltid exakt resultat", "ratt": false, "kommentar": "Ett stickprov ger ett ungefärligt resultat, eftersom bara en del av populationen undersöks."}]
+    "alternativ": [
+      {
+        "txt": "Det eliminerar alla felkällor",
+        "ratt": false,
+        "kommentar": "Det finns fortfarande felkällor, till exempel bortfall och urvalsfel."
+      },
+      {
+        "txt": "Det är ofta billigare och snabbare än att undersöka alla",
+        "ratt": true
+      },
+      {
+        "txt": "Det ger alltid exakt resultat",
+        "ratt": false,
+        "kommentar": "Ett stickprov ger ett ungefärligt resultat, eftersom bara en del av populationen undersöks."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.225",
@@ -106583,7 +106902,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>300 personer väljs slumpmässigt till en enkät, men bara 180 svarar. Vad kallas de 120 personer som inte svarar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De utvalda personer som inte lämnar svar utgör undersökningens <strong>bortfall</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Bortfallet.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bortfall: utvalda som inte svarar</p><div class=\"facit-matte\">\\[300-180=120\\text{ personer}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bortfallet</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -106601,7 +106920,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Populationen", "ratt": false, "kommentar": "Populationen är hela gruppen man vill uttala sig om."}, {"txt": "Variabeln", "ratt": false, "kommentar": "En variabel är det man mäter, till exempel ålder eller åsikt."}, {"txt": "Stratifieringen", "ratt": false, "kommentar": "Stratifiering betyder att populationen delas upp i grupper innan man lottar."}, {"txt": "Bortfallet", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Populationen",
+        "ratt": false,
+        "kommentar": "Populationen är hela gruppen man vill uttala sig om."
+      },
+      {
+        "txt": "Variabeln",
+        "ratt": false,
+        "kommentar": "En variabel är det man mäter, till exempel ålder eller åsikt."
+      },
+      {
+        "txt": "Stratifieringen",
+        "ratt": false,
+        "kommentar": "Stratifiering betyder att populationen delas upp i grupper innan man lottar."
+      },
+      {
+        "txt": "Bortfallet",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.226",
@@ -113721,7 +114061,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad är ett stickprov?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Stickprovet är den del av populationen som faktiskt undersöks.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En del av populationen som undersöks.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Urvalet (stickprovet): de som faktiskt undersöks</p><p>Ett stickprov är en del av populationen. Hela gruppen kallas population.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En del av populationen som undersöks</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -113732,14 +114072,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>Ett stickprov är en del av något. En del av vad?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Hela gruppen man vill uttala sig om", "ratt": false, "kommentar": "Hela gruppen kallas population. Stickprovet är bara en del av den."}, {"txt": "Ett felaktigt svar i en enkät", "ratt": false, "kommentar": "Ett stickprov är en del av populationen, inte ett felaktigt svar."}, {"txt": "Ett medelvärde", "ratt": false, "kommentar": "Ett medelvärde kan beräknas ur ett stickprov, men det är inte samma sak."}, {"txt": "En del av populationen som undersöks", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Hela gruppen man vill uttala sig om",
+        "ratt": false,
+        "kommentar": "Hela gruppen kallas population. Stickprovet är bara en del av den."
+      },
+      {
+        "txt": "Ett felaktigt svar i en enkät",
+        "ratt": false,
+        "kommentar": "Ett stickprov är en del av populationen, inte ett felaktigt svar."
+      },
+      {
+        "txt": "Ett medelvärde",
+        "ratt": false,
+        "kommentar": "Ett medelvärde kan beräknas ur ett stickprov, men det är inte samma sak."
+      },
+      {
+        "txt": "En del av populationen som undersöks",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.519",
@@ -113753,7 +114114,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad kännetecknar ett obundet slumpmässigt urval?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I ett obundet slumpmässigt urval har varje individ samma sannolikhet att komma med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla i populationen har samma chans att väljas.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Obundet slumpmässigt urval: alla har samma chans att väljas</p><p>Ingen grupp gynnas, eftersom varje individ har samma sannolikhet att komma med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla i populationen har samma chans att väljas</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -113764,14 +114125,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>Vad betyder ordet slumpmässigt för chansen att bli vald?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Man väljer de som är lättast att nå", "ratt": false, "kommentar": "Det är ett bekvämlighetsurval."}, {"txt": "Man väljer var tionde person från en lista", "ratt": false, "kommentar": "Det är ett systematiskt urval."}, {"txt": "Alla i populationen har samma chans att väljas", "ratt": true}, {"txt": "Deltagarna anmäler sig själva", "ratt": false, "kommentar": "Det är självurval."}]
+    "alternativ": [
+      {
+        "txt": "Man väljer de som är lättast att nå",
+        "ratt": false,
+        "kommentar": "Det är ett bekvämlighetsurval."
+      },
+      {
+        "txt": "Man väljer var tionde person från en lista",
+        "ratt": false,
+        "kommentar": "Det är ett systematiskt urval."
+      },
+      {
+        "txt": "Alla i populationen har samma chans att väljas",
+        "ratt": true
+      },
+      {
+        "txt": "Deltagarna anmäler sig själva",
+        "ratt": false,
+        "kommentar": "Det är självurval."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.520",
@@ -113785,7 +114167,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En skola frågar 30 elever som står i matkön om skolmaten. Vilken typ av urval är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Man väljer de som är lätta att nå, vilket kan ge ett skevt urval.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bekvämlighetsurval.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bekvämlighetsurval: de som är lättast att nå</p><p>Man frågar de elever som råkar stå i kön. Ingen lottning görs.</p></li><li><p class=\"facit-rubrik\">Risken</p><p>Elever som sällan äter i matsalen kommer inte med, så urvalet kan bli skevt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bekvämlighetsurval</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -113796,14 +114178,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>Lottas eleverna, eller frågar man dem som råkar finnas till hands?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Bekvämlighetsurval", "ratt": true}, {"txt": "Stratifierat urval", "ratt": false, "kommentar": "Vid ett stratifierat urval delas populationen in i grupper och man lottar inom varje grupp."}, {"txt": "Obundet slumpmässigt urval", "ratt": false, "kommentar": "Här lottas ingen. Man frågar de som råkar stå i kön."}, {"txt": "Totalundersökning", "ratt": false, "kommentar": "I en totalundersökning tillfrågas alla elever på skolan."}]
+    "alternativ": [
+      {
+        "txt": "Bekvämlighetsurval",
+        "ratt": true
+      },
+      {
+        "txt": "Stratifierat urval",
+        "ratt": false,
+        "kommentar": "Vid ett stratifierat urval delas populationen in i grupper och man lottar inom varje grupp."
+      },
+      {
+        "txt": "Obundet slumpmässigt urval",
+        "ratt": false,
+        "kommentar": "Här lottas ingen. Man frågar de som råkar stå i kön."
+      },
+      {
+        "txt": "Totalundersökning",
+        "ratt": false,
+        "kommentar": "I en totalundersökning tillfrågas alla elever på skolan."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.521",
@@ -113816,8 +114219,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Man väljer var 20:e person i ett register efter en slumpvis startpunkt. Vilken urvalsmetod är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systematiskt urval: var n:te i en lista efter en slumpad start</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systematiskt urval</p></div>",
+    "t": "<p>På ett bryggeri tar en kontrollant ut var 50:e flaska från det löpande bandet. Den första flaskan väljs slumpvis bland de 50 första. Vilken urvalsmetod är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systematiskt urval: var \\(k\\):te i en lista efter en slumpad start</p><p>Startflaskan lottas bland de 50 första, och sedan tas var 50:e flaska.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systematiskt urval</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -113828,14 +114231,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>Urvalet följer en fast regel efter en lottad start. Vad heter metoden?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Självselektion", "ratt": false, "kommentar": "Vid självselektion anmäler personerna sig själva."}, {"txt": "Systematiskt urval", "ratt": true}, {"txt": "Stratifierat urval", "ratt": false, "kommentar": "Vid ett stratifierat urval delas populationen först in i grupper."}, {"txt": "Bekvämlighetsurval", "ratt": false, "kommentar": "Vid ett bekvämlighetsurval väljer man de som är lättast att nå, inte enligt ett system."}]
+    "alternativ": [
+      {
+        "txt": "Självselektion",
+        "ratt": false,
+        "kommentar": "Vid självselektion anmäler personerna sig själva."
+      },
+      {
+        "txt": "Systematiskt urval",
+        "ratt": true
+      },
+      {
+        "txt": "Stratifierat urval",
+        "ratt": false,
+        "kommentar": "Vid ett stratifierat urval delas populationen först in i grupper."
+      },
+      {
+        "txt": "Bekvämlighetsurval",
+        "ratt": false,
+        "kommentar": "Vid ett bekvämlighetsurval väljer man de som är lättast att nå, inte enligt ett system."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.522",
@@ -113849,7 +114273,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad kallas det när alla i populationen undersöks?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en totalundersökning ingår hela populationen</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Totalundersökning</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalundersökning: hela populationen undersöks</p><p>En folkräkning där alla invånare räknas är ett exempel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Totalundersökning</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -113860,14 +114284,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>Undersökningen omfattar hela populationen, inte en del av den.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Stickprovsundersökning", "ratt": false, "kommentar": "En stickprovsundersökning omfattar bara en del av populationen."}, {"txt": "Totalundersökning", "ratt": true}, {"txt": "Pilotstudie", "ratt": false, "kommentar": "En pilotstudie är ett mindre test innan den riktiga undersökningen."}, {"txt": "Bortfallsanalys", "ratt": false, "kommentar": "En bortfallsanalys undersöker de som inte svarade."}]
+    "alternativ": [
+      {
+        "txt": "Stickprovsundersökning",
+        "ratt": false,
+        "kommentar": "En stickprovsundersökning omfattar bara en del av populationen."
+      },
+      {
+        "txt": "Totalundersökning",
+        "ratt": true
+      },
+      {
+        "txt": "Pilotstudie",
+        "ratt": false,
+        "kommentar": "En pilotstudie är ett mindre test innan den riktiga undersökningen."
+      },
+      {
+        "txt": "Bortfallsanalys",
+        "ratt": false,
+        "kommentar": "En bortfallsanalys undersöker de som inte svarade."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.523",
@@ -113881,7 +114326,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kommun delar upp invånarna i åldersgrupper och drar ett slumpmässigt urval ur varje grupp. Vilken urvalsmetod är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Populationen delas i grupper (strata) och urval görs inom varje grupp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stratifierat urval.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stratifierat urval: dela i grupper och lotta inom varje grupp</p><p>Åldersgrupperna är strata, och urvalet görs inom var och en av dem.</p></li><li><p class=\"facit-rubrik\">Skillnaden mot klusterurval</p><p>Vid klusterurval lottar man hela grupper och undersöker alla i dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stratifierat urval</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -113892,14 +114337,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>Först delas invånarna i grupper. Lottas sedan hela grupper, eller lottas personer i varje grupp?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Bekvämlighetsurval", "ratt": false, "kommentar": "Vid ett bekvämlighetsurval väljer man de som är lättast att nå."}, {"txt": "Systematiskt urval", "ratt": false, "kommentar": "Vid ett systematiskt urval väljer man till exempel var tionde person i en lista."}, {"txt": "Stratifierat urval", "ratt": true}, {"txt": "Klusterurval", "ratt": false, "kommentar": "Vid ett klusterurval lottar man hela grupper och undersöker alla i dem. Här lottar man inom varje grupp."}]
+    "alternativ": [
+      {
+        "txt": "Bekvämlighetsurval",
+        "ratt": false,
+        "kommentar": "Vid ett bekvämlighetsurval väljer man de som är lättast att nå."
+      },
+      {
+        "txt": "Systematiskt urval",
+        "ratt": false,
+        "kommentar": "Vid ett systematiskt urval väljer man till exempel var tionde person i en lista."
+      },
+      {
+        "txt": "Stratifierat urval",
+        "ratt": true
+      },
+      {
+        "txt": "Klusterurval",
+        "ratt": false,
+        "kommentar": "Vid ett klusterurval lottar man hela grupper och undersöker alla i dem. Här lottar man inom varje grupp."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.524",
@@ -113913,7 +114379,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En webbtidning låter läsarna rösta i en omröstning. Varför är resultatet osäkert som mått på hela befolkningens åsikt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Självselektion ger ofta ett urval som inte representerar populationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är de som själva väljer att svara som deltar.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Självurval: deltagarna väljer själva att svara</p><p>Bara läsare som vill rösta deltar.</p></li><li><p class=\"facit-rubrik\">Varför det ger osäkra resultat</p><p>Den som inte läser tidningen kan inte delta, och den som har starka åsikter röstar oftare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är de som själva väljer att svara som deltar</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -113925,14 +114391,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>Vem bestämmer vilka som deltar i omröstningen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Stickprovet är alltid för stort", "ratt": false, "kommentar": "Problemet är vilka som svarar, inte hur många."}, {"txt": "Omröstningar på webben är alltid exakta", "ratt": false, "kommentar": "Webbomröstningar är inte exakta. De som röstar har själva valt att delta."}, {"txt": "Alla i befolkningen har samma chans att delta", "ratt": false, "kommentar": "Alla har inte samma chans. Bara de som läser tidningen och vill rösta deltar."}, {"txt": "Det är de som själva väljer att svara som deltar", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Stickprovet är alltid för stort",
+        "ratt": false,
+        "kommentar": "Problemet är vilka som svarar, inte hur många."
+      },
+      {
+        "txt": "Omröstningar på webben är alltid exakta",
+        "ratt": false,
+        "kommentar": "Webbomröstningar är inte exakta. De som röstar har själva valt att delta."
+      },
+      {
+        "txt": "Alla i befolkningen har samma chans att delta",
+        "ratt": false,
+        "kommentar": "Alla har inte samma chans. Bara de som läser tidningen och vill rösta deltar."
+      },
+      {
+        "txt": "Det är de som själva väljer att svara som deltar",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.525",
@@ -113945,8 +114432,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Varför används ofta stickprov i stället för totalundersökningar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Att undersöka alla är ofta dyrt och tidskrävande.</p></li><li><p>Ett bra stickprov kan ge tillräckligt säkra svar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är billigare och går snabbare.</p></div></div>",
+    "t": "<p>Inför ett val frågar ett opinionsinstitut 2 000 personer vilket parti de tänker rösta på, i stället för att fråga alla röstberättigade. Varför gör man så?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att fråga alla röstberättigade tar för lång tid</p><p>Det är miljontals personer.</p></li><li><p class=\"facit-rubrik\">Ett bra stickprov räcker</p><p>2 000 slumpvis valda personer ger en ungefärlig bild till en liten del av kostnaden. Resultatet blir inte exakt detsamma som om alla tillfrågades.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är billigare och går snabbare</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -113958,14 +114445,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>Hur många röstberättigade finns i Sverige? Vad skulle det kosta att fråga alla?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Det är billigare och går snabbare", "ratt": true}, {"txt": "Stickprov kräver inga beräkningar", "ratt": false, "kommentar": "Stickprov kräver också beräkningar."}, {"txt": "Totalundersökningar är förbjudna", "ratt": false, "kommentar": "Totalundersökningar är tillåtna, till exempel en folkräkning."}, {"txt": "Stickprov ger alltid exakt samma resultat som en totalundersökning", "ratt": false, "kommentar": "Ett stickprov ger ungefär samma resultat, men inte alltid exakt samma."}]
+    "alternativ": [
+      {
+        "txt": "Det är billigare och går snabbare",
+        "ratt": true
+      },
+      {
+        "txt": "Stickprov kräver inga beräkningar",
+        "ratt": false,
+        "kommentar": "Stickprov kräver också beräkningar."
+      },
+      {
+        "txt": "Totalundersökningar är förbjudna",
+        "ratt": false,
+        "kommentar": "Totalundersökningar är tillåtna, till exempel en folkräkning."
+      },
+      {
+        "txt": "Stickprov ger alltid exakt samma resultat som en totalundersökning",
+        "ratt": false,
+        "kommentar": "Ett stickprov ger ungefär samma resultat, men inte alltid exakt samma."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.526",
@@ -113978,8 +114486,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kommun vill undersöka motionsvanorna hos alla invånare, men frågar bara besökare på ett gym. Vilket problem finns?</p>",
-    "s": "<div class=\"facit-v2\"><p>Gymbesökare kan motionera mer än invånarna i genomsnitt. Därför kan undersökningen överskatta hur mycket kommuninvånarna motionerar.</p><p><strong>Svar: Urvalet är inte representativt för hela befolkningen.</strong></p></div>",
+    "t": "<p>En kommun vill veta hur mycket invånarna läser böcker, men frågar bara besökare på kommunens bibliotek. Vilket problem finns?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Biblioteksbesökare läser redan mycket</p><p>De liknar inte befolkningen i det som undersöks.</p></li><li><p class=\"facit-rubrik\">Urvalet är inte representativt</p><p>Undersökningen visar troligen att invånarna läser mer än de gör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalet är inte representativt för hela befolkningen</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -113990,14 +114498,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>Läser personer på ett bibliotek lika mycket som andra?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Inget problem finns", "ratt": false, "kommentar": "Gymbesökare motionerar troligen mer än andra invånare. Det är ett problem."}, {"txt": "Gymbesökare kan inte svara på enkäter", "ratt": false, "kommentar": "Gymbesökare kan svara på enkäter. Problemet är att de inte liknar alla invånare."}, {"txt": "Stickprovet är för slumpmässigt", "ratt": false, "kommentar": "Urvalet är inte slumpmässigt alls. Bara gymbesökare kan väljas."}, {"txt": "Urvalet är inte representativt för hela befolkningen", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Inget problem finns",
+        "ratt": false,
+        "kommentar": "Biblioteksbesökare läser troligen mer än andra. Det är ett problem."
+      },
+      {
+        "txt": "Biblioteksbesökare kan inte svara på enkäter",
+        "ratt": false,
+        "kommentar": "De kan svara på enkäter. Problemet är att de inte liknar alla."
+      },
+      {
+        "txt": "Stickprovet är för slumpmässigt",
+        "ratt": false,
+        "kommentar": "Urvalet är inte slumpmässigt alls. Bara biblioteksbesökare kan väljas."
+      },
+      {
+        "txt": "Urvalet är inte representativt för hela befolkningen",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.527",
@@ -114011,7 +114540,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad betyder det att ett stickprov är representativt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett representativt stickprov speglar populationens sammansättning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att det liknar populationen i viktiga avseenden.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Representativt: stickprovet liknar populationen</p><p>Fördelningen av till exempel ålder, kön och boendeort är ungefär densamma som i hela populationen.</p></li><li><p class=\"facit-rubrik\">Storleken räcker inte</p><p>Ett stort stickprov kan ändå vara snedvridet om fel personer väljs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att det liknar populationen i viktiga avseenden</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -114022,14 +114551,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>Vad ska ett stickprov likna för att resultatet ska gå att överföra till alla?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Att alla svarade ja", "ratt": false, "kommentar": "Hur personerna svarar har inget med representativitet att göra."}, {"txt": "Att det bara innehåller experter", "ratt": false, "kommentar": "Ett representativt stickprov liknar hela populationen, inte bara experter."}, {"txt": "Att det liknar populationen i viktiga avseenden", "ratt": true}, {"txt": "Att det är mycket stort", "ratt": false, "kommentar": "Ett stort stickprov kan ändå vara snedvridet om fel personer väljs."}]
+    "alternativ": [
+      {
+        "txt": "Att alla svarade ja",
+        "ratt": false,
+        "kommentar": "Hur personerna svarar har inget med representativitet att göra."
+      },
+      {
+        "txt": "Att det bara innehåller experter",
+        "ratt": false,
+        "kommentar": "Ett representativt stickprov liknar hela populationen, inte bara experter."
+      },
+      {
+        "txt": "Att det liknar populationen i viktiga avseenden",
+        "ratt": true
+      },
+      {
+        "txt": "Att det är mycket stort",
+        "ratt": false,
+        "kommentar": "Ett stort stickprov kan ändå vara snedvridet om fel personer väljs."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.528",
@@ -114043,7 +114593,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett företag vill undersöka kundnöjdhet och har ett register med 8 000 kunder. Vilken metod ger ett obundet slumpmässigt urval av 400 kunder?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slumpning ur hela registret ger alla samma chans att väljas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Låta en dator slumpa 400 kunder ur hela registret.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Obundet slumpmässigt urval: alla har samma chans att väljas</p><p>Om en dator slumpar ur hela registret har alla 8 000 kunder samma chans.</p></li><li><p class=\"facit-rubrik\">De andra metoderna gynnar vissa kunder</p><p>De som ringer först, de senaste och de i en viss stad har större chans än andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Låta en dator slumpa 400 kunder ur hela registret</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -114054,14 +114604,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>I vilken metod har alla 8 000 kunder samma chans att komma med?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Fråga de 400 kunder som ringer först", "ratt": false, "kommentar": "De som ringer först är ett bekvämlighetsurval."}, {"txt": "Låta en dator slumpa 400 kunder ur hela registret", "ratt": true}, {"txt": "Välja de 400 senaste kunderna", "ratt": false, "kommentar": "De senaste kunderna kan skilja sig från övriga kunder. Alla har inte samma chans att väljas."}, {"txt": "Välja 400 kunder från samma stad", "ratt": false, "kommentar": "Kunder från en enda stad är inte representativa för alla kunder."}]
+    "alternativ": [
+      {
+        "txt": "Fråga de 400 kunder som ringer först",
+        "ratt": false,
+        "kommentar": "De som ringer först är ett bekvämlighetsurval."
+      },
+      {
+        "txt": "Låta en dator slumpa 400 kunder ur hela registret",
+        "ratt": true
+      },
+      {
+        "txt": "Välja de 400 senaste kunderna",
+        "ratt": false,
+        "kommentar": "De senaste kunderna kan skilja sig från övriga kunder. Alla har inte samma chans att väljas."
+      },
+      {
+        "txt": "Välja 400 kunder från samma stad",
+        "ratt": false,
+        "kommentar": "Kunder från en enda stad är inte representativa för alla kunder."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.529",
@@ -114074,8 +114645,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en enkät till 1 000 personer svarade 620. Vad kallas de 380 som inte svarade?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bortfall: de som valts ut men inte svarar</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bortfall</p></div>",
+    "t": "<p>En kommun skickar en enkät om parkeringen till 1 000 bilägare. 620 svarar. Vad kallas de 380 som inte svarade?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bortfall: utvalda som inte svarar</p><div class=\"facit-matte\">\\[1\\,000-620=380\\text{ bilägare}\\]</div><p>Bilägarna valdes ut men lämnade inget svar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bortfall</p></div>",
     "familj": "Känna igen urvalsmetoder",
     "geogebra": false,
     "miniräknare": true,
@@ -114086,14 +114657,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Populationen är hela gruppen man vill veta något om. Stickprovet är de som faktiskt undersöks.</p>",
+    "ledtrad": "<p>De 380 valdes ut men svarade inte. Vad kallas det?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Urval och urvalsmetoder"
     ],
-    "alternativ": [{"txt": "Bortfall", "ratt": true}, {"txt": "Kontrollgrupp", "ratt": false, "kommentar": "En kontrollgrupp är en grupp som jämförs med en annan i ett försök."}, {"txt": "Stratum", "ratt": false, "kommentar": "Ett stratum är en av grupperna vid stratifierat urval."}, {"txt": "Population", "ratt": false, "kommentar": "Populationen är hela gruppen man vill uttala sig om."}]
+    "alternativ": [
+      {
+        "txt": "Bortfall",
+        "ratt": true
+      },
+      {
+        "txt": "Kontrollgrupp",
+        "ratt": false,
+        "kommentar": "En kontrollgrupp är en grupp som jämförs med en annan i ett försök."
+      },
+      {
+        "txt": "Stratum",
+        "ratt": false,
+        "kommentar": "Ett stratum är en av grupperna vid stratifierat urval."
+      },
+      {
+        "txt": "Population",
+        "ratt": false,
+        "kommentar": "Populationen är hela gruppen man vill uttala sig om."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.530",
@@ -115332,7 +115924,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En elevkår vill veta vad skolans 900 elever tycker om skolmaten. De frågar de 40 första eleverna i matkön en tisdag. Vilket är det största problemet med urvalet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De som står först i kön en viss dag är inte slumpmässigt valda.</p></li><li><p>Elever som sällan äter i matsalen kommer inte med alls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalet är inte slumpmässigt och missar elever som inte äter i matsalen.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilka kan inte komma med i urvalet?</p><p>Elever som sällan äter i matsalen eller kommer sent till lunchen.</p></li><li><p class=\"facit-rubrik\">Urvalet är inte slumpmässigt</p><p>De som står först i kön är ett bekvämlighetsurval.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalet är inte slumpmässigt och missar elever som inte äter i matsalen.</p></div>",
     "familj": "Bedöma urval och representativitet",
     "geogebra": false,
     "miniräknare": true,
@@ -115347,7 +115939,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Urvalet är för stort.", "ratt": false, "kommentar": "Problemet är vilka som tillfrågas, inte hur många."}, {"txt": "Man borde ha frågat en onsdag.", "ratt": false, "kommentar": "Veckodagen är inte huvudproblemet. Det är att urvalet inte är slumpmässigt."}, {"txt": "Urvalet är inte slumpmässigt och missar elever som inte äter i matsalen.", "ratt": true}, {"txt": "40 är ett udda antal.", "ratt": false, "kommentar": "Om antalet är udda eller jämnt spelar ingen roll."}]
+    "alternativ": [
+      {
+        "txt": "Urvalet är för stort.",
+        "ratt": false,
+        "kommentar": "Problemet är vilka som tillfrågas, inte hur många."
+      },
+      {
+        "txt": "Man borde ha frågat en onsdag.",
+        "ratt": false,
+        "kommentar": "Veckodagen är inte huvudproblemet. Det är att urvalet inte är slumpmässigt."
+      },
+      {
+        "txt": "Urvalet är inte slumpmässigt och missar elever som inte äter i matsalen.",
+        "ratt": true
+      },
+      {
+        "txt": "40 är ett udda antal.",
+        "ratt": false,
+        "kommentar": "Om antalet är udda eller jämnt spelar ingen roll."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.564",
@@ -115361,7 +115974,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En radiokanal ber lyssnarna ringa in och säga vad de tycker om en ny motorväg. Vad är problemet med urvalet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är ett självselekterat urval.</p></li><li><p>De som har starka åsikter ringer oftare än andra, så resultatet blir inte representativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De som ringer in har ofta starka åsikter, så urvalet blir skevt.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Självurval: deltagarna väljer själva att svara</p><p>Lyssnarna väljer själva om de ska ringa.</p></li><li><p class=\"facit-rubrik\">De med starka åsikter ringer oftare</p><p>Fler samtal hjälper inte, eftersom det är samma slags personer som ringer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De som ringer in har ofta starka åsikter, så urvalet blir skevt.</p></div>",
     "familj": "Bedöma urval och representativitet",
     "geogebra": false,
     "miniräknare": true,
@@ -115376,7 +115989,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "De som ringer in har ofta starka åsikter, så urvalet blir skevt.", "ratt": true}, {"txt": "Telefonsamtal är dyra.", "ratt": false, "kommentar": "Kostnaden påverkar inte om resultatet blir rättvisande."}, {"txt": "Det blir för många svar.", "ratt": false, "kommentar": "Problemet är vilka som ringer in, inte hur många."}, {"txt": "Det finns inget problem om tillräckligt många ringer.", "ratt": false, "kommentar": "Fler samtal hjälper inte när det främst är de med starka åsikter som ringer."}]
+    "alternativ": [
+      {
+        "txt": "De som ringer in har ofta starka åsikter, så urvalet blir skevt.",
+        "ratt": true
+      },
+      {
+        "txt": "Telefonsamtal är dyra.",
+        "ratt": false,
+        "kommentar": "Kostnaden påverkar inte om resultatet blir rättvisande."
+      },
+      {
+        "txt": "Det blir för många svar.",
+        "ratt": false,
+        "kommentar": "Problemet är vilka som ringer in, inte hur många."
+      },
+      {
+        "txt": "Det finns inget problem om tillräckligt många ringer.",
+        "ratt": false,
+        "kommentar": "Fler samtal hjälper inte när det främst är de med starka åsikter som ringer."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.565",
@@ -115390,7 +116024,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För att undersöka medelinkomsten i en kommun frågar man 200 personer på kommunens golfklubb. Golfklubbens medlemmar har i genomsnitt högre inkomster än kommuninvånarna som helhet. Hur påverkas resultatet troligen?</p>",
-    "s": "<div class=\"facit-v2\"><p>Urvalet tas ur en grupp som enligt uppgiften har högre medelinkomst än hela kommunen. Uppskattningen blir därför troligen för hög.</p><p><strong>Svar: Medelinkomsten blir troligen för hög.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Golfklubbens medlemmar tjänar mer än genomsnittet</p><p>Det står i uppgiften.</p></li><li><p class=\"facit-rubrik\">Resultatet blir för högt</p><p>Ett urval med för många höginkomsttagare ger en för hög medelinkomst. Att urvalet är stort ändrar inte det.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Medelinkomsten blir troligen för hög.</p></div>",
     "familj": "Bedöma urval och representativitet",
     "geogebra": false,
     "miniräknare": true,
@@ -115405,7 +116039,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Det blir rätt eftersom 200 är ett stort urval.", "ratt": false, "kommentar": "Ett stort urval blir ändå snedvridet om fel personer tillfrågas."}, {"txt": "Medelinkomsten blir troligen för hög.", "ratt": true}, {"txt": "Medelinkomsten blir troligen för låg.", "ratt": false, "kommentar": "Golfklubbens medlemmar tjänar mer än genomsnittet, så resultatet blir för högt, inte för lågt."}, {"txt": "Det går inte att säga något om resultatet.", "ratt": false, "kommentar": "Vi vet att medlemmarna tjänar mer än genomsnittet, så resultatet blir troligen för högt."}]
+    "alternativ": [
+      {
+        "txt": "Det blir rätt eftersom 200 är ett stort urval.",
+        "ratt": false,
+        "kommentar": "Ett stort urval blir ändå snedvridet om fel personer tillfrågas."
+      },
+      {
+        "txt": "Medelinkomsten blir troligen för hög.",
+        "ratt": true
+      },
+      {
+        "txt": "Medelinkomsten blir troligen för låg.",
+        "ratt": false,
+        "kommentar": "Golfklubbens medlemmar tjänar mer än genomsnittet, så resultatet blir för högt, inte för lågt."
+      },
+      {
+        "txt": "Det går inte att säga något om resultatet.",
+        "ratt": false,
+        "kommentar": "Vi vet att medlemmarna tjänar mer än genomsnittet, så resultatet blir troligen för högt."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.566",
@@ -115419,7 +116074,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket urval ger bäst förutsättningar för en representativ undersökning av gymnasieelevers sömnvanor i en kommun?</p>",
-    "s": "<div class=\"facit-v2\"><p>Slumpning från alla skolor och program gör att viktiga elevgrupper kan komma med. Det ger bättre förutsättningar än att bara välja en klass, vänner eller frivilliga på sociala medier.</p><p><strong>Svar: Elever som lottas fram från alla skolor och program.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En klass, vänner och frivilliga ger skeva urval</p><p>De liknar inte kommunens alla gymnasieelever.</p></li><li><p class=\"facit-rubrik\">Obundet slumpmässigt urval: alla har samma chans att väljas</p><p>Elever som lottas från alla skolor och program kan komma från hela populationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elever som lottas fram från alla skolor och program</p></div>",
     "familj": "Bedöma urval och representativitet",
     "geogebra": false,
     "miniräknare": true,
@@ -115434,7 +116089,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Alla elever i en klass", "ratt": false, "kommentar": "En enda klass liknar inte alla elever i kommunen."}, {"txt": "De som svarar på ett inlägg i sociala medier", "ratt": false, "kommentar": "De som svarar på ett inlägg har själva valt att delta. Det ger självurval."}, {"txt": "Undersökarens vänner", "ratt": false, "kommentar": "Undersökarens vänner är ett bekvämlighetsurval."}, {"txt": "Elever som lottas fram från alla skolor och program", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Alla elever i en klass",
+        "ratt": false,
+        "kommentar": "En enda klass liknar inte alla elever i kommunen."
+      },
+      {
+        "txt": "De som svarar på ett inlägg i sociala medier",
+        "ratt": false,
+        "kommentar": "De som svarar på ett inlägg har själva valt att delta. Det ger självurval."
+      },
+      {
+        "txt": "Undersökarens vänner",
+        "ratt": false,
+        "kommentar": "Undersökarens vänner är ett bekvämlighetsurval."
+      },
+      {
+        "txt": "Elever som lottas fram från alla skolor och program",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.567",
@@ -115449,7 +116125,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En undersökning gjordes med ett skevt urval. Man funderar på att fråga tio gånger så många personer, men på samma sätt. Vilket påstående stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett större urval kan minska den slumpmässiga osäkerheten, men om fler tillfrågas på samma sneda sätt kan ett systematiskt fel kvarstå.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den slumpmässiga osäkerheten kan minska, men det systematiska felet kan finnas kvar.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler svar minskar den slumpmässiga osäkerheten</p><p>Slumpens inverkan jämnas ut när fler tillfrågas.</p></li><li><p class=\"facit-rubrik\">Det systematiska felet finns kvar</p><p>Om man frågar fler på samma sneda sätt får man fler svar från samma slags personer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den slumpmässiga osäkerheten kan minska, men det systematiska felet kan finnas kvar.</p></div>",
     "familj": "Bedöma urval och representativitet",
     "geogebra": false,
     "miniräknare": true,
@@ -115465,7 +116141,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "alternativ": [{"txt": "Resultatet blir representativt eftersom urvalet blir större.", "ratt": false, "kommentar": "Ett större urval blir inte automatiskt representativt om urvalssättet är snett."}, {"txt": "Både de slumpmässiga och de systematiska felen försvinner.", "ratt": false, "kommentar": "Systematiska fel kan kvarstå även när fler personer tillfrågas på samma sätt."}, {"txt": "Den slumpmässiga osäkerheten kan minska, men det systematiska felet kan finnas kvar.", "ratt": true}, {"txt": "Ett större urval gör alltid resultatet sämre.", "ratt": false, "kommentar": "Fler svar kan minska den slumpmässiga osäkerheten, även om snedvridningen kan finnas kvar."}]
+    "alternativ": [
+      {
+        "txt": "Resultatet blir representativt eftersom urvalet blir större.",
+        "ratt": false,
+        "kommentar": "Ett större urval blir inte automatiskt representativt om urvalssättet är snett."
+      },
+      {
+        "txt": "Både de slumpmässiga och de systematiska felen försvinner.",
+        "ratt": false,
+        "kommentar": "Systematiska fel kan kvarstå även när fler personer tillfrågas på samma sätt."
+      },
+      {
+        "txt": "Den slumpmässiga osäkerheten kan minska, men det systematiska felet kan finnas kvar.",
+        "ratt": true
+      },
+      {
+        "txt": "Ett större urval gör alltid resultatet sämre.",
+        "ratt": false,
+        "kommentar": "Fler svar kan minska den slumpmässiga osäkerheten, även om snedvridningen kan finnas kvar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.571",
@@ -115479,8 +116176,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "3/1/0",
     "t": "<p>En skola har 480 elever i åk 1, 420 i åk 2 och 300 i åk 3. Man gör ett stratifierat urval på 80 elever, där varje årskurs är representerad i proportion till sin storlek.</p><p><strong>a)</strong> Hur många elever väljs från varje årskurs?</p><p><strong>b)</strong> I urvalet svarar 62,5 % av eleverna i åk 1, 50 % i åk 2 och 30 % i åk 3 ja på en fråga. Uppskatta hur många procent av skolans alla elever som skulle svara ja.</p>",
-    "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2\"><p><strong>a)</strong> Skolan har 1 200 elever. Urvalet är 80/1200 = 1/15 av varje årskurs:</p>\\[480/15=32,\\quad420/15=28\\]\\[300/15=20.\\]<p><strong>b)</strong> Antalet ja-svar i urvalet är:</p>\\[32\\cdot0{,}625=20\\]\\[28\\cdot0{,}50=14,\\quad20\\cdot0{,}30=6.\\]<p>Totalt svarar 20 + 14 + 6 = 40 av 80 elever ja. Eftersom urvalet har samma årskursfördelning som skolan använder vi denna andel som uppskattning för hela skolan:</p>\\[\\frac{40}{80}\\cdot100=50{,}0\\,\\%.\\]<p>Att i stället ta medelvärdet av de tre procenttalen skulle ge 47,5 %. Då får årskurserna samma vikt trots att de är olika stora.</p><p><strong>Svar: a) 32, 28 och 20 elever. b) 50,0 %.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Hur stor del av skolan ingår i urvalet?</p><div class=\"facit-matte\">\\[\\frac{80}{480+420+300}=\\frac{80}{1\\,200}=\\frac1{15}\\]</div></li><li><p class=\"facit-rubrik\">a) Samma andel i varje årskurs</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{åk 1: }480/15=32\\\\&\\text{åk 2: }420/15=28\\\\&\\text{åk 3: }300/15=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">b) Antal ja-svar i varje årskurs</p><div class=\"facit-matte\">\\[\\begin{aligned}&32\\cdot0{,}625=20\\\\&28\\cdot0{,}50=14\\\\&20\\cdot0{,}30=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">b) Andel ja-svar i hela urvalet</p><div class=\"facit-matte\">\\[\\frac{20+14+6}{80}=\\frac{40}{80}=50\\,\\%\\]</div><p>Urvalet har samma fördelning som skolan, så andelen gäller för hela skolan.</p></li><li><p class=\"facit-rubrik\">Varför man inte tar medelvärdet av procenttalen</p><p>Medelvärdet av 62,5 %, 50 % och 30 % är 47,5 %. Då får den lilla årskurs 3 lika stor vikt som den stora årskurs 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 32, 28 och 20 elever, b) 50 %</p></div>",
     "familj": "Bedöma urval och representativitet",
     "formaga": [
       "problemlösning",
@@ -115504,7 +116200,7 @@ window.BANKMA1 = [
       0,
       0,
       0,
-      0.05
+      1e-09
     ],
     "svarEtiketter": [
       "Åk 1",
@@ -115524,7 +116220,8 @@ window.BANKMA1 = [
       "",
       "",
       "%"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.01",

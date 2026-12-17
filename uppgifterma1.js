@@ -80937,7 +80937,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Punkterna är \\(P=(-2,4)\\) och \\(Q=(5,1)\\). Bestäm vektorn \\(\\overrightarrow{PQ}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från P till Q ändras x-koordinaten med \\(5-(-2)=7\\) och y-koordinaten med \\(1-4=-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overrightarrow{PQ}=(7,-3)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn går från P till Q: \\(\\overrightarrow{PQ}=(x_Q-x_P,\\ y_Q-y_P)\\)</p><div class=\"facit-matte\">\\[\\overrightarrow{PQ}=(5-(-2),\\ 1-4)=(7,\\ -3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: gå från P</p><p>7 steg åt höger och 3 steg nedåt från \\((-2,\\ 4)\\) ger \\((5,\\ 1)\\), alltså Q.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overrightarrow{PQ}=(7,\\,-3)\\)</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": false,
@@ -80967,7 +80967,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.06",
@@ -81452,7 +81453,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Punkten \\(P=(x,0)\\) ligger på x-axeln och ska ligga lika långt från \\(A=(-2,5)\\) som från \\(B=(6,1)\\). Bestäm \\(x\\).</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">-4</text><line x1=\"77.8\" y1=\"22\" x2=\"77.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"77.8\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">-3</text><line x1=\"107.7\" y1=\"22\" x2=\"107.7\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"107.7\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">-2</text><line x1=\"137.5\" y1=\"22\" x2=\"137.5\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"137.5\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">-1</text><line x1=\"167.3\" y1=\"22\" x2=\"167.3\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"197.2\" y1=\"22\" x2=\"197.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"197.2\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">1</text><line x1=\"227.0\" y1=\"22\" x2=\"227.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"227.0\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">2</text><line x1=\"256.8\" y1=\"22\" x2=\"256.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"256.8\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">3</text><line x1=\"286.7\" y1=\"22\" x2=\"286.7\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"286.7\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">4</text><line x1=\"316.5\" y1=\"22\" x2=\"316.5\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"316.5\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">5</text><line x1=\"346.3\" y1=\"22\" x2=\"346.3\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"346.3\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">6</text><line x1=\"376.2\" y1=\"22\" x2=\"376.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"376.2\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">7</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"246.9\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">8</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"159.3\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">-2</text><line x1=\"48\" y1=\"258.4\" x2=\"406\" y2=\"258.4\" stroke=\"#E8E7EA\"/><text x=\"159.3\" y=\"261.4\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">-1</text><line x1=\"48\" y1=\"228.9\" x2=\"406\" y2=\"228.9\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"199.3\" x2=\"406\" y2=\"199.3\" stroke=\"#E8E7EA\"/><text x=\"159.3\" y=\"202.3\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">1</text><line x1=\"48\" y1=\"169.8\" x2=\"406\" y2=\"169.8\" stroke=\"#E8E7EA\"/><text x=\"159.3\" y=\"172.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">2</text><line x1=\"48\" y1=\"140.2\" x2=\"406\" y2=\"140.2\" stroke=\"#E8E7EA\"/><text x=\"159.3\" y=\"143.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">3</text><line x1=\"48\" y1=\"110.7\" x2=\"406\" y2=\"110.7\" stroke=\"#E8E7EA\"/><text x=\"159.3\" y=\"113.7\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">4</text><line x1=\"48\" y1=\"81.1\" x2=\"406\" y2=\"81.1\" stroke=\"#E8E7EA\"/><text x=\"159.3\" y=\"84.1\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">5</text><line x1=\"48\" y1=\"51.6\" x2=\"406\" y2=\"51.6\" stroke=\"#E8E7EA\"/><text x=\"159.3\" y=\"54.6\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">6</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"159.3\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">7</text><line x1=\"48\" y1=\"228.9\" x2=\"406\" y2=\"228.9\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"167.3\" y1=\"288\" x2=\"167.3\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><circle cx=\"107.7\" cy=\"81.1\" r=\"4.2\" fill=\"#B43123\"/><text x=\"114.7\" y=\"74.1\" font-family=\"monospace\" font-size=\"13.75\">A</text><circle cx=\"346.3\" cy=\"199.3\" r=\"4.2\" fill=\"#B43123\"/><text x=\"353.3\" y=\"192.3\" font-family=\"monospace\" font-size=\"13.75\">B</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">P ska ligga lika långt från A och B</p><div class=\"facit-matte\">\\[(x+2)^2+5^2=(x-6)^2+1^2\\]</div></li><li><p class=\"facit-rubrik\">Utveckla och förenkla</p><div class=\"facit-matte\">\\[x^2+4x+29=x^2-12x+37\\quad\\Rightarrow\\quad16x=8\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln i kvadrat: \\(d^2=(x_2-x_1)^2+(y_2-y_1)^2\\)</p><p>P ska ligga lika långt från A och B, så \\(PA^2=PB^2\\). Med kvadraterna slipper du rötterna.</p><div class=\"facit-matte\">\\[(x+2)^2+5^2=(x-6)^2+1^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera parenteserna: \\(x^2\\) finns i båda leden och tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2+4x+29=x^2-12x+37\\\\&4x+29=-12x+37\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samla x-termerna i vänsterledet</p><div class=\"facit-matte\">\\[\\begin{aligned}&16x=8\\\\&x=0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: lika långt till A och B</p><div class=\"facit-matte\">\\[\\begin{aligned}&PA^2=2{,}5^2+5^2=31{,}25\\\\&PB^2=5{,}5^2+1^2=31{,}25\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}5\\)</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -81471,7 +81472,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.20",
@@ -81483,24 +81485,26 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Punkten \\(P\\) har koordinaterna \\((-4,-3)\\). Hur långt är det från origo till \\(P\\)?</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"158.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-6</text><line x1=\"87.8\" y1=\"22\" x2=\"87.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"87.8\" y=\"158.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-5</text><line x1=\"127.6\" y1=\"22\" x2=\"127.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"127.6\" y=\"158.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-4</text><line x1=\"167.3\" y1=\"22\" x2=\"167.3\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"167.3\" y=\"158.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-3</text><line x1=\"207.1\" y1=\"22\" x2=\"207.1\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"207.1\" y=\"158.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"246.9\" y1=\"22\" x2=\"246.9\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"246.9\" y=\"158.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"286.7\" y1=\"22\" x2=\"286.7\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"326.4\" y1=\"22\" x2=\"326.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"326.4\" y=\"158.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"366.2\" y1=\"22\" x2=\"366.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"366.2\" y=\"158.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"158.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"278.7\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-5</text><line x1=\"48\" y1=\"258.4\" x2=\"406\" y2=\"258.4\" stroke=\"#E8E7EA\"/><text x=\"278.7\" y=\"261.4\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-4</text><line x1=\"48\" y1=\"228.9\" x2=\"406\" y2=\"228.9\" stroke=\"#E8E7EA\"/><text x=\"278.7\" y=\"231.9\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-3</text><line x1=\"48\" y1=\"199.3\" x2=\"406\" y2=\"199.3\" stroke=\"#E8E7EA\"/><text x=\"278.7\" y=\"202.3\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"48\" y1=\"169.8\" x2=\"406\" y2=\"169.8\" stroke=\"#E8E7EA\"/><text x=\"278.7\" y=\"172.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"48\" y1=\"140.2\" x2=\"406\" y2=\"140.2\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"110.7\" x2=\"406\" y2=\"110.7\" stroke=\"#E8E7EA\"/><text x=\"278.7\" y=\"113.7\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48\" y1=\"81.1\" x2=\"406\" y2=\"81.1\" stroke=\"#E8E7EA\"/><text x=\"278.7\" y=\"84.1\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48\" y1=\"51.6\" x2=\"406\" y2=\"51.6\" stroke=\"#E8E7EA\"/><text x=\"278.7\" y=\"54.6\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"278.7\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"140.2\" x2=\"406\" y2=\"140.2\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"286.7\" y1=\"288\" x2=\"286.7\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"286.7\" y1=\"140.2\" x2=\"127.6\" y2=\"228.9\" stroke=\"#315F91\" stroke-width=\"2.4\"/><circle cx=\"127.6\" cy=\"228.9\" r=\"4.2\" fill=\"#B43123\"/><text x=\"134.6\" y=\"221.9\" font-family=\"monospace\" font-size=\"16.5\">P</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Avståndet från origo till punkten \\(P=(-4,-3)\\) kan ses som hypotenusan i en rätvinklig triangel.</p></li><li><p>De vågräta och lodräta kateterna har längderna 4 och 3.</p></li></ol><span class=\"fig\"><svg width=\"380\" height=\"250\" viewBox=\"0 0 380 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Punkt P(-4,-3) och en hjälptriangel till origo\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"190\" y1=\"28\" x2=\"190\" y2=\"222\" stroke=\"#777\" stroke-width=\"1.5\"/><line x1=\"28\" y1=\"125\" x2=\"352\" y2=\"125\" stroke=\"#777\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"125\" x2=\"86\" y2=\"125\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"86\" y1=\"125\" x2=\"86\" y2=\"185\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"190\" y1=\"125\" x2=\"86\" y2=\"185\" stroke=\"#2B6CB0\" stroke-width=\"4\"/><rect x=\"86\" y=\"125\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#777\" stroke-width=\"1.2\"/><circle cx=\"86\" cy=\"185\" r=\"4\" fill=\"#B43123\"/><text x=\"78\" y=\"202\" font-family=\"monospace\" font-size=\"13\">P</text><text x=\"136\" y=\"117\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13\">4</text><text x=\"101\" y=\"160\" font-family=\"monospace\" font-size=\"13\">3</text><text x=\"137\" y=\"157\" font-family=\"monospace\" font-size=\"13\" fill=\"#2B6CB0\">d</text><text x=\"194\" y=\"120\" font-family=\"monospace\" font-size=\"12\">O</text></svg></span><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[d=\\sqrt{4^2+3^2}=\\sqrt{16+9}=\\sqrt{25}=5\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: punkten ligger 5 enheter från origo.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet till origo är hypotenusan i en rätvinklig triangel</p><p>Från origo går man 4 steg åt vänster och 3 steg nedåt. Kateterna är 4 och 3, eftersom en längd aldrig är negativ.</p><span class=\"fig\"><svg width=\"380\" height=\"250\" viewBox=\"0 0 380 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Punkt P(-4,-3) och en hjälptriangel till origo\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"190\" y1=\"28\" x2=\"190\" y2=\"222\" stroke=\"#777\" stroke-width=\"1.5\"/><line x1=\"28\" y1=\"125\" x2=\"352\" y2=\"125\" stroke=\"#777\" stroke-width=\"1.5\"/><line x1=\"190\" y1=\"125\" x2=\"86\" y2=\"125\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"86\" y1=\"125\" x2=\"86\" y2=\"185\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"190\" y1=\"125\" x2=\"86\" y2=\"185\" stroke=\"#2B6CB0\" stroke-width=\"4\"/><rect x=\"86\" y=\"125\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#777\" stroke-width=\"1.2\"/><circle cx=\"86\" cy=\"185\" r=\"4\" fill=\"#B43123\"/><text x=\"78\" y=\"202\" font-family=\"monospace\" font-size=\"13\">P</text><text x=\"136\" y=\"117\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13\">4</text><text x=\"101\" y=\"160\" font-family=\"monospace\" font-size=\"13\">3</text><text x=\"137\" y=\"157\" font-family=\"monospace\" font-size=\"13\" fill=\"#2B6CB0\">d</text><text x=\"194\" y=\"120\" font-family=\"monospace\" font-size=\"12\">O</text></svg></span></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=4^2+3^2\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{16+9}=\\sqrt{25}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ligger 5 längdenheter från origo.</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "5",
-    "tolerans": null,
+    "rättSvar": 5,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Koordinaternas absoluta skillnader från origo är 4 och 3; de blir kateter.</p>",
+    "ledtrad": "<p>Rita en rätvinklig triangel från origo till P. Hur långa är kateterna?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.21",
@@ -81512,7 +81516,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>\\(A=(0,0)\\) och \\(B=(8,0)\\). Punkten \\(C=(4,y)\\) ska ligga 5 längdenheter från både A och B. Bestäm alla möjliga \\(y\\).</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">-2</text><line x1=\"77.8\" y1=\"22\" x2=\"77.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"77.8\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">-1</text><line x1=\"107.7\" y1=\"22\" x2=\"107.7\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"137.5\" y1=\"22\" x2=\"137.5\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"137.5\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">1</text><line x1=\"167.3\" y1=\"22\" x2=\"167.3\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"167.3\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">2</text><line x1=\"197.2\" y1=\"22\" x2=\"197.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"197.2\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">3</text><line x1=\"227.0\" y1=\"22\" x2=\"227.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"227.0\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">4</text><line x1=\"256.8\" y1=\"22\" x2=\"256.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"256.8\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">5</text><line x1=\"286.7\" y1=\"22\" x2=\"286.7\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"286.7\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">6</text><line x1=\"316.5\" y1=\"22\" x2=\"316.5\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"316.5\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">7</text><line x1=\"346.3\" y1=\"22\" x2=\"346.3\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"346.3\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">8</text><line x1=\"376.2\" y1=\"22\" x2=\"376.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"376.2\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">9</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"173.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"11.25\">10</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"99.7\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">-5</text><line x1=\"48\" y1=\"261.4\" x2=\"406\" y2=\"261.4\" stroke=\"#E8E7EA\"/><text x=\"99.7\" y=\"264.4\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">-4</text><line x1=\"48\" y1=\"234.8\" x2=\"406\" y2=\"234.8\" stroke=\"#E8E7EA\"/><text x=\"99.7\" y=\"237.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">-3</text><line x1=\"48\" y1=\"208.2\" x2=\"406\" y2=\"208.2\" stroke=\"#E8E7EA\"/><text x=\"99.7\" y=\"211.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">-2</text><line x1=\"48\" y1=\"181.6\" x2=\"406\" y2=\"181.6\" stroke=\"#E8E7EA\"/><text x=\"99.7\" y=\"184.6\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">-1</text><line x1=\"48\" y1=\"155.0\" x2=\"406\" y2=\"155.0\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"128.4\" x2=\"406\" y2=\"128.4\" stroke=\"#E8E7EA\"/><text x=\"99.7\" y=\"131.4\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">1</text><line x1=\"48\" y1=\"101.8\" x2=\"406\" y2=\"101.8\" stroke=\"#E8E7EA\"/><text x=\"99.7\" y=\"104.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">2</text><line x1=\"48\" y1=\"75.2\" x2=\"406\" y2=\"75.2\" stroke=\"#E8E7EA\"/><text x=\"99.7\" y=\"78.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">3</text><line x1=\"48\" y1=\"48.6\" x2=\"406\" y2=\"48.6\" stroke=\"#E8E7EA\"/><text x=\"99.7\" y=\"51.6\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">4</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"99.7\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.25\">5</text><line x1=\"48\" y1=\"155.0\" x2=\"406\" y2=\"155.0\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"107.7\" y1=\"288\" x2=\"107.7\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"107.7\" y1=\"155.0\" x2=\"227.0\" y2=\"75.2\" stroke=\"#315F91\" stroke-width=\"2.4\"/><line x1=\"346.3\" y1=\"155.0\" x2=\"227.0\" y2=\"75.2\" stroke=\"#315F91\" stroke-width=\"2.4\"/><line x1=\"107.7\" y1=\"155.0\" x2=\"227.0\" y2=\"234.8\" stroke=\"#315F91\" stroke-width=\"2.4\"/><line x1=\"346.3\" y1=\"155.0\" x2=\"227.0\" y2=\"234.8\" stroke=\"#315F91\" stroke-width=\"2.4\"/><circle cx=\"107.7\" cy=\"155.0\" r=\"4.2\" fill=\"#B43123\"/><text x=\"114.7\" y=\"148.0\" font-family=\"monospace\" font-size=\"13.75\">A</text><circle cx=\"346.3\" cy=\"155.0\" r=\"4.2\" fill=\"#B43123\"/><text x=\"353.3\" y=\"148.0\" font-family=\"monospace\" font-size=\"13.75\">B</text><circle cx=\"227.0\" cy=\"75.2\" r=\"4.2\" fill=\"#B43123\"/><text x=\"234.0\" y=\"68.2\" font-family=\"monospace\" font-size=\"13.75\">C₁</text><circle cx=\"227.0\" cy=\"234.8\" r=\"4.2\" fill=\"#B43123\"/><text x=\"234.0\" y=\"227.8\" font-family=\"monospace\" font-size=\"13.75\">C₂</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[(4-0)^2+y^2=5^2\\quad\\Rightarrow\\quad y^2=9\\]</div></li><li><p class=\"facit-rubrik\">Två lösningar</p><div class=\"facit-matte\">\\[y=\\pm3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\) eller \\(y=-3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C ligger på linjen x = 4, mitt emellan A och B</p><p>Varje punkt på linjen \\(x=4\\) ligger lika långt från A och B. Det räcker därför att kräva \\(CA=5\\).</p></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(CA^2=(4-0)^2+(y-0)^2=5^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&16+y^2=25\\\\&y^2=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två tal har kvadraten 9</p><div class=\"facit-matte\">\\[y=3\\quad\\text{eller}\\quad y=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\) eller \\(y=-3\\)</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -81538,7 +81542,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.22",
@@ -82226,13 +82231,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm avståndet mellan \\((-2,1)\\) och \\((4,9)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{(4-(-2))^2+(9-1)^2}=\\sqrt{36+64}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{(4-(-2))^2+(9-1)^2}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaderna 6 och 8 är kateter</p><div class=\"facit-matte\">\\[d=\\sqrt{36+64}=\\sqrt{100}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 längdenheter</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "10",
-    "tolerans": null,
+    "rättSvar": 10,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -82243,7 +82248,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.40",
@@ -83805,15 +83812,15 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Punkterna är \\(P=(-2,5)\\) och \\(Q=(4,1)\\). Bestäm koordinaterna för vektorn \\(\\overrightarrow{PQ}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[(4-(-2),\\ 1-5)=(6,\\ -4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ -4)\\)</p></div>",
+    "t": "<p>Punkterna är \\(P=(-2,\\ 5)\\) och \\(Q=(4,\\ 1)\\). Bestäm vektorn \\(\\overrightarrow{QP}\\), alltså vektorn som går från \\(Q\\) till \\(P\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn börjar i Q och slutar i P: \\(\\overrightarrow{QP}=(x_P-x_Q,\\ y_P-y_Q)\\)</p><div class=\"facit-matte\">\\[\\overrightarrow{QP}=(-2-4,\\ 5-1)=(-6,\\ 4)\\]</div></li><li><p class=\"facit-rubrik\">Jämför med vektorn åt andra hållet</p><p>\\(\\overrightarrow{PQ}=(6,\\ -4)\\). Vektorerna är lika långa men pekar åt motsatt håll, så båda tecknen byts.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\overrightarrow{QP}=(-6,\\,4)\\)</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      6,
-      -4
+      -6,
+      4
     ],
     "tolerans": [
       0,
@@ -83825,7 +83832,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "vektor",
-    "ledtrad": "<p>Beräkna Q−P komponent för komponent.</p>",
+    "ledtrad": "<p>Vektorn börjar i Q. Vilken punkt är då slutpunkt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -83836,7 +83843,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.82",
@@ -83847,14 +83855,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm avståndet mellan \\(A=(-2,1)\\) och \\(B=(4,1)\\).</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-4</text><line x1=\"83.8\" y1=\"22\" x2=\"83.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"83.8\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-3</text><line x1=\"119.6\" y1=\"22\" x2=\"119.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"155.4\" y1=\"22\" x2=\"155.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"155.4\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"191.2\" y1=\"22\" x2=\"191.2\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"227.0\" y1=\"22\" x2=\"227.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"227.0\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"262.8\" y1=\"22\" x2=\"262.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"262.8\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"298.6\" y1=\"22\" x2=\"298.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"298.6\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"334.4\" y1=\"22\" x2=\"334.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"334.4\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"370.2\" y1=\"22\" x2=\"370.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"370.2\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-3</text><line x1=\"48\" y1=\"254.8\" x2=\"406\" y2=\"254.8\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"257.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"48\" y1=\"221.5\" x2=\"406\" y2=\"221.5\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"224.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"48\" y1=\"188.2\" x2=\"406\" y2=\"188.2\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"155.0\" x2=\"406\" y2=\"155.0\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"158.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48\" y1=\"121.8\" x2=\"406\" y2=\"121.8\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"124.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48\" y1=\"88.5\" x2=\"406\" y2=\"88.5\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"91.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"55.2\" x2=\"406\" y2=\"55.2\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"58.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"48\" y1=\"188.2\" x2=\"406\" y2=\"188.2\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"191.2\" y1=\"288\" x2=\"191.2\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><circle cx=\"119.6\" cy=\"155.0\" r=\"4.2\" fill=\"#B43123\"/><text x=\"126.6\" y=\"148.0\" font-family=\"monospace\" font-size=\"16.5\">A</text><circle cx=\"334.4\" cy=\"155.0\" r=\"4.2\" fill=\"#B43123\"/><text x=\"341.4\" y=\"148.0\" font-family=\"monospace\" font-size=\"16.5\">B</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Avståndet blir skillnaden mellan \\(x\\)-värdena:</p></li><li><p>\\[4-(-2)=6\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: avståndet är 6.</strong></p></div>",
+    "t": "<p>Punkterna \\(A=(-2,1)\\) och \\(B=(4,1)\\) ligger på samma vågräta linje. Hur långt är det mellan dem?</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-4</text><line x1=\"83.8\" y1=\"22\" x2=\"83.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"83.8\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-3</text><line x1=\"119.6\" y1=\"22\" x2=\"119.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"155.4\" y1=\"22\" x2=\"155.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"155.4\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"191.2\" y1=\"22\" x2=\"191.2\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"227.0\" y1=\"22\" x2=\"227.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"227.0\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"262.8\" y1=\"22\" x2=\"262.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"262.8\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"298.6\" y1=\"22\" x2=\"298.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"298.6\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"334.4\" y1=\"22\" x2=\"334.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"334.4\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"370.2\" y1=\"22\" x2=\"370.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"370.2\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"206.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-3</text><line x1=\"48\" y1=\"254.8\" x2=\"406\" y2=\"254.8\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"257.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"48\" y1=\"221.5\" x2=\"406\" y2=\"221.5\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"224.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"48\" y1=\"188.2\" x2=\"406\" y2=\"188.2\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"155.0\" x2=\"406\" y2=\"155.0\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"158.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48\" y1=\"121.8\" x2=\"406\" y2=\"121.8\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"124.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48\" y1=\"88.5\" x2=\"406\" y2=\"88.5\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"91.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"55.2\" x2=\"406\" y2=\"55.2\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"58.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"183.2\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"48\" y1=\"188.2\" x2=\"406\" y2=\"188.2\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"191.2\" y1=\"288\" x2=\"191.2\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><circle cx=\"119.6\" cy=\"155.0\" r=\"4.2\" fill=\"#B43123\"/><text x=\"126.6\" y=\"148.0\" font-family=\"monospace\" font-size=\"16.5\">A</text><circle cx=\"334.4\" cy=\"155.0\" r=\"4.2\" fill=\"#B43123\"/><text x=\"341.4\" y=\"148.0\" font-family=\"monospace\" font-size=\"16.5\">B</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma y-koordinat: sträckan är vågrät</p><p>Avståndet är skillnaden mellan x-koordinaterna, den största minus den minsta.</p><div class=\"facit-matte\">\\[4-(-2)=4+2=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 6 längdenheter.</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "6",
-    "tolerans": null,
+    "rättSvar": 6,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -83865,7 +83873,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.83",
@@ -83877,7 +83887,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I parallellogrammen \\(ABCD\\) ligger hörnen i ordningen \\(A\\), \\(B\\), \\(C\\), \\(D\\). Tre av hörnen är \\(A=(1,-2)\\), \\(B=(7,1)\\) och \\(D=(-1,4)\\).</p><p>Vilka koordinater har hörnet \\(C=(x,y)\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I parallellogrammen gäller</p><div class=\"facit-matte\">\\[\\overrightarrow{BC}=\\overrightarrow{AD}\\].</div></div></li><li><div class=\"facit-matte\">\\[\\overrightarrow{AD}=(-1-1,4-(-2))=(-2,6)\\].</div></li><li><div class=\"facit-berakning\"><p>Därför är</p><div class=\"facit-matte\">\\[C=B+(-2,6)=(5,7)\\].</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motstående sidor är lika långa och parallella: \\(\\overrightarrow{BC}=\\overrightarrow{AD}\\)</p><p>Steget från B till C är samma som steget från A till D.</p></li><li><p class=\"facit-rubrik\">Steget från A till D: \\(\\overrightarrow{AD}=(x_D-x_A,\\ y_D-y_A)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{AD}=(-1-1,\\ 4-(-2))\\\\&=(-2,\\ 6)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ta samma steg från B</p><div class=\"facit-matte\">\\[C=(7-2,\\ 1+6)=(5,\\ 7)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: diagonalerna har samma mittpunkt</p><div class=\"facit-matte\">\\[\\begin{aligned}&M_{AC}=\\left(\\frac{1+5}{2},\\,\\frac{-2+7}{2}\\right)\\\\&=(3;\\ 2{,}5)\\\\&M_{BD}=\\left(\\frac{7-1}{2},\\,\\frac{1+4}{2}\\right)\\\\&=(3;\\ 2{,}5)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=(5,\\,7)\\)</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -83907,7 +83917,8 @@ window.BANKMA1 = [
     "svarFormat": "punkt",
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.84",
@@ -83919,13 +83930,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Punkterna \\(A=(1,2)\\), \\(B=(5,2)\\) och \\(C=(5,7)\\) bildar en rätvinklig triangel. Bestäm arean.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><p>Kateterna AB = 4 och BC = 5 går längs rutnätet.</p><div class=\"facit-matte\">\\[\\frac{4\\cdot5}{2}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 areaenheter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">AB är vågrät och BC lodrät, så de är kateter</p><div class=\"facit-matte\">\\[\\begin{aligned}&AB=5-1=4\\\\&BC=7-2=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\) med kateterna som bas och höjd</p><div class=\"facit-matte\">\\[A=\\frac{4\\cdot5}{2}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 areaenheter</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "10",
-    "tolerans": null,
+    "rättSvar": 10,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -83936,7 +83947,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.85",
@@ -83949,7 +83962,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>En triangel har hörnen \\(A=(-2,1)\\), \\(B=(2,5)\\) och \\(C=(6,1)\\). Vilket påstående om triangeln stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[AB^2=32\\],</div></li><li><p>\\(BC^2=32\\) och \\(AC^2=64\\).</p></li><li><p>Eftersom \\(32+32=64\\) är triangeln rätvinklig vid B.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Triangeln är rätvinklig vid B.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna i kvadrat: \\(d^2=(x_2-x_1)^2+(y_2-y_1)^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&AB^2=4^2+4^2=32\\\\&BC^2=4^2+(-4)^2=32\\\\&AC^2=8^2+0^2=64\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Omvändningen av Pythagoras sats: \\(AB^2+BC^2=AC^2\\)</p><p>\\(32+32=64\\). Då är vinkeln mitt emot den längsta sidan AC rät, alltså vinkeln vid B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Triangeln är rätvinklig vid B eftersom \\(AB^2+BC^2=AC^2\\).</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
@@ -83968,7 +83981,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
     ],
-    "alternativ": [{"txt": "Triangeln är rätvinklig vid B eftersom \\(AB^2+BC^2=AC^2\\).", "ratt": true}, {"txt": "Triangeln är rätvinklig vid A eftersom \\(AB=BC\\).", "ratt": false, "kommentar": "Den räta vinkeln ligger vid B. Att två sidor är lika långa visar inte att vinkeln är rät."}, {"txt": "Triangeln är inte rätvinklig eftersom ingen sida är parallell med en koordinataxel.", "ratt": false, "kommentar": "En rätvinklig triangel behöver inte ha sidor längs axlarna."}, {"txt": "Triangeln är inte rätvinklig eftersom AB och BC är lika långa.", "ratt": false, "kommentar": "Två lika långa sidor hindrar inte att vinkeln mellan dem är rät."}]
+    "alternativ": [
+      {
+        "txt": "Triangeln är rätvinklig vid B eftersom \\(AB^2+BC^2=AC^2\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Triangeln är rätvinklig vid A eftersom \\(AB=BC\\).",
+        "ratt": false,
+        "kommentar": "Den räta vinkeln ligger vid B. Att två sidor är lika långa visar inte att vinkeln är rät."
+      },
+      {
+        "txt": "Triangeln är inte rätvinklig eftersom ingen sida är parallell med en koordinataxel.",
+        "ratt": false,
+        "kommentar": "En rätvinklig triangel behöver inte ha sidor längs axlarna."
+      },
+      {
+        "txt": "Triangeln är inte rätvinklig eftersom AB och BC är lika långa.",
+        "ratt": false,
+        "kommentar": "Två lika långa sidor hindrar inte att vinkeln mellan dem är rät."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.86",
@@ -83980,13 +84014,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm avståndet mellan \\(A=(3,-2)\\) och \\(B=(3,5)\\).</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"209.3\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"87.8\" y1=\"22\" x2=\"87.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"87.8\" y=\"209.3\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"127.6\" y1=\"22\" x2=\"127.6\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"167.3\" y1=\"22\" x2=\"167.3\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"167.3\" y=\"209.3\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"207.1\" y1=\"22\" x2=\"207.1\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"207.1\" y=\"209.3\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"246.9\" y1=\"22\" x2=\"246.9\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"246.9\" y=\"209.3\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"286.7\" y1=\"22\" x2=\"286.7\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"286.7\" y=\"209.3\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"326.4\" y1=\"22\" x2=\"326.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"326.4\" y=\"209.3\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"366.2\" y1=\"22\" x2=\"366.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"366.2\" y=\"209.3\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"209.3\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-4</text><line x1=\"48\" y1=\"263.8\" x2=\"406\" y2=\"263.8\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"266.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-3</text><line x1=\"48\" y1=\"239.6\" x2=\"406\" y2=\"239.6\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"242.6\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"48\" y1=\"215.5\" x2=\"406\" y2=\"215.5\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"218.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"48\" y1=\"191.3\" x2=\"406\" y2=\"191.3\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"167.1\" x2=\"406\" y2=\"167.1\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"170.1\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48\" y1=\"142.9\" x2=\"406\" y2=\"142.9\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"145.9\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48\" y1=\"118.7\" x2=\"406\" y2=\"118.7\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"121.7\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"94.5\" x2=\"406\" y2=\"94.5\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"97.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"70.4\" x2=\"406\" y2=\"70.4\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"73.4\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"48\" y1=\"46.2\" x2=\"406\" y2=\"46.2\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"49.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"48\" y1=\"191.3\" x2=\"406\" y2=\"191.3\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"127.6\" y1=\"288\" x2=\"127.6\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><circle cx=\"246.9\" cy=\"239.6\" r=\"4.2\" fill=\"#B43123\"/><text x=\"253.9\" y=\"232.6\" font-family=\"monospace\" font-size=\"16.5\">A</text><circle cx=\"246.9\" cy=\"70.4\" r=\"4.2\" fill=\"#B43123\"/><text x=\"253.9\" y=\"63.4\" font-family=\"monospace\" font-size=\"16.5\">B</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Punkterna har samma x-koordinat.</p></li><li><p>Avståndet är därför bara skillnaden i y-led:</p><div class=\"facit-matte\">\\[|5-(-2)|=7\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma x-koordinat: sträckan är lodrät</p><p>Avståndet är skillnaden mellan y-koordinaterna. Räkna stegen från −2 upp till 5.</p><div class=\"facit-matte\">\\[5-(-2)=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Avståndet är 7 längdenheter.</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "7",
-    "tolerans": null,
+    "rättSvar": 7,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -83997,7 +84031,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.87",
@@ -84009,13 +84045,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Figuren visar \\(\\vec u=(4,2)\\) och \\(\\vec v=(1,5)\\).</p><span class=\"fig\"><svg width=\"380\" height=\"260\" viewBox=\"0 0 380 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"35\" y1=\"205\" x2=\"350\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><line x1=\"90\" y1=\"230\" x2=\"90\" y2=\"30\" stroke=\"#2B2527\" stroke-width=\"1.7\"/><line x1=\"90\" y1=\"205\" x2=\"202\" y2=\"149\" stroke=\"#B43123\" stroke-width=\"2.6\"/><polygon points=\"202.0,149.0 192.7,159.5 188.0,150.2\" fill=\"#B43123\"/><text x=\"208\" y=\"145\" font-family=\"monospace\" font-size=\"12\">u=(4,2)</text><line x1=\"90\" y1=\"205\" x2=\"118\" y2=\"65\" stroke=\"#2A5D9E\" stroke-width=\"2.6\"/><polygon points=\"118.0,65.0 120.5,78.8 110.4,76.7\" fill=\"#2A5D9E\"/><text x=\"124\" y=\"61\" font-family=\"monospace\" font-size=\"12\">v=(1,5)</text></svg></span><p>Bestäm vinkeln mellan vektorerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> För</p><div class=\"facit-matte\">\\[\\vec u=(4,2)\\]:</div></div></li><li><p>\\[\\tan\\alpha=\\frac24=0{,}5\\Rightarrow\\alpha\\approx26{,}6^\\circ\\]</p></li><li><div class=\"facit-berakning\"><p>För</p><div class=\"facit-matte\">\\[\\vec v=(1,5)\\]:</div></div></li><li><p>\\[\\tan\\beta=\\frac51=5\\Rightarrow\\beta\\approx78{,}7^\\circ\\]</p></li><li><p>Vinkeln mellan vektorerna blir</p></li><li><p>\\[\\beta-\\alpha\\approx78{,}7^\\circ-26{,}6^\\circ=52{,}1^\\circ\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: cirka 52,1°.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningen för \\(\\vec u\\) mot x-axeln: \\(\\tan\\alpha=\\frac{2}{4}\\)</p><div class=\"facit-matte\">\\[\\alpha=\\tan^{-1}0{,}5\\approx26{,}57^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Riktningen för \\(\\vec v\\) mot x-axeln: \\(\\tan\\beta=\\frac{5}{1}\\)</p><div class=\"facit-matte\">\\[\\beta=\\tan^{-1}5\\approx78{,}69^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln mellan vektorerna är skillnaden mellan riktningarna</p><div class=\"facit-matte\">\\[\\beta-\\alpha\\approx78{,}69^\\circ-26{,}57^\\circ\\approx52{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 52,1°</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "52.1",
-    "tolerans": 0.1,
+    "rättSvar": 52.1250163489018,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -84026,7 +84062,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.88",
@@ -84037,25 +84076,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm avståndet mellan \\((0,0)\\) och \\((3,4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{3^2+4^2}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "t": "<p>En robotgräsklippare kör rakt från laddstationen i origo till punkten \\((3,\\ 4)\\). Enheten i koordinatsystemet är meter. Hur långt kör den?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan är hypotenusan med kateterna 3 m och 4 m: \\(d=\\sqrt{x^2+y^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{3^2+4^2}\\\\&=\\sqrt{9+16}=\\sqrt{25}=5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kör 5 m.</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "5",
-    "tolerans": null,
+    "rättSvar": 5,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Från origo till (3,4) blir kateterna 3 och 4.</p>",
+    "ledtrad": "<p>Gräsklipparen kommer fram 3 m åt höger och 4 m uppåt. Vilken sträcka är hypotenusan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.89",
@@ -84067,24 +84109,26 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm avståndet mellan \\(A=(1,1)\\) och \\(B=(5,4)\\).</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"268.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"92.8\" y1=\"22\" x2=\"92.8\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"137.5\" y1=\"22\" x2=\"137.5\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"137.5\" y=\"268.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"182.2\" y1=\"22\" x2=\"182.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"182.2\" y=\"268.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"227.0\" y1=\"22\" x2=\"227.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"227.0\" y=\"268.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"271.8\" y1=\"22\" x2=\"271.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"271.8\" y=\"268.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"316.5\" y1=\"22\" x2=\"316.5\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"316.5\" y=\"268.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"361.2\" y1=\"22\" x2=\"361.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"361.2\" y=\"268.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"268.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"84.8\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"48\" y1=\"250.0\" x2=\"406\" y2=\"250.0\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"212.0\" x2=\"406\" y2=\"212.0\" stroke=\"#E8E7EA\"/><text x=\"84.8\" y=\"215.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48\" y1=\"174.0\" x2=\"406\" y2=\"174.0\" stroke=\"#E8E7EA\"/><text x=\"84.8\" y=\"177.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48\" y1=\"136.0\" x2=\"406\" y2=\"136.0\" stroke=\"#E8E7EA\"/><text x=\"84.8\" y=\"139.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"98.0\" x2=\"406\" y2=\"98.0\" stroke=\"#E8E7EA\"/><text x=\"84.8\" y=\"101.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"60.0\" x2=\"406\" y2=\"60.0\" stroke=\"#E8E7EA\"/><text x=\"84.8\" y=\"63.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"84.8\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"48\" y1=\"250.0\" x2=\"406\" y2=\"250.0\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"92.8\" y1=\"288\" x2=\"92.8\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"137.5\" y1=\"212.0\" x2=\"316.5\" y2=\"98.0\" stroke=\"#315F91\" stroke-width=\"2.4\"/><circle cx=\"137.5\" cy=\"212.0\" r=\"4.2\" fill=\"#B43123\"/><text x=\"144.5\" y=\"205.0\" font-family=\"monospace\" font-size=\"16.5\">A</text><circle cx=\"316.5\" cy=\"98.0\" r=\"4.2\" fill=\"#B43123\"/><text x=\"323.5\" y=\"91.0\" font-family=\"monospace\" font-size=\"16.5\">B</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{(5-1)^2+(4-1)^2}=\\sqrt{16+9}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita en rätvinklig triangel med AB som hypotenusa</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\Delta x=5-1=4\\\\&\\Delta y=4-1=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=(\\Delta x)^2+(\\Delta y)^2\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{16+9}=\\sqrt{25}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 längdenheter</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "5",
-    "tolerans": null,
+    "rättSvar": 5,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Skillnaderna mellan punkterna är 4 i x-led och 3 i y-led.</p>",
+    "ledtrad": "<p>Räkna rutorna: hur långt till höger om A och hur högt över A ligger B?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.90",
@@ -84096,7 +84140,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilka koordinater har mittpunkten på sträckan mellan \\(A=(1,2)\\) och \\(B=(5,8)\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mittpunktens koordinater är medelvärdet av ändpunkternas koordinater:</p><div class=\"facit-matte\">\\[M=((1+5)/2,(2+8)/2)=(3,5)\\].</div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\frac{x_1+x_2}{2},\\,\\frac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[M=\\left(\\frac{1+5}{2},\\,\\frac{2+8}{2}\\right)=(3,\\,5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: lika stora steg</p><p>Från A till M är steget \\((2,\\ 3)\\), och från M till B är det också \\((2,\\ 3)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\,5)\\)</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "geogebra": false,
     "miniräknare": false,
@@ -84122,7 +84166,8 @@ window.BANKMA1 = [
       "x",
       "y"
     ],
-    "svarFormat": "punkt"
+    "svarFormat": "punkt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.91",
@@ -87311,13 +87356,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Punkten \\(B=(x,1)\\) ligger 6 längdenheter till höger om \\(A=(2,1)\\). Vilket värde har \\(x\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma y-koordinat: avståndet är skillnaden i x</p><div class=\"facit-matte\">\\[x-2=6\\quad\\Rightarrow\\quad x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B ligger på samma vågräta linje som A</p><p>Att gå 6 längdenheter åt höger ökar x-koordinaten med 6. y-koordinaten är 1 hela tiden.</p><div class=\"facit-matte\">\\[x=2+6=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
-    "miniräknare": true,
+    "miniräknare": false,
     "svarstyp": "numeriskt",
     "rättSvar": 8,
-    "tolerans": null,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -87329,7 +87374,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.158",
@@ -88573,25 +88619,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Punkterna \\(A=(-1,2)\\), \\(B=(5,2)\\) och \\(C=(5,6)\\) bildar en rätvinklig triangel. Bestäm arean.</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-3</text><line x1=\"83.8\" y1=\"22\" x2=\"83.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"83.8\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"119.6\" y1=\"22\" x2=\"119.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"155.4\" y1=\"22\" x2=\"155.4\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"191.2\" y1=\"22\" x2=\"191.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"191.2\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"227.0\" y1=\"22\" x2=\"227.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"227.0\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"262.8\" y1=\"22\" x2=\"262.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"262.8\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"298.6\" y1=\"22\" x2=\"298.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"298.6\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"334.4\" y1=\"22\" x2=\"334.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"334.4\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"370.2\" y1=\"22\" x2=\"370.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"370.2\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"48\" y1=\"258.4\" x2=\"406\" y2=\"258.4\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"228.9\" x2=\"406\" y2=\"228.9\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"231.9\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48\" y1=\"199.3\" x2=\"406\" y2=\"199.3\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"202.3\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48\" y1=\"169.8\" x2=\"406\" y2=\"169.8\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"172.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"140.2\" x2=\"406\" y2=\"140.2\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"143.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"110.7\" x2=\"406\" y2=\"110.7\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"113.7\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"48\" y1=\"81.1\" x2=\"406\" y2=\"81.1\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"84.1\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"48\" y1=\"51.6\" x2=\"406\" y2=\"51.6\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"54.6\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">8</text><line x1=\"48\" y1=\"258.4\" x2=\"406\" y2=\"258.4\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"155.4\" y1=\"288\" x2=\"155.4\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"119.6\" y1=\"199.3\" x2=\"334.4\" y2=\"199.3\" stroke=\"#315F91\" stroke-width=\"2.4\"/><line x1=\"334.4\" y1=\"199.3\" x2=\"334.4\" y2=\"81.1\" stroke=\"#315F91\" stroke-width=\"2.4\"/><line x1=\"119.6\" y1=\"199.3\" x2=\"334.4\" y2=\"81.1\" stroke=\"#315F91\" stroke-width=\"2.4\"/><circle cx=\"119.6\" cy=\"199.3\" r=\"4.2\" fill=\"#B43123\"/><text x=\"126.6\" y=\"192.3\" font-family=\"monospace\" font-size=\"16.5\">A</text><circle cx=\"334.4\" cy=\"199.3\" r=\"4.2\" fill=\"#B43123\"/><text x=\"341.4\" y=\"192.3\" font-family=\"monospace\" font-size=\"16.5\">B</text><circle cx=\"334.4\" cy=\"81.1\" r=\"4.2\" fill=\"#B43123\"/><text x=\"341.4\" y=\"74.1\" font-family=\"monospace\" font-size=\"16.5\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><p>Kateterna AB = 6 och BC = 4 går längs rutnätet.</p><div class=\"facit-matte\">\\[\\frac{6\\cdot4}{2}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 areaenheter</p></div>",
+    "t": "<p>En rabatt har formen av en rätvinklig triangel. På en ritning med enheten meter har hörnen koordinaterna \\(A=(-1,2)\\), \\(B=(5,2)\\) och \\(C=(5,6)\\). Hur stor area har rabatten?</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-3</text><line x1=\"83.8\" y1=\"22\" x2=\"83.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"83.8\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"119.6\" y1=\"22\" x2=\"119.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"119.6\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"155.4\" y1=\"22\" x2=\"155.4\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"191.2\" y1=\"22\" x2=\"191.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"191.2\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"227.0\" y1=\"22\" x2=\"227.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"227.0\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"262.8\" y1=\"22\" x2=\"262.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"262.8\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"298.6\" y1=\"22\" x2=\"298.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"298.6\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"334.4\" y1=\"22\" x2=\"334.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"334.4\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"370.2\" y1=\"22\" x2=\"370.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"370.2\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"276.4\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"48\" y1=\"258.4\" x2=\"406\" y2=\"258.4\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"228.9\" x2=\"406\" y2=\"228.9\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"231.9\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48\" y1=\"199.3\" x2=\"406\" y2=\"199.3\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"202.3\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48\" y1=\"169.8\" x2=\"406\" y2=\"169.8\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"172.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"140.2\" x2=\"406\" y2=\"140.2\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"143.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"110.7\" x2=\"406\" y2=\"110.7\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"113.7\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"48\" y1=\"81.1\" x2=\"406\" y2=\"81.1\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"84.1\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"48\" y1=\"51.6\" x2=\"406\" y2=\"51.6\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"54.6\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"147.4\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">8</text><line x1=\"48\" y1=\"258.4\" x2=\"406\" y2=\"258.4\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"155.4\" y1=\"288\" x2=\"155.4\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"119.6\" y1=\"199.3\" x2=\"334.4\" y2=\"199.3\" stroke=\"#315F91\" stroke-width=\"2.4\"/><line x1=\"334.4\" y1=\"199.3\" x2=\"334.4\" y2=\"81.1\" stroke=\"#315F91\" stroke-width=\"2.4\"/><line x1=\"119.6\" y1=\"199.3\" x2=\"334.4\" y2=\"81.1\" stroke=\"#315F91\" stroke-width=\"2.4\"/><circle cx=\"119.6\" cy=\"199.3\" r=\"4.2\" fill=\"#B43123\"/><text x=\"126.6\" y=\"192.3\" font-family=\"monospace\" font-size=\"16.5\">A</text><circle cx=\"334.4\" cy=\"199.3\" r=\"4.2\" fill=\"#B43123\"/><text x=\"341.4\" y=\"192.3\" font-family=\"monospace\" font-size=\"16.5\">B</text><circle cx=\"334.4\" cy=\"81.1\" r=\"4.2\" fill=\"#B43123\"/><text x=\"341.4\" y=\"74.1\" font-family=\"monospace\" font-size=\"16.5\">C</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">AB är vågrät och BC lodrät, så de är kateter</p><div class=\"facit-matte\">\\[\\begin{aligned}&AB=5-(-1)=6\\\\&BC=6-2=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{6\\cdot4}{2}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rabatten är 12 m².</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "12",
-    "tolerans": null,
+    "rättSvar": 12,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>AB och BC är horisontell respektive lodrät katet. Bestäm deras längder från koordinaterna.</p>",
+    "ledtrad": "<p>Vilka två sidor går längs rutnätet? Hur långa är de i meter?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.189",
@@ -88736,13 +88785,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm omkretsen av triangeln med hörnen \\(A=(0,0)\\), \\(B=(6,0)\\) och \\(C=(6,8)\\).</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"261.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"83.8\" y1=\"22\" x2=\"83.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"83.8\" y=\"261.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"119.6\" y1=\"22\" x2=\"119.6\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"155.4\" y1=\"22\" x2=\"155.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"155.4\" y=\"261.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"191.2\" y1=\"22\" x2=\"191.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"191.2\" y=\"261.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"227.0\" y1=\"22\" x2=\"227.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"227.0\" y=\"261.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"262.8\" y1=\"22\" x2=\"262.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"262.8\" y=\"261.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"298.6\" y1=\"22\" x2=\"298.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"298.6\" y=\"261.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"334.4\" y1=\"22\" x2=\"334.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"334.4\" y=\"261.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"370.2\" y1=\"22\" x2=\"370.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"370.2\" y=\"261.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"261.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">8</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"48\" y1=\"265.8\" x2=\"406\" y2=\"265.8\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"268.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"48\" y1=\"243.7\" x2=\"406\" y2=\"243.7\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"221.5\" x2=\"406\" y2=\"221.5\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"224.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48\" y1=\"199.3\" x2=\"406\" y2=\"199.3\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"202.3\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48\" y1=\"177.2\" x2=\"406\" y2=\"177.2\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"180.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"155.0\" x2=\"406\" y2=\"155.0\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"158.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"132.8\" x2=\"406\" y2=\"132.8\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"135.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"48\" y1=\"110.7\" x2=\"406\" y2=\"110.7\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"113.7\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"48\" y1=\"88.5\" x2=\"406\" y2=\"88.5\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"91.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"48\" y1=\"66.3\" x2=\"406\" y2=\"66.3\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"69.3\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">8</text><line x1=\"48\" y1=\"44.2\" x2=\"406\" y2=\"44.2\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"47.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">9</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">10</text><line x1=\"48\" y1=\"243.7\" x2=\"406\" y2=\"243.7\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"119.6\" y1=\"288\" x2=\"119.6\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"119.6\" y1=\"243.7\" x2=\"334.4\" y2=\"243.7\" stroke=\"#315F91\" stroke-width=\"2.4\"/><line x1=\"334.4\" y1=\"243.7\" x2=\"334.4\" y2=\"66.3\" stroke=\"#315F91\" stroke-width=\"2.4\"/><line x1=\"119.6\" y1=\"243.7\" x2=\"334.4\" y2=\"66.3\" stroke=\"#315F91\" stroke-width=\"2.4\"/><circle cx=\"119.6\" cy=\"243.7\" r=\"4.2\" fill=\"#B43123\"/><text x=\"126.6\" y=\"236.7\" font-family=\"monospace\" font-size=\"16.5\">A</text><circle cx=\"334.4\" cy=\"243.7\" r=\"4.2\" fill=\"#B43123\"/><text x=\"341.4\" y=\"236.7\" font-family=\"monospace\" font-size=\"16.5\">B</text><circle cx=\"334.4\" cy=\"66.3\" r=\"4.2\" fill=\"#B43123\"/><text x=\"341.4\" y=\"59.3\" font-family=\"monospace\" font-size=\"16.5\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kateterna går längs axlarna</p><div class=\"facit-matte\">\\[AB=6,\\quad BC=8\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[AC=\\sqrt{6^2+8^2}=10\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen</p><div class=\"facit-matte\">\\[6+8+10=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 längdenheter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två sidor går längs rutnätet</p><div class=\"facit-matte\">\\[\\begin{aligned}&AB=6-0=6\\\\&BC=8-0=8\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Den tredje sidan med Pythagoras sats: \\(AC^2=AB^2+BC^2\\)</p><div class=\"facit-matte\">\\[AC=\\sqrt{6^2+8^2}=\\sqrt{100}=10\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen är summan av sidorna</p><div class=\"facit-matte\">\\[6+8+10=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 längdenheter</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "24",
-    "tolerans": null,
+    "rättSvar": 24,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -88753,7 +88802,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.194",
@@ -92331,26 +92382,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm avståndet mellan punkterna (1, 2) och (4, 6).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Skillnaderna i koordinater är Δx = 3 och</p><div class=\"facit-matte\">\\[\\Delta y=4\\]</div></div></li><li><div class=\"facit-matte\">\\[d=\\sqrt{3^2+4^2}=\\sqrt{25}=5\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>5</strong></p></div></div>",
+    "t": "<p>Bestäm avståndet mellan punkterna \\((2,\\ -1)\\) och \\((14,\\ 15)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Koordinaternas förändring ger kateterna</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\Delta x=14-2=12\\\\&\\Delta y=15-(-1)=16\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är hypotenusan: \\(d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{12^2+16^2}\\\\&=\\sqrt{144+256}=\\sqrt{400}=20\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 längdenheter</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 5,
-    "tolerans": 1e-09,
+    "rättSvar": 20,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet är hypotenusan i en rätvinklig triangel med kateterna Δx och Δy.</p>",
+    "ledtrad": "<p>Hur mycket ändras x och hur mycket ändras y mellan punkterna? Ändringarna är kateter.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.456",
@@ -92361,26 +92413,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm avståndet mellan punkterna (−2, 1) och (4, 9).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Skillnaderna i koordinater är Δx = 6 och</p><div class=\"facit-matte\">\\[\\Delta y=8\\]</div></div></li><li><div class=\"facit-matte\">\\[d=\\sqrt{6^2+8^2}=\\sqrt{100}=10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>10</strong></p></div></div>",
+    "t": "<p>Beräkna avståndet från punkten \\((-4,\\ -3)\\) till punkten \\((6,\\ 21)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaderna i x-led och y-led</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\Delta x=6-(-4)=10\\\\&\\Delta y=21-(-3)=24\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{10^2+24^2}\\\\&=\\sqrt{100+576}=\\sqrt{676}=26\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 längdenheter</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 10,
-    "tolerans": 1e-09,
+    "rättSvar": 26,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet är hypotenusan i en rätvinklig triangel med kateterna Δx och Δy.</p>",
+    "ledtrad": "<p>Räkna först ut skillnaden i x-led och i y-led. Minus ett negativt tal blir plus.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.457",
@@ -92391,26 +92444,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm avståndet mellan punkterna (0, 0) och (5, −12).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Skillnaderna i koordinater är Δx = 5 och</p><div class=\"facit-matte\">\\[\\Delta y=-12\\]</div></div></li><li><div class=\"facit-matte\">\\[d=\\sqrt{5^2+(-12)^2}=\\sqrt{169}=13\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>13</strong></p></div></div>",
+    "t": "<p>Hur långt från origo ligger punkten \\((5,\\ -12)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från origo är koordinaterna själva kateterna</p><p>Punkten ligger 5 steg åt höger och 12 steg nedåt. Kateterna är 5 och 12, eftersom en längd inte är negativ.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d=\\sqrt{x^2+y^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{5^2+(-12)^2}\\\\&=\\sqrt{25+144}=\\sqrt{169}=13\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ligger 13 längdenheter från origo.</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 13,
-    "tolerans": 1e-09,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet är hypotenusan i en rätvinklig triangel med kateterna Δx och Δy.</p>",
+    "ledtrad": "<p>Rita en triangel från origo. Vad blir \\((-12)^2\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.458",
@@ -92421,26 +92475,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm avståndet mellan punkterna (3, −1) och (−3, 7).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Skillnaderna i koordinater är Δx = −6 och</p><div class=\"facit-matte\">\\[\\Delta y=8\\]</div></div></li><li><div class=\"facit-matte\">\\[d=\\sqrt{(-6)^2+8^2}=\\sqrt{100}=10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>10</strong></p></div></div>",
+    "t": "<p>En sträcka går från \\((3,\\ -1)\\) till \\((-15,\\ 23)\\). Hur lång är sträckan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaderna i x-led och y-led</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\Delta x=-15-3=-18\\\\&\\Delta y=23-(-1)=24\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}\\)</p><p>Kvadraten tar bort minustecknet: \\((-18)^2=324\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{324+576}\\\\&=\\sqrt{900}=30\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 längdenheter</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
-    "miniräknare": false,
+    "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 10,
-    "tolerans": 1e-09,
+    "rättSvar": 30,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet är hypotenusan i en rätvinklig triangel med kateterna Δx och Δy.</p>",
+    "ledtrad": "<p>Det gör inget om en skillnad blir negativ. Vad händer med tecknet när du kvadrerar?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.459",
@@ -92451,26 +92506,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm avståndet mellan punkterna (−1, −4) och (2, 0).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Skillnaderna i koordinater är Δx = 3 och</p><div class=\"facit-matte\">\\[\\Delta y=4\\]</div></div></li><li><div class=\"facit-matte\">\\[d=\\sqrt{3^2+4^2}=\\sqrt{25}=5\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>5</strong></p></div></div>",
+    "t": "<p>I ett datorspel med koordinater i meter står en spelare i \\((-3,\\ -4)\\) och en skattkista i \\((4,\\ 20)\\). Hur långt är det fågelvägen från spelaren till kistan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen i x-led och y-led</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\Delta x=4-(-3)=7\\\\&\\Delta y=20-(-4)=24\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fågelvägen är hypotenusan: \\(d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{7^2+24^2}\\\\&=\\sqrt{49+576}=\\sqrt{625}=25\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är 25 m fågelvägen.</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 5,
-    "tolerans": 1e-09,
+    "rättSvar": 25,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Avståndet är hypotenusan i en rätvinklig triangel med kateterna Δx och Δy.</p>",
+    "ledtrad": "<p>Fågelvägen är den raka sträckan. Hur långt är det i x-led och i y-led?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.460",
@@ -92481,27 +92538,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur långt är det mellan punkterna (1, 1) och (3, 4)?</p>",
+    "t": "<p>Hur långt är det mellan punkterna \\((1,\\ 1)\\) och \\((3,\\ 4)\\)?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{(3-1)^2+(4-1)^2}=\\sqrt{13}\\approx3{,}61\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,61</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{(3-1)^2+(4-1)^2}\\\\&=\\sqrt{4+9}=\\sqrt{13}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\sqrt{13}\\) är inget heltal, så svaret blir ett närmevärde</p><div class=\"facit-matte\">\\[\\sqrt{13}\\approx3{,}61\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,61 längdenheter</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 3.61,
-    "tolerans": 0.006,
+    "rättSvar": 3.605551275463989,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd avståndsformeln: roten ur (Δx)² + (Δy)².</p>",
+    "ledtrad": "<p>Räkna ut skillnaderna i x och y. Svaret blir en kvadratrot som inte går jämnt ut.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.461",
@@ -92512,27 +92570,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Beräkna avståndet mellan punkterna (−2, 5) och (4, 2).</p>",
+    "t": "<p>På en fotbollsplan står två spelare i punkterna \\((-2,\\ 5)\\) och \\((4,\\ 2)\\). Enheten i koordinatsystemet är meter. Hur långt är det mellan spelarna?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{(4-(-2))^2+(2-5)^2}=\\sqrt{45}\\approx6{,}71\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,71</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaderna i x-led och y-led</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\Delta x=4-(-2)=6\\\\&\\Delta y=2-5=-3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{6^2+(-3)^2}\\\\&=\\sqrt{45}\\approx6{,}71\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,71 m</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 6.71,
-    "tolerans": 0.006,
+    "rättSvar": 6.708203932499369,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd avståndsformeln: roten ur (Δx)² + (Δy)².</p>",
+    "ledtrad": "<p>Avståndet mellan spelarna är hypotenusan i en rätvinklig triangel. Hur långa är kateterna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.462",
@@ -92543,27 +92603,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur långt är det från (0, −3) till (6, 1)?</p>",
+    "t": "<p>På en orienteringskarta ligger en kontroll i \\((0,\\ -3)\\) och nästa kontroll i \\((6,\\ 1)\\). Enheten i koordinatsystemet är kilometer. Hur långt är det fågelvägen mellan kontrollerna?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{(6-0)^2+(1-(-3))^2}=\\sqrt{52}\\approx7{,}21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,21</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaderna i x-led och y-led</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\Delta x=6-0=6\\\\&\\Delta y=1-(-3)=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fågelvägen med avståndsformeln: \\(d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{36+16}\\\\&=\\sqrt{52}\\approx7{,}21\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,21 km</p></div>",
     "familj": "Avstånd mellan punkter",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 7.21,
-    "tolerans": 0.006,
+    "rättSvar": 7.211102550927978,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Använd avståndsformeln: roten ur (Δx)² + (Δy)².</p>",
+    "ledtrad": "<p>Rita en rätvinklig triangel mellan kontrollerna. Kateterna går i x-led och y-led.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Koordinatgeometri: avstånd och punkter"
-    ]
+    ],
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.463",
@@ -92574,8 +92636,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm mittpunkten på sträckan mellan (2, 4) och (8, 10).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(\\left(\\frac{x_1+x_2}{2},\\,\\frac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{2+8}{2},\\ \\frac{4+10}{2}\\right)=(5,\\ 7)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 7)\\)</p></div>",
+    "t": "<p>Vilken punkt ligger mitt emellan \\((2,\\ 4)\\) och \\((8,\\ 10)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\frac{x_1+x_2}{2},\\,\\frac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[M=\\left(\\frac{2+8}{2},\\,\\frac{4+10}{2}\\right)=(5,\\,7)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\,7)\\)</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "geogebra": false,
     "miniräknare": false,
@@ -92598,10 +92660,11 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Mittpunktens koordinater är medelvärdet av punkternas x-koordinater respektive y-koordinater.</p>",
+    "ledtrad": "<p>Mittpunkten ligger halvvägs i x-led och halvvägs i y-led.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.464",
@@ -92612,8 +92675,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm mittpunkten på sträckan mellan (−3, 1) och (5, 7).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(\\left(\\frac{x_1+x_2}{2},\\,\\frac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{-3+5}{2},\\ \\frac{1+7}{2}\\right)=(1,\\ 4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((1,\\ 4)\\)</p></div>",
+    "t": "<p>Sträckan \\(AB\\) har ändpunkterna \\(A=(-3,\\ 1)\\) och \\(B=(5,\\ 7)\\). Bestäm mittpunkten \\(M\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">x-koordinaten: medelvärdet av −3 och 5</p><div class=\"facit-matte\">\\[\\frac{-3+5}{2}=\\frac{2}{2}=1\\]</div></li><li><p class=\"facit-rubrik\">y-koordinaten: medelvärdet av 1 och 7</p><div class=\"facit-matte\">\\[\\frac{1+7}{2}=\\frac{8}{2}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M=(1,\\,4)\\)</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "geogebra": false,
     "miniräknare": false,
@@ -92636,10 +92699,11 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Mittpunktens koordinater är medelvärdet av punkternas x-koordinater respektive y-koordinater.</p>",
+    "ledtrad": "<p>Ta medelvärdet av x-koordinaterna. Gör sedan samma sak med y-koordinaterna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.465",
@@ -92650,8 +92714,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm mittpunkten på sträckan mellan (−6, −2) och (0, 4).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mittpunkten har koordinaterna \\(\\left(\\frac{-6+0}{2},\\frac{-2+4}{2}\\right)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>(−3, 1)</strong></p></div></div>",
+    "t": "<p>Sträckan \\(PQ\\) går från \\(P=(-6,\\ -2)\\) till \\(Q=(0,\\ 4)\\). Vilka koordinater har sträckans mittpunkt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\frac{x_1+x_2}{2},\\,\\frac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&M=\\left(\\frac{-6+0}{2},\\,\\frac{-2+4}{2}\\right)\\\\&=(-3,\\,1)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: lika långa steg</p><p>Från \\((-6,\\ -2)\\) till M är steget \\((3,\\ 3)\\), och från M till \\((0,\\ 4)\\) är det också \\((3,\\ 3)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-3,\\,1)\\)</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "geogebra": false,
     "miniräknare": false,
@@ -92674,10 +92738,11 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Mittpunktens koordinater är medelvärdet av punkternas x-koordinater respektive y-koordinater.</p>",
+    "ledtrad": "<p>Var noga med tecknen när du lägger ihop koordinaterna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.466",
@@ -92688,8 +92753,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm mittpunkten på sträckan mellan (3, 4) och (9, −2).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mittpunkten har koordinaterna \\(\\left(\\frac{3+9}{2},\\frac{4+(-2)}{2}\\right)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>(6, 1)</strong></p></div></div>",
+    "t": "<p>På en ritning med enheten meter står två träd i punkterna \\((3,\\ 4)\\) och \\((9,\\ -2)\\). En bänk ska stå mitt emellan träden. Vilka koordinater får bänken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bänken står i mittpunkten på sträckan mellan träden</p><p>Mitt emellan betyder halvvägs i x-led och halvvägs i y-led.</p></li><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\frac{x_1+x_2}{2},\\,\\frac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[M=\\left(\\frac{3+9}{2},\\,\\frac{4+(-2)}{2}\\right)=(6,\\,1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bänken står i \\((6,\\,1)\\).</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "geogebra": false,
     "miniräknare": false,
@@ -92712,10 +92777,11 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Mittpunktens koordinater är medelvärdet av punkternas x-koordinater respektive y-koordinater.</p>",
+    "ledtrad": "<p>Bänken ska stå i mittpunkten på sträckan mellan träden.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.467",
@@ -92726,8 +92792,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm mittpunkten på sträckan mellan (−7, 8) och (−1, −8).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mittpunkten har koordinaterna \\(\\left(\\frac{-7+(-1)}{2},\\frac{8+(-8)}{2}\\right)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>(−4, 0)</strong></p></div></div>",
+    "t": "<p>Bestäm mittpunkten på sträckan mellan \\((-7,\\ 8)\\) och \\((-1,\\ -8)\\). Var i koordinatsystemet ligger mittpunkten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\frac{x_1+x_2}{2},\\,\\frac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&M=\\left(\\frac{-7+(-1)}{2},\\,\\frac{8+(-8)}{2}\\right)\\\\&=(-4,\\,0)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">y-koordinaten är 0, så mittpunkten ligger på x-axeln</p><p>Ändpunkterna ligger lika långt ovanför och nedanför x-axeln, 8 steg var.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-4,\\,0)\\), en punkt på x-axeln</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "geogebra": false,
     "miniräknare": false,
@@ -92750,10 +92816,11 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Mittpunktens koordinater är medelvärdet av punkternas x-koordinater respektive y-koordinater.</p>",
+    "ledtrad": "<p>Lägg ihop x-koordinaterna och dela med 2. Gör sedan samma sak med y-koordinaterna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.468",
@@ -92764,8 +92831,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Punkten (2, 3) är mittpunkt på sträckan AB. Punkten A är (5, 8). Bestäm koordinaterna för B.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från A till mittpunkten ändras x med −3 och y med −5.</p></li><li><p>Samma steg från mittpunkten ger B = (−1, −2).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>(−1, −2)</strong></p></div></div>",
+    "t": "<p>Punkten \\((2,\\ 3)\\) är mittpunkt på sträckan \\(AB\\), och \\(A=(5,\\ 8)\\). Bestäm koordinaterna för \\(B\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Steget från A till mittpunkten</p><div class=\"facit-matte\">\\[(2-5,\\ 3-8)=(-3,\\ -5)\\]</div></li><li><p class=\"facit-rubrik\">B ligger lika långt bort på andra sidan: ta samma steg igen</p><div class=\"facit-matte\">\\[B=(2-3,\\ 3-5)=(-1,\\ -2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med mittpunktsformeln</p><div class=\"facit-matte\">\\[\\left(\\frac{5+(-1)}{2},\\,\\frac{8+(-2)}{2}\\right)=(2,\\,3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=(-1,\\,-2)\\)</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "geogebra": false,
     "miniräknare": false,
@@ -92791,7 +92858,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Hur långt är det från A till mittpunkten i x- och y-led? B ligger lika långt bort på andra sidan.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.469",
@@ -92802,8 +92870,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Punkten (−4, 0) är mittpunkt på sträckan AB. Punkten A är (0, 6). Bestäm koordinaterna för B.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från A till mittpunkten ändras x med −4 och y med −6.</p></li><li><p>Samma steg från mittpunkten ger B = (−8, −6).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>(−8, −6)</strong></p></div></div>",
+    "t": "<p>Punkten \\(M=(-4,\\ 0)\\) är mittpunkt på sträckan \\(AB\\), och \\(A=(0,\\ 6)\\). Bestäm koordinaterna för \\(B\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln baklänges, med \\(B=(x,\\ y)\\): \\(\\frac{x_A+x}{2}=x_M\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{0+x}{2}=-4\\ \\Rightarrow\\ x=-8\\\\&\\frac{6+y}{2}=0\\ \\Rightarrow\\ y=-6\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=(-8,\\,-6)\\)</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "geogebra": false,
     "miniräknare": false,
@@ -92826,10 +92894,11 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Hur långt är det från A till mittpunkten i x- och y-led? B ligger lika långt bort på andra sidan.</p>",
+    "ledtrad": "<p>Kalla B för \\((x,\\ y)\\) och ställ upp mittpunktsformeln för varje koordinat.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.470",
@@ -92840,8 +92909,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Punkten (1, −1) är mittpunkt på sträckan AB. Punkten A är (7, −9). Bestäm koordinaterna för B.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från A till mittpunkten ändras x med −6 och y med 8.</p></li><li><p>Samma steg från mittpunkten ger B = (−5, 7).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>(−5, 7)</strong></p></div></div>",
+    "t": "<p>En cirkel har medelpunkten \\((1,\\ -1)\\). En diameter börjar i punkten \\((7,\\ -9)\\). I vilken punkt slutar diametern?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelpunkten är mittpunkten på diameterns sträcka</p><p>Diameterns andra ände ligger lika långt från medelpunkten, men åt motsatt håll.</p></li><li><p class=\"facit-rubrik\">Steget från diameterns början till medelpunkten</p><div class=\"facit-matte\">\\[(1-7,\\ -1-(-9))=(-6,\\ 8)\\]</div></li><li><p class=\"facit-rubrik\">Ta samma steg från medelpunkten</p><div class=\"facit-matte\">\\[(1-6,\\ -1+8)=(-5,\\ 7)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: radien</p><p>Steget \\((-6,\\ 8)\\) har längden \\(\\sqrt{36+64}=10\\). Radien är 10 åt båda hållen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diametern slutar i \\((-5,\\,7)\\).</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "geogebra": false,
     "miniräknare": false,
@@ -92864,10 +92933,11 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Hur långt är det från A till mittpunkten i x- och y-led? B ligger lika långt bort på andra sidan.</p>",
+    "ledtrad": "<p>Var på en diameter ligger cirkelns medelpunkt?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.572",
@@ -92879,7 +92949,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En triangel har hörnen \\(A=(1,\\,1)\\), \\(B=(5,\\,3)\\) och \\(C=(3,\\,7)\\).</p><p>Visa att triangeln är både likbent och rätvinklig, och beräkna dess area.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beräkna sidornas längder i kvadrat med avståndsformeln:</p></li></ol><ul><li>\\(AB^2=4^2+2^2=20\\)</li><li>\\(BC^2=(-2)^2+4^2=20\\)</li><li>\\(AC^2=2^2+6^2=40\\)</li></ul><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(AB=BC\\), så triangeln är likbent.</p></li><li><p>Dessutom är \\(AB^2+BC^2=40=AC^2\\), så enligt Pythagoras sats (omvänt) är vinkeln vid \\(B\\) rät.</p></li><li><p>Kateterna är \\(AB=BC=\\sqrt{20}\\), så arean är \\(\\frac{\\sqrt{20}\\cdot\\sqrt{20}}{2}=10\\) areaenheter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> arean är 10 areaenheter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna i kvadrat: \\(d^2=(x_2-x_1)^2+(y_2-y_1)^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&AB^2=(5-1)^2+(3-1)^2=20\\\\&BC^2=(3-5)^2+(7-3)^2=20\\\\&AC^2=(3-1)^2+(7-1)^2=40\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(AB^2=BC^2\\): två sidor är lika långa</p><p>Triangeln är likbent med AB = BC.</p></li><li><p class=\"facit-rubrik\">Omvändningen av Pythagoras sats: \\(AB^2+BC^2=AC^2\\)</p><div class=\"facit-matte\">\\[20+20=40\\]</div><p>Vinkeln vid B, mitt emot den längsta sidan, är rät.</p></li><li><p class=\"facit-rubrik\">Kateterna är bas och höjd: \\(A=\\frac{AB\\cdot BC}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{\\sqrt{20}\\cdot\\sqrt{20}}{2}=\\frac{20}{2}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Triangeln är likbent och rätvinklig vid B. Arean är 10 areaenheter.</p></div>",
     "familj": "Avstånd mellan punkter",
     "formaga": [
       "resonemang",
@@ -92894,7 +92964,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 10,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.580",
@@ -92906,7 +92977,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>\\(ABCD\\) är en parallellogram med \\(A=(1,\\,1)\\), \\(B=(6,\\,0)\\) och \\(C=(7,\\,5)\\). Hörnen kommer i ordningen \\(A\\), \\(B\\), \\(C\\), \\(D\\).</p><p>Använd diagonalernas mittpunkt för att bestämma koordinaterna för \\(D\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Diagonalerna är \\(AC\\) och \\(BD\\).</p></li><li><p>De har samma mittpunkt.</p></li><li><p>Mittpunkten på \\(AC\\): \\(\\left(\\frac{1+7}{2},\\ \\frac{1+5}{2}\\right)=(4,\\,3)\\).</p></li><li><p>Mittpunkten på \\(BD\\) ska också vara \\((4,\\,3)\\): \\(\\frac{6+x}{2}=4\\) ger \\(x=2\\) och \\(\\frac{0+y}{2}=3\\) ger \\(y=6\\).</p></li><li><p>Kontroll: från \\(A\\) till \\(B\\) är det \\(+5\\) och \\(-1\\).</p></li><li><p>Från \\(D\\) till \\(C\\) är det också \\(+5\\) och \\(-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(D=(2,\\,6)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalerna i en parallellogram halverar varandra</p><p>Diagonalerna AC och BD har alltså samma mittpunkt.</p></li><li><p class=\"facit-rubrik\">Mittpunkten på AC: \\(M=\\left(\\frac{x_A+x_C}{2},\\,\\frac{y_A+y_C}{2}\\right)\\)</p><div class=\"facit-matte\">\\[M=\\left(\\frac{1+7}{2},\\,\\frac{1+5}{2}\\right)=(4,\\,3)\\]</div></li><li><p class=\"facit-rubrik\">Samma mittpunkt för BD, med \\(D=(x,\\ y)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{6+x}{2}=4\\ \\Rightarrow\\ x=2\\\\&\\frac{0+y}{2}=3\\ \\Rightarrow\\ y=6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(\\overrightarrow{AB}=\\overrightarrow{DC}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{AB}=(6-1,\\ 0-1)=(5,\\ -1)\\\\&\\overrightarrow{DC}=(7-2,\\ 5-6)=(5,\\ -1)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(D=(2,\\,6)\\)</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "formaga": [
       "problemlösning",
@@ -92929,7 +93000,8 @@ window.BANKMA1 = [
       "x",
       "y"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.471",
@@ -165972,8 +166044,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm avståndet mellan \\(A=(-3,\\ 2)\\) och \\(B=(6,\\ 2)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma y-koordinat: avståndet är skillnaden i x</p><div class=\"facit-matte\">\\[6-(-3)=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
+    "t": "<p>På en karta med enheten kilometer ligger Åby i \\((-3,\\ 2)\\) och Berga i \\((6,\\ 2)\\). En rak väg går mellan orterna. Hur lång är vägen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Orterna har samma y-koordinat, så vägen är vågrät</p><p>Vägens längd är skillnaden mellan x-koordinaterna.</p><div class=\"facit-matte\">\\[6-(-3)=6+3=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vägen är 9 km lång.</p></div>",
     "familj": "Avstånd mellan punkter",
     "formaga": [
       "procedur"
@@ -165984,11 +166056,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Avståndet är skillnaden mellan x-koordinaterna.</p>",
+    "ledtrad": "<p>Båda orterna har y-koordinaten 2. Vad betyder det för vägen?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 9,
-    "tolerans": 0
+    "tolerans": 0,
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.811",
@@ -166000,7 +166074,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På en karta ligger skolan i \\((1,\\ 2)\\) och simhallen i \\((9,\\ 17)\\). Varje steg längs en koordinataxel motsvarar 1 km. Hur långt är det fågelvägen från skolan till simhallen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{(9-1)^2+(17-2)^2}=\\sqrt{289}=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 km</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förflyttningen i x-led och y-led</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\Delta x=9-1=8\\\\&\\Delta y=17-2=15\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Fågelvägen är hypotenusan: \\(d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{8^2+15^2}\\\\&=\\sqrt{64+225}=\\sqrt{289}=17\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är 17 km fågelvägen.</p></div>",
     "familj": "Avstånd mellan punkter",
     "formaga": [
       "procedur"
@@ -166011,12 +166085,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Använd avståndsformeln.</p>",
+    "ledtrad": "<p>Fågelvägen är den raka sträckan. Hur långt är det i x-led och i y-led?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 17,
     "tolerans": 0,
-    "svarEnhet": "km"
+    "svarEnhet": "km",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.812",
@@ -166028,7 +166103,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På en karta bor två vänner i punkterna \\((-4,\\ 6)\\) och \\((8,\\ 2)\\) och vill mötas mitt emellan. I vilken punkt ska de mötas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(\\left(\\frac{x_1+x_2}{2},\\,\\frac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{-4+8}{2},\\ \\frac{6+2}{2}\\right)=(2,\\ 4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,\\ 4)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De möts i mittpunkten</p><p>Mitt emellan betyder halvvägs i båda riktningarna.</p></li><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\frac{x_1+x_2}{2},\\,\\frac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[M=\\left(\\frac{-4+8}{2},\\,\\frac{6+2}{2}\\right)=(2,\\,4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De ska mötas i \\((2,\\,4)\\).</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "formaga": [
       "procedur"
@@ -166054,7 +166129,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-koordinat",
       "y-koordinat"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.813",
@@ -166066,7 +166142,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangel har hörnen \\((-3,\\ -1)\\), \\((4,\\ -1)\\), \\((4,\\ 3)\\) och \\((-3,\\ 3)\\). Bestäm rektangelns area.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[(4-(-3))\\cdot(3-(-1))=7\\cdot4=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 areaenheter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna går längs rutnätet</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{bredd}=4-(-3)=7\\\\&\\text{höjd}=3-(-1)=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[A=7\\cdot4=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 areaenheter</p></div>",
     "familj": "Avstånd mellan punkter",
     "formaga": [
       "procedur"
@@ -166077,11 +166153,12 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Bestäm sidornas längder ur koordinaterna.</p>",
+    "ledtrad": "<p>Läs av bredden i x-led och höjden i y-led. Tänk på de negativa koordinaterna.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 28,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.814",
@@ -166093,7 +166170,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En punkt på den positiva y-axeln ligger på avståndet 5 från punkten \\((3,\\ 0)\\). Bestäm punktens y-koordinat.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[3^2+y^2=5^2\\quad\\Rightarrow\\quad y^2=16\\]</div></li><li><p class=\"facit-rubrik\">Positiva y-axeln</p><div class=\"facit-matte\">\\[y=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten på y-axeln har x-koordinaten 0: \\((0,\\ y)\\)</p><p>Avståndet till \\((3,\\ 0)\\) ska vara 5.</p></li><li><p class=\"facit-rubrik\">Avståndsformeln i kvadrat: \\(d^2=(x_2-x_1)^2+(y_2-y_1)^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(0-3)^2+(y-0)^2=5^2\\\\&9+y^2=25\\\\&y^2=16\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Positiva y-axeln: välj den positiva lösningen</p><div class=\"facit-matte\">\\[y=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4\\)</p></div>",
     "familj": "Avstånd mellan punkter",
     "formaga": [
       "procedur"
@@ -166108,7 +166185,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 4,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.815",
@@ -166121,7 +166199,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>En triangel har hörnen \\(A=(0,\\ 0)\\), \\(B=(6,\\ 0)\\) och \\(C=(3,\\ 4)\\). Vilket påstående om triangeln stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[AC=\\sqrt{9+16}=5,\\quad BC=\\sqrt{9+16}=5,\\quad AB=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Triangeln är likbent.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&AB=6-0=6\\\\&AC=\\sqrt{3^2+4^2}=5\\\\&BC=\\sqrt{(-3)^2+4^2}=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför sidorna</p><p>\\(AC=BC=5\\) men \\(AB=6\\). Två sidor är lika långa, så triangeln är likbent. Den är inte rätvinklig, eftersom \\(5^2+5^2=50\\ne6^2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Triangeln är likbent.</p></div>",
     "familj": "Avstånd mellan punkter",
     "formaga": [
       "problemlösning"
@@ -166132,7 +166210,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Räkna ut alla tre sidornas längder.</p>",
+    "ledtrad": "<p>Räkna ut alla tre sidornas längder och jämför dem.</p>",
     "svarstyp": "alternativ",
     "rättSvar": null,
     "tolerans": null,
@@ -166157,7 +166235,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "AC och BC är lika långa."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.816",
@@ -166170,7 +166249,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Bestäm avståndet mellan \\((-2,\\ -3)\\) och \\((3,\\ 1)\\).</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><div class=\"facit-matte\">\\[\\sqrt{(3-(-2))^2+(1-(-3))^2}=\\sqrt{41}\\approx6{,}40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,40</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaderna i x-led och y-led</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\Delta x=3-(-2)=5\\\\&\\Delta y=1-(-3)=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(\\Delta x)^2+(\\Delta y)^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{25+16}\\\\&=\\sqrt{41}\\approx6{,}40\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,40 längdenheter</p></div>",
     "familj": "Avstånd mellan punkter",
     "formaga": [
       "procedur"
@@ -166181,11 +166260,12 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Skillnaden i x är 5 och i y är 4.</p>",
+    "ledtrad": "<p>Räkna ut skillnaderna i x och y. Avståndet är roten ur summan av deras kvadrater.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 6.4,
-    "tolerans": 0.005
+    "rättSvar": 6.4031242374328485,
+    "tolerans": 1e-09,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.817",
@@ -166197,7 +166277,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En cirkel har sin medelpunkt i origo och går genom punkten \\((-9,\\ -12)\\). Bestäm cirkelns radie.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndsformeln: \\(d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}\\)</p><p>Radien är avståndet från origo till punkten.</p><div class=\"facit-matte\">\\[r=\\sqrt{(-9)^2+(-12)^2}=\\sqrt{225}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är avståndet från medelpunkten till en punkt på cirkeln</p><p>Medelpunkten är origo, så koordinaterna \\(-9\\) och \\(-12\\) ger kateterna 9 och 12.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(r=\\sqrt{x^2+y^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&r=\\sqrt{(-9)^2+(-12)^2}\\\\&=\\sqrt{81+144}=\\sqrt{225}=15\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Radien är 15 längdenheter.</p></div>",
     "familj": "Avstånd mellan punkter",
     "formaga": [
       "procedur"
@@ -166212,7 +166292,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 15,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.818",
@@ -166224,7 +166305,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm mittpunkten på sträckan mellan \\((0,\\ 6)\\) och \\((10,\\ 0)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(\\left(\\frac{x_1+x_2}{2},\\,\\frac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[\\left(\\frac{0+10}{2},\\ \\frac{6+0}{2}\\right)=(5,\\ 3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ändpunkterna ligger på axlarna</p><p>\\((0,\\ 6)\\) ligger på y-axeln och \\((10,\\ 0)\\) på x-axeln.</p></li><li><p class=\"facit-rubrik\">Mittpunktsformeln: \\(M=\\left(\\frac{x_1+x_2}{2},\\,\\frac{y_1+y_2}{2}\\right)\\)</p><div class=\"facit-matte\">\\[M=\\left(\\frac{0+10}{2},\\,\\frac{6+0}{2}\\right)=(5,\\,3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\,3)\\)</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "formaga": [
       "procedur"
@@ -166235,7 +166316,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Medelvärdet av koordinaterna.</p>",
+    "ledtrad": "<p>Mittpunktens x-koordinat ligger halvvägs mellan 0 och 10. Hur är det med y?</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       5,
@@ -166250,7 +166331,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-koordinat",
       "y-koordinat"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.819",
@@ -166262,7 +166344,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Mittpunkten på sträckan \\(AB\\) är \\(M=(3,\\ -2)\\) och \\(A=(-1,\\ 5)\\). Vilka koordinater har \\(B\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från A till M ändras x med +4 och y med −7. Lika mycket till från M till B.</p></li><li><div class=\"facit-matte\">\\[B=(3+4,\\ -2-7)=(7,\\ -9)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((7,\\ -9)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Steget från A till M</p><div class=\"facit-matte\">\\[(3-(-1),\\ -2-5)=(4,\\ -7)\\]</div></li><li><p class=\"facit-rubrik\">M ligger mitt emellan, så samma steg tas från M till B</p><div class=\"facit-matte\">\\[B=(3+4,\\ -2-7)=(7,\\ -9)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=(7,\\,-9)\\)</p></div>",
     "familj": "Mittpunkt i koordinatsystem",
     "formaga": [
       "procedur"
@@ -166288,7 +166370,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-koordinat",
       "y-koordinat"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.641",

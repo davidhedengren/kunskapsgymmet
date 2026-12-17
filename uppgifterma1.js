@@ -117744,9 +117744,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett program upprepar instruktionen <code>värde = värde * 1.05</code> en gång per år. Med hur många procent förändras värdet vid varje steg?</p>",
+    "t": "<p>Ett program räknar ut hur ett sparkapital växer. Det upprepar instruktionen <code>värde = värde * 1.05</code> en gång per år. Med hur många procent ändras värdet varje år?</p>",
     "kgInstruktion": "En minskning skrivs som ett negativt tal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplikation med 1,05 innebär att det nya värdet är 105 % av det gamla: <strong>en ökning med 5 % per steg</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor = 1 + förändringen i decimalform</p><div class=\"facit-matte\">\\[1{,}05=1+0{,}05\\]</div><p>Det nya värdet är 105 % av det gamla.</p></li><li><p class=\"facit-rubrik\">Decimaltal till procent</p><div class=\"facit-matte\">\\[0{,}05=5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet ökar med 5 % varje år.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "geogebra": false,
     "miniräknare": true,
@@ -117758,14 +117758,15 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Tolka 1,05 som 100 % + något.</p>",
+    "ledtrad": "<p>Tolka 1,05 som 100 % plus något.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Matematik och enkla algoritmer"
     ],
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.14",
@@ -117777,8 +117778,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett program ska beräkna ett kapital som börjar på 1 000 kr och ökar med 7 % per år i fyra år.</p><p>a) Vilken uppdatering ska upprepas varje år?<br>b) Skriv ett direkt uttryck för kapitalet efter fyra år.<br>c) Beräkna kapitalet efter fyra år.</p>",
-    "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje år ska programmet multiplicera det aktuella kapitalet med 1,07: <strong>värde = värde * 1.07</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fyra upprepningar motsvarar <strong>\\(1000\\cdot1{,}07^4\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det blir <strong>1 310,80 kr</strong>.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 7 % ger förändringsfaktorn 1,07</p><div class=\"facit-matte\">\\[1+0{,}07=1{,}07\\]</div></li><li><p class=\"facit-rubrik\">Samma multiplikation görs varje varv</p><p>Programmet multiplicerar det senaste värdet med 1,07: <code>värde = värde * 1.07</code>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <code>värde = värde * 1.07</code></p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra varv ger fyra multiplikationer med 1,07</p><div class=\"facit-matte\">\\[1\\,000\\cdot1{,}07\\cdot1{,}07\\cdot1{,}07\\cdot1{,}07\\]</div></li><li><p class=\"facit-rubrik\">Upprepad multiplikation skrivs som en potens</p><div class=\"facit-matte\">\\[1\\,000\\cdot1{,}07^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\,000\\cdot1{,}07^4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna potensen och multiplicera</p><div class=\"facit-matte\">\\[1\\,000\\cdot1{,}07^4\\approx1\\,310{,}80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kapitalet är cirka 1 310,80 kr.</p></div></div></div></div>",
     "familj": "Programmering som matematiskt verktyg",
     "geogebra": false,
     "miniräknare": true,
@@ -117786,12 +117786,12 @@ window.BANKMA1 = [
     "rättSvar": [
       "värde = värde * 1.07",
       "1000*1.07^4",
-      1310.8
+      1310.7960100000003
     ],
     "tolerans": [
       null,
       null,
-      0.01
+      1e-09
     ],
     "självrättning": [
       true,
@@ -117812,45 +117812,47 @@ window.BANKMA1 = [
       "uttryck",
       "numeriskt"
     ],
-    "ledtrad": "<p>En loop med samma procentuella förändring gör samma multiplikation vid varje varv.</p>",
+    "ledtrad": "<p>En loop med samma procentuella förändring gör samma multiplikation varje varv, till exempel \\(\\cdot1{,}07\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
         "t": "<p>Ett program ska beräkna ett kapital som börjar på 1 000 kr och ökar med 7 % per år i fyra år.</p><p>Vilken uppdatering ska upprepas varje år?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje år ska programmet multiplicera det aktuella kapitalet med 1,07: <strong>värde = värde * 1.07</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 7 % ger förändringsfaktorn 1,07</p><div class=\"facit-matte\">\\[1+0{,}07=1{,}07\\]</div></li><li><p class=\"facit-rubrik\">Samma multiplikation görs varje varv</p><p>Programmet multiplicerar det senaste värdet med 1,07: <code>värde = värde * 1.07</code>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <code>värde = värde * 1.07</code></p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>En loop med samma procentuella förändring gör samma multiplikation vid varje varv.</p>",
+        "ledtrad": "<p>Vilken förändringsfaktor hör till en ökning med 7 %? Programmet ska använda det senaste värdet varje år.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Ett program ska beräkna ett kapital som börjar på 1 000 kr och ökar med 7 % per år i fyra år.</p><p>Skriv ett direkt uttryck för kapitalet efter fyra år.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fyra upprepningar motsvarar <strong>\\(1000\\cdot1{,}07^4\\)</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra varv ger fyra multiplikationer med 1,07</p><div class=\"facit-matte\">\\[1\\,000\\cdot1{,}07\\cdot1{,}07\\cdot1{,}07\\cdot1{,}07\\]</div></li><li><p class=\"facit-rubrik\">Upprepad multiplikation skrivs som en potens</p><div class=\"facit-matte\">\\[1\\,000\\cdot1{,}07^4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\,000\\cdot1{,}07^4\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>En loop med samma procentuella förändring gör samma multiplikation vid varje varv.</p>",
+        "ledtrad": "<p>Hur många gånger multipliceras startvärdet med 1,07? Skriv det som en potens.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Ett program ska beräkna ett kapital som börjar på 1 000 kr och ökar med 7 % per år i fyra år.</p><p>Beräkna kapitalet efter fyra år.</p>",
-        "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det blir <strong>1 310,80 kr</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna potensen och multiplicera</p><div class=\"facit-matte\">\\[1\\,000\\cdot1{,}07^4\\approx1\\,310{,}80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kapitalet är cirka 1 310,80 kr.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>En loop med samma procentuella förändring gör samma multiplikation vid varje varv.</p>",
+        "ledtrad": "<p>Beräkna 1,07 upphöjt till 4 och multiplicera med 1 000.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
-      }],
+      }
+    ],
     "familjTidigare": [
       "Matematik och enkla algoritmer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.15",
@@ -118693,13 +118695,13 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>Ett program startar med <code>kapital = 1000</code> och <code>n = 0</code>. Så länge kapitalet är högst 2 000 kr multipliceras kapitalet med 1,07 och n ökas med 1. Vilket värde har n när loopen avslutas? Motivera med värdena precis före och efter gränsen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter 10 uppdateringar är kapitalet \\(1000\\cdot1{,}07^{10}\\approx1967\\) kr, så loopen fortsätter.</p></li><li><p>Efter 11 uppdateringar är det cirka 2 105 kr och villkoret är inte längre sant.</p></li><li><p><strong>n=11</strong>.</p></li></ol></div>",
+    "t": "<p>Ett program beräknar hur mängden av ett läkemedel i kroppen minskar. Programmet startar med <code>mängd = 500</code> och <code>timmar = 0</code>. Så länge mängden är större än 100 mg multipliceras mängden med 0,8 och <code>timmar</code> ökas med 1.</p><p>Vilket värde har <code>timmar</code> när loopen avslutas? Motivera med värdena precis före och efter gränsen.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje varv minskar mängden med 20 %</p><div class=\"facit-matte\">\\[\\text{mängd}=500\\cdot0{,}8^{\\,\\text{timmar}}\\]</div></li><li><p class=\"facit-rubrik\">Pröva värdena runt gränsen 100 mg</p><div class=\"facit-matte\">\\[\\begin{aligned}&500\\cdot0{,}8^7\\approx104{,}9\\gt100\\\\&500\\cdot0{,}8^8\\approx83{,}9\\le100\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Loopen slutar när villkoret blir falskt</p><p>Efter 7 varv är mängden fortfarande större än 100 mg, så loopen fortsätter. Efter 8 varv är villkoret falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <code>timmar</code> har värdet 8 när loopen avslutas.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 11,
+    "rättSvar": 8,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -118707,13 +118709,14 @@ window.BANKMA1 = [
       "resonemang"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du behöver hitta första heltalet n där \\(1000\\cdot1{,}07^n&gt;2000\\). Kontrollera två intilliggande heltal.</p>",
+    "ledtrad": "<p>Efter \\(n\\) varv är mängden \\(500\\cdot0{,}8^n\\). Pröva två hela tal i rad kring gränsen 100 mg.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Matematik och enkla algoritmer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.34",
@@ -123436,27 +123439,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Följ algoritmen: starta med <code>värde = 100</code>. Upprepa tre gånger: <code>värde = värde * 1.02</code>. Vilket slutvärde får variabeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><div class=\"facit-matte\">\\[100\\cdot1{,}02^3=106{,}1208\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 106,1208</p></div>",
+    "t": "<p>Ett program räknar ut hur ett pris på 100 kr ändras när det höjs med 2 % per år. Programmet startar med <code>värde = 100</code> och kör <code>värde = värde * 1.02</code> tre gånger. Vilket värde har variabeln efter tredje gången?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje varv multiplicerar värdet med 1,02</p><div class=\"facit-matte\">\\[\\begin{aligned}&100\\cdot1{,}02=102\\\\&102\\cdot1{,}02=104{,}04\\\\&104{,}04\\cdot1{,}02=106{,}1208\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tre varv kan skrivas som en potens</p><div class=\"facit-matte\">\\[100\\cdot1{,}02^3=106{,}1208\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Variabeln får värdet 106,1208.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 106.1208,
-    "tolerans": 0.01,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Varje varv använder det nya värdet från föregående varv.</p>",
+    "ledtrad": "<p>Varje varv använder det nya värdet från varvet före.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Matematik och enkla algoritmer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.402",
@@ -123467,8 +123471,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En loop startar med <code>tal = 3</code> och kör instruktionen <code>tal = tal + 4</code> fem gånger. Vilket slutvärde får <code>tal</code>?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><div class=\"facit-matte\">\\[3+5\\cdot4=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23</p></div>",
+    "t": "<p>Ett program simulerar hur en planta växer. Plantan är 3 cm hög och växer 4 cm i veckan. Programmet startar med <code>höjd = 3</code> och kör <code>höjd = höjd + 4</code> fem gånger. Vilket värde har <code>höjd</code> sedan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje varv lägger till 4</p><div class=\"facit-matte\">\\[3\\to7\\to11\\to15\\to19\\to23\\]</div></li><li><p class=\"facit-rubrik\">Fem varv ger fem tillägg</p><div class=\"facit-matte\">\\[3+5\\cdot4=23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <code>höjd</code> har värdet 23, alltså 23 cm.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "geogebra": false,
     "miniräknare": true,
@@ -123481,13 +123485,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna hur många gånger instruktionen faktiskt körs, inte hur många värden som syns i följden.</p>",
+    "ledtrad": "<p>Varje varv lägger till 4 cm. Hur mycket har lagts till efter fem varv?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Matematik och enkla algoritmer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.403",
@@ -123498,13 +123503,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En variabel <code>summa</code> börjar på 0. I fem steg adderas först 1, sedan 2, 3, 4 och 5 till variabeln. Vilket värde har <code>summa</code> efter sista steget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><div class=\"facit-matte\">\\[1+2+3+4+5=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
+    "t": "<p>Ett program räknar ut hur mycket Maja har sparat. Variabeln <code>summa</code> börjar på 0. Vecka 1 adderas 10, vecka 2 adderas 20 och så vidare, så att 50 adderas vecka 5. Vilket värde har <code>summa</code> efter vecka 5?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv summan efter varje vecka</p><div class=\"facit-matte\">\\[\\begin{aligned}&0+10=10\\\\&10+20=30\\\\&30+30=60\\\\&60+40=100\\\\&100+50=150\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <code>summa</code> har värdet 150.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 15,
+    "rättSvar": 150,
     "tolerans": 0,
     "självrättning": true,
     "formaga": [
@@ -123512,13 +123517,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skriv gärna värdet på summa efter varje steg.</p>",
+    "ledtrad": "<p>Skriv upp värdet på <code>summa</code> efter varje vecka.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Matematik och enkla algoritmer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.404",
@@ -123530,7 +123536,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En while-loop startar med <code>värde = 3</code>. Så länge värdet är mindre än 20 körs <code>värde = 2*värde</code>. Hur många varv körs loopen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Värdena efter varven blir 6, 12 och 24.</p></li><li><p>När värdet är 24 är villkoret \\(\\text{värde}&lt;20\\) falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> loopen körs 3 varv.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera villkoret före varje varv</p><div class=\"facit-matte\">\\[\\begin{aligned}&3\\lt20:\\ \\text{värde blir }6\\\\&6\\lt20:\\ \\text{värde blir }12\\\\&12\\lt20:\\ \\text{värde blir }24\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Villkoret är falskt för 24</p><p>\\(24\\lt20\\) är falskt, så loopen stannar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Loopen körs 3 varv.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "geogebra": false,
     "miniräknare": true,
@@ -123549,7 +123555,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Matematik och enkla algoritmer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "6.405",
@@ -123644,7 +123651,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett program uppdaterar ett värde med <code>värde = 0.9*värde</code>. Vilken beskrivning är korrekt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter uppdateringen återstår 90 % av det gamla värdet.</p></li><li><p>Minskningen är alltså <strong>10 %</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Värdet minskar med 10 % per steg.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 0,9 betyder att 90 % av värdet finns kvar</p><div class=\"facit-matte\">\\[100\\,\\%-90\\,\\%=10\\,\\%\\]</div><p>Faktorn är mindre än 1, så värdet minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet minskar med 10 % per steg.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "geogebra": false,
     "miniräknare": true,
@@ -123663,7 +123670,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Matematik och enkla algoritmer"
     ],
-    "alternativ": [{"txt": "Värdet ökar med 90 % per steg.", "ratt": false, "kommentar": "Faktorn 0,9 är mindre än 1, så värdet minskar."}, {"txt": "Värdet ökar med 10 % per steg.", "ratt": false, "kommentar": "Faktorn 0,9 är mindre än 1, så värdet minskar."}, {"txt": "Värdet minskar med 90 % per steg.", "ratt": false, "kommentar": "Om värdet minskade med 90 % skulle faktorn vara 0,1."}, {"txt": "Värdet minskar med 10 % per steg.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Värdet ökar med 90 % per steg.",
+        "ratt": false,
+        "kommentar": "Faktorn 0,9 är mindre än 1, så värdet minskar."
+      },
+      {
+        "txt": "Värdet ökar med 10 % per steg.",
+        "ratt": false,
+        "kommentar": "Faktorn 0,9 är mindre än 1, så värdet minskar."
+      },
+      {
+        "txt": "Värdet minskar med 90 % per steg.",
+        "ratt": false,
+        "kommentar": "Om värdet minskade med 90 % skulle faktorn vara 0,1."
+      },
+      {
+        "txt": "Värdet minskar med 10 % per steg.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.408",
@@ -123675,7 +123703,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En loop startar med <code>tal = 1</code>. Så länge <code>tal &lt; 6</code> ökas tal med 1. Hur många gånger körs instruktionen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Instruktionen körs för startvärdena 1, 2, 3, 4 och 5.</p></li><li><p>Därefter är tal=6 och villkoret falskt.</p></li><li><p>Alltså <strong>5 gånger</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lista värdena som uppfyller villkoret</p><p>\\(\\text{tal}\\lt6\\) gäller för 1, 2, 3, 4 och 5. För vart och ett av dem körs instruktionen en gång.</p></li><li><p class=\"facit-rubrik\">Loopen stannar när tal blir 6</p><p>Då är \\(6\\lt6\\) falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Instruktionen körs 5 gånger.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "geogebra": false,
     "miniräknare": true,
@@ -123688,13 +123716,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Det här är en vanlig ”ett-för-mycket/ett-för-lite”-situation. Lista vilka värden som uppfyller villkoret före ett varv.</p>",
+    "ledtrad": "<p>Skriv upp vilka värden <code>tal</code> har när villkoret prövas, och räkna hur många av dem som är mindre än 6.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Matematik och enkla algoritmer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.417",
@@ -123706,7 +123735,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Vad skriver programmet ut?</p><p><code>s = 0</code><br><code>n = 0</code><br><code>while s &lt; 1000:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;n = n + 1</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;s = s + n*n</code><br><code>print(n, s)</code></p><p>Ange de två talen som skrivs ut.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Programmet adderar kvadrattalen \\(1^2, 2^2, 3^2, \\dots\\) tills summan är minst 1 000.</p></li><li><p>Sedan skrivs antalet termer och summan ut.</p></li><li><p>\\(1+4+9+16+25+36+49+64+81+100+121+144+169=819\\) med \\(n=13\\).</p></li><li><p>Summan är fortfarande under 1 000, så slingan fortsätter.</p></li><li><p>\\(n=14\\): \\(819+196=1015\\).</p></li><li><p>Nu är villkoret \\(s&lt;1000\\) falskt, och slingan avslutas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> programmet skriver ut 14 och 1015</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Programmet adderar kvadrattal tills summan är minst 1 000</p><p><code>n</code> räknar hur många kvadrattal som har lagts till.</p></li><li><p class=\"facit-rubrik\">Summan efter 13 varv</p><div class=\"facit-matte\">\\[\\begin{aligned}&1+4+9+16+25\\\\&+36+49+64+81\\\\&+100+121+144+169=819\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ett varv till, eftersom 819 är mindre än 1 000</p><div class=\"facit-matte\">\\[819+14^2=819+196=1\\,015\\]</div></li><li><p class=\"facit-rubrik\">Nu är villkoret falskt</p><p>\\(1\\,015\\lt1\\,000\\) är falskt, så loopen slutar och skriver ut n och s.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 14 och 1015.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "formaga": [
       "procedur"
@@ -123728,7 +123757,8 @@ window.BANKMA1 = [
       "n",
       "s"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.418",
@@ -123739,8 +123769,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Vad skriver programmet ut?</p><p><code>x = 5</code><br><code>for i in range(3):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;x = 2*x - 1</code><br><code>print(x)</code></p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slingan körs tre gånger:</p></li></ol><ul><li>\\(x=2\\cdot5-1=9\\)</li><li>\\(x=2\\cdot9-1=17\\)</li><li>\\(x=2\\cdot17-1=33\\)</li></ul><p class=\"facit-svar\"><strong>Svar:</strong> 33</p></div>",
+    "t": "<p>Programmet halverar ett tal och lägger till 10, tre gånger i rad. Vilket tal skrivs ut?</p><p><code>x = 80</code><br><code>for i in range(3):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;x = x/2 + 10</code><br><code>print(x)</code></p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\"><code>range(3)</code> ger tre varv</p></li><li><p class=\"facit-rubrik\">Halvera x och lägg till 10 varje varv</p><div class=\"facit-matte\">\\[\\begin{aligned}&80/2+10=50\\\\&50/2+10=35\\\\&35/2+10=27{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 27.5, alltså 27,5.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "formaga": [
       "procedur"
@@ -123748,13 +123778,15 @@ window.BANKMA1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p><code>range(3)</code> betyder att slingan körs tre gånger. Uppdatera \\(x\\) varje gång.</p>",
+    "ledtrad": "<p>Halvera x och lägg till 10, tre gånger.</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
-    "rättSvar": 33,
-    "tolerans": null
+    "rättSvar": 27.5,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.420",
@@ -123766,7 +123798,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Vad skriver programmet ut? Beskriv också vad programmet beräknar.</p><p><code>k = 1000</code><br><code>ar = 0</code><br><code>while k &lt; 2000:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;k = k * 1.07</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;ar = ar + 1</code><br><code>print(ar)</code></p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Programmet räknar hur många år det tar för 1 000 kr att växa till minst 2 000 kr med 7 % ränta per år.</p></li><li><p>Det är fördubblingstiden.</p></li><li><p>\\(1{,}07^{10}\\approx1{,}967\\), så efter 10 år är \\(k\\approx1\\,967&lt;2\\,000\\) och slingan fortsätter.</p></li><li><p>\\(1{,}07^{11}\\approx2{,}105\\), så efter 11 år är \\(k\\ge2\\,000\\) och slingan avslutas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje varv är ett år med 7 % ränta</p><p>Programmet räknar hur många år det tar för 1 000 kr att växa till minst 2 000 kr, alltså hur lång tid det tar att fördubbla beloppet.</p></li><li><p class=\"facit-rubrik\">Pröva värdena runt gränsen 2 000 kr</p><div class=\"facit-matte\">\\[\\begin{aligned}&1\\,000\\cdot1{,}07^{10}\\approx1\\,967\\lt2\\,000\\\\&1\\,000\\cdot1{,}07^{11}\\approx2\\,105\\ge2\\,000\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Loopen slutar efter 11 varv</p><p>Efter 11 varv är <code>k &lt; 2000</code> falskt, och <code>ar</code> är 11.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 11. Det är antalet år tills 1 000 kr har fördubblats.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "formaga": [
       "procedur",
@@ -123781,7 +123813,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 11,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.421",
@@ -123792,8 +123825,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Vad skriver programmet ut?</p><p><code>s = 0</code><br><code>for k in range(1, 6):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;s = s + k</code><br><code>print(s)</code></p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><p>range(1, 6) ger talen 1–5; 6 ingår inte.</p><div class=\"facit-matte\">\\[1+2+3+4+5=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15</p></div>",
+    "t": "<p>Vilket tal skriver programmet ut när loopen är klar?</p><p><code>s = 0</code><br><code>for k in range(1, 6):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;s = s + k</code><br><code>print(s)</code></p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\"><code>range(1, 6)</code> ger talen 1–5</p><p>Det sista talet, 6, ingår inte.</p></li><li><p class=\"facit-rubrik\">Summan av talen</p><div class=\"facit-matte\">\\[1+2+3+4+5=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 15.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "formaga": [
       "procedur"
@@ -123807,7 +123840,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 15,
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.409",
@@ -154285,7 +154319,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "villkor med if och elif",
   "t": "<p>Programmet räknar ut priset på en biobiljett. Vad skriver programmet ut?</p><p><code>alder = 15</code><br><code>if alder &lt; 12:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;pris = 40</code><br><code>elif alder &lt; 18:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;pris = 60</code><br><code>else:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;pris = 90</code><br><code>print(pris)</code></p>",
-  "s": "<div class=\"facit-v2\"><p>Villkoret <code>alder &lt; 12</code> är falskt eftersom 15 inte är mindre än 12. Nästa villkor, <code>alder &lt; 18</code>, är sant, så <code>pris = 60</code>.</p><p>Programmet skriver ut 60.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva villkoren uppifrån</p><p>\\(15\\lt12\\) är falskt, så första grenen hoppas över.</p></li><li><p class=\"facit-rubrik\">Det första sanna villkoret bestämmer priset</p><p>\\(15\\lt18\\) är sant, så <code>pris = 60</code>.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 60.</p></div>",
   "familj": "Läsa och felsöka program",
   "formaga": [
     "procedur"
@@ -154300,7 +154334,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 60,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "6.423",
@@ -154312,8 +154347,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "räkna tal som uppfyller ett villkor",
-  "t": "<p>Vad skriver programmet ut? (<code>x % 4</code> är resten när \\(x\\) delas med 4, och <code>range(1, 31)</code> ger talen 1 till 30.)</p><p><code>antal = 0</code><br><code>for x in range(1, 31):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;if x % 4 == 0:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;antal = antal + 1</code><br><code>print(antal)</code></p>",
-  "s": "<div class=\"facit-v2\"><p>Programmet räknar hur många av talen 1–30 som är delbara med 4: 4, 8, 12, 16, 20, 24 och 28. Det är 7 tal.</p></div>",
+  "t": "<p>Programmet lägger ihop en del av talen 1–10. Vilket tal skrivs ut? (<code>x % 2</code> är resten när \\(x\\) delas med 2, och <code>range(1, 11)</code> ger talen 1 till 10.)</p><p><code>summa = 0</code><br><code>for x in range(1, 11):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;if x % 2 == 0:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;summa = summa + x</code><br><code>print(summa)</code></p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\"><code>x % 2 == 0</code> är sant för jämna tal</p><p>Bland talen 1–10 är det 2, 4, 6, 8 och 10.</p></li><li><p class=\"facit-rubrik\">Bara de jämna talen adderas</p><div class=\"facit-matte\">\\[2+4+6+8+10=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 30.</p></div>",
   "familj": "Läsa och felsöka program",
   "formaga": [
     "procedur",
@@ -154325,11 +154360,12 @@ window.BANKMA1 = [
   "självrättning": true,
   "traningsniva": 2,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vilka tal mellan 1 och 30 ger resten 0 vid division med 4?</p>",
+  "ledtrad": "<p>Vilka tal mellan 1 och 10 ger resten 0 vid division med 2?</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 7,
+  "rättSvar": 30,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "6.424",
@@ -154342,7 +154378,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "stegvis sökning efter en lösning",
   "t": "<p>Programmet söker en lösning till en ekvation genom att öka \\(x\\) i små steg. Vad skriver programmet ut?</p><p><code>x = 0</code><br><code>while x*x &lt; 50:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;x = x + 0.1</code><br><code>print(round(x, 1))</code></p>",
-  "s": "<div class=\"facit-v2\"><p>Loopen fortsätter så länge \\(x^2\\lt50\\). Eftersom \\(7{,}0^2=49\\lt50\\) och \\(7{,}1^2=50{,}41\\ge50\\) stannar den när \\(x=7{,}1\\).</p><p>Programmet ger alltså ett närmevärde till \\(\\sqrt{50}\\approx7{,}07\\), avrundat uppåt till närmaste tiondel.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Loopen fortsätter så länge \\(x^2\\lt50\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&7{,}0^2=49\\lt50\\\\&7{,}1^2=50{,}41\\ge50\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Programmet stannar vid första tiondelen med \\(x^2\\ge50\\)</p><p>Det är \\(x=7{,}1\\), ett närmevärde till \\(\\sqrt{50}\\approx7{,}07\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 7.1, alltså 7,1.</p></div>",
   "familj": "Läsa och felsöka program",
   "formaga": [
     "procedur",
@@ -154354,11 +154390,12 @@ window.BANKMA1 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>När slutar villkoret x·x < 50 att vara sant?</p>",
+  "ledtrad": "<p>När slutar villkoret <code>x*x &lt; 50</code> att vara sant? Pröva x = 7,0 och x = 7,1.</p>",
   "svarstyp": "numeriskt",
   "rättSvar": 7.1,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "6.425",
@@ -154372,7 +154409,7 @@ window.BANKMA1 = [
   "typ": "hitta felet i ett program",
   "t": "<p>Programmet ska beräkna medelvärdet av talen i listan, men det skriver ut fel svar. Vilken rad är fel?</p><p><code>tal = [4, 8, 6, 2]</code><br><code>summa = 0</code><br><code>for t in tal:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;summa = summa + t</code><br><code>medel = summa / 3</code><br><code>print(medel)</code></p>",
   "visaAlternativ": true,
-  "s": "<div class=\"facit-v2\"><p>Listan innehåller fyra tal, men summan delas med 3. Raden ska vara <code>medel = summa / 4</code>, eller ännu bättre <code>medel = summa / len(tal)</code>.</p><p>Då blir medelvärdet \\(\\dfrac{20}{4}=5\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärde = summan / antalet</p><p>Listan har fyra tal, men raden <code>medel = summa / 3</code> delar med 3.</p></li><li><p class=\"facit-rubrik\">Rätta raden</p><p>Skriv <code>medel = summa / 4</code> eller <code>medel = summa / len(tal)</code>.</p><div class=\"facit-matte\">\\[\\frac{4+8+6+2}{4}=\\frac{20}{4}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Raden <code>medel = summa / 3</code> är fel. Den ska dela med 4.</p></div>",
   "familj": "Läsa och felsöka program",
   "formaga": [
     "begrepp",
@@ -154409,7 +154446,8 @@ window.BANKMA1 = [
       "ratt": false,
       "kommentar": "Loopen går igenom alla tal i listan."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "6.426",
@@ -154422,7 +154460,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "Pythagoras sats i kod",
   "t": "<p>I Python betyder <code>**</code> upphöjt till. Vilket tal skriver programmet ut?</p><p><code>a = 6</code><br><code>b = 8</code><br><code>c = (a**2 + b**2) ** 0.5</code><br><code>print(c)</code></p>",
-  "s": "<div class=\"facit-v2\"><p>\\(c=\\sqrt{6^2+8^2}=\\sqrt{100}=10\\). Att upphöja till 0,5 är samma sak som att dra kvadratroten.</p><p>Programmet beräknar hypotenusan i en rätvinklig triangel med kateterna 6 och 8.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\"><code>** 0.5</code> betyder kvadratroten</p><div class=\"facit-matte\">\\[x^{0{,}5}=\\sqrt{x}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c=\\sqrt{a^2+b^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&c=\\sqrt{6^2+8^2}=\\sqrt{36+64}\\\\&\\phantom{c}=\\sqrt{100}=10\\end{aligned}\\]</div><p>Programmet räknar ut hypotenusan i en rätvinklig triangel med kateterna 6 och 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 10 (i Python 10.0).</p></div>",
   "familj": "Läsa och felsöka program",
   "formaga": [
     "procedur",
@@ -154438,7 +154476,8 @@ window.BANKMA1 = [
   "svarstyp": "numeriskt",
   "rättSvar": 10,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "6.427",
@@ -154450,8 +154489,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "sparande med insättning och ränta",
-  "t": "<p>Programmet beskriver ett sparande. Vad skriver programmet ut?</p><p><code>saldo = 0</code><br><code>for ar in range(3):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;saldo = saldo + 1000</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;saldo = saldo * 1.05</code><br><code>print(round(saldo))</code></p>",
-  "s": "<div class=\"facit-v2\"><p>Varje år sätts 1 000 kr in, och sedan växer hela saldot med 5 %.</p><ul><li>År 1: \\((0+1000)\\cdot1{,}05=1050\\)</li><li>År 2: \\((1050+1000)\\cdot1{,}05=2152{,}5\\)</li><li>År 3: \\((2152{,}5+1000)\\cdot1{,}05\\approx3310{,}1\\)</li></ul><p>Programmet skriver ut 3310.</p></div>",
+  "t": "<p>Programmet beskriver ett konto som får 4 % ränta varje år, och sedan tas 300 kr ut. Vad skriver programmet ut?</p><p><code>saldo = 2000</code><br><code>for ar in range(3):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;saldo = saldo * 1.04</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;saldo = saldo - 300</code><br><code>print(round(saldo))</code></p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje år: först räntan, sedan uttaget</p><p>Räntan räknas på saldot före uttaget.</p></li><li><p class=\"facit-rubrik\">Följ saldot år för år</p><p>En rad per år:</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\,000\\cdot1{,}04-300=1\\,780\\\\&1\\,780\\cdot1{,}04-300=1\\,551{,}2\\\\&1\\,551{,}2\\cdot1{,}04-300=1\\,313{,}248\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\"><code>round</code> avrundar till heltal</p><div class=\"facit-matte\">\\[1\\,313{,}248\\approx1\\,313\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 1313.</p></div>",
   "familj": "Läsa och felsöka program",
   "formaga": [
     "procedur"
@@ -154462,11 +154501,12 @@ window.BANKMA1 = [
   "självrättning": true,
   "traningsniva": 3,
   "arbetsinsats": 2,
-  "ledtrad": "<p>Gå igenom loopen ett varv i taget och skriv upp saldot.</p>",
+  "ledtrad": "<p>Gå igenom loopen ett år i taget. Räntan läggs till före uttaget.</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 3310,
+  "rättSvar": 1313,
   "tolerans": 0,
-  "svarFormat": "numeriskt"
+  "svarFormat": "numeriskt",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.598",
@@ -164845,8 +164885,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vad skriver programmet ut?</p><p><code>a = 3</code><br><code>b = a * 4</code><br><code>print(b + 5)</code></p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><div class=\"facit-matte\">\\[b=3\\cdot4=12,\\qquad12+5=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17</p></div>",
+    "t": "<p>Följ programmet rad för rad. Vilket tal skrivs ut?</p><p><code>a = 3</code><br><code>b = a * 4</code><br><code>print(b + 5)</code></p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut <code>b</code> först</p><div class=\"facit-matte\">\\[b=3\\cdot4=12\\]</div></li><li><p class=\"facit-rubrik\"><code>print</code> skriver ut värdet av uttrycket</p><div class=\"facit-matte\">\\[b+5=12+5=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 17.</p></div>",
     "familj": "Läsa och felsöka program",
     "formaga": [
       "procedur"
@@ -164861,7 +164901,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 17,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.431",
@@ -164873,7 +164914,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Flödesschemat beskriver en algoritm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"248\" viewBox=\"0 0 300 248\" role=\"img\" aria-label=\"Flödesschema: start x = 10, sedan x = x + 6, sedan x = 3 · x, skriv ut x.\"><title>Flödesschema: start x = 10, sedan x = x + 6, sedan x = 3 · x, skriv ut x.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"246\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"76.5\" y=\"20\" width=\"147\" height=\"34\" rx=\"17\" fill=\"#dff0e3\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><text x=\"150.0\" y=\"42.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Start: x = 10</text><line x1=\"150.0\" y1=\"54.0\" x2=\"150.0\" y2=\"72.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M150.0 76 l-5 -9 h10 z\" fill=\"#172b3a\"/><rect x=\"80.0\" y=\"76\" width=\"140\" height=\"34\" rx=\"4\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"150.0\" y=\"98.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">x = x + 6</text><line x1=\"150.0\" y1=\"110.0\" x2=\"150.0\" y2=\"128.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M150.0 132 l-5 -9 h10 z\" fill=\"#172b3a\"/><rect x=\"80.0\" y=\"132\" width=\"140\" height=\"34\" rx=\"4\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"2\"/><text x=\"150.0\" y=\"154.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\">x = 3 · x</text><line x1=\"150.0\" y1=\"166.0\" x2=\"150.0\" y2=\"184.0\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M150.0 188 l-5 -9 h10 z\" fill=\"#172b3a\"/><rect x=\"80.0\" y=\"188\" width=\"140\" height=\"34\" rx=\"17\" fill=\"#dff0e3\" stroke=\"#2f7d4a\" stroke-width=\"2\"/><text x=\"150.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Skriv ut x</text></svg></span><p>Vilket tal skrivs ut?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><p>Följ pilarna i flödesschemat.</p><div class=\"facit-matte\">\\[10+6=16,\\qquad3\\cdot16=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet ökas med 6</p><div class=\"facit-matte\">\\[x=10+6=16\\]</div></li><li><p class=\"facit-rubrik\">Sedan multipliceras x med 3</p><div class=\"facit-matte\">\\[x=3\\cdot16=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 skrivs ut.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "formaga": [
       "procedur"
@@ -164888,7 +164929,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 48,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.432",
@@ -164899,8 +164941,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vad skriver programmet ut?</p><p><code>s = 2</code><br><code>for i in range(4):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;s = s + 3</code><br><code>print(s)</code></p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><p>range(4) ger fyra varv.</p><div class=\"facit-matte\">\\[2+4\\cdot3=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14</p></div>",
+    "t": "<p>Variabeln s ökar lika mycket varje varv. Vilket tal skrivs ut till sist?</p><p><code>s = 2</code><br><code>for i in range(4):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;s = s + 3</code><br><code>print(s)</code></p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\"><code>range(4)</code> ger fyra varv</p><p>Varje varv lägger till 3 till <code>s</code>.</p></li><li><p class=\"facit-rubrik\">Startvärdet plus fyra tillägg</p><div class=\"facit-matte\">\\[2+4\\cdot3=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 14.</p></div>",
     "familj": "Läsa och felsöka program",
     "formaga": [
       "procedur"
@@ -164915,7 +164957,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 14,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.433",
@@ -164927,7 +164970,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Programmet körs, och tabellen visar värdet på <code>x</code> efter varje varv.</p><p><code>x = 5</code><br><code>for i in range(3):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;x = 2*x + 1</code></p><table class=\"data\"><tbody><tr><th>Varv</th><td>start</td><td>1</td><td>2</td><td>3</td></tr><tr><th>x</th><td>5</td><td>11</td><td>23</td><td>?</td></tr></tbody></table><p>Vilket värde ska stå i stället för frågetecknet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><div class=\"facit-matte\">\\[5\\to2\\cdot5+1=11\\to2\\cdot11+1=23\\to2\\cdot23+1=47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 47</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd regeln på värdet efter varv 2</p><div class=\"facit-matte\">\\[x=2\\cdot23+1=47\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera de tidigare varven</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\cdot5+1=11\\\\&2\\cdot11+1=23\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frågetecknet ska ersättas med 47.</p></div>",
     "familj": "Läsa och felsöka program",
     "formaga": [
       "procedur"
@@ -164942,7 +164985,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 47,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.434",
@@ -164954,7 +164998,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad skriver programmet ut?</p><p><code>temp = -3</code><br><code>if temp &lt; 0:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;print(\"is\")</code><br><code>else:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;print(\"vatten\")</code></p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><p>−3 är mindre än 0, så villkoret är sant och första grenen körs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> is</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva villkoret <code>temp &lt; 0</code></p><p>−3 är mindre än 0, så villkoret är sant.</p></li><li><p class=\"facit-rubrik\">När villkoret är sant körs raden under <code>if</code></p><p>Programmet skriver ut ordet is, och <code>else</code>-grenen hoppas över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> is</p></div>",
     "familj": "Läsa och felsöka program",
     "formaga": [
       "begrepp"
@@ -164984,7 +165028,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Programmet skriver ut ett ord, inte talet."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.435",
@@ -164996,7 +165041,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Programmet räknar hur många år det tar innan ett pris har passerat 200 kr om det ökar med 20 % per år.</p><p><code>pris = 100</code><br><code>ar = 0</code><br><code>while pris &lt; 200:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;pris = pris * 1.2</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;ar = ar + 1</code><br><code>print(ar)</code></p><p>Vad skriver programmet ut?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><div class=\"facit-matte\">\\[100\\cdot1{,}2^3=172{,}8<200\\]</div></li><li><p class=\"facit-rubrik\">Ett varv till</p><div class=\"facit-matte\">\\[100\\cdot1{,}2^4\\approx207{,}4>200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ priset varv för varv</p><div class=\"facit-matte\">\\[\\begin{aligned}&100\\cdot1{,}2=120\\\\&120\\cdot1{,}2=144\\\\&144\\cdot1{,}2=172{,}8\\\\&172{,}8\\cdot1{,}2=207{,}36\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Loopen slutar när priset är minst 200 kr</p><p>Efter tre varv är priset 172,8 kr, så loopen fortsätter. Efter fyra varv är det 207,36 kr, och \\(207{,}36\\lt200\\) är falskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 4.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "formaga": [
       "procedur"
@@ -165011,7 +165056,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 4,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.436",
@@ -165023,7 +165069,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad skriver programmet ut?</p><p><code>def f(x):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;return x**2 - 3</code><br><code>print(f(5))</code></p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in x = 5 i funktionen</p><div class=\"facit-matte\">\\[5^2-3=25-3=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\"><code>**</code> betyder upphöjt till</p><p>Funktionen beräknar \\(x^2-3\\).</p></li><li><p class=\"facit-rubrik\">Sätt in x = 5</p><div class=\"facit-matte\">\\[f(5)=5^2-3=25-3=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 22.</p></div>",
     "familj": "Läsa och felsöka program",
     "formaga": [
       "procedur"
@@ -165038,7 +165084,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 22,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.437",
@@ -165050,7 +165097,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett program ska beräkna arean av en rektangel som är 6 cm lång och 4 cm bred. Vilken rad ger rätt area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area är längd gånger bredd</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> print(6 * 4)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area = längd · bredd</p><div class=\"facit-matte\">\\[6\\cdot4=24\\text{ cm}^2\\]</div><p><code>*</code> betyder gånger i programmet, och <code>**</code> betyder upphöjt till.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> print(6 * 4)</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "formaga": [
       "begrepp"
@@ -165085,7 +165132,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "** betyder upphöjt till."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.438",
@@ -165097,7 +165145,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Programmet ska beräkna summan \\(1+2+3+\\dots+10\\), men det blir fel.</p><p><code>s = 0</code><br><code>for k in range(1, 10):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;s = s + k</code><br><code>print(s)</code></p><p>Vad skriver programmet faktiskt ut? (I Python ger <code>range(1, 10)</code> talen 1 till 9.)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><p>range(1, 10) slutar på 9. För att få med 10 ska det stå range(1, 11).</p><div class=\"facit-matte\">\\[1+2+\\dots+9=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\"><code>range(1, 10)</code> ger talen 1–9</p><p>Talet 10 kommer aldrig med.</p></li><li><p class=\"facit-rubrik\">Summan som programmet räknar ut</p><div class=\"facit-matte\">\\[1+2+\\dots+9=45\\]</div></li><li><p class=\"facit-rubrik\">Så rättas programmet</p><p>Med <code>range(1, 11)</code> kommer 10 med, och då blir summan 55.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 45.</p></div>",
     "familj": "Läsa och felsöka program",
     "formaga": [
       "procedur",
@@ -165113,7 +165161,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 45,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.439",
@@ -165152,7 +165201,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I Python ger <code>x % 3</code> resten när \\(x\\) delas med 3. Vad skriver programmet ut?</p><p><code>antal = 0</code><br><code>for x in range(1, 21):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;if x % 3 == 0:</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;antal = antal + 1</code><br><code>print(antal)</code></p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ programmet rad för rad och håll reda på variablernas värden</p><p>Programmet räknar talen 1–20 som är delbara med 3.</p><div class=\"facit-matte\">\\[3,\\ 6,\\ 9,\\ 12,\\ 15,\\ 18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\"><code>x % 3 == 0</code> är sant när talet är delbart med 3</p><p>Programmet räknar sådana tal bland 1–20.</p></li><li><p class=\"facit-rubrik\">Talen 1–20 som är delbara med 3</p><div class=\"facit-matte\">\\[3,\\ 6,\\ 9,\\ 12,\\ 15,\\ 18\\]</div><p>Det är 6 tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 6.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "formaga": [
       "procedur",
@@ -165168,7 +165217,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 6,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.441",
@@ -165180,7 +165230,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/1",
     "t": "<p>Programmet beskriver ett sparande där man sätter in pengar i början av varje år och får ränta i slutet av året.</p><p><code>saldo = 0</code><br><code>for ar in range(3):</code><br><code>&nbsp;&nbsp;&nbsp;&nbsp;saldo = (saldo + 500) * 1.05</code><br><code>print(round(saldo, 2))</code></p><p>Vad skriver programmet ut?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>År 1: \\((0+500)\\cdot1{,}05=525\\)</p></li><li><p>År 2: \\((525+500)\\cdot1{,}05=1\\,076{,}25\\)</p></li><li><p>År 3: \\((1\\,076{,}25+500)\\cdot1{,}05\\approx1\\,655{,}06\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1655.06</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje år: insättning först, sedan ränta</p><p>Raden <code>saldo = (saldo + 500) * 1.05</code> lägger till 500 kr och räknar sedan räntan på hela beloppet.</p></li><li><p class=\"facit-rubrik\">Följ saldot år för år</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{År 1: }(0+500)\\cdot1{,}05=525\\\\&\\text{År 2: }(525+500)\\cdot1{,}05=1\\,076{,}25\\\\&\\text{År 3: }(1\\,076{,}25+500)\\cdot1{,}05\\\\&\\phantom{\\text{År 3: }}=1\\,655{,}0625\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\"><code>round(saldo, 2)</code> avrundar till två decimaler</p><div class=\"facit-matte\">\\[1\\,655{,}0625\\approx1\\,655{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Programmet skriver ut 1655.06.</p></div>",
     "familj": "Programmering som matematiskt verktyg",
     "formaga": [
       "procedur"
@@ -165195,7 +165245,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 1655.06,
-    "tolerans": 0.006
+    "tolerans": 0.006,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.740",

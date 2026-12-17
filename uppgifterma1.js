@@ -125781,15 +125781,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett arbete kräver 36 m² material. För att täcka spill beställer man 8 % mer än den mängden.</p><p>Hur mycket material beställs?</p>",
-    "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Lägg till 8 % av de 36 m² som behövs.</p>\\[36\\cdot1{,}08=38{,}88\\,\\mathrm{m^2}.\\]<p><strong>Svar:</strong> 38,88 m².</p></div>",
+    "t": "<p>Till ett golv behövs 36 m² klinker. För att täcka spill beställer man 8 % mer än den mängden. Hur mycket klinker beställs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % mer betyder 108 % av behovet</p><div class=\"facit-matte\">\\[1+0{,}08=1{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beställning = behov · 1,08</p><div class=\"facit-matte\">\\[36\\cdot1{,}08=38{,}88\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,88 m²</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 38.88,
-    "tolerans": 0.005,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -125802,7 +125801,8 @@ window.BANKMA1 = [
       "Beräkna materialåtgång, spill och kostnad"
     ],
     "svarEnhet": "m²",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.07",
@@ -126363,22 +126363,21 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Ett golv på 52 m² ska läggas. Materialåtgången ökas med 12 % för spill.</p><p>a) Hur många m² material behövs?<br>b) Materialet kostar 289 kr per m². Beräkna materialkostnaden med den exakta mängden 58,24 m² och avrunda till hela kronor.<br>c) Om spillet i stället kan hållas nere till 5 %, hur mycket sparas jämfört med 12 % spill?</p>",
-    "kgInstruktion": "Avrunda till en decimal. Avrunda till hela kronor.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>52·1,12 = 58,24 ≈ <strong>58,2 m²</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>58,24·289 = 16 831,36 ≈ <strong>16 831 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid 5 % spill behövs 52·1,05 = 54,6 m² och kostnaden blir 15 779,40 kr.</p></li><li><p>Besparingen är 16 831,36−15 779,40 = 1 051,96 ≈ <strong>1 052 kr</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>Ett golv på 52 m² ska läggas med klinker. Man räknar med 12 % spill. Klinkern kostar 289 kr per m².</p><p>a) Hur många m² klinker behövs?<br>b) Vad kostar klinkern?<br>c) Om spillet kan hållas nere till 5 % i stället för 12 %, hur mycket sparar man då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % spill ger förändringsfaktorn 1,12</p><div class=\"facit-matte\">\\[52\\cdot1{,}12=58{,}24\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 58,24 m²</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängd med 12 % spill</p><div class=\"facit-matte\">\\[52\\cdot1{,}12=58{,}24\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = mängd · pris per m²</p><div class=\"facit-matte\">\\[58{,}24\\cdot289=16\\,831{,}36\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 16 831 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden med 12 % spill</p><div class=\"facit-matte\">\\[52\\cdot1{,}12\\cdot289=16\\,831{,}36\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Kostnaden med 5 % spill</p><div class=\"facit-matte\">\\[52\\cdot1{,}05\\cdot289=15\\,779{,}40\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Besparingen är skillnaden</p><div class=\"facit-matte\">\\[16\\,831{,}36-15\\,779{,}40\\]</div><div class=\"facit-matte\">\\[=1\\,051{,}96\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 1 052 kr.</p></div></div></div></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      58.2,
-      16831,
-      1052
+      58.24,
+      16831.36,
+      1051.96
     ],
     "tolerans": [
-      0.1,
-      1,
-      1
+      1e-09,
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -126386,39 +126385,50 @@ window.BANKMA1 = [
     ],
     "svarsstruktur": "ordnad",
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
-        "t": "<p>Ett golv på 52 m² ska läggas. Materialåtgången ökas med 12 % för spill.</p><div class=\"spel-en-del\">Hur många m² material bör beställas?</div>",
-        "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela först upp kostnaden i sina delar.</p></li><li><p>Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(52\\cdot1{,}12=\\)<strong>58,2 m²</strong></p></div></div>",
-        "ledtrad": "<p>Dela först upp kostnaden i sina delar. Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p>",
+        "t": "<p>Ett golv på 52 m² ska läggas med klinker. Man räknar med 12 % spill. Klinkern kostar 289 kr per m².</p><p>Hur många m² klinker behövs?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % spill ger förändringsfaktorn 1,12</p><div class=\"facit-matte\">\\[52\\cdot1{,}12=58{,}24\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 58,24 m²</p></div>",
+        "ledtrad": "<p>Spillet läggs till: behovet ska ökas med 12 %.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>Ett golv på 52 m² ska läggas. Materialåtgången ökas med 12 % för spill.</p><div class=\"spel-en-del\">Materialet kostar 289 kr per m². Vad blir materialkostnaden?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela först upp kostnaden i sina delar.</p></li><li><p>Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(58{,}24\\cdot289\\approx\\)<strong>16 831 kr</strong></p></div></div>",
-        "ledtrad": "<p>Dela först upp kostnaden i sina delar. Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p>",
+        "t": "<p>Ett golv på 52 m² ska läggas med klinker. Man räknar med 12 % spill. Klinkern kostar 289 kr per m².</p><p>Vad kostar klinkern?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängd med 12 % spill</p><div class=\"facit-matte\">\\[52\\cdot1{,}12=58{,}24\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = mängd · pris per m²</p><div class=\"facit-matte\">\\[58{,}24\\cdot289=16\\,831{,}36\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 16 831 kr.</p></div>",
+        "ledtrad": "<p>Räkna först ut mängden med spill och multiplicera med priset per m².</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "c",
-        "t": "<p>Ett golv på 52 m² ska läggas. Materialåtgången ökas med 12 % för spill.</p><div class=\"spel-en-del\">Materialet kostar 289 kr per m². Om spillet kan hållas nere till 5 % i stället för 12 %, hur mycket sparar man på materialkostnaden?</div>",
-        "kgInstruktion": "Avrunda till hela kronor.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela först upp kostnaden i sina delar.</p></li><li><p>Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> Vid 5 % spill: \\(52\\cdot1{,}05=54{,}6\\) m², vilket kostar \\(54{,}6\\cdot289=15\\,779\\) kr.<br>Besparingen blir \\(52\\cdot0{,}07\\cdot289=1\\,051{,}96\\), alltså <strong>ungefär 1 052 kr</strong></p></div></div>",
-        "ledtrad": "<p>Dela först upp kostnaden i sina delar. Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p>",
+        "t": "<p>Ett golv på 52 m² ska läggas med klinker. Man räknar med 12 % spill. Klinkern kostar 289 kr per m².</p><p>Om spillet kan hållas nere till 5 % i stället för 12 %, hur mycket sparar man då?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnaden med 12 % spill</p><div class=\"facit-matte\">\\[52\\cdot1{,}12\\cdot289=16\\,831{,}36\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Kostnaden med 5 % spill</p><div class=\"facit-matte\">\\[52\\cdot1{,}05\\cdot289=15\\,779{,}40\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Besparingen är skillnaden</p><div class=\"facit-matte\">\\[16\\,831{,}36-15\\,779{,}40\\]</div><div class=\"facit-matte\">\\[=1\\,051{,}96\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 1 052 kr.</p></div>",
+        "ledtrad": "<p>Jämför kostnaden med förändringsfaktorn 1,05 och med 1,12.</p>",
         "niva": "C",
         "poang": "0/1/0"
-      }],
+      }
+    ],
     "ledtrad": "<p>Jämför kostnaderna för förändringsfaktorerna 1,12 och 1,05. Använd samma pris per m² i båda fallen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "m²",
+      "kr",
+      "kr"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.19",
@@ -126704,57 +126714,72 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Ett arbete kräver netto 6,5 m² plattor. Man räknar med 8 % spill.</p><p>a) Hur många m² bör beställas?<br>b) Plattorna säljs i hela paket om 1,2 m². Hur många paket behövs?<br>c) Hur många m² blir över när paketen köpts?</p>",
-    "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>6,5·1,08 = <strong>7,02 m²</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>7,02/1,2 = 5,85, så det krävs <strong>6 paket</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>6 paket innehåller 7,2 m²; 7,2−7,02 = <strong>0,18 m²</strong> blir över.</p></li></ol></div></div></div>",
+    "t": "<p>Till ett litet badrumsgolv behövs 6,5 m² plattor. Man räknar med 8 % spill.</p><p>a) Hur många m² bör beställas?<br>b) Plattorna säljs i hela paket med 1,2 m². Hur många paket behövs?<br>c) Plattorna säljs i hela paket med 1,2 m². Hur många m² blir över när paketen har köpts?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % spill: multiplicera behovet med 1,08</p><div class=\"facit-matte\">\\[6{,}5\\cdot1{,}08=7{,}02\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,02 m²</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal paket med 1,2 m² i varje</p><div class=\"facit-matte\">\\[\\frac{7{,}02}{1{,}2}=5{,}85\\]</div></li><li><p class=\"facit-rubrik\">Man kan bara köpa hela paket</p><p>5 paket räcker inte, så det behövs 6 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 paket</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 paket innehåller</p><div class=\"facit-matte\">\\[6\\cdot1{,}2=7{,}2\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Det som blir över</p><div class=\"facit-matte\">\\[7{,}2-7{,}02=0{,}18\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,18 m²</p></div></div></div></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "7.02",
-      "6",
-      "0.18"
+      7.02,
+      6,
+      0.18
     ],
-    "tolerans": null,
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarsstruktur": "ordnad",
     "spelDelning": "deluppgifter",
-    "spelDelar": [{
+    "spelDelar": [
+      {
         "etikett": "a",
-        "t": "<p>Ett arbete kräver netto 6,5 m² plattor. Man räknar med 8 % spill.</p><div class=\"spel-en-del\">Hur många m² bör beställas?</div>",
-        "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela först upp kostnaden i sina delar.</p></li><li><p>Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}5\\cdot1{,}08=\\)<strong>7,02 m²</strong></p></div></div>",
-        "ledtrad": "<p>Dela först upp kostnaden i sina delar. Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p>",
+        "t": "<p>Till ett litet badrumsgolv behövs 6,5 m² plattor. Man räknar med 8 % spill.</p><p>Hur många m² bör beställas?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % spill: multiplicera behovet med 1,08</p><div class=\"facit-matte\">\\[6{,}5\\cdot1{,}08=7{,}02\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,02 m²</p></div>",
+        "ledtrad": "<p>Behovet ska ökas med 8 %.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>Ett arbete kräver netto 6,5 m² plattor. Man räknar med 8 % spill.</p><div class=\"spel-en-del\">Plattorna säljs i hela paket om 1,2 m². Hur många paket behövs?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela först upp kostnaden i sina delar.</p></li><li><p>Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{7{,}02}{1{,}2}=5{,}85\\). Man kan bara köpa hela paket, alltså <strong>6 paket</strong></p></div></div>",
-        "ledtrad": "<p>Dela först upp kostnaden i sina delar. Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p>",
+        "t": "<p>Till ett litet badrumsgolv behövs 6,5 m² plattor. Man räknar med 8 % spill.</p><p>Plattorna säljs i hela paket med 1,2 m². Hur många paket behövs?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal paket med 1,2 m² i varje</p><div class=\"facit-matte\">\\[\\frac{7{,}02}{1{,}2}=5{,}85\\]</div></li><li><p class=\"facit-rubrik\">Man kan bara köpa hela paket</p><p>5 paket räcker inte, så det behövs 6 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 paket</p></div>",
+        "ledtrad": "<p>Dela beställningen med 1,2 m² och avrunda uppåt.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>Ett arbete kräver netto 6,5 m² plattor. Man räknar med 8 % spill.</p><div class=\"spel-en-del\">Hur många m² blir över när paketen köpts?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela först upp kostnaden i sina delar.</p></li><li><p>Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\cdot1{,}2=7{,}2\\) m² köps in och 7,02 m² behövs: <strong>0,18 m² blir över</strong></p></div></div>",
-        "ledtrad": "<p>Dela först upp kostnaden i sina delar. Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p>",
+        "t": "<p>Till ett litet badrumsgolv behövs 6,5 m² plattor. Man räknar med 8 % spill.</p><p>Plattorna säljs i hela paket med 1,2 m². Hur många m² blir över när paketen har köpts?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 paket innehåller</p><div class=\"facit-matte\">\\[6\\cdot1{,}2=7{,}2\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Det som blir över</p><div class=\"facit-matte\">\\[7{,}2-7{,}02=0{,}18\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,18 m²</p></div>",
+        "ledtrad": "<p>Hur många m² innehåller de paket som köps?</p>",
         "niva": "C",
         "poang": "0/1/0"
-      }],
+      }
+    ],
     "ledtrad": "<p>Räkna först fram behovet inklusive spill. Paketantalet måste sedan avrundas uppåt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "m²",
+      "paket",
+      "m²"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.26",
@@ -127092,18 +127117,22 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Hur mycket ska beställas när spillet räknas med?</p><p>a) 20 m² behövs, spill 10 %<br>b) 35 m behövs, spill 5 %<br>c) 60 st behövs, spill 15 %</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[20\\cdot1{,}10=22\\]</div></li><li><p class=\"facit-rubrik\">b) Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[35\\cdot1{,}05=36{,}75\\]</div></li><li><p class=\"facit-rubrik\">c) Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[60\\cdot1{,}15=69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 22 m² b) 36,75 m c) 69 st</p></div>",
+    "t": "<p>Hur mycket ska beställas när spillet räknas med?</p><p>a) Till ett trädäck behövs 25 m² brädor, och man räknar med 12 % spill.<br>b) Till ett elarbete behövs 35 m kabel, och man räknar med 5 % spill.<br>c) Till en trädgårdsmur behövs 60 stenar, och man räknar med att 15 % går sönder.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % spill: multiplicera med 1,12</p><div class=\"facit-matte\">\\[25\\cdot1{,}12=28\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 m²</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % spill: multiplicera med 1,05</p><div class=\"facit-matte\">\\[35\\cdot1{,}05=36{,}75\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36,75 m</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">15 % spill: multiplicera med 1,15</p><div class=\"facit-matte\">\\[60\\cdot1{,}15=69\\text{ stenar}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 69 stenar</p></div></div></div></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "22",
-      "36.75",
-      "69"
+      28,
+      36.75,
+      69
     ],
-    "tolerans": null,
+    "tolerans": [
+      1e-09,
+      1e-09,
+      1e-09
+    ],
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -127113,25 +127142,25 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Hur mycket ska beställas när spillet räknas med?</p><div class=\"spel-en-del\">20 m² behövs, spill 10 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[20\\cdot1{,}10=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 m²</p></div>",
-        "ledtrad": "<p>Dela först upp kostnaden i sina delar. Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p>",
+        "t": "<p>Hur mycket ska beställas när spillet räknas med?</p><p>Till ett trädäck behövs 25 m² brädor, och man räknar med 12 % spill.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % spill: multiplicera med 1,12</p><div class=\"facit-matte\">\\[25\\cdot1{,}12=28\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 m²</p></div>",
+        "ledtrad": "<p>Brädorna ska räcka till 25 m² plus 12 % av det.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>Hur mycket ska beställas när spillet räknas med?</p><div class=\"spel-en-del\">35 m behövs, spill 5 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[35\\cdot1{,}05=36{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36,75 m</p></div>",
-        "ledtrad": "<p>Dela först upp kostnaden i sina delar. Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p>",
+        "t": "<p>Hur mycket ska beställas när spillet räknas med?</p><p>Till ett elarbete behövs 35 m kabel, och man räknar med 5 % spill.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % spill: multiplicera med 1,05</p><div class=\"facit-matte\">\\[35\\cdot1{,}05=36{,}75\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36,75 m</p></div>",
+        "ledtrad": "<p>Vilken förändringsfaktor hör till 5 % mer?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>Hur mycket ska beställas när spillet räknas med?</p><div class=\"spel-en-del\">60 st behövs, spill 15 %</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[60\\cdot1{,}15=69\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 69 st</p></div>",
-        "ledtrad": "<p>Dela först upp kostnaden i sina delar. Beräkna fasta och rörliga delar samt eventuella procentpåslag eller rabatter i rätt ordning innan de summeras.</p>",
+        "t": "<p>Hur mycket ska beställas när spillet räknas med?</p><p>Till en trädgårdsmur behövs 60 stenar, och man räknar med att 15 % går sönder.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">15 % spill: multiplicera med 1,15</p><div class=\"facit-matte\">\\[60\\cdot1{,}15=69\\text{ stenar}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 69 stenar</p></div>",
+        "ledtrad": "<p>Hur många stenar är 15 % av 60?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -127142,7 +127171,18 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "m²",
+      "m",
+      "stenar"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.31",
@@ -128953,13 +128993,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett golv är 42 m². Man räknar med 7 % spill. Hur mycket material bör beställas?</p><span class=\"fig\"><svg width=\"313\" height=\"258\" viewBox=\"0 0 313 258\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rektangel med bredden 7,0 m och höjden 6,0 m\"><rect x=\"1\" y=\"1\" width=\"311\" height=\"256\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"78\" y=\"42\" width=\"175\" height=\"150\" fill=\"#F2F5F8\" stroke=\"#315F91\" stroke-width=\"2.5\"/><text x=\"166\" y=\"122\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\" fill=\"#50494B\">golv 42 m²</text><g stroke=\"#50494B\" stroke-width=\"1.4\"><line x1=\"78\" y1=\"218\" x2=\"253\" y2=\"218\"/><line x1=\"78\" y1=\"212\" x2=\"78\" y2=\"224\"/><line x1=\"253\" y1=\"212\" x2=\"253\" y2=\"224\"/></g><text x=\"166\" y=\"238\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"12.5\">7,0 m</text><g stroke=\"#50494B\" stroke-width=\"1.4\"><line x1=\"52\" y1=\"42\" x2=\"52\" y2=\"192\"/><line x1=\"46\" y1=\"42\" x2=\"58\" y2=\"42\"/><line x1=\"46\" y1=\"192\" x2=\"58\" y2=\"192\"/></g><text x=\"43\" y=\"121\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"12.5\">6,0 m</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[42\\cdot1{,}07=44{,}94\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44,94 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7 % spill: multiplicera golvets area med 1,07</p><div class=\"facit-matte\">\\[42\\cdot1{,}07=44{,}94\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44,94 m²</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "44.94",
-    "tolerans": null,
+    "rättSvar": 44.94,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -128970,7 +129010,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.75",
@@ -135165,15 +135208,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Det behövs 40 m material. För att täcka spill lägger man till 5 %. Materialet kostar 120 kr per meter. Bestäm totalkostnaden.</p>",
-    "kgInstruktion": "Avrunda till närmaste krona.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Med 5 % spill behövs</p><div class=\"facit-matte\">\\[40\\cdot 1{,}05=42\\, \\mathrm{m}\\]</div></div></li><li><p>Kostnaden blir 42·120 = <strong>5 040 kr</strong>.</p></li></ol></div>",
+    "t": "<p>Till en altan behövs 40 m trall. För att täcka spill lägger man till 5 %. Trallen kostar 120 kr per meter. Vad kostar trallen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängd med 5 % spill</p><div class=\"facit-matte\">\\[40\\cdot1{,}05=42\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = mängd · pris per meter</p><div class=\"facit-matte\">\\[42\\cdot120=5\\,040\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 040 kr</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 5040,
-    "tolerans": 0.51,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -135185,7 +135227,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.223",
@@ -135196,26 +135240,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett arbete behöver 60 m nettomaterial. Materialet kostar 75 kr/m. Den totala materialkostnaden blev 4 860 kr. Hur många procent spill hade man räknat med?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>4 860/75 = 64,8 m köpt material.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Extra mängd är</p><div class=\"facit-matte\">\\[64{,}8-60=4{,}8\\, \\mathrm{m}\\]</div></div></li><li><p>4,8/60·100 = <strong>8 %</strong>.</p></li></ol></div>",
+    "t": "<p>Till ett staket behövs 80 m nät. Nätet kostar 85 kr/m, och allt nät som köptes kostade 7 412 kr. Hur många procent spill räknade man med?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Så många meter nät köptes</p><div class=\"facit-matte\">\\[\\frac{7\\,412}{85}=87{,}2\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Spillet i meter</p><div class=\"facit-matte\">\\[87{,}2-80=7{,}2\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Spillet i procent av behovet</p><div class=\"facit-matte\">\\[\\frac{7{,}2}{80}=0{,}09=9\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 %</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 8,
-    "tolerans": 0.1,
+    "rättSvar": 9,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>Arbeta baklänges: kostnad → köpt mängd → extra mängd → procent av nettobehovet.</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Hur många meter nät fick man för pengarna? Jämför med de 80 m som behövdes.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.224",
@@ -135226,8 +135272,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Ett arbete behöver 25 m nettomaterial. Leverantör A tar 90 kr/m och du räknar med 12 % spill. Leverantör B tar 95 kr/m men spillet bedöms bli 8 %. Vilket alternativ ger lägst materialkostnad och hur stor är skillnaden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[A:\\ 25\\cdot1{,}12\\cdot90=2\\,520,\\qquad B:\\ 25\\cdot1{,}08\\cdot95=2\\,565\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[2\\,565-2\\,520=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, 45 kr billigare</p></div>",
+    "t": "<p>Till ett staket behövs 25 m nät. Leverantör A tar 90 kr/m, och då räknar du med 12 % spill. Leverantör B tar 95 kr/m, men nätet är lättare att kapa, så spillet blir bara 8 %. Vilken leverantör ger lägst kostnad, och hur stor är skillnaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Leverantör A: 12 % spill och 90 kr/m</p><div class=\"facit-matte\">\\[25\\cdot1{,}12\\cdot90=2\\,520\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Leverantör B: 8 % spill och 95 kr/m</p><div class=\"facit-matte\">\\[25\\cdot1{,}08\\cdot95=2\\,565\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[2\\,565-2\\,520=45\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, som är 45 kr billigare.</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -135238,7 +135284,7 @@ window.BANKMA1 = [
     ],
     "tolerans": [
       null,
-      1
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -135259,7 +135305,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.225",
@@ -135270,8 +135317,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett arbete behöver 80 m nettomaterial. Med 4 % spill blir behovet 83,2 m. Materialet säljs endast i hela 5-metersrullar och kostar 55 kr/m. a) Hur många rullar måste köpas? b) Vad blir inköpskostnaden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Antal rullar, avrundat uppåt</p><div class=\"facit-matte\">\\[\\frac{83{,}2}{5}=16{,}64\\quad\\Rightarrow\\quad17\\]</div></li><li><p class=\"facit-rubrik\">b) 17 rullar ger 85 m</p><div class=\"facit-matte\">\\[85\\cdot55=4\\,675\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 17 rullar b) 4 675 kr</p></div>",
+    "t": "<p>En elektriker behöver 80 m kabel och räknar med 4 % spill. Kabeln säljs bara i hela rullar med 5 m och kostar 55 kr/m.</p><p>a) Hur många rullar måste köpas?<br>b) Vad kostar kabeln?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kabel med 4 % spill</p><div class=\"facit-matte\">\\[80\\cdot1{,}04=83{,}2\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Antal rullar med 5 m</p><div class=\"facit-matte\">\\[\\frac{83{,}2}{5}=16{,}64\\]</div><p>16 rullar räcker inte, så det behövs 17.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 rullar</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">17 rullar innehåller</p><div class=\"facit-matte\">\\[17\\cdot5=85\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = längd · pris per meter</p><div class=\"facit-matte\">\\[85\\cdot55=4\\,675\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 675 kr</p></div></div></div></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -135302,28 +135349,29 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett arbete behöver 80 m nettomaterial. Med 4 % spill blir behovet 83,2 m. Materialet säljs endast i hela 5-metersrullar och kostar 55 kr/m.<p>Hur många rullar måste köpas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal rullar, avrundat uppåt</p><div class=\"facit-matte\">\\[\\frac{83{,}2}{5}=16{,}64\\quad\\Rightarrow\\quad17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 rullar</p></div>",
+        "t": "<p>En elektriker behöver 80 m kabel och räknar med 4 % spill. Kabeln säljs bara i hela rullar med 5 m och kostar 55 kr/m.</p><p>Hur många rullar måste köpas?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kabel med 4 % spill</p><div class=\"facit-matte\">\\[80\\cdot1{,}04=83{,}2\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Antal rullar med 5 m</p><div class=\"facit-matte\">\\[\\frac{83{,}2}{5}=16{,}64\\]</div><p>16 rullar räcker inte, så det behövs 17.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 rullar</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Rullantalet måste avrundas uppåt innan kostnaden beräknas.</p>",
+        "ledtrad": "<p>Lägg till spillet och dela med 5 m. Kan man köpa en del av en rulle?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Ett arbete behöver 80 m nettomaterial. Med 4 % spill blir behovet 83,2 m. Materialet säljs endast i hela 5-metersrullar och kostar 55 kr/m.<p>Vad blir inköpskostnaden?</p><p><em>Det krävs 17 hela rullar.</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">17 rullar ger 85 m</p><div class=\"facit-matte\">\\[85\\cdot55=4\\,675\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 675 kr</p></div>",
+        "t": "<p>En elektriker behöver 80 m kabel och räknar med 4 % spill. Kabeln säljs bara i hela rullar med 5 m och kostar 55 kr/m.</p><p>Vad kostar kabeln?</p><p><em>Det behövs 17 rullar.</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">17 rullar innehåller</p><div class=\"facit-matte\">\\[17\\cdot5=85\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = längd · pris per meter</p><div class=\"facit-matte\">\\[85\\cdot55=4\\,675\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 675 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Rullantalet måste avrundas uppåt innan kostnaden beräknas.</p>",
+        "ledtrad": "<p>Man betalar för hela rullar, inte bara för det som används.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.226",
@@ -135334,8 +135382,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett arbete behöver 50 m nettomaterial. Man lägger på 10 % spill och materialet kostar 64 kr/m. a) Hur många meter köps? b) Hur mycket av materialkostnaden motsvarar själva spillpåslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[50\\cdot1{,}10=55\\]</div></li><li><p class=\"facit-rubrik\">b) Spillet är skillnaden</p><div class=\"facit-matte\">\\[55-50=5\\ \\mathrm m,\\qquad5\\cdot64=320\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 55 m b) 320 kr</p></div>",
+    "t": "<p>Till en rabatt behövs 50 m kantsten. Man lägger till 10 % för spill, och kantstenen kostar 64 kr/m.</p><p>a) Hur många meter kantsten köps?<br>b) Hur mycket av kostnaden beror på spillet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 % spill: multiplicera med 1,10</p><div class=\"facit-matte\">\\[50\\cdot1{,}10=55\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55 m</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillet i meter</p><div class=\"facit-matte\">\\[50\\cdot0{,}10=5\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Spillets kostnad</p><div class=\"facit-matte\">\\[5\\cdot64=320\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 320 kr</p></div></div></div></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -135366,28 +135414,29 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett arbete behöver 50 m nettomaterial. Man lägger på 10 % spill och materialet kostar 64 kr/m.<p>Hur många meter köps?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[50\\cdot1{,}10=55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55 m</p></div>",
+        "t": "<p>Till en rabatt behövs 50 m kantsten. Man lägger till 10 % för spill, och kantstenen kostar 64 kr/m.</p><p>Hur många meter kantsten köps?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 % spill: multiplicera med 1,10</p><div class=\"facit-matte\">\\[50\\cdot1{,}10=55\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 55 m</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Spillkostnaden är kostnaden för den extra mängden, inte för hela inköpet.</p>",
+        "ledtrad": "<p>Kantstenen ska räcka till 50 m plus 10 %.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Ett arbete behöver 50 m nettomaterial. Man lägger på 10 % spill och materialet kostar 64 kr/m.<p>Hur mycket av materialkostnaden motsvarar själva spillpåslaget?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillet är skillnaden</p><div class=\"facit-matte\">\\[55-50=5\\ \\mathrm m,\\qquad5\\cdot64=320\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 320 kr</p></div>",
+        "t": "<p>Till en rabatt behövs 50 m kantsten. Man lägger till 10 % för spill, och kantstenen kostar 64 kr/m.</p><p>Hur mycket av kostnaden beror på spillet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillet i meter</p><div class=\"facit-matte\">\\[50\\cdot0{,}10=5\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Spillets kostnad</p><div class=\"facit-matte\">\\[5\\cdot64=320\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 320 kr</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Spillkostnaden är kostnaden för den extra mängden, inte för hela inköpet.</p>",
+        "ledtrad": "<p>Räkna bara på den extra mängden, inte på allt som köps.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.227",
@@ -135398,27 +135447,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Efter att 8 % spill har lagts till blir materialbeställningen 54 m. Hur stort var det planerade nettobehovet före spillpåslaget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[x\\cdot1{,}08=54\\quad\\Rightarrow\\quad x=\\frac{54}{1{,}08}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 m</p></div>",
+    "t": "<p>En rörmokare lägger till 8 % för spill och beställer 81 m rör. Hur många meter rör behövs utan spill?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beställningen är behovet gånger 1,08</p><div class=\"facit-matte\">\\[x\\cdot1{,}08=81\\]</div></li><li><p class=\"facit-rubrik\">Dela med 1,08 för att få behovet</p><div class=\"facit-matte\">\\[x=\\frac{81}{1{,}08}=75\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 m</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 50,
-    "tolerans": 0,
+    "rättSvar": 75,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>När slutmängden efter ett procentpåslag är känd arbetar du baklänges genom att dividera med förändringsfaktorn.</p>",
+    "ledtrad": "<p>Beställningen är 108 % av behovet. Hur går man baklänges från 108 %?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.228",
@@ -135429,8 +135479,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett material kostar 120 kr/m. Budgeten är 6600 kr och man behöver lägga på 10 % för spill. Hur många meter nettomaterial kan projektet högst kräva?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Budgeten räcker till 6 600/120 = 55 m inköpt material.</p></li><li><p>Eftersom inköpsmängden är 110 % av nettot blir nettobehovet 55/1,10 = <strong>50 m</strong>.</p></li></ol></div>",
+    "t": "<p>Panel kostar 120 kr/m. Budgeten är 6 600 kr, och man behöver lägga till 10 % för spill. Hur många meter panel kan arbetet högst kräva?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Så många meter räcker budgeten till</p><div class=\"facit-matte\">\\[\\frac{6\\,600}{120}=55\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">55 m är behovet plus 10 %</p><div class=\"facit-matte\">\\[x\\cdot1{,}10=55\\]</div><div class=\"facit-matte\">\\[x=\\frac{55}{1{,}10}=50\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 m</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -135450,7 +135500,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.229",
@@ -135461,8 +135512,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett arbete kräver 72 m användbart material. Man räknar med 5 % spill och materialet säljs i hela rullar om 10 m. Hur många rullar måste minst köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Med 5 % spill behövs</p><div class=\"facit-matte\">\\[72\\cdot 1{,}05=75{,}6\\, \\mathrm{m}\\]</div></div></li><li><p>Det är 7,56 rullar à 10 m, så minst <strong>8 rullar</strong> måste köpas.</p></li></ol></div>",
+    "t": "<p>Till ett golv behövs 72 m golvlist. Man räknar med 5 % spill, och listen säljs i hela rullar med 10 m. Hur många rullar måste köpas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängd med 5 % spill</p><div class=\"facit-matte\">\\[72\\cdot1{,}05=75{,}6\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Antal rullar med 10 m</p><div class=\"facit-matte\">\\[\\frac{75{,}6}{10}=7{,}56\\]</div><p>7 rullar räcker inte, så det behövs 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 rullar</p></div>",
     "familj": "Svinn och utbyte",
     "geogebra": false,
     "miniräknare": true,
@@ -135475,13 +135526,15 @@ window.BANKMA1 = [
       "problemlösning"
     ],
     "svarFormat": "heltal",
-    "ledtrad": "<p>Räkna fram mängden inklusive spill och avrunda sedan antalet rullar uppåt.</p>",
+    "ledtrad": "<p>Lägg till spillet och tänk på att man bara kan köpa hela rullar.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "svarEnhet": "rullar",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.401",
@@ -137666,7 +137719,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett golv kräver 20 m² parkett. Man räknar med 10 % spill. Hur många m² ska köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[20\\cdot1{,}10=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 % spill: multiplicera med 1,10</p><div class=\"facit-matte\">\\[20\\cdot1{,}10=22\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 22 m²</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": false,
@@ -137679,13 +137732,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m²",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "ledtrad": "<p>Parketten ska räcka till 20 m² och dessutom 10 % till.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.455",
@@ -137697,7 +137751,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En vägg kräver 30 m² kakel. Man räknar med 15 % spill. Hur många m² ska köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[30\\cdot1{,}15=34{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34,5 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">15 % av 30 m² läggs till</p><div class=\"facit-matte\">\\[0{,}15\\cdot30=4{,}5\\text{ m}^2\\]</div><div class=\"facit-matte\">\\[30+4{,}5=34{,}5\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34,5 m²</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -137710,13 +137764,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m²",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "ledtrad": "<p>Räkna ut 15 % av 30 m² och lägg till det.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.456",
@@ -137727,8 +137782,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett arbete kräver 80 m kabel. Man lägger till 5 % för spill. Hur många meter ska köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[80\\cdot1{,}05=84\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 84 m</p></div>",
+    "t": "<p>Till en bastu behövs 80 m panel. Man lägger till 5 % för spill. Hur många meter panel ska köpas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % spill: multiplicera med 1,05</p><div class=\"facit-matte\">\\[80\\cdot1{,}05=84\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 84 m</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -137741,13 +137796,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till 5 % mer?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.457",
@@ -137758,8 +137814,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kock köper 5 kg potatis. Vid skalning försvinner 20 %. Hur många kg skalad potatis blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svinn: \\(\\text{kvar}=\\text{mängd}\\cdot(1-\\text{svinn})\\)</p><div class=\"facit-matte\">\\[5\\cdot0{,}80=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 kg</p></div>",
+    "t": "<p>En grönsakshandlare köper 5 kg morötter med blast. När blasten skärs bort försvinner 20 % av vikten. Hur många kg morötter blir kvar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">20 % försvinner, så 80 % blir kvar</p><div class=\"facit-matte\">\\[5\\cdot0{,}80=4\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 kg</p></div>",
     "familj": "Svinn och utbyte",
     "geogebra": false,
     "miniräknare": false,
@@ -137772,13 +137828,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "ledtrad": "<p>Hur många procent av morötterna finns kvar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.458",
@@ -137790,27 +137847,27 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett rum behöver 12 m² matta. Man räknar med 8 % spill. Hur många m² matta behövs?</p>",
-    "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[12\\cdot1{,}08=12{,}96\\approx13{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,0 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 % spill: multiplicera med 1,08</p><div class=\"facit-matte\">\\[12\\cdot1{,}08=12{,}96\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,96 m², alltså ungefär 13 m².</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 13,
-    "tolerans": 0.06,
+    "rättSvar": 12.96,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m²",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "ledtrad": "<p>Mattan ska räcka till 12 m² plus 8 %.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.459",
@@ -137822,7 +137879,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Av 6 kg kyckling blir 4,5 kg användbart kött. Hur många procent är svinnet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svinn i procent: \\(\\frac{\\text{svinnet}}{\\text{hela mängden}}\\)</p><div class=\"facit-matte\">\\[\\frac{6-4{,}5}{6}=\\frac{1{,}5}{6}=0{,}25=25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svinnet i kilogram</p><div class=\"facit-matte\">\\[6-4{,}5=1{,}5\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Svinnet i procent av hela kycklingen</p><div class=\"facit-matte\">\\[\\frac{1{,}5}{6}=0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
     "familj": "Svinn och utbyte",
     "geogebra": false,
     "miniräknare": true,
@@ -137833,14 +137890,16 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Hur många kilogram försvinner? Jämför med de 6 kg man började med.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.460",
@@ -137852,7 +137911,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En snickare behöver 45 m list och räknar med 10 % spill. Listerna säljs i längder om 2,4 m. Hur många hela längder måste köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[45\\cdot1{,}10=49{,}5\\]</div></li><li><p class=\"facit-rubrik\">Antal längder, avrundat uppåt</p><div class=\"facit-matte\">\\[\\frac{49{,}5}{2{,}4}\\approx20{,}6\\quad\\Rightarrow\\quad21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 längder</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lister med 10 % spill</p><div class=\"facit-matte\">\\[45\\cdot1{,}10=49{,}5\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Antal längder med 2,4 m</p><div class=\"facit-matte\">\\[\\frac{49{,}5}{2{,}4}\\approx20{,}6\\]</div><p>20 längder räcker inte, så det behövs 21.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 längder</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -137864,13 +137923,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "ledtrad": "<p>Räkna först ut hur många meter list som behövs med spill. Hur många hela längder räcker till det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "svarEnhet": "längder",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.461",
@@ -137881,8 +137942,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kokerska behöver 3 kg rensad fisk. Vid rensning försvinner 40 %. Hur många kg orensad fisk ska köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svinn: \\(\\text{kvar}=\\text{mängd}\\cdot(1-\\text{svinn})\\)</p><div class=\"facit-matte\">\\[0{,}60x=3\\quad\\Rightarrow\\quad x=\\frac{3}{0{,}60}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 kg</p></div>",
+    "t": "<p>En restaurang behöver 3 kg benfritt lammkött. Ben och fett är 40 % av vikten. Hur många kg kött med ben ska köpas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">40 % är ben och fett, så 60 % blir kvar</p><div class=\"facit-matte\">\\[0{,}60x=3\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,60</p><div class=\"facit-matte\">\\[x=\\frac{3}{0{,}60}=5\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 kg</p></div>",
     "familj": "Svinn och utbyte",
     "geogebra": false,
     "miniräknare": true,
@@ -137895,13 +137956,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kg",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "ledtrad": "<p>Köttet som blir kvar är 60 % av det man köper. 60 % av vad är 3 kg?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.462",
@@ -137913,7 +137975,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Kakel kostar 320 kr/m². Ett badrum kräver 15 m² och man räknar med 10 % spill. Vad kostar kaklet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[15\\cdot1{,}10=16{,}5\\]</div></li><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[16{,}5\\cdot320=5\\,280\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 280 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kakel med 10 % spill</p><div class=\"facit-matte\">\\[15\\cdot1{,}10=16{,}5\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = area · pris per m²</p><div class=\"facit-matte\">\\[16{,}5\\cdot320=5\\,280\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 280 kr</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -137926,13 +137988,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "ledtrad": "<p>Lägg till spillet först. Multiplicera sedan med priset per m².</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.463",
@@ -137944,7 +138007,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En butik köper in 200 bananer. Erfarenhetsmässigt blir 6 % osäljbara. Hur många bananer kan förväntas säljas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svinn: \\(\\text{kvar}=\\text{mängd}\\cdot(1-\\text{svinn})\\)</p><div class=\"facit-matte\">\\[200\\cdot0{,}94=188\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 188</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 % blir osäljbara, så 94 % kan säljas</p><div class=\"facit-matte\">\\[200\\cdot0{,}94=188\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 188 bananer</p></div>",
     "familj": "Svinn och utbyte",
     "geogebra": false,
     "miniräknare": false,
@@ -137956,13 +138019,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "ledtrad": "<p>Hur många procent av bananerna går att sälja?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "svarEnhet": "bananer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.464",
@@ -137973,13 +138038,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Efter 12 % spill blev det 44 m² användbar skiva. Hur många m² skiva köptes?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svinn: \\(\\text{kvar}=\\text{mängd}\\cdot(1-\\text{svinn})\\)</p><div class=\"facit-matte\">\\[0{,}88x=44\\quad\\Rightarrow\\quad x=\\frac{44}{0{,}88}=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 m²</p></div>",
+    "t": "<p>En snickare köper gipsskivor. Efter kapningen har 12 % blivit spill, och 61,6 m² kan användas. Hur många m² gipsskiva köptes?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % blev spill, så 88 % kan användas</p><div class=\"facit-matte\">\\[0{,}88x=61{,}6\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,88</p><div class=\"facit-matte\">\\[x=\\frac{61{,}6}{0{,}88}=70\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 m²</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 50,
+    "rättSvar": 70,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -137987,13 +138052,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m²",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "ledtrad": "<p>Det som kan användas är 88 % av det som köptes.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.465",
@@ -138005,7 +138071,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tak på 64 m² ska täckas med takpapp. Man lägger till 15 % för överlapp och spill. Hur många m² papp behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[64\\cdot1{,}15=73{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 73,6 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">15 % för överlapp och spill: multiplicera med 1,15</p><div class=\"facit-matte\">\\[64\\cdot1{,}15=73{,}6\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 73,6 m²</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -138018,13 +138084,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m²",
-    "ledtrad": "<p>Spill läggs till nettobehovet: bruttobehov = nettobehov · (1 + spill i decimalform).</p>",
+    "ledtrad": "<p>Överlappet gör att det behövs mer papp än takets area. Hur mycket mer?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.466",
@@ -138036,7 +138103,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Varför räknar man med spill när man köper material?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kapning, skarvar och felsågningar gör att mer material än nettobehovet går åt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En del av materialet går förlorat vid kapning och passning.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Material går förlorat när det kapas</p><p>Bitar som sågas bort vid väggar och hörn, skarvar och felsågningar gör att det går åt mer än golvets eller väggens area.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En del av materialet går förlorat vid kapning och passning.</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -138048,14 +138115,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Tänk på om spillet ska läggas till eller dras bort, och vad procentsatsen räknas på.</p>",
+    "ledtrad": "<p>Tänk på vad som händer med bitarna som sågas bort vid en vägg.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
     ],
-    "alternativ": [{"txt": "Spill finns bara vid dåligt arbete", "ratt": false, "kommentar": "Spill uppstår även när man arbetar noggrant."}, {"txt": "Det är ett krav för att få köpa material", "ratt": false, "kommentar": "Det finns inget sådant krav."}, {"txt": "Materialet blir billigare då", "ratt": false, "kommentar": "Mer material kostar mer, inte mindre."}, {"txt": "En del av materialet går förlorat vid kapning och passning", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Spill finns bara vid dåligt arbete",
+        "ratt": false,
+        "kommentar": "Spill uppstår även när man arbetar noggrant."
+      },
+      {
+        "txt": "Det är ett krav för att få köpa material",
+        "ratt": false,
+        "kommentar": "Det finns inget sådant krav."
+      },
+      {
+        "txt": "Materialet blir billigare då",
+        "ratt": false,
+        "kommentar": "Mer material kostar mer, inte mindre."
+      },
+      {
+        "txt": "En del av materialet går förlorat vid kapning och passning",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.467",
@@ -138067,7 +138155,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Moa beräknar materialbehov med 10 % spill som 50 m² − 10 % = 45 m². Vad är fel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Man behöver mer material än nettobehovet:</p><div class=\"facit-matte\">\\[50\\cdot 1{,}10=55\\, \\mathrm{m^2}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spillet ska läggas till, inte dras bort.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spill betyder att man behöver mer, inte mindre</p><div class=\"facit-matte\">\\[50\\cdot1{,}10=55\\text{ m}^2\\]</div><p>Moa drog bort 10 % och fick 45 m², som inte ens räcker till golvet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spillet ska läggas till, inte dras bort.</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -138079,14 +138167,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Tänk på om spillet ska läggas till eller dras bort, och vad procentsatsen räknas på.</p>",
+    "ledtrad": "<p>Räcker 45 m² till ett golv på 50 m²?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
     ],
-    "alternativ": [{"txt": "Spillet ska läggas till, inte dras bort", "ratt": true}, {"txt": "Spillet ska vara 100 %", "ratt": false, "kommentar": "Spillet är 10 %, inte 100 %."}, {"txt": "Inget är fel", "ratt": false, "kommentar": "Spillet ska läggas till."}, {"txt": "Man ska dividera med 10", "ratt": false, "kommentar": "Man ska lägga till 10 %, inte dela med 10."}]
+    "alternativ": [
+      {
+        "txt": "Spillet ska läggas till, inte dras bort",
+        "ratt": true
+      },
+      {
+        "txt": "Spillet ska vara 100 %",
+        "ratt": false,
+        "kommentar": "Spillet är 10 %, inte 100 %."
+      },
+      {
+        "txt": "Inget är fel",
+        "ratt": false,
+        "kommentar": "Spillet ska läggas till."
+      },
+      {
+        "txt": "Man ska dividera med 10",
+        "ratt": false,
+        "kommentar": "Man ska lägga till 10 %, inte dela med 10."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.468",
@@ -138098,7 +138207,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett kött väger 2 kg före tillagning och 1,5 kg efter. Vad kallas viktförlusten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den del av råvaran som försvinner vid hantering eller tillagning kallas svinn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svinn.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som försvinner vid hantering och tillagning</p><p>Den del av en råvara som försvinner när den rensas, skalas eller tillagas kallas svinn. Här är svinnet 0,5 kg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svinn.</p></div>",
     "familj": "Svinn och utbyte",
     "geogebra": false,
     "miniräknare": true,
@@ -138109,14 +138218,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Tänk på om spillet ska läggas till eller dras bort, och vad procentsatsen räknas på.</p>",
+    "ledtrad": "<p>Ordet används om mat som försvinner eller slängs i ett kök.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
     ],
-    "alternativ": [{"txt": "Rabatt", "ratt": false, "kommentar": "Rabatt är en sänkning av priset."}, {"txt": "Tolerans", "ratt": false, "kommentar": "Tolerans är en tillåten avvikelse i ett mått."}, {"txt": "Svinn", "ratt": true}, {"txt": "Moms", "ratt": false, "kommentar": "Moms är en skatt."}]
+    "alternativ": [
+      {
+        "txt": "Rabatt",
+        "ratt": false,
+        "kommentar": "Rabatt är en sänkning av priset."
+      },
+      {
+        "txt": "Tolerans",
+        "ratt": false,
+        "kommentar": "Tolerans är en tillåten avvikelse i ett mått."
+      },
+      {
+        "txt": "Svinn",
+        "ratt": true
+      },
+      {
+        "txt": "Moms",
+        "ratt": false,
+        "kommentar": "Moms är en skatt."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.469",
@@ -138128,7 +138258,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket spillpåslag är rimligast när man lägger kakel i ett rum med många hörn och rör?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler kapningar ger mer spill</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett högre spill, till exempel 15 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hörn och rör kräver många kapade plattor</p><p>Varje kapad platta ger en bit som inte går att använda, så spillet blir större än i ett tomt rektangulärt rum.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett högre spill, till exempel 15 %</p></div>",
     "familj": "Materialbehov med spill",
     "geogebra": false,
     "miniräknare": true,
@@ -138139,14 +138269,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Tänk på om spillet ska läggas till eller dras bort, och vad procentsatsen räknas på.</p>",
+    "ledtrad": "<p>Var måste plattorna kapas i ett sådant rum?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Beräkna materialåtgång, spill och kostnad"
     ],
-    "alternativ": [{"txt": "Exakt samma spill som för ett tomt rektangulärt golv", "ratt": false, "kommentar": "Fler hörn och rör ger mer kapning och mer spill."}, {"txt": "Ett negativt spill", "ratt": false, "kommentar": "Spill kan inte vara negativt."}, {"txt": "Ett högre spill, t.ex. 15 %", "ratt": true}, {"txt": "Inget spill alls", "ratt": false, "kommentar": "Det blir alltid spill när kakel kapas."}]
+    "alternativ": [
+      {
+        "txt": "Exakt samma spill som för ett tomt rektangulärt golv",
+        "ratt": false,
+        "kommentar": "Fler hörn och rör ger mer kapning och mer spill."
+      },
+      {
+        "txt": "Ett negativt spill",
+        "ratt": false,
+        "kommentar": "Spill kan inte vara negativt."
+      },
+      {
+        "txt": "Ett högre spill, till exempel 15 %",
+        "ratt": true
+      },
+      {
+        "txt": "Inget spill alls",
+        "ratt": false,
+        "kommentar": "Det blir alltid spill när kakel kapas."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.527",
@@ -138158,7 +138309,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ett storkök behöver 12 kg skalad potatis. Vid skalningen försvinner 20 % av potatisens vikt.</p><p>Hur många kilogram oskalad potatis måste köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter skalning finns 80 % kvar.</p></li><li><p>Om man köper \\(x\\) kg gäller \\(0{,}80x=12\\), alltså</p></li><li><p>\\[x=\\frac{12}{0{,}80}=15\\text{ kg}.\\]</p></li><li><p>Ett vanligt fel är att räkna \\(12\\cdot1{,}20=14{,}4\\) kg.</p></li><li><p>Men 20 % svinn räknas på den <em>oskalade</em> vikten: \\(0{,}20\\cdot14{,}4=2{,}88\\) kg försvinner, och då blir det bara 11,52 kg kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">20 % försvinner, så 80 % blir kvar</p><div class=\"facit-matte\">\\[0{,}80x=12\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,80</p><div class=\"facit-matte\">\\[x=\\frac{12}{0{,}80}=15\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 20 % av 15 kg försvinner</p><div class=\"facit-matte\">\\[0{,}20\\cdot15=3\\text{ kg}\\]</div><div class=\"facit-matte\">\\[15-3=12\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Varför 12 · 1,20 blir fel</p><div class=\"facit-matte\">\\[12\\cdot1{,}20=14{,}4\\text{ kg}\\]</div><p>Svinnet räknas på den oskalade potatisen. 20 % av 14,4 kg är 2,88 kg, och då blir bara 11,52 kg kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 kg</p></div>",
     "familj": "Svinn och utbyte",
     "formaga": [
       "begrepp",
@@ -138173,8 +138324,10 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 15,
-    "tolerans": 0.01,
-    "svarEnhet": "kg"
+    "tolerans": 1e-09,
+    "svarEnhet": "kg",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.528",
@@ -138186,7 +138339,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En vägg som är 3,0 m bred och 2,4 m hög ska kaklas. I väggen sitter ett fönster som är 1,0 m brett och 0,8 m högt. Man räknar med 10 % spill. Ett paket kakel räcker till 1,08 m².</p><p>Hur många paket behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Yta att kakla: \\(3{,}0\\cdot2{,}4-1{,}0\\cdot0{,}8=7{,}2-0{,}8=6{,}4\\) m².</p></li><li><p>Med spill: \\(6{,}4\\cdot1{,}10=7{,}04\\) m².</p></li><li><p>Antal paket: \\(\\frac{7{,}04}{1{,}08}\\approx6{,}5\\).</p></li><li><p>Man kan bara köpa hela paket, så det behövs 7 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 paket</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väggens area minus fönstret</p><div class=\"facit-matte\">\\[3{,}0\\cdot2{,}4-1{,}0\\cdot0{,}8\\]</div><div class=\"facit-matte\">\\[=7{,}2-0{,}8=6{,}4\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Kakel med 10 % spill</p><div class=\"facit-matte\">\\[6{,}4\\cdot1{,}10=7{,}04\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal paket med 1,08 m²</p><div class=\"facit-matte\">\\[\\frac{7{,}04}{1{,}08}\\approx6{,}5\\]</div><p>Man kan bara köpa hela paket, så det behövs 7 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 paket</p></div>",
     "familj": "Materialbehov med spill",
     "formaga": [
       "procedur"
@@ -138200,7 +138353,9 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 7,
-    "tolerans": null
+    "tolerans": null,
+    "svarEnhet": "paket",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.539",
@@ -138212,8 +138367,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En snickare behöver 14 bitar som är 1,3 m långa. Brädorna säljs i längden 4,2 m, och bitarna kan inte skarvas.</p><p><strong>a)</strong> Hur många brädor behövs minst?</p><p><strong>b)</strong> Hur många procent av det köpta virket blir spill?</p>",
-    "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ur en bräda får man \\(\\left\\lfloor\\frac{4{,}2}{1{,}3}\\right\\rfloor=3\\) bitar, eftersom \\(3\\cdot1{,}3=3{,}9\\) m och 0,3 m blir över.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>14 bitar kräver \\(\\frac{14}{3}\\approx4{,}7\\), alltså 5 brädor.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Köpt virke: \\(5\\cdot4{,}2=21{,}0\\) m.</p></li><li><p>Använt: \\(14\\cdot1{,}3=18{,}2\\) m.</p></li><li><p>Spill: \\(2{,}8\\) m.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{2{,}8}{21{,}0}\\approx13{,}3\\,\\%\\].</div></li><li><p>Att bara räkna \\(\\frac{18{,}2}{4{,}2}\\approx4{,}3\\) brädor ger fel svar, eftersom bitarna inte kan skarvas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 5 brädor &nbsp; b) cirka 13,3 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Så många bitar ryms i en bräda</p><div class=\"facit-matte\">\\[\\frac{4{,}2}{1{,}3}\\approx3{,}2\\]</div><p>Det blir 3 hela bitar, och 0,3 m blir över.</p></li><li><p class=\"facit-rubrik\">a) Antal brädor för 14 bitar</p><div class=\"facit-matte\">\\[\\frac{14}{3}\\approx4{,}7\\]</div><p>4 brädor ger bara 12 bitar, så det behövs 5 brädor.</p></li><li><p class=\"facit-rubrik\">b) Köpt och använt virke</p><div class=\"facit-matte\">\\[5\\cdot4{,}2=21{,}0\\text{ m}\\]</div><div class=\"facit-matte\">\\[14\\cdot1{,}3=18{,}2\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">b) Spillet i procent av det köpta</p><div class=\"facit-matte\">\\[21{,}0-18{,}2=2{,}8\\text{ m}\\]</div><div class=\"facit-matte\">\\[\\frac{2{,}8}{21{,}0}\\approx0{,}133=13{,}3\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Varför man inte kan dela 18,2 med 4,2</p><p>Det ger ungefär 4,3 brädor, men bitarna kan inte skarvas. Resten av varje bräda blir spill.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 5 brädor  b) ungefär 13,3 %</p></div>",
     "familj": "Materialbehov med spill",
     "formaga": [
       "problemlösning",
@@ -138229,17 +138383,26 @@ window.BANKMA1 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       5,
-      13.3
+      13.333333333333334
     ],
     "tolerans": [
-      0,
-      0.1
+      1e-09,
+      1e-09
     ],
     "svarEtiketter": [
       "a) Antal brädor",
       "b) Spill"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "brädor",
+      "%"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.540",
@@ -138250,9 +138413,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>När man filéar en fisk blir utbytet 45 %, alltså 45 % av den hela fiskens vikt blir filé.</p><p>Hur många kilogram hel fisk behövs för att få 3,0 kg filé?</p>",
-    "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utbyte: filé = utbyte · hel fisk</p><div class=\"facit-matte\">\\[0{,}45x=3{,}0\\quad\\Rightarrow\\quad x=\\frac{3{,}0}{0{,}45}\\approx6{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 6,7 kg</p></div>",
+    "t": "<p>När man skalar räkor blir ungefär 40 % av vikten räkkött. Hur många kilogram oskalade räkor behövs för att få 3,0 kg räkkött?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">40 % av de oskalade räkorna ska bli 3,0 kg</p><div class=\"facit-matte\">\\[0{,}40x=3{,}0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,40</p><div class=\"facit-matte\">\\[x=\\frac{3{,}0}{0{,}40}=7{,}5\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[0{,}40\\cdot7{,}5=3{,}0\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 kg</p></div>",
     "familj": "Svinn och utbyte",
     "formaga": [
       "procedur"
@@ -138260,14 +138422,16 @@ window.BANKMA1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>45 % av den hela fisken ska bli 3,0 kg.</p>",
+    "ledtrad": "<p>40 % av den okända vikten ska bli 3,0 kg.</p>",
     "spel": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
-    "rättSvar": 6.666666666666666,
-    "tolerans": 0.05,
-    "svarEnhet": "kg"
+    "rättSvar": 7.5,
+    "tolerans": 1e-09,
+    "svarEnhet": "kg",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.470",
@@ -167392,7 +167556,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett golv ska läggas med parkett. Man räknar med 10 % spill.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"267\" height=\"220\" viewBox=\"0 0 267 220\" role=\"img\" aria-label=\"Rektangulärt golv 5,0 m gånger 4,5 m.\"><title>Rektangulärt golv 5,0 m gånger 4,5 m.</title><rect x=\"1\" y=\"1\" width=\"265\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"30\" width=\"166.7\" height=\"150.0\" fill=\"#f3ead8\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><rect x=\"119.8\" y=\"190.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"143.3\" y=\"202.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">5,0 m</text><rect x=\"9.0\" y=\"98.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"52.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-weight=\"bold\">4,5 m</text></svg></span><p>Hur många m² parkett ska köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Golvets area</p><p>Läs av måtten i figuren.</p><div class=\"facit-matte\">\\[5{,}0\\cdot4{,}5=22{,}5\\]</div></li><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[22{,}5\\cdot1{,}10=24{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24,75 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Golvets area, med måtten från figuren</p><div class=\"facit-matte\">\\[5{,}0\\cdot4{,}5=22{,}5\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">10 % spill: multiplicera med 1,10</p><div class=\"facit-matte\">\\[22{,}5\\cdot1{,}10=24{,}75\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24,75 m²</p></div>",
     "familj": "Materialbehov med spill",
     "formaga": [
       "procedur"
@@ -167408,7 +167572,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 24.75,
     "tolerans": 0.01,
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.753",
@@ -167420,7 +167585,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kock skalar 8 kg potatis. Vid skalningen försvinner 25 %.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"230\" height=\"250\" viewBox=\"0 0 230 250\" role=\"img\" aria-label=\"Två staplar: 8 kg oskalad potatis och en lägre stapel för skalad potatis med okänt värde.\"><title>Två staplar: 8 kg oskalad potatis och en lägre stapel för skalad potatis med okänt värde.</title><rect x=\"1\" y=\"1\" width=\"228\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">kg</text><rect x=\"85\" y=\"58.9\" width=\"40\" height=\"151.1\" rx=\"3\" fill=\"#b7791f\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">oskalad</text><rect x=\"85.4\" y=\"38.9\" width=\"39.2\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"50.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">8 kg</text><rect x=\"155\" y=\"96.7\" width=\"40\" height=\"113.3\" rx=\"3\" fill=\"#b7791f\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">skalad</text><rect x=\"167.1\" y=\"76.7\" width=\"15.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"88.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">?</text></svg></span><p>Hur många kg skalad potatis blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svinn: \\(\\text{kvar}=\\text{mängd}\\cdot(1-\\text{svinn})\\)</p><div class=\"facit-matte\">\\[8\\cdot0{,}75=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">25 % försvinner, så 75 % blir kvar</p><div class=\"facit-matte\">\\[8\\cdot0{,}75=6\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 kg</p></div>",
     "familj": "Svinn och utbyte",
     "formaga": [
       "procedur"
@@ -167436,7 +167601,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 6,
     "tolerans": 0,
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.754",
@@ -167448,7 +167614,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En snickare behöver 48 bitar som är 0,7 m långa. Brädorna är 3,6 m långa, och bitarna kan inte skarvas.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"175\" viewBox=\"0 0 420 175\" role=\"img\" aria-label=\"Två brädor på 3,6 m som var och en delas i fem bitar på 0,7 m med en liten bit spill i slutet.\"><title>Två brädor på 3,6 m som var och en delas i fem bitar på 0,7 m med en liten bit spill i slutet.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"40\" width=\"360\" height=\"26\" fill=\"#e9d3a8\" stroke=\"#8a6d3b\" stroke-width=\"1.5\"/><line x1=\"100.0\" y1=\"40.0\" x2=\"100.0\" y2=\"66.0\" stroke=\"#8a6d3b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"170.0\" y1=\"40.0\" x2=\"170.0\" y2=\"66.0\" stroke=\"#8a6d3b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"240.0\" y1=\"40.0\" x2=\"240.0\" y2=\"66.0\" stroke=\"#8a6d3b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"310.0\" y1=\"40.0\" x2=\"310.0\" y2=\"66.0\" stroke=\"#8a6d3b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"380.0\" y1=\"40.0\" x2=\"380.0\" y2=\"66.0\" stroke=\"#8a6d3b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><rect x=\"380\" y=\"40\" width=\"10\" height=\"26\" fill=\"#c9b08a\" stroke=\"none\"/><rect x=\"30\" y=\"90\" width=\"360\" height=\"26\" fill=\"#e9d3a8\" stroke=\"#8a6d3b\" stroke-width=\"1.5\"/><line x1=\"100.0\" y1=\"90.0\" x2=\"100.0\" y2=\"116.0\" stroke=\"#8a6d3b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"170.0\" y1=\"90.0\" x2=\"170.0\" y2=\"116.0\" stroke=\"#8a6d3b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"240.0\" y1=\"90.0\" x2=\"240.0\" y2=\"116.0\" stroke=\"#8a6d3b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"310.0\" y1=\"90.0\" x2=\"310.0\" y2=\"116.0\" stroke=\"#8a6d3b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"380.0\" y1=\"90.0\" x2=\"380.0\" y2=\"116.0\" stroke=\"#8a6d3b\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><rect x=\"380\" y=\"90\" width=\"10\" height=\"26\" fill=\"#c9b08a\" stroke=\"none\"/><rect x=\"43.0\" y=\"129.0\" width=\"44.0\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"65.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">0,7 m</text><rect x=\"186.5\" y=\"148.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"210.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3,6 m</text></svg></span><p>Hur många brädor behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{3{,}6}{0{,}7}\\approx5{,}1\\]</div></li><li><p>Varje bräda ger 5 bitar.</p></li><li><div class=\"facit-matte\">\\[\\frac{48}5=9{,}6\\]</div></li><li><p>Det behövs 10 brädor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 brädor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Så många bitar ryms i en bräda</p><div class=\"facit-matte\">\\[\\frac{3{,}6}{0{,}7}\\approx5{,}1\\]</div><p>Det blir 5 hela bitar per bräda.</p></li><li><p class=\"facit-rubrik\">Antal brädor för 48 bitar</p><div class=\"facit-matte\">\\[\\frac{48}{5}=9{,}6\\]</div><p>9 brädor ger bara 45 bitar, så det behövs 10 brädor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 brädor</p></div>",
     "familj": "Materialbehov med spill",
     "formaga": [
       "problemlösning"
@@ -167464,7 +167630,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 10,
     "tolerans": 0,
-    "svarEnhet": "brädor"
+    "svarEnhet": "brädor",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.755",
@@ -167476,7 +167643,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Av 12 kg hel fisk blir det 7,2 kg filé. Hur många procent är svinnet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svinn i procent: \\(\\frac{\\text{svinnet}}{\\text{hela mängden}}\\)</p><div class=\"facit-matte\">\\[\\frac{12-7{,}2}{12}=\\frac{4{,}8}{12}=0{,}40=40\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som försvinner</p><div class=\"facit-matte\">\\[12-7{,}2=4{,}8\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Svinnet i procent av den hela fisken</p><div class=\"facit-matte\">\\[\\frac{4{,}8}{12}=0{,}40=40\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 %</p></div>",
     "familj": "Svinn och utbyte",
     "formaga": [
       "procedur"
@@ -167491,7 +167658,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 40,
-    "tolerans": 0.05
+    "tolerans": 0.05,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.756",
@@ -167503,7 +167671,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En vägg som är 4,2 m bred och 2,5 m hög ska tapetseras. En rulle räcker till 5 m². Man räknar med 10 % spill.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"320\" height=\"201\" viewBox=\"0 0 320 201\" role=\"img\" aria-label=\"Vägg 4,2 m bred och 2,5 m hög.\"><title>Vägg 4,2 m bred och 2,5 m hög.</title><rect x=\"1\" y=\"1\" width=\"318\" height=\"199\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"60\" y=\"30\" width=\"220.0\" height=\"131.0\" fill=\"#eaf2fb\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><rect x=\"146.5\" y=\"171.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"170.0\" y=\"183.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4,2 m</text><rect x=\"9.0\" y=\"88.5\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"52.0\" y=\"100.5\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" fill=\"#5b6773\" font-weight=\"bold\">2,5 m</text></svg></span><p>Hur många rullar behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4{,}2\\cdot2{,}5=10{,}5\\ \\mathrm{m^2}\\]</div></li><li><div class=\"facit-matte\">\\[10{,}5\\cdot1{,}10=11{,}55\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{11{,}55}5=2{,}31\\]</div></li><li><p>Man måste köpa 3 rullar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 rullar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väggens area</p><div class=\"facit-matte\">\\[4{,}2\\cdot2{,}5=10{,}5\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Tapet med 10 % spill</p><div class=\"facit-matte\">\\[10{,}5\\cdot1{,}10=11{,}55\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal rullar med 5 m²</p><div class=\"facit-matte\">\\[\\frac{11{,}55}{5}=2{,}31\\]</div><p>2 rullar räcker inte, så man måste köpa 3 rullar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 rullar</p></div>",
     "familj": "Materialbehov med spill",
     "formaga": [
       "procedur"
@@ -167519,7 +167687,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 3,
     "tolerans": 0,
-    "svarEnhet": "rullar"
+    "svarEnhet": "rullar",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.757",
@@ -167531,7 +167700,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett storkök behöver 9 kg fiskfilé. Utbytet är 45 %, alltså blir 45 % av den hela fiskens vikt filé. Hur många kg hel fisk måste köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utbyte: filé = utbyte · hel fisk</p><div class=\"facit-matte\">\\[0{,}45x=9\\quad\\Rightarrow\\quad x=\\frac9{0{,}45}=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">45 % av den hela fisken ska bli 9 kg</p><div class=\"facit-matte\">\\[0{,}45x=9\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,45</p><div class=\"facit-matte\">\\[x=\\frac{9}{0{,}45}=20\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 kg</p></div>",
     "familj": "Svinn och utbyte",
     "formaga": [
       "problemlösning"
@@ -167547,7 +167716,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 20,
     "tolerans": 0,
-    "svarEnhet": "kg"
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.758",
@@ -167559,7 +167729,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Laminatgolv kostar 249 kr/m². Ett rum är 18 m², och man räknar med 10 % spill. Vad kostar golvet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[18\\cdot1{,}10=19{,}8\\]</div></li><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[19{,}8\\cdot249=4\\,930{,}20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 930,20 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Laminat med 10 % spill</p><div class=\"facit-matte\">\\[18\\cdot1{,}10=19{,}8\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Kostnad = area · pris per m²</p><div class=\"facit-matte\">\\[19{,}8\\cdot249=4\\,930{,}20\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 930,20 kr</p></div>",
     "familj": "Materialbehov med spill",
     "formaga": [
       "procedur"
@@ -167575,7 +167745,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 4930.2,
     "tolerans": 0.01,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.759",
@@ -167587,7 +167758,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar två rum som ska kaklas. Det ena är ett enkelt rektangulärt rum. Det andra har en pelare i hörnet och ett avlopp.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"180\" viewBox=\"0 0 380 180\" role=\"img\" aria-label=\"Två rum: rum 1 är en enkel rektangel, rum 2 har en pelare i hörnet och ett runt avlopp.\"><title>Två rum: rum 1 är en enkel rektangel, rum 2 har en pelare i hörnet och ett runt avlopp.</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"178\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><rect x=\"30\" y=\"30\" width=\"140\" height=\"110\" fill=\"#eaf2fb\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><rect x=\"210\" y=\"30\" width=\"140\" height=\"110\" fill=\"#eaf2fb\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><rect x=\"210\" y=\"30\" width=\"36\" height=\"36\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"320\" cy=\"110\" r=\"12\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"76.5\" y=\"150.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"100.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Rum 1</text><rect x=\"256.5\" y=\"150.0\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"280.0\" y=\"162.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">Rum 2</text></svg></span><p>I vilket rum ska man räkna med mest spill?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler kapningar ger mer spill</p><p>Pelaren och avloppet gör att fler plattor måste kapas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rum 2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pelaren och avloppet kräver kapning</p><p>Plattorna runt pelaren och avloppet måste sågas till, och bitarna som blir över är spill. I rum 1 behöver bara plattorna längs väggarna kapas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rum 2</p></div>",
     "familj": "Materialbehov med spill",
     "formaga": [
       "begrepp"
@@ -167618,7 +167789,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Hinder ger mer kapning."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.760",
@@ -167630,7 +167802,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Parkett säljs i paket som räcker till 2,2 m². Ett rum är 24 m², och man räknar med 8 % spill. Hur många paket måste köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[24\\cdot1{,}08=25{,}92\\ \\mathrm{m^2}\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{25{,}92}{2{,}2}\\approx11{,}8\\]</div></li><li><p>Man måste köpa 12 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 paket.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parkett med 8 % spill</p><div class=\"facit-matte\">\\[24\\cdot1{,}08=25{,}92\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal paket med 2,2 m²</p><div class=\"facit-matte\">\\[\\frac{25{,}92}{2{,}2}\\approx11{,}8\\]</div><p>11 paket räcker inte, så man måste köpa 12 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 paket</p></div>",
     "familj": "Materialbehov med spill",
     "formaga": [
       "problemlösning"
@@ -167646,7 +167818,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 12,
     "tolerans": 0,
-    "svarEnhet": "paket"
+    "svarEnhet": "paket",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.761",
@@ -167658,8 +167831,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En skolrestaurang köpte in 96 kg mat under en vecka. Diagrammet visar hur mycket som slängdes varje dag.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"440\" height=\"250\" viewBox=\"0 0 440 250\" role=\"img\" aria-label=\"Stapeldiagram över matsvinn: måndag 2,4 kg, tisdag 3,1 kg, onsdag 1,8 kg, torsdag 2,2 kg och fredag 2,5 kg.\"><title>Stapeldiagram över matsvinn: måndag 2,4 kg, tisdag 3,1 kg, onsdag 1,8 kg, torsdag 2,2 kg och fredag 2,5 kg.</title><rect x=\"1\" y=\"1\" width=\"438\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"420.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">svinn (kg)</text><rect x=\"85\" y=\"96.7\" width=\"40\" height=\"113.3\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">mån</text><rect x=\"89.3\" y=\"76.7\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"88.7\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2,4</text><rect x=\"155\" y=\"63.6\" width=\"40\" height=\"146.4\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">tis</text><rect x=\"159.3\" y=\"43.6\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"55.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">3,1</text><rect x=\"225\" y=\"125.0\" width=\"40\" height=\"85.0\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"245.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">ons</text><rect x=\"229.3\" y=\"105.0\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"245.0\" y=\"117.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1,8</text><rect x=\"295\" y=\"106.1\" width=\"40\" height=\"103.9\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"315.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">tor</text><rect x=\"299.3\" y=\"86.1\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"315.0\" y=\"98.1\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2,2</text><rect x=\"365\" y=\"91.9\" width=\"40\" height=\"118.1\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"385.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">fre</text><rect x=\"369.3\" y=\"71.9\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"385.0\" y=\"83.9\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">2,5</text></svg></span><p>Hur många procent av den inköpta maten slängdes under veckan?</p>",
-    "kgInstruktion": "Svara i procent och avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summera svinnet i diagrammet</p><div class=\"facit-matte\">\\[2{,}4+3{,}1+1{,}8+2{,}2+2{,}5=12\\]</div></li><li><p class=\"facit-rubrik\">Svinn i procent: \\(\\frac{\\text{svinnet}}{\\text{hela mängden}}\\)</p><div class=\"facit-matte\">\\[\\frac{12}{96}=0{,}125=12{,}5\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summera svinnet från staplarna</p><div class=\"facit-matte\">\\[2{,}4+3{,}1+1{,}8+2{,}2+2{,}5\\]</div><div class=\"facit-matte\">\\[=12\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Svinnet i procent av den inköpta maten</p><div class=\"facit-matte\">\\[\\frac{12}{96}=0{,}125=12{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 %</p></div>",
     "familj": "Svinn och utbyte",
     "formaga": [
       "procedur"
@@ -167672,9 +167844,11 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Summera svinnet och jämför med den inköpta mängden.</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
+    "svarFormat": "numeriskt",
     "rättSvar": 12.5,
-    "tolerans": 0.01
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.762",
@@ -167686,7 +167860,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En elektriker behöver 120 m kabel och lägger till 5 % för spill. Hur många meter kabel ska köpas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spillpåslag: \\(\\text{beställning}=\\text{behov}\\cdot(1+\\text{spill})\\)</p><div class=\"facit-matte\">\\[120\\cdot1{,}05=126\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 126 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % av 120 m läggs till</p><div class=\"facit-matte\">\\[0{,}05\\cdot120=6\\text{ m}\\]</div><div class=\"facit-matte\">\\[120+6=126\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 126 m</p></div>",
     "familj": "Materialbehov med spill",
     "formaga": [
       "procedur"
@@ -167702,7 +167876,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 126,
     "tolerans": 0,
-    "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.763",
@@ -167713,8 +167888,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Efter 15 % spill finns 51 m² användbart material kvar. Hur många m² köptes?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svinn: \\(\\text{kvar}=\\text{mängd}\\cdot(1-\\text{svinn})\\)</p><div class=\"facit-matte\">\\[0{,}85x=51\\quad\\Rightarrow\\quad x=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 m²</p></div>",
+    "t": "<p>En golvläggare har köpt parkett. Efter 15 % spill finns 51 m² parkett kvar att lägga. Hur många m² köptes?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">15 % blev spill, så 85 % finns kvar</p><div class=\"facit-matte\">\\[0{,}85x=51\\]</div></li><li><p class=\"facit-rubrik\">Dela med 0,85</p><div class=\"facit-matte\">\\[x=\\frac{51}{0{,}85}=60\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 m²</p></div>",
     "familj": "Svinn och utbyte",
     "formaga": [
       "problemlösning"
@@ -167730,7 +167905,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 60,
     "tolerans": 0,
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1220",

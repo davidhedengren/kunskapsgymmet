@@ -95413,7 +95413,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett akvarium är invändigt 60 cm långt, 30 cm brett och 35 cm högt. Hur många liter rymmer det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[V=60\\cdot30\\cdot35=63\\,000\\ \\mathrm{cm^3}=63\\ \\mathrm{dm^3}\\]</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[1 d m^{3}=1\\, \\mathrm{liter}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Akvariet är ett rätblock: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[V=60\\cdot30\\cdot35=63\\,000\\text{ cm}^3\\]</div></li><li><p class=\"facit-rubrik\">En liter är en kubikdecimeter: \\(1\\text{ dm}^3=1\\,000\\text{ cm}^3\\)</p><div class=\"facit-matte\">\\[\\frac{63\\,000}{1\\,000}=63\\text{ dm}^3=63\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63 liter</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "geogebra": false,
     "miniräknare": true,
@@ -95429,7 +95429,8 @@ window.BANKMA1 = [
     "svarEnhet": "liter",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.539",
@@ -95441,7 +95442,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En sandlåda är 2,0 m lång och 1,5 m bred. Den fylls med sand till djupet 30 cm. Hur många kubikmeter sand behövs?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[30\\ \\mathrm{cm}=0{,}30\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Rätblockets volym: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[2{,}0\\cdot1{,}5\\cdot0{,}30=0{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9 m³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet i meter</p><div class=\"facit-matte\">\\[30\\text{ cm}=0{,}30\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Sanden fyller ett rätblock: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[V=2{,}0\\cdot1{,}5\\cdot0{,}30=0{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9 m³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "geogebra": false,
     "miniräknare": false,
@@ -95457,7 +95458,8 @@ window.BANKMA1 = [
     "svarEnhet": "m³",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.540",
@@ -95469,23 +95471,24 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En cylindrisk vattentank har radien 0,6 m och höjden 1,5 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"280\" viewBox=\"0 0 300 280\" role=\"img\" aria-label=\"Cylindrisk tank med radien 0,6 m och höjden 1,5 m.\"><title>Cylindrisk tank med radien 0,6 m och höjden 1,5 m.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M65.0 60.8 L65.0 223.3 C65.0 234.8 94.1 244.1 130.0 244.1 C165.9 244.1 195.0 234.8 195.0 223.3 L195.0 60.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M65.0 223.3 C65.0 211.8 94.1 202.5 130.0 202.5 C165.9 202.5 195.0 211.8 195.0 223.3\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><ellipse cx=\"130.0\" cy=\"60.8\" rx=\"65.0\" ry=\"20.8\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"223.3\" x2=\"195.0\" y2=\"223.3\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"223.3\" r=\"3\" fill=\"#172b3a\"/><rect x=\"122.0\" y=\"234.3\" width=\"81.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"162.5\" y=\"247.3\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">r = 0,6 m</text><line x1=\"215.0\" y1=\"223.3\" x2=\"215.0\" y2=\"60.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"210.0\" y1=\"223.3\" x2=\"220.0\" y2=\"223.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"210.0\" y1=\"60.8\" x2=\"220.0\" y2=\"60.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"204.7\" y=\"134.1\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"229.0\" y=\"147.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">1,5 m</text></svg></span><p>Hur stor är tankens volym?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot0{,}6^2\\cdot1{,}5\\approx1{,}70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1,70 m³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[V=\\pi\\cdot0{,}6^2\\cdot1{,}5=0{,}54\\pi\\approx1{,}70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,70 m³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 1.6965,
-    "tolerans": 0.006,
+    "rättSvar": 1.6964600329384885,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "ledtrad": "<p>Volymen av en cylinder är basytan gånger höjden.</p>",
-    "svarFormat": "decimalform",
+    "svarFormat": "numeriskt",
     "svarEnhet": "m³",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.541",
@@ -95497,23 +95500,24 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En glasstrut har formen av en kon med radien 2,5 cm och höjden 11 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"240\" viewBox=\"0 0 300 240\" role=\"img\" aria-label=\"Glasstrut formad som en kon med radien 2,5 cm och höjden 11 cm.\"><title>Glasstrut formad som en kon med radien 2,5 cm och höjden 11 cm.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"95.0,40.0 205.0,40.0 150.0,210.0\" fill=\"#f3dfb5\" stroke=\"#9a6b2f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"113.3\" y1=\"40.0\" x2=\"150.0\" y2=\"210.0\" stroke=\"#c9a46a\" stroke-width=\"1\"/><line x1=\"131.7\" y1=\"40.0\" x2=\"150.0\" y2=\"210.0\" stroke=\"#c9a46a\" stroke-width=\"1\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"150.0\" y2=\"210.0\" stroke=\"#c9a46a\" stroke-width=\"1\"/><line x1=\"168.3\" y1=\"40.0\" x2=\"150.0\" y2=\"210.0\" stroke=\"#c9a46a\" stroke-width=\"1\"/><line x1=\"186.7\" y1=\"40.0\" x2=\"150.0\" y2=\"210.0\" stroke=\"#c9a46a\" stroke-width=\"1\"/><ellipse cx=\"150\" cy=\"40\" rx=\"55\" ry=\"16\" fill=\"#fbeedd\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"205.0\" y2=\"40.0\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"40\" r=\"3\" fill=\"#172b3a\"/><rect x=\"149.1\" y=\"19.0\" width=\"56.7\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"177.5\" y=\"32.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">2,5 cm</text><line x1=\"229.0\" y1=\"210.0\" x2=\"229.0\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"224.0\" y1=\"210.0\" x2=\"234.0\" y2=\"210.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"224.0\" y1=\"40.0\" x2=\"234.0\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"218.7\" y=\"117.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"243.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">11 cm</text></svg></span><p>Hur mycket glass ryms i struten om den fylls till kanten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[V=\\frac{\\pi r^2h}{3}=\\frac{\\pi\\cdot2{,}5^2\\cdot11}{3}\\approx72\\ \\mathrm{cm^3}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 71,995 cm³</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konens volym: \\(V=\\frac{\\pi r^2h}{3}\\)</p><p>En kon rymmer en tredjedel av cylindern med samma botten och höjd.</p><div class=\"facit-matte\">\\[V=\\frac{\\pi\\cdot2{,}5^2\\cdot11}{3}\\approx72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 72 cm³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 71.995,
-    "tolerans": 0.6,
+    "rättSvar": 71.9948316447661,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "ledtrad": "<p>En kon har en tredjedel av volymen av en cylinder med samma bas och höjd.</p>",
-    "svarFormat": "decimalform",
+    "svarFormat": "numeriskt",
     "svarEnhet": "cm³",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.542",
@@ -95525,23 +95529,24 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En fotboll har en innerdiameter på 22 cm. Hur många liter luft rymmer den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[V=\\frac{4\\pi r^3}{3}=\\frac{4\\pi\\cdot11^3}{3}\\approx5575\\ \\mathrm{cm^3}\\approx5{,}6\\ \\mathrm{liter}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,5753 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är halva diametern</p><div class=\"facit-matte\">\\[r=11\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\frac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi\\cdot11^3}{3}\\approx5\\,575\\text{ cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Gör om till liter</p><div class=\"facit-matte\">\\[5\\,575\\text{ cm}^3\\approx5{,}6\\text{ dm}^3=5{,}6\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,6 liter</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 5.5753,
-    "tolerans": 0.06,
+    "rättSvar": 5.575279762570685,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "ledtrad": "<p>Använd formeln för klotets volym och omvandla cm³ till liter.</p>",
-    "svarFormat": "decimalform",
+    "svarFormat": "numeriskt",
     "svarEnhet": "liter",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.543",
@@ -95553,7 +95558,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kubformad förvaringslåda har volymen 216 dm³. Hur lång är en kant på kuben?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{216}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 dm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[s^3=216\\]</div></li><li><p class=\"facit-rubrik\">Tredje roten</p><div class=\"facit-matte\">\\[s=\\sqrt[3]{216}=6\\]</div><p>Kontroll: 6 · 6 · 6 = 216.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 dm</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "geogebra": false,
     "miniräknare": true,
@@ -95569,7 +95574,8 @@ window.BANKMA1 = [
     "svarEnhet": "dm",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.544",
@@ -95581,7 +95587,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tält har formen av ett prisma. Gaveln är en triangel med basen 2,4 m och höjden 1,5 m, och tältet är 3,0 m långt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"382\" height=\"242\" viewBox=\"0 0 382 242\" role=\"img\" aria-label=\"Tält format som ett prisma: triangulär gavel med basen 2,4 m och höjden 1,5 m, längden 3,0 m.\"><title>Tält format som ett prisma: triangulär gavel med basen 2,4 m och höjden 1,5 m, längden 3,0 m.</title><rect x=\"1\" y=\"1\" width=\"380\" height=\"240\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"180.0,189.5 301.9,121.2 236.9,40.0 115.0,108.2\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"50.0,189.5 180.0,189.5 115.0,108.2\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"189.5\" x2=\"171.9\" y2=\"121.2\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"171.9\" y1=\"121.2\" x2=\"301.9\" y2=\"121.2\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"171.9\" y1=\"121.2\" x2=\"236.9\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"115.0\" y1=\"108.2\" x2=\"115.0\" y2=\"189.5\" stroke=\"#c2410c\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><rect x=\"119.0\" y=\"147.9\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"123.0\" y=\"160.9\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">1,5 m</text><line x1=\"50.0\" y1=\"207.5\" x2=\"180.0\" y2=\"207.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"50.0\" y1=\"202.5\" x2=\"50.0\" y2=\"212.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"180.0\" y1=\"202.5\" x2=\"180.0\" y2=\"212.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"90.7\" y=\"213.5\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"115.0\" y=\"226.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">2,4 m</text><line x1=\"187.8\" y1=\"203.5\" x2=\"309.7\" y2=\"135.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"185.4\" y1=\"199.1\" x2=\"190.3\" y2=\"207.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"307.2\" y1=\"130.8\" x2=\"312.1\" y2=\"139.6\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"231.3\" y=\"173.6\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"255.6\" y=\"186.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3,0 m</text></svg></span><p>Hur stor är tältets volym?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Prismats volym: \\(V=\\text{basytans area}\\cdot\\text{längd}\\)</p><div class=\"facit-matte\">\\[\\frac{2{,}4\\cdot1{,}5}{2}\\cdot3{,}0=5{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,4 m³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gaveln är en triangel: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{2{,}4\\cdot1{,}5}{2}=1{,}8\\]</div></li><li><p class=\"facit-rubrik\">Prismats volym: \\(V=\\text{gavelns area}\\cdot\\text{längd}\\)</p><div class=\"facit-matte\">\\[V=1{,}8\\cdot3{,}0=5{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,4 m³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "geogebra": false,
     "miniräknare": true,
@@ -95597,7 +95603,8 @@ window.BANKMA1 = [
     "svarEnhet": "m³",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.545",
@@ -95609,7 +95616,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En present i form av ett rätblock är 30 cm × 20 cm × 10 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"350\" height=\"194\" viewBox=\"0 0 350 194\" role=\"img\" aria-label=\"Paket format som ett rätblock, 30 cm gånger 20 cm gånger 10 cm.\"><title>Paket format som ett rätblock, 30 cm gånger 20 cm gånger 10 cm.</title><rect x=\"1\" y=\"1\" width=\"348\" height=\"192\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,88.3 221.0,88.3 280.0,40.0 119.0,40.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"221.0,142.0 280.0,93.7 280.0,40.0 221.0,88.3\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60.0,142.0 221.0,142.0 221.0,88.3 60.0,88.3\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"142.0\" x2=\"119.0\" y2=\"93.7\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"119.0\" y1=\"93.7\" x2=\"280.0\" y2=\"93.7\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"119.0\" y1=\"93.7\" x2=\"119.0\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"160.0\" x2=\"221.0\" y2=\"160.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"155.0\" x2=\"60.0\" y2=\"165.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"221.0\" y1=\"155.0\" x2=\"221.0\" y2=\"165.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"116.2\" y=\"166.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"140.5\" y=\"179.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">30 cm</text><line x1=\"231.1\" y1=\"154.3\" x2=\"290.1\" y2=\"106.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"227.9\" y1=\"150.5\" x2=\"234.3\" y2=\"158.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"287.0\" y1=\"102.2\" x2=\"293.3\" y2=\"109.9\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"245.2\" y=\"133.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"269.5\" y=\"146.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">20 cm</text><line x1=\"42.0\" y1=\"142.0\" x2=\"42.0\" y2=\"88.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"142.0\" x2=\"37.0\" y2=\"142.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"88.3\" x2=\"37.0\" y2=\"88.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"107.1\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"120.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">10 cm</text></svg></span><p>Hur mycket papper behövs minst för att täcka alla sidor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsningsarean är summan av alla sidoytors areor</p><div class=\"facit-matte\">\\[2(30\\cdot20+30\\cdot10+20\\cdot10)=2\\cdot1\\,100=2\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 200 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre par lika stora sidor</p><div class=\"facit-matte\">\\[\\begin{aligned}&30\\cdot20=600\\\\&30\\cdot10=300\\\\&20\\cdot10=200\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Begränsningsarean är alla sex sidorna</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\cdot(600+300+200)\\\\&=2\\cdot1\\,100=2\\,200\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 200 cm²</p></div>",
     "familj": "Begränsningsarea",
     "geogebra": false,
     "miniräknare": true,
@@ -95625,7 +95632,8 @@ window.BANKMA1 = [
     "svarEnhet": "cm²",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.546",
@@ -95637,7 +95645,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En träkub med kantlängden 4 cm målas på alla sidor. Hur stor yta målas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsningsarean är summan av alla sidoytors areor</p><div class=\"facit-matte\">\\[6\\cdot4^2=96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En sida är en kvadrat</p><div class=\"facit-matte\">\\[4\\cdot4=16\\]</div></li><li><p class=\"facit-rubrik\">En kub har sex sidor</p><div class=\"facit-matte\">\\[6\\cdot16=96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96 cm²</p></div>",
     "familj": "Begränsningsarea",
     "geogebra": false,
     "miniräknare": false,
@@ -95653,7 +95661,8 @@ window.BANKMA1 = [
     "svarEnhet": "cm²",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.547",
@@ -95665,24 +95674,25 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En konservburk är en cylinder med radien 4,0 cm och höjden 11 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"286\" viewBox=\"0 0 300 286\" role=\"img\" aria-label=\"Konservburk: cylinder med radien 4,0 cm och höjden 11 cm.\"><title>Konservburk: cylinder med radien 4,0 cm och höjden 11 cm.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"284\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M68.2 59.8 L68.2 229.8 C68.2 240.7 95.9 249.6 130.0 249.6 C164.1 249.6 191.8 240.7 191.8 229.8 L191.8 59.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M68.2 229.8 C68.2 218.9 95.9 210.0 130.0 210.0 C164.1 210.0 191.8 218.9 191.8 229.8\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><ellipse cx=\"130.0\" cy=\"59.8\" rx=\"61.8\" ry=\"19.8\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"229.8\" x2=\"191.8\" y2=\"229.8\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"229.8\" r=\"3\" fill=\"#172b3a\"/><rect x=\"116.3\" y=\"240.8\" width=\"89.2\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"160.9\" y=\"253.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">r = 4,0 cm</text><line x1=\"211.8\" y1=\"229.8\" x2=\"211.8\" y2=\"59.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"206.8\" y1=\"229.8\" x2=\"216.8\" y2=\"229.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"206.8\" y1=\"59.8\" x2=\"216.8\" y2=\"59.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"201.5\" y=\"136.8\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"225.8\" y=\"149.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">11 cm</text></svg></span><p>Hur mycket plåt behövs till burkens sida, lock och botten? Bortse från skarvarna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[2\\pi r^2+2\\pi rh=2\\pi\\cdot16+2\\pi\\cdot4\\cdot11\\approx101+276=377\\ \\mathrm{cm^2}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 376,99 cm²</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lock och botten: två cirklar, \\(2\\pi r^2\\)</p><div class=\"facit-matte\">\\[2\\pi\\cdot4^2=32\\pi\\approx100{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sidan är en rektangel: omkretsen gånger höjden, \\(2\\pi rh\\)</p><div class=\"facit-matte\">\\[2\\pi\\cdot4\\cdot11=88\\pi\\approx276{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[32\\pi+88\\pi=120\\pi\\approx377\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 377 cm²</p></div>",
     "familj": "Begränsningsarea",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 376.99,
-    "tolerans": 1.5,
+    "rättSvar": 376.99111843077515,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "problemlösning"
     ],
     "ledtrad": "<p>Begränsningsarean består av två cirklar och en rektangel som lindas runt.</p>",
-    "svarFormat": "decimalform",
+    "svarFormat": "numeriskt",
     "svarEnhet": "cm²",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.548",
@@ -95694,7 +95704,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett rum är 5,0 m långt, 4,0 m brett och 2,5 m högt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"350\" height=\"223\" viewBox=\"0 0 350 223\" role=\"img\" aria-label=\"Rum format som ett rätblock, 5,0 m långt, 4,0 m brett och 2,5 m högt.\"><title>Rum format som ett rätblock, 5,0 m långt, 4,0 m brett och 2,5 m högt.</title><rect x=\"1\" y=\"1\" width=\"348\" height=\"221\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,95.0 212.8,95.0 280.0,40.0 127.2,40.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"212.8,171.4 280.0,116.4 280.0,40.0 212.8,95.0\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60.0,171.4 212.8,171.4 212.8,95.0 60.0,95.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"171.4\" x2=\"127.2\" y2=\"116.4\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"127.2\" y1=\"116.4\" x2=\"280.0\" y2=\"116.4\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"127.2\" y1=\"116.4\" x2=\"127.2\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"189.4\" x2=\"212.8\" y2=\"189.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"184.4\" x2=\"60.0\" y2=\"194.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"212.8\" y1=\"184.4\" x2=\"212.8\" y2=\"194.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"112.1\" y=\"195.4\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"136.4\" y=\"208.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">5,0 m</text><line x1=\"222.9\" y1=\"183.8\" x2=\"290.1\" y2=\"128.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"219.7\" y1=\"179.9\" x2=\"226.1\" y2=\"187.6\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"287.0\" y1=\"124.9\" x2=\"293.3\" y2=\"132.6\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"241.1\" y=\"159.1\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"265.4\" y=\"172.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4,0 m</text><line x1=\"42.0\" y1=\"171.4\" x2=\"42.0\" y2=\"95.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"171.4\" x2=\"37.0\" y2=\"171.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"95.0\" x2=\"37.0\" y2=\"95.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"125.2\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"138.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">2,5 m</text></svg></span><p>Hur stor yta har de fyra väggarna tillsammans? Räkna med hela väggarna, även där det finns dörrar och fönster.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två par motstående väggar</p><div class=\"facit-matte\">\\[2\\cdot5{,}0\\cdot2{,}5+2\\cdot4{,}0\\cdot2{,}5=25+20=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två långa väggar</p><div class=\"facit-matte\">\\[2\\cdot5{,}0\\cdot2{,}5=25\\]</div></li><li><p class=\"facit-rubrik\">Två korta väggar</p><div class=\"facit-matte\">\\[2\\cdot4{,}0\\cdot2{,}5=20\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[25+20=45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45 m²</p></div>",
     "familj": "Begränsningsarea",
     "geogebra": false,
     "miniräknare": true,
@@ -95710,7 +95720,8 @@ window.BANKMA1 = [
     "svarEnhet": "m²",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.549",
@@ -95722,7 +95733,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Väggarna i ett rum har en total area på 45 m² och ska målas två gånger. En burk färg räcker till 12 m². Hur många burkar behöver du köpa?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Ytan som ska målas är</p><div class=\"facit-matte\">\\[2\\cdot 45=90\\, \\mathrm{m^2}\\]</div></div></li><li><p>\\[\\frac{90}{12}=7{,}5\\]</p></li><li><p>Man kan inte köpa en halv burk, så det behövs 8 burkar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två strykningar</p><div class=\"facit-matte\">\\[2\\cdot45=90\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal burkar</p><div class=\"facit-matte\">\\[\\frac{90}{12}=7{,}5\\]</div><p>Det går inte att köpa en halv burk, så det behövs 8 burkar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 burkar</p></div>",
     "familj": "Begränsningsarea",
     "geogebra": false,
     "miniräknare": true,
@@ -95737,7 +95748,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.550",
@@ -95750,7 +95762,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilken av storheterna kan mätas i kvadratcentimeter?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">cm² är en areaenhet</p><p>Begränsningsarean är en area.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En lådas begränsningsarea</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">cm² är en areaenhet</p><p>Två längder har multiplicerats.</p></li><li><p class=\"facit-rubrik\">Begränsningsarean är en area</p><p>Volym mäts i cm³, massa i gram och längd i cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En lådas begränsningsarea</p></div>",
     "familj": "Begränsningsarea",
     "geogebra": false,
     "miniräknare": true,
@@ -95765,7 +95777,28 @@ window.BANKMA1 = [
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "En lådas begränsningsarea", "ratt": true}, {"txt": "En lådas volym", "ratt": false, "kommentar": "Volym mäts i kubikenheter, exempelvis cm³."}, {"txt": "En lådas massa", "ratt": false, "kommentar": "Massa kan exempelvis anges i gram eller kilogram, inte cm²."}, {"txt": "En lådas längd", "ratt": false, "kommentar": "Längd kan exempelvis anges i cm; cm² är en areaenhet."}]
+    "alternativ": [
+      {
+        "txt": "En lådas begränsningsarea",
+        "ratt": true
+      },
+      {
+        "txt": "En lådas volym",
+        "ratt": false,
+        "kommentar": "Volym mäts i kubikenheter, exempelvis cm³."
+      },
+      {
+        "txt": "En lådas massa",
+        "ratt": false,
+        "kommentar": "Massa kan exempelvis anges i gram eller kilogram, inte cm²."
+      },
+      {
+        "txt": "En lådas längd",
+        "ratt": false,
+        "kommentar": "Längd kan exempelvis anges i cm; cm² är en areaenhet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.569",
@@ -95777,7 +95810,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett cylindriskt glas är invändigt 7,0 cm i diameter och 12 cm högt. Hur många deciliter rymmer glaset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Radien är 3,5 cm.</p></li><li><p>Volymen är \\(\\pi r^2h=\\pi\\cdot3{,}5^2\\cdot12\\approx461{,}8\\) cm³.</p></li><li><p>1 dl \\(=100\\) cm³, så glaset rymmer cirka 4,6 dl.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 4,6 dl</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><p>Radien är 3,5 cm.</p><div class=\"facit-matte\">\\[V=\\pi\\cdot3{,}5^2\\cdot12\\approx461{,}8\\text{ cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Gör om till deciliter: \\(1\\text{ dl}=100\\text{ cm}^3\\)</p><div class=\"facit-matte\">\\[\\frac{461{,}8}{100}\\approx4{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,6 dl</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "procedur"
@@ -95790,9 +95823,11 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
-    "rättSvar": 4.6,
-    "tolerans": 0.05,
-    "svarEnhet": "dl"
+    "rättSvar": 4.6181412007769955,
+    "tolerans": 1e-09,
+    "svarEnhet": "dl",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.570",
@@ -95804,7 +95839,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En cylinderformad burk med innerradien 5 cm innehåller vatten. En metallkula med radien 3 cm sänks ned i burken så att den hamnar helt under vattenytan.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"330\" height=\"292\" viewBox=\"0 0 330 292\" role=\"img\" aria-label=\"Cylinderformad burk med innerradien 5 cm, delvis fylld med vatten. En kula med radien 3 cm ligger på botten under vattenytan.\"><title>Cylinderformad burk med innerradien 5 cm, delvis fylld med vatten. En kula med radien 3 cm ligger på botten under vattenytan.</title><rect x=\"1\" y=\"1\" width=\"328\" height=\"290\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M60.0 110.0 L60.0 250.0 C60.0 262.2 100.3 272.0 150.0 272.0 C199.7 272.0 240.0 262.2 240.0 250.0 L240.0 110.0 Z\" fill=\"#cfe6f7\"/><ellipse cx=\"150\" cy=\"110\" rx=\"90\" ry=\"22\" fill=\"#b8daf2\" stroke=\"#5a9bd0\" stroke-width=\"1.5\"/><circle cx=\"150\" cy=\"196\" r=\"54\" fill=\"#9aa5b1\" stroke=\"#172b3a\" stroke-width=\"2\"/><circle cx=\"132\" cy=\"178\" r=\"10\" fill=\"#c7cfd7\"/><line x1=\"150.0\" y1=\"196.0\" x2=\"204.0\" y2=\"196.0\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"157.9\" y=\"176.0\" width=\"38.2\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"177.0\" y=\"188.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">3 cm</text><path d=\"M60.0 40.0 L60.0 250.0 C60.0 262.2 100.3 272.0 150.0 272.0 C199.7 272.0 240.0 262.2 240.0 250.0 L240.0 40.0\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"40\" rx=\"90\" ry=\"22\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"40.0\" x2=\"240.0\" y2=\"40.0\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"40\" r=\"3\" fill=\"#172b3a\"/><rect x=\"175.9\" y=\"20.0\" width=\"38.2\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"195.0\" y=\"32.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">5 cm</text><text x=\"248.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#2f6fa0\">vattenyta</text></svg></span><p>Hur mycket stiger vattenytan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vattnet stiger lika mycket som kulans volym delad med burkens basyta.</p></li><li><p>Kulans volym: \\(\\frac43\\pi\\cdot3^3=36\\pi\\approx113{,}1\\) cm³.</p></li><li><p>Burkens basyta: \\(\\pi\\cdot5^2=25\\pi\\approx78{,}5\\) cm².</p></li><li><p>\\[\\Delta h=\\frac{36\\pi}{25\\pi}=1{,}44\\text{ cm}\\approx1{,}4\\text{ cm}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1,4 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kulans volym: \\(V=\\frac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi\\cdot3^3}{3}=36\\pi\\]</div></li><li><p class=\"facit-rubrik\">Vattnet stiger som en cylinder: \\(V=\\pi R^2\\cdot\\Delta h\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot5^2\\cdot\\Delta h=25\\pi\\cdot\\Delta h\\]</div></li><li><p class=\"facit-rubrik\">Samma volym</p><div class=\"facit-matte\">\\[\\begin{aligned}&25\\pi\\cdot\\Delta h=36\\pi\\\\&\\Delta h=\\frac{36}{25}=1{,}44\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,4 cm</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "problemlösning",
@@ -95819,8 +95854,9 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 1.44,
-    "tolerans": 0.05,
-    "svarEnhet": "cm"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.583",
@@ -95832,7 +95868,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En sluten cylinderformad burk har radien 3 cm och höjden 10 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"279\" viewBox=\"0 0 300 279\" role=\"img\" aria-label=\"Sluten cylinderformad burk med radien 3 cm och höjden 10 cm.\"><title>Sluten cylinderformad burk med radien 3 cm och höjden 10 cm.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"277\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M79.0 56.3 L79.0 226.3 C79.0 235.3 101.8 242.6 130.0 242.6 C158.2 242.6 181.0 235.3 181.0 226.3 L181.0 56.3\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M79.0 226.3 C79.0 217.3 101.8 210.0 130.0 210.0 C158.2 210.0 181.0 217.3 181.0 226.3\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><ellipse cx=\"130.0\" cy=\"56.3\" rx=\"51.0\" ry=\"16.3\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"226.3\" x2=\"181.0\" y2=\"226.3\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"226.3\" r=\"3\" fill=\"#172b3a\"/><rect x=\"119.0\" y=\"237.3\" width=\"73.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"155.5\" y=\"250.3\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">r = 3 cm</text><line x1=\"201.0\" y1=\"226.3\" x2=\"201.0\" y2=\"56.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"196.0\" y1=\"226.3\" x2=\"206.0\" y2=\"226.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"196.0\" y1=\"56.3\" x2=\"206.0\" y2=\"56.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"190.7\" y=\"133.3\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"215.0\" y=\"146.3\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">10 cm</text></svg></span><p>Hur stor är burkens begränsningsarea?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Begränsningsarean är botten, locket och mantelytan.</p></li><li><div class=\"facit-berakning\"><p>Botten och lock:</p><div class=\"facit-matte\">\\[2\\cdot\\pi\\cdot3^2=18\\pi\\].</div></div></li><li><div class=\"facit-berakning\"><p>Mantelytan: omkretsen gånger höjden,</p><div class=\"facit-matte\">\\[2\\pi\\cdot3\\cdot10=60\\pi\\].</div></div></li><li><p>Totalt: \\(78\\pi\\approx245{,}0\\) cm².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 245,0 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Botten och lock: \\(2\\pi r^2\\)</p><div class=\"facit-matte\">\\[2\\pi\\cdot3^2=18\\pi\\]</div></li><li><p class=\"facit-rubrik\">Mantelytan: omkretsen gånger höjden, \\(2\\pi rh\\)</p><div class=\"facit-matte\">\\[2\\pi\\cdot3\\cdot10=60\\pi\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[18\\pi+60\\pi=78\\pi\\approx245{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 245,0 cm²</p></div>",
     "familj": "Begränsningsarea",
     "formaga": [
       "procedur"
@@ -95846,8 +95882,9 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 245.04422698000386,
-    "tolerans": 0.1,
-    "svarEnhet": "cm²"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.587",
@@ -95859,7 +95896,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En glasstrut har formen av en kon med radien 2,5 cm och höjden 10 cm. Struten fylls med glass till kanten, och ovanpå läggs ett halvklot av glass med samma radie.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"295\" viewBox=\"0 0 300 295\" role=\"img\" aria-label=\"Glasstrut formad som en kon med radien 2,5 cm och höjden 10 cm, med en halvklotformad glasskula ovanpå.\"><title>Glasstrut formad som en kon med radien 2,5 cm och höjden 10 cm, med en halvklotformad glasskula ovanpå.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"293\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"95.0,95.0 205.0,95.0 150.0,265.0\" fill=\"#f3dfb5\" stroke=\"#9a6b2f\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"113.3\" y1=\"95.0\" x2=\"150.0\" y2=\"265.0\" stroke=\"#c9a46a\" stroke-width=\"1\"/><line x1=\"131.7\" y1=\"95.0\" x2=\"150.0\" y2=\"265.0\" stroke=\"#c9a46a\" stroke-width=\"1\"/><line x1=\"150.0\" y1=\"95.0\" x2=\"150.0\" y2=\"265.0\" stroke=\"#c9a46a\" stroke-width=\"1\"/><line x1=\"168.3\" y1=\"95.0\" x2=\"150.0\" y2=\"265.0\" stroke=\"#c9a46a\" stroke-width=\"1\"/><line x1=\"186.7\" y1=\"95.0\" x2=\"150.0\" y2=\"265.0\" stroke=\"#c9a46a\" stroke-width=\"1\"/><path d=\"M95.0 95.0 C95.0 64.6 119.6 40.0 150.0 40.0 C180.4 40.0 205.0 64.6 205.0 95.0\" fill=\"#fbe3ef\" stroke=\"#172b3a\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"95\" rx=\"55\" ry=\"16\" fill=\"#f7cfe0\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"95.0\" x2=\"205.0\" y2=\"95.0\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"150\" cy=\"95\" r=\"3\" fill=\"#172b3a\"/><rect x=\"149.1\" y=\"108.0\" width=\"56.7\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"177.5\" y=\"121.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">2,5 cm</text><line x1=\"229.0\" y1=\"265.0\" x2=\"229.0\" y2=\"95.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"224.0\" y1=\"265.0\" x2=\"234.0\" y2=\"265.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"224.0\" y1=\"95.0\" x2=\"234.0\" y2=\"95.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"218.7\" y=\"172.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"243.0\" y=\"185.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">10 cm</text></svg></span><p>Hur stor volym har glassen i och ovanpå struten tillsammans?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Konen: \\(\\frac13\\pi r^2h=\\frac13\\pi\\cdot2{,}5^2\\cdot10\\approx65{,}45\\) cm³.</p></li><li><p>Halvklotet: \\(\\frac12\\cdot\\frac43\\pi r^3=\\frac23\\pi\\cdot2{,}5^3\\approx32{,}72\\) cm³.</p></li><li><p>Totalt: cirka 98,2 cm³, ungefär 1 dl.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 98,2 cm³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Glassen i struten: \\(V=\\frac{\\pi r^2h}{3}\\)</p><div class=\"facit-matte\">\\[\\frac{\\pi\\cdot2{,}5^2\\cdot10}{3}\\approx65{,}45\\]</div></li><li><p class=\"facit-rubrik\">Halvklotet: \\(V=\\frac12\\cdot\\frac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[\\frac{2\\pi\\cdot2{,}5^3}{3}\\approx32{,}72\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[65{,}45+32{,}72\\approx98{,}2\\]</div><p>Det är ungefär 1 dl glass.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 98,2 cm³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "procedur"
@@ -95873,8 +95910,9 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 98.17477042468104,
-    "tolerans": 0.1,
-    "svarEnhet": "cm³"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.551",
@@ -148902,7 +148940,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "betong till en platta",
   "t": "<p>En betongplatta ska gjutas. Den är 4,0 m lång, 3,0 m bred och 12 cm tjock. Hur många kubikmeter betong behövs?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 175\" role=\"img\" aria-label=\"En rektangulär betongplatta i perspektiv, 4,0 m lång, 3,0 m bred och 12 cm tjock.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"173\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><g transform=\"translate(30,0)\"><polygon points=\"40,120 200,120 260,80 100,80\" fill=\"#e8e8e8\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"40,120 200,120 200,138 40,138\" fill=\"#cfcfcf\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"200,120 260,80 260,98 200,138\" fill=\"#bdbdbd\" stroke=\"#172b3a\" stroke-width=\"2\"/><text x=\"120.0\" y=\"158.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">4,0 m</text><text x=\"242.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"start\">3,0 m</text><text x=\"34.0\" y=\"134.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"end\">12 cm</text></g></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Gör om tjockleken till meter: 12 cm = 0,12 m. Volymen är \\(4{,}0\\cdot3{,}0\\cdot0{,}12=1{,}44\\) m³.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tjockleken i meter</p><div class=\"facit-matte\">\\[12\\text{ cm}=0{,}12\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Plattan är ett rätblock: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[V=4{,}0\\cdot3{,}0\\cdot0{,}12=1{,}44\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,44 m³</p></div>",
   "familj": "Material och förbrukning med ritningar",
   "formaga": [
     "procedur"
@@ -148918,7 +148956,8 @@ window.BANKMA1 = [
   "rättSvar": 1.44,
   "tolerans": 0,
   "svarFormat": "numeriskt",
-  "svarEnhet": "m³"
+  "svarEnhet": "m³",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.594",
@@ -148930,8 +148969,8 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "typ": "grus i säckar",
-  "t": "<p>En gångväg som är 15 m lång och 1,2 m bred ska täckas med grus till djupet 8 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"101\" viewBox=\"0 0 340 101\" role=\"img\" aria-label=\"Gångväg sedd ovanifrån, 15 m lång och 1,2 m bred. Gruset läggs 8 cm djupt.\"><title>Gångväg sedd ovanifrån, 15 m lång och 1,2 m bred. Gruset läggs 8 cm djupt.</title><rect x=\"1\" y=\"1\" width=\"338\" height=\"99\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 300.0,30.0 300.0,49.2 60.0,49.2\" fill=\"#e9dfcc\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"65.2\" x2=\"300.0\" y2=\"65.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"60.2\" x2=\"60.0\" y2=\"70.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"300.0\" y1=\"60.2\" x2=\"300.0\" y2=\"70.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"159.8\" y=\"71.2\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"180.0\" y=\"84.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">15 m</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"49.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"49.2\" x2=\"37.0\" y2=\"49.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"31.6\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"44.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">1,2 m</text></svg></span><p>Varje säck innehåller 25 liter grus. Hur många säckar behövs?</p>",
-  "s": "<div class=\"facit-v2\"><p>Volymen är \\(15\\cdot1{,}2\\cdot0{,}08=1{,}44\\) m³ \\(=1\\,440\\) liter.</p><p>\\(\\dfrac{1440}{25}=57{,}6\\), så det behövs 58 säckar.</p></div>",
+  "t": "<p>En gångväg som är 15 m lång och 1,2 m bred ska täckas med grus till djupet 6 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"101\" viewBox=\"0 0 340 101\" role=\"img\" aria-label=\"Gångväg sedd ovanifrån, 15 m lång och 1,2 m bred. Gruset läggs 6 cm djupt.\"><title>Gångväg sedd ovanifrån, 15 m lång och 1,2 m bred. Gruset läggs 6 cm djupt.</title><rect x=\"1\" y=\"1\" width=\"338\" height=\"99\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 300.0,30.0 300.0,49.2 60.0,49.2\" fill=\"#e9dfcc\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"65.2\" x2=\"300.0\" y2=\"65.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"60.2\" x2=\"60.0\" y2=\"70.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"300.0\" y1=\"60.2\" x2=\"300.0\" y2=\"70.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"159.8\" y=\"71.2\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"180.0\" y=\"84.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">15 m</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"49.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"49.2\" x2=\"37.0\" y2=\"49.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"31.6\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"44.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">1,2 m</text></svg></span><p>Varje säck innehåller 25 liter grus. Hur många säckar behövs?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grusets volym: \\(V=l\\cdot b\\cdot h\\)</p><p>Djupet är 6 cm = 0,06 m.</p><div class=\"facit-matte\">\\[V=15\\cdot1{,}2\\cdot0{,}06=1{,}08\\text{ m}^3\\]</div></li><li><p class=\"facit-rubrik\">Gör om till liter: \\(1\\text{ m}^3=1\\,000\\text{ liter}\\)</p><div class=\"facit-matte\">\\[1{,}08\\text{ m}^3=1\\,080\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Antal säckar</p><div class=\"facit-matte\">\\[\\frac{1\\,080}{25}=43{,}2\\]</div><p>43 säckar räcker inte, så det behövs 44.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 44 säckar</p></div>",
   "familj": "Material och förbrukning med ritningar",
   "formaga": [
     "procedur"
@@ -148944,10 +148983,11 @@ window.BANKMA1 = [
   "arbetsinsats": 2,
   "ledtrad": "<p>Räkna volymen i m³ och gör om till liter (1 m³ = 1 000 liter). Avrunda uppåt.</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 58,
+  "rättSvar": 44,
   "tolerans": 0,
   "svarFormat": "heltal",
-  "svarEnhet": "säckar"
+  "svarEnhet": "säckar",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.595",
@@ -148961,7 +149001,7 @@ window.BANKMA1 = [
   "typ": "vatten i en cylindrisk tank",
   "t": "<p>En cylindrisk tank har diametern 1,2 m och höjden 1,8 m. Den är fylld till 75 %. Hur många liter vatten finns i tanken?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 215\" role=\"img\" aria-label=\"En stående cylindrisk tank med diametern 1,2 m och höjden 1,8 m, fylld till tre fjärdedelar med vatten.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><g transform=\"translate(30,0)\"><ellipse cx=\"150\" cy=\"40\" rx=\"70\" ry=\"14\" fill=\"#eef4fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"80\" y=\"40\" width=\"140\" height=\"150\" fill=\"#eef4fb\" stroke=\"none\"/><rect x=\"80\" y=\"77\" width=\"140\" height=\"113\" fill=\"#bcd6f2\"/><line x1=\"80\" y1=\"40\" x2=\"80\" y2=\"190\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"220\" y1=\"40\" x2=\"220\" y2=\"190\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M80,190 A70,14 0 0 0 220,190\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"80\" y1=\"77\" x2=\"220\" y2=\"77\" stroke=\"#2f6fca\" stroke-width=\"1.5\" stroke-dasharray=\"5 3\"/><text x=\"150.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">1,2 m</text><text x=\"232.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"start\">1,8 m</text><text x=\"150.0\" y=\"140.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#2f6fca\" text-anchor=\"middle\">75 % full</text></g></svg></span>",
   "kgInstruktion": "Avrunda till närmaste tiotal liter.",
-  "s": "<div class=\"facit-v2\"><p>Hela tankens volym: \\(\\pi\\cdot0{,}6^2\\cdot1{,}8\\approx2{,}036\\) m³. 75 % av den är \\(\\approx1{,}527\\) m³ \\(\\approx1\\,530\\) liter.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela tanken: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[V=\\pi\\cdot0{,}6^2\\cdot1{,}8\\approx2{,}036\\text{ m}^3\\]</div></li><li><p class=\"facit-rubrik\">75 % av volymen</p><div class=\"facit-matte\">\\[0{,}75\\cdot2{,}036\\approx1{,}527\\text{ m}^3\\]</div></li><li><p class=\"facit-rubrik\">Gör om till liter: \\(1\\text{ m}^3=1\\,000\\text{ liter}\\)</p><div class=\"facit-matte\">\\[1{,}527\\text{ m}^3\\approx1\\,530\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1 530 liter</p></div>",
   "familj": "Material och förbrukning med ritningar",
   "formaga": [
     "procedur"
@@ -148977,7 +149017,8 @@ window.BANKMA1 = [
   "rättSvar": 1527,
   "tolerans": 3.5,
   "svarFormat": "numeriskt",
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.596",
@@ -148991,7 +149032,7 @@ window.BANKMA1 = [
   "typ": "färg till en bod",
   "t": "<p>De fyra ytterväggarna på en bod ska målas två gånger. Boden är 3,0 m lång, 2,0 m bred och 2,2 m hög. Dörren är 0,9 m bred och 2,0 m hög och ska inte målas. En liter färg räcker till 10 m² per strykning. Hur många liter färg går åt?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 220\" role=\"img\" aria-label=\"En bod formad som ett rätblock: 3,0 m lång, 2,0 m bred och 2,2 m hög, med en dörr på framsidan som är 0,9 m bred och 2,0 m hög.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"218\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><g transform=\"translate(30,0)\"><polygon points=\"40,90 190,90 190,190 40,190\" fill=\"#f3e3cf\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"190,90 260,60 260,160 190,190\" fill=\"#e8d3b5\" stroke=\"#172b3a\" stroke-width=\"2\"/><polygon points=\"40,90 110,60 260,60 190,90\" fill=\"#cfcfcf\" stroke=\"#172b3a\" stroke-width=\"2\"/><rect x=\"95\" y=\"122\" width=\"40\" height=\"68\" fill=\"#a9825a\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"115.0\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">3,0 m</text><text x=\"236.0\" y=\"190.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"start\">2,0 m</text><text x=\"32.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"end\">2,2 m</text><text x=\"115.0\" y=\"116.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" fill=\"#172b3a\" text-anchor=\"middle\">dörr 0,9 × 2,0 m</text></g></svg></span>",
   "kgInstruktion": "Avrunda till en decimal.",
-  "s": "<div class=\"facit-v2\"><p>Väggarna: \\(2\\cdot3{,}0\\cdot2{,}2+2\\cdot2{,}0\\cdot2{,}2=22{,}0\\) m². Minus dörren 1,8 m² ger \\(20{,}2\\) m².</p><p>Två strykningar: \\(2\\cdot20{,}2=40{,}4\\) m². Färg: \\(\\dfrac{40{,}4}{10}\\approx4{,}0\\) liter.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väggarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\cdot3{,}0\\cdot2{,}2+2\\cdot2{,}0\\cdot2{,}2\\\\&=13{,}2+8{,}8=22{,}0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dörren</p><div class=\"facit-matte\">\\[\\begin{aligned}&22{,}0-0{,}9\\cdot2{,}0\\\\&=22{,}0-1{,}8=20{,}2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Två strykningar</p><div class=\"facit-matte\">\\[2\\cdot20{,}2=40{,}4\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Färgåtgång</p><div class=\"facit-matte\">\\[\\frac{40{,}4}{10}\\approx4{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,0 liter</p></div>",
   "familj": "Material och förbrukning med ritningar",
   "formaga": [
     "procedur"
@@ -149004,10 +149045,11 @@ window.BANKMA1 = [
   "arbetsinsats": 2,
   "ledtrad": "<p>Räkna väggarnas area, dra bort dörren och tänk på att det ska strykas två gånger.</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 4.0,
-  "tolerans": 0.05,
+  "rättSvar": 4.04,
+  "tolerans": 1e-09,
   "svarFormat": "numeriskt",
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.597",
@@ -149020,7 +149062,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "enhetsbyte för volym",
   "t": "<p>En container rymmer 2,5 m³. Hur många liter är det?</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(1\\ \\text{m}^3=1\\,000\\ \\text{dm}^3=1\\,000\\) liter. Därför är \\(2{,}5\\ \\text{m}^3=2\\,500\\) liter.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kubikmeter: \\(1\\text{ m}^3=1\\,000\\text{ dm}^3=1\\,000\\text{ liter}\\)</p><div class=\"facit-matte\">\\[2{,}5\\cdot1\\,000=2\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 500 liter</p></div>",
   "familj": "Material och förbrukning med ritningar",
   "formaga": [
     "procedur"
@@ -149036,7 +149078,8 @@ window.BANKMA1 = [
   "rättSvar": 2500,
   "tolerans": 0,
   "svarFormat": "heltal",
-  "svarEnhet": "liter"
+  "svarEnhet": "liter",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "6.422",
@@ -153624,7 +153667,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "rätblock med mått",
     "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"350\" height=\"203\" viewBox=\"0 0 350 203\" role=\"img\" aria-label=\"Rätblock med längden 5 cm, bredden 3 cm och höjden 2 cm.\"><title>Rätblock med längden 5 cm, bredden 3 cm och höjden 2 cm.</title><rect x=\"1\" y=\"1\" width=\"348\" height=\"201\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,84.7 225.4,84.7 280.0,40.0 114.6,40.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"225.4,150.8 280.0,106.2 280.0,40.0 225.4,84.7\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60.0,150.8 225.4,150.8 225.4,84.7 60.0,84.7\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"150.8\" x2=\"114.6\" y2=\"106.2\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"114.6\" y1=\"106.2\" x2=\"280.0\" y2=\"106.2\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"114.6\" y1=\"106.2\" x2=\"114.6\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"168.8\" x2=\"225.4\" y2=\"168.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"163.8\" x2=\"60.0\" y2=\"173.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"225.4\" y1=\"163.8\" x2=\"225.4\" y2=\"173.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"122.5\" y=\"174.8\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"142.7\" y=\"187.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">5 cm</text><line x1=\"235.5\" y1=\"163.2\" x2=\"290.1\" y2=\"118.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"232.4\" y1=\"159.3\" x2=\"238.7\" y2=\"167.1\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"287.0\" y1=\"114.7\" x2=\"293.3\" y2=\"122.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"251.5\" y=\"143.7\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"271.7\" y=\"156.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3 cm</text><line x1=\"42.0\" y1=\"150.8\" x2=\"42.0\" y2=\"84.7\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"150.8\" x2=\"37.0\" y2=\"150.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"84.7\" x2=\"37.0\" y2=\"84.7\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"7.8\" y=\"109.7\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"122.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">2 cm</text></svg></span><p>Hur stor är rätblockets volym?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rätblockets volym: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[5\\cdot3\\cdot2=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rätblockets volym: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[V=5\\cdot3\\cdot2=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 cm³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "procedur"
@@ -153640,7 +153683,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 30,
     "tolerans": 0,
-    "svarEnhet": "cm³"
+    "svarEnhet": "cm³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.701",
@@ -153653,7 +153697,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "räkna enhetskuber",
     "t": "<p>Figuren är byggd av små kuber med volymen 1 cm³.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"267\" height=\"169\" viewBox=\"0 0 267 169\" role=\"img\" aria-label=\"Ett rätblock byggt av kuber, 4 kuber långt, 3 kuber djupt och 2 kuber högt.\"><title>Ett rätblock byggt av kuber, 4 kuber långt, 3 kuber djupt och 2 kuber högt.</title><rect x=\"1\" y=\"1\" width=\"265\" height=\"167\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"210.0,111.6 227.0,98.0 227.0,64.0 210.0,77.6\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"193.0,125.2 210.0,111.6 210.0,77.6 193.0,91.2\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"40.0,138.8 74.0,138.8 74.0,104.8 40.0,104.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"74.0,138.8 108.0,138.8 108.0,104.8 74.0,104.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"108.0,138.8 142.0,138.8 142.0,104.8 108.0,104.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"142.0,138.8 176.0,138.8 176.0,104.8 142.0,104.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"176.0,138.8 193.0,125.2 193.0,91.2 176.0,104.8\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"74.0,43.6 108.0,43.6 125.0,30.0 91.0,30.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"108.0,43.6 142.0,43.6 159.0,30.0 125.0,30.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"142.0,43.6 176.0,43.6 193.0,30.0 159.0,30.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"176.0,43.6 210.0,43.6 227.0,30.0 193.0,30.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"210.0,77.6 227.0,64.0 227.0,30.0 210.0,43.6\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"57.0,57.2 91.0,57.2 108.0,43.6 74.0,43.6\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"91.0,57.2 125.0,57.2 142.0,43.6 108.0,43.6\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"125.0,57.2 159.0,57.2 176.0,43.6 142.0,43.6\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"159.0,57.2 193.0,57.2 210.0,43.6 176.0,43.6\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"193.0,91.2 210.0,77.6 210.0,43.6 193.0,57.2\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"40.0,104.8 74.0,104.8 74.0,70.8 40.0,70.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"40.0,70.8 74.0,70.8 91.0,57.2 57.0,57.2\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"74.0,104.8 108.0,104.8 108.0,70.8 74.0,70.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"74.0,70.8 108.0,70.8 125.0,57.2 91.0,57.2\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"108.0,104.8 142.0,104.8 142.0,70.8 108.0,70.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"108.0,70.8 142.0,70.8 159.0,57.2 125.0,57.2\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"142.0,104.8 176.0,104.8 176.0,70.8 142.0,70.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"142.0,70.8 176.0,70.8 193.0,57.2 159.0,57.2\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"176.0,104.8 193.0,91.2 193.0,57.2 176.0,70.8\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></svg></span><p>Hur stor är hela figurens volym?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje lager har \\(4\\cdot3=12\\) kuber, och det finns 2 lager.</p></li><li><div class=\"facit-matte\">\\[12\\cdot2=24\\ \\mathrm{cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 cm³.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kuber i ett lager</p><div class=\"facit-matte\">\\[4\\cdot3=12\\]</div><p>Räkna även kuberna som inte syns.</p></li><li><p class=\"facit-rubrik\">Två lager</p><div class=\"facit-matte\">\\[12\\cdot2=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 cm³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "begrepp",
@@ -153670,7 +153714,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 24,
     "tolerans": 0,
-    "svarEnhet": "cm³"
+    "svarEnhet": "cm³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.702",
@@ -153683,7 +153728,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "kub i liter",
     "t": "<p>En kubformad blomlåda är 4 dm lång invändigt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"312\" height=\"262\" viewBox=\"0 0 312 262\" role=\"img\" aria-label=\"Kub med sidan 4 dm.\"><title>Kub med sidan 4 dm.</title><rect x=\"1\" y=\"1\" width=\"310\" height=\"260\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,92.8 177.2,92.8 241.7,40.0 124.5,40.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"177.2,210.0 241.7,157.2 241.7,40.0 177.2,92.8\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60.0,210.0 177.2,210.0 177.2,92.8 60.0,92.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"124.5\" y2=\"157.2\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"124.5\" y1=\"157.2\" x2=\"241.7\" y2=\"157.2\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"124.5\" y1=\"157.2\" x2=\"124.5\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"228.0\" x2=\"177.2\" y2=\"228.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"223.0\" x2=\"60.0\" y2=\"233.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"177.2\" y1=\"223.0\" x2=\"177.2\" y2=\"233.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"98.4\" y=\"234.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"118.6\" y=\"247.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4 dm</text><line x1=\"187.4\" y1=\"222.4\" x2=\"251.9\" y2=\"169.6\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"184.2\" y1=\"218.5\" x2=\"190.5\" y2=\"226.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"248.7\" y1=\"165.8\" x2=\"255.0\" y2=\"173.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"208.2\" y=\"198.8\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"228.5\" y=\"211.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4 dm</text><line x1=\"42.0\" y1=\"210.0\" x2=\"42.0\" y2=\"92.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"210.0\" x2=\"37.0\" y2=\"210.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"92.8\" x2=\"37.0\" y2=\"92.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"7.8\" y=\"143.4\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"156.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4 dm</text></svg></span><p>Hur många liter jord ryms i lådan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[V=4\\cdot4\\cdot4=64\\ \\mathrm{dm^3}\\]</div></li><li><div class=\"facit-matte\">\\[1\\ \\mathrm{dm^3}=1\\ \\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64 liter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[V=4^3=64\\text{ dm}^3\\]</div></li><li><p class=\"facit-rubrik\">En liter är en kubikdecimeter</p><div class=\"facit-matte\">\\[64\\text{ dm}^3=64\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64 liter</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "procedur"
@@ -153699,7 +153744,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 64,
     "tolerans": 0,
-    "svarEnhet": "liter"
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.703",
@@ -153712,7 +153758,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "cylindriskt ljus",
     "t": "<p>Ett blockljus av stearin har formen av en cylinder.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"282\" viewBox=\"0 0 300 282\" role=\"img\" aria-label=\"Cylinder med radien 4 cm och höjden 12 cm.\"><title>Cylinder med radien 4 cm och höjden 12 cm.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"280\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M73.3 58.1 L73.3 228.1 C73.3 238.1 98.7 246.2 130.0 246.2 C161.3 246.2 186.7 238.1 186.7 228.1 L186.7 58.1\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M73.3 228.1 C73.3 218.1 98.7 210.0 130.0 210.0 C161.3 210.0 186.7 218.1 186.7 228.1\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><ellipse cx=\"130.0\" cy=\"58.1\" rx=\"56.7\" ry=\"18.1\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"228.1\" x2=\"186.7\" y2=\"228.1\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"228.1\" r=\"3\" fill=\"#172b3a\"/><rect x=\"121.9\" y=\"239.1\" width=\"73.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"158.3\" y=\"252.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">r = 4 cm</text><line x1=\"206.7\" y1=\"228.1\" x2=\"206.7\" y2=\"58.1\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"201.7\" y1=\"228.1\" x2=\"211.7\" y2=\"228.1\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"201.7\" y1=\"58.1\" x2=\"211.7\" y2=\"58.1\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"196.4\" y=\"135.1\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"220.7\" y=\"148.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">12 cm</text></svg></span><p>Hur stor är ljusets volym?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><p>Läs av radien 4 cm och höjden 12 cm i figuren.</p><div class=\"facit-matte\">\\[\\pi\\cdot4^2\\cdot12\\approx603\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 603 cm³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><p>I figuren är radien 4 cm och höjden 12 cm.</p><div class=\"facit-matte\">\\[V=\\pi\\cdot4^2\\cdot12=192\\pi\\approx603\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 603 cm³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "procedur"
@@ -153727,8 +153773,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 603.1857894892403,
-    "tolerans": 0.5,
-    "svarEnhet": "cm³"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.704",
@@ -153741,7 +153788,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "simbassäng",
     "t": "<p>En simbassäng är 25 m lång, 10 m bred och 1,5 m djup överallt.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"374\" height=\"140\" viewBox=\"0 0 374 140\" role=\"img\" aria-label=\"Simbassäng formad som ett rätblock, 25 m lång, 10 m bred och 1,5 m djup.\"><title>Simbassäng formad som ett rätblock, 25 m lång, 10 m bred och 1,5 m djup.</title><rect x=\"1\" y=\"1\" width=\"372\" height=\"138\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,76.0 260.0,76.0 304.0,40.0 104.0,40.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"260.0,88.0 304.0,52.0 304.0,40.0 260.0,76.0\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60.0,88.0 260.0,88.0 260.0,76.0 60.0,76.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"88.0\" x2=\"104.0\" y2=\"52.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"104.0\" y1=\"52.0\" x2=\"304.0\" y2=\"52.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"104.0\" y1=\"52.0\" x2=\"104.0\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"106.0\" x2=\"260.0\" y2=\"106.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"101.0\" x2=\"60.0\" y2=\"111.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"260.0\" y1=\"101.0\" x2=\"260.0\" y2=\"111.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"139.8\" y=\"112.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"160.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">25 m</text><line x1=\"270.1\" y1=\"100.4\" x2=\"314.1\" y2=\"64.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"267.0\" y1=\"96.5\" x2=\"273.3\" y2=\"104.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"311.0\" y1=\"60.5\" x2=\"317.3\" y2=\"68.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"280.8\" y=\"85.2\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"301.0\" y=\"98.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">10 m</text><line x1=\"42.0\" y1=\"88.0\" x2=\"42.0\" y2=\"76.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"88.0\" x2=\"37.0\" y2=\"88.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"76.0\" x2=\"37.0\" y2=\"76.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"74.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"87.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">1,5 m</text></svg></span><p>Hur många kubikmeter vatten rymmer bassängen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rätblockets volym: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[25\\cdot10\\cdot1{,}5=375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 375 m³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet fyller ett rätblock: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[V=25\\cdot10\\cdot1{,}5=375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 375 m³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "procedur"
@@ -153757,7 +153804,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 375,
     "tolerans": 0,
-    "svarEnhet": "m³"
+    "svarEnhet": "m³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.705",
@@ -153770,7 +153818,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "enhet för volym",
     "t": "<p>En mjölkförpackning är 7 cm lång, 7 cm bred och 20 cm hög. Vilken enhet passar för förpackningens volym om du räknar med måtten i centimeter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">cm · cm · cm = cm³</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cm³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Volymen är tre längder gånger varandra</p><div class=\"facit-matte\">\\[\\text{cm}\\cdot\\text{cm}\\cdot\\text{cm}=\\text{cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(7\\cdot7\\cdot20=980\\) cm³, nästan en liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cm³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "begrepp"
@@ -153805,7 +153853,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Bara tre längder multipliceras."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.706",
@@ -153818,7 +153867,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "grushög som kon",
     "t": "<p>Grushögen i figuren har formen av en kon.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"161\" viewBox=\"0 0 300 161\" role=\"img\" aria-label=\"Kon med radien 3 m och höjden 2 m.\"><title>Kon med radien 3 m och höjden 2 m.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"159\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"65.0,104.1 195.0,104.1 130.0,60.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M65.0 104.1 C65.0 115.6 94.1 124.9 130.0 124.9 C165.9 124.9 195.0 115.6 195.0 104.1\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M65.0 104.1 C65.0 92.6 94.1 83.3 130.0 83.3 C165.9 83.3 195.0 92.6 195.0 104.1\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"130.0\" y1=\"104.1\" x2=\"130.0\" y2=\"60.8\" stroke=\"#5b6773\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><line x1=\"130.0\" y1=\"104.1\" x2=\"195.0\" y2=\"104.1\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"104.1\" r=\"3\" fill=\"#172b3a\"/><rect x=\"130.1\" y=\"115.1\" width=\"64.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"162.5\" y=\"128.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">r = 3 m</text><line x1=\"215.0\" y1=\"104.1\" x2=\"215.0\" y2=\"60.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"210.0\" y1=\"104.1\" x2=\"220.0\" y2=\"104.1\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"210.0\" y1=\"60.8\" x2=\"220.0\" y2=\"60.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"212.8\" y=\"74.5\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"229.0\" y=\"87.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">2 m</text></svg></span><p>Hur stor är högens volym?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[V=\\frac{\\pi r^2h}{3}=\\frac{\\pi\\cdot3^2\\cdot2}{3}=6\\pi\\approx18{,}8\\ \\mathrm{m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 19 m³.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konens volym: \\(V=\\frac{\\pi r^2h}{3}\\)</p><div class=\"facit-matte\">\\[V=\\frac{\\pi\\cdot3^2\\cdot2}{3}=6\\pi\\approx18{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 19 m³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "procedur"
@@ -153833,8 +153882,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 18.84955592153876,
-    "tolerans": 0.05,
-    "svarEnhet": "m³"
+    "tolerans": 1e-09,
+    "svarEnhet": "m³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.707",
@@ -153847,7 +153897,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "klotformad vattentank",
     "t": "<p>Ett vattentorn har en klotformad tank med diametern 12 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"240\" viewBox=\"0 0 300 240\" role=\"img\" aria-label=\"Klot med diametern 12 m.\"><title>Klot med diametern 12 m.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"150\" cy=\"120\" r=\"80\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"120\" rx=\"80\" ry=\"22.4\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"70.0\" y1=\"120.0\" x2=\"230.0\" y2=\"120.0\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"129.8\" y=\"97.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"150.0\" y=\"110.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">12 m</text></svg></span><p>Hur stor är tankens volym?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[r=6\\ \\mathrm{m}\\]</div></li><li><div class=\"facit-matte\">\\[V=\\frac{4\\pi r^3}{3}=\\frac{4\\pi\\cdot6^3}{3}=288\\pi\\approx905\\ \\mathrm{m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 905 m³.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är halva diametern</p><div class=\"facit-matte\">\\[r=6\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Klotets volym: \\(V=\\frac{4\\pi r^3}{3}\\)</p><div class=\"facit-matte\">\\[V=\\frac{4\\pi\\cdot6^3}{3}=288\\pi\\approx905\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 905 m³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "procedur"
@@ -153862,8 +153912,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 904.7786842338604,
-    "tolerans": 0.5,
-    "svarEnhet": "m³"
+    "tolerans": 1e-09,
+    "svarEnhet": "m³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.708",
@@ -153876,7 +153927,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "utvikt kub",
     "t": "<p>Figuren visar en kub som har vikts ut. Varje kant är 3 cm lång.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"280\" height=\"230\" viewBox=\"0 0 280 230\" role=\"img\" aria-label=\"Utvikt kub med sex kvadrater med sidan 3 cm.\"><title>Utvikt kub med sex kvadrater med sidan 3 cm.</title><rect x=\"1\" y=\"1\" width=\"278\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"90.0,30.0 140.0,30.0 140.0,80.0 90.0,80.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"40.0,80.0 90.0,80.0 90.0,130.0 40.0,130.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"90.0,80.0 140.0,80.0 140.0,130.0 90.0,130.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"140.0,80.0 190.0,80.0 190.0,130.0 140.0,130.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"190.0,80.0 240.0,80.0 240.0,130.0 190.0,130.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><polygon points=\"90.0,130.0 140.0,130.0 140.0,180.0 90.0,180.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><line x1=\"90.0\" y1=\"194.0\" x2=\"140.0\" y2=\"194.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"90.0\" y1=\"189.0\" x2=\"90.0\" y2=\"199.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"140.0\" y1=\"189.0\" x2=\"140.0\" y2=\"199.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"94.8\" y=\"200.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"115.0\" y=\"213.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3 cm</text></svg></span><p>Hur stor är kubens begränsningsarea?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Begränsningsarean är summan av alla sidoytors areor</p><div class=\"facit-matte\">\\[6\\cdot3\\cdot3=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den utvikta kuben har sex kvadrater</p><div class=\"facit-matte\">\\[3\\cdot3=9\\]</div></li><li><p class=\"facit-rubrik\">Sex sidor</p><div class=\"facit-matte\">\\[6\\cdot9=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 54 cm²</p></div>",
     "familj": "Begränsningsarea",
     "formaga": [
       "procedur"
@@ -153892,7 +153943,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 54,
     "tolerans": 0,
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.709",
@@ -153905,7 +153957,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "låda utan lock",
     "t": "<p>En låda utan lock har formen av ett rätblock. Den ska tillverkas av kartong.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"350\" height=\"205\" viewBox=\"0 0 350 205\" role=\"img\" aria-label=\"Låda utan lock, 30 cm lång, 20 cm bred och 12 cm hög.\"><title>Låda utan lock, 30 cm lång, 20 cm bred och 12 cm hög.</title><rect x=\"1\" y=\"1\" width=\"348\" height=\"203\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,88.3 221.0,88.3 280.0,40.0 119.0,40.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"221.0,152.7 280.0,104.4 280.0,40.0 221.0,88.3\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60.0,152.7 221.0,152.7 221.0,88.3 60.0,88.3\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"152.7\" x2=\"119.0\" y2=\"104.4\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"119.0\" y1=\"104.4\" x2=\"280.0\" y2=\"104.4\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"119.0\" y1=\"104.4\" x2=\"119.0\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"170.7\" x2=\"221.0\" y2=\"170.7\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"165.7\" x2=\"60.0\" y2=\"175.7\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"221.0\" y1=\"165.7\" x2=\"221.0\" y2=\"175.7\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"116.2\" y=\"176.7\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"140.5\" y=\"189.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">30 cm</text><line x1=\"231.1\" y1=\"165.1\" x2=\"290.1\" y2=\"116.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"227.9\" y1=\"161.2\" x2=\"234.3\" y2=\"168.9\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"287.0\" y1=\"112.9\" x2=\"293.3\" y2=\"120.6\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"245.2\" y=\"143.8\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"269.5\" y=\"156.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">20 cm</text><line x1=\"42.0\" y1=\"152.7\" x2=\"42.0\" y2=\"88.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"152.7\" x2=\"37.0\" y2=\"152.7\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"88.3\" x2=\"37.0\" y2=\"88.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"112.5\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"125.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">12 cm</text></svg></span><p>Hur mycket kartong behövs till lådan? Bortse från skarvarna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lådan har en botten och fyra väggar, men inget lock.</p></li><li><div class=\"facit-matte\">\\[30\\cdot20+2\\cdot30\\cdot12+2\\cdot20\\cdot12=600+720+480=1\\,800\\ \\mathrm{cm^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 800 cm².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Botten</p><div class=\"facit-matte\">\\[30\\cdot20=600\\]</div></li><li><p class=\"facit-rubrik\">Fyra väggar, två och två lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\cdot30\\cdot12+2\\cdot20\\cdot12\\\\&=720+480=1\\,200\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop (locket saknas)</p><div class=\"facit-matte\">\\[600+1\\,200=1\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 800 cm²</p></div>",
     "familj": "Begränsningsarea",
     "formaga": [
       "problemlösning",
@@ -153922,7 +153974,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 1800,
     "tolerans": 0,
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.710",
@@ -153935,7 +153988,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "chokladkartong som prisma",
     "t": "<p>En chokladkartong har formen av ett prisma med triangulära gavlar.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"398\" height=\"282\" viewBox=\"0 0 398 282\" role=\"img\" aria-label=\"Prisma med triangulär gavel: basen 4 cm, höjden 3,5 cm och längden 20 cm.\"><title>Prisma med triangulär gavel: basen 4 cm, höjden 3,5 cm och längden 20 cm.</title><rect x=\"1\" y=\"1\" width=\"396\" height=\"280\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"175.7,229.8 318.2,150.0 255.4,40.0 112.9,119.8\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"50.0,229.8 175.7,229.8 112.9,119.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"50.0\" y1=\"229.8\" x2=\"192.5\" y2=\"150.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"192.5\" y1=\"150.0\" x2=\"318.2\" y2=\"150.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"192.5\" y1=\"150.0\" x2=\"255.4\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"112.9\" y1=\"119.8\" x2=\"112.9\" y2=\"229.8\" stroke=\"#c2410c\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><rect x=\"116.9\" y=\"173.8\" width=\"56.7\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"120.9\" y=\"186.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">3,5 cm</text><line x1=\"50.0\" y1=\"247.8\" x2=\"175.7\" y2=\"247.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"50.0\" y1=\"242.8\" x2=\"50.0\" y2=\"252.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"175.7\" y1=\"242.8\" x2=\"175.7\" y2=\"252.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"92.6\" y=\"253.8\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"112.9\" y=\"266.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4 cm</text><line x1=\"183.5\" y1=\"243.8\" x2=\"326.0\" y2=\"164.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"181.1\" y1=\"239.4\" x2=\"186.0\" y2=\"248.1\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"323.6\" y1=\"159.6\" x2=\"328.5\" y2=\"168.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"237.3\" y=\"208.1\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"261.6\" y=\"221.1\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">20 cm</text></svg></span><p>Hur stor är kartongens volym?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A_{\\text{gavel}}=\\frac{4\\cdot3{,}5}{2}=7\\ \\mathrm{cm^2}\\]</div></li><li><div class=\"facit-matte\">\\[V=7\\cdot20=140\\ \\mathrm{cm^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 cm³.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gaveln är en triangel: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{4\\cdot3{,}5}{2}=7\\]</div></li><li><p class=\"facit-rubrik\">Prismats volym: \\(V=\\text{gavelns area}\\cdot\\text{längd}\\)</p><div class=\"facit-matte\">\\[V=7\\cdot20=140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 140 cm³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "procedur"
@@ -153951,7 +154004,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 140,
     "tolerans": 0,
-    "svarEnhet": "cm³"
+    "svarEnhet": "cm³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.711",
@@ -153964,7 +154018,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "hus med sadeltak",
     "t": "<p>Ett förråd är 6 m långt och 4 m brett. Från golvet till takfoten är det 3 m. Ovanför takfoten bildar varje gavel en triangel med basen 4 m och höjden 1,5 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"335\" height=\"232\" viewBox=\"0 0 335 232\" role=\"img\" aria-label=\"Förråd: rätblock 6 m långt, 4 m brett och 3 m högt med ett sadeltak ovanpå. Takets gavel har basen 4 m och höjden 1,5 m.\"><title>Förråd: rätblock 6 m långt, 4 m brett och 3 m högt med ett sadeltak ovanpå. Takets gavel har basen 4 m och höjden 1,5 m.</title><rect x=\"1\" y=\"1\" width=\"333\" height=\"230\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"202.9,180.0 255.2,137.1 255.2,65.7 202.9,108.6\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60.0,180.0 202.9,180.0 202.9,108.6 60.0,108.6\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60.0,108.6 202.9,108.6 229.0,51.4 86.2,51.4\" fill=\"#fbe3d6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"202.9,108.6 255.2,65.7 229.0,51.4\" fill=\"#f6d2bf\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"229.0\" y1=\"87.1\" x2=\"229.0\" y2=\"51.4\" stroke=\"#c2410c\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><rect x=\"237.0\" y=\"61.3\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"241.0\" y=\"74.3\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">1,5 m</text><line x1=\"60.0\" y1=\"198.0\" x2=\"202.9\" y2=\"198.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"193.0\" x2=\"60.0\" y2=\"203.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"202.9\" y1=\"193.0\" x2=\"202.9\" y2=\"203.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"115.2\" y=\"204.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"131.4\" y=\"217.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">6 m</text><line x1=\"213.0\" y1=\"192.4\" x2=\"265.4\" y2=\"149.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"209.8\" y1=\"188.5\" x2=\"216.2\" y2=\"196.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"262.2\" y1=\"145.7\" x2=\"268.5\" y2=\"153.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"231.9\" y=\"173.8\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"248.0\" y=\"186.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4 m</text><line x1=\"42.0\" y1=\"180.0\" x2=\"42.0\" y2=\"108.6\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"180.0\" x2=\"37.0\" y2=\"180.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"108.6\" x2=\"37.0\" y2=\"108.6\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"11.8\" y=\"136.3\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"149.3\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3 m</text></svg></span><p>Hur stor är förrådets volym om man räknar med utrymmet ända upp till nocken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[V_{\\text{rätblock}}=6\\cdot4\\cdot3=72\\ \\mathrm{m^3}\\]</div></li><li><div class=\"facit-matte\">\\[V_{\\text{tak}}=\\frac{4\\cdot1{,}5}{2}\\cdot6=18\\ \\mathrm{m^3}\\]</div></li><li><div class=\"facit-matte\">\\[V=72+18=90\\ \\mathrm{m^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 m³.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp förrådet i ett rätblock och ett prisma</p><p>Rätblocket når till takfoten, prismat är taket.</p></li><li><p class=\"facit-rubrik\">Rätblocket: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[6\\cdot4\\cdot3=72\\]</div></li><li><p class=\"facit-rubrik\">Taket: \\(V=\\text{gavelns area}\\cdot\\text{längd}\\)</p><div class=\"facit-matte\">\\[\\frac{4\\cdot1{,}5}{2}\\cdot6=3\\cdot6=18\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[72+18=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 m³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "problemlösning",
@@ -153981,7 +154035,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 90,
     "tolerans": 0,
-    "svarEnhet": "m³"
+    "svarEnhet": "m³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.712",
@@ -153994,7 +154049,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "dubbla kantlängden",
     "t": "<p>Varje kant i en kub blir dubbelt så lång. Hur många gånger så stor blir volymen?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"182\" height=\"155\" viewBox=\"0 0 182 155\" role=\"img\" aria-label=\"En kub byggd av 2 · 2 · 2 småkuber.\"><title>En kub byggd av 2 · 2 · 2 småkuber.</title><rect x=\"1\" y=\"1\" width=\"180\" height=\"153\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"125.0,111.6 142.0,98.0 142.0,64.0 125.0,77.6\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"40.0,125.2 74.0,125.2 74.0,91.2 40.0,91.2\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"74.0,125.2 108.0,125.2 108.0,91.2 74.0,91.2\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"108.0,125.2 125.0,111.6 125.0,77.6 108.0,91.2\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"57.0,43.6 91.0,43.6 108.0,30.0 74.0,30.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"91.0,43.6 125.0,43.6 142.0,30.0 108.0,30.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"125.0,77.6 142.0,64.0 142.0,30.0 125.0,43.6\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"40.0,91.2 74.0,91.2 74.0,57.2 40.0,57.2\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"40.0,57.2 74.0,57.2 91.0,43.6 57.0,43.6\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"74.0,91.2 108.0,91.2 108.0,57.2 74.0,57.2\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"74.0,57.2 108.0,57.2 125.0,43.6 91.0,43.6\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"108.0,91.2 125.0,77.6 125.0,43.6 108.0,57.2\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Volymen blir \\(2\\cdot2\\cdot2=8\\) gånger större. Figuren visar att det behövs 8 småkuber.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 gånger.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kubens volym: \\(V=s^3\\)</p><div class=\"facit-matte\">\\[(2s)^3=2s\\cdot2s\\cdot2s=8s^3\\]</div></li><li><p class=\"facit-rubrik\">Figuren</p><p>Den stora kuben består av 2 · 2 · 2 = 8 småkuber.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 gånger</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "begrepp"
@@ -154029,7 +154084,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Räkna kuberna i figuren."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.713",
@@ -154042,7 +154098,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "vattenflaska i liter",
     "t": "<p>En cylindrisk vattenflaska har de invändiga måtten 7 cm i diameter och 20 cm i höjd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"265\" viewBox=\"0 0 300 265\" role=\"img\" aria-label=\"Cylinder med diametern 7 cm och höjden 20 cm.\"><title>Cylinder med diametern 7 cm och höjden 20 cm.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"263\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M100.2 49.5 L100.2 219.5 C100.2 224.7 113.5 229.0 130.0 229.0 C146.5 229.0 159.8 224.7 159.8 219.5 L159.8 49.5\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M100.2 219.5 C100.2 214.3 113.5 210.0 130.0 210.0 C146.5 210.0 159.8 214.3 159.8 219.5\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><ellipse cx=\"130.0\" cy=\"49.5\" rx=\"29.8\" ry=\"9.5\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"219.5\" x2=\"159.8\" y2=\"219.5\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"219.5\" r=\"3\" fill=\"#172b3a\"/><rect x=\"108.4\" y=\"230.5\" width=\"73.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"144.9\" y=\"243.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">d = 7 cm</text><line x1=\"179.8\" y1=\"219.5\" x2=\"179.8\" y2=\"49.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"174.8\" y1=\"219.5\" x2=\"184.8\" y2=\"219.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"174.8\" y1=\"49.5\" x2=\"184.8\" y2=\"49.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"169.4\" y=\"126.5\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"193.8\" y=\"139.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">20 cm</text></svg></span><p>Hur många liter rymmer flaskan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[V=\\pi\\cdot3{,}5^2\\cdot20\\approx770\\ \\mathrm{cm^3}\\]</div></li><li><div class=\"facit-matte\">\\[770\\ \\mathrm{cm^3}=0{,}77\\ \\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,77 liter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[V=\\pi\\cdot3{,}5^2\\cdot20\\approx770\\text{ cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Gör om till liter: \\(1\\text{ liter}=1\\,000\\text{ cm}^3\\)</p><div class=\"facit-matte\">\\[770\\text{ cm}^3\\approx0{,}77\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,77 liter</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "procedur"
@@ -154057,8 +154113,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 0.7696902001294993,
-    "tolerans": 0.005,
-    "svarEnhet": "liter"
+    "tolerans": 1e-09,
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.714",
@@ -154071,7 +154128,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "vattnets höjd i akvarium",
     "t": "<p>Ett tomt akvarium med raka väggar har en botten som är 50 cm lång och 30 cm bred. Du häller i 30 liter vatten.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"350\" height=\"252\" viewBox=\"0 0 350 252\" role=\"img\" aria-label=\"Akvarium med bottnen 50 cm gånger 30 cm.\"><title>Akvarium med bottnen 50 cm gånger 30 cm.</title><rect x=\"1\" y=\"1\" width=\"348\" height=\"250\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,84.7 225.4,84.7 280.0,40.0 114.6,40.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"225.4,200.5 280.0,155.8 280.0,40.0 225.4,84.7\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60.0,200.5 225.4,200.5 225.4,84.7 60.0,84.7\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"200.5\" x2=\"114.6\" y2=\"155.8\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"114.6\" y1=\"155.8\" x2=\"280.0\" y2=\"155.8\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"114.6\" y1=\"155.8\" x2=\"114.6\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"218.5\" x2=\"225.4\" y2=\"218.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"213.5\" x2=\"60.0\" y2=\"223.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"225.4\" y1=\"213.5\" x2=\"225.4\" y2=\"223.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"118.4\" y=\"224.5\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"142.7\" y=\"237.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">50 cm</text><line x1=\"235.5\" y1=\"212.8\" x2=\"290.1\" y2=\"168.2\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"232.4\" y1=\"209.0\" x2=\"238.7\" y2=\"216.7\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"287.0\" y1=\"164.3\" x2=\"293.3\" y2=\"172.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"247.4\" y=\"193.3\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"271.7\" y=\"206.3\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">30 cm</text></svg></span><p>Hur högt står vattnet över botten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[30\\ \\text{liter}=30\\,000\\ \\mathrm{cm^3}\\]</div></li><li><div class=\"facit-matte\">\\[h=\\frac{30\\,000}{50\\cdot30}=20\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattenvolymen i cm³: \\(1\\text{ liter}=1\\,000\\text{ cm}^3\\)</p><div class=\"facit-matte\">\\[30\\text{ liter}=30\\,000\\text{ cm}^3\\]</div></li><li><p class=\"facit-rubrik\">Rätblockets volym: \\(V=\\text{bottenarea}\\cdot h\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&30\\,000=50\\cdot30\\cdot h=1\\,500h\\\\&h=20\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 cm</p></div>",
     "familj": "Material och förbrukning med ritningar",
     "formaga": [
       "procedur"
@@ -154087,7 +154144,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 20,
     "tolerans": 0,
-    "svarEnhet": "cm"
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.715",
@@ -154100,7 +154158,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "ishockeypuck",
     "t": "<p>En ishockeypuck är en cylinder med diametern 7,6 cm och höjden 2,5 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"160\" viewBox=\"0 0 300 160\" role=\"img\" aria-label=\"Låg cylinder med diametern 7,6 cm och höjden 2,5 cm.\"><title>Låg cylinder med diametern 7,6 cm och höjden 2,5 cm.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"158\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M65.0 60.8 L65.0 103.6 C65.0 115.1 94.1 124.4 130.0 124.4 C165.9 124.4 195.0 115.1 195.0 103.6 L195.0 60.8\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M65.0 103.6 C65.0 92.1 94.1 82.8 130.0 82.8 C165.9 82.8 195.0 92.1 195.0 103.6\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><ellipse cx=\"130.0\" cy=\"60.8\" rx=\"65.0\" ry=\"20.8\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"130.0\" y1=\"103.6\" x2=\"195.0\" y2=\"103.6\" stroke=\"#c2410c\" stroke-width=\"2\"/><circle cx=\"130.0\" cy=\"103.6\" r=\"3\" fill=\"#172b3a\"/><rect x=\"117.9\" y=\"114.6\" width=\"89.2\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"162.5\" y=\"127.6\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">d = 7,6 cm</text><line x1=\"215.0\" y1=\"103.6\" x2=\"215.0\" y2=\"60.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"210.0\" y1=\"103.6\" x2=\"220.0\" y2=\"103.6\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"210.0\" y1=\"60.8\" x2=\"220.0\" y2=\"60.8\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"200.6\" y=\"74.2\" width=\"56.7\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"229.0\" y=\"87.2\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">2,5 cm</text></svg></span><p>Hur stor är puckens volym?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är halva diametern</p><div class=\"facit-matte\">\\[r=3{,}8\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot3{,}8^2\\cdot2{,}5\\approx113\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 113 cm³</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är halva diametern</p><div class=\"facit-matte\">\\[r=3{,}8\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Cylinderns volym: \\(V=\\pi r^2h\\)</p><div class=\"facit-matte\">\\[V=\\pi\\cdot3{,}8^2\\cdot2{,}5\\approx113\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 113 cm³</p></div>",
     "familj": "Volym av rätblock, cylinder, kon och klot",
     "formaga": [
       "procedur"
@@ -154115,8 +154173,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 113.41149479459153,
-    "tolerans": 0.5,
-    "svarEnhet": "cm³"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.716",
@@ -154129,7 +154188,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "jord i pallkrage",
     "t": "<p>En pallkrage är 1,2 m lång och 0,8 m bred. Den ska fyllas med jord till 0,3 m höjd. En säck innehåller 30 liter jord.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"184\" viewBox=\"0 0 360 184\" role=\"img\" aria-label=\"Pallkrage 1,2 m lång och 0,8 m bred, jorddjup 0,3 m.\"><title>Pallkrage 1,2 m lång och 0,8 m bred, jorddjup 0,3 m.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"182\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,90.4 228.0,90.4 289.6,40.0 121.6,40.0\" fill=\"#f0f6fd\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"228.0,132.4 289.6,82.0 289.6,40.0 228.0,90.4\" fill=\"#d4e4f6\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60.0,132.4 228.0,132.4 228.0,90.4 60.0,90.4\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"132.4\" x2=\"121.6\" y2=\"82.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"121.6\" y1=\"82.0\" x2=\"289.6\" y2=\"82.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"121.6\" y1=\"82.0\" x2=\"121.6\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/><line x1=\"60.0\" y1=\"150.4\" x2=\"228.0\" y2=\"150.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"145.4\" x2=\"60.0\" y2=\"155.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"228.0\" y1=\"145.4\" x2=\"228.0\" y2=\"155.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"119.7\" y=\"156.4\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"144.0\" y=\"169.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">1,2 m</text><line x1=\"238.1\" y1=\"144.8\" x2=\"299.7\" y2=\"94.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"235.0\" y1=\"140.9\" x2=\"241.3\" y2=\"148.7\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"296.6\" y1=\"90.5\" x2=\"302.9\" y2=\"98.3\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"253.5\" y=\"122.4\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"277.8\" y=\"135.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">0,8 m</text><line x1=\"42.0\" y1=\"132.4\" x2=\"42.0\" y2=\"90.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"132.4\" x2=\"37.0\" y2=\"132.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"90.4\" x2=\"37.0\" y2=\"90.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"103.4\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"116.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">0,3 m</text></svg></span><p>Hur många hela säckar behöver du köpa?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[V=1{,}2\\cdot0{,}8\\cdot0{,}3=0{,}288\\ \\mathrm{m^3}=288\\ \\text{liter}\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{288}{30}=9{,}6\\]</div></li><li><p>Man måste köpa hela säckar, alltså 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 säckar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jordens volym: \\(V=l\\cdot b\\cdot h\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&V=1{,}2\\cdot0{,}8\\cdot0{,}3=0{,}288\\text{ m}^3\\\\&=288\\text{ liter}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Antal säckar</p><div class=\"facit-matte\">\\[\\frac{288}{30}=9{,}6\\]</div><p>Man köper hela säckar, alltså 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 säckar</p></div>",
     "familj": "Material och förbrukning med ritningar",
     "formaga": [
       "procedur"
@@ -154145,7 +154204,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 10,
     "tolerans": 0,
-    "svarEnhet": "säckar"
+    "svarEnhet": "säckar",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.717",

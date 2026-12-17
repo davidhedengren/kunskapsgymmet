@@ -64762,7 +64762,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>En bil köps för 260 000 kr och säljs 5 år senare för 178 000 kr. Antag att värdet minskar med lika många procent varje år.</p><p>Hur stor är den genomsnittliga årliga minskningen i procent?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>På fem år ändras värdet med faktorn 178 000/260 000. Den årliga faktorn blir</p>\\[q=\\sqrt[5]{\\frac{178000}{260000}}\\approx0{,}92702.\\]<p>Minskningen är skillnaden mellan 1 och den årliga faktorn.</p>\\[(1-q)\\cdot100\\approx7{,}3\\%.\\]<p><strong>Svar:</strong> 7,3 % per år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela förändringen som en faktor</p><div class=\"facit-matte\">\\[\\frac{178\\,000}{260\\,000}\\approx0{,}6846\\]</div><p>Bilen är värd ungefär 68,5 % av priset efter fem år.</p></li><li><p class=\"facit-rubrik\">Fem lika stora årsfaktorer: \\(q^5=0{,}6846\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[5]{0{,}6846}\\approx0{,}9270\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1-0{,}9270=0{,}0730=7{,}3\\ \\%\\]</div><p>Kontroll: 260 000 · 0,9270⁵ ≈ 178 000.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,3 % per år</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": false,
     "miniräknare": true,
@@ -64773,7 +64773,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Jämför 178 000 med 260 000. Den kvoten är den totala faktorn efter fem lika stora års-faktorer.</p>",
+    "ledtrad": "<p>Hur stor del av priset är bilen värd efter fem år? Den andelen är fem lika stora årsfaktorer multiplicerade med varandra.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
@@ -64781,7 +64781,8 @@ window.BANKMA1 = [
       "Genomsnittlig årlig förändring"
     ],
     "svarEnhet": "%",
-    "svarFormat": "numeriskt"
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.08",
@@ -66116,8 +66117,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde fördubblas på fyra år med samma procentuella ökning varje år. Skriv en ekvation som kan användas för att bestämma den årliga förändringsfaktorn \\(q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><p>Värdet fördubblas, så kvoten slutvärde/startvärde är 2.</p><div class=\"facit-matte\">\\[q^4=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q^4=2\\)</p></div>",
+    "t": "<p>Antalet bävrar i ett naturreservat fördubblades på fyra år. Antalet ökade med lika många procent varje år. Skriv en ekvation som kan användas för att bestämma den årliga förändringsfaktorn \\(q\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra år med samma faktor</p><p>Kalla antalet bävrar i början för \\(B\\).</p><div class=\"facit-matte\">\\[B\\cdot q\\cdot q\\cdot q\\cdot q=B\\cdot q^4\\]</div></li><li><p class=\"facit-rubrik\">Fördubbling betyder att den totala faktorn är 2</p><div class=\"facit-matte\">\\[B\\cdot q^4=2B\\]</div><p>Dela båda leden med \\(B\\).</p><div class=\"facit-matte\">\\[q^4=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(q^4=2\\)</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
@@ -66129,13 +66130,14 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Om samma faktor q används fyra år i rad blir den totala faktorn q upphöjt till 4. Vad betyder ”fördubblas” som total faktor?</p>",
+    "ledtrad": "<p>Om samma faktor q används fyra år i rad blir den totala faktorn q upphöjt till 4. Vilken total faktor betyder ”fördubblas”?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.38",
@@ -66147,9 +66149,9 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Vid köp av en bostad betalar Noor 99 000 kr i kontantinsats. Det motsvarar 18 % av priset.</p><p>a) Vad kostar bostaden?<br>b) Fyra år senare säljs den för 680 000 kr. Antag att värdet har ökat med lika många procent varje år. Hur stor är den årliga ökningen i procent?</p>",
+    "t": "<p>Noor köper en bostad och betalar 99 000 kr i kontantinsats. Det motsvarar 18 % av priset.</p><p>a) Vad kostar bostaden?<br>b) Fyra år senare säljer Noor bostaden för 680 000 kr. Antag att värdet har ökat med lika många procent varje år. Hur stor är den årliga ökningen i procent?</p>",
     "kgInstruktion": "Avrunda svaret i b) till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>99 000 kr är 18 % av priset, så hela priset är \\(99\\,000/0{,}18=550\\,000\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 550 000 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><p>Den årliga faktorn är fjärde roten ur den totala faktorn.</p>\\[q=\\sqrt[4]{\\frac{680000}{550000}}\\approx1{,}054476.\\]\\[(q-1)\\cdot100\\approx5{,}45\\%.\\]<p><strong>Svar:</strong> 5,45 % per år.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">18 % av priset är 99 000 kr</p><div class=\"facit-matte\">\\[0{,}18\\cdot\\text{pris}=99\\,000\\]</div><div class=\"facit-matte\">\\[\\text{pris}=\\frac{99\\,000}{0{,}18}=550\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 550 000 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela förändringen som en faktor</p><div class=\"facit-matte\">\\[\\frac{680\\,000}{550\\,000}\\approx1{,}2364\\]</div></li><li><p class=\"facit-rubrik\">Fyra lika stora årsfaktorer: \\(q^4=1{,}2364\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[4]{1{,}2364}\\approx1{,}05448\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1{,}05448-1\\approx5{,}45\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,45 % per år</p></div></div></div></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": false,
     "miniräknare": true,
@@ -66171,22 +66173,22 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Vid köp av en bostad betalar Noor 99 000 kr i kontantinsats. Det motsvarar 18 % av priset.</p><div class=\"spel-en-del\">Vad kostar bostaden?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>99 000 kr är 18 % av priset, så hela priset är \\(99\\,000/0{,}18=550\\,000\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 550 000 kr.</p></div>",
-        "ledtrad": "<p>99 000 kr motsvarar 18 %. Vilken operation tar dig tillbaka till 100 %?</p>",
+        "t": "<p>Noor köper en bostad och betalar 99 000 kr i kontantinsats. Det motsvarar 18 % av priset.</p><p>Vad kostar bostaden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">18 % av priset är 99 000 kr</p><div class=\"facit-matte\">\\[0{,}18\\cdot\\text{pris}=99\\,000\\]</div><div class=\"facit-matte\">\\[\\text{pris}=\\frac{99\\,000}{0{,}18}=550\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 550 000 kr</p></div>",
+        "ledtrad": "<p>99 000 kr är 18 % av priset. Hur mycket är 1 %?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>En bostad köps för 550 000 kr och säljs fyra år senare för 680 000 kr. Antag att värdet har ökat med lika många procent varje år.</p><p>Hur stor är den årliga ökningen i procent?</p>",
+        "t": "<p>Noor köper en bostad och betalar 99 000 kr i kontantinsats. Det motsvarar 18 % av priset.</p><p>Bostaden kostar 550 000 kr. Fyra år senare säljer Noor bostaden för 680 000 kr. Antag att värdet har ökat med lika många procent varje år. Hur stor är den årliga ökningen i procent?</p>",
         "kgInstruktion": "Avrunda till två decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Den årliga faktorn är fjärde roten ur den totala faktorn.</p>\\[q=\\sqrt[4]{\\frac{680000}{550000}}\\approx1{,}054476.\\]\\[(q-1)\\cdot100\\approx5{,}45\\%.\\]<p><strong>Svar:</strong> 5,45 % per år.</p></div>",
-        "ledtrad": "<p>Fyra lika års-faktorer ska tillsammans ta värdet från 550 000 kr till 680 000 kr.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela förändringen som en faktor</p><div class=\"facit-matte\">\\[\\frac{680\\,000}{550\\,000}\\approx1{,}2364\\]</div></li><li><p class=\"facit-rubrik\">Fyra lika stora årsfaktorer: \\(q^4=1{,}2364\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[4]{1{,}2364}\\approx1{,}05448\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1{,}05448-1\\approx5{,}45\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,45 % per år</p></div>",
+        "ledtrad": "<p>Fyra lika stora årsfaktorer ska tillsammans ta priset från 550 000 kr till 680 000 kr.</p>",
         "niva": "C"
       }
     ],
-    "ledtrad": "<p>I a är 99 000 kr 18 % av hela priset. I b ska fyra lika års-faktorer ta priset från 550 000 kr till 680 000 kr.</p>",
+    "ledtrad": "<p>I a) är 99 000 kr 18 % av priset. I b) ska fyra lika stora årsfaktorer ta priset från det du fick i a) till 680 000 kr.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -66200,7 +66202,8 @@ window.BANKMA1 = [
     "svarFormat": [
       "numeriskt",
       "numeriskt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.39",
@@ -67242,15 +67245,15 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Antalet medlemmar i en schackklubb ökade från 100 till 121 på två år, med samma procentuella ökning båda åren.</p><p>a) Bestäm den totala förändringsfaktorn för de två åren.<br>b) Bestäm den årliga förändringsfaktorn.<br>c) Hur många procent ökade medlemsantalet per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Den årliga faktorn \\(a\\) uppfyller \\(a^2=\\) den totala faktorn.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac{121}{100}=\\)<strong>1,21</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a=\\sqrt{1{,}21}=\\)<strong>1,10</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>10 % per år</strong>.</p></li><li><p>Kontroll: \\(100\\cdot1{,}1=110\\) och \\(110\\cdot1{,}1=121\\)</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total förändringsfaktor = nytt antal / gammalt antal</p><div class=\"facit-matte\">\\[\\frac{121}{100}=1{,}21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,21</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma faktor två år i rad: \\(q^2=1{,}21\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}21}=1{,}1\\]</div><p>Kontroll: 100 · 1,1 = 110 och 110 · 1,1 = 121.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,1 är 110 % av förra årets antal</p><div class=\"facit-matte\">\\[1{,}1-1=0{,}1=10\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 % per år</p></div></div></div></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "1.21",
-      "1.10",
-      "10"
+      1.21,
+      1.1,
+      10
     ],
     "tolerans": null,
     "självrättning": true,
@@ -67264,24 +67267,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Antalet medlemmar i en schackklubb ökade från 100 till 121 på två år, med samma procentuella ökning båda åren.</p><div class=\"spel-en-del\">Bestäm den totala förändringsfaktorn för de två åren.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den totala faktorn är</p><div class=\"facit-matte\">\\[121/100=1{,}21\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,21.</p></div>",
-        "ledtrad": "<p>Total förändringsfaktor är slutvärde delat med startvärde.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total förändringsfaktor = nytt antal / gammalt antal</p><div class=\"facit-matte\">\\[\\frac{121}{100}=1{,}21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,21</p></div>",
+        "ledtrad": "<p>Dela antalet efter två år med antalet från början.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Antalet medlemmar i en schackklubb ökade från 100 till 121 på två år, med samma procentuella ökning båda åren.</p><div class=\"spel-en-del\">Bestäm den årliga förändringsfaktorn.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den årliga faktorn \\(a\\) uppfyller \\(a^2=1{,}21\\), så \\(a=1{,}10\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,10.</p></div>",
-        "ledtrad": "<p>Den årliga faktorn används två gånger och ska tillsammans ge 1,21.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma faktor två år i rad: \\(q^2=1{,}21\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}21}=1{,}1\\]</div><p>Kontroll: 100 · 1,1 = 110 och 110 · 1,1 = 121.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1</p></div>",
+        "ledtrad": "<p>Den totala faktorn är 1,21. Vilket tal gånger sig självt blir 1,21?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Antalet medlemmar i en schackklubb ökade från 100 till 121 på två år, med samma procentuella ökning båda åren.</p><div class=\"spel-en-del\">Hur många procent ökade medlemsantalet per år?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Faktorn 1,10 betyder en ökning med 10 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 %.</p></div>",
-        "ledtrad": "<p>Hur stor procentuell ökning motsvarar faktorn 1,10?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,1 är 110 % av förra årets antal</p><div class=\"facit-matte\">\\[1{,}1-1=0{,}1=10\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 % per år</p></div>",
+        "ledtrad": "<p>Den årliga faktorn är 1,1. Hur många procent mer än 100 % är det?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -67292,7 +67295,13 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "procent"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.63",
@@ -67359,37 +67368,38 @@ window.BANKMA1 = [
     ]
   },
   {
-  "id": "3.65",
-  "kap": 3,
-  "omr": "genomsnittlig_forandring",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "C",
-  "poang": "0/2/0",
-  "t": "<p>Ett värde ökar med totalt 50 % på fem år. Antag att ökningen är lika många procent varje år. Hur stor är den genomsnittliga årliga ökningen i procent?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm faktorn för ett år</p><p>Fem lika årsändringar ger den totala faktorn 1,50.</p><div class=\"facit-matte\">\\[q^5=1{,}50\\quad\\Rightarrow\\quad q=1{,}50^{1/5}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla faktorn till procentuell ökning</p><div class=\"facit-matte\">\\[(1{,}50^{1/5}-1)\\cdot100\\approx8{,}4472\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(8{,}45\\,\\%\\) per år.</p></div>",
-  "familj": "Genomsnittlig förändring i problem",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "numeriskt",
-  "rättSvar": 8.447177119769854,
-  "tolerans": 1e-10,
-  "självrättning": true,
-  "formaga": [
-    "procedur"
-  ],
-  "ledtrad": "<p>En total ökning med 50 % ger totalfaktorn 1,50. Vilken faktor använd fem gånger ger 1,50?</p>",
-  "traningsniva": 3,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Genomsnittlig årlig förändring"
-  ],
-  "svarFormat": "numeriskt",
-  "svarEnhet": "%"
-},
+    "id": "3.65",
+    "kap": 3,
+    "omr": "genomsnittlig_forandring",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Priset på villor i en kommun steg med totalt 50 % på fem år. Antag att priset steg med lika många procent varje år. Hur stor var den genomsnittliga årliga ökningen i procent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 50 % ger den totala faktorn 1,50</p><div class=\"facit-matte\">\\[1+0{,}50=1{,}50\\]</div></li><li><p class=\"facit-rubrik\">Fem lika stora årsfaktorer: \\(q^5=1{,}50\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[5]{1{,}50}\\approx1{,}0845\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1{,}0845-1=0{,}0845\\approx8{,}4\\ \\%\\]</div><p>Det är mindre än 50/5 = 10 %, eftersom varje ökning räknas på ett högre pris.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,4 % per år</p></div>",
+    "familj": "Genomsnittlig förändring i problem",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 8.447177119769854,
+    "tolerans": 1e-10,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "ledtrad": "<p>En ökning med 50 % ger faktorn 1,50. Vilken faktor använd fem gånger ger 1,50?</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Genomsnittlig årlig förändring"
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "3.66",
     "kap": 3,
@@ -68983,58 +68993,61 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En investering växer från 10 000 kr till 12 100 kr på två år. Antag att ökningen är lika många procent varje år. Hur stor är den årliga ökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><div class=\"facit-matte\">\\[q^2=\\frac{12\\,100}{10\\,000}=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Ta kvadratroten</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}21}=1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 % per år</p></div>",
+    "t": "<p>Elias sätter in 10 000 kr i en fond. Två år senare är fonden värd 12 100 kr. Antag att värdet har ökat med lika många procent varje år. Hur många procent per år har värdet ökat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två lika stora årsfaktorer: \\(q^2=\\frac{12\\,100}{10\\,000}\\)</p><div class=\"facit-matte\">\\[q^2=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Ta kvadratroten</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}21}=1{,}1\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 1,1 betyder en ökning med 10 %</p><p>Kontroll: 10 000 · 1,1 = 11 000 och 11 000 · 1,1 = 12 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "10",
-    "tolerans": null,
+    "rättSvar": 10,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Totala faktorn är 12 100/10 000 = 1,21. Den årliga faktorn används två gånger.</p>",
+    "ledtrad": "<p>Med vilket tal ska 10 000 multipliceras två gånger för att det ska bli 12 100?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarFormat": "procent",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "3.105",
-  "kap": 3,
-  "omr": "genomsnittlig_forandring",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "C",
-  "poang": "0/2/0",
-  "t": "<p>Värdet på en fond ökar totalt med 30 % på sex år. Antag att ökningen är lika många procent varje år. Hur stor är den årliga ökningen i procent?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm faktorn för ett år</p><p>Sex lika årsändringar ger totalt faktorn 1,30.</p><div class=\"facit-matte\">\\[q^6=1{,}30\\quad\\Rightarrow\\quad q=1{,}30^{1/6}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla faktorn till procent</p><div class=\"facit-matte\">\\[(1{,}30^{1/6}-1)\\cdot100\\approx4{,}4698\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(4{,}47\\,\\%\\) per år.</p></div>",
-  "familj": "Genomsnittlig förändring i problem",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "numeriskt",
-  "rättSvar": 4.46975079232772,
-  "tolerans": 1e-10,
-  "självrättning": true,
-  "formaga": [
-    "procedur"
-  ],
-  "ledtrad": "<p>En total ökning med 30 % ger faktorn 1,30 efter sex år. Bestäm den faktor som upprepad sex gånger ger 1,30.</p>",
-  "traningsniva": 3,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Genomsnittlig årlig förändring"
-  ],
-  "svarFormat": "numeriskt",
-  "svarEnhet": "%"
-},
+    "id": "3.105",
+    "kap": 3,
+    "omr": "genomsnittlig_forandring",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "C",
+    "poang": "0/2/0",
+    "t": "<p>Värdet på en fond ökar totalt med 30 % på sex år. Antag att ökningen är lika många procent varje år. Hur stor är den årliga ökningen i procent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 30 % ger den totala faktorn 1,30</p><div class=\"facit-matte\">\\[1+0{,}30=1{,}30\\]</div></li><li><p class=\"facit-rubrik\">Sex lika stora årsfaktorer: \\(q^6=1{,}30\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[6]{1{,}30}\\approx1{,}0447\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år</p><div class=\"facit-matte\">\\[1{,}0447-1\\approx4{,}5\\ \\%\\]</div><p>Kontroll: 1,0447⁶ ≈ 1,30.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,5 % per år</p></div>",
+    "familj": "Genomsnittlig förändring i problem",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 4.46975079232772,
+    "tolerans": 1e-10,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "ledtrad": "<p>En total ökning med 30 % ger faktorn 1,30 efter sex år. Bestäm den faktor som upprepad sex gånger ger 1,30.</p>",
+    "traningsniva": 3,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Genomsnittlig årlig förändring"
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "3.106",
     "kap": 3,
@@ -69045,26 +69058,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde ökar från 200 till 242 på två år med samma procentuella förändring varje år. Bestäm den årliga förändringsfaktorn.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><div class=\"facit-matte\">\\[q^2=\\frac{242}{200}=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Ta kvadratroten</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}21}=1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,10</p></div>",
+    "t": "<p>Antalet häckande tranor vid en sjö ökade från 200 till 242 på två år. Antalet ökade med lika många procent båda åren. Bestäm den årliga förändringsfaktorn.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet har blivit 1,21 gånger så stort</p><div class=\"facit-matte\">\\[\\frac{242}{200}=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Samma faktor två år i rad: \\(q\\cdot q=q^2=1{,}21\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}21}=1{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "1.10",
-    "tolerans": null,
+    "rättSvar": 1.1,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Beräkna först den totala faktorn 242/200. Den är kvadraten av den årliga faktorn.</p>",
+    "ledtrad": "<p>Hur många gånger större är antalet efter två år? Den kvoten är årsfaktorn gånger sig själv.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.107",
@@ -70022,25 +70037,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Värdet på en tillgång ökar från 50 000 kr till 60 500 kr på två år. Antag att ökningen är lika många procent varje år.</p><p>Hur stor är den årliga ökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><div class=\"facit-matte\">\\[q^2=\\frac{60\\,500}{50\\,000}=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Ta kvadratroten</p><div class=\"facit-matte\">\\[q=1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 % per år</p></div>",
+    "t": "<p>En tavla köptes på auktion för 50 000 kr. Två år senare såldes den för 58 320 kr. Antag att värdet ökade med lika många procent varje år. Hur många procent per år ökade värdet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två lika stora årsfaktorer: \\(q^2=\\frac{58\\,320}{50\\,000}\\)</p><div class=\"facit-matte\">\\[q^2=1{,}1664\\]</div></li><li><p class=\"facit-rubrik\">Kvadratroten ger årsfaktorn</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}1664}=1{,}08\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 1,08 är en ökning med 8 %</p><p>Kontroll: 50 000 · 1,08 · 1,08 = 58 320.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "10",
-    "tolerans": null,
+    "rättSvar": 8,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Jämför 60 500 med 50 000. Eftersom perioden är två år är den årliga faktorn kvadratroten ur totalfaktorn.</p>",
+    "ledtrad": "<p>Bilda kvoten mellan försäljningspriset och inköpspriset. Den kvoten är årsfaktorn gånger sig själv.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarFormat": "procent",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.131",
@@ -70052,26 +70069,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde minskar från 500 till 405 på två år med samma procentuella minskning varje år. Bestäm den årliga förändringsfaktorn.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><div class=\"facit-matte\">\\[q^2=\\frac{405}{500}=0{,}81\\]</div></li><li><p class=\"facit-rubrik\">Ta kvadratroten</p><div class=\"facit-matte\">\\[q=0{,}90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,90</p></div>",
+    "t": "<p>Antalet hyrcyklar i en stad minskade från 500 till 405 på två år. Antalet minskade med lika många procent båda åren. Bestäm den årliga förändringsfaktorn.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet är 0,81 av vad det var</p><div class=\"facit-matte\">\\[\\frac{405}{500}=0{,}81\\]</div><p>Faktorn är mindre än 1, eftersom antalet minskar.</p></li><li><p class=\"facit-rubrik\">Två lika stora faktorer: \\(q^2=0{,}81\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{0{,}81}=0{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "0.90",
-    "tolerans": null,
+    "rättSvar": 0.9,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Totala faktorn är 405/500. Två lika stora årliga faktorer multipliceras till detta värde.</p>",
+    "ledtrad": "<p>Vilket tal gånger sig självt blir 405/500?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.132",
@@ -70083,25 +70102,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett värde ökar från 500 till 605 på två år med samma procentuella ökning varje år. Bestäm den årliga ökningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><div class=\"facit-matte\">\\[q^2=\\frac{605}{500}=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Ta kvadratroten</p><div class=\"facit-matte\">\\[q=1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 %</p></div>",
+    "t": "<p>En idrottsförening hade 2 500 medlemmar. Två år senare hade den 2 704 medlemmar. Antalet ökade med lika många procent båda åren. Hur många procent per år ökade medlemsantalet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medlemsantalet har blivit 1,0816 gånger så stort</p><div class=\"facit-matte\">\\[\\frac{2\\,704}{2\\,500}=1{,}0816\\]</div></li><li><p class=\"facit-rubrik\">Årsfaktorn \\(q\\) uppfyller \\(q^2=1{,}0816\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}0816}=1{,}04\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1{,}04-1=0{,}04=4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "10",
-    "tolerans": null,
+    "rättSvar": 4,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Totala faktorn är 605/500. Bestäm den faktor som multiplicerad med sig själv ger denna kvot.</p>",
+    "ledtrad": "<p>Hur många gånger större är medlemsantalet efter två år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarFormat": "procent",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.133",
@@ -70113,60 +70134,62 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Ett värde förändras under fem år. Under de två första åren är den årliga ökningen \\(p\\) %. Under de tre sista åren är den årliga ökningen \\((p-4)\\) %.</p><p>Över hela femårsperioden är den genomsnittliga årliga ökningen exakt 6 %.</p><p>Bestäm \\(p\\). Kontrollera att svaret är rimligt.</p>",
+    "t": "<p>Värdet på en aktiefond förändrades under fem år. De två första åren ökade värdet med \\(p\\) % per år. De tre sista åren ökade det med \\((p-4)\\) % per år. Över hela femårsperioden blev den genomsnittliga årliga ökningen exakt 6 %. Bestäm \\(p\\). Kontrollera att svaret är rimligt.</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Låt</p><div class=\"facit-matte\">\\[r=p/100\\].</div></div></li><li><p>Då är förändringsfaktorerna \\(1+r\\) de två första åren och \\(1+r-0{,}04\\) de tre sista.</p></li><li><p>Villkoret är</p></li><li><p>\\[(1+r)^2(1+r-0,04)^3=1{,}06^5.\\]</p></li><li><p>Digital lösning ger \\(r\\approx0{,}084180\\).</p></li><li><p><strong>\\(p\\approx8{,}42\\%\\)</strong>.</p></li><li><p>De sista tre årens årliga ökning är då cirka <strong>4,42 %</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv förändringarna som faktorer</p><p>Låt \\(r=p/100\\). De två första åren är faktorn \\(1+r\\) och de tre sista \\(1+r-0{,}04\\).</p></li><li><p class=\"facit-rubrik\">Samma slutvärde som 6 % per år i fem år</p><div class=\"facit-matte\">\\[(1+r)^2(1+r-0{,}04)^3=1{,}06^5\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen grafiskt i GeoGebra</p><p>Rita \\(y=(1+x)^2(x+0{,}96)^3\\) och \\(y=1{,}06^5\\). Skärningspunkten är \\(x\\approx0{,}0842\\).</p></li><li><p class=\"facit-rubrik\">Kontroll av rimligheten</p><p>Ökningen är cirka 8,42 % de två första åren och 4,42 % de tre sista. Genomsnittet 6 % ligger mellan dem och närmare 4,42 %, eftersom den lägre ökningen gäller tre av fem år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p\\approx8{,}42\\)</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": true,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 8.42,
-    "tolerans": 0.02,
+    "rättSvar": 8.418021061985446,
+    "tolerans": 0.005,
     "självrättning": true,
     "formaga": [
       "procedur",
       "problemlösning"
     ],
-    "ledtrad": "<p>Översätt båda årstyperna till faktorer. Produkten av två faktorer \\(1+p/100\\) och tre faktorer \\(1+(p-4)/100\\) ska ge samma totalfaktor som \\(1{,}06^5\\).</p>",
+    "ledtrad": "<p>Skriv båda sorternas år som förändringsfaktorer. Två faktorer \\(1+p/100\\) och tre faktorer \\(1+(p-4)/100\\) ska ge samma totala faktor som fem år med 6 %.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "3.134",
-  "kap": 3,
-  "omr": "genomsnittlig_forandring",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "E",
-  "poang": "2/0/0",
-  "t": "<p>En bils värde minskar från 250 000 kr till 170 000 kr på sex år. Antag att värdet minskar med lika många procent varje år. Hur stor är den genomsnittliga årliga minskningen i procent?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm faktorn för ett år</p><p>Låt q vara den faktor som bilens värde multipliceras med varje år.</p><div class=\"facit-matte\">\\[q^6=\\frac{170000}{250000}=0{,}68\\]</div><div class=\"facit-matte\">\\[q=0{,}68^{1/6}\\approx0{,}9377451\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut den årliga minskningen</p><div class=\"facit-matte\">\\[(1-0{,}68^{1/6})\\cdot100\\approx6{,}2255\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(6{,}23\\,\\%\\) per år.</p></div>",
-  "familj": "Genomsnittlig förändring i problem",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "numeriskt",
-  "rättSvar": 6.225486701788963,
-  "tolerans": 1e-10,
-  "självrättning": true,
-  "formaga": [
-    "procedur"
-  ],
-  "ledtrad": "<p>Jämför 170 000 med 250 000 och bestäm den faktor som upprepad sex gånger ger samma totalförändring.</p>",
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Genomsnittlig årlig minskning"
-  ],
-  "svarFormat": "numeriskt",
-  "svarEnhet": "%"
-},
+    "id": "3.134",
+    "kap": 3,
+    "omr": "genomsnittlig_forandring",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En lantbrukare köper en traktor för 250 000 kr. Sex år senare är den värd 170 000 kr. Antag att värdet minskar med lika många procent varje år. Hur stor är den genomsnittliga årliga minskningen i procent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Traktorn är värd 68 % av priset</p><div class=\"facit-matte\">\\[\\frac{170\\,000}{250\\,000}=0{,}68\\]</div></li><li><p class=\"facit-rubrik\">Sex lika stora årsfaktorer: \\(q^6=0{,}68\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[6]{0{,}68}\\approx0{,}9377\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 0,9377 är en minskning</p><div class=\"facit-matte\">\\[1-0{,}9377=0{,}0623\\approx6{,}2\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,2 % per år</p></div>",
+    "familj": "Genomsnittlig förändring i problem",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 6.225486701788963,
+    "tolerans": 1e-10,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "ledtrad": "<p>Hur stor del av priset är traktorn värd efter sex år?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Genomsnittlig årlig minskning"
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "3.135",
     "kap": 3,
@@ -70178,15 +70201,15 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Bestäm den genomsnittliga procentuella förändringen per år.</p><p>a) En surdegsodling i en bageributik växer från 1 000 g till 1 440 g på två år.<br>b) Antalet sålda dvd-skivor i en butik minskar från 200 till 128 på två år.<br>c) Antalet gäster på en musikfestival växer från 50 till 400 på tre år.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Sök faktorn \\(a\\) så att \\(a^n\\) blir den totala förändringsfaktorn.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a=\\sqrt{\\frac{1\\,440}{1\\,000}}=\\sqrt{1{,}44}=1{,}20\\), alltså en <strong>ökning med 20 % per år</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a=\\sqrt{\\frac{128}{200}}=\\sqrt{0{,}64}=0{,}80\\), alltså en <strong>minskning med 20 % per år</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(a=\\sqrt[3]{\\frac{400}{50}}=\\sqrt[3]{8}=2\\), alltså en <strong>ökning med 100 % per år</strong>, det vill säga en fördubbling varje år</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Surdegen väger 1,44 gånger så mycket</p><div class=\"facit-matte\">\\[\\frac{1\\,440}{1\\,000}=1{,}44\\]</div></li><li><p class=\"facit-rubrik\">Två år: \\(q^2=1{,}44\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}44}=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En ökning med 20 % per år</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Butiken säljer 0,64 gånger så många</p><div class=\"facit-matte\">\\[\\frac{128}{200}=0{,}64\\]</div><p>Faktorn är mindre än 1, så antalet minskar.</p></li><li><p class=\"facit-rubrik\">Två år: \\(q^2=0{,}64\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{0{,}64}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1-0{,}8=0{,}2=20\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En minskning med 20 % per år</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Festivalen har 8 gånger så många gäster</p><div class=\"facit-matte\">\\[\\frac{400}{50}=8\\]</div></li><li><p class=\"facit-rubrik\">Tre år: \\(q^3=8\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[3]{8}=2\\]</div><p>Faktorn 2 betyder att antalet fördubblas varje år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En ökning med 100 % per år</p></div></div></div></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "20",
-      "20",
-      "100"
+      20,
+      20,
+      100
     ],
     "tolerans": null,
     "självrättning": true,
@@ -70199,24 +70222,25 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bestäm den genomsnittliga procentuella förändringen per år.</p><div class=\"spel-en-del\">En surdegsodling i en bageributik växer från 1 000 g till 1 440 g på två år.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sqrt{1440/1000}=\\sqrt{1{,}44}=1{,}20\\), alltså 20 % ökning per år.</p></li></ol></div>",
-        "ledtrad": "<p>Två år innebär att den årliga faktorn är kvadratroten ur 1440/1000.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Surdegen väger 1,44 gånger så mycket</p><div class=\"facit-matte\">\\[\\frac{1\\,440}{1\\,000}=1{,}44\\]</div></li><li><p class=\"facit-rubrik\">Två år: \\(q^2=1{,}44\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}44}=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En ökning med 20 % per år</p></div>",
+        "ledtrad": "<p>Två år: årsfaktorn är kvadratroten ur 1 440/1 000.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Bestäm den genomsnittliga procentuella förändringen per år.</p><div class=\"spel-en-del\">Antalet sålda dvd-skivor i en butik minskar från 200 till 128 på två år.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sqrt{128/200}=\\sqrt{0{,}64}=0{,}80\\), alltså 20 % minskning per år.</p></li></ol></div>",
-        "ledtrad": "<p>Två år innebär att den årliga faktorn är kvadratroten ur 128/200.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Butiken säljer 0,64 gånger så många</p><div class=\"facit-matte\">\\[\\frac{128}{200}=0{,}64\\]</div><p>Faktorn är mindre än 1, så antalet minskar.</p></li><li><p class=\"facit-rubrik\">Två år: \\(q^2=0{,}64\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{0{,}64}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1-0{,}8=0{,}2=20\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En minskning med 20 % per år</p></div>",
+        "ledtrad": "<p>Två år: årsfaktorn är kvadratroten ur 128/200.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "kgInstruktion": "Svara med hur många procent försäljningen minskar per år."
       },
       {
         "etikett": "c",
         "t": "<p>Bestäm den genomsnittliga procentuella förändringen per år.</p><div class=\"spel-en-del\">Antalet gäster på en musikfestival växer från 50 till 400 på tre år.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sqrt[3]{400/50}=\\sqrt[3]{8}=2\\), alltså 100 % ökning per år.</p></li></ol></div>",
-        "ledtrad": "<p>Tre år innebär att den årliga faktorn är kubikroten ur 400/50.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Festivalen har 8 gånger så många gäster</p><div class=\"facit-matte\">\\[\\frac{400}{50}=8\\]</div></li><li><p class=\"facit-rubrik\">Tre år: \\(q^3=8\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[3]{8}=2\\]</div><p>Faktorn 2 betyder att antalet fördubblas varje år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En ökning med 100 % per år</p></div>",
+        "ledtrad": "<p>Tre år: årsfaktorn är tredje roten ur 400/50.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -70227,7 +70251,13 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "svarFormat": [
+      "procent",
+      "procent",
+      "procent"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.136",
@@ -70239,25 +70269,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En vara ökar i pris från 800 kr till 968 kr på två år med samma procentuella ökning varje år. Bestäm den årliga procentuella ökningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Låt förändringsfaktorn vara \\(q\\).</p></li><li><div class=\"facit-matte\">\\[800q^2=968\\Rightarrow q^2=1{,}21\\Rightarrow q=1{,}10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>10 % per år.</strong></p></div></div>",
+    "t": "<p>Ett årskort i simhallen kostade 800 kr. Två år senare kostar det 968 kr. Priset höjdes med lika många procent båda åren. Med hur många procent höjdes priset per år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp en ekvation med årsfaktorn \\(q\\)</p><div class=\"facit-matte\">\\[800\\cdot q^2=968\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(q^2\\) och ta roten</p><div class=\"facit-matte\">\\[\\begin{aligned}&q^2=\\frac{968}{800}=1{,}21\\\\&q=\\sqrt{1{,}21}=1{,}1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 1,1 är en höjning med 10 %</p><p>Kontroll: 800 · 1,1 = 880 och 880 · 1,1 = 968.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "10",
-    "tolerans": null,
+    "rättSvar": 10,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Totala faktorn är 968/800. Eftersom ökningen sker över två år är den årliga faktorn dess kvadratrot.</p>",
+    "ledtrad": "<p>Vilken faktor ska 800 kr multipliceras med två gånger för att det ska bli 968 kr?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarFormat": "procent",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.137",
@@ -70269,20 +70301,20 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>Ett fondinnehav ökar med 50 % under det första året och minskar sedan med 50 % under det andra året.</p><p>a) Hur många procent har innehavet förändrats totalt under de två åren?<br>b) Hur stor är den genomsnittliga minskningen per år, i procent?<br>c) En sparare säger: \"I genomsnitt har det ju förändrats med noll procent per år, eftersom \\(+50\\) och \\(-50\\) tar ut varandra.\" Förklara varför resonemanget är fel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den totala förändringsfaktorn är</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[1{,}50\\cdot0{,}50=0{,}75,\\]</p></li><li><p>alltså en <strong>minskning med 25 %</strong> totalt.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den årliga faktorn \\(a\\) uppfyller \\(a^2=0{,}75\\):</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[a=\\sqrt{0{,}75}\\approx0{,}866\\]</p></li></ol><p class=\"facit-svar\"><strong>Det motsvarar en minskning med ungefär 13,4 % per år.</strong></p><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Procenttal kan inte adderas rakt av, eftersom de räknas på olika stora belopp.</p></li><li><p>Ökningen på 50 % räknas på det ursprungliga beloppet, men minskningen på 50 % räknas på det större beloppet efter uppgången, och blir därför större i kronor.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Med 100 kr som utgångspunkt: \\(100\\to150\\to75\\).</p></li></ol><p class=\"facit-svar\"><strong>Innehavet har minskat med 25 kr, inte varit oförändrat.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är förändringsfaktorerna som ska multipliceras, inte procenttalen som ska adderas.</p></li></ol></div>",
+    "t": "<p>Värdet på Ahmeds fondinnehav ökade med 50 % det första året och minskade sedan med 50 % det andra året.</p><p>a) Hur många procent har värdet förändrats totalt under de två åren?<br>b) Hur stor är den genomsnittliga minskningen per år, i procent?<br>c) En sparare säger: ”I genomsnitt har värdet förändrats med 0 % per år, eftersom +50 % och −50 % tar ut varandra.” Förklara varför resonemanget är fel.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera förändringsfaktorerna</p><div class=\"facit-matte\">\\[1{,}50\\cdot0{,}50=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[0{,}75-1=-0{,}25=-25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet har minskat med 25 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala faktorn för två år</p><div class=\"facit-matte\">\\[1{,}50\\cdot0{,}50=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Samma faktor två år i rad: \\(q^2=0{,}75\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{0{,}75}\\approx0{,}866\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1-0{,}866=0{,}134=13{,}4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13,4 % per år</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva med 100 kr</p><div class=\"facit-matte\">\\[100\\cdot1{,}50=150\\]</div><div class=\"facit-matte\">\\[150\\cdot0{,}50=75\\]</div></li><li><p class=\"facit-rubrik\">Minskningen räknas på ett större belopp</p><p>Ökningen är 50 % av 100 kr, alltså 50 kr. Minskningen är 50 % av 150 kr, alltså 75 kr. Därför tar de inte ut varandra.</p></li><li><p class=\"facit-rubrik\">Procent i flera steg multipliceras</p><p>Förändringsfaktorerna 1,50 och 0,50 ska multipliceras. Procenttalen +50 och −50 kan inte adderas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra förändringen räknas på ett större belopp, så värdet minskar totalt.</p></div></div></div></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
       -25,
-      13.4,
+      13.397459621556141,
       null
     ],
     "tolerans": [
-      0.01,
-      0.1,
+      1e-09,
+      1e-09,
       null
     ],
     "självrättning": [
@@ -70313,71 +70345,74 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett fondinnehav ökar med 50 % under det första året och minskar sedan med 50 % under det andra året.</p><p>Hur många procent har innehavet förändrats totalt under de två åren?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den totala förändringsfaktorn är</p></li><li><p>\\[1{,}50\\cdot0{,}50=0{,}75,\\]</p></li><li><p>alltså en <strong>minskning med 25 %</strong> totalt.</p></li></ol></div>",
+        "t": "<p>Värdet på Ahmeds fondinnehav ökade med 50 % det första året och minskade sedan med 50 % det andra året.</p><p>Hur många procent har värdet förändrats totalt under de två åren?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera förändringsfaktorerna</p><div class=\"facit-matte\">\\[1{,}50\\cdot0{,}50=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[0{,}75-1=-0{,}25=-25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet har minskat med 25 %.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Börja med totalfaktorn \\(1{,}50\\cdot0{,}50\\). Den genomsnittliga årliga faktorn är sedan kvadratroten ur totalfaktorn.</p>",
+        "ledtrad": "<p>Skriv båda förändringarna som faktorer och multiplicera dem.</p>",
         "traningsniva": 4,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Skriv en minskning som ett negativt tal, till exempel −10."
       },
       {
         "etikett": "b",
-        "t": "<p>Ett fondinnehav ökar med 50 % under det första året och minskar sedan med 50 % under det andra året.</p><p>Hur stor är den genomsnittliga minskningen per år, i procent?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den årliga faktorn \\(a\\) uppfyller \\(a^2=0{,}75\\):</p></li><li><p>\\[a=\\sqrt{0{,}75}\\approx0{,}866\\]</p></li></ol><p class=\"facit-svar\"><strong>Det motsvarar en minskning med ungefär 13,4 % per år.</strong></p></div>",
+        "t": "<p>Värdet på Ahmeds fondinnehav ökade med 50 % det första året och minskade sedan med 50 % det andra året.</p><p>Hur stor är den genomsnittliga minskningen per år, i procent?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala faktorn för två år</p><div class=\"facit-matte\">\\[1{,}50\\cdot0{,}50=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Samma faktor två år i rad: \\(q^2=0{,}75\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{0{,}75}\\approx0{,}866\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1-0{,}866=0{,}134=13{,}4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13,4 % per år</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Börja med totalfaktorn \\(1{,}50\\cdot0{,}50\\). Den genomsnittliga årliga faktorn är sedan kvadratroten ur totalfaktorn.</p>",
+        "ledtrad": "<p>Vilken faktor ger samma totala förändring om den används två år i rad?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Ett fondinnehav ökar med 50 % under det första året och minskar sedan med 50 % under det andra året.</p><p>En sparare säger: \"I genomsnitt har det ju förändrats med noll procent per år, eftersom \\(+50\\) och \\(-50\\) tar ut varandra.\" Förklara varför resonemanget är fel.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Procenttal kan inte adderas rakt av, eftersom de räknas på olika stora belopp.</p></li><li><p>Ökningen på 50 % räknas på det ursprungliga beloppet, men minskningen på 50 % räknas på det större beloppet efter uppgången, och blir därför större i kronor.</p></li><li><p>Med 100 kr som utgångspunkt: \\(100\\to150\\to75\\).</p></li></ol><p class=\"facit-svar\"><strong>Innehavet har minskat med 25 kr, inte varit oförändrat.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är förändringsfaktorerna som ska multipliceras, inte procenttalen som ska adderas.</p></li></ol></div>",
+        "t": "<p>Värdet på Ahmeds fondinnehav ökade med 50 % det första året och minskade sedan med 50 % det andra året.</p><p>En sparare säger: ”I genomsnitt har värdet förändrats med 0 % per år, eftersom +50 % och −50 % tar ut varandra.” Förklara varför resonemanget är fel.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva med 100 kr</p><div class=\"facit-matte\">\\[100\\cdot1{,}50=150\\]</div><div class=\"facit-matte\">\\[150\\cdot0{,}50=75\\]</div></li><li><p class=\"facit-rubrik\">Minskningen räknas på ett större belopp</p><p>Ökningen är 50 % av 100 kr, alltså 50 kr. Minskningen är 50 % av 150 kr, alltså 75 kr. Därför tar de inte ut varandra.</p></li><li><p class=\"facit-rubrik\">Procent i flera steg multipliceras</p><p>Förändringsfaktorerna 1,50 och 0,50 ska multipliceras. Procenttalen +50 och −50 kan inte adderas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den andra förändringen räknas på ett större belopp, så värdet minskar totalt.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Börja med totalfaktorn \\(1{,}50\\cdot0{,}50\\). Den genomsnittliga årliga faktorn är sedan kvadratroten ur totalfaktorn.</p>",
+        "ledtrad": "<p>Pröva med ett startvärde på 100 kr. Hur stor är ökningen och hur stor är minskningen i kronor?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "3.138",
-  "kap": 3,
-  "omr": "genomsnittlig_forandring",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "E",
-  "poang": "2/0/0",
-  "t": "<p>En bil minskar i värde från 300 000 kr till 192 000 kr på fyra år. Antag att värdet minskar med lika många procent varje år. Hur stor är den årliga minskningen i procent?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm faktorn för ett år</p><div class=\"facit-matte\">\\[q^4=\\frac{192000}{300000}=0{,}64\\]</div><div class=\"facit-matte\">\\[q=0{,}64^{1/4}\\approx0{,}8944272\\]</div></li><li><p class=\"facit-rubrik\">Omvandla faktorn till procentuell minskning</p><div class=\"facit-matte\">\\[(1-0{,}64^{1/4})\\cdot100\\approx10{,}5573\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(10{,}6\\,\\%\\) per år.</p></div>",
-  "familj": "Genomsnittlig förändring i problem",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "numeriskt",
-  "rättSvar": 10.557280900008415,
-  "tolerans": 1e-10,
-  "självrättning": true,
-  "formaga": [
-    "procedur"
-  ],
-  "ledtrad": "<p>Totala faktorn är 192 000/300 000. Den årliga faktorn upprepad fyra gånger ska ge den kvoten.</p>",
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Genomsnittlig årlig minskning"
-  ],
-  "svarFormat": "numeriskt",
-  "svarEnhet": "%"
-},
+    "id": "3.138",
+    "kap": 3,
+    "omr": "genomsnittlig_forandring",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>En familj köper en segelbåt för 300 000 kr. Fyra år senare är båten värd 192 000 kr. Antag att värdet minskar med lika många procent varje år. Hur stor är den årliga minskningen i procent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båten är värd 64 % av priset</p><div class=\"facit-matte\">\\[\\frac{192\\,000}{300\\,000}=0{,}64\\]</div></li><li><p class=\"facit-rubrik\">Fyra lika stora årsfaktorer: \\(q^4=0{,}64\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[4]{0{,}64}\\approx0{,}8944\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1-0{,}8944=0{,}1056\\approx10{,}6\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10,6 % per år</p></div>",
+    "familj": "Genomsnittlig förändring i problem",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 10.557280900008415,
+    "tolerans": 1e-10,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "ledtrad": "<p>Hur stor del av priset är båten värd efter fyra år?</p>",
+    "traningsniva": 2,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Genomsnittlig årlig minskning"
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "3.139",
     "kap": 3,
@@ -70388,8 +70423,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Ett värde ökar med \\(p\\) % per år under de två första åren. Under de följande tre åren minskar värdet med \\(p/2\\) % per år.</p><p>Efter fem år är värdet totalt 4 % större än från början.</p><p>Bestäm alla möjliga \\(p\\) mellan 0 % och 50 %. Förklara varför det kan finnas två lösningar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Låt</p><div class=\"facit-matte\">\\[r=p/100\\].</div></div></li><li><p>Total förändringsfaktor är</p></li><li><p>\\[(1+r)^2(1-r/2)^3.\\]</p></li><li><div class=\"facit-berakning\"><p>Villkoret blir</p><div class=\"facit-matte\">\\[(1+r)^2(1-r/2)^3=1{,}04\\].</div></div></li><li><p>Digital lösning i intervallet \\(0\\le r\\le0{,}50\\) ger två rötter: \\(r\\approx0{,}110993\\) och \\(r\\approx0{,}290500\\).</p></li></ol><p class=\"facit-svar\"><strong>\\(p\\approx11{,}10\\%\\) eller \\(p\\approx29{,}05\\%\\).</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(p\\) ökar blir de två första ökningarna större men samtidigt blir de tre efterföljande minskningarna också större.</p></li><li><p>Därför kan samma slutvärde uppstå för två olika \\(p\\).</p></li></ol></div>",
+    "t": "<p>Antalet resenärer på en färjelinje ökade med \\(p\\) % per år under två år. Under de följande tre åren minskade antalet med \\(p/2\\) % per år. Efter fem år var antalet 4 % större än från början. Bestäm alla möjliga värden på \\(p\\) mellan 0 och 50. Förklara varför det kan finnas två lösningar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv de fem åren som faktorer</p><p>Låt \\(r=p/100\\). Två år med faktorn \\(1+r\\) och tre år med faktorn \\(1-r/2\\).</p><div class=\"facit-matte\">\\[(1+r)^2(1-r/2)^3=1{,}04\\]</div></li><li><p class=\"facit-rubrik\">Lös grafiskt i GeoGebra</p><p>Rita \\(y=(1+x)^2(1-x/2)^3\\) för \\(0\\le x\\le0{,}5\\) och linjen \\(y=1{,}04\\). Kurvan skär linjen två gånger: \\(x\\approx0{,}1110\\) och \\(x\\approx0{,}2905\\).</p></li><li><p class=\"facit-rubrik\">Varför två lösningar?</p><p>För små \\(p\\) väger de två ökningarna tyngst, så den totala faktorn växer när \\(p\\) växer. För stora \\(p\\) blir de tre minskningarna allt kraftigare och drar ner faktorn igen. Kurvan har sin topp, ungefär 1,05, vid \\(p=20\\) och passerar 1,04 en gång på väg upp och en gång på väg ner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p\\approx11{,}10\\) eller \\(p\\approx29{,}05\\)</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": true,
     "miniräknare": true,
@@ -70401,13 +70436,14 @@ window.BANKMA1 = [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Sätt \\(r=p/100\\). Modellera de fem åren med \\((1+r)^2(1-r/2)^3\\) och undersök funktionen på intervallet \\(0\\le r\\le0{,}5\\).</p>",
+    "ledtrad": "<p>Sätt \\(r=p/100\\). Skriv de fem åren som en produkt av faktorer och undersök den grafiskt för \\(0\\le r\\le0{,}5\\).</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.140",
@@ -73224,8 +73260,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två investeringar har samma startvärde. A ökar 8 % per år i tre år. B ökar totalt 26 % under samma tre år.</p><p>Vilken har högst genomsnittlig årlig procentuell ökning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> A har 8 % per år.</p></li><li><p>För B gäller \\(q^3=1{,}26\\), så \\(q=1{,}26^{\\frac{1}{3}}\\approx1{,}08008\\), dvs cirka 8,008 % per år.</p></li></ol>\n\n<p class=\"facit-svar\"><strong>Svar:</strong> <strong>B har alltså en marginellt högre genomsnittlig årlig ökning än A.</strong></p></div></div>",
+    "t": "<p>Två sparfonder har samma startvärde. Fond A ökar med 8 % per år i tre år. Fond B ökar med totalt 26 % under samma tre år. Vilken fond har högst genomsnittlig årlig ökning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fond A: tre år med faktorn 1,08</p><div class=\"facit-matte\">\\[1{,}08^3\\approx1{,}2597\\]</div><p>A ökar alltså med knappt 26 % totalt.</p></li><li><p class=\"facit-rubrik\">Fond B: den totala faktorn är 1,26</p><p>B ökar lite mer totalt än A under samma tid.</p><div class=\"facit-matte\">\\[q=\\sqrt[3]{1{,}26}\\approx1{,}0801\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fond B, men skillnaden är mycket liten: cirka 8,01 % mot 8 % per år.</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": false,
     "miniräknare": true,
@@ -73236,14 +73272,25 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>A har redan 8 % per år. För B behöver du hitta \\(q\\) ur \\(q^3=1{,}26\\) och jämföra med 1,08.</p>",
+    "ledtrad": "<p>Jämför A:s totala faktor \\(1{,}08^3\\) med B:s 1,26.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
     ],
-    "alternativ": [{"txt": "Investering A", "ratt": false, "kommentar": "1,08³ ≈ 1,2597, alltså en total ökning på knappt 26 %. B har lite mer."}, {"txt": "Investering B", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Fond A",
+        "ratt": false,
+        "kommentar": "1,08³ ≈ 1,2597, alltså en total ökning på knappt 26 %. B har lite mer."
+      },
+      {
+        "txt": "Fond B",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.202",
@@ -73900,26 +73947,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En mängd minskar från 800 till 583,2 på tre år med samma procentuella minskning varje år. Bestäm den årliga förändringsfaktorn.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><div class=\"facit-matte\">\\[q^3=\\frac{583{,}2}{800}=0{,}729\\]</div></li><li><p class=\"facit-rubrik\">Ta tredje roten</p><div class=\"facit-matte\">\\[q=\\sqrt[3]{0{,}729}=0{,}90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,90</p></div>",
+    "t": "<p>En begagnad husvagn köptes för 80 000 kr. Tre år senare var den värd 58 320 kr. Värdet minskade med lika många procent varje år. Bestäm den årliga förändringsfaktorn.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Husvagnen är värd 0,729 av priset</p><div class=\"facit-matte\">\\[\\frac{58\\,320}{80\\,000}=0{,}729\\]</div></li><li><p class=\"facit-rubrik\">Tre lika stora årsfaktorer: \\(q^3=0{,}729\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[3]{0{,}729}=0{,}9\\]</div><p>Kontroll: 0,9 · 0,9 · 0,9 = 0,729.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "0.90",
-    "tolerans": null,
+    "rättSvar": 0.9,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Totala faktorn är 583,2/800 = 0,729. Vilken faktor använd tre gånger ger 0,729?</p>",
+    "ledtrad": "<p>Hur stor del av inköpspriset är husvagnen värd efter tre år? Den andelen är tre lika stora faktorer multiplicerade med varandra.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.221",
@@ -75421,26 +75470,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde minskar från 1000 till 729 på 3 år med samma procentuella minskning varje år. Bestäm minskningen per år i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Modell:</strong> Vid samma procentuella förändring varje år används förändringsfaktorn \\(a\\).</p></li><li><p>Efter \\(n\\) år gäller \\(a^n=\\text{slutvärde}/\\text{startvärde}\\); minskningen är sedan \\((1-a)\\cdot100\\%\\).</p></li><li><p>\\[a^3=729/1000=0{,}729\\Rightarrow a=0{,}90\\]</p></li><li><p>Det motsvarar en minskning med 10 % per år.</p></li></ol></div></div>",
+    "t": "<p>En mobiltelefon kostar 8 000 kr som ny. Efter tre år är den värd 2 744 kr. Värdet har minskat med lika många procent varje år. Med hur många procent per år har värdet minskat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Telefonen är värd 0,343 av nypriset</p><div class=\"facit-matte\">\\[\\frac{2\\,744}{8\\,000}=0{,}343\\]</div></li><li><p class=\"facit-rubrik\">Tre lika stora årsfaktorer: \\(q^3=0{,}343\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[3]{0{,}343}=0{,}7\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 0,7 är en minskning med 30 %</p><div class=\"facit-matte\">\\[1-0{,}7=0{,}3\\]</div><p>Kontroll: 8 000 · 0,7³ = 2 744.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 10,
-    "tolerans": 0.2,
+    "rättSvar": 30,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Efter tre år återstår 729/1000 av värdet. Bestäm den årliga faktorn och översätt sedan faktorn till procentuell minskning.</p>",
+    "svarFormat": "procent",
+    "ledtrad": "<p>Vilken faktor använd tre gånger tar 8 000 kr till 2 744 kr?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.402",
@@ -75452,26 +75502,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde minskar från 500 till 320 på 2 år med samma procentuella minskning varje år. Bestäm minskningen per år.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Modell:</strong> Vid samma procentuella förändring varje år används förändringsfaktorn \\(a\\).</p></li><li><p>Efter \\(n\\) år gäller \\(a^n=\\text{slutvärde}/\\text{startvärde}\\); minskningen är sedan \\((1-a)\\cdot100\\%\\).</p></li><li><p>\\[a^2=320/500=0{,}64\\Rightarrow a=0{,}80\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 % per år.</p></div></div>",
+    "t": "<p>En postterminal sorterade 50 000 brev per dag. Två år senare sorterar den 32 000 brev per dag. Antalet minskade med lika många procent båda åren. Med hur många procent per år minskade antalet brev?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur stor del av breven som är kvar</p><div class=\"facit-matte\">\\[\\frac{32\\,000}{50\\,000}=0{,}64\\]</div></li><li><p class=\"facit-rubrik\">Två år: \\(q^2=0{,}64\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{0{,}64}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 0,8 är 80 % av förra årets antal</p><div class=\"facit-matte\">\\[1-0{,}8=0{,}2=20\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 20,
-    "tolerans": 0.3,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Efter två år återstår 320/500 = 0,64. Den årliga faktorn är kvadratroten ur 0,64.</p>",
+    "svarFormat": "procent",
+    "ledtrad": "<p>Hur stor del av det gamla antalet är kvar efter två år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.403",
@@ -75483,8 +75534,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Ett värde minskar från 1 000 till 512 på tre år med samma procentuella minskning varje år.</p><p>Leo räknar ut den totala minskningen, 48,8 %, och delar med 3. Bestäm den rätta årliga minskningen och förklara varför hans metod inte fungerar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den årliga faktorn \\(q\\) uppfyller \\(q^3=512/1000=0{,}512\\).</p></li><li><div class=\"facit-berakning\"><p>Därför är</p><div class=\"facit-matte\">\\[q=0,8\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: 20 % minskning per år.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Procentuella förändringar i flera steg ska multipliceras som faktorer; de kan inte i allmänhet fördelas genom att dela den totala procentförändringen med antalet år.</p></li></ol></div>",
+    "t": "<p>Antalet ålar som passerar en fiskräknare i en älv minskade från 1 000 till 512 på tre år. Antalet minskade med lika många procent varje år. Leo räknar ut att den totala minskningen är 48,8 % och delar med 3. Bestäm den rätta årliga minskningen och förklara varför Leos metod inte fungerar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den totala förändringsfaktorn</p><div class=\"facit-matte\">\\[\\frac{512}{1\\,000}=0{,}512\\]</div></li><li><p class=\"facit-rubrik\">Tre lika stora årsfaktorer: \\(q^3=0{,}512\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[3]{0{,}512}=0{,}8\\]</div><p>Minskningen är 1 − 0,8 = 0,2, alltså 20 % per år.</p></li><li><p class=\"facit-rubrik\">Pröva Leos svar</p><p>Leo får 48,8/3 ≈ 16,3 % per år. Då blir antalet</p><div class=\"facit-matte\">\\[1\\,000\\cdot0{,}837^3\\approx587\\]</div><p>och inte 512. Varje års minskning räknas på det antal som är kvar, så faktorerna multipliceras. Det går inte att dela den totala procentsatsen med antalet år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 % per år. Leos metod fungerar inte, eftersom procentuella förändringar multipliceras som faktorer.</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": false,
     "miniräknare": true,
@@ -75506,7 +75557,7 @@ window.BANKMA1 = [
       "procent",
       null
     ],
-    "ledtrad": "<p>Sök först en årlig förändringsfaktor \\(q\\) med \\(q^3=0{,}512\\).</p>",
+    "ledtrad": "<p>Sök först en årlig förändringsfaktor \\(q\\) med \\(q^3=0{,}512\\). Pröva sedan Leos svar.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -75517,7 +75568,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.404",
@@ -75682,20 +75734,20 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En storhet minskar från 1000 till 810 på 2 år. Antag att den minskar med lika många procent varje år.</p><p>Hur stor är den genomsnittliga årliga minskningen i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Om förändringsfaktorn per år är \\(q\\), så gäller \\(1000q^2=810\\).</p></li><li><div class=\"facit-berakning\"><p>Därför</p><div class=\"facit-matte\">\\[q=(810/1000)^{1/2}=0{,}9000\\].</div></div></li><li><p>Minskningen är \\((1-q)\\cdot100\\approx 10{,}00\\,\\%\\).</p></li></ol></div></div>",
+    "t": "<p>En lokaltidning hade 10 000 prenumeranter. Två år senare hade den 8 100 prenumeranter. Antag att antalet minskade med lika många procent varje år. Hur stor var den genomsnittliga årliga minskningen i procent?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ekvation med årsfaktorn \\(q\\)</p><div class=\"facit-matte\">\\[10\\,000\\cdot q^2=8\\,100\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&q^2=0{,}81\\\\&q=\\sqrt{0{,}81}=0{,}9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 0,9 betyder att 10 % försvinner varje år</p><p>Kontroll: 10 000 → 9 000 → 8 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 10,
-    "tolerans": 0.05,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>Vilken faktor använd två gånger ger totalfaktorn \\(810/1000=0{,}81\\)?</p>",
+    "ledtrad": "<p>Vilken faktor använd två gånger tar 10 000 till 8 100?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -75723,7 +75775,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.409",
@@ -75735,27 +75788,28 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En storhet minskar från 2400 till 1680 på 4 år. Antag att den minskar med lika många procent varje år.</p><p>Hur stor är den genomsnittliga årliga minskningen i procent?</p>",
+    "t": "<p>Antalet mjölkkor i en kommun minskade från 2 400 till 1 680 på fyra år. Antag att antalet minskade med lika många procent varje år. Hur stor var den genomsnittliga årliga minskningen i procent?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Om förändringsfaktorn per år är \\(q\\), så gäller \\(2400q^4=1680\\).</p></li><li><div class=\"facit-berakning\"><p>Därför</p><div class=\"facit-matte\">\\[q=(1680/2400)^{1/4}=0{,}9147\\].</div></div></li><li><p>Minskningen är \\((1-q)\\cdot100\\approx 8{,}53\\,\\%\\).</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur stor del av korna som finns kvar</p><div class=\"facit-matte\">\\[\\frac{1\\,680}{2\\,400}=0{,}7\\]</div></li><li><p class=\"facit-rubrik\">Fyra lika stora årsfaktorer: \\(q^4=0{,}7\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[4]{0{,}7}\\approx0{,}91469\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1-0{,}91469=0{,}08531\\approx8{,}53\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,53 % per år</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 8.53,
-    "tolerans": 0.02,
+    "rättSvar": 8.530878077130556,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bilda totalfaktorn 1680/2400 och bestäm sedan den fjärderot som motsvarar fyra lika stora årliga förändringar.</p>",
+    "ledtrad": "<p>Bilda kvoten mellan antalen. Vilken rot hör till fyra lika stora årliga förändringar?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.410",
@@ -75767,8 +75821,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Ett värde minskar från 500 till 320 på fem år med samma procentuella minskning varje år.</p><p>Moa säger: ”Den totala minskningen är 36 %, så den årliga minskningen är \\(36/5=7{,}2\\%\\).” Vilken bedömning av hennes resonemang stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Procentuella förändringar över flera år multipliceras.</p></li><li><p>Här är den totala förändringsfaktorn \\(320/500=0{,}64\\), så den årliga faktorn uppfyller \\(q^5=0{,}64\\).</p></li><li><p>Det ger \\(q\\approx0{,}9146\\), alltså cirka 8,54 % minskning per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Metoden är fel: samma procentuella minskning upprepas multiplikativt; \\(q^5=0{,}64\\), vilket ger cirka 8,54 % minskning per år.</p></div>",
+    "t": "<p>Antalet bensinstationer i ett län minskade från 500 till 320 på fem år, med lika många procent varje år. Moa säger: ”Den totala minskningen är 36 %, så den årliga minskningen är \\(36/5=7{,}2\\%\\).” Vilken bedömning av hennes resonemang stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent i flera steg multipliceras</p><p>Varje års minskning räknas på det antal som är kvar, så fem faktorer multipliceras.</p></li><li><p class=\"facit-rubrik\">Den totala förändringsfaktorn</p><div class=\"facit-matte\">\\[\\frac{320}{500}=0{,}64\\]</div></li><li><p class=\"facit-rubrik\">Fem lika stora årsfaktorer: \\(q^5=0{,}64\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[5]{0{,}64}\\approx0{,}9146\\]</div><div class=\"facit-matte\">\\[1-0{,}9146\\approx8{,}54\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Pröva Moas svar</p><div class=\"facit-matte\">\\[500\\cdot0{,}928^5\\approx344\\]</div><p>Med 7,2 % per år skulle det finnas cirka 344 stationer kvar, inte 320.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Moa har fel. Den årliga minskningen är cirka 8,54 %, eftersom \\(q^5=0{,}64\\).</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": false,
     "miniräknare": true,
@@ -75780,14 +75834,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Fråga dig om fem lika procentuella förändringar ska adderas eller multipliceras.</p>",
+    "ledtrad": "<p>Ska fem lika stora procentuella minskningar adderas eller multipliceras?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
     ],
-    "alternativ": [{"txt": "Metoden är fel: fem år innebär fyra förändringar; \\(36/4=9{,}0\\%\\) per år.", "ratt": false, "kommentar": "Det är fem förändringar på fem år."}, {"txt": "Metoden är rätt: lika stora procentuella minskningar kan fördelas additivt; \\(36/5=7{,}2\\%\\) per år.", "ratt": false, "kommentar": "Procentuella förändringar multipliceras. De kan inte delas lika mellan åren."}, {"txt": "Metoden är fel: den kvarvarande andelen 64 % ska delas med fem; det ger 12,8 % minskning per år.", "ratt": false, "kommentar": "Den kvarvarande andelen kan inte delas med fem."}, {"txt": "Metoden är fel: samma procentuella minskning upprepas multiplikativt; \\(q^5=0{,}64\\), vilket ger cirka 8,54 % minskning per år.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Metoden är fel: fem år innebär fyra förändringar; \\(36/4=9{,}0\\%\\) per år.",
+        "ratt": false,
+        "kommentar": "Det är fem förändringar på fem år."
+      },
+      {
+        "txt": "Metoden är rätt: lika stora procentuella minskningar kan fördelas additivt; \\(36/5=7{,}2\\%\\) per år.",
+        "ratt": false,
+        "kommentar": "Procentuella förändringar multipliceras. De kan inte delas lika mellan åren."
+      },
+      {
+        "txt": "Metoden är fel: den kvarvarande andelen 64 % ska delas med fem; det ger 12,8 % minskning per år.",
+        "ratt": false,
+        "kommentar": "Den kvarvarande andelen kan inte delas med fem."
+      },
+      {
+        "txt": "Metoden är fel: samma procentuella minskning upprepas multiplikativt; \\(q^5=0{,}64\\), vilket ger cirka 8,54 % minskning per år.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.411",
@@ -75799,9 +75874,9 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två modeller utgår från samma positiva startvärde och beskriver en minskning under sex år.</p><p>Modell A minskar med 7 % per år. Modell B minskar med totalt 35 % under hela sexårsperioden.</p><p>Vilket påstående jämför modellerna korrekt?</p>",
+    "t": "<p>Två kommuner ska minska sitt matsvinn under sex år, och båda börjar med lika mycket svinn. Kommun A minskar svinnet med 7 % per år. Kommun B minskar svinnet med totalt 35 % under de sex åren. Vilket påstående jämför kommunerna korrekt?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modell A behåller faktorn \\(0{,}93^6\\approx0{,}647\\), alltså cirka 64,7 % av startvärdet.</p></li><li><p>Modell B behåller 65 %.</p></li><li><p>Eftersom 65 % är något större än 64,7 % ger modell B ett något högre slutvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A lämnar cirka 64,7 % av startvärdet och B lämnar 65 %, så B ger ett något högre slutvärde.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kommun A: sex år med faktorn 0,93</p><div class=\"facit-matte\">\\[0{,}93^6\\approx0{,}647\\]</div><p>A har cirka 64,7 % av svinnet kvar.</p></li><li><p class=\"facit-rubrik\">Kommun B: 35 % mindre totalt</p><div class=\"facit-matte\">\\[1-0{,}35=0{,}65\\]</div><p>B har 65 % kvar, alltså något mer än A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A har cirka 64,7 % kvar och B 65 %, så B har något mer svinn kvar.</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "geogebra": false,
     "miniräknare": true,
@@ -75813,14 +75888,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Jämför den kvarvarande andelen efter sex år: \\(0{,}93^6\\) för A och \\(0{,}65\\) för B.</p>",
+    "ledtrad": "<p>Jämför hur stor del av svinnet som finns kvar efter sex år: \\(0{,}93^6\\) för A och 0,65 för B.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
     ],
-    "alternativ": [{"txt": "Båda lämnar 65 % av startvärdet, eftersom 7 % per år under sex år motsvarar 35 % totalt.", "ratt": false, "kommentar": "7 % årlig minskning ger faktorn 0,93⁶, ungefär 64,7 %, inte 65 %."}, {"txt": "A lämnar 65 % av startvärdet och B cirka 64,7 %, så A ger ett något högre slutvärde.", "ratt": false, "kommentar": "A lämnar cirka 64,7 % och B lämnar 65 %; de har bytt plats."}, {"txt": "A lämnar 58 % av startvärdet och B lämnar 65 %, så B ger ett mycket högre slutvärde.", "ratt": false, "kommentar": "0,93⁶ är cirka 0,647. B är därför bara något högre än A."}, {"txt": "A lämnar cirka 64,7 % av startvärdet och B lämnar 65 %, så B ger ett något högre slutvärde.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Båda har 65 % av svinnet kvar, eftersom 7 % per år i sex år är 35 % totalt.",
+        "ratt": false,
+        "kommentar": "7 % minskning per år ger faktorn 0,93⁶ ≈ 0,647, alltså inte exakt 65 %."
+      },
+      {
+        "txt": "A har 65 % av svinnet kvar och B cirka 64,7 %, så A har något mer svinn kvar.",
+        "ratt": false,
+        "kommentar": "Det är tvärtom: A har cirka 64,7 % kvar och B 65 %."
+      },
+      {
+        "txt": "A har 58 % av svinnet kvar och B 65 %, så B har mycket mer svinn kvar.",
+        "ratt": false,
+        "kommentar": "0,93⁶ ≈ 0,647, inte 0,58. Skillnaden mellan A och B är liten."
+      },
+      {
+        "txt": "A har cirka 64,7 % av svinnet kvar och B 65 %, så B har något mer svinn kvar.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.412",
@@ -79004,132 +79100,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde ökar från 200 till 242 på 2 år.</p><p>Bestäm den genomsnittliga årliga förändringsfaktorn.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><div class=\"facit-matte\">\\[q^2=\\frac{242}{200}=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Ta kvadratroten</p><div class=\"facit-matte\">\\[q=1{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1</p></div>",
-    "familj": "Beräkna genomsnittlig procentuell förändring",
-    "geogebra": false,
-    "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": 1.1,
-    "tolerans": 1e-09,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvoten mellan slut- och startvärde är förändringsfaktorn per år upphöjd till antalet år.</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "spel": true,
-    "familjTidigare": [
-      "Genomsnittlig årlig förändring"
-    ]
-  },
-  {
-    "id": "3.499",
-    "kap": 3,
-    "omr": "genomsnittlig_forandring",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Ett värde minskar från 500 till 405 på 2 år.</p><p>Med hur många procent per år minskar värdet i genomsnitt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(500\\cdot x^{2}=405\\) ger \\(x^{2}=0{,}81\\).</p></li><li><p>\\(x=0{,}9\\), vilket betyder 10 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>10 %</strong></p></div></div>",
-    "familj": "Beräkna genomsnittlig procentuell förändring",
-    "geogebra": false,
-    "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": 10,
-    "tolerans": 1e-09,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>Kvoten mellan slut- och startvärde är förändringsfaktorn per år upphöjd till antalet år.</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "spel": true,
-    "familjTidigare": [
-      "Genomsnittlig årlig minskning"
-    ]
-  },
-  {
-    "id": "3.500",
-    "kap": 3,
-    "omr": "genomsnittlig_forandring",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Ett värde ökar från 1000 till 1331 på 3 år.</p><p>Bestäm den genomsnittliga årliga förändringsfaktorn.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><div class=\"facit-matte\">\\[q^3=\\frac{1\\,331}{1\\,000}=1{,}331\\]</div></li><li><p class=\"facit-rubrik\">Ta tredje roten</p><div class=\"facit-matte\">\\[q=1{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,1</p></div>",
-    "familj": "Beräkna genomsnittlig procentuell förändring",
-    "geogebra": false,
-    "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": 1.1,
-    "tolerans": 1e-09,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvoten mellan slut- och startvärde är förändringsfaktorn per år upphöjd till antalet år.</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "spel": true,
-    "familjTidigare": [
-      "Genomsnittlig årlig förändring"
-    ]
-  },
-  {
-    "id": "3.501",
-    "kap": 3,
-    "omr": "genomsnittlig_forandring",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Ett värde minskar från 400 till 256 på 2 år.</p><p>Med hur många procent per år minskar värdet i genomsnitt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(400\\cdot x^{2}=256\\) ger \\(x^{2}=0{,}64\\).</p></li><li><p>\\(x=0{,}8\\), vilket betyder 20 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>20 %</strong></p></div></div>",
-    "familj": "Beräkna genomsnittlig procentuell förändring",
-    "geogebra": false,
-    "miniräknare": true,
-    "svarstyp": "numeriskt",
-    "rättSvar": 20,
-    "tolerans": 1e-09,
-    "självrättning": true,
-    "formaga": [
-      "procedur"
-    ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>Kvoten mellan slut- och startvärde är förändringsfaktorn per år upphöjd till antalet år.</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
-    "spel": true,
-    "familjTidigare": [
-      "Genomsnittlig årlig minskning"
-    ]
-  },
-  {
-    "id": "3.502",
-    "kap": 3,
-    "omr": "genomsnittlig_forandring",
-    "kurs": [
-      "1b",
-      "1c"
-    ],
-    "niva": "E",
-    "poang": "1/0/0",
-    "t": "<p>Ett värde ökar från 625 till 1296 på 4 år.</p><p>Bestäm den genomsnittliga årliga förändringsfaktorn.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><div class=\"facit-matte\">\\[q^4=\\frac{1\\,296}{625}=2{,}0736\\]</div></li><li><p class=\"facit-rubrik\">Ta fjärde roten</p><div class=\"facit-matte\">\\[q=2{,}0736^{1/4}=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2</p></div>",
+    "t": "<p>Antalet som använder en app för att boka tvättstugan i ett bostadsområde ökade från 400 till 576 på två år. Bestäm den genomsnittliga årliga förändringsfaktorn.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två år med samma faktor: \\(q^2=\\frac{576}{400}\\)</p><div class=\"facit-matte\">\\[q^2=1{,}44\\]</div></li><li><p class=\"facit-rubrik\">Kvadratroten ger årsfaktorn</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}44}=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
@@ -79141,13 +79113,142 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Kvoten mellan slut- och startvärde är förändringsfaktorn per år upphöjd till antalet år.</p>",
+    "ledtrad": "<p>Hur många gånger fler användare finns efter två år?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
+  {
+    "id": "3.499",
+    "kap": 3,
+    "omr": "genomsnittlig_forandring",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>En fabrik minskade sina utsläpp av koldioxid från 2 000 ton till 1 445 ton på två år. Med hur många procent per år minskade utsläppen i genomsnitt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen utsläpp som är kvar</p><div class=\"facit-matte\">\\[\\frac{1\\,445}{2\\,000}=0{,}7225\\]</div></li><li><p class=\"facit-rubrik\">Två år: \\(q^2=0{,}7225\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{0{,}7225}=0{,}85\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 0,85 är en minskning med 15 %</p><div class=\"facit-matte\">\\[1-0{,}85=0{,}15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 % per år</p></div>",
+    "familj": "Beräkna genomsnittlig procentuell förändring",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 15,
+    "tolerans": 1e-09,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarFormat": "procent",
+    "ledtrad": "<p>Hur stor del av utsläppen finns kvar efter två år?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Genomsnittlig årlig minskning"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
+  {
+    "id": "3.500",
+    "kap": 3,
+    "omr": "genomsnittlig_forandring",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Antalet laddstolpar för elbilar i en kommun ökade från 1 000 till 2 197 på tre år. Bestäm den genomsnittliga årliga förändringsfaktorn.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet har blivit 2,197 gånger så stort</p><div class=\"facit-matte\">\\[\\frac{2\\,197}{1\\,000}=2{,}197\\]</div></li><li><p class=\"facit-rubrik\">Tre år: \\(q^3=2{,}197\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[3]{2{,}197}=1{,}3\\]</div><p>Kontroll: 1,3 · 1,3 · 1,3 = 2,197.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,3</p></div>",
+    "familj": "Beräkna genomsnittlig procentuell förändring",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.3,
+    "tolerans": 1e-09,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Vilket tal upphöjt till 3 blir 2,197?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Genomsnittlig årlig förändring"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
+  {
+    "id": "3.501",
+    "kap": 3,
+    "omr": "genomsnittlig_forandring",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Antalet fasta telefonabonnemang i en kommun minskade från 10 000 till 9 409 på två år. Med hur många procent per år minskade antalet i genomsnitt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen abonnemang som finns kvar</p><div class=\"facit-matte\">\\[\\frac{9\\,409}{10\\,000}=0{,}9409\\]</div></li><li><p class=\"facit-rubrik\">Två år: \\(q^2=0{,}9409\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{0{,}9409}=0{,}97\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1-0{,}97=0{,}03=3\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 % per år</p></div>",
+    "familj": "Beräkna genomsnittlig procentuell förändring",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 3,
+    "tolerans": 1e-09,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarFormat": "procent",
+    "ledtrad": "<p>Hur stor del av abonnemangen finns kvar efter två år?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Genomsnittlig årlig minskning"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
+  {
+    "id": "3.502",
+    "kap": 3,
+    "omr": "genomsnittlig_forandring",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Antalet besökare på en hembygdsgårds julmarknad ökade från 625 till 1 296 på fyra år. Bestäm den genomsnittliga årliga förändringsfaktorn.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet besökare har blivit 2,0736 gånger så stort</p><div class=\"facit-matte\">\\[\\frac{1\\,296}{625}=2{,}0736\\]</div></li><li><p class=\"facit-rubrik\">Fyra år: \\(q^4=2{,}0736\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[4]{2{,}0736}=1{,}2\\]</div><p>Kontroll: 625 · 1,2⁴ = 1 296.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,2</p></div>",
+    "familj": "Beräkna genomsnittlig procentuell förändring",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.2,
+    "tolerans": 1e-09,
+    "självrättning": true,
+    "formaga": [
+      "procedur"
+    ],
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Bilda kvoten mellan antalen. Vilken rot hör till fyra år?</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Genomsnittlig årlig förändring"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.503",
@@ -79159,27 +79260,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde ökade från 50 000 till 65 000 på 5 år.</p><p>Hur stor var den genomsnittliga årliga ökningen i procent?</p>",
+    "t": "<p>Familjen Berg köpte ett fritidshus för 500 000 kr och sålde det fem år senare för 650 000 kr. Hur stor var den genomsnittliga årliga ökningen av priset i procent?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^{5}=\\frac{65\\,000}{50\\,000}\\), så \\(x=\\left(\\frac{65\\,000}{50\\,000}\\right)^{1/5}\\approx1{,}0539\\).</p></li><li><p>Det motsvarar en ökning med cirka 5,4 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>5,4 %</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset har ökat med faktorn 1,3</p><div class=\"facit-matte\">\\[\\frac{650\\,000}{500\\,000}=1{,}3\\]</div></li><li><p class=\"facit-rubrik\">Fem lika stora årsfaktorer: \\(q^5=1{,}3\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[5]{1{,}3}\\approx1{,}0539\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1{,}0539-1=0{,}0539\\approx5{,}4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,4 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 5.4,
-    "tolerans": 0.06,
+    "rättSvar": 5.387395206178347,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>Beräkna först den totala förändringsfaktorn. Dra sedan roten som hör till antalet år.</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Bilda kvoten mellan försäljningspriset och inköpspriset. Vilken rot hör till fem år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.504",
@@ -79191,27 +79294,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde ökade från 120 till 150 på 3 år.</p><p>Hur stor var den genomsnittliga årliga ökningen i procent?</p>",
+    "t": "<p>Priset på ett kilo kaffe steg från 120 kr till 150 kr på tre år. Hur stor var den genomsnittliga årliga prisökningen i procent?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^{3}=\\frac{150}{120}\\), så \\(x=\\left(\\frac{150}{120}\\right)^{1/3}\\approx1{,}0772\\).</p></li><li><p>Det motsvarar en ökning med cirka 7,7 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>7,7 %</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset blev 1,25 gånger så högt</p><div class=\"facit-matte\">\\[\\frac{150}{120}=1{,}25\\]</div></li><li><p class=\"facit-rubrik\">Tre år: \\(q^3=1{,}25\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[3]{1{,}25}\\approx1{,}0772\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år</p><div class=\"facit-matte\">\\[1{,}0772-1\\approx7{,}7\\ \\%\\]</div><p>Kontroll: 120 · 1,0772³ ≈ 150.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,7 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 7.7,
-    "tolerans": 0.06,
+    "rättSvar": 7.721734501594191,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>Beräkna först den totala förändringsfaktorn. Dra sedan roten som hör till antalet år.</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Hur många gånger högre är priset efter tre år? Vilken rot hör till tre år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.505",
@@ -79223,27 +79328,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde minskade från 8000 till 6000 på 4 år.</p><p>Hur stor var den genomsnittliga årliga minskningen i procent?</p>",
+    "t": "<p>Emil köpte en begagnad moped för 8 000 kr. Fyra år senare var den värd 6 000 kr. Hur stor var den genomsnittliga årliga värdeminskningen i procent?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^{4}=\\frac{6000}{8000}\\), så \\(x=\\left(\\frac{6000}{8000}\\right)^{1/4}\\approx0{,}9306\\).</p></li><li><p>Det motsvarar en minskning med cirka 6,9 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>6,9 %</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mopeden är värd 75 % av priset</p><div class=\"facit-matte\">\\[\\frac{6\\,000}{8\\,000}=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Fyra år: \\(q^4=0{,}75\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[4]{0{,}75}\\approx0{,}9306\\]</div></li><li><p class=\"facit-rubrik\">Minskningen per år</p><div class=\"facit-matte\">\\[1-0{,}9306\\approx6{,}9\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,9 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 6.9,
-    "tolerans": 0.06,
+    "rättSvar": 6.939514089790045,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>Beräkna först den totala förändringsfaktorn. Dra sedan roten som hör till antalet år.</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Hur stor del av priset är mopeden värd efter fyra år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.506",
@@ -79255,27 +79362,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde ökade från 2,4 till 3,1 på 6 år.</p><p>Hur stor var den genomsnittliga årliga ökningen i procent?</p>",
+    "t": "<p>Ett företags omsättning ökade från 2,4 miljoner kr till 3,1 miljoner kr på sex år. Hur stor var den genomsnittliga årliga ökningen i procent?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^{6}=\\frac{3{,}1}{2{,}4}\\), så \\(x=\\left(\\frac{3{,}1}{2{,}4}\\right)^{1/6}\\approx1{,}0436\\).</p></li><li><p>Det motsvarar en ökning med cirka 4,4 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4,4 %</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omsättningen blev ungefär 1,29 gånger så stor</p><div class=\"facit-matte\">\\[\\frac{3{,}1}{2{,}4}\\approx1{,}2917\\]</div></li><li><p class=\"facit-rubrik\">Sex år: \\(q^6=\\frac{3{,}1}{2{,}4}\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[6]{\\frac{3{,}1}{2{,}4}}\\approx1{,}0436\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år</p><div class=\"facit-matte\">\\[1{,}0436-1\\approx4{,}4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,4 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 4.4,
-    "tolerans": 0.06,
+    "rättSvar": 4.357838525970936,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>Beräkna först den totala förändringsfaktorn. Dra sedan roten som hör till antalet år.</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Bilda kvoten mellan omsättningarna. Vilken rot hör till sex år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.507",
@@ -79287,27 +79396,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde minskade från 900 till 700 på 5 år.</p><p>Hur stor var den genomsnittliga årliga minskningen i procent?</p>",
+    "t": "<p>Antalet elever på en skola minskade från 900 till 700 på fem år. Hur stor var den genomsnittliga årliga minskningen i procent?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^{5}=\\frac{700}{900}\\), så \\(x=\\left(\\frac{700}{900}\\right)^{1/5}\\approx0{,}951\\).</p></li><li><p>Det motsvarar en minskning med cirka 4,9 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4,9 %</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen elever som är kvar</p><div class=\"facit-matte\">\\[\\frac{700}{900}\\approx0{,}7778\\]</div></li><li><p class=\"facit-rubrik\">Fem år: \\(q^5=\\frac{700}{900}\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[5]{\\frac{700}{900}}\\approx0{,}9510\\]</div></li><li><p class=\"facit-rubrik\">Minskningen per år</p><div class=\"facit-matte\">\\[1-0{,}9510\\approx4{,}9\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,9 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 4.9,
-    "tolerans": 0.06,
+    "rättSvar": 4.902060720441037,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>Beräkna först den totala förändringsfaktorn. Dra sedan roten som hör till antalet år.</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Hur stor del av eleverna finns kvar efter fem år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig minskning"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.508",
@@ -79319,27 +79430,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde ökade från 15 000 till 21 000 på 8 år.</p><p>Hur stor var den genomsnittliga årliga ökningen i procent?</p>",
+    "t": "<p>En ort hade 15 000 invånare. Åtta år senare hade den 21 000 invånare. Hur stor var den genomsnittliga årliga ökningen i procent?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(x^{8}=\\frac{21\\,000}{15\\,000}\\), så \\(x=\\left(\\frac{21\\,000}{15\\,000}\\right)^{1/8}\\approx1{,}043\\).</p></li><li><p>Det motsvarar en ökning med cirka 4,3 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4,3 %</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invånarantalet blev 1,4 gånger så stort</p><div class=\"facit-matte\">\\[\\frac{21\\,000}{15\\,000}=1{,}4\\]</div></li><li><p class=\"facit-rubrik\">Åtta år: \\(q^8=1{,}4\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[8]{1{,}4}\\approx1{,}0430\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år</p><div class=\"facit-matte\">\\[1{,}0430-1\\approx4{,}3\\ \\%\\]</div><p>Varje års ökning räknas på ett större antal, så 4,3 % per år räcker för en total ökning med 40 %, fast 8 · 4,3 % bara är 34 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,3 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 4.3,
-    "tolerans": 0.06,
+    "rättSvar": 4.2956042188392995,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>Beräkna först den totala förändringsfaktorn. Dra sedan roten som hör till antalet år.</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Bilda kvoten mellan invånarantalen. Vilken rot hör till åtta år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.509",
@@ -79351,27 +79464,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde ökade i genomsnitt med 5 % per år under 4 år.</p><p>Hur många procent ökade värdet totalt?</p>",
+    "t": "<p>Hyran för en lägenhet ökade i genomsnitt med 5 % per år under fyra år. Hur många procent ökade hyran totalt?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma förändring \\(n\\) gånger: \\(\\text{nytt}=\\text{startvärde}\\cdot q^n\\)</p><div class=\"facit-matte\">\\[1{,}05^4\\approx1{,}2155\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1{,}2155-1\\approx21{,}6\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21,6 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 5 % per år i fyra år</p><div class=\"facit-matte\">\\[1{,}05^4\\approx1{,}2155\\]</div></li><li><p class=\"facit-rubrik\">Från total faktor till procent</p><div class=\"facit-matte\">\\[1{,}2155-1=0{,}2155\\approx21{,}6\\ \\%\\]</div><p>Det är mer än 4 · 5 % = 20 %, eftersom varje höjning räknas på den redan höjda hyran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21,6 %</p></div>",
     "familj": "Från genomsnitt till total förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 21.6,
-    "tolerans": 0.06,
+    "rättSvar": 21.550625000000025,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>En genomsnittlig procentuell förändring per år upprepas varje år. Använd en potens.</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Vilken förändringsfaktor hör till 5 % ökning? Hur många gånger används den?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.510",
@@ -79383,27 +79498,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde ökade i genomsnitt med 3 % per år under 10 år.</p><p>Hur många procent ökade värdet totalt?</p>",
+    "t": "<p>Lönen för en undersköterska ökade i genomsnitt med 3 % per år under tio år. Hur många procent ökade lönen totalt?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma förändring \\(n\\) gånger: \\(\\text{nytt}=\\text{startvärde}\\cdot q^n\\)</p><div class=\"facit-matte\">\\[1{,}03^{10}\\approx1{,}3439\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1{,}3439-1\\approx34{,}4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34,4 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tio år med faktorn 1,03</p><div class=\"facit-matte\">\\[1{,}03^{10}\\approx1{,}3439\\]</div></li><li><p class=\"facit-rubrik\">Total ökning i procent</p><div class=\"facit-matte\">\\[1{,}3439-1\\approx34{,}4\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34,4 %</p></div>",
     "familj": "Från genomsnitt till total förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 34.4,
-    "tolerans": 0.06,
+    "rättSvar": 34.39163793441222,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>En genomsnittlig procentuell förändring per år upprepas varje år. Använd en potens.</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>En ökning med 3 % ger faktorn 1,03. Hur många gånger används den?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.511",
@@ -79415,27 +79532,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde minskade i genomsnitt med 6 % per år under 3 år.</p><p>Hur många procent minskade värdet totalt?</p>",
+    "t": "<p>Antalet besökare på en biograf minskade i genomsnitt med 6 % per år under tre år. Hur många procent minskade antalet besökare totalt?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma förändring \\(n\\) gånger: \\(\\text{nytt}=\\text{startvärde}\\cdot q^n\\)</p><div class=\"facit-matte\">\\[0{,}94^3\\approx0{,}8306\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorns avvikelse från 1 är förändringen i procent</p><div class=\"facit-matte\">\\[1-0{,}8306\\approx16{,}9\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,9 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre år med faktorn 0,94</p><div class=\"facit-matte\">\\[0{,}94^3\\approx0{,}8306\\]</div></li><li><p class=\"facit-rubrik\">Total minskning i procent</p><div class=\"facit-matte\">\\[1-0{,}8306=0{,}1694\\approx16{,}9\\ \\%\\]</div><p>Det är mindre än 3 · 6 % = 18 %, eftersom varje minskning räknas på ett mindre antal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,9 %</p></div>",
     "familj": "Från genomsnitt till total förändring",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 16.9,
-    "tolerans": 0.06,
+    "rättSvar": 16.94160000000001,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "procent",
-    "ledtrad": "<p>En genomsnittlig procentuell förändring per år upprepas varje år. Använd en potens.</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>En minskning med 6 % ger faktorn 0,94. Hur många gånger används den?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.512",
@@ -79447,9 +79566,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett värde ökade med totalt 30 % på 3 år. Ellen säger att ökningen är 10 % per år om den är lika stor i procent varje år. Vilket påstående stämmer?</p>",
+    "t": "<p>Antalet medlemmar i en klätterklubb ökade med totalt 30 % på tre år. Ellen säger att ökningen var 10 % per år, om den var lika stor i procent varje år. Vilket påstående stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Pröva 10 % per år</strong></p><p>Tre års förändringar multipliceras. Med 10 % per år blir faktorn</p>\\[1{,}10^3=1{,}331,\\] <p>vilket motsvarar 33,1 % totalt, inte 30 %.</p><p class=\"facit-rubrik\"><strong>Beräkna en lika stor årlig ökning</strong></p><p>Låt r vara den årliga ökningen i decimalform. Då gäller</p>\\[(1+r)^3=1{,}30\\quad\\Rightarrow\\quad r=\\sqrt[3]{1{,}30}-1\\approx0{,}0914.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 10 % per år stämmer inte. Den lika stora årliga ökningen är cirka 9,1 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva Ellens 10 % per år</p><div class=\"facit-matte\">\\[1{,}10^3=1{,}331\\]</div><p>Det ger 33,1 % totalt, inte 30 %.</p></li><li><p class=\"facit-rubrik\">Den rätta årsfaktorn: \\(q^3=1{,}30\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[3]{1{,}30}\\approx1{,}0914\\]</div><p>Ökningen är cirka 9,1 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ellen har fel, eftersom 1,1³ ≈ 1,33 och inte 1,30. Rätt ökning är cirka 9,1 % per år.</p></div>",
     "familj": "Från genomsnitt till total förändring",
     "geogebra": false,
     "miniräknare": true,
@@ -79468,7 +79587,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
     ],
-    "alternativ": [{"txt": "Det är rätt, eftersom 30/3 = 10.", "ratt": false, "kommentar": "Årliga procentuella förändringar multipliceras: 1,10³ är ungefär 1,33."}, {"txt": "Det är fel, eftersom ökningen måste vara 30 % per år.", "ratt": false, "kommentar": "30 % gäller för hela perioden. Samma årliga procentsats ger faktorn ³√1,30."}, {"txt": "Det är rätt, eftersom procent alltid kan delas med antalet år.", "ratt": false, "kommentar": "Förändringsfaktorer multipliceras mellan åren, så procenttalen kan inte bara delas."}, {"txt": "Det är fel, eftersom 1,1³ ≈ 1,33 och inte 1,30.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Det är rätt, eftersom 30/3 = 10.",
+        "ratt": false,
+        "kommentar": "Årliga procentuella förändringar multipliceras: 1,10³ är ungefär 1,33."
+      },
+      {
+        "txt": "Det är fel, eftersom ökningen måste vara 30 % per år.",
+        "ratt": false,
+        "kommentar": "30 % gäller för hela perioden. Samma årliga procentsats ger faktorn ³√1,30."
+      },
+      {
+        "txt": "Det är rätt, eftersom procent alltid kan delas med antalet år.",
+        "ratt": false,
+        "kommentar": "Förändringsfaktorer multipliceras mellan åren, så procenttalen kan inte bara delas."
+      },
+      {
+        "txt": "Det är fel, eftersom 1,1³ ≈ 1,33 och inte 1,30.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.513",
@@ -79480,8 +79620,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vad betyder att en kommuns befolkning i genomsnitt ökade med 2 % per år under en period?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den genomsnittliga förändringsfaktorn ger samma slutvärde som de verkliga, varierande förändringarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Samma totala ökning hade fåtts om befolkningen ökat med exakt 2 % varje år.</p></div></div>",
+    "t": "<p>En kommuns befolkning ökade i genomsnitt med 2 % per år under tio år. Vad betyder det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett genomsnitt kan dölja olika år</p><p>Vissa år kan befolkningen ha ökat med 1 % och andra år med 3 %.</p></li><li><p class=\"facit-rubrik\">Genomsnittet ger samma slutresultat</p><p>Om befolkningen i stället hade ökat med exakt 2 % varje år hade den blivit lika stor efter tio år.</p><div class=\"facit-matte\">\\[\\text{slutvärde}=\\text{startvärde}\\cdot1{,}02^{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Samma totala ökning hade fåtts om befolkningen ökat med exakt 2 % varje år.</p></div>",
     "familj": "Från genomsnitt till total förändring",
     "geogebra": false,
     "miniräknare": true,
@@ -79492,14 +79632,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Upprepade procentuella förändringar multipliceras, de adderas inte.</p>",
+    "ledtrad": "<p>Ett genomsnitt behöver inte stämma för varje enskilt år. Vad är det som blir lika?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Genomsnittlig årlig förändring"
     ],
-    "alternativ": [{"txt": "Samma totala ökning hade fåtts om befolkningen ökat med exakt 2 % varje år", "ratt": true}, {"txt": "Befolkningen ökade med 2 personer per år", "ratt": false, "kommentar": "Det är 2 procent per år, inte 2 personer."}, {"txt": "Befolkningen ökade med exakt 2 % varje år", "ratt": false, "kommentar": "Ett genomsnitt betyder att ökningen kan ha varierat mellan åren."}, {"txt": "Befolkningen ökade med 2 % under hela perioden", "ratt": false, "kommentar": "Det är 2 % per år, inte under hela perioden."}]
+    "alternativ": [
+      {
+        "txt": "Samma totala ökning hade fåtts om befolkningen ökat med exakt 2 % varje år",
+        "ratt": true
+      },
+      {
+        "txt": "Befolkningen ökade med 2 personer per år",
+        "ratt": false,
+        "kommentar": "Det är 2 procent per år, inte 2 personer."
+      },
+      {
+        "txt": "Befolkningen ökade med exakt 2 % varje år",
+        "ratt": false,
+        "kommentar": "Ett genomsnitt betyder att ökningen kan ha varierat mellan åren."
+      },
+      {
+        "txt": "Befolkningen ökade med 2 % under hela perioden",
+        "ratt": false,
+        "kommentar": "Det är 2 % per år, inte under hela perioden."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.544",
@@ -79511,9 +79672,9 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En fond ökade med 50 % ett år och minskade med 50 % året därpå. Max säger att fonden ”i genomsnitt har gått med 0 % per år”.</p><p>Hur stor är den verkliga genomsnittliga procentuella förändringen per år?</p>",
+    "t": "<p>En aktie steg med 60 % ett år och sjönk med 40 % året därpå. Max säger att aktien ”i genomsnitt har gått upp 10 % per år”. Hur stor är den verkliga genomsnittliga procentuella förändringen per år?</p>",
     "kgInstruktion": "Avrunda till en decimal. En minskning skrivs som ett negativt tal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den totala förändringsfaktorn är</p><div class=\"facit-matte\">\\[1{,}5\\cdot0{,}5=0{,}75\\].</div></div></li><li><p>Fonden har alltså minskat med 25 % på två år.</p></li><li><p>Den genomsnittliga förändringsfaktorn \\(x\\) per år uppfyller \\(x^2=0{,}75\\):</p></li><li><p>\\[x=\\sqrt{0{,}75}\\approx0{,}866.\\]</p></li><li><p>Det motsvarar en minskning med cirka 13,4 % per år.</p></li><li><p>Felet i påståendet är att procentsatserna adderas.</p></li><li><p>Förändringsfaktorerna ska multipliceras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(-13{,}4\\) % per år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera förändringsfaktorerna</p><div class=\"facit-matte\">\\[1{,}60\\cdot0{,}60=0{,}96\\]</div><p>Aktien har alltså sjunkit med 4 % på två år.</p></li><li><p class=\"facit-rubrik\">Samma faktor två år i rad: \\(q^2=0{,}96\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{0{,}96}\\approx0{,}9798\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[0{,}9798-1\\approx-0{,}020=-2{,}0\\ \\%\\]</div><p>Max räknar (60 − 40)/2 = 10. Men procenten räknas på olika belopp, så faktorerna ska multipliceras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(-2{,}0\\) % per år, alltså en minskning med ungefär 2 % per år.</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "begrepp",
@@ -79527,9 +79688,10 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
-    "rättSvar": -13.4,
-    "tolerans": 0.1,
-    "svarEnhet": "%"
+    "rättSvar": -2.0204102886728803,
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.514",
@@ -155624,7 +155786,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Diagrammet visar antalet invånare i en ort. Antalet ökade med samma procent varje år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"250\" viewBox=\"0 0 300 250\" role=\"img\" aria-label=\"Stapeldiagram över invånare: 5 000 år 2022 och 5 618 år 2024. Stapeln för 2023 saknar värde.\"><title>Stapeldiagram över invånare: 5 000 år 2022 och 5 618 år 2024. Stapeln för 2023 saknar värde.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"280.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">invånare</text><rect x=\"85\" y=\"78.4\" width=\"40\" height=\"131.6\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2022</text><rect x=\"81.5\" y=\"58.4\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"70.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">5 000</text><rect x=\"155\" y=\"70.5\" width=\"40\" height=\"139.5\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2023</text><rect x=\"225\" y=\"62.2\" width=\"40\" height=\"147.8\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"245.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2024</text><rect x=\"221.5\" y=\"42.2\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"245.0\" y=\"54.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">5 618</text></svg></span><p>Bestäm den årliga förändringsfaktorn.</p>",
     "kgInstruktion": "Svara i decimalform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><p>Läs av värdena i diagrammet.</p><div class=\"facit-matte\">\\[q^2=\\frac{5\\,618}{5\\,000}=1{,}1236\\]</div></li><li><p class=\"facit-rubrik\">Ta kvadratroten</p><div class=\"facit-matte\">\\[q=1{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,06</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av diagrammet</p><p>År 2022 bodde 5 000 personer i orten och år 2024 bodde 5 618 där. Det är två år.</p></li><li><p class=\"facit-rubrik\">Två lika stora årsfaktorer: \\(q^2=\\frac{5\\,618}{5\\,000}\\)</p><div class=\"facit-matte\">\\[q^2=1{,}1236\\]</div></li><li><p class=\"facit-rubrik\">Kvadratroten ger årsfaktorn</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}1236}=1{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,06</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "procedur"
@@ -155639,7 +155801,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 1.06,
-    "tolerans": 0.001
+    "tolerans": 0.001,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.601",
@@ -155652,7 +155815,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Priset på en begagnad cykel sjönk från 6 400 kr till 4 900 kr på två år, med samma procentuella minskning varje år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"280\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Linjediagram över cykelns pris: 6 400 kr vid år 0 och 4 900 kr vid år 2.\"><title>Linjediagram över cykelns pris: 6 400 kr vid år 0 och 4 900 kr vid år 2.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"372.0\" y2=\"225.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">4 000</text><line x1=\"62.0\" y1=\"194.2\" x2=\"372.0\" y2=\"194.2\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"198.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">4 500</text><line x1=\"62.0\" y1=\"163.3\" x2=\"372.0\" y2=\"163.3\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"167.3\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">5 000</text><line x1=\"62.0\" y1=\"132.5\" x2=\"372.0\" y2=\"132.5\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"136.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">5 500</text><line x1=\"62.0\" y1=\"101.7\" x2=\"372.0\" y2=\"101.7\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"105.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">6 000</text><line x1=\"62.0\" y1=\"70.8\" x2=\"372.0\" y2=\"70.8\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"74.8\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">6 500</text><line x1=\"62.0\" y1=\"40.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">7 000</text><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"62.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"217.0\" y1=\"225.0\" x2=\"217.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"217.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"372.0\" y1=\"225.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"372.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"62.0\" y1=\"225.0\" x2=\"380.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"62.0,77.0 217.0,126.3 372.0,169.5\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><circle cx=\"62.0\" cy=\"77.0\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"66.0\" y=\"56.0\" width=\"44.0\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.16\" x=\"70.0\" y=\"67.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">6 400</text><circle cx=\"217.0\" cy=\"126.3\" r=\"4.5\" fill=\"#c2410c\"/><circle cx=\"372.0\" cy=\"169.5\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"324.0\" y=\"180.5\" width=\"44.0\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.16\" x=\"364.0\" y=\"191.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">4 900</text><text font-size=\"14.32\" x=\"372.0\" y=\"261.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">år</text><text font-size=\"14.32\" x=\"58.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#5b6773\">pris (kr)</text></svg></span><p>Med hur många procent sjönk priset varje år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[q^2=\\frac{4\\,900}{6\\,400}=0{,}765625\\]</div></li><li><div class=\"facit-matte\">\\[q=\\sqrt{0{,}765625}=0{,}875\\]</div></li><li><div class=\"facit-matte\">\\[1-0{,}875=0{,}125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 % per år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två år: \\(q^2=\\frac{4\\,900}{6\\,400}\\)</p><div class=\"facit-matte\">\\[q^2=0{,}765625\\]</div></li><li><p class=\"facit-rubrik\">Årsfaktorn</p><div class=\"facit-matte\">\\[q=\\sqrt{0{,}765625}=0{,}875\\]</div></li><li><p class=\"facit-rubrik\">Från faktor till procent</p><div class=\"facit-matte\">\\[1-0{,}875=0{,}125=12{,}5\\ \\%\\]</div><p>Kontroll: 6 400 · 0,875 = 5 600 och 5 600 · 0,875 = 4 900.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "procedur"
@@ -155667,7 +155830,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 12.5,
-    "tolerans": 0.01
+    "tolerans": 0.01,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.602",
@@ -155680,7 +155844,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Diagrammet visar värdet på en fond. Värdet ökade med samma procent varje år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"280\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Linjediagram över fondens värde: 20 000 kr år 2021 och 23 153 kr år 2024.\"><title>Linjediagram över fondens värde: 20 000 kr år 2021 och 23 153 kr år 2024.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"372.0\" y2=\"225.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">18 000</text><line x1=\"62.0\" y1=\"194.2\" x2=\"372.0\" y2=\"194.2\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"198.2\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">19 000</text><line x1=\"62.0\" y1=\"163.3\" x2=\"372.0\" y2=\"163.3\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"167.3\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">20 000</text><line x1=\"62.0\" y1=\"132.5\" x2=\"372.0\" y2=\"132.5\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"136.5\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">21 000</text><line x1=\"62.0\" y1=\"101.7\" x2=\"372.0\" y2=\"101.7\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"105.7\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">22 000</text><line x1=\"62.0\" y1=\"70.8\" x2=\"372.0\" y2=\"70.8\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"74.8\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">23 000</text><line x1=\"62.0\" y1=\"40.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">24 000</text><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"62.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2021</text><line x1=\"165.3\" y1=\"225.0\" x2=\"165.3\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"165.3\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2022</text><line x1=\"268.7\" y1=\"225.0\" x2=\"268.7\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"268.7\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2023</text><line x1=\"372.0\" y1=\"225.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"372.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2024</text><line x1=\"62.0\" y1=\"225.0\" x2=\"380.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"62.0,163.3 165.3,132.5 268.7,100.1 372.0,66.1\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\"/><circle cx=\"62.0\" cy=\"163.3\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"66.0\" y=\"174.3\" width=\"51.2\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"70.0\" y=\"185.3\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">20 000</text><circle cx=\"165.3\" cy=\"132.5\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"268.7\" cy=\"100.1\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"372.0\" cy=\"66.1\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"316.8\" y=\"45.1\" width=\"51.2\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"364.0\" y=\"56.1\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">23 152</text><text x=\"372.0\" y=\"261.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">år</text><text x=\"58.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">värde (kr)</text></svg></span><p>Hur stor var den årliga ökningen i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[q^3=\\frac{23\\,152}{20\\,000}\\approx1{,}1576\\]</div></li><li><div class=\"facit-matte\">\\[q=\\sqrt[3]{1{,}1576}\\approx1{,}05\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 % per år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av diagrammet</p><p>Fonden var värd 20 000 kr år 2021 och 23 152 kr år 2024. Det är tre år.</p></li><li><p class=\"facit-rubrik\">Tre år: \\(q^3=\\frac{23\\,152}{20\\,000}\\)</p><div class=\"facit-matte\">\\[q^3=1{,}1576\\]</div></li><li><p class=\"facit-rubrik\">Tredje roten ger årsfaktorn</p><div class=\"facit-matte\">\\[q=\\sqrt[3]{1{,}1576}\\approx1{,}05\\]</div><p>Faktorn 1,05 betyder 5 % ökning per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "procedur"
@@ -155695,7 +155859,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 5,
-    "tolerans": 0.05
+    "tolerans": 0.05,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.603",
@@ -155708,7 +155873,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Antalet besökare på ett museum ökade totalt med 26,25 % på fyra år. Ökningen var lika stor i procent varje år.</p><p>Hur stor var ökningen per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><div class=\"facit-matte\">\\[q^4=1{,}2625\\]</div></li><li><p class=\"facit-rubrik\">Ta fjärde roten</p><div class=\"facit-matte\">\\[q=1{,}2625^{1/4}\\approx1{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 % per år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 26,25 % ger den totala faktorn 1,2625</p><div class=\"facit-matte\">\\[1+0{,}2625=1{,}2625\\]</div></li><li><p class=\"facit-rubrik\">Fyra år: \\(q^4=1{,}2625\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[4]{1{,}2625}\\approx1{,}06\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 1,06 är en ökning med 6 %</p><p>Kontroll: 1,06⁴ ≈ 1,2625.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "procedur"
@@ -155723,7 +155888,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 6,
-    "tolerans": 0.05
+    "tolerans": 0.05,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.604",
@@ -155736,7 +155902,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Diagrammet visar omsättningen för två företag. Företag A gick från 100 till 150 miljoner kr på 5 år. Företag B gick från 100 till 140 miljoner kr på 4 år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"250\" viewBox=\"0 0 370 250\" role=\"img\" aria-label=\"Stapeldiagram: företag A från 100 till 150 miljoner kr på 5 år, företag B från 100 till 140 miljoner kr på 4 år.\"><title>Stapeldiagram: företag A från 100 till 150 miljoner kr på 5 år, företag B från 100 till 140 miljoner kr på 4 år.</title><rect x=\"1\" y=\"1\" width=\"368\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"350.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">miljoner kr</text><rect x=\"85\" y=\"111.4\" width=\"40\" height=\"98.6\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">A start</text><rect x=\"89.3\" y=\"91.4\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"103.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">100</text><rect x=\"155\" y=\"62.2\" width=\"40\" height=\"147.8\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">A efter 5 år</text><rect x=\"159.3\" y=\"42.2\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"54.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">150</text><rect x=\"225\" y=\"111.4\" width=\"40\" height=\"98.6\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"245.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">B start</text><rect x=\"229.3\" y=\"91.4\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"245.0\" y=\"103.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">100</text><rect x=\"295\" y=\"72.0\" width=\"40\" height=\"138.0\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"315.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">B efter 4 år</text><rect x=\"299.3\" y=\"52.0\" width=\"31.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"315.0\" y=\"64.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">140</text></svg></span><p>Vilket företag hade störst genomsnittlig årlig ökning i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A:\\ 1{,}5^{1/5}\\approx1{,}0845\\ (8{,}4\\,\\%)\\]</div></li><li><div class=\"facit-matte\">\\[B:\\ 1{,}4^{1/4}\\approx1{,}0878\\ (8{,}8\\,\\%)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Företag B.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Företag A: fem år</p><div class=\"facit-matte\">\\[q_A=\\sqrt[5]{\\frac{150}{100}}\\approx1{,}0845\\]</div><p>Det är cirka 8,4 % per år.</p></li><li><p class=\"facit-rubrik\">Företag B: fyra år</p><div class=\"facit-matte\">\\[q_B=\\sqrt[4]{\\frac{140}{100}}\\approx1{,}0878\\]</div><p>Det är cirka 8,8 % per år. B ökar mindre totalt men på kortare tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Företag B</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "procedur"
@@ -155767,7 +155933,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Räkna faktorn per år för båda."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.605",
@@ -155781,7 +155948,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>En kommun hade 12 000 invånare år 2014 och 15 000 invånare år 2024.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"280\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Linjediagram över invånare: 12 000 år 2014 och 15 000 år 2024.\"><title>Linjediagram över invånare: 12 000 år 2014 och 15 000 år 2024.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"372.0\" y2=\"225.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">11 000</text><line x1=\"62.0\" y1=\"188.0\" x2=\"372.0\" y2=\"188.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"192.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">12 000</text><line x1=\"62.0\" y1=\"151.0\" x2=\"372.0\" y2=\"151.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">13 000</text><line x1=\"62.0\" y1=\"114.0\" x2=\"372.0\" y2=\"114.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"118.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">14 000</text><line x1=\"62.0\" y1=\"77.0\" x2=\"372.0\" y2=\"77.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"81.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">15 000</text><line x1=\"62.0\" y1=\"40.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text x=\"56.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">16 000</text><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"62.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2014</text><line x1=\"124.0\" y1=\"225.0\" x2=\"124.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"124.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2016</text><line x1=\"186.0\" y1=\"225.0\" x2=\"186.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"186.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2018</text><line x1=\"248.0\" y1=\"225.0\" x2=\"248.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"248.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2020</text><line x1=\"310.0\" y1=\"225.0\" x2=\"310.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"310.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2022</text><line x1=\"372.0\" y1=\"225.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text x=\"372.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">2024</text><line x1=\"62.0\" y1=\"225.0\" x2=\"380.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"62.0,188.0 124.0,169.5 186.0,147.3 248.0,125.1 310.0,102.9 372.0,77.0\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\"/><circle cx=\"62.0\" cy=\"188.0\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"66.0\" y=\"199.0\" width=\"51.2\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"70.0\" y=\"210.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">12 000</text><circle cx=\"124.0\" cy=\"169.5\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"186.0\" cy=\"147.3\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"248.0\" cy=\"125.1\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"310.0\" cy=\"102.9\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"372.0\" cy=\"77.0\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"316.8\" y=\"56.0\" width=\"51.2\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"364.0\" y=\"67.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">15 000</text><text x=\"372.0\" y=\"261.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"end\" fill=\"#5b6773\">år</text><text x=\"58.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">invånare</text></svg></span><p>Hur stor var den genomsnittliga årliga ökningen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[q^{10}=\\frac{15\\,000}{12\\,000}=1{,}25\\]</div></li><li><div class=\"facit-matte\">\\[q=1{,}25^{1/10}\\approx1{,}0226\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,3 % per år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av diagrammet</p><p>12 000 invånare år 2014 och 15 000 år 2024. Det är tio år.</p></li><li><p class=\"facit-rubrik\">Tio år: \\(q^{10}=\\frac{15\\,000}{12\\,000}=1{,}25\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[10]{1{,}25}\\approx1{,}0226\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år</p><div class=\"facit-matte\">\\[1{,}0226-1\\approx2{,}3\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,3 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "procedur"
@@ -155794,9 +155961,11 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "ledtrad": "<p>Mellan 2014 och 2024 går det tio år.</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
-    "rättSvar": 2.2565,
-    "tolerans": 0.06
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.256518256357287,
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.606",
@@ -155809,7 +155978,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En bil kostar 240 000 kr som ny. Värdet minskar i genomsnitt med 15 % per år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"370\" height=\"250\" viewBox=\"0 0 370 250\" role=\"img\" aria-label=\"Stapeldiagram över bilens värde: 240 000 kr som ny, sedan minskande staplar efter 1, 2 och 3 år. Värdet efter 3 år är okänt.\"><title>Stapeldiagram över bilens värde: 240 000 kr som ny, sedan minskande staplar efter 1, 2 och 3 år. Värdet efter 3 år är okänt.</title><rect x=\"1\" y=\"1\" width=\"368\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"350.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">värde (kr)</text><rect x=\"85\" y=\"62.2\" width=\"40\" height=\"147.8\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">ny</text><rect x=\"73.7\" y=\"42.2\" width=\"62.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"54.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">240 000</text><rect x=\"155\" y=\"84.3\" width=\"40\" height=\"125.7\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">1 år</text><rect x=\"225\" y=\"103.2\" width=\"40\" height=\"106.8\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"245.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2 år</text><rect x=\"295\" y=\"119.2\" width=\"40\" height=\"90.8\" rx=\"3\" fill=\"#c2410c\" opacity=\"0.85\"/><text x=\"315.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">3 år</text><rect x=\"307.1\" y=\"99.2\" width=\"15.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"315.0\" y=\"111.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">?</text></svg></span><p>Vad är bilen värd efter 3 år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma förändring \\(n\\) gånger: \\(\\text{nytt}=\\text{startvärde}\\cdot q^n\\)</p><div class=\"facit-matte\">\\[240\\,000\\cdot0{,}85^3=147\\,390\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 147 390 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värdet minskar med 15 % varje år</p><div class=\"facit-matte\">\\[1-0{,}15=0{,}85\\]</div></li><li><p class=\"facit-rubrik\">Tre år med faktorn 0,85</p><div class=\"facit-matte\">\\[240\\,000\\cdot0{,}85^3=147\\,390\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 147 390 kr</p></div>",
     "familj": "Från genomsnitt till total förändring",
     "formaga": [
       "procedur"
@@ -155825,7 +155994,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 147390,
     "tolerans": 1,
-    "svarEnhet": "kr"
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.607",
@@ -155839,7 +156009,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Ett hus ökade i värde med 12 % det första året och med 4 % det andra året.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"230\" height=\"250\" viewBox=\"0 0 230 250\" role=\"img\" aria-label=\"Stapeldiagram över ökningen: 12 % år 1 och 4 % år 2.\"><title>Stapeldiagram över ökningen: 12 % år 1 och 4 % år 2.</title><rect x=\"1\" y=\"1\" width=\"228\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">ökning (%)</text><rect x=\"85\" y=\"64.3\" width=\"40\" height=\"145.7\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">år 1</text><rect x=\"81.5\" y=\"44.3\" width=\"47.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"56.3\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">+12 %</text><rect x=\"155\" y=\"161.4\" width=\"40\" height=\"48.6\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">år 2</text><rect x=\"155.4\" y=\"141.4\" width=\"39.2\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"153.4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">+4 %</text></svg></span><p>Hur stor var den genomsnittliga årliga ökningen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[q^2=1{,}12\\cdot1{,}04=1{,}1648\\]</div></li><li><div class=\"facit-matte\">\\[q=\\sqrt{1{,}1648}\\approx1{,}0793\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,9 % per år, alltså inte 8 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera de två årens faktorer</p><div class=\"facit-matte\">\\[1{,}12\\cdot1{,}04=1{,}1648\\]</div></li><li><p class=\"facit-rubrik\">Samma faktor två år i rad: \\(q^2=1{,}1648\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{1{,}1648}\\approx1{,}0793\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år</p><div class=\"facit-matte\">\\[1{,}0793-1\\approx7{,}9\\ \\%\\]</div><p>Det är lite mindre än medelvärdet (12 + 4)/2 = 8 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,9 % per år</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "formaga": [
       "problemlösning",
@@ -155853,9 +156023,11 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "ledtrad": "<p>Multiplicera förändringsfaktorerna och leta upp den faktor som ger samma resultat om den används två gånger.</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
-    "rättSvar": 7.9259,
-    "tolerans": 0.06
+    "svarFormat": "numeriskt",
+    "rättSvar": 7.925900505856331,
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.608",
@@ -155867,8 +156039,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett pris ökade med 20 % ett år och minskade med 20 % året därpå. Sara säger att den genomsnittliga förändringen är 0 % per år.</p><p>Vilket påstående stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1{,}20\\cdot0{,}80=0{,}96\\]</div></li><li><p>Priset har minskat totalt, så den genomsnittliga förändringen är negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset minskade i genomsnitt.</p></div>",
+    "t": "<p>Priset på en cykelhjälm höjdes med 20 % ett år och sänktes med 20 % året därpå. Sara säger att den genomsnittliga förändringen är 0 % per år. Vilket påstående stämmer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera förändringsfaktorerna</p><div class=\"facit-matte\">\\[1{,}20\\cdot0{,}80=0{,}96\\]</div><p>Priset är 4 % lägre efter två år.</p></li><li><p class=\"facit-rubrik\">Därför har Sara fel</p><p>Sänkningen räknas på det höjda priset och blir större i kronor än höjningen. Den genomsnittliga förändringen är negativ.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset minskade i genomsnitt, eftersom 1,2 · 0,8 = 0,96.</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "formaga": [
       "resonemang",
@@ -155899,7 +156071,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Totala faktorn är mindre än 1."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.609",
@@ -155913,7 +156086,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Tabellen visar hur många som följer ett konto i sociala medier. Antalet ökade med samma procent varje månad.</p><table class=\"data\"><tbody><tr><th>Månad</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th>Följare</th><td>512</td><td>640</td><td>800</td><td>1 000</td></tr></tbody></table><p>Bestäm förändringsfaktorn per månad.</p>",
     "kgInstruktion": "Svara i decimalform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är kvoten mellan två på varandra följande värden</p><div class=\"facit-matte\">\\[\\frac{640}{512}=1{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera två månader som följer på varandra</p><div class=\"facit-matte\">\\[\\frac{640}{512}=1{,}25\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med de andra månaderna</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{800}{640}=1{,}25\\\\&\\frac{1\\,000}{800}=1{,}25\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,25</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "procedur"
@@ -155928,7 +156101,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 1.25,
-    "tolerans": 0.001
+    "tolerans": 0.001,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.610",
@@ -155942,7 +156116,7 @@ window.BANKMA1 = [
     "poang": "0/1/1",
     "t": "<p>En aktie föll med 20 % under ett år. Under de två följande åren steg den med samma procent varje år och var då tillbaka på sitt ursprungliga värde.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"280\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Linjediagram: aktien går från 100 till 80 efter ett år och tillbaka till 100 efter tre år.\"><title>Linjediagram: aktien går från 100 till 80 efter ett år och tillbaka till 100 efter tre år.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"372.0\" y2=\"225.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">70</text><line x1=\"62.0\" y1=\"178.8\" x2=\"372.0\" y2=\"178.8\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"182.8\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">80</text><line x1=\"62.0\" y1=\"132.5\" x2=\"372.0\" y2=\"132.5\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"136.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">90</text><line x1=\"62.0\" y1=\"86.2\" x2=\"372.0\" y2=\"86.2\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"90.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">100</text><line x1=\"62.0\" y1=\"40.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">110</text><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"62.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"165.3\" y1=\"225.0\" x2=\"165.3\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"165.3\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"268.7\" y1=\"225.0\" x2=\"268.7\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"268.7\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"372.0\" y1=\"225.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"372.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">3</text><line x1=\"62.0\" y1=\"225.0\" x2=\"380.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"62.0,86.2 165.3,178.8 268.7,135.3 372.0,86.2\" fill=\"none\" stroke=\"#2f7d4a\" stroke-width=\"2.6\"/><circle cx=\"62.0\" cy=\"86.2\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"66.0\" y=\"65.2\" width=\"29.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.16\" x=\"70.0\" y=\"76.2\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">100</text><circle cx=\"165.3\" cy=\"178.8\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"154.1\" y=\"189.8\" width=\"22.4\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.16\" x=\"165.3\" y=\"200.8\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">80</text><circle cx=\"268.7\" cy=\"135.3\" r=\"4.5\" fill=\"#2f7d4a\"/><circle cx=\"372.0\" cy=\"86.2\" r=\"4.5\" fill=\"#2f7d4a\"/><rect x=\"338.4\" y=\"65.2\" width=\"29.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.16\" x=\"364.0\" y=\"76.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">100</text><text font-size=\"14.32\" x=\"372.0\" y=\"261.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">år</text><text font-size=\"14.32\" x=\"58.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#5b6773\">värde (%)</text></svg></span><p>Hur stor var den årliga ökningen under de två sista åren?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}8\\cdot q^2=1\\]</div></li><li><div class=\"facit-matte\">\\[q^2=1{,}25\\]</div></li><li><div class=\"facit-matte\">\\[q=\\sqrt{1{,}25}\\approx1{,}118\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 11,8 % per år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp en ekvation med årsfaktorn \\(q\\)</p><p>Efter minskningen är värdet 80 % av startvärdet. Två lika stora ökningar ska ge tillbaka 100 %.</p><div class=\"facit-matte\">\\[0{,}8\\cdot q^2=1\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&q^2=\\frac{1}{0{,}8}=1{,}25\\\\&q=\\sqrt{1{,}25}\\approx1{,}118\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år</p><div class=\"facit-matte\">\\[1{,}118-1\\approx11{,}8\\ \\%\\]</div><p>Kontroll: 0,8 · 1,118² ≈ 1,00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 11,8 % per år</p></div>",
     "familj": "Genomsnittlig förändring i problem",
     "formaga": [
       "problemlösning"
@@ -155955,9 +156129,11 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "ledtrad": "<p>Ställ upp en ekvation: efter minskningen ska två lika stora ökningar ge tillbaka startvärdet.</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
-    "rättSvar": 11.8034,
-    "tolerans": 0.06
+    "svarFormat": "numeriskt",
+    "rättSvar": 11.80339887498949,
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.611",
@@ -155970,7 +156146,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Mängden av ett läkemedel i blodet minskar med samma procent varje timme. Diagrammet visar mängden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"280\" viewBox=\"0 0 400 280\" role=\"img\" aria-label=\"Linjediagram: 400 mg vid 0 timmar och 225 mg efter 2 timmar.\"><title>Linjediagram: 400 mg vid 0 timmar och 225 mg efter 2 timmar.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"278\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"372.0\" y2=\"225.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"229.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">0</text><line x1=\"62.0\" y1=\"204.4\" x2=\"372.0\" y2=\"204.4\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"208.4\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">50</text><line x1=\"62.0\" y1=\"183.9\" x2=\"372.0\" y2=\"183.9\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"187.9\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">100</text><line x1=\"62.0\" y1=\"163.3\" x2=\"372.0\" y2=\"163.3\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"167.3\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">150</text><line x1=\"62.0\" y1=\"142.8\" x2=\"372.0\" y2=\"142.8\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"146.8\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">200</text><line x1=\"62.0\" y1=\"122.2\" x2=\"372.0\" y2=\"122.2\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"126.2\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">250</text><line x1=\"62.0\" y1=\"101.7\" x2=\"372.0\" y2=\"101.7\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"105.7\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">300</text><line x1=\"62.0\" y1=\"81.1\" x2=\"372.0\" y2=\"81.1\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"85.1\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">350</text><line x1=\"62.0\" y1=\"60.6\" x2=\"372.0\" y2=\"60.6\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"64.6\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">400</text><line x1=\"62.0\" y1=\"40.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"56.0\" y=\"44.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">450</text><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"62.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">0</text><line x1=\"217.0\" y1=\"225.0\" x2=\"217.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"217.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><line x1=\"372.0\" y1=\"225.0\" x2=\"372.0\" y2=\"40.0\" stroke=\"#eef1f4\" stroke-width=\"1\"/><text font-size=\"13.13\" x=\"372.0\" y=\"242.0\" font-family=\"Arial,sans-serif\" text-anchor=\"middle\" fill=\"#5b6773\">2</text><line x1=\"62.0\" y1=\"225.0\" x2=\"380.0\" y2=\"225.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"62.0\" y1=\"225.0\" x2=\"62.0\" y2=\"32.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><polyline points=\"62.0,60.6 217.0,101.7 372.0,132.5\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2.6\"/><circle cx=\"62.0\" cy=\"60.6\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"66.0\" y=\"39.6\" width=\"29.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.16\" x=\"70.0\" y=\"50.6\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">400</text><circle cx=\"217.0\" cy=\"101.7\" r=\"4.5\" fill=\"#c2410c\"/><circle cx=\"372.0\" cy=\"132.5\" r=\"4.5\" fill=\"#c2410c\"/><rect x=\"338.4\" y=\"143.5\" width=\"29.6\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text font-size=\"13.16\" x=\"364.0\" y=\"154.5\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">225</text><text font-size=\"14.32\" x=\"372.0\" y=\"261.0\" font-family=\"Arial,sans-serif\" text-anchor=\"end\" fill=\"#5b6773\">timmar</text><text font-size=\"14.32\" x=\"58.0\" y=\"20.0\" font-family=\"Arial,sans-serif\" text-anchor=\"start\" fill=\"#5b6773\">mängd (mg)</text></svg></span><p>Med hur många procent minskar mängden per timme?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Genomsnittlig förändringsfaktor: \\(q^n=\\frac{\\text{slutvärde}}{\\text{startvärde}}\\)</p><p>Läs av värdena i diagrammet, två timmar isär.</p><div class=\"facit-matte\">\\[q^2=\\frac{225}{400}=0{,}5625\\]</div></li><li><p class=\"facit-rubrik\">Ta kvadratroten</p><div class=\"facit-matte\">\\[q=0{,}75\\quad\\Rightarrow\\quad1-0{,}75=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 % per timme</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av diagrammet</p><p>400 mg vid 0 timmar och 225 mg vid 2 timmar.</p></li><li><p class=\"facit-rubrik\">Två timmar: \\(q^2=\\frac{225}{400}=0{,}5625\\)</p><div class=\"facit-matte\">\\[q=\\sqrt{0{,}5625}=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Minskningen per timme</p><div class=\"facit-matte\">\\[1-0{,}75=0{,}25=25\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 % per timme</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "procedur"
@@ -155985,7 +156161,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "procent",
     "rättSvar": 25,
-    "tolerans": 0.05
+    "tolerans": 0.05,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.612",
@@ -155999,7 +156176,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Lönerna i ett yrke ökade från 26 000 kr till 31 000 kr per månad på sex år.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"230\" height=\"250\" viewBox=\"0 0 230 250\" role=\"img\" aria-label=\"Stapeldiagram: lönen var 26 000 kr år 2018 och 31 000 kr år 2024.\"><title>Stapeldiagram: lönen var 26 000 kr år 2018 och 31 000 kr år 2024.</title><rect x=\"1\" y=\"1\" width=\"228\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"210.0\" y2=\"210.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><line x1=\"60.0\" y1=\"210.0\" x2=\"60.0\" y2=\"30.0\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><text x=\"56.0\" y=\"24.0\" font-family=\"Arial,sans-serif\" font-size=\"12\" text-anchor=\"start\" fill=\"#5b6773\">lön (kr/mån)</text><rect x=\"85\" y=\"86.0\" width=\"40\" height=\"124.0\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"105.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2018</text><rect x=\"77.6\" y=\"66.0\" width=\"54.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"78.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">26 000</text><rect x=\"155\" y=\"62.2\" width=\"40\" height=\"147.8\" rx=\"3\" fill=\"#2f6fca\" opacity=\"0.85\"/><text x=\"175.0\" y=\"228.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\">2024</text><rect x=\"147.6\" y=\"42.2\" width=\"54.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"54.2\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">31 000</text></svg></span><p>Hur stor var den genomsnittliga årliga ökningen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[q^6=\\frac{31\\,000}{26\\,000}\\approx1{,}1923\\]</div></li><li><div class=\"facit-matte\">\\[q=1{,}1923^{1/6}\\approx1{,}0298\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,0 % per år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av diagrammet</p><p>26 000 kr år 2018 och 31 000 kr år 2024. Det är sex år.</p></li><li><p class=\"facit-rubrik\">Sex år: \\(q^6=\\frac{31\\,000}{26\\,000}\\approx1{,}1923\\)</p><div class=\"facit-matte\">\\[q=\\sqrt[6]{1{,}1923}\\approx1{,}0298\\]</div></li><li><p class=\"facit-rubrik\">Ökningen per år</p><div class=\"facit-matte\">\\[1{,}0298-1\\approx3{,}0\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,0 % per år</p></div>",
     "familj": "Beräkna genomsnittlig procentuell förändring",
     "formaga": [
       "procedur"
@@ -156012,9 +156189,11 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "ledtrad": "<p>Mellan 2018 och 2024 går det sex år.</p>",
     "svarstyp": "numeriskt",
-    "svarFormat": "procent",
-    "rättSvar": 2.9749,
-    "tolerans": 0.06
+    "svarFormat": "numeriskt",
+    "rättSvar": 2.974902868179341,
+    "tolerans": 1e-09,
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1200",

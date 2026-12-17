@@ -80985,15 +80985,15 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Skriv vektorn från \\(A=(2,1)\\) till \\(B=(7,4)\\) i koordinatform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[(7-2,\\ 4-1)=(5,\\ 3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 3)\\)</p></div>",
+    "t": "<p>Skriv vektorn från \\(A=(2,1)\\) till \\(B=(6,-2)\\) i koordinatform.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[\\overrightarrow{AB}=(6-2,\\ -2-1)=(4,\\ -3)\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med en skiss</p><p>Från A går man 4 steg åt höger och 3 steg nedåt för att komma till B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,\\ −3)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      5,
-      3
+      4,
+      -3
     ],
     "tolerans": [
       0,
@@ -81004,7 +81004,7 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "vektor",
-    "ledtrad": "<p>Beräkna \\((7-2,4-1)\\).</p>",
+    "ledtrad": "<p>Hur många steg i x-led och i y-led är det från A till B?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -81015,7 +81015,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.07",
@@ -81571,7 +81572,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Vektorerna \\(\\vec u\\) och \\(\\vec v\\) är vinkelräta och har längderna 5 respektive 12. Bestäm \\(|\\vec u+\\vec v|\\) och \\(|\\vec u-\\vec v|\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vinkelräta vektorer bildar kateter.</p></li><li><div class=\"facit-berakning\"><p>För summan ger Pythagoras</p><div class=\"facit-matte\">\\[\\sqrt{5^2+12^2}=13\\].</div></div></li><li><p>För differensen är \\(-\\vec v\\) fortfarande vinkelrät mot \\(\\vec u\\) och har längden 12, så längden blir också 13.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelräta vektorer bildar en rätvinklig triangel</p><p>Lägg \\(\\vec v\\) efter \\(\\vec u\\). Summan \\(\\vec u+\\vec v\\) går från början av \\(\\vec u\\) till spetsen av \\(\\vec v\\). Den är hypotenusa i en triangel med kateterna 5 och 12.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(|\\vec u+\\vec v|=\\sqrt{|\\vec u|^2+|\\vec v|^2}\\)</p><div class=\"facit-matte\">\\[|\\vec u+\\vec v|=\\sqrt{5^2+12^2}=\\sqrt{169}=13\\]</div></li><li><p class=\"facit-rubrik\">\\(\\vec u-\\vec v=\\vec u+(-\\vec v)\\), och \\(-\\vec v\\) är också vinkelrät mot \\(\\vec u\\)</p><p>\\(-\\vec v\\) pekar åt motsatt håll men har samma längd 12. Triangeln får samma kateter.</p><div class=\"facit-matte\">\\[|\\vec u-\\vec v|=\\sqrt{5^2+12^2}=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|\\vec u+\\vec v|=13\\) och \\(|\\vec u-\\vec v|=13\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -81602,9 +81603,12 @@ window.BANKMA1 = [
     "ledtrad": "<p>Rita \\(\\vec u\\) och \\(\\vec v\\) som vinkelräta sidor. Vad händer med längden när \\(\\vec v\\) byter riktning?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
-    "spel": true
-  ,
-    "delfacit": ["<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Använd Pythagoras sats</strong></p><p>De vinkelräta vektorerna bildar kateter med längderna 5 och 12. Summans längd blir</p>\\[|\\vec u+\\vec v|=\\sqrt{5^2+12^2}=13.\\]<p><strong>Svar:</strong> 13.</p></div>", "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Vänd en vektor</strong></p><p>Vektorn \\(-\\vec v\\) är fortfarande vinkelrät mot \\(\\vec u\\) och har längden 12. Pythagoras sats ger</p>\\[|\\vec u-\\vec v|=\\sqrt{5^2+12^2}=13.\\]<p><strong>Svar:</strong> 13.</p></div>"]
+    "spel": true,
+    "delfacit": [
+      "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Använd Pythagoras sats</strong></p><p>De vinkelräta vektorerna bildar kateter med längderna 5 och 12. Summans längd blir</p>\\[|\\vec u+\\vec v|=\\sqrt{5^2+12^2}=13.\\]<p><strong>Svar:</strong> 13.</p></div>",
+      "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Vänd en vektor</strong></p><p>Vektorn \\(-\\vec v\\) är fortfarande vinkelrät mot \\(\\vec u\\) och har längden 12. Pythagoras sats ger</p>\\[|\\vec u-\\vec v|=\\sqrt{5^2+12^2}=13.\\]<p><strong>Svar:</strong> 13.</p></div>"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.23",
@@ -81616,7 +81620,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vektorn \\((x,6)\\) ska ha samma riktning som \\((4,3)\\). Bestäm \\(x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma riktning: vektorerna är multiplar av varandra</p><div class=\"facit-matte\">\\[(x,\\ 6)=k(4,\\ 3)\\quad\\Rightarrow\\quad3k=6,\\ k=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna x</p><div class=\"facit-matte\">\\[x=2\\cdot4=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma riktning: den ena vektorn är ett positivt tal gånger den andra</p><div class=\"facit-matte\">\\[(x,\\ 6)=k\\cdot(4,\\ 3)=(4k,\\ 3k)\\]</div></li><li><p class=\"facit-rubrik\">y-komponenterna ger talet k</p><div class=\"facit-matte\">\\[3k=6\\quad\\Rightarrow\\quad k=2\\]</div></li><li><p class=\"facit-rubrik\">x-komponenten blir lika många gånger större</p><div class=\"facit-matte\">\\[x=4k=4\\cdot2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -81629,10 +81633,11 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Samma riktning betyder att vektorerna är positiva skalära multiplar. Vilken faktor gör 3 till 6?</p>",
+    "ledtrad": "<p>Hur många gånger större är 6 än 3? Samma tal gäller för x-komponenten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.24",
@@ -84343,7 +84348,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Figuren visar vektorerna \\(\\vec u\\) och \\(\\vec v\\) med startpunkt i origo.</p><p>a) Skriv \\(\\vec u\\) och \\(\\vec v\\) i koordinatform.<br>b) Bestäm \\(|\\vec v|\\) exakt.<br>c) Bestäm vinkeln mellan \\(\\vec u\\) och \\(\\vec v\\).</p><span class=\"fig\"><svg width=\"280\" height=\"260\" viewBox=\"0 0 280 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektor u längs x-axeln till (4,0) och vektor v till (3,3)\"><rect x=\"1\" y=\"1\" width=\"278\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><marker id=\"pilv430\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#315F91\"/></marker><marker id=\"pilv431\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#A6432F\"/></marker><marker id=\"pilv432\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#3F7A55\"/></marker></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"46.0\" y1=\"40.0\" x2=\"46.0\" y2=\"210\"/><line x1=\"80.0\" y1=\"40.0\" x2=\"80.0\" y2=\"210\"/><line x1=\"114.0\" y1=\"40.0\" x2=\"114.0\" y2=\"210\"/><line x1=\"148.0\" y1=\"40.0\" x2=\"148.0\" y2=\"210\"/><line x1=\"182.0\" y1=\"40.0\" x2=\"182.0\" y2=\"210\"/><line x1=\"216.0\" y1=\"40.0\" x2=\"216.0\" y2=\"210\"/><line x1=\"250.0\" y1=\"40.0\" x2=\"250.0\" y2=\"210\"/><line x1=\"46\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\"/><line x1=\"46\" y1=\"176.0\" x2=\"250.0\" y2=\"176.0\"/><line x1=\"46\" y1=\"142.0\" x2=\"250.0\" y2=\"142.0\"/><line x1=\"46\" y1=\"108.0\" x2=\"250.0\" y2=\"108.0\"/><line x1=\"46\" y1=\"74.0\" x2=\"250.0\" y2=\"74.0\"/><line x1=\"46\" y1=\"40.0\" x2=\"250.0\" y2=\"40.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"38\" y1=\"210\" x2=\"264.0\" y2=\"210\"/><line x1=\"46\" y1=\"218\" x2=\"46\" y2=\"30.0\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"46.0\" y=\"230\" text-anchor=\"middle\">0</text><text x=\"80.0\" y=\"230\" text-anchor=\"middle\">1</text><text x=\"114.0\" y=\"230\" text-anchor=\"middle\">2</text><text x=\"148.0\" y=\"230\" text-anchor=\"middle\">3</text><text x=\"182.0\" y=\"230\" text-anchor=\"middle\">4</text><text x=\"216.0\" y=\"230\" text-anchor=\"middle\">5</text><text x=\"250.0\" y=\"230\" text-anchor=\"middle\">6</text><text x=\"37\" y=\"180.0\" text-anchor=\"end\">1</text><text x=\"37\" y=\"146.0\" text-anchor=\"end\">2</text><text x=\"37\" y=\"112.0\" text-anchor=\"end\">3</text><text x=\"37\" y=\"78.0\" text-anchor=\"end\">4</text><text x=\"37\" y=\"44.0\" text-anchor=\"end\">5</text></g><line x1=\"46.0\" y1=\"210.0\" x2=\"182.0\" y2=\"210.0\" stroke=\"#315F91\" stroke-width=\"3\" marker-end=\"url(#pilv430)\"/><text x=\"100.0\" y=\"201.0\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">u</text><line x1=\"46.0\" y1=\"210.0\" x2=\"148.0\" y2=\"108.0\" stroke=\"#A6432F\" stroke-width=\"3\" marker-end=\"url(#pilv431)\"/><text x=\"83.0\" y=\"150.0\" fill=\"#A6432F\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">v</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\(\\vec u=(4,0)\\) och \\(\\vec v=(3,3)\\)</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(|\\vec v|=\\sqrt{3^2+3^2}=\\sqrt{18}=\\)<strong>\\(3\\sqrt2\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\vec u\\) pekar längs positiva \\(x\\)-axeln.</p></li><li><p>För \\(\\vec v\\) gäller \\(\\tan \\vec w=\\frac33=1\\), alltså \\(\\vec w=45^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Vinkeln mellan vektorerna är \\(45^\\circ\\).</strong></p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda vektorerna börjar i origo, så spetsarnas koordinater är vektorerna</p><p>\\(\\vec u\\) slutar i (4, 0) och \\(\\vec v\\) i (3, 3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec u=(4,\\ 0)\\) och \\(\\vec v=(3,\\ 3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden med Pythagoras sats: \\(|\\vec v|=\\sqrt{x^2+y^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&|\\vec v|=\\sqrt{3^2+3^2}=\\sqrt{18}\\\\&=\\sqrt{9\\cdot2}=3\\sqrt2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|\\vec v|=3\\sqrt2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\vec u\\) pekar längs positiva x-axeln</p><p>Vinkeln mellan vektorerna är vinkeln \\(\\alpha\\) mellan \\(\\vec v\\) och x-axeln.</p></li><li><p class=\"facit-rubrik\">Kateterna 3 och 3: \\(\\tan\\alpha=\\frac{3}{3}=1\\)</p><div class=\"facit-matte\">\\[\\alpha=\\tan^{-1}1=45^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45°</p></div></div></div></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -84386,7 +84391,7 @@ window.BANKMA1 = [
       "uttryck",
       "grader"
     ],
-    "ledtrad": "<p>Läs först av spetsarnas koordinater. Längden av \\((3,3)\\) fås med Pythagoras och dess riktning mot x-axeln med tangens.</p>",
+    "ledtrad": "<p>Läs av spetsarnas koordinater. Längden ges av Pythagoras sats och vinkeln av tangens.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -84395,36 +84400,40 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Figuren visar vektorerna \\(\\vec u\\) och \\(\\vec v\\) med startpunkt i origo.</p><p>Skriv \\(\\vec u\\) och \\(\\vec v\\) i koordinatform.</p><span class=\"fig\"><svg width=\"280\" height=\"260\" viewBox=\"0 0 280 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektor u längs x-axeln till (4,0) och vektor v till (3,3)\"><rect x=\"1\" y=\"1\" width=\"278\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><marker id=\"pilv430\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#315F91\"/></marker><marker id=\"pilv431\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#A6432F\"/></marker><marker id=\"pilv432\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#3F7A55\"/></marker></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"46.0\" y1=\"40.0\" x2=\"46.0\" y2=\"210\"/><line x1=\"80.0\" y1=\"40.0\" x2=\"80.0\" y2=\"210\"/><line x1=\"114.0\" y1=\"40.0\" x2=\"114.0\" y2=\"210\"/><line x1=\"148.0\" y1=\"40.0\" x2=\"148.0\" y2=\"210\"/><line x1=\"182.0\" y1=\"40.0\" x2=\"182.0\" y2=\"210\"/><line x1=\"216.0\" y1=\"40.0\" x2=\"216.0\" y2=\"210\"/><line x1=\"250.0\" y1=\"40.0\" x2=\"250.0\" y2=\"210\"/><line x1=\"46\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\"/><line x1=\"46\" y1=\"176.0\" x2=\"250.0\" y2=\"176.0\"/><line x1=\"46\" y1=\"142.0\" x2=\"250.0\" y2=\"142.0\"/><line x1=\"46\" y1=\"108.0\" x2=\"250.0\" y2=\"108.0\"/><line x1=\"46\" y1=\"74.0\" x2=\"250.0\" y2=\"74.0\"/><line x1=\"46\" y1=\"40.0\" x2=\"250.0\" y2=\"40.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"38\" y1=\"210\" x2=\"264.0\" y2=\"210\"/><line x1=\"46\" y1=\"218\" x2=\"46\" y2=\"30.0\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"46.0\" y=\"230\" text-anchor=\"middle\">0</text><text x=\"80.0\" y=\"230\" text-anchor=\"middle\">1</text><text x=\"114.0\" y=\"230\" text-anchor=\"middle\">2</text><text x=\"148.0\" y=\"230\" text-anchor=\"middle\">3</text><text x=\"182.0\" y=\"230\" text-anchor=\"middle\">4</text><text x=\"216.0\" y=\"230\" text-anchor=\"middle\">5</text><text x=\"250.0\" y=\"230\" text-anchor=\"middle\">6</text><text x=\"37\" y=\"180.0\" text-anchor=\"end\">1</text><text x=\"37\" y=\"146.0\" text-anchor=\"end\">2</text><text x=\"37\" y=\"112.0\" text-anchor=\"end\">3</text><text x=\"37\" y=\"78.0\" text-anchor=\"end\">4</text><text x=\"37\" y=\"44.0\" text-anchor=\"end\">5</text></g><line x1=\"46.0\" y1=\"210.0\" x2=\"182.0\" y2=\"210.0\" stroke=\"#315F91\" stroke-width=\"3\" marker-end=\"url(#pilv430)\"/><text x=\"100.0\" y=\"201.0\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">u</text><line x1=\"46.0\" y1=\"210.0\" x2=\"148.0\" y2=\"108.0\" stroke=\"#A6432F\" stroke-width=\"3\" marker-end=\"url(#pilv431)\"/><text x=\"83.0\" y=\"150.0\" fill=\"#A6432F\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">v</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>\\(\\vec u=(4,0)\\) och \\(\\vec v=(3,3)\\)</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda vektorerna börjar i origo, så spetsarnas koordinater är vektorerna</p><p>\\(\\vec u\\) slutar i (4, 0) och \\(\\vec v\\) i (3, 3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec u=(4,\\ 0)\\) och \\(\\vec v=(3,\\ 3)\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Läs först av spetsarnas koordinater. Längden av \\((3,3)\\) fås med Pythagoras och dess riktning mot x-axeln med tangens.</p>",
+        "ledtrad": "<p>När en vektor börjar i origo har spetsen samma koordinater som vektorn.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Vektor u", "Vektor v"]
+        "svarEtiketter": [
+          "Vektor u",
+          "Vektor v"
+        ]
       },
       {
         "etikett": "b",
         "t": "<p>Figuren visar vektorerna \\(\\vec u\\) och \\(\\vec v\\) med startpunkt i origo.</p><p>Bestäm \\(|\\vec v|\\) exakt.</p><span class=\"fig\"><svg width=\"280\" height=\"260\" viewBox=\"0 0 280 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektor u längs x-axeln till (4,0) och vektor v till (3,3)\"><rect x=\"1\" y=\"1\" width=\"278\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><marker id=\"pilv430\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#315F91\"/></marker><marker id=\"pilv431\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#A6432F\"/></marker><marker id=\"pilv432\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#3F7A55\"/></marker></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"46.0\" y1=\"40.0\" x2=\"46.0\" y2=\"210\"/><line x1=\"80.0\" y1=\"40.0\" x2=\"80.0\" y2=\"210\"/><line x1=\"114.0\" y1=\"40.0\" x2=\"114.0\" y2=\"210\"/><line x1=\"148.0\" y1=\"40.0\" x2=\"148.0\" y2=\"210\"/><line x1=\"182.0\" y1=\"40.0\" x2=\"182.0\" y2=\"210\"/><line x1=\"216.0\" y1=\"40.0\" x2=\"216.0\" y2=\"210\"/><line x1=\"250.0\" y1=\"40.0\" x2=\"250.0\" y2=\"210\"/><line x1=\"46\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\"/><line x1=\"46\" y1=\"176.0\" x2=\"250.0\" y2=\"176.0\"/><line x1=\"46\" y1=\"142.0\" x2=\"250.0\" y2=\"142.0\"/><line x1=\"46\" y1=\"108.0\" x2=\"250.0\" y2=\"108.0\"/><line x1=\"46\" y1=\"74.0\" x2=\"250.0\" y2=\"74.0\"/><line x1=\"46\" y1=\"40.0\" x2=\"250.0\" y2=\"40.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"38\" y1=\"210\" x2=\"264.0\" y2=\"210\"/><line x1=\"46\" y1=\"218\" x2=\"46\" y2=\"30.0\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"46.0\" y=\"230\" text-anchor=\"middle\">0</text><text x=\"80.0\" y=\"230\" text-anchor=\"middle\">1</text><text x=\"114.0\" y=\"230\" text-anchor=\"middle\">2</text><text x=\"148.0\" y=\"230\" text-anchor=\"middle\">3</text><text x=\"182.0\" y=\"230\" text-anchor=\"middle\">4</text><text x=\"216.0\" y=\"230\" text-anchor=\"middle\">5</text><text x=\"250.0\" y=\"230\" text-anchor=\"middle\">6</text><text x=\"37\" y=\"180.0\" text-anchor=\"end\">1</text><text x=\"37\" y=\"146.0\" text-anchor=\"end\">2</text><text x=\"37\" y=\"112.0\" text-anchor=\"end\">3</text><text x=\"37\" y=\"78.0\" text-anchor=\"end\">4</text><text x=\"37\" y=\"44.0\" text-anchor=\"end\">5</text></g><line x1=\"46.0\" y1=\"210.0\" x2=\"182.0\" y2=\"210.0\" stroke=\"#315F91\" stroke-width=\"3\" marker-end=\"url(#pilv430)\"/><text x=\"100.0\" y=\"201.0\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">u</text><line x1=\"46.0\" y1=\"210.0\" x2=\"148.0\" y2=\"108.0\" stroke=\"#A6432F\" stroke-width=\"3\" marker-end=\"url(#pilv431)\"/><text x=\"83.0\" y=\"150.0\" fill=\"#A6432F\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">v</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(|\\vec v|=\\sqrt{3^2+3^2}=\\sqrt{18}=\\)<strong>\\(3\\sqrt2\\)</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden med Pythagoras sats: \\(|\\vec v|=\\sqrt{x^2+y^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&|\\vec v|=\\sqrt{3^2+3^2}=\\sqrt{18}\\\\&=\\sqrt{9\\cdot2}=3\\sqrt2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(|\\vec v|=3\\sqrt2\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Läs först av spetsarnas koordinater. Längden av \\((3,3)\\) fås med Pythagoras och dess riktning mot x-axeln med tangens.</p>",
+        "ledtrad": "<p>Komponenterna 3 och 3 är kateter i en rätvinklig triangel. Förenkla roten.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Figuren visar vektorerna \\(\\vec u\\) och \\(\\vec v\\) med startpunkt i origo.</p><p>Bestäm vinkeln mellan \\(\\vec u\\) och \\(\\vec v\\).</p><span class=\"fig\"><svg width=\"280\" height=\"260\" viewBox=\"0 0 280 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektor u längs x-axeln till (4,0) och vektor v till (3,3)\"><rect x=\"1\" y=\"1\" width=\"278\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><marker id=\"pilv430\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#315F91\"/></marker><marker id=\"pilv431\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#A6432F\"/></marker><marker id=\"pilv432\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#3F7A55\"/></marker></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"46.0\" y1=\"40.0\" x2=\"46.0\" y2=\"210\"/><line x1=\"80.0\" y1=\"40.0\" x2=\"80.0\" y2=\"210\"/><line x1=\"114.0\" y1=\"40.0\" x2=\"114.0\" y2=\"210\"/><line x1=\"148.0\" y1=\"40.0\" x2=\"148.0\" y2=\"210\"/><line x1=\"182.0\" y1=\"40.0\" x2=\"182.0\" y2=\"210\"/><line x1=\"216.0\" y1=\"40.0\" x2=\"216.0\" y2=\"210\"/><line x1=\"250.0\" y1=\"40.0\" x2=\"250.0\" y2=\"210\"/><line x1=\"46\" y1=\"210.0\" x2=\"250.0\" y2=\"210.0\"/><line x1=\"46\" y1=\"176.0\" x2=\"250.0\" y2=\"176.0\"/><line x1=\"46\" y1=\"142.0\" x2=\"250.0\" y2=\"142.0\"/><line x1=\"46\" y1=\"108.0\" x2=\"250.0\" y2=\"108.0\"/><line x1=\"46\" y1=\"74.0\" x2=\"250.0\" y2=\"74.0\"/><line x1=\"46\" y1=\"40.0\" x2=\"250.0\" y2=\"40.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"38\" y1=\"210\" x2=\"264.0\" y2=\"210\"/><line x1=\"46\" y1=\"218\" x2=\"46\" y2=\"30.0\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"46.0\" y=\"230\" text-anchor=\"middle\">0</text><text x=\"80.0\" y=\"230\" text-anchor=\"middle\">1</text><text x=\"114.0\" y=\"230\" text-anchor=\"middle\">2</text><text x=\"148.0\" y=\"230\" text-anchor=\"middle\">3</text><text x=\"182.0\" y=\"230\" text-anchor=\"middle\">4</text><text x=\"216.0\" y=\"230\" text-anchor=\"middle\">5</text><text x=\"250.0\" y=\"230\" text-anchor=\"middle\">6</text><text x=\"37\" y=\"180.0\" text-anchor=\"end\">1</text><text x=\"37\" y=\"146.0\" text-anchor=\"end\">2</text><text x=\"37\" y=\"112.0\" text-anchor=\"end\">3</text><text x=\"37\" y=\"78.0\" text-anchor=\"end\">4</text><text x=\"37\" y=\"44.0\" text-anchor=\"end\">5</text></g><line x1=\"46.0\" y1=\"210.0\" x2=\"182.0\" y2=\"210.0\" stroke=\"#315F91\" stroke-width=\"3\" marker-end=\"url(#pilv430)\"/><text x=\"100.0\" y=\"201.0\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">u</text><line x1=\"46.0\" y1=\"210.0\" x2=\"148.0\" y2=\"108.0\" stroke=\"#A6432F\" stroke-width=\"3\" marker-end=\"url(#pilv431)\"/><text x=\"83.0\" y=\"150.0\" fill=\"#A6432F\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">v</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\vec u\\) pekar längs positiva \\(x\\)-axeln.</p></li><li><p>För \\(\\vec v\\) gäller \\(\\tan \\vec w=\\frac33=1\\), alltså \\(\\vec w=45^\\circ\\).</p></li></ol><p class=\"facit-svar\"><strong>Vinkeln mellan vektorerna är \\(45^\\circ\\).</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\vec u\\) pekar längs positiva x-axeln</p><p>Vinkeln mellan vektorerna är vinkeln \\(\\alpha\\) mellan \\(\\vec v\\) och x-axeln.</p></li><li><p class=\"facit-rubrik\">Kateterna 3 och 3: \\(\\tan\\alpha=\\frac{3}{3}=1\\)</p><div class=\"facit-matte\">\\[\\alpha=\\tan^{-1}1=45^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45°</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Läs först av spetsarnas koordinater. Längden av \\((3,3)\\) fås med Pythagoras och dess riktning mot x-axeln med tangens.</p>",
+        "ledtrad": "<p>\\(\\vec u\\) ligger längs x-axeln. Vilken vinkel bildar \\(\\vec v\\) med x-axeln?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.92",
@@ -84436,7 +84445,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En robot går 7 m österut och 2 m söderut. Skriv förflyttningen som en vektor i ett koordinatsystem där x-axeln pekar österut och y-axeln norrut. En längdenhet motsvarar en meter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Öster ger positiv x-komponent och söder negativ y-komponent</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((7,\\ -2)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj tecken efter riktningen</p><p>Öster är positiv x-riktning, så 7 m österut ger x-komponenten 7. Norr är positiv y-riktning, så 2 m söderut ger y-komponenten −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((7,\\ −2)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -84454,7 +84463,7 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "vektor",
-    "ledtrad": "<p>Öster är positiv x-riktning och söder negativ y-riktning.</p>",
+    "ledtrad": "<p>Vilken av riktningarna är negativ: öster eller söder?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -84462,7 +84471,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.93",
@@ -84473,8 +84483,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En punkt \\(A=(3,-2)\\) förflyttas med vektorn \\(\\vec u=(5,4)\\) till punkten \\(B\\).</p><div class=\"fig smal\"><svg width=\"344\" height=\"302\" viewBox=\"0 0 344 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"277.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"277.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"277.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"319.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"319.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"327.0\" y2=\"235.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 235.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"226.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"232.0\" x2=\"109.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"232.0\" x2=\"151.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"232.0\" x2=\"193.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"232.0\" x2=\"235.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"232.0\" x2=\"277.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"67.0\" x2=\"70.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"67.0\" y1=\"235.0\" x2=\"267.6\" y2=\"74.5\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M277.0 67.0 L271.4 79.2 L263.9 69.8 Z\" fill=\"#d9822b\"/><text x=\"162.0\" y=\"143.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M156.0 127.5 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div><p>a) Bestäm koordinaterna för \\(B\\).<br>b) Punkten \\(C\\) ligger så att \\(\\vec{BC}=-2\\vec u\\). Bestäm \\(C\\).<br>c) Visa att \\(A\\), \\(B\\) och \\(C\\) ligger på samma räta linje.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(B=(3+5,\\ -2+4)=\\)<strong>\\((8,2)\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(-2\\vec u=(-10,-8)\\), alltså \\(C=(8-10,\\ 2-8)=\\)<strong>\\((-2,-6)\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\vec{AB}=\\vec u=(5,4)\\) och \\(\\vec{AC}=(-2-3,\\ -6-(-2))=(-5,-4)\\).</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(\\vec{AC}=-1\\cdot\\vec{AB}\\) är vektorerna parallella.</p></li><li><p>Två vektorer som utgår från samma punkt \\(A\\) och är parallella pekar längs samma linje.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Alltså ligger \\(A\\), \\(B\\) och \\(C\\) på en och samma räta linje.</strong></p></div>",
+    "t": "<p>En punkt \\(A=(3,-2)\\) förflyttas med vektorn \\(\\vec u=(5,4)\\) till punkten \\(B\\).</p><div class=\"fig smal\"><svg width=\"344\" height=\"302\" viewBox=\"0 0 344 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"277.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"277.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"277.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"319.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"319.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"327.0\" y2=\"235.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 235.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"226.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"232.0\" x2=\"109.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"232.0\" x2=\"151.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"232.0\" x2=\"193.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"232.0\" x2=\"235.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"232.0\" x2=\"277.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"67.0\" x2=\"70.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"67.0\" y1=\"235.0\" x2=\"267.6\" y2=\"74.5\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M277.0 67.0 L271.4 79.2 L263.9 69.8 Z\" fill=\"#d9822b\"/><text x=\"162.0\" y=\"143.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M156.0 127.5 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div><p>a) Bestäm koordinaterna för \\(B\\).<br>b) Punkten \\(C\\) ligger så att \\(\\overrightarrow{BC}=-2\\vec u\\). Bestäm \\(C\\).<br>c) Visa att \\(A\\), \\(B\\) och \\(C\\) ligger på samma räta linje.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[B=(3+5,\\ -2+4)=(8,\\ 2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((8,\\ 2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera vektorn med \\(-2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-2\\vec u=(-2\\cdot5,\\ -2\\cdot4)\\\\&=(-10,\\ -8)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Gå från B med den nya vektorn</p><div class=\"facit-matte\">\\[C=(8-10,\\ 2-8)=(-2,\\ -6)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−2,\\ −6)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm två vektorer som börjar i A</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{AB}=(8-3,\\ 2-(-2))=(5,\\ 4)\\\\&\\overrightarrow{AC}=(-2-3,\\ -6-(-2))\\\\&=(-5,\\ -4)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\overrightarrow{AC}=-1\\cdot\\overrightarrow{AB}\\), alltså är vektorerna parallella</p><p>Båda vektorerna utgår från A och är parallella, så de ligger längs samma linje genom A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B och C ligger på samma räta linje.</p></div></div></div></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": true,
@@ -84515,37 +84525,38 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En punkt \\(A=(3,-2)\\) förflyttas med vektorn \\(\\vec u=(5,4)\\) till punkten \\(B\\).</p><div class=\"fig smal\"><svg width=\"344\" height=\"302\" viewBox=\"0 0 344 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"277.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"277.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"277.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"319.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"319.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"327.0\" y2=\"235.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 235.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"226.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"232.0\" x2=\"109.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"232.0\" x2=\"151.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"232.0\" x2=\"193.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"232.0\" x2=\"235.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"232.0\" x2=\"277.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"67.0\" x2=\"70.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"67.0\" y1=\"235.0\" x2=\"267.6\" y2=\"74.5\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M277.0 67.0 L271.4 79.2 L263.9 69.8 Z\" fill=\"#d9822b\"/><text x=\"162.0\" y=\"143.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M156.0 127.5 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div><p>Bestäm koordinaterna för \\(B\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(B=(3+5,\\ -2+4)=\\)<strong>\\((8,2)\\)</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[B=(3+5,\\ -2+4)=(8,\\ 2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((8,\\ 2)\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I a adderar du \\(\\vec u\\) till A. I b adderar du \\(-2\\vec u\\) till B. För c jämför du vektorer från samma startpunkt.</p>",
+        "ledtrad": "<p>Lägg till vektorns komponenter till A:s koordinater.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En punkt \\(A=(3,-2)\\) förflyttas med vektorn \\(\\vec u=(5,4)\\) till punkten \\(B\\).</p><div class=\"fig smal\"><svg width=\"344\" height=\"302\" viewBox=\"0 0 344 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"277.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"277.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"277.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"319.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"319.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"327.0\" y2=\"235.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 235.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"226.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"232.0\" x2=\"109.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"232.0\" x2=\"151.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"232.0\" x2=\"193.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"232.0\" x2=\"235.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"232.0\" x2=\"277.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"67.0\" x2=\"70.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"67.0\" y1=\"235.0\" x2=\"267.6\" y2=\"74.5\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M277.0 67.0 L271.4 79.2 L263.9 69.8 Z\" fill=\"#d9822b\"/><text x=\"162.0\" y=\"143.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M156.0 127.5 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div><p>Punkten \\(C\\) ligger så att \\(\\vec{BC}=-2\\vec u\\). Bestäm \\(C\\).</p><p><em>Du kan använda \\(B=(8,2)\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(-2\\vec u=(-10,-8)\\), alltså \\(C=(8-10,\\ 2-8)=\\)<strong>\\((-2,-6)\\)</strong></p></li></ol></div>",
+        "t": "<p>En punkt \\(A=(3,-2)\\) förflyttas med vektorn \\(\\vec u=(5,4)\\) till punkten \\(B\\).</p><div class=\"fig smal\"><svg width=\"344\" height=\"302\" viewBox=\"0 0 344 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"277.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"277.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"277.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"319.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"319.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"327.0\" y2=\"235.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 235.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"226.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"232.0\" x2=\"109.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"232.0\" x2=\"151.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"232.0\" x2=\"193.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"232.0\" x2=\"235.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"232.0\" x2=\"277.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"67.0\" x2=\"70.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"67.0\" y1=\"235.0\" x2=\"267.6\" y2=\"74.5\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M277.0 67.0 L271.4 79.2 L263.9 69.8 Z\" fill=\"#d9822b\"/><text x=\"162.0\" y=\"143.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M156.0 127.5 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div><p>Punkten \\(C\\) ligger så att \\(\\overrightarrow{BC}=-2\\vec u\\). Bestäm \\(C\\).</p><p><em>Du kan använda \\(B=(8,2)\\).</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera vektorn med \\(-2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&-2\\vec u=(-2\\cdot5,\\ -2\\cdot4)\\\\&=(-10,\\ -8)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Gå från B med den nya vektorn</p><div class=\"facit-matte\">\\[C=(8-10,\\ 2-8)=(-2,\\ -6)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−2,\\ −6)\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I a adderar du \\(\\vec u\\) till A. I b adderar du \\(-2\\vec u\\) till B. För c jämför du vektorer från samma startpunkt.</p>",
+        "ledtrad": "<p>Beräkna först \\(-2\\vec u\\). Åt vilket håll pekar den jämfört med \\(\\vec u\\)?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>En punkt \\(A=(3,-2)\\) förflyttas med vektorn \\(\\vec u=(5,4)\\) till punkten \\(B\\).</p><div class=\"fig smal\"><svg width=\"344\" height=\"302\" viewBox=\"0 0 344 302\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektorerna ritade från origo i ett koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"342\" height=\"300\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"25.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"109.0\" y1=\"277.0\" x2=\"109.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"151.0\" y1=\"277.0\" x2=\"151.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"193.0\" y1=\"277.0\" x2=\"193.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"235.0\" y1=\"277.0\" x2=\"235.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"277.0\" y1=\"277.0\" x2=\"277.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"319.0\" y1=\"277.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"277.0\" x2=\"319.0\" y2=\"277.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"319.0\" y2=\"235.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"193.0\" x2=\"319.0\" y2=\"193.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"151.0\" x2=\"319.0\" y2=\"151.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"109.0\" x2=\"319.0\" y2=\"109.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"67.0\" x2=\"319.0\" y2=\"67.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"25.0\" x2=\"319.0\" y2=\"25.0\" stroke=\"#e8eaee\"/><line x1=\"25.0\" y1=\"235.0\" x2=\"327.0\" y2=\"235.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M333.0 235.0 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><line x1=\"67.0\" y1=\"277.0\" x2=\"67.0\" y2=\"17.0\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M67.0 11.0 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"65.0\" y=\"0\" font-size=\"0\"></text><text x=\"323.0\" y=\"226.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">x</text><text x=\"76.0\" y=\"23.0\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\">y</text><line x1=\"109.0\" y1=\"232.0\" x2=\"109.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"109.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"151.0\" y1=\"232.0\" x2=\"151.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"151.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"193.0\" y1=\"232.0\" x2=\"193.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"193.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"235.0\" y1=\"232.0\" x2=\"235.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"235.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"277.0\" y1=\"232.0\" x2=\"277.0\" y2=\"238.0\" stroke=\"#24262b\"/><text x=\"277.0\" y=\"250.0\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">5</text><line x1=\"64.0\" y1=\"193.0\" x2=\"70.0\" y2=\"193.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"197.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">1</text><line x1=\"64.0\" y1=\"151.0\" x2=\"70.0\" y2=\"151.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"155.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">2</text><line x1=\"64.0\" y1=\"109.0\" x2=\"70.0\" y2=\"109.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"113.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">3</text><line x1=\"64.0\" y1=\"67.0\" x2=\"70.0\" y2=\"67.0\" stroke=\"#24262b\"/><text x=\"61.0\" y=\"71.0\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"11\" fill=\"#5b6270\">4</text><line x1=\"67.0\" y1=\"235.0\" x2=\"267.6\" y2=\"74.5\" stroke=\"#d9822b\" stroke-width=\"3\"/><path d=\"M277.0 67.0 L271.4 79.2 L263.9 69.8 Z\" fill=\"#d9822b\"/><text x=\"162.0\" y=\"143.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"17\" font-style=\"italic\" font-weight=\"600\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">u</text><path d=\"M156.0 127.5 h11 m-3 -3 l3 3 l-3 3\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"1.4\"/></svg></div><p>Visa att \\(A\\), \\(B\\) och \\(C\\) ligger på samma räta linje.</p><p><em>Du kan använda \\(B=(8,2)\\) och \\(C=(-2,-6)\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\vec{AB}=\\vec u=(5,4)\\) och \\(\\vec{AC}=(-2-3,\\ -6-(-2))=(-5,-4)\\).</p></li><li><p>Eftersom \\(\\vec{AC}=-1\\cdot\\vec{AB}\\) är vektorerna parallella.</p></li><li><p>Två vektorer som utgår från samma punkt \\(A\\) och är parallella pekar längs samma linje.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm två vektorer som börjar i A</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{AB}=(8-3,\\ 2-(-2))=(5,\\ 4)\\\\&\\overrightarrow{AC}=(-2-3,\\ -6-(-2))\\\\&=(-5,\\ -4)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\overrightarrow{AC}=-1\\cdot\\overrightarrow{AB}\\), alltså är vektorerna parallella</p><p>Båda vektorerna utgår från A och är parallella, så de ligger längs samma linje genom A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A, B och C ligger på samma räta linje.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I a adderar du \\(\\vec u\\) till A. I b adderar du \\(-2\\vec u\\) till B. För c jämför du vektorer från samma startpunkt.</p>",
+        "ledtrad": "<p>Bestäm \\(\\overrightarrow{AB}\\) och \\(\\overrightarrow{AC}\\). Är den ena ett tal gånger den andra?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.94",
@@ -84557,7 +84568,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>\\(\\vec v=(4,-6)\\). Skriv en vektor med samma längd men motsatt riktning.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med ett tal: \\(k(x,y)=(kx,ky)\\)</p><p>Motsatt riktning fås med faktorn −1.</p><div class=\"facit-matte\">\\[-1\\cdot(4,\\ -6)=(-4,\\ 6)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-4,\\ 6)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatt riktning: multiplicera med \\(-1\\)</p><div class=\"facit-matte\">\\[-1\\cdot(4,\\ -6)=(-4,\\ 6)\\]</div></li><li><p class=\"facit-rubrik\">Längden ändras inte</p><p>Båda komponenterna byter tecken men behåller sitt belopp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−4,\\ 6)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -84574,7 +84585,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Byt tecken på båda komponenterna.</p>",
+    "ledtrad": "<p>Tänk dig en förflyttning. Hur ser förflyttningen ut om du går samma väg tillbaka?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -84583,7 +84594,8 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "svarFormat": "vektor"
+    "svarFormat": "vektor",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.95",
@@ -84595,7 +84607,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>På en karta beskrivs en orienterares tre första förflyttningar av \\((5,2)\\), \\((-1,4)\\) och \\((-6,-3)\\). Vilken vektor beskriver vägen från den sista punkten rakt tillbaka till start?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>De tre första förflyttningarna summerar till</p><div class=\"facit-matte\">\\[(5,2)+(-1,4)+(-6,-3)=(-2,3)\\].</div></div></li><li><p>För att komma tillbaka krävs motsatt vektor: \\((2,-3)\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop de tre förflyttningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&(5,\\ 2)+(-1,\\ 4)+(-6,\\ -3)\\\\&=(5-1-6,\\ 2+4-3)\\\\&=(-2,\\ 3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Vägen tillbaka är den motsatta vektorn</p><div class=\"facit-matte\">\\[-(-2,\\ 3)=(2,\\ -3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((2,\\ −3)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": true,
@@ -84614,7 +84626,7 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "vektor",
-    "ledtrad": "<p>Summera först de tre givna vektorerna. Returvektorn är summans motsats.</p>",
+    "ledtrad": "<p>Var står orienteraren efter de tre förflyttningarna, räknat från start?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -84625,7 +84637,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.96",
@@ -84637,7 +84650,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Skriv vektorn i koordinatform.</p><p>a) Från \\(A=(1,3)\\) till \\(B=(6,5)\\)<br>b) Från \\(A=(-2,4)\\) till \\(B=(3,-1)\\)<br>c) Från origo till \\(B=(-4,7)\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Vektorn från \\(A\\) till \\(B\\) fås som \\(\\vec{AB}=(x_B-x_A,\\ y_B-y_A)\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\((6-1,\\ 5-3)=\\)<strong>\\((5,2)\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\((3-(-2),\\ -1-4)=\\)<strong>\\((5,-5)\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\((-4,7)\\)</strong></p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[(6-1,\\ 5-3)=(5,\\ 2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra startpunkten från slutpunkten, en komponent i taget</p><div class=\"facit-matte\">\\[\\begin{aligned}&(3-(-2),\\ -1-4)\\\\&=(5,\\ -5)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ −5)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från origo är startpunkten (0, 0)</p><div class=\"facit-matte\">\\[(-4-0,\\ 7-0)=(-4,\\ 7)\\]</div><p>Vektorn har samma koordinater som punkten B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−4,\\ 7)\\)</p></div></div></div></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -84663,24 +84676,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Skriv vektorn i koordinatform.</p><div class=\"spel-en-del\">Från \\(A=(1,3)\\) till \\(B=(6,5)\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar:</strong> (5,2)</p></div>",
-        "ledtrad": "<p>Arbeta komponentvis. En vektor från A till B fås som \\(B-A\\), och längden fås med Pythagoras på komponenterna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[(6-1,\\ 5-3)=(5,\\ 2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 2)\\)</p></div>",
+        "ledtrad": "<p>Hur långt är det från A till B i x-led och i y-led?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Skriv vektorn i koordinatform.</p><div class=\"spel-en-del\">Från \\(A=(-2,4)\\) till \\(B=(3,-1)\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar:</strong> (5,-5)</p></div>",
-        "ledtrad": "<p>Arbeta komponentvis. En vektor från A till B fås som \\(B-A\\), och längden fås med Pythagoras på komponenterna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dra startpunkten från slutpunkten, en komponent i taget</p><div class=\"facit-matte\">\\[\\begin{aligned}&(3-(-2),\\ -1-4)\\\\&=(5,\\ -5)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ −5)\\)</p></div>",
+        "ledtrad": "<p>Var noga med tecknen när du räknar \\(3-(-2)\\) och \\(-1-4\\).</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Skriv vektorn i koordinatform.</p><div class=\"spel-en-del\">Från origo till \\(B=(-4,7)\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar:</strong> (-4,7)</p></div>",
-        "ledtrad": "<p>Arbeta komponentvis. En vektor från A till B fås som \\(B-A\\), och längden fås med Pythagoras på komponenterna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från origo är startpunkten (0, 0)</p><div class=\"facit-matte\">\\[(-4-0,\\ 7-0)=(-4,\\ 7)\\]</div><p>Vektorn har samma koordinater som punkten B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−4,\\ 7)\\)</p></div>",
+        "ledtrad": "<p>Vilka koordinater har origo?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -84691,7 +84704,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.97",
@@ -84703,7 +84717,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Punkterna är \\(A=(a_1,a_2)\\) och \\(B=(b_1,b_2)\\).</p><p>Använd vektorer för att bestämma koordinaterna för mittpunkten \\(M\\) på sträckan \\(AB\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Vektorn från \\(A\\) till \\(B\\) är</p></li><li><p>\\[\\overrightarrow{AB}=(b_1-a_1,\\ b_2-a_2).\\]</p></li><li><p>Från \\(A\\) till mittpunkten går man halva denna vektor:</p></li><li><p>\\[M=(a_1,a_2)+\\frac12(b_1-a_1,\\ b_2-a_2).\\]</p></li><li><p>Förenkla koordinaterna:</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\[M=\\left(\\frac{a_1+b_1}{2},\\frac{a_2+b_2}{2}\\right).\\]</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(b_1-a_1,\\ b_2-a_2)\\)</p><p>Mittpunkten M ligger halvvägs längs den här vektorn, räknat från A.</p></li><li><p class=\"facit-rubrik\">Gå från A halva vektorn: \\(M=A+\\frac12\\overrightarrow{AB}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&M=\\left(a_1+\\frac{b_1-a_1}{2},\\right.\\\\&\\left.\\quad a_2+\\frac{b_2-a_2}{2}\\right)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skriv varje koordinat på ett gemensamt bråkstreck</p><div class=\"facit-matte\">\\[\\begin{aligned}&a_1+\\frac{b_1-a_1}{2}=\\frac{2a_1+b_1-a_1}{2}\\\\&=\\frac{a_1+b_1}{2}\\end{aligned}\\]</div><p>På samma sätt blir y-koordinaten \\(\\dfrac{a_2+b_2}{2}\\).</p></li><li><p class=\"facit-rubrik\">Kontroll med tal</p><p>A = (1, 2) och B = (5, 8) ger M = (3, 5), som ligger mitt emellan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M=\\left(\\dfrac{a_1+b_1}{2},\\ \\dfrac{a_2+b_2}{2}\\right)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -84718,7 +84732,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Gå från A halvvägs längs \\(\\overrightarrow{AB}\\). Förenkla sedan varje koordinat för sig.</p>",
     "traningsniva": 5,
     "arbetsinsats": 2,
-    "spel": false
+    "spel": false,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.98",
@@ -84729,8 +84744,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du går 5 steg åt höger och 2 steg nedåt i ett rutnät. Skriv förflyttningen som en vektor.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fem steg åt höger ger x-komponenten 5 och två steg nedåt ger y-komponenten −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,-2)\\).</p></div>",
+    "t": "<p>I ett datorspel flyttar du en figur 5 rutor åt höger och 2 rutor nedåt. Skriv förflyttningen som en vektor.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höger är positiv x-riktning och nedåt negativ y-riktning</p><p>5 rutor åt höger ger x-komponenten 5 och 2 rutor nedåt ger y-komponenten −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ −2)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -84748,7 +84763,7 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "vektor",
-    "ledtrad": "<p>Höger ger positiv x-komponent och nedåt negativ y-komponent.</p>",
+    "ledtrad": "<p>Vilken komponent blir negativ när figuren rör sig nedåt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -84756,7 +84771,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.99",
@@ -84768,7 +84784,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Figuren visar tre vektorer.</p><span class=\"fig\"><svg width=\"420\" height=\"330\" viewBox=\"0 0 420 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem med numrerat rutnät och vektorer\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"282.0\" x2=\"48.0\" y2=\"48.0\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><line x1=\"94.3\" y1=\"282.0\" x2=\"94.3\" y2=\"48.0\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"94.3\" y=\"300.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"140.6\" y1=\"282.0\" x2=\"140.6\" y2=\"48.0\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"140.6\" y=\"300.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"186.9\" y1=\"282.0\" x2=\"186.9\" y2=\"48.0\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"186.9\" y=\"300.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"233.1\" y1=\"282.0\" x2=\"233.1\" y2=\"48.0\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"233.1\" y=\"300.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"279.4\" y1=\"282.0\" x2=\"279.4\" y2=\"48.0\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"279.4\" y=\"300.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"325.7\" y1=\"282.0\" x2=\"325.7\" y2=\"48.0\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"325.7\" y=\"300.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"372.0\" y1=\"282.0\" x2=\"372.0\" y2=\"48.0\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"372.0\" y=\"300.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"48.0\" y1=\"282.0\" x2=\"372.0\" y2=\"282.0\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><line x1=\"48.0\" y1=\"248.6\" x2=\"372.0\" y2=\"248.6\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"38.0\" y=\"252.6\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48.0\" y1=\"215.1\" x2=\"372.0\" y2=\"215.1\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"38.0\" y=\"219.1\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48.0\" y1=\"181.7\" x2=\"372.0\" y2=\"181.7\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"38.0\" y=\"185.7\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48.0\" y1=\"148.3\" x2=\"372.0\" y2=\"148.3\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"38.0\" y=\"152.3\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48.0\" y1=\"114.9\" x2=\"372.0\" y2=\"114.9\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"38.0\" y=\"118.9\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"48.0\" y1=\"81.4\" x2=\"372.0\" y2=\"81.4\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"38.0\" y=\"85.4\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"48.0\" y1=\"48.0\" x2=\"372.0\" y2=\"48.0\" stroke=\"#DFE6EC\" stroke-width=\"1\"/><text x=\"38.0\" y=\"52.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"48.0\" y1=\"282.0\" x2=\"372.0\" y2=\"282.0\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"48.0\" y1=\"282.0\" x2=\"48.0\" y2=\"48.0\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"40.0\" y=\"299.0\" font-family=\"monospace\" font-size=\"13.5\">0</text><line x1=\"94.3\" y1=\"248.6\" x2=\"233.1\" y2=\"215.1\" stroke=\"#B43123\" stroke-width=\"3\"/><polygon points=\"233.1,215.1 225.9,222.0 223.6,212.3\" fill=\"#B43123\"/><text x=\"169.7\" y=\"224.9\" font-family=\"monospace\" font-size=\"18\">a</text><line x1=\"94.3\" y1=\"148.3\" x2=\"279.4\" y2=\"81.4\" stroke=\"#B43123\" stroke-width=\"3\"/><polygon points=\"279.4,81.4 273.0,89.1 269.6,79.7\" fill=\"#B43123\"/><text x=\"192.9\" y=\"107.9\" font-family=\"monospace\" font-size=\"18\">b</text><line x1=\"325.7\" y1=\"114.9\" x2=\"233.1\" y2=\"181.7\" stroke=\"#B43123\" stroke-width=\"3\"/><polygon points=\"233.1,181.7 237.2,172.6 243.1,180.7\" fill=\"#B43123\"/><text x=\"285.4\" y=\"141.3\" font-family=\"monospace\" font-size=\"18\">c</text></svg></span><p>a) Bestäm koordinaterna för \\(\\vec a\\).<br>b) Bestäm koordinaterna för \\(\\vec c\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Räkna stegen från start till spets</p><p>3 steg åt höger och 1 steg upp.</p></li><li><p class=\"facit-rubrik\">b) Räkna stegen från start till spets</p><p>2 steg åt vänster och 2 steg ned.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\((3,\\ 1)\\) b) \\((-2,\\ -2)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna rutor från början till spetsen på \\(\\vec a\\)</p><p>Vektorn går 3 rutor åt höger och 1 ruta uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ 1)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna rutor från början till spetsen på \\(\\vec c\\)</p><p>Vektorn går 2 rutor åt vänster och 2 rutor nedåt. Vänster och nedåt ger negativa komponenter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−2,\\ −2)\\)</p></div></div></div></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -84793,16 +84809,16 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Figuren visar tre vektorer.</p><span class=\"fig\"><svg aria-label=\"koordinatsystem med numrerat rutnät och vektorer\" height=\"330\" role=\"img\" viewBox=\"0 0 420 330\" width=\"420\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"328\" rx=\"10\" stroke=\"#E4E3E6\" width=\"418\" x=\"1\" y=\"1\"></rect><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"48.0\" y1=\"282.0\" y2=\"48.0\"></line><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"94.3\" x2=\"94.3\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"94.3\" y=\"300.0\">1</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"140.6\" x2=\"140.6\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"140.6\" y=\"300.0\">2</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"186.9\" x2=\"186.9\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"186.9\" y=\"300.0\">3</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"233.1\" x2=\"233.1\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"233.1\" y=\"300.0\">4</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"279.4\" x2=\"279.4\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"279.4\" y=\"300.0\">5</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"325.7\" x2=\"325.7\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"325.7\" y=\"300.0\">6</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"372.0\" x2=\"372.0\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"372.0\" y=\"300.0\">7</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"282.0\" y2=\"282.0\"></line><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"248.6\" y2=\"248.6\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"252.6\">1</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"215.1\" y2=\"215.1\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"219.1\">2</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"181.7\" y2=\"181.7\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"185.7\">3</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"148.3\" y2=\"148.3\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"152.3\">4</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"114.9\" y2=\"114.9\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"118.9\">5</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"81.4\" y2=\"81.4\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"85.4\">6</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"48.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"52.0\">7</text><line stroke=\"#2B2527\" stroke-width=\"2\" x1=\"48.0\" x2=\"372.0\" y1=\"282.0\" y2=\"282.0\"></line><line stroke=\"#2B2527\" stroke-width=\"2\" x1=\"48.0\" x2=\"48.0\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" x=\"40.0\" y=\"299.0\">0</text><line stroke=\"#B43123\" stroke-width=\"3\" x1=\"94.3\" x2=\"233.1\" y1=\"248.6\" y2=\"215.1\"></line><polygon fill=\"#B43123\" points=\"233.1,215.1 225.9,222.0 223.6,212.3\"></polygon><text font-family=\"monospace\" font-size=\"18\" x=\"169.7\" y=\"224.9\">a</text><line stroke=\"#B43123\" stroke-width=\"3\" x1=\"94.3\" x2=\"279.4\" y1=\"148.3\" y2=\"81.4\"></line><polygon fill=\"#B43123\" points=\"279.4,81.4 273.0,89.1 269.6,79.7\"></polygon><text font-family=\"monospace\" font-size=\"18\" x=\"192.9\" y=\"107.9\">b</text><line stroke=\"#B43123\" stroke-width=\"3\" x1=\"325.7\" x2=\"233.1\" y1=\"114.9\" y2=\"181.7\"></line><polygon fill=\"#B43123\" points=\"233.1,181.7 237.2,172.6 243.1,180.7\"></polygon><text font-family=\"monospace\" font-size=\"18\" x=\"285.4\" y=\"141.3\">c</text></svg></span><div class=\"spel-en-del\">Bestäm koordinaterna för \\(\\vec a\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna stegen från start till spets</p><p>3 steg åt höger och 1 steg upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ 1)\\)</p></div>",
-        "ledtrad": "<p>Skriv vektorn i koordinatform och använd vektorreglerna på formelbladet. Arbeta med \\(x\\)-komponenten och \\(y\\)-komponenten var för sig.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna rutor från början till spetsen på \\(\\vec a\\)</p><p>Vektorn går 3 rutor åt höger och 1 ruta uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ 1)\\)</p></div>",
+        "ledtrad": "<p>Börja där \\(\\vec a\\) börjar. Hur många rutor går den åt höger och uppåt?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Figuren visar tre vektorer.</p><span class=\"fig\"><svg aria-label=\"koordinatsystem med numrerat rutnät och vektorer\" height=\"330\" role=\"img\" viewBox=\"0 0 420 330\" width=\"420\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"328\" rx=\"10\" stroke=\"#E4E3E6\" width=\"418\" x=\"1\" y=\"1\"></rect><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"48.0\" y1=\"282.0\" y2=\"48.0\"></line><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"94.3\" x2=\"94.3\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"94.3\" y=\"300.0\">1</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"140.6\" x2=\"140.6\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"140.6\" y=\"300.0\">2</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"186.9\" x2=\"186.9\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"186.9\" y=\"300.0\">3</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"233.1\" x2=\"233.1\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"233.1\" y=\"300.0\">4</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"279.4\" x2=\"279.4\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"279.4\" y=\"300.0\">5</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"325.7\" x2=\"325.7\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"325.7\" y=\"300.0\">6</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"372.0\" x2=\"372.0\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"middle\" x=\"372.0\" y=\"300.0\">7</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"282.0\" y2=\"282.0\"></line><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"248.6\" y2=\"248.6\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"252.6\">1</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"215.1\" y2=\"215.1\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"219.1\">2</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"181.7\" y2=\"181.7\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"185.7\">3</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"148.3\" y2=\"148.3\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"152.3\">4</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"114.9\" y2=\"114.9\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"118.9\">5</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"81.4\" y2=\"81.4\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"85.4\">6</text><line stroke=\"#DFE6EC\" stroke-width=\"1\" x1=\"48.0\" x2=\"372.0\" y1=\"48.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" text-anchor=\"end\" x=\"38.0\" y=\"52.0\">7</text><line stroke=\"#2B2527\" stroke-width=\"2\" x1=\"48.0\" x2=\"372.0\" y1=\"282.0\" y2=\"282.0\"></line><line stroke=\"#2B2527\" stroke-width=\"2\" x1=\"48.0\" x2=\"48.0\" y1=\"282.0\" y2=\"48.0\"></line><text font-family=\"monospace\" font-size=\"13.5\" x=\"40.0\" y=\"299.0\">0</text><line stroke=\"#B43123\" stroke-width=\"3\" x1=\"94.3\" x2=\"233.1\" y1=\"248.6\" y2=\"215.1\"></line><polygon fill=\"#B43123\" points=\"233.1,215.1 225.9,222.0 223.6,212.3\"></polygon><text font-family=\"monospace\" font-size=\"18\" x=\"169.7\" y=\"224.9\">a</text><line stroke=\"#B43123\" stroke-width=\"3\" x1=\"94.3\" x2=\"279.4\" y1=\"148.3\" y2=\"81.4\"></line><polygon fill=\"#B43123\" points=\"279.4,81.4 273.0,89.1 269.6,79.7\"></polygon><text font-family=\"monospace\" font-size=\"18\" x=\"192.9\" y=\"107.9\">b</text><line stroke=\"#B43123\" stroke-width=\"3\" x1=\"325.7\" x2=\"233.1\" y1=\"114.9\" y2=\"181.7\"></line><polygon fill=\"#B43123\" points=\"233.1,181.7 237.2,172.6 243.1,180.7\"></polygon><text font-family=\"monospace\" font-size=\"18\" x=\"285.4\" y=\"141.3\">c</text></svg></span><div class=\"spel-en-del\">Bestäm koordinaterna för \\(\\vec c\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna stegen från start till spets</p><p>2 steg åt vänster och 2 steg ned.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-2,\\ -2)\\)</p></div>",
-        "ledtrad": "<p>Skriv vektorn i koordinatform och använd vektorreglerna på formelbladet. Arbeta med \\(x\\)-komponenten och \\(y\\)-komponenten var för sig.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna rutor från början till spetsen på \\(\\vec c\\)</p><p>Vektorn går 2 rutor åt vänster och 2 rutor nedåt. Vänster och nedåt ger negativa komponenter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−2,\\ −2)\\)</p></div>",
+        "ledtrad": "<p>Åt vilka håll går \\(\\vec c\\)? Vilka komponenter blir negativa?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -84810,7 +84826,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Läs varje vektors horisontella och vertikala förflyttning från svans till spets.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.100",
@@ -84822,7 +84839,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar vektorn \\(\\vec v\\). Skriv den i koordinatform.</p><span class=\"fig smal\"><svg width=\"360\" height=\"240\" viewBox=\"0 0 360 240\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\">\n<rect x=\"1\" y=\"1\" width=\"358\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"35\" y1=\"185\" x2=\"330\" y2=\"185\" stroke=\"#2B2527\" stroke-width=\"1.7\"/>\n<line x1=\"70\" y1=\"210\" x2=\"70\" y2=\"30\" stroke=\"#2B2527\" stroke-width=\"1.7\"/>\n<line x1=\"42\" y1=\"182\" x2=\"42\" y2=\"188\" stroke=\"#8A858E\"/>\n<line x1=\"70\" y1=\"182\" x2=\"70\" y2=\"188\" stroke=\"#8A858E\"/>\n<text x=\"70\" y=\"201\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">0</text>\n<line x1=\"98\" y1=\"182\" x2=\"98\" y2=\"188\" stroke=\"#8A858E\"/>\n<text x=\"98\" y=\"201\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">1</text>\n<line x1=\"126\" y1=\"182\" x2=\"126\" y2=\"188\" stroke=\"#8A858E\"/>\n<text x=\"126\" y=\"201\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">2</text>\n<line x1=\"154\" y1=\"182\" x2=\"154\" y2=\"188\" stroke=\"#8A858E\"/>\n<text x=\"154\" y=\"201\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">3</text>\n<line x1=\"182\" y1=\"182\" x2=\"182\" y2=\"188\" stroke=\"#8A858E\"/>\n<text x=\"182\" y=\"201\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">4</text>\n<line x1=\"210\" y1=\"182\" x2=\"210\" y2=\"188\" stroke=\"#8A858E\"/>\n<text x=\"210\" y=\"201\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">5</text>\n<line x1=\"238\" y1=\"182\" x2=\"238\" y2=\"188\" stroke=\"#8A858E\"/>\n<text x=\"238\" y=\"201\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">6</text>\n<line x1=\"266\" y1=\"182\" x2=\"266\" y2=\"188\" stroke=\"#8A858E\"/>\n<text x=\"266\" y=\"201\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">7</text>\n<line x1=\"294\" y1=\"182\" x2=\"294\" y2=\"188\" stroke=\"#8A858E\"/>\n<text x=\"294\" y=\"201\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">8</text>\n<line x1=\"67\" y1=\"185\" x2=\"73\" y2=\"185\" stroke=\"#8A858E\"/>\n<line x1=\"67\" y1=\"157\" x2=\"73\" y2=\"157\" stroke=\"#8A858E\"/>\n<text x=\"62\" y=\"160\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">1</text>\n<line x1=\"67\" y1=\"129\" x2=\"73\" y2=\"129\" stroke=\"#8A858E\"/>\n<text x=\"62\" y=\"132\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">2</text>\n<line x1=\"67\" y1=\"101\" x2=\"73\" y2=\"101\" stroke=\"#8A858E\"/>\n<text x=\"62\" y=\"104\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">3</text>\n<line x1=\"67\" y1=\"73\" x2=\"73\" y2=\"73\" stroke=\"#8A858E\"/>\n<text x=\"62\" y=\"76\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">4</text>\n<line x1=\"67\" y1=\"45\" x2=\"73\" y2=\"45\" stroke=\"#8A858E\"/>\n<text x=\"62\" y=\"48\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11.81\" fill=\"#5C575E\">5</text>\n<line x1=\"70\" y1=\"185\" x2=\"182\" y2=\"101\" stroke=\"#B43123\" stroke-width=\"2.6\"/>\n<polygon points=\"182.0,101.0 174.7,113.0 168.5,104.6\" fill=\"#B43123\"/>\n<text x=\"123.2\" y=\"124.6\" font-family=\"IBM Plex Mono,monospace\" font-size=\"15.75\" fill=\"#B43123\">v</text>\n</svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna stegen från start till spets</p><p>4 steg åt höger och 3 steg upp.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,\\ 3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna rutor från vektorns början till spetsen</p><p>Vektorn går 4 rutor åt höger och 3 rutor uppåt. Båda riktningarna är positiva.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec v=(4,\\ 3)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -84848,7 +84865,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.101",
@@ -84860,7 +84878,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Figuren visar vektorerna \\(\\vec u\\), \\(\\vec v\\) och \\(\\vec w\\).</p><span class=\"fig\"><svg width=\"450\" height=\"320\" viewBox=\"0 0 450 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"vektorer i koordinatsystem med numrerat rutnät\"><rect x=\"1\" y=\"1\" width=\"448\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"50.0\" y1=\"25\" x2=\"50.0\" y2=\"275\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"50.0\" y=\"222.8\" text-anchor=\"middle\" font-family=\"monospace\">-2</text><line x1=\"87.5\" y1=\"25\" x2=\"87.5\" y2=\"275\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"87.5\" y=\"222.8\" text-anchor=\"middle\" font-family=\"monospace\">-1</text><line x1=\"125.0\" y1=\"25\" x2=\"125.0\" y2=\"275\" stroke=\"#E3E8ED\"/><line x1=\"162.5\" y1=\"25\" x2=\"162.5\" y2=\"275\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"162.5\" y=\"222.8\" text-anchor=\"middle\" font-family=\"monospace\">1</text><line x1=\"200.0\" y1=\"25\" x2=\"200.0\" y2=\"275\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"200.0\" y=\"222.8\" text-anchor=\"middle\" font-family=\"monospace\">2</text><line x1=\"237.5\" y1=\"25\" x2=\"237.5\" y2=\"275\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"237.5\" y=\"222.8\" text-anchor=\"middle\" font-family=\"monospace\">3</text><line x1=\"275.0\" y1=\"25\" x2=\"275.0\" y2=\"275\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"275.0\" y=\"222.8\" text-anchor=\"middle\" font-family=\"monospace\">4</text><line x1=\"312.5\" y1=\"25\" x2=\"312.5\" y2=\"275\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"312.5\" y=\"222.8\" text-anchor=\"middle\" font-family=\"monospace\">5</text><line x1=\"350.0\" y1=\"25\" x2=\"350.0\" y2=\"275\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"350.0\" y=\"222.8\" text-anchor=\"middle\" font-family=\"monospace\">6</text><line x1=\"387.5\" y1=\"25\" x2=\"387.5\" y2=\"275\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"387.5\" y=\"222.8\" text-anchor=\"middle\" font-family=\"monospace\">7</text><line x1=\"425.0\" y1=\"25\" x2=\"425.0\" y2=\"275\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"425.0\" y=\"222.8\" text-anchor=\"middle\" font-family=\"monospace\">8</text><line x1=\"50\" y1=\"275.0\" x2=\"425\" y2=\"275.0\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"118.0\" y=\"278.0\" text-anchor=\"end\" font-family=\"monospace\">-3</text><line x1=\"50\" y1=\"252.3\" x2=\"425\" y2=\"252.3\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"118.0\" y=\"255.3\" text-anchor=\"end\" font-family=\"monospace\">-2</text><line x1=\"50\" y1=\"229.5\" x2=\"425\" y2=\"229.5\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"118.0\" y=\"232.5\" text-anchor=\"end\" font-family=\"monospace\">-1</text><line x1=\"50\" y1=\"206.8\" x2=\"425\" y2=\"206.8\" stroke=\"#E3E8ED\"/><line x1=\"50\" y1=\"184.1\" x2=\"425\" y2=\"184.1\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"118.0\" y=\"187.1\" text-anchor=\"end\" font-family=\"monospace\">1</text><line x1=\"50\" y1=\"161.4\" x2=\"425\" y2=\"161.4\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"118.0\" y=\"164.4\" text-anchor=\"end\" font-family=\"monospace\">2</text><line x1=\"50\" y1=\"138.6\" x2=\"425\" y2=\"138.6\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"118.0\" y=\"141.6\" text-anchor=\"end\" font-family=\"monospace\">3</text><line x1=\"50\" y1=\"115.9\" x2=\"425\" y2=\"115.9\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"118.0\" y=\"118.9\" text-anchor=\"end\" font-family=\"monospace\">4</text><line x1=\"50\" y1=\"93.2\" x2=\"425\" y2=\"93.2\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"118.0\" y=\"96.2\" text-anchor=\"end\" font-family=\"monospace\">5</text><line x1=\"50\" y1=\"70.5\" x2=\"425\" y2=\"70.5\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"118.0\" y=\"73.5\" text-anchor=\"end\" font-family=\"monospace\">6</text><line x1=\"50\" y1=\"47.7\" x2=\"425\" y2=\"47.7\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"118.0\" y=\"50.7\" text-anchor=\"end\" font-family=\"monospace\">7</text><line x1=\"50\" y1=\"25.0\" x2=\"425\" y2=\"25.0\" stroke=\"#E3E8ED\"/><text font-size=\"14.77\" x=\"118.0\" y=\"28.0\" text-anchor=\"end\" font-family=\"monospace\">8</text><line x1=\"50\" y1=\"206.8\" x2=\"425\" y2=\"206.8\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"125.0\" y1=\"25\" x2=\"125.0\" y2=\"275\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"421\" y=\"198.8\" font-family=\"monospace\" font-size=\"12.5\">x</text><text x=\"132.0\" y=\"37\" font-family=\"monospace\" font-size=\"12.5\">y</text><line x1=\"125.0\" y1=\"206.8\" x2=\"237.5\" y2=\"161.4\" stroke=\"#B43123\" stroke-width=\"3\"/><polygon points=\"237.5,161.4 231.3,169.2 227.6,160.0\" fill=\"#B43123\"/><text font-size=\"17.03\" x=\"187.2\" y=\"177.1\" font-family=\"monospace\">u</text><line x1=\"312.5\" y1=\"184.1\" x2=\"200.0\" y2=\"93.2\" stroke=\"#315F91\" stroke-width=\"3\"/><polygon points=\"200.0,93.2 209.9,94.7 203.6,102.5\" fill=\"#315F91\"/><text font-size=\"17.03\" x=\"262.2\" y=\"131.6\" font-family=\"monospace\">v</text><line x1=\"162.5\" y1=\"70.5\" x2=\"312.5\" y2=\"70.5\" stroke=\"#377A48\" stroke-width=\"3\"/><polygon points=\"312.5,70.5 303.8,75.5 303.8,65.5\" fill=\"#377A48\"/><text font-size=\"17.03\" x=\"243.5\" y=\"63.5\" font-family=\"monospace\">w</text></svg></span><p>Skriv de tre vektorerna i koordinatform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Läs horisontell och vertikal förflyttning från svans till spets:</p><div class=\"facit-matte\">\\[\\vec u=(3,2)\\],</div></li><li><div class=\"facit-matte\">\\[\\vec v=(-3,4)\\],</div></li><li><div class=\"facit-matte\">\\[\\vec w=(4,0)\\].</div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\vec u\\) går 3 rutor åt höger och 2 rutor uppåt</p><div class=\"facit-matte\">\\[\\vec u=(3,\\ 2)\\]</div></li><li><p class=\"facit-rubrik\">\\(\\vec v\\) går 3 rutor åt vänster och 4 rutor uppåt</p><div class=\"facit-matte\">\\[\\vec v=(-3,\\ 4)\\]</div></li><li><p class=\"facit-rubrik\">\\(\\vec w\\) är vågrät: 4 rutor åt höger och ingen uppåt</p><div class=\"facit-matte\">\\[\\vec w=(4,\\ 0)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec u=(3,\\ 2)\\), \\(\\vec v=(-3,\\ 4)\\) och \\(\\vec w=(4,\\ 0)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -84890,7 +84908,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Läs varje vektor från startpunkt till spets. Tecknet avgörs av om förflyttningen går höger/vänster respektive upp/ned.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.102",
@@ -84902,7 +84921,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm \\(\\overrightarrow{AB}\\) när \\(A=(-1,3)\\) och \\(B=(4,-1)\\).</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"48.0\" y=\"218.92\" text-anchor=\"middle\" font-family=\"monospace\">-3</text><line x1=\"83.8\" y1=\"22\" x2=\"83.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"83.8\" y=\"218.92\" text-anchor=\"middle\" font-family=\"monospace\">-2</text><line x1=\"119.6\" y1=\"22\" x2=\"119.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"119.6\" y=\"218.92\" text-anchor=\"middle\" font-family=\"monospace\">-1</text><line x1=\"155.4\" y1=\"22\" x2=\"155.4\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"191.2\" y1=\"22\" x2=\"191.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"191.2\" y=\"218.92\" text-anchor=\"middle\" font-family=\"monospace\">1</text><line x1=\"227.0\" y1=\"22\" x2=\"227.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"227.0\" y=\"218.92\" text-anchor=\"middle\" font-family=\"monospace\">2</text><line x1=\"262.8\" y1=\"22\" x2=\"262.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"262.8\" y=\"218.92\" text-anchor=\"middle\" font-family=\"monospace\">3</text><line x1=\"298.6\" y1=\"22\" x2=\"298.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"298.6\" y=\"218.92\" text-anchor=\"middle\" font-family=\"monospace\">4</text><line x1=\"334.4\" y1=\"22\" x2=\"334.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"334.4\" y=\"218.92\" text-anchor=\"middle\" font-family=\"monospace\">5</text><line x1=\"370.2\" y1=\"22\" x2=\"370.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"370.2\" y=\"218.92\" text-anchor=\"middle\" font-family=\"monospace\">6</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"406.0\" y=\"218.92\" text-anchor=\"middle\" font-family=\"monospace\">7</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"147.4\" y=\"291.77\" text-anchor=\"end\" font-family=\"monospace\">-3</text><line x1=\"48\" y1=\"258.4\" x2=\"406\" y2=\"258.4\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"147.4\" y=\"262.16\" text-anchor=\"end\" font-family=\"monospace\">-2</text><line x1=\"48\" y1=\"228.9\" x2=\"406\" y2=\"228.9\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"147.4\" y=\"232.67\" text-anchor=\"end\" font-family=\"monospace\">-1</text><line x1=\"48\" y1=\"199.3\" x2=\"406\" y2=\"199.3\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"169.8\" x2=\"406\" y2=\"169.8\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"147.4\" y=\"173.57\" text-anchor=\"end\" font-family=\"monospace\">1</text><line x1=\"48\" y1=\"140.2\" x2=\"406\" y2=\"140.2\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"147.4\" y=\"143.96\" text-anchor=\"end\" font-family=\"monospace\">2</text><line x1=\"48\" y1=\"110.7\" x2=\"406\" y2=\"110.7\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"147.4\" y=\"114.47\" text-anchor=\"end\" font-family=\"monospace\">3</text><line x1=\"48\" y1=\"81.1\" x2=\"406\" y2=\"81.1\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"147.4\" y=\"84.87\" text-anchor=\"end\" font-family=\"monospace\">4</text><line x1=\"48\" y1=\"51.6\" x2=\"406\" y2=\"51.6\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"147.4\" y=\"55.37\" text-anchor=\"end\" font-family=\"monospace\">5</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text font-size=\"11.25\" x=\"147.4\" y=\"25.77\" text-anchor=\"end\" font-family=\"monospace\">6</text><line x1=\"48\" y1=\"199.3\" x2=\"406\" y2=\"199.3\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"155.4\" y1=\"288\" x2=\"155.4\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"119.6\" y1=\"110.7\" x2=\"298.6\" y2=\"228.9\" stroke=\"#B43123\" stroke-width=\"2.8\"/><polygon points=\"298.6,228.9 284.9,226.1 290.6,217.4\" fill=\"#B43123\"/><text font-size=\"18\" x=\"217.1\" y=\"161.8\" font-family=\"monospace\" fill=\"#B43123\">AB</text><circle cx=\"119.6\" cy=\"110.7\" r=\"4.2\" fill=\"#B43123\"/><text font-size=\"16.5\" x=\"126.6\" y=\"103.7\" font-family=\"monospace\">A</text><circle cx=\"298.6\" cy=\"228.9\" r=\"4.2\" fill=\"#B43123\"/><text font-size=\"16.5\" x=\"305.6\" y=\"221.9\" font-family=\"monospace\">B</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[(4-(-1),\\ -1-3)=(5,\\ -4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ -4)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{AB}=(4-(-1),\\ -1-3)\\\\&=(5,\\ -4)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera i figuren</p><p>Från A går man 5 rutor åt höger och 4 rutor nedåt till B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ −4)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -84921,7 +84940,7 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "vektor",
-    "ledtrad": "<p>\\(\\overrightarrow{AB}=B-A\\).</p>",
+    "ledtrad": "<p>Vilken punkt är startpunkt? Dra dess koordinater från den andra punktens.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -84929,7 +84948,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.103",
@@ -84941,7 +84961,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En drönares första förflyttning är \\(\\vec u=(4,1)\\) och den andra är \\(\\vec v=(k,3)\\). Till slut är drönaren 10 längdenheter från startpunkten och har en större x-koordinat än när den startade. Bestäm \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den sammanlagda förflyttningen är \\((4+k,4)\\).</p></li><li><p>Längden ska vara 10, alltså</p></li><li><div class=\"facit-matte\">\\[(4+k)^2+4^2=10^2\\Rightarrow(4+k)^2=84\\].</div></li><li><div class=\"facit-berakning\"><p>Därför är</p><div class=\"facit-matte\">\\[4+k=\\pm\\sqrt{84}\\].</div></div></li><li><p>Villkoret att drönaren ligger till höger om start betyder att x-komponenten \\(4+k\\) ska vara positiv.</p></li><li><p class=\"facit-rubrik\">Lös ut \\(k\\) och avrunda</p><div class=\"facit-matte\">\\[k=\\sqrt{84}-4=2\\sqrt{21}-4\\approx5{,}17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\sqrt{84}-4\\approx5{,}17\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop förflyttningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec u+\\vec v=(4+k,\\ 1+3)\\\\&=(4+k,\\ 4)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Längden ska vara 10: \\(|(x,\\ y)|=\\sqrt{x^2+y^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(4+k)^2+4^2=10^2\\\\&(4+k)^2=84\\\\&4+k=\\pm\\sqrt{84}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Drönaren hamnar längre åt höger, så x-komponenten är positiv</p><div class=\"facit-matte\">\\[4+k=\\sqrt{84}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut k</p><div class=\"facit-matte\">\\[k=\\sqrt{84}-4=2\\sqrt{21}-4\\approx5{,}17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\sqrt{84}-4\\approx5{,}17\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": true,
@@ -84953,13 +84973,14 @@ window.BANKMA1 = [
       "problemlösning",
       "procedur"
     ],
-    "ledtrad": "<p>Summavektorn är \\((4+k,4)\\). Kravet på längden 10 ger en ekvation med två möjliga tecken; villkoret ”till höger” avgör vilket.</p>",
+    "ledtrad": "<p>Skriv summan av förflyttningarna med k. Längden 10 ger en ekvation med två lösningar. Vilken av dem ger en större x-koordinat?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.104",
@@ -84970,15 +84991,15 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vektorn \\((6,-3)\\) har startpunkt \\(A=(-2,5)\\). Vilka koordinater har slutpunkten B?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[(-2,\\ 5)+(6,\\ -3)=(4,\\ 2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,\\ 2)\\)</p></div>",
+    "t": "<p>En skidåkare startar vid stugan \\(A=(-1,\\ 4)\\) på en karta och åker enligt vektorn \\((6,\\ -3)\\). Vilka koordinater har platsen där skidåkaren kommer fram?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[(-1+6,\\ 4+(-3))=(5,\\ 1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 1)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      4,
-      2
+      5,
+      1
     ],
     "tolerans": [
       0,
@@ -84989,7 +85010,7 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Startpunkt + förflyttningsvektor = slutpunkt.</p>",
+    "ledtrad": "<p>Vektorn säger hur mycket x och y ändras från stugan.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -85001,7 +85022,8 @@ window.BANKMA1 = [
     "svarFormat": "punkt",
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.105",
@@ -87424,8 +87446,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Läs av vektorn \\(\\vec u\\).</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-5</text><line x1=\"87.8\" y1=\"22\" x2=\"87.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"87.8\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-4</text><line x1=\"127.6\" y1=\"22\" x2=\"127.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"127.6\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-3</text><line x1=\"167.3\" y1=\"22\" x2=\"167.3\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"167.3\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"207.1\" y1=\"22\" x2=\"207.1\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"207.1\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"246.9\" y1=\"22\" x2=\"246.9\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"286.7\" y1=\"22\" x2=\"286.7\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"286.7\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"326.4\" y1=\"22\" x2=\"326.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"326.4\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"366.2\" y1=\"22\" x2=\"366.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"366.2\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"48\" y1=\"254.8\" x2=\"406\" y2=\"254.8\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"257.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"48\" y1=\"221.5\" x2=\"406\" y2=\"221.5\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"188.2\" x2=\"406\" y2=\"188.2\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"191.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48\" y1=\"155.0\" x2=\"406\" y2=\"155.0\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"158.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48\" y1=\"121.8\" x2=\"406\" y2=\"121.8\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"124.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"88.5\" x2=\"406\" y2=\"88.5\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"91.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"55.2\" x2=\"406\" y2=\"55.2\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"58.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"48\" y1=\"221.5\" x2=\"406\" y2=\"221.5\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"246.9\" y1=\"288\" x2=\"246.9\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"246.9\" y1=\"221.5\" x2=\"127.6\" y2=\"88.5\" stroke=\"#B43123\" stroke-width=\"2.8\"/><polygon points=\"127.6,88.5 140.2,94.7 132.4,101.6\" fill=\"#B43123\"/><text x=\"195.2\" y=\"147.0\" font-family=\"monospace\" font-size=\"18\" fill=\"#B43123\">u</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Läs av förflyttningen från vektorns startpunkt till dess slutpunkt.</p></li><li><p>Den går 3 steg åt vänster och 4 steg uppåt.</p></li><li><p>Åt vänster ger negativ x-komponent och uppåt positiv y-komponent.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(\\vec u=(-3,4)\\).</strong></p></div>",
+    "t": "<p>Skriv vektorn \\(\\vec u\\) i koordinatform.</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-5</text><line x1=\"87.8\" y1=\"22\" x2=\"87.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"87.8\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-4</text><line x1=\"127.6\" y1=\"22\" x2=\"127.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"127.6\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-3</text><line x1=\"167.3\" y1=\"22\" x2=\"167.3\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"167.3\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"207.1\" y1=\"22\" x2=\"207.1\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"207.1\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"246.9\" y1=\"22\" x2=\"246.9\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"286.7\" y1=\"22\" x2=\"286.7\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"286.7\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"326.4\" y1=\"22\" x2=\"326.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"326.4\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"366.2\" y1=\"22\" x2=\"366.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"366.2\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"239.5\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"48\" y1=\"254.8\" x2=\"406\" y2=\"254.8\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"257.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"48\" y1=\"221.5\" x2=\"406\" y2=\"221.5\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"188.2\" x2=\"406\" y2=\"188.2\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"191.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48\" y1=\"155.0\" x2=\"406\" y2=\"155.0\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"158.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48\" y1=\"121.8\" x2=\"406\" y2=\"121.8\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"124.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"88.5\" x2=\"406\" y2=\"88.5\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"91.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"55.2\" x2=\"406\" y2=\"55.2\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"58.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"238.9\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"48\" y1=\"221.5\" x2=\"406\" y2=\"221.5\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"246.9\" y1=\"288\" x2=\"246.9\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"246.9\" y1=\"221.5\" x2=\"127.6\" y2=\"88.5\" stroke=\"#B43123\" stroke-width=\"2.8\"/><polygon points=\"127.6,88.5 140.2,94.7 132.4,101.6\" fill=\"#B43123\"/><text x=\"195.2\" y=\"147.0\" font-family=\"monospace\" font-size=\"18\" fill=\"#B43123\">u</text></svg></span>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna rutor från vektorns början till spetsen</p><p>Vektorn går 3 rutor åt vänster och 4 rutor uppåt.</p></li><li><p class=\"facit-rubrik\">Välj tecken efter riktningen</p><p>Åt vänster ger negativ x-komponent och uppåt positiv y-komponent.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec u=(-3,\\ 4)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -87452,7 +87474,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.156",
@@ -88898,7 +88921,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar förflyttningen från \\(A=(1,2)\\) till \\(B=(6,5)\\). Skriv vektorn.</p><span class=\"fig\"><svg width=\"430\" height=\"330\" viewBox=\"0 0 430 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"koordinatsystem\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"328\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"48.0\" y1=\"22\" x2=\"48.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"48.0\" y=\"272.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-2</text><line x1=\"83.8\" y1=\"22\" x2=\"83.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"83.8\" y=\"272.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"119.6\" y1=\"22\" x2=\"119.6\" y2=\"288\" stroke=\"#E8E7EA\"/><line x1=\"155.4\" y1=\"22\" x2=\"155.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"155.4\" y=\"272.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"191.2\" y1=\"22\" x2=\"191.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"191.2\" y=\"272.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"227.0\" y1=\"22\" x2=\"227.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"227.0\" y=\"272.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"262.8\" y1=\"22\" x2=\"262.8\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"262.8\" y=\"272.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"298.6\" y1=\"22\" x2=\"298.6\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"298.6\" y=\"272.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"334.4\" y1=\"22\" x2=\"334.4\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"334.4\" y=\"272.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"370.2\" y1=\"22\" x2=\"370.2\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"370.2\" y=\"272.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"406.0\" y1=\"22\" x2=\"406.0\" y2=\"288\" stroke=\"#E8E7EA\"/><text x=\"406.0\" y=\"272.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.5\">8</text><line x1=\"48\" y1=\"288.0\" x2=\"406\" y2=\"288.0\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"291.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">-1</text><line x1=\"48\" y1=\"254.8\" x2=\"406\" y2=\"254.8\" stroke=\"#E8E7EA\"/><line x1=\"48\" y1=\"221.5\" x2=\"406\" y2=\"221.5\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"224.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">1</text><line x1=\"48\" y1=\"188.2\" x2=\"406\" y2=\"188.2\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"191.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">2</text><line x1=\"48\" y1=\"155.0\" x2=\"406\" y2=\"155.0\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"158.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">3</text><line x1=\"48\" y1=\"121.8\" x2=\"406\" y2=\"121.8\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"124.8\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">4</text><line x1=\"48\" y1=\"88.5\" x2=\"406\" y2=\"88.5\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"91.5\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">5</text><line x1=\"48\" y1=\"55.2\" x2=\"406\" y2=\"55.2\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"58.2\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">6</text><line x1=\"48\" y1=\"22.0\" x2=\"406\" y2=\"22.0\" stroke=\"#E8E7EA\"/><text x=\"111.6\" y=\"25.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.5\">7</text><line x1=\"48\" y1=\"254.8\" x2=\"406\" y2=\"254.8\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"119.6\" y1=\"288\" x2=\"119.6\" y2=\"22\" stroke=\"#2B2527\" stroke-width=\"1.8\"/><line x1=\"155.4\" y1=\"188.2\" x2=\"334.4\" y2=\"88.5\" stroke=\"#B43123\" stroke-width=\"2.8\"/><polygon points=\"334.4,88.5 325.6,99.4 320.5,90.3\" fill=\"#B43123\"/><text x=\"240.2\" y=\"107.7\" font-family=\"monospace\" font-size=\"18\" fill=\"#B43123\">v</text><circle cx=\"155.4\" cy=\"188.2\" r=\"4.2\" fill=\"#B43123\"/><text x=\"162.4\" y=\"181.2\" font-family=\"monospace\" font-size=\"16.5\">A</text><circle cx=\"334.4\" cy=\"88.5\" r=\"4.2\" fill=\"#B43123\"/><text x=\"341.4\" y=\"81.5\" font-family=\"monospace\" font-size=\"16.5\">B</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[(6-1,\\ 5-2)=(5,\\ 3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[\\overrightarrow{AB}=(6-1,\\ 5-2)=(5,\\ 3)\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera i figuren</p><p>Pilen går 5 rutor åt höger och 3 rutor uppåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 3)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": true,
@@ -88915,7 +88938,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Slutpunkt minus startpunkt.</p>",
+    "ledtrad": "<p>Hur långt är det från A till B i x-led och i y-led?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -88927,7 +88950,8 @@ window.BANKMA1 = [
     "svarFormat": "vektor",
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.191",
@@ -89103,7 +89127,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Figuren visar vektorerna \\(\\vec u\\) och \\(\\vec v\\), båda med startpunkt i origo.</p><p>a) Skriv \\(\\vec u\\) i koordinatform.<br>b) Skriv \\(\\vec v\\) i koordinatform.<br>c) Skriv den vektor som går från \\(\\vec u\\):s spets till \\(\\vec v\\):s spets.</p><span class=\"fig\"><svg width=\"303\" height=\"260\" viewBox=\"0 0 303 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektor u från origo till punkten (6,2) och vektor v från origo till punkten (2,5)\"><rect x=\"1\" y=\"1\" width=\"301\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><marker id=\"pilv420\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#315F91\"/></marker><marker id=\"pilv421\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#A6432F\"/></marker><marker id=\"pilv422\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#3F7A55\"/></marker></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"46.0\" y1=\"40.0\" x2=\"46.0\" y2=\"210\"/><line x1=\"74.3\" y1=\"40.0\" x2=\"74.3\" y2=\"210\"/><line x1=\"102.7\" y1=\"40.0\" x2=\"102.7\" y2=\"210\"/><line x1=\"131.0\" y1=\"40.0\" x2=\"131.0\" y2=\"210\"/><line x1=\"159.3\" y1=\"40.0\" x2=\"159.3\" y2=\"210\"/><line x1=\"187.7\" y1=\"40.0\" x2=\"187.7\" y2=\"210\"/><line x1=\"216.0\" y1=\"40.0\" x2=\"216.0\" y2=\"210\"/><line x1=\"244.3\" y1=\"40.0\" x2=\"244.3\" y2=\"210\"/><line x1=\"272.7\" y1=\"40.0\" x2=\"272.7\" y2=\"210\"/><line x1=\"46\" y1=\"210.0\" x2=\"272.7\" y2=\"210.0\"/><line x1=\"46\" y1=\"181.7\" x2=\"272.7\" y2=\"181.7\"/><line x1=\"46\" y1=\"153.3\" x2=\"272.7\" y2=\"153.3\"/><line x1=\"46\" y1=\"125.0\" x2=\"272.7\" y2=\"125.0\"/><line x1=\"46\" y1=\"96.7\" x2=\"272.7\" y2=\"96.7\"/><line x1=\"46\" y1=\"68.3\" x2=\"272.7\" y2=\"68.3\"/><line x1=\"46\" y1=\"40.0\" x2=\"272.7\" y2=\"40.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"38\" y1=\"210\" x2=\"286.7\" y2=\"210\"/><line x1=\"46\" y1=\"218\" x2=\"46\" y2=\"30.0\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"46.0\" y=\"230\" text-anchor=\"middle\">0</text><text x=\"74.3\" y=\"230\" text-anchor=\"middle\">1</text><text x=\"102.7\" y=\"230\" text-anchor=\"middle\">2</text><text x=\"131.0\" y=\"230\" text-anchor=\"middle\">3</text><text x=\"159.3\" y=\"230\" text-anchor=\"middle\">4</text><text x=\"187.7\" y=\"230\" text-anchor=\"middle\">5</text><text x=\"216.0\" y=\"230\" text-anchor=\"middle\">6</text><text x=\"244.3\" y=\"230\" text-anchor=\"middle\">7</text><text x=\"272.7\" y=\"230\" text-anchor=\"middle\">8</text><text x=\"37\" y=\"185.7\" text-anchor=\"end\">1</text><text x=\"37\" y=\"157.3\" text-anchor=\"end\">2</text><text x=\"37\" y=\"129.0\" text-anchor=\"end\">3</text><text x=\"37\" y=\"100.7\" text-anchor=\"end\">4</text><text x=\"37\" y=\"72.3\" text-anchor=\"end\">5</text><text x=\"37\" y=\"44.0\" text-anchor=\"end\">6</text></g><line x1=\"46.0\" y1=\"210.0\" x2=\"216.0\" y2=\"153.3\" stroke=\"#315F91\" stroke-width=\"3\" marker-end=\"url(#pilv420)\"/><text x=\"117.0\" y=\"172.7\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">u</text><line x1=\"46.0\" y1=\"210.0\" x2=\"102.7\" y2=\"68.3\" stroke=\"#A6432F\" stroke-width=\"3\" marker-end=\"url(#pilv421)\"/><text x=\"60.3\" y=\"130.2\" fill=\"#A6432F\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">v</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\(\\vec u=(6,2)\\)</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\(\\vec v=(2,5)\\)</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vektorn går från \\((6,2)\\) till \\((2,5)\\): \\((2-6,\\ 5-2)=\\)<strong>\\((-4,3)\\)</strong>.</p></li><li><p>Det är samma sak som \\(\\vec v-\\vec u\\)</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\vec u\\) börjar i origo, så spetsens koordinater är vektorn</p><p>Spetsen ligger i (6, 2).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec u=(6,\\ 2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av spetsen på \\(\\vec v\\)</p><p>Spetsen ligger i (2, 5).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec v=(2,\\ 5)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från spetsen (6, 2) till spetsen (2, 5): slutpunkt minus startpunkt</p><div class=\"facit-matte\">\\[(2-6,\\ 5-2)=(-4,\\ 3)\\]</div></li><li><p class=\"facit-rubrik\">Det är samma vektor som \\(\\vec v-\\vec u\\)</p><p>Går man först \\(\\vec u\\) och sedan den här vektorn kommer man till spetsen av \\(\\vec v\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−4,\\ 3)\\)</p></div></div></div></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": true,
@@ -89130,24 +89154,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Figuren visar vektorerna \\(\\vec u\\) och \\(\\vec v\\), båda med startpunkt i origo.</p><div class=\"spel-en-del\">Skriv \\(\\vec u\\) i koordinatform.</div><span class=\"fig\"><svg width=\"303\" height=\"260\" viewBox=\"0 0 303 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektor u från origo till punkten (6,2) och vektor v från origo till punkten (2,5)\"><rect x=\"1\" y=\"1\" width=\"301\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><marker id=\"pilv420\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#315F91\"/></marker><marker id=\"pilv421\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#A6432F\"/></marker><marker id=\"pilv422\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#3F7A55\"/></marker></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"46.0\" y1=\"40.0\" x2=\"46.0\" y2=\"210\"/><line x1=\"74.3\" y1=\"40.0\" x2=\"74.3\" y2=\"210\"/><line x1=\"102.7\" y1=\"40.0\" x2=\"102.7\" y2=\"210\"/><line x1=\"131.0\" y1=\"40.0\" x2=\"131.0\" y2=\"210\"/><line x1=\"159.3\" y1=\"40.0\" x2=\"159.3\" y2=\"210\"/><line x1=\"187.7\" y1=\"40.0\" x2=\"187.7\" y2=\"210\"/><line x1=\"216.0\" y1=\"40.0\" x2=\"216.0\" y2=\"210\"/><line x1=\"244.3\" y1=\"40.0\" x2=\"244.3\" y2=\"210\"/><line x1=\"272.7\" y1=\"40.0\" x2=\"272.7\" y2=\"210\"/><line x1=\"46\" y1=\"210.0\" x2=\"272.7\" y2=\"210.0\"/><line x1=\"46\" y1=\"181.7\" x2=\"272.7\" y2=\"181.7\"/><line x1=\"46\" y1=\"153.3\" x2=\"272.7\" y2=\"153.3\"/><line x1=\"46\" y1=\"125.0\" x2=\"272.7\" y2=\"125.0\"/><line x1=\"46\" y1=\"96.7\" x2=\"272.7\" y2=\"96.7\"/><line x1=\"46\" y1=\"68.3\" x2=\"272.7\" y2=\"68.3\"/><line x1=\"46\" y1=\"40.0\" x2=\"272.7\" y2=\"40.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"38\" y1=\"210\" x2=\"286.7\" y2=\"210\"/><line x1=\"46\" y1=\"218\" x2=\"46\" y2=\"30.0\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"46.0\" y=\"230\" text-anchor=\"middle\">0</text><text x=\"74.3\" y=\"230\" text-anchor=\"middle\">1</text><text x=\"102.7\" y=\"230\" text-anchor=\"middle\">2</text><text x=\"131.0\" y=\"230\" text-anchor=\"middle\">3</text><text x=\"159.3\" y=\"230\" text-anchor=\"middle\">4</text><text x=\"187.7\" y=\"230\" text-anchor=\"middle\">5</text><text x=\"216.0\" y=\"230\" text-anchor=\"middle\">6</text><text x=\"244.3\" y=\"230\" text-anchor=\"middle\">7</text><text x=\"272.7\" y=\"230\" text-anchor=\"middle\">8</text><text x=\"37\" y=\"185.7\" text-anchor=\"end\">1</text><text x=\"37\" y=\"157.3\" text-anchor=\"end\">2</text><text x=\"37\" y=\"129.0\" text-anchor=\"end\">3</text><text x=\"37\" y=\"100.7\" text-anchor=\"end\">4</text><text x=\"37\" y=\"72.3\" text-anchor=\"end\">5</text><text x=\"37\" y=\"44.0\" text-anchor=\"end\">6</text></g><line x1=\"46.0\" y1=\"210.0\" x2=\"216.0\" y2=\"153.3\" stroke=\"#315F91\" stroke-width=\"3\" marker-end=\"url(#pilv420)\"/><text x=\"117.0\" y=\"172.7\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">u</text><line x1=\"46.0\" y1=\"210.0\" x2=\"102.7\" y2=\"68.3\" stroke=\"#A6432F\" stroke-width=\"3\" marker-end=\"url(#pilv421)\"/><text x=\"60.3\" y=\"130.2\" fill=\"#A6432F\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">v</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv vektorn i koordinatform och använd vektorreglerna på formelbladet.</p></li><li><p>Arbeta med \\(x\\)-komponenten och \\(y\\)-komponenten var för sig.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\vec u=(6,2)\\)</strong></p></div></div>",
-        "ledtrad": "<p>Skriv vektorn i koordinatform och använd vektorreglerna på formelbladet. Arbeta med \\(x\\)-komponenten och \\(y\\)-komponenten var för sig.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\vec u\\) börjar i origo, så spetsens koordinater är vektorn</p><p>Spetsen ligger i (6, 2).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec u=(6,\\ 2)\\)</p></div>",
+        "ledtrad": "<p>Vektorn börjar i origo. Vilka koordinater har spetsen?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Figuren visar vektorerna \\(\\vec u\\) och \\(\\vec v\\), båda med startpunkt i origo.</p><div class=\"spel-en-del\">Skriv \\(\\vec v\\) i koordinatform.</div><span class=\"fig\"><svg width=\"303\" height=\"260\" viewBox=\"0 0 303 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vektor u från origo till punkten (6,2) och vektor v från origo till punkten (2,5)\"><rect x=\"1\" y=\"1\" width=\"301\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><marker id=\"pilv420\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#315F91\"/></marker><marker id=\"pilv421\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#A6432F\"/></marker><marker id=\"pilv422\" markerWidth=\"9\" markerHeight=\"9\" refX=\"7.5\" refY=\"3.2\" orient=\"auto\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#3F7A55\"/></marker></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"46.0\" y1=\"40.0\" x2=\"46.0\" y2=\"210\"/><line x1=\"74.3\" y1=\"40.0\" x2=\"74.3\" y2=\"210\"/><line x1=\"102.7\" y1=\"40.0\" x2=\"102.7\" y2=\"210\"/><line x1=\"131.0\" y1=\"40.0\" x2=\"131.0\" y2=\"210\"/><line x1=\"159.3\" y1=\"40.0\" x2=\"159.3\" y2=\"210\"/><line x1=\"187.7\" y1=\"40.0\" x2=\"187.7\" y2=\"210\"/><line x1=\"216.0\" y1=\"40.0\" x2=\"216.0\" y2=\"210\"/><line x1=\"244.3\" y1=\"40.0\" x2=\"244.3\" y2=\"210\"/><line x1=\"272.7\" y1=\"40.0\" x2=\"272.7\" y2=\"210\"/><line x1=\"46\" y1=\"210.0\" x2=\"272.7\" y2=\"210.0\"/><line x1=\"46\" y1=\"181.7\" x2=\"272.7\" y2=\"181.7\"/><line x1=\"46\" y1=\"153.3\" x2=\"272.7\" y2=\"153.3\"/><line x1=\"46\" y1=\"125.0\" x2=\"272.7\" y2=\"125.0\"/><line x1=\"46\" y1=\"96.7\" x2=\"272.7\" y2=\"96.7\"/><line x1=\"46\" y1=\"68.3\" x2=\"272.7\" y2=\"68.3\"/><line x1=\"46\" y1=\"40.0\" x2=\"272.7\" y2=\"40.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"38\" y1=\"210\" x2=\"286.7\" y2=\"210\"/><line x1=\"46\" y1=\"218\" x2=\"46\" y2=\"30.0\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"46.0\" y=\"230\" text-anchor=\"middle\">0</text><text x=\"74.3\" y=\"230\" text-anchor=\"middle\">1</text><text x=\"102.7\" y=\"230\" text-anchor=\"middle\">2</text><text x=\"131.0\" y=\"230\" text-anchor=\"middle\">3</text><text x=\"159.3\" y=\"230\" text-anchor=\"middle\">4</text><text x=\"187.7\" y=\"230\" text-anchor=\"middle\">5</text><text x=\"216.0\" y=\"230\" text-anchor=\"middle\">6</text><text x=\"244.3\" y=\"230\" text-anchor=\"middle\">7</text><text x=\"272.7\" y=\"230\" text-anchor=\"middle\">8</text><text x=\"37\" y=\"185.7\" text-anchor=\"end\">1</text><text x=\"37\" y=\"157.3\" text-anchor=\"end\">2</text><text x=\"37\" y=\"129.0\" text-anchor=\"end\">3</text><text x=\"37\" y=\"100.7\" text-anchor=\"end\">4</text><text x=\"37\" y=\"72.3\" text-anchor=\"end\">5</text><text x=\"37\" y=\"44.0\" text-anchor=\"end\">6</text></g><line x1=\"46.0\" y1=\"210.0\" x2=\"216.0\" y2=\"153.3\" stroke=\"#315F91\" stroke-width=\"3\" marker-end=\"url(#pilv420)\"/><text x=\"117.0\" y=\"172.7\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">u</text><line x1=\"46.0\" y1=\"210.0\" x2=\"102.7\" y2=\"68.3\" stroke=\"#A6432F\" stroke-width=\"3\" marker-end=\"url(#pilv421)\"/><text x=\"60.3\" y=\"130.2\" fill=\"#A6432F\" font-family=\"sans-serif\" font-size=\"14\" font-weight=\"700\" font-style=\"italic\">v</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv vektorn i koordinatform och använd vektorreglerna på formelbladet.</p></li><li><p>Arbeta med \\(x\\)-komponenten och \\(y\\)-komponenten var för sig.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\vec v=(2,5)\\)</strong></p></div></div>",
-        "ledtrad": "<p>Skriv vektorn i koordinatform och använd vektorreglerna på formelbladet. Arbeta med \\(x\\)-komponenten och \\(y\\)-komponenten var för sig.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av spetsen på \\(\\vec v\\)</p><p>Spetsen ligger i (2, 5).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec v=(2,\\ 5)\\)</p></div>",
+        "ledtrad": "<p>Läs av var spetsen på \\(\\vec v\\) ligger.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Figuren visar vektorerna \\(\\vec u\\) och \\(\\vec v\\), båda med startpunkt i origo.</p><div class=\"spel-en-del\">Skriv den vektor som går från \\(\\vec u\\):s spets till \\(\\vec v\\):s spets.</div><span class=\"fig\"><svg aria-label=\"Vektor u från origo till punkten (6,2) och vektor v från origo till punkten (2,5)\" height=\"260\" role=\"img\" viewBox=\"0 0 303 260\" width=\"303\" xmlns=\"http://www.w3.org/2000/svg\"><rect fill=\"#fff\" height=\"258\" rx=\"10\" stroke=\"#E4E3E6\" width=\"301\" x=\"1\" y=\"1\"></rect><defs><marker id=\"pilv420\" markerHeight=\"9\" markerWidth=\"9\" orient=\"auto\" refX=\"7.5\" refY=\"3.2\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#315F91\"></path></marker><marker id=\"pilv421\" markerHeight=\"9\" markerWidth=\"9\" orient=\"auto\" refX=\"7.5\" refY=\"3.2\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#A6432F\"></path></marker><marker id=\"pilv422\" markerHeight=\"9\" markerWidth=\"9\" orient=\"auto\" refX=\"7.5\" refY=\"3.2\"><path d=\"M0,0 L8,3.2 L0,6.4 z\" fill=\"#3F7A55\"></path></marker></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"46.0\" x2=\"46.0\" y1=\"40.0\" y2=\"210\"></line><line x1=\"74.3\" x2=\"74.3\" y1=\"40.0\" y2=\"210\"></line><line x1=\"102.7\" x2=\"102.7\" y1=\"40.0\" y2=\"210\"></line><line x1=\"131.0\" x2=\"131.0\" y1=\"40.0\" y2=\"210\"></line><line x1=\"159.3\" x2=\"159.3\" y1=\"40.0\" y2=\"210\"></line><line x1=\"187.7\" x2=\"187.7\" y1=\"40.0\" y2=\"210\"></line><line x1=\"216.0\" x2=\"216.0\" y1=\"40.0\" y2=\"210\"></line><line x1=\"244.3\" x2=\"244.3\" y1=\"40.0\" y2=\"210\"></line><line x1=\"272.7\" x2=\"272.7\" y1=\"40.0\" y2=\"210\"></line><line x1=\"46\" x2=\"272.7\" y1=\"210.0\" y2=\"210.0\"></line><line x1=\"46\" x2=\"272.7\" y1=\"181.7\" y2=\"181.7\"></line><line x1=\"46\" x2=\"272.7\" y1=\"153.3\" y2=\"153.3\"></line><line x1=\"46\" x2=\"272.7\" y1=\"125.0\" y2=\"125.0\"></line><line x1=\"46\" x2=\"272.7\" y1=\"96.7\" y2=\"96.7\"></line><line x1=\"46\" x2=\"272.7\" y1=\"68.3\" y2=\"68.3\"></line><line x1=\"46\" x2=\"272.7\" y1=\"40.0\" y2=\"40.0\"></line></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"38\" x2=\"286.7\" y1=\"210\" y2=\"210\"></line><line x1=\"46\" x2=\"46\" y1=\"218\" y2=\"30.0\"></line></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text text-anchor=\"middle\" x=\"46.0\" y=\"230\">0</text><text text-anchor=\"middle\" x=\"74.3\" y=\"230\">1</text><text text-anchor=\"middle\" x=\"102.7\" y=\"230\">2</text><text text-anchor=\"middle\" x=\"131.0\" y=\"230\">3</text><text text-anchor=\"middle\" x=\"159.3\" y=\"230\">4</text><text text-anchor=\"middle\" x=\"187.7\" y=\"230\">5</text><text text-anchor=\"middle\" x=\"216.0\" y=\"230\">6</text><text text-anchor=\"middle\" x=\"244.3\" y=\"230\">7</text><text text-anchor=\"middle\" x=\"272.7\" y=\"230\">8</text><text text-anchor=\"end\" x=\"37\" y=\"185.7\">1</text><text text-anchor=\"end\" x=\"37\" y=\"157.3\">2</text><text text-anchor=\"end\" x=\"37\" y=\"129.0\">3</text><text text-anchor=\"end\" x=\"37\" y=\"100.7\">4</text><text text-anchor=\"end\" x=\"37\" y=\"72.3\">5</text><text text-anchor=\"end\" x=\"37\" y=\"44.0\">6</text></g><line marker-end=\"url(#pilv420)\" stroke=\"#315F91\" stroke-width=\"3\" x1=\"46.0\" x2=\"216.0\" y1=\"210.0\" y2=\"153.3\"></line><text fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" font-weight=\"700\" x=\"117.0\" y=\"172.7\">u</text><line marker-end=\"url(#pilv421)\" stroke=\"#A6432F\" stroke-width=\"3\" x1=\"46.0\" x2=\"102.7\" y1=\"210.0\" y2=\"68.3\"></line><text fill=\"#A6432F\" font-family=\"sans-serif\" font-size=\"14\" font-style=\"italic\" font-weight=\"700\" x=\"60.3\" y=\"130.2\">v</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv vektorn i koordinatform och använd vektorreglerna på formelbladet.</p></li><li><p>Arbeta med \\(x\\)-komponenten och \\(y\\)-komponenten var för sig.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> Vektorn går från \\((6,2)\\) till \\((2,5)\\): \\((2-6,\\ 5-2)=\\)<strong>\\((-4,3)\\)</strong>. Det är samma sak som \\(\\vec v-\\vec u\\)</p></div></div>",
-        "ledtrad": "<p>Skriv vektorn i koordinatform och använd vektorreglerna på formelbladet. Arbeta med \\(x\\)-komponenten och \\(y\\)-komponenten var för sig.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från spetsen (6, 2) till spetsen (2, 5): slutpunkt minus startpunkt</p><div class=\"facit-matte\">\\[(2-6,\\ 5-2)=(-4,\\ 3)\\]</div></li><li><p class=\"facit-rubrik\">Det är samma vektor som \\(\\vec v-\\vec u\\)</p><p>Går man först \\(\\vec u\\) och sedan den här vektorn kommer man till spetsen av \\(\\vec v\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−4,\\ 3)\\)</p></div>",
+        "ledtrad": "<p>Vilken spets är startpunkt och vilken är slutpunkt?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -89158,7 +89182,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.197",
@@ -91178,7 +91203,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Punkterna är \\(P(2,-1)\\) och \\(Q(7,3)\\).</p><p>Bestäm komponenterna i vektorn \\(\\overrightarrow{PQ}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Slutpunkt minus startpunkt komponent för komponent.</p></li><li><div class=\"facit-matte\">\\[\\overrightarrow{PQ}=(7-2,\\,3-(-1))=(5,4)\\].</div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{PQ}=(x_Q-x_P,\\ y_Q-y_P)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{PQ}=(7-2,\\ 3-(-1))\\\\&=(5,\\ 4)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 4)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -91204,13 +91229,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Beräkna \\((7-2,3-(-1))\\).</p>",
+    "ledtrad": "<p>Vektorn \\(\\overrightarrow{PQ}\\) börjar i P. Dra P:s koordinater från Q:s.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.413",
@@ -91221,8 +91247,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Punkterna är \\(P(-4,5)\\) och \\(Q(1,-2)\\).</p><p>Bestäm komponenterna i vektorn \\(\\overrightarrow{PQ}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slutpunkt minus startpunkt ger</p></li><li><div class=\"facit-matte\">\\[\\overrightarrow{PQ}=(1-(-4),\\,-2-5)=(5,-7)\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,-7)\\).</p></div>",
+    "t": "<p>Ett pappersflygplan kastas från \\(P=(-4,\\ 5)\\) och landar i \\(Q=(1,\\ -2)\\) i ett rutnät på golvet. Bestäm vektorn \\(\\overrightarrow{PQ}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{PQ}=(x_Q-x_P,\\ y_Q-y_P)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{PQ}=(1-(-4),\\ -2-5)\\\\&=(5,\\ -7)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ −7)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -91248,13 +91274,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Var extra noga med minus: \\(1-(-4)\\) och \\(-2-5\\).</p>",
+    "ledtrad": "<p>Startpunkten är P. Var noga med minustecknen när du subtraherar.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.414",
@@ -91266,7 +91293,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vektorn \\(\\overrightarrow{PQ}=(-5,3)\\) börjar i \\(P=(3,6)\\). Vilka koordinater har slutpunkten \\(Q\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[(3,\\ 6)+(-5,\\ 3)=(-2,\\ 9)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-2,\\ 9)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor: \\(Q=P+\\overrightarrow{PQ}\\)</p><div class=\"facit-matte\">\\[Q=(3+(-5),\\ 6+3)=(-2,\\ 9)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−2,\\ 9)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -91292,13 +91319,14 @@ window.BANKMA1 = [
       "x",
       "y"
     ],
-    "ledtrad": "<p>Slutpunkt = startpunkt + vektor.</p>",
+    "ledtrad": "<p>Vektorn talar om hur långt man går i x-led och i y-led från P.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.415",
@@ -91310,7 +91338,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Slutpunkten är \\(Q=(4,2)\\) och \\(\\overrightarrow{PQ}=(9,5)\\). Bestäm startpunkten \\(P\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom \\(Q=P+\\overrightarrow{PQ}\\) blir \\(P=Q-\\overrightarrow{PQ}=(4,2)-(9,5)=(-5,-3)\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå baklänges: \\(P=Q-\\overrightarrow{PQ}\\)</p><p>Eftersom \\(Q=P+\\overrightarrow{PQ}\\) får man P genom att dra bort vektorn från Q.</p><div class=\"facit-matte\">\\[P=(4-9,\\ 2-5)=(-5,\\ -3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[(-5+9,\\ -3+5)=(4,\\ 2)=Q\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−5,\\ −3)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -91342,7 +91370,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.416",
@@ -93432,8 +93461,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm vektorn \\(\\overrightarrow{AB}\\) då A = (1, 2) och B = (4, 7).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[(4-1,\\ 7-2)=(3,\\ 5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ 5)\\)</p></div>",
+    "t": "<p>En hund springer över en gräsmatta från \\(A=(1,\\ 2)\\) till \\(B=(4,\\ 7)\\). En längdenhet är 1 m. Bestäm vektorn \\(\\overrightarrow{AB}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[\\overrightarrow{AB}=(4-1,\\ 7-2)=(3,\\ 5)\\]</div></li><li><p class=\"facit-rubrik\">Tolka svaret</p><p>Hunden springer 3 m i x-riktningen och 5 m i y-riktningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ 5)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -93456,13 +93485,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Vilken punkt är start och vilken är slut? Subtrahera startpunktens koordinater från slutpunktens.</p>",
+    "ledtrad": "<p>Hur långt springer hunden i x-led och i y-led?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.472",
@@ -93473,8 +93503,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm vektorn \\(\\overrightarrow{AB}\\) då A = (3, −1) och B = (0, 5).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[(0-3,\\ 5-(-1))=(-3,\\ 6)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-3,\\ 6)\\)</p></div>",
+    "t": "<p>En kajak paddlar från bryggan i \\(A=(3,\\ -1)\\) till en badplats i \\(B=(0,\\ 5)\\) på en karta. Bestäm vektorn \\(\\overrightarrow{AB}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{AB}=(0-3,\\ 5-(-1))\\\\&=(-3,\\ 6)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−3,\\ 6)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -93497,13 +93527,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Vilken punkt är start och vilken är slut? Subtrahera startpunktens koordinater från slutpunktens.</p>",
+    "ledtrad": "<p>Badplatsen är slutpunkten. Dra bryggans koordinater från badplatsens.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.473",
@@ -93514,8 +93545,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm vektorn \\(\\overrightarrow{AB}\\) då A = (−2, −3) och B = (2, −3).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Slutpunkt minus startpunkt:</p><div class=\"facit-matte\">\\[\\overrightarrow{AB}=(2-(-2),\\ -3-(-3))=(4,0)\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>(4, 0)</strong></p></div></div>",
+    "t": "<p>En spårvagn kör rakt österut från hållplatsen \\(A=(-2,\\ -3)\\) till hållplatsen \\(B=(2,\\ -3)\\) på en karta där x-axeln pekar österut. Bestäm vektorn \\(\\overrightarrow{AB}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{AB}=(2-(-2),\\ -3-(-3))\\\\&=(4,\\ 0)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">y-komponenten är 0</p><p>Hållplatserna har samma y-koordinat, så vektorn är vågrät och pekar österut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,\\ 0)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -93538,13 +93569,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Vilken punkt är start och vilken är slut? Subtrahera startpunktens koordinater från slutpunktens.</p>",
+    "ledtrad": "<p>Vad har hållplatserna gemensamt? Vad betyder det för y-komponenten?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.474",
@@ -93555,8 +93587,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm vektorn \\(\\overrightarrow{AB}\\) då A = (5, 4) och B = (−1, −2).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[(-1-5,\\ -2-4)=(-6,\\ -6)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-6,\\ -6)\\)</p></div>",
+    "t": "<p>En fotboll passas från en spelare i \\(A=(5,\\ 4)\\) till en medspelare i \\(B=(-1,\\ -2)\\). En längdenhet är 1 m. Bestäm vektorn \\(\\overrightarrow{AB}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{AB}=(-1-5,\\ -2-4)\\\\&=(-6,\\ -6)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka svaret</p><p>Bollen rör sig 6 m i negativ x-riktning och 6 m i negativ y-riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−6,\\ −6)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -93579,13 +93611,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Vilken punkt är start och vilken är slut? Subtrahera startpunktens koordinater från slutpunktens.</p>",
+    "ledtrad": "<p>Medspelaren står i slutpunkten. Blir komponenterna positiva eller negativa?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.475",
@@ -93596,8 +93629,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm vektorn \\(\\overrightarrow{AB}\\) då A = (−3, 6) och B = (2, 1).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[(2-(-3),\\ 1-6)=(5,\\ -5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ -5)\\)</p></div>",
+    "t": "<p>En lina spänns mellan fästpunkterna \\(A=(-3,\\ 6)\\) och \\(B=(2,\\ 1)\\) på en ritning. Bestäm vektorn \\(\\overrightarrow{AB}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{AB}=(2-(-3),\\ 1-6)\\\\&=(5,\\ -5)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka svaret</p><p>Linan går lika långt åt höger som nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ −5)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -93620,13 +93653,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Vilken punkt är start och vilken är slut? Subtrahera startpunktens koordinater från slutpunktens.</p>",
+    "ledtrad": "<p>Vektorn börjar i A. Dra A:s koordinater från B:s.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.476",
@@ -93637,8 +93671,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Bestäm vektorn \\(\\overrightarrow{AB}\\) då A = (−4, 2) och B = (3, −5).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[(3-(-4),\\ -5-2)=(7,\\ -7)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((7,\\ -7)\\)</p></div>",
+    "t": "<p>Ett flygplan syns på en radarskärm först i \\(A=(-4,\\ 2)\\) och en minut senare i \\(B=(3,\\ -5)\\). Bestäm vektorn \\(\\overrightarrow{AB}\\), som beskriver förflyttningen under minuten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt minus startpunkt: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{AB}=(3-(-4),\\ -5-2)\\\\&=(7,\\ -7)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((7,\\ −7)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -93661,13 +93695,14 @@ window.BANKMA1 = [
       "x-komponent",
       "y-komponent"
     ],
-    "ledtrad": "<p>Vilken punkt är start och vilken är slut? Subtrahera startpunktens koordinater från slutpunktens.</p>",
+    "ledtrad": "<p>Var syns flygplanet först och var syns det sedan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.477",
@@ -93678,8 +93713,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du startar i punkten (2, 1) och förflyttar dig med vektorn \\(\\vec v=(3,4)\\). Var hamnar du?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[(2,\\ 1)+(3,\\ 4)=(5,\\ 5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 5)\\)</p></div>",
+    "t": "<p>En spelpjäs står på rutan \\((2,\\ 1)\\) på en spelplan och flyttas enligt vektorn \\(\\vec v=(3,\\ 4)\\). På vilken ruta hamnar pjäsen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[(2+3,\\ 1+4)=(5,\\ 5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ 5)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -93702,13 +93737,14 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Vektorn talar om hur mycket x och y ändras under förflyttningen.</p>",
+    "ledtrad": "<p>Vektorn säger hur många steg pjäsen flyttas i x-led och i y-led.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.478",
@@ -93720,7 +93756,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En robot startar i (−1, 5) och följer vektorn \\(\\vec v=(4,-6)\\). Vilka koordinater har slutpunkten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[(-1,\\ 5)+(4,\\ -6)=(3,\\ -1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ -1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[(-1+4,\\ 5+(-6))=(3,\\ -1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ −1)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -93743,13 +93779,14 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Vektorn talar om hur mycket x och y ändras under förflyttningen.</p>",
+    "ledtrad": "<p>Lägg till vektorns komponenter till startpunkten. Vad gör den negativa komponenten med y?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.479",
@@ -93761,7 +93798,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vektorn \\(\\vec v=(-3,-3)\\) ritas med början i (0, −2). I vilken punkt hamnar pilspetsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Addera vektorns komponenter till startpunkten: (0, −2) + (−3, −3) = (−3, −5).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>(−3, −5)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pilspetsen = startpunkt + vektor</p><div class=\"facit-matte\">\\[\\begin{aligned}&(0+(-3),\\ -2+(-3))\\\\&=(-3,\\ -5)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−3,\\ −5)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "geogebra": false,
     "miniräknare": false,
@@ -93784,13 +93821,14 @@ window.BANKMA1 = [
       "x-koordinat",
       "y-koordinat"
     ],
-    "ledtrad": "<p>Vektorn talar om hur mycket x och y ändras under förflyttningen.</p>",
+    "ledtrad": "<p>Båda komponenterna är negativa. Åt vilka håll går pilen från (0, −2)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vektor från start- och slutpunkt"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.480",
@@ -93802,7 +93840,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad beskriver en vektor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En vektor har både längd (storlek) och riktning, till exempel en förflyttning eller en kraft.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En storhet med både storlek och riktning.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En vektor har två egenskaper</p><p>Den har en storlek (längd) och en riktning. Exempel är en förflyttning eller en kraft.</p></li><li><p class=\"facit-rubrik\">Varför de andra svaren inte stämmer</p><p>En punkt har bara ett läge, en vinkel är ett mått mellan två linjer, och bara en storlek saknar riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En storhet med både storlek och riktning</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -93813,11 +93851,32 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Tänk på vektorns två egenskaper: längd och riktning.</p>",
+    "ledtrad": "<p>Tänk på en förflyttning. Räcker det att veta hur långt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "En punkt i koordinatsystemet", "ratt": false, "kommentar": "En punkt har ett läge men ingen riktning."}, {"txt": "En storhet med både storlek och riktning", "ratt": true}, {"txt": "En vinkel mellan två linjer", "ratt": false, "kommentar": "En vinkel är inte en vektor."}, {"txt": "Bara en storlek", "ratt": false, "kommentar": "En vektor har också en riktning."}]
+    "alternativ": [
+      {
+        "txt": "En punkt i koordinatsystemet",
+        "ratt": false,
+        "kommentar": "En punkt har ett läge men ingen riktning."
+      },
+      {
+        "txt": "En storhet med både storlek och riktning",
+        "ratt": true
+      },
+      {
+        "txt": "En vinkel mellan två linjer",
+        "ratt": false,
+        "kommentar": "En vinkel är inte en vektor."
+      },
+      {
+        "txt": "Bara en storlek",
+        "ratt": false,
+        "kommentar": "En vektor har också en riktning."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.481",
@@ -93830,7 +93889,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Jämför \\(\\vec u=(3,-2)\\) och \\(\\vec v=(-3,2)\\). Vilket påstående om vektorerna stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alla komponenter har bytt tecken, så</p><div class=\"facit-matte\">\\[v=-u\\]</div></div></li><li><p>Längden är densamma men riktningen motsatt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De är lika långa men motsatt riktade.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför komponenterna</p><p>Båda komponenterna har bytt tecken, så \\(\\vec v=-\\vec u\\).</p></li><li><p class=\"facit-rubrik\">Längd och riktning</p><p>Multiplikation med −1 vänder riktningen men behåller längden \\(\\sqrt{3^2+2^2}=\\sqrt{13}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De är lika långa men motsatt riktade.</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "geogebra": false,
     "miniräknare": true,
@@ -93841,11 +93900,32 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Tänk på vektorns två egenskaper: längd och riktning.</p>",
+    "ledtrad": "<p>Jämför tecknen i komponenterna. Vad händer med en vektor när båda tecknen byts?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "De är lika långa men motsatt riktade", "ratt": true}, {"txt": "De är lika", "ratt": false, "kommentar": "Vektorerna pekar åt motsatta håll, så de är inte lika."}, {"txt": "De har olika längd", "ratt": false, "kommentar": "Båda har längden \\(\\sqrt{9+4}=\\sqrt{13}\\)."}, {"txt": "De är vinkelräta", "ratt": false, "kommentar": "Vektorerna ligger längs samma linje, så de är parallella."}]
+    "alternativ": [
+      {
+        "txt": "De är lika långa men motsatt riktade",
+        "ratt": true
+      },
+      {
+        "txt": "De är lika",
+        "ratt": false,
+        "kommentar": "Vektorerna pekar åt motsatta håll, så de är inte lika."
+      },
+      {
+        "txt": "De har olika längd",
+        "ratt": false,
+        "kommentar": "Båda har längden \\(\\sqrt{9+4}=\\sqrt{13}\\)."
+      },
+      {
+        "txt": "De är vinkelräta",
+        "ratt": false,
+        "kommentar": "Vektorerna ligger längs samma linje, så de är parallella."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.575",
@@ -93857,7 +93937,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Tre hörn i parallellogrammen \\(ABCD\\) är \\(A=(1,\\,2)\\), \\(B=(6,\\,3)\\) och \\(C=(8,\\,7)\\). Hörnen kommer i ordningen \\(A\\), \\(B\\), \\(C\\), \\(D\\) runt figuren.</p><p>Bestäm koordinaterna för \\(D\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>I en parallellogram är motstående sidor lika långa och parallella, så</p><div class=\"facit-matte\">\\[\\overrightarrow{AD}=\\overrightarrow{BC}\\].</div></div></li><li><div class=\"facit-matte\">\\[\\overrightarrow{BC}=(8-6,\\ 7-3)=(2,\\,4)\\].</div></li><li><div class=\"facit-matte\">\\[D=A+\\overrightarrow{BC}=(1+2,\\ 2+4)=(3,\\,6)\\].</div></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[\\overrightarrow{DC}=(5,\\,1)=\\overrightarrow{AB}\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(D=(3,\\,6)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motstående sidor i en parallellogram är parallella och lika långa: \\(\\overrightarrow{AD}=\\overrightarrow{BC}\\)</p></li><li><p class=\"facit-rubrik\">Bestäm vektorn BC</p><div class=\"facit-matte\">\\[\\overrightarrow{BC}=(8-6,\\ 7-3)=(2,\\ 4)\\]</div></li><li><p class=\"facit-rubrik\">Gå från A med samma vektor</p><div class=\"facit-matte\">\\[D=(1+2,\\ 2+4)=(3,\\ 6)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(\\overrightarrow{DC}\\) ska vara lika med \\(\\overrightarrow{AB}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{DC}=(8-3,\\ 7-6)=(5,\\ 1)\\\\&\\overrightarrow{AB}=(6-1,\\ 3-2)=(5,\\ 1)\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(D=(3,\\ 6)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "formaga": [
       "problemlösning",
@@ -93880,7 +93960,8 @@ window.BANKMA1 = [
       "x",
       "y"
     ],
-    "svarsstruktur": "ordnad"
+    "svarsstruktur": "ordnad",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.482",
@@ -165102,7 +165183,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar vektorn \\(\\vec u\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"312\" height=\"278\" viewBox=\"0 0 312 278\" role=\"img\" aria-label=\"Rutnät med vektorn u från (1, 1) till (4, 3).\"><title>Rutnät med vektorn u från (1, 1) till (4, 3).</title><rect x=\"1\" y=\"1\" width=\"310\" height=\"276\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"258.0\" x2=\"20.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"258.0\" x2=\"54.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"88.0\" y1=\"258.0\" x2=\"88.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"122.0\" y1=\"258.0\" x2=\"122.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"156.0\" y1=\"258.0\" x2=\"156.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"258.0\" x2=\"190.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"258.0\" x2=\"224.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"258.0\" y1=\"258.0\" x2=\"258.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"292.0\" y1=\"258.0\" x2=\"292.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"258.0\" x2=\"292.0\" y2=\"258.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"224.0\" x2=\"292.0\" y2=\"224.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"190.0\" x2=\"292.0\" y2=\"190.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"156.0\" x2=\"292.0\" y2=\"156.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"122.0\" x2=\"292.0\" y2=\"122.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"88.0\" x2=\"292.0\" y2=\"88.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"54.0\" x2=\"292.0\" y2=\"54.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"292.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"258.0\" x2=\"54.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"20.0\" y1=\"224.0\" x2=\"292.0\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"49.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text x=\"88.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><text x=\"49.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">1</text><line x1=\"88.0\" y1=\"190.0\" x2=\"181.7\" y2=\"127.5\" stroke=\"#2f6fca\" stroke-width=\"3\"/><polygon points=\"190.0,122.0 182.5,134.2 175.9,124.2\" fill=\"#2f6fca\"/><rect x=\"138.3\" y=\"158.6\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"146.8\" y=\"172.6\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">u</text></svg></span><p>Skriv \\(\\vec u\\) i koordinatform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><p>Läs av start (1, 1) och spets (4, 3) i figuren.</p><div class=\"facit-matte\">\\[(4-1,\\ 3-1)=(3,\\ 2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ 2)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna rutor från vektorns början till spetsen</p><p>Vektorn börjar i (1, 1) och slutar i (4, 3). Den går 3 rutor åt höger och 2 rutor uppåt.</p><div class=\"facit-matte\">\\[\\vec u=(4-1,\\ 3-1)=(3,\\ 2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec u=(3,\\ 2)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "formaga": [
       "begrepp"
@@ -165128,7 +165209,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.771",
@@ -165139,8 +165221,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En robot går 4 steg åt vänster och 3 steg uppåt. Skriv förflyttningen som en vektor.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänster ger negativ x-komponent och uppåt positiv y-komponent</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-4,\\ 3)\\)</p></div>",
+    "t": "<p>En myra kryper 4 rutor åt vänster och 3 rutor uppåt på ett rutat papper. Skriv förflyttningen som en vektor.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänster är negativ x-riktning och uppåt positiv y-riktning</p><p>4 rutor åt vänster ger x-komponenten −4 och 3 rutor uppåt ger y-komponenten 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−4,\\ 3)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "formaga": [
       "begrepp"
@@ -165151,7 +165233,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Vänster ger negativ x-komponent.</p>",
+    "ledtrad": "<p>Vilken av riktningarna ger en negativ komponent?</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       -4,
@@ -165166,7 +165248,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.772",
@@ -165177,8 +165260,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En förflyttning med vektorn \\((5,\\ 4)\\) startar i \\(A=(-2,\\ -1)\\). I vilken punkt slutar den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[(-2,\\ -1)+(5,\\ 4)=(3,\\ 3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ 3)\\)</p></div>",
+    "t": "<p>På en karta över en nöjespark ligger entrén i \\(A=(-2,\\ -1)\\). Från entrén går man enligt vektorn \\((5,\\ 4)\\) till karusellen. Vilka koordinater har karusellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[(-2+5,\\ -1+4)=(3,\\ 3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ 3)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "formaga": [
       "procedur"
@@ -165204,7 +165287,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-koordinat",
       "y-koordinat"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.773",
@@ -165216,7 +165300,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar fyra vektorer.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"278\" viewBox=\"0 0 380 278\" role=\"img\" aria-label=\"Rutnät med fyra vektorer: a från (0, 0) till (2, 3), b från (3, 1) till (5, 4), c från (5, 0) till (7, 2) och d från (6, 5) till (8, 2).\"><title>Rutnät med fyra vektorer: a från (0, 0) till (2, 3), b från (3, 1) till (5, 4), c från (5, 0) till (7, 2) och d från (6, 5) till (8, 2).</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"276\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"258.0\" x2=\"20.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"258.0\" x2=\"54.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"88.0\" y1=\"258.0\" x2=\"88.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"122.0\" y1=\"258.0\" x2=\"122.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"156.0\" y1=\"258.0\" x2=\"156.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"258.0\" x2=\"190.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"258.0\" x2=\"224.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"258.0\" y1=\"258.0\" x2=\"258.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"292.0\" y1=\"258.0\" x2=\"292.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"326.0\" y1=\"258.0\" x2=\"326.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"360.0\" y1=\"258.0\" x2=\"360.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"258.0\" x2=\"360.0\" y2=\"258.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"224.0\" x2=\"360.0\" y2=\"224.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"190.0\" x2=\"360.0\" y2=\"190.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"156.0\" x2=\"360.0\" y2=\"156.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"122.0\" x2=\"360.0\" y2=\"122.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"88.0\" x2=\"360.0\" y2=\"88.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"54.0\" x2=\"360.0\" y2=\"54.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"360.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"258.0\" x2=\"54.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"20.0\" y1=\"224.0\" x2=\"360.0\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"49.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text x=\"88.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><text x=\"49.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">1</text><line x1=\"54.0\" y1=\"224.0\" x2=\"116.5\" y2=\"130.3\" stroke=\"#2f6fca\" stroke-width=\"3\"/><polygon points=\"122.0,122.0 119.8,136.1 109.8,129.5\" fill=\"#2f6fca\"/><rect x=\"91.1\" y=\"171.8\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"99.6\" y=\"185.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f6fca\" font-weight=\"bold\">a</text><line x1=\"156.0\" y1=\"190.0\" x2=\"218.5\" y2=\"96.3\" stroke=\"#c2410c\" stroke-width=\"3\"/><polygon points=\"224.0,88.0 221.8,102.1 211.8,95.5\" fill=\"#c2410c\"/><rect x=\"193.1\" y=\"137.8\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"201.6\" y=\"151.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">b</text><line x1=\"224.0\" y1=\"224.0\" x2=\"284.9\" y2=\"163.1\" stroke=\"#2f7d4a\" stroke-width=\"3\"/><polygon points=\"292.0,156.0 287.1,169.4 278.6,160.9\" fill=\"#2f7d4a\"/><rect x=\"259.4\" y=\"190.9\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"267.9\" y=\"204.9\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\">c</text><line x1=\"258.0\" y1=\"54.0\" x2=\"320.5\" y2=\"147.7\" stroke=\"#6B4C93\" stroke-width=\"3\"/><polygon points=\"326.0,156.0 313.8,148.5 323.8,141.9\" fill=\"#6B4C93\"/><rect x=\"271.9\" y=\"103.8\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"280.4\" y=\"117.8\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#6B4C93\" font-weight=\"bold\">d</text></svg></span><p>Vilken av de andra vektorerna är lika med \\(\\vec a\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\vec a=(2,\\ 3)\\) och \\(\\vec b=(2,\\ 3)\\). Lika vektorer har samma längd och riktning, var de än börjar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec b\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv vektorerna i koordinatform</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec a=(2,\\ 3),\\quad\\vec b=(2,\\ 3)\\\\&\\vec c=(2,\\ 2),\\quad\\vec d=(2,\\ -3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lika vektorer har samma längd och samma riktning</p><p>\\(\\vec b\\) har samma komponenter som \\(\\vec a\\). Att den börjar på ett annat ställe spelar ingen roll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec b\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "formaga": [
       "begrepp"
@@ -165233,25 +165317,26 @@ window.BANKMA1 = [
     "tolerans": null,
     "alternativ": [
       {
-        "txt": "b",
+        "txt": "\\(\\vec b\\)",
         "ratt": true
       },
       {
-        "txt": "c",
+        "txt": "\\(\\vec c\\)",
         "ratt": false,
-        "kommentar": "c = (2, 2)."
+        "kommentar": "\\(\\vec c=(2,\\ 2)\\) har en annan riktning än \\(\\vec a=(2,\\ 3)\\)."
       },
       {
-        "txt": "d",
+        "txt": "\\(\\vec d\\)",
         "ratt": false,
-        "kommentar": "d = (2, −3) har en annan riktning."
+        "kommentar": "\\(\\vec d=(2,\\ -3)\\) pekar snett nedåt, inte snett uppåt."
       },
       {
         "txt": "Ingen",
         "ratt": false,
-        "kommentar": "Startpunkten spelar ingen roll."
+        "kommentar": "\\(\\vec b=(2,\\ 3)\\) är lika med \\(\\vec a\\). Var en vektor börjar spelar ingen roll."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.774",
@@ -165263,7 +165348,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Punkterna är \\(A=(6,\\ -2)\\) och \\(B=(1,\\ 4)\\). Bestäm vektorn \\(\\overrightarrow{BA}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><div class=\"facit-matte\">\\[\\overrightarrow{BA}=(6-1,\\ -2-4)=(5,\\ -6)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ -6)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\overrightarrow{BA}\\) börjar i B och slutar i A: \\(\\overrightarrow{BA}=(x_A-x_B,\\ y_A-y_B)\\)</p><div class=\"facit-matte\">\\[\\overrightarrow{BA}=(6-1,\\ -2-4)=(5,\\ -6)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((5,\\ −6)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "formaga": [
       "procedur"
@@ -165289,7 +165374,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.775",
@@ -165301,7 +165387,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En båt startar i punkten \\((1,\\ 1)\\) och förflyttas först med \\((2,\\ -1)\\) och sedan med \\((-5,\\ 4)\\). Var hamnar båten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[(1+2-5,\\ 1-1+4)=(-2,\\ 4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-2,\\ 4)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop förflyttningarna</p><div class=\"facit-matte\">\\[(2,\\ -1)+(-5,\\ 4)=(-3,\\ 3)\\]</div></li><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + hela förflyttningen</p><div class=\"facit-matte\">\\[(1-3,\\ 1+3)=(-2,\\ 4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((−2,\\ 4)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "formaga": [
       "procedur"
@@ -165312,7 +165398,7 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Lägg till båda förflyttningarna.</p>",
+    "ledtrad": "<p>Lägg ihop de två förflyttningarna först, eller ta dem en i taget.</p>",
     "svarstyp": "flera_delar",
     "rättSvar": [
       -2,
@@ -165327,7 +165413,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-koordinat",
       "y-koordinat"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.776",
@@ -165340,7 +165427,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilken av vektorerna pekar rakt uppåt?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rakt uppåt: x-komponenten är 0 och y-komponenten positiv</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((0,\\ 3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rakt uppåt betyder ingen förflyttning i x-led</p><p>x-komponenten ska vara 0 och y-komponenten positiv. Det gäller bara (0, 3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((0,\\ 3)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "formaga": [
       "begrepp"
@@ -165375,7 +165462,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Den pekar snett uppåt."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.777",
@@ -165387,7 +165475,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En drönare landar i \\(B=(4,\\ 2)\\) efter att ha flugit enligt vektorn \\((-3,\\ 5)\\). Var startade den?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startpunkt = slutpunkt − vektor</p><div class=\"facit-matte\">\\[(4,\\ 2)-(-3,\\ 5)=(7,\\ -3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((7,\\ -3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå baklänges: startpunkt = slutpunkt − vektor</p><div class=\"facit-matte\">\\[(4-(-3),\\ 2-5)=(7,\\ -3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[(7+(-3),\\ -3+5)=(4,\\ 2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((7,\\ −3)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "formaga": [
       "procedur"
@@ -165413,7 +165501,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-koordinat",
       "y-koordinat"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.778",
@@ -165425,7 +165514,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Vektorn från A till B är \\((4,\\ -2)\\) och vektorn från B till C är \\((2,\\ 5)\\). Bestäm vektorn \\(\\overrightarrow{AC}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}\\)</p><div class=\"facit-matte\">\\[(4,\\ -2)+(2,\\ 5)=(6,\\ 3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ 3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att gå från A till C via B: \\(\\overrightarrow{AC}=\\overrightarrow{AB}+\\overrightarrow{BC}\\)</p><div class=\"facit-matte\">\\[\\overrightarrow{AC}=(4+2,\\ -2+5)=(6,\\ 3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((6,\\ 3)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "formaga": [
       "procedur"
@@ -165451,7 +165540,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.779",
@@ -165463,7 +165553,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Figuren visar vektorn \\(\\vec v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"312\" height=\"278\" viewBox=\"0 0 312 278\" role=\"img\" aria-label=\"Rutnät med vektorn v från (4, 4) till (2, 1).\"><title>Rutnät med vektorn v från (4, 4) till (2, 1).</title><rect x=\"1\" y=\"1\" width=\"310\" height=\"276\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"258.0\" x2=\"20.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"258.0\" x2=\"54.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"88.0\" y1=\"258.0\" x2=\"88.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"122.0\" y1=\"258.0\" x2=\"122.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"156.0\" y1=\"258.0\" x2=\"156.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"190.0\" y1=\"258.0\" x2=\"190.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"224.0\" y1=\"258.0\" x2=\"224.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"258.0\" y1=\"258.0\" x2=\"258.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"292.0\" y1=\"258.0\" x2=\"292.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"258.0\" x2=\"292.0\" y2=\"258.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"224.0\" x2=\"292.0\" y2=\"224.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"190.0\" x2=\"292.0\" y2=\"190.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"156.0\" x2=\"292.0\" y2=\"156.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"122.0\" x2=\"292.0\" y2=\"122.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"88.0\" x2=\"292.0\" y2=\"88.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"54.0\" x2=\"292.0\" y2=\"54.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"20.0\" x2=\"292.0\" y2=\"20.0\" stroke=\"#dde4ec\" stroke-width=\"1\"/><line x1=\"54.0\" y1=\"258.0\" x2=\"54.0\" y2=\"20.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><line x1=\"20.0\" y1=\"224.0\" x2=\"292.0\" y2=\"224.0\" stroke=\"#172b3a\" stroke-width=\"1.6\"/><text x=\"49.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">0</text><text x=\"88.0\" y=\"238.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"middle\" fill=\"#5b6773\">1</text><text x=\"49.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"11\" text-anchor=\"end\" fill=\"#5b6773\">1</text><line x1=\"190.0\" y1=\"88.0\" x2=\"127.5\" y2=\"181.7\" stroke=\"#c2410c\" stroke-width=\"3\"/><polygon points=\"122.0,190.0 124.2,175.9 134.2,182.5\" fill=\"#c2410c\"/><rect x=\"135.9\" y=\"122.2\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"144.4\" y=\"136.2\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">v</text></svg></span><p>Skriv \\(\\vec v\\) i koordinatform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vektorn från A till B: \\(\\overrightarrow{AB}=(x_B-x_A,\\ y_B-y_A)\\)</p><p>Läs av start (4, 4) och spets (2, 1) i figuren.</p><div class=\"facit-matte\">\\[(2-4,\\ 1-4)=(-2,\\ -3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-2,\\ -3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna rutor från vektorns början till spetsen</p><p>Vektorn börjar i (4, 4) och slutar i (2, 1). Den går 2 rutor åt vänster och 3 rutor nedåt.</p><div class=\"facit-matte\">\\[\\vec v=(2-4,\\ 1-4)=(-2,\\ -3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec v=(-2,\\ -3)\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "formaga": [
       "begrepp"
@@ -165489,7 +165579,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x-komponent",
       "y-komponent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.780",
@@ -169921,7 +170012,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "slutpunkt ur startpunkt och vektor",
     "t": "<p>Punkten \\(A=(-2,\\,5)\\) och vektorn \\(\\overrightarrow{AB}=(7,\\,-3)\\). Bestäm koordinaterna för punkten B.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[B=(-2+7,\\;5+(-3))=(5,\\,2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=(5,\\,2)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slutpunkt = startpunkt + vektor</p><div class=\"facit-matte\">\\[B=(-2+7,\\ 5+(-3))=(5,\\ 2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B=(5,\\ 2)\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "formaga": [
       "procedur"
@@ -169953,7 +170044,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "x",
       "y"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.821",
@@ -169966,7 +170058,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "vilka vektorer är lika",
     "t": "<p>Figuren visar fyra vektorer i ett rutnät.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"300\" viewBox=\"0 0 380 300\" role=\"img\" aria-label=\"Rutnät med fyra vektorer. a går 3 rutor höger och 2 upp. b går 3 höger och 2 upp men börjar på ett annat ställe. c går 3 vänster och 2 ned. d går 2 höger och 3 upp.\"><title>Rutnät med fyra vektorer. a går 3 rutor höger och 2 upp. b går 3 höger och 2 upp men börjar på ett annat ställe. c går 3 vänster och 2 ned. d går 2 höger och 3 upp.</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30\" y1=\"270\" x2=\"30\" y2=\"30\" stroke=\"#e3e8ee\"/><line x1=\"70\" y1=\"270\" x2=\"70\" y2=\"30\" stroke=\"#e3e8ee\"/><line x1=\"110\" y1=\"270\" x2=\"110\" y2=\"30\" stroke=\"#e3e8ee\"/><line x1=\"150\" y1=\"270\" x2=\"150\" y2=\"30\" stroke=\"#e3e8ee\"/><line x1=\"190\" y1=\"270\" x2=\"190\" y2=\"30\" stroke=\"#e3e8ee\"/><line x1=\"230\" y1=\"270\" x2=\"230\" y2=\"30\" stroke=\"#e3e8ee\"/><line x1=\"270\" y1=\"270\" x2=\"270\" y2=\"30\" stroke=\"#e3e8ee\"/><line x1=\"310\" y1=\"270\" x2=\"310\" y2=\"30\" stroke=\"#e3e8ee\"/><line x1=\"350\" y1=\"270\" x2=\"350\" y2=\"30\" stroke=\"#e3e8ee\"/><line x1=\"30\" y1=\"270\" x2=\"350\" y2=\"270\" stroke=\"#e3e8ee\"/><line x1=\"30\" y1=\"230\" x2=\"350\" y2=\"230\" stroke=\"#e3e8ee\"/><line x1=\"30\" y1=\"190\" x2=\"350\" y2=\"190\" stroke=\"#e3e8ee\"/><line x1=\"30\" y1=\"150\" x2=\"350\" y2=\"150\" stroke=\"#e3e8ee\"/><line x1=\"30\" y1=\"110\" x2=\"350\" y2=\"110\" stroke=\"#e3e8ee\"/><line x1=\"30\" y1=\"70\" x2=\"350\" y2=\"70\" stroke=\"#e3e8ee\"/><line x1=\"30\" y1=\"30\" x2=\"350\" y2=\"30\" stroke=\"#e3e8ee\"/><line x1=\"30.0\" y1=\"230.0\" x2=\"142.5\" y2=\"155.0\" stroke=\"#216d87\" stroke-width=\"3\"/><polygon points=\"150.0,150.0 142.6,160.7 137.3,152.7\" fill=\"#216d87\"/><text x=\"80.0\" y=\"180.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\" font-style=\"italic\">a</text><line x1=\"190.0\" y1=\"150.0\" x2=\"302.5\" y2=\"75.0\" stroke=\"#c2410c\" stroke-width=\"3\"/><polygon points=\"310.0,70.0 302.6,80.7 297.3,72.7\" fill=\"#c2410c\"/><text x=\"240.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\" font-style=\"italic\">b</text><line x1=\"310.0\" y1=\"190.0\" x2=\"197.5\" y2=\"265.0\" stroke=\"#2f7d4a\" stroke-width=\"3\"/><polygon points=\"190.0,270.0 197.4,259.3 202.7,267.3\" fill=\"#2f7d4a\"/><text x=\"262.0\" y=\"246.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#2f7d4a\" font-weight=\"bold\" font-style=\"italic\">c</text><line x1=\"70.0\" y1=\"150.0\" x2=\"145.0\" y2=\"37.5\" stroke=\"#7a4fa3\" stroke-width=\"3\"/><polygon points=\"150.0,30.0 147.3,42.7 139.3,37.4\" fill=\"#7a4fa3\"/><text x=\"96.0\" y=\"94.0\" font-family=\"Arial,sans-serif\" font-size=\"17\" text-anchor=\"middle\" fill=\"#7a4fa3\" font-weight=\"bold\" font-style=\"italic\">d</text></svg></span><p>Vilka två vektorer är lika?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv vektorerna i koordinatform</p><div class=\"facit-matte\">\\[\\begin{gathered}\\vec a=(3,\\,2),\\quad \\vec b=(3,\\,2),\\\\\\vec c=(-3,\\,-2),\\quad \\vec d=(2,\\,3)\\end{gathered}\\]</div><p>Två vektorer är lika om de har samma längd och samma riktning, oavsett var de börjar. Det gäller \\(\\vec a\\) och \\(\\vec b\\). \\(\\vec c\\) har samma längd men motsatt riktning, och \\(\\vec d\\) har en annan riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec a\\) och \\(\\vec b\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv vektorerna i koordinatform</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\vec a=(3,\\ 2),\\quad\\vec b=(3,\\ 2)\\\\&\\vec c=(-3,\\ -2),\\quad\\vec d=(2,\\ 3)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lika vektorer har samma längd och samma riktning, var de än börjar</p><p>Det gäller \\(\\vec a\\) och \\(\\vec b\\). \\(\\vec c\\) är lika lång men motsatt riktad, och \\(\\vec d\\) har en annan riktning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\vec a\\) och \\(\\vec b\\)</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "formaga": [
       "begrepp"
@@ -170001,7 +170093,8 @@ window.BANKMA1 = [
         "txt": "\\(\\vec a\\) och \\(\\vec b\\)",
         "ratt": true
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.822",
@@ -170014,7 +170107,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "tre punkter på en linje",
     "t": "<p>Punkterna är \\(A=(1,\\,1)\\), \\(B=(4,\\,5)\\) och \\(C=(10,\\,13)\\). Bestäm talet k så att \\(\\overrightarrow{AC}=k\\cdot\\overrightarrow{AB}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm vektorerna som slutpunkt minus startpunkt</p><div class=\"facit-matte\">\\[\\overrightarrow{AB}=(4-1,\\;5-1)=(3,\\,4)\\]</div><div class=\"facit-matte\">\\[\\overrightarrow{AC}=(10-1,\\;13-1)=(9,\\,12)\\]</div></li><li><p class=\"facit-rubrik\">\\(\\overrightarrow{AC}\\) är tre gånger \\(\\overrightarrow{AB}\\)</p><div class=\"facit-matte\">\\[(9,\\,12)=3\\cdot(3,\\,4)\\]</div><p>Eftersom \\(\\overrightarrow{AC}\\) är en multipel av \\(\\overrightarrow{AB}\\) ligger A, B och C på samma räta linje.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm vektorerna från A</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\overrightarrow{AB}=(4-1,\\ 5-1)=(3,\\ 4)\\\\&\\overrightarrow{AC}=(10-1,\\ 13-1)=(9,\\ 12)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför komponenterna: \\(\\overrightarrow{AC}=k\\cdot\\overrightarrow{AB}\\)</p><div class=\"facit-matte\">\\[k=\\frac{9}{3}=\\frac{12}{4}=3\\]</div></li><li><p class=\"facit-rubrik\">Samma tal för båda komponenterna</p><p>\\(\\overrightarrow{AC}\\) är alltså 3 gånger \\(\\overrightarrow{AB}\\). Därför ligger A, B och C på samma räta linje.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\)</p></div>",
     "familj": "Vektor från start- och slutpunkt",
     "formaga": [
       "procedur",
@@ -170030,7 +170123,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 3,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.823",
@@ -170043,8 +170137,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "avstånd efter två förflyttningar",
     "t": "<p>En drönare flyger först enligt vektorn \\((12,\\,-5)\\) och sedan enligt \\((-3,\\,9)\\). En enhet motsvarar 1 m. Hur långt från startpunkten är drönaren efter båda förflyttningarna?</p>",
-    "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop förflyttningarna</p><div class=\"facit-matte\">\\[(12+(-3),\\;-5+9)=(9,\\,4)\\]</div></li><li><p class=\"facit-rubrik\">Längden av vektorn</p><div class=\"facit-matte\">\\[\\sqrt{9^2+4^2}=\\sqrt{97}\\approx9{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,8 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop förflyttningarna</p><div class=\"facit-matte\">\\[(12+(-3),\\ -5+9)=(9,\\ 4)\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är vektorns längd: \\(|(x,\\ y)|=\\sqrt{x^2+y^2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\sqrt{9^2+4^2}=\\sqrt{81+16}\\\\&=\\sqrt{97}\\approx9{,}8\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 9,8 m</p></div>",
     "familj": "Tolka och beskriva vektorer",
     "formaga": [
       "problemlösning"
@@ -170058,9 +170151,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Addera vektorerna först. Längden får du med Pythagoras sats.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "rättSvar": 9.8,
-    "tolerans": 0.05,
-    "svarEnhet": "m"
+    "rättSvar": 9.848857801796104,
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.781",

@@ -2,6 +2,8 @@
  * Kompletterad mot Gy25 med riktade kvalitetsuppgifter. */
 window.BANK2 = [
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.1",
     "kap": 1,
     "omr": "cirkel",
@@ -238,6 +240,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.5",
     "kap": 1,
     "omr": "cirkel",
@@ -316,6 +320,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.7",
     "kap": 1,
     "omr": "cirkel",
@@ -363,6 +369,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.8",
     "kap": 1,
     "omr": "cirkel",
@@ -447,6 +455,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.9",
     "kap": 1,
     "omr": "cirkel",
@@ -474,6 +484,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.10",
     "kap": 1,
     "omr": "cirkel",
@@ -539,6 +551,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.11",
     "kap": 1,
     "omr": "cirkel",
@@ -565,6 +579,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.12",
     "kap": 1,
     "omr": "cirkel",
@@ -612,6 +628,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.13",
     "kap": 1,
     "omr": "cirkel",
@@ -640,6 +658,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.14",
     "kap": 1,
     "omr": "cirkel",
@@ -686,6 +706,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.15",
     "kap": 1,
     "omr": "cirkel",
@@ -733,6 +755,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.16",
     "kap": 1,
     "omr": "kast",
@@ -798,6 +822,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.17",
     "kap": 1,
     "omr": "kast",
@@ -866,6 +892,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.18",
     "kap": 1,
     "omr": "kast",
@@ -893,6 +921,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.19",
     "kap": 1,
     "omr": "kast",
@@ -961,6 +991,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.20",
     "kap": 1,
     "omr": "kast",
@@ -1029,6 +1061,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.21",
     "kap": 1,
     "omr": "kast",
@@ -1056,6 +1090,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.22",
     "kap": 1,
     "omr": "kast",
@@ -1121,6 +1157,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.23",
     "kap": 1,
     "omr": "kast",
@@ -1204,6 +1242,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.24",
     "kap": 1,
     "omr": "kast",
@@ -1229,6 +1269,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.25",
     "kap": 1,
     "omr": "kast",
@@ -1294,6 +1336,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.26",
     "kap": 1,
     "omr": "kast",
@@ -1319,6 +1363,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.27",
     "kap": 1,
     "omr": "kast",
@@ -1344,6 +1390,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.28",
     "kap": 1,
     "omr": "kast",
@@ -1369,6 +1417,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.29",
     "kap": 1,
     "omr": "kast",
@@ -1415,6 +1465,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.30",
     "kap": 1,
     "omr": "kast",
@@ -1470,6 +1522,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.31",
     "kap": 1,
     "omr": "cirkel",
@@ -1554,6 +1608,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.32",
     "kap": 1,
     "omr": "cirkel",
@@ -1638,6 +1694,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.33",
     "kap": 1,
     "omr": "cirkel",
@@ -1691,6 +1749,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.34",
     "kap": 1,
     "omr": "cirkel",
@@ -1776,6 +1836,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.35",
     "kap": 1,
     "omr": "cirkel",
@@ -1832,6 +1894,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.36",
     "kap": 1,
     "omr": "cirkel",
@@ -1896,6 +1960,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.37",
     "kap": 1,
     "omr": "kast",
@@ -1979,6 +2045,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.38",
     "kap": 1,
     "omr": "kast",
@@ -2147,6 +2215,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.40",
     "kap": 1,
     "omr": "kast",
@@ -2202,6 +2272,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.41",
     "kap": 1,
     "omr": "kast",
@@ -2285,6 +2357,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.42",
     "kap": 1,
     "omr": "kast",
@@ -2368,6 +2442,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.58",
     "kap": 1,
     "omr": "kast",
@@ -2423,6 +2499,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.59",
     "kap": 1,
     "omr": "kast",
@@ -2488,6 +2566,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.60",
     "kap": 1,
     "omr": "kast",
@@ -2534,6 +2614,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.61",
     "kap": 1,
     "omr": "kast",
@@ -2613,6 +2695,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.62",
     "kap": 1,
     "omr": "kast",
@@ -2668,6 +2752,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.63",
     "kap": 1,
     "omr": "kast",
@@ -2723,6 +2809,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.64",
     "kap": 1,
     "omr": "kast",
@@ -2802,6 +2890,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.65",
     "kap": 1,
     "omr": "kast",
@@ -2857,6 +2947,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.66",
     "kap": 1,
     "omr": "kast",
@@ -2912,6 +3004,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.67",
     "kap": 1,
     "omr": "kast",
@@ -2967,6 +3061,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.68",
     "kap": 1,
     "omr": "kast",
@@ -3022,6 +3118,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.69",
     "kap": 1,
     "omr": "kast",
@@ -3078,6 +3176,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.70",
     "kap": 1,
     "omr": "kast",
@@ -3124,6 +3224,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.71",
     "kap": 1,
     "omr": "kast",
@@ -3179,6 +3281,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.72",
     "kap": 1,
     "omr": "kast",
@@ -3234,6 +3338,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.73",
     "kap": 1,
     "omr": "kast",
@@ -3289,6 +3395,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.74",
     "kap": 1,
     "omr": "kast",
@@ -3335,6 +3443,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.75",
     "kap": 1,
     "omr": "kast",
@@ -3399,6 +3509,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.76",
     "kap": 1,
     "omr": "kast",
@@ -3454,6 +3566,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.77",
     "kap": 1,
     "omr": "kast",
@@ -3509,6 +3623,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.78",
     "kap": 1,
     "omr": "kast",
@@ -4634,6 +4750,8 @@ window.BANK2 = [
     "familjNyckel": "kast__kast_mot_ett_mal"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.1",
     "kap": 2,
     "omr": "fjadrar",
@@ -4663,6 +4781,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.2",
     "kap": 2,
     "omr": "fjadrar",
@@ -4692,6 +4812,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.3",
     "kap": 2,
     "omr": "fjadrar",
@@ -4721,6 +4843,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.4",
     "kap": 2,
     "omr": "fjadrar",
@@ -4750,6 +4874,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.5",
     "kap": 2,
     "omr": "fjadrar",
@@ -4779,6 +4905,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.6",
     "kap": 2,
     "omr": "fjadrar",
@@ -4807,6 +4935,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.7",
     "kap": 2,
     "omr": "fjadrar",
@@ -4834,6 +4964,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.8",
     "kap": 2,
     "omr": "fjadrar",
@@ -4863,6 +4995,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.9",
     "kap": 2,
     "omr": "fjadrar",
@@ -4890,6 +5024,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.10",
     "kap": 2,
     "omr": "fjadrar",
@@ -4917,6 +5053,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.11",
     "kap": 2,
     "omr": "fjadrar",
@@ -4945,6 +5083,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.12",
     "kap": 2,
     "omr": "fjadrar",
@@ -4975,6 +5115,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.13",
     "kap": 2,
     "omr": "fjadrar",
@@ -5004,6 +5146,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.14",
     "kap": 2,
     "omr": "fjadrar",
@@ -5031,6 +5175,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.15",
     "kap": 2,
     "omr": "fjadrar",
@@ -5058,6 +5204,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.16",
     "kap": 2,
     "omr": "svangningar",
@@ -5084,6 +5232,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.17",
     "kap": 2,
     "omr": "svangningar",
@@ -5110,6 +5260,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.18",
     "kap": 2,
     "omr": "svangningar",
@@ -5134,6 +5286,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.19",
     "kap": 2,
     "omr": "svangningar",
@@ -5160,6 +5314,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.20",
     "kap": 2,
     "omr": "svangningar",
@@ -5186,6 +5342,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.21",
     "kap": 2,
     "omr": "svangningar",
@@ -5212,6 +5370,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.22",
     "kap": 2,
     "omr": "svangningar",
@@ -5236,6 +5396,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.23",
     "kap": 2,
     "omr": "svangningar",
@@ -5260,6 +5422,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.24",
     "kap": 2,
     "omr": "svangningar",
@@ -5286,6 +5450,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.25",
     "kap": 2,
     "omr": "svangningar",
@@ -5310,6 +5476,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.26",
     "kap": 2,
     "omr": "svangningar",
@@ -5336,6 +5504,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.27",
     "kap": 2,
     "omr": "svangningar",
@@ -5360,6 +5530,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.28",
     "kap": 2,
     "omr": "svangningar",
@@ -5384,6 +5556,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.29",
     "kap": 2,
     "omr": "svangningar",
@@ -5408,6 +5582,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.30",
     "kap": 2,
     "omr": "svangningar",
@@ -9398,6 +9574,8 @@ window.BANK2 = [
     "familjNyckel": "svangningar__fjaderoscillatorn"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.31",
     "kap": 2,
     "omr": "pendlar",
@@ -9425,6 +9603,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.32",
     "kap": 2,
     "omr": "pendlar",
@@ -9452,6 +9632,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.33",
     "kap": 2,
     "omr": "pendlar",
@@ -9479,6 +9661,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.34",
     "kap": 2,
     "omr": "pendlar",
@@ -9506,6 +9690,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.35",
     "kap": 2,
     "omr": "pendlar",
@@ -9531,6 +9717,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.36",
     "kap": 2,
     "omr": "pendlar",
@@ -9558,6 +9746,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.37",
     "kap": 2,
     "omr": "pendlar",
@@ -9583,6 +9773,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.38",
     "kap": 2,
     "omr": "pendlar",
@@ -9608,6 +9800,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.39",
     "kap": 2,
     "omr": "pendlar",
@@ -9635,6 +9829,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.40",
     "kap": 2,
     "omr": "pendlar",
@@ -9662,6 +9858,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.41",
     "kap": 2,
     "omr": "pendlar",
@@ -9690,6 +9888,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.42",
     "kap": 2,
     "omr": "pendlar",
@@ -9717,6 +9917,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.43",
     "kap": 1,
     "omr": "cirkel",
@@ -9747,6 +9949,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.44",
     "kap": 2,
     "omr": "pendlar",
@@ -9772,6 +9976,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.45",
     "kap": 2,
     "omr": "pendlar",
@@ -9799,6 +10005,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.46",
     "kap": 2,
     "omr": "vagrorelser",
@@ -9828,6 +10036,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.47",
     "kap": 2,
     "omr": "vagrorelser",
@@ -9857,6 +10067,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.48",
     "kap": 2,
     "omr": "vagrorelser",
@@ -9886,6 +10098,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.49",
     "kap": 2,
     "omr": "vagrorelser",
@@ -9913,6 +10127,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.50",
     "kap": 2,
     "omr": "vagrorelser",
@@ -9941,6 +10157,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.51",
     "kap": 2,
     "omr": "vagrorelser",
@@ -9970,6 +10188,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.52",
     "kap": 2,
     "omr": "staende_vagor",
@@ -9999,6 +10219,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.53",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10027,6 +10249,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.54",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10095,6 +10319,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.55",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10123,6 +10349,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.56",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10152,6 +10380,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.57",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10179,6 +10409,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.58",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10207,6 +10439,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.59",
     "kap": 2,
     "omr": "staende_vagor",
@@ -10236,6 +10470,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.60",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10264,6 +10500,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.61",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10291,6 +10529,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.62",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10318,6 +10558,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.63",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10343,6 +10585,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.64",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10370,6 +10614,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.65",
     "kap": 2,
     "omr": "staende_vagor",
@@ -10399,6 +10645,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.66",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10429,6 +10677,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.67",
     "kap": 2,
     "omr": "staende_vagor",
@@ -10460,6 +10710,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.68",
     "kap": 2,
     "omr": "vagrorelser",
@@ -10517,6 +10769,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.70",
     "kap": 2,
     "omr": "staende_vagor",
@@ -10549,6 +10803,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.71",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -10581,6 +10837,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.72",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -10613,6 +10871,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.73",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10639,6 +10899,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.74",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10665,6 +10927,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.75",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10691,6 +10955,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.76",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10717,6 +10983,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.77",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10741,6 +11009,7 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "geogebra": false,
     "id": "2.78",
     "kap": 2,
     "omr": "interferens",
@@ -10771,6 +11040,8 @@ window.BANK2 = [
     "svarVardesiffror": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.79",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10798,6 +11069,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.80",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10822,6 +11095,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.81",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10852,6 +11127,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.82",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10878,6 +11155,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.83",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -10910,6 +11189,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.84",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10934,6 +11215,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.85",
     "kap": 2,
     "omr": "interferens",
@@ -10962,6 +11245,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.86",
     "kap": 2,
     "omr": "ljudvagor",
@@ -10990,6 +11275,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.87",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11016,6 +11303,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.88",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11045,6 +11334,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.89",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11111,6 +11402,8 @@ window.BANK2 = [
     "geogebra": false
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.91",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11139,6 +11432,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.92",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11163,6 +11458,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.93",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11187,6 +11484,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.94",
     "kap": 2,
     "omr": "ljudvagor",
@@ -11212,6 +11511,7 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "geogebra": false,
     "id": "2.95",
     "kap": 2,
     "omr": "interferens",
@@ -11262,6 +11562,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.96",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11286,6 +11588,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.97",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11310,6 +11614,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.98",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11356,6 +11662,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.100",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11406,6 +11714,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.102",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11502,6 +11812,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.106",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11532,6 +11844,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.107",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11562,6 +11876,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.108",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11590,6 +11906,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.109",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11620,6 +11938,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.110",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11649,6 +11969,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.111",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11679,6 +12001,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.112",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11711,6 +12035,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.113",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11739,6 +12065,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.114",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11767,6 +12095,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.115",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -11929,6 +12259,8 @@ window.BANK2 = [
     "geogebra": false
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.119",
     "kap": 2,
     "omr": "vagrorelser",
@@ -11956,6 +12288,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.120",
     "kap": 2,
     "omr": "vagrorelser",
@@ -12023,6 +12357,7 @@ window.BANK2 = [
     "geogebra": false
   },
   {
+    "geogebra": false,
     "id": "2.122",
     "kap": 2,
     "omr": "interferens",
@@ -12073,6 +12408,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.123",
     "kap": 2,
     "omr": "staende_vagor",
@@ -12102,6 +12439,7 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "geogebra": false,
     "id": "2.124",
     "kap": 2,
     "omr": "interferens",
@@ -12152,6 +12490,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.125",
     "kap": 2,
     "omr": "staende_vagor",
@@ -12181,6 +12521,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.126",
     "kap": 2,
     "omr": "ljudvagor",
@@ -12209,6 +12551,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.127",
     "kap": 2,
     "omr": "ljudvagor",
@@ -12237,6 +12581,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.128",
     "kap": 2,
     "omr": "ljudvagor",
@@ -12265,6 +12611,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.129",
     "kap": 2,
     "omr": "ljudvagor",
@@ -12289,6 +12637,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.130",
     "kap": 2,
     "omr": "ljudvagor",
@@ -12317,6 +12667,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.131",
     "kap": 2,
     "omr": "staende_vagor",
@@ -12350,6 +12702,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.132",
     "kap": 2,
     "omr": "staende_vagor",
@@ -12382,6 +12736,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.133",
     "kap": 2,
     "omr": "ljudvagor",
@@ -12450,6 +12806,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.134",
     "kap": 2,
     "omr": "staende_vagor",
@@ -12529,6 +12887,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.136",
     "omr": "staende_vagor",
     "niva": "E",
@@ -12558,6 +12918,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.137",
     "omr": "staende_vagor",
     "niva": "C",
@@ -12587,6 +12949,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.138",
     "omr": "staende_vagor",
     "niva": "C",
@@ -12616,6 +12980,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.139",
     "omr": "staende_vagor",
     "niva": "C",
@@ -12645,6 +13011,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.140",
     "omr": "ljudvagor",
     "niva": "E",
@@ -12675,6 +13043,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.141",
     "omr": "ljudvagor",
     "niva": "C",
@@ -12699,6 +13069,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.142",
     "omr": "ljudvagor",
     "niva": "C",
@@ -12723,6 +13095,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.143",
     "omr": "ljudvagor",
     "niva": "C",
@@ -12748,6 +13122,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.144",
     "omr": "staende_vagor",
     "niva": "E",
@@ -12777,6 +13153,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.145",
     "omr": "staende_vagor",
     "niva": "C",
@@ -12806,6 +13184,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.146",
     "omr": "ljudvagor",
     "niva": "C",
@@ -12834,6 +13214,8 @@ window.BANK2 = [
     "ledtrad": "<p>Koppla vågfart, frekvens och våglängd med \\(v=f\\lambda\\). För stående vågor avgör randvillkoren hur många halva eller fjärdedels våglängder som ryms.</p>"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.147",
     "omr": "staende_vagor",
     "niva": "C",
@@ -12863,6 +13245,7 @@ window.BANK2 = [
     ]
   },
   {
+    "geogebra": false,
     "id": "2.148",
     "kap": 2,
     "omr": "interferens",
@@ -12925,6 +13308,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.149",
     "kap": 2,
     "omr": "interferens",
@@ -12953,6 +13338,7 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "geogebra": false,
     "id": "2.150",
     "kap": 2,
     "omr": "interferens",
@@ -13093,6 +13479,8 @@ window.BANK2 = [
     "geogebra": false
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.153",
     "kap": 2,
     "omr": "interferens",
@@ -13157,6 +13545,7 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "geogebra": false,
     "id": "2.154",
     "kap": 2,
     "omr": "interferens",
@@ -13225,6 +13614,7 @@ window.BANK2 = [
     "miniräknare": true
   },
   {
+    "geogebra": false,
     "id": "2.155",
     "kap": 2,
     "omr": "interferens",
@@ -13315,6 +13705,7 @@ window.BANK2 = [
     "geogebra": false
   },
   {
+    "geogebra": false,
     "id": "2.157",
     "kap": 2,
     "omr": "interferens",
@@ -13404,6 +13795,7 @@ window.BANK2 = [
     "miniräknare": true
   },
   {
+    "geogebra": false,
     "id": "2.158",
     "kap": 2,
     "omr": "interferens",
@@ -13454,6 +13846,7 @@ window.BANK2 = [
     ]
   },
   {
+    "geogebra": false,
     "id": "2.159",
     "kap": 2,
     "omr": "interferens",
@@ -13510,6 +13903,7 @@ window.BANK2 = [
     "miniräknare": true
   },
   {
+    "geogebra": false,
     "id": "2.160",
     "kap": 2,
     "omr": "interferens",
@@ -13596,6 +13990,7 @@ window.BANK2 = [
     ]
   },
   {
+    "geogebra": false,
     "id": "2.161",
     "kap": 2,
     "omr": "interferens",
@@ -13642,6 +14037,7 @@ window.BANK2 = [
     "miniräknare": true
   },
   {
+    "geogebra": false,
     "id": "2.162",
     "kap": 2,
     "omr": "interferens",
@@ -13723,6 +14119,7 @@ window.BANK2 = [
     "miniräknare": true
   },
   {
+    "geogebra": false,
     "id": "2.163",
     "kap": 2,
     "omr": "interferens",
@@ -13894,6 +14291,7 @@ window.BANK2 = [
     "geogebra": false
   },
   {
+    "geogebra": false,
     "id": "2.167",
     "kap": 2,
     "omr": "interferens",
@@ -13944,6 +14342,7 @@ window.BANK2 = [
     ]
   },
   {
+    "geogebra": false,
     "id": "2.168",
     "kap": 2,
     "omr": "interferens",
@@ -13994,6 +14393,7 @@ window.BANK2 = [
     ]
   },
   {
+    "geogebra": false,
     "id": "2.169",
     "kap": 2,
     "omr": "interferens",
@@ -14041,6 +14441,8 @@ window.BANK2 = [
     "miniräknare": true
   },
   {
+    "miniräknare": true,
+    "geogebra": true,
     "id": "2.170",
     "kap": 2,
     "omr": "interferens",
@@ -14069,6 +14471,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": true,
     "id": "2.171",
     "kap": 2,
     "omr": "interferens",
@@ -14110,6 +14514,8 @@ window.BANK2 = [
     "spelDelar": [
       {
         "etikett": "a",
+        "miniräknare": true,
+        "geogebra": false,
         "t": "<p>Två scenhögtalare står 3,2 m från varandra och spelar i fas. Mätlinjen ligger 4,5 m framför dem. Det första minimumet finns i P, 0,65 m från M. Punkten Q är nästa maximum längre bort på samma sida.</p><span class=\"fig bred\"><svg aria-label=\"Mätlinje framför två scenhögtalare med ett första minimum i P och nästa maximum i Q.\" height=\"361.83\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"0 -1.79 440 256.79\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Mätlinje framför två scenhögtalare med ett första minimum i P och nästa maximum i Q.</title><rect fill=\"#FAFAFB\" height=\"176\" rx=\"8\" stroke=\"#D5D2D7\" stroke-width=\"1.4\" width=\"400\" x=\"20\" y=\"32\"></rect><line stroke=\"#5C575E\" stroke-width=\"1.7\" x1=\"42\" x2=\"408\" y1=\"48\" y2=\"48\"></line><text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"9.5\" text-anchor=\"end\" x=\"405\" y=\"40\">mätlinje</text><line stroke=\"#9A959C\" stroke-dasharray=\"5 5\" stroke-width=\"1.2\" x1=\"220\" x2=\"220\" y1=\"48\" y2=\"190\"></line><g transform=\"translate(110 190)\"><rect fill=\"#EDEEF1\" height=\"48\" rx=\"3\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"34\" x=\"-17\" y=\"-24\"></rect><circle cx=\"0\" cy=\"-7\" fill=\"#C9CCD2\" r=\"8\" stroke=\"#2B2527\" stroke-width=\"1.5\"></circle><circle cx=\"0\" cy=\"12\" fill=\"#C9CCD2\" r=\"4\" stroke=\"#2B2527\" stroke-width=\"1.3\"></circle><text font-size=\"15.9\" fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"39\">S₁</text></g><g transform=\"translate(330 190)\"><rect fill=\"#EDEEF1\" height=\"48\" rx=\"3\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"34\" x=\"-17\" y=\"-24\"></rect><circle cx=\"0\" cy=\"-7\" fill=\"#C9CCD2\" r=\"8\" stroke=\"#2B2527\" stroke-width=\"1.5\"></circle><circle cx=\"0\" cy=\"12\" fill=\"#C9CCD2\" r=\"4\" stroke=\"#2B2527\" stroke-width=\"1.3\"></circle><text font-size=\"15.9\" fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"39\">S₂</text></g><circle cx=\"220\" cy=\"48\" fill=\"#2B2527\" r=\"5\"></circle><text font-size=\"15.9\" fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-weight=\"700\" text-anchor=\"end\" x=\"210\" y=\"39\">M</text><circle cx=\"264.6875\" cy=\"48\" fill=\"#B43123\" r=\"5\"></circle><text font-size=\"15.9\" fill=\"#B43123\" font-family=\"IBM Plex Mono\" font-weight=\"700\" x=\"274.6875\" y=\"39\">P</text><line stroke=\"#B43123\" stroke-dasharray=\"6 4\" stroke-width=\"1.8\" x1=\"110\" x2=\"264.6875\" y1=\"190\" y2=\"48\"></line><line stroke=\"#2A5D9E\" stroke-dasharray=\"6 4\" stroke-width=\"1.8\" x1=\"330\" x2=\"264.6875\" y1=\"190\" y2=\"48\"></line><text font-size=\"14.45\" fill=\"#B43123\" font-family=\"IBM Plex Mono\" font-weight=\"600\" x=\"177.34375\" y=\"129\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linejoin=\"round\" paint-order=\"stroke\">r₂</text><text font-size=\"14.45\" fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-weight=\"600\" x=\"305.34375\" y=\"111\">r₁</text><line stroke=\"#B43123\" stroke-width=\"1.2\" x1=\"220\" x2=\"264.6875\" y1=\"72\" y2=\"72\"></line><line stroke=\"#B43123\" stroke-width=\"1.2\" x1=\"220\" x2=\"220\" y1=\"67\" y2=\"77\"></line><line stroke=\"#B43123\" stroke-width=\"1.2\" x1=\"264.6875\" x2=\"264.6875\" y1=\"67\" y2=\"77\"></line><text font-size=\"14.45\" fill=\"#B43123\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"middle\" x=\"242.34375\" y=\"79\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linejoin=\"round\" paint-order=\"stroke\">0,65 m</text><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"58\" x2=\"58\" y1=\"48\" y2=\"190\"></line><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"53\" x2=\"63\" y1=\"48\" y2=\"48\"></line><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"53\" x2=\"63\" y1=\"190\" y2=\"190\"></line><text font-size=\"12.23\" fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"end\" x=\"49\" y=\"119\">4,5 m</text><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"110\" x2=\"330\" y1=\"228\" y2=\"228\"></line><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"110\" x2=\"110\" y1=\"223\" y2=\"233\"></line><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"330\" x2=\"330\" y1=\"223\" y2=\"233\"></line><text font-size=\"12.23\" fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"middle\" x=\"220\" y=\"244\">3,2 m</text><circle cx=\"311.4375\" cy=\"48\" fill=\"#2A5D9E\" r=\"5\"></circle><text font-size=\"15.9\" fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-weight=\"700\" x=\"321.4375\" y=\"39\">Q</text><line stroke=\"#2A5D9E\" stroke-width=\"1.2\" x1=\"220\" x2=\"311.4375\" y1=\"20\" y2=\"20\"></line><line stroke=\"#2A5D9E\" stroke-width=\"1.2\" x1=\"220\" x2=\"220\" y1=\"15\" y2=\"25\"></line><line stroke=\"#2A5D9E\" stroke-width=\"1.2\" x1=\"311.4375\" x2=\"311.4375\" y1=\"15\" y2=\"25\"></line><text font-size=\"14.45\" fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"middle\" x=\"265.71875\" y=\"13\">sökt avstånd</text><line stroke=\"#9A959C\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\" x1=\"110\" x2=\"311.4375\" y1=\"190\" y2=\"48\"></line><line stroke=\"#9A959C\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\" x1=\"330\" x2=\"311.4375\" y1=\"190\" y2=\"48\"></line></svg></span><div class=\"spel-en-del\">Bestäm ljudets frekvens.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från P kan våglängden bestämmas.</p></li><li><p>Högtalarna ligger 1,6 m på var sin sida om M, så de vågräta avstånden från P är 0,95 m och 2,25 m.</p></li><li><div class=\"facit-matte\">\\[r_1=\\sqrt{4{,}5^2+0{,}95^2}=4{,}599\\ \\mathrm m\\]\\[r_2=\\sqrt{4{,}5^2+2{,}25^2}=5{,}031\\ \\mathrm m\\]\\[\\Delta r_P=5{,}031-4{,}599=0{,}432\\ \\mathrm m\\]</div></li><li><p>Eftersom P är det första minimumet gäller \\(\\Delta r_P=\\lambda/2\\), alltså</p></li><li><div class=\"facit-matte\">\\[\\lambda=2\\cdot0{,}432=0{,}864\\ \\mathrm m\\]</div></li><li><div class=\"facit-matte\">\\[f=\\frac{340}{0{,}864}=394\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ljudets frekvens är cirka \\(394\\ \\mathrm{Hz}\\).</p></div></div>",
         "ledtrad": "<p>Beräkna avståndet från varje högtalare till P. De vågräta avstånden är 0,95 m och 2,25 m.</p>",
@@ -14117,6 +14523,8 @@ window.BANK2 = [
       },
       {
         "etikett": "b",
+        "miniräknare": true,
+        "geogebra": true,
         "t": "<p>Två scenhögtalare står 3,2 m från varandra och spelar i fas. Mätlinjen ligger 4,5 m framför dem. Det första minimumet finns i P, 0,65 m från M. Punkten Q är nästa maximum längre bort på samma sida.</p><span class=\"fig bred\"><svg aria-label=\"Mätlinje framför två scenhögtalare med ett första minimum i P och nästa maximum i Q.\" height=\"361.83\" preserveAspectRatio=\"xMidYMid meet\" role=\"img\" viewBox=\"0 -1.79 440 256.79\" width=\"620\" xmlns=\"http://www.w3.org/2000/svg\"><title>Mätlinje framför två scenhögtalare med ett första minimum i P och nästa maximum i Q.</title><rect fill=\"#FAFAFB\" height=\"176\" rx=\"8\" stroke=\"#D5D2D7\" stroke-width=\"1.4\" width=\"400\" x=\"20\" y=\"32\"></rect><line stroke=\"#5C575E\" stroke-width=\"1.7\" x1=\"42\" x2=\"408\" y1=\"48\" y2=\"48\"></line><text fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-size=\"9.5\" text-anchor=\"end\" x=\"405\" y=\"40\">mätlinje</text><line stroke=\"#9A959C\" stroke-dasharray=\"5 5\" stroke-width=\"1.2\" x1=\"220\" x2=\"220\" y1=\"48\" y2=\"190\"></line><g transform=\"translate(110 190)\"><rect fill=\"#EDEEF1\" height=\"48\" rx=\"3\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"34\" x=\"-17\" y=\"-24\"></rect><circle cx=\"0\" cy=\"-7\" fill=\"#C9CCD2\" r=\"8\" stroke=\"#2B2527\" stroke-width=\"1.5\"></circle><circle cx=\"0\" cy=\"12\" fill=\"#C9CCD2\" r=\"4\" stroke=\"#2B2527\" stroke-width=\"1.3\"></circle><text font-size=\"15.9\" fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"39\">S₁</text></g><g transform=\"translate(330 190)\"><rect fill=\"#EDEEF1\" height=\"48\" rx=\"3\" stroke=\"#2B2527\" stroke-width=\"2\" width=\"34\" x=\"-17\" y=\"-24\"></rect><circle cx=\"0\" cy=\"-7\" fill=\"#C9CCD2\" r=\"8\" stroke=\"#2B2527\" stroke-width=\"1.5\"></circle><circle cx=\"0\" cy=\"12\" fill=\"#C9CCD2\" r=\"4\" stroke=\"#2B2527\" stroke-width=\"1.3\"></circle><text font-size=\"15.9\" fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"middle\" x=\"0\" y=\"39\">S₂</text></g><circle cx=\"220\" cy=\"48\" fill=\"#2B2527\" r=\"5\"></circle><text font-size=\"15.9\" fill=\"#2B2527\" font-family=\"IBM Plex Mono\" font-weight=\"700\" text-anchor=\"end\" x=\"210\" y=\"39\">M</text><circle cx=\"264.6875\" cy=\"48\" fill=\"#B43123\" r=\"5\"></circle><text font-size=\"15.9\" fill=\"#B43123\" font-family=\"IBM Plex Mono\" font-weight=\"700\" x=\"274.6875\" y=\"39\">P</text><line stroke=\"#B43123\" stroke-dasharray=\"6 4\" stroke-width=\"1.8\" x1=\"110\" x2=\"264.6875\" y1=\"190\" y2=\"48\"></line><line stroke=\"#2A5D9E\" stroke-dasharray=\"6 4\" stroke-width=\"1.8\" x1=\"330\" x2=\"264.6875\" y1=\"190\" y2=\"48\"></line><text font-size=\"14.45\" fill=\"#B43123\" font-family=\"IBM Plex Mono\" font-weight=\"600\" x=\"177.34375\" y=\"129\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linejoin=\"round\" paint-order=\"stroke\">r₂</text><text font-size=\"14.45\" fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-weight=\"600\" x=\"305.34375\" y=\"111\">r₁</text><line stroke=\"#B43123\" stroke-width=\"1.2\" x1=\"220\" x2=\"264.6875\" y1=\"72\" y2=\"72\"></line><line stroke=\"#B43123\" stroke-width=\"1.2\" x1=\"220\" x2=\"220\" y1=\"67\" y2=\"77\"></line><line stroke=\"#B43123\" stroke-width=\"1.2\" x1=\"264.6875\" x2=\"264.6875\" y1=\"67\" y2=\"77\"></line><text font-size=\"14.45\" fill=\"#B43123\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"middle\" x=\"242.34375\" y=\"79\" stroke=\"#fff\" stroke-width=\"3.2\" stroke-linejoin=\"round\" paint-order=\"stroke\">0,65 m</text><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"58\" x2=\"58\" y1=\"48\" y2=\"190\"></line><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"53\" x2=\"63\" y1=\"48\" y2=\"48\"></line><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"53\" x2=\"63\" y1=\"190\" y2=\"190\"></line><text font-size=\"12.23\" fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"end\" x=\"49\" y=\"119\">4,5 m</text><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"110\" x2=\"330\" y1=\"228\" y2=\"228\"></line><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"110\" x2=\"110\" y1=\"223\" y2=\"233\"></line><line stroke=\"#5C575E\" stroke-width=\"1.2\" x1=\"330\" x2=\"330\" y1=\"223\" y2=\"233\"></line><text font-size=\"12.23\" fill=\"#5C575E\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"middle\" x=\"220\" y=\"244\">3,2 m</text><circle cx=\"311.4375\" cy=\"48\" fill=\"#2A5D9E\" r=\"5\"></circle><text font-size=\"15.9\" fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-weight=\"700\" x=\"321.4375\" y=\"39\">Q</text><line stroke=\"#2A5D9E\" stroke-width=\"1.2\" x1=\"220\" x2=\"311.4375\" y1=\"20\" y2=\"20\"></line><line stroke=\"#2A5D9E\" stroke-width=\"1.2\" x1=\"220\" x2=\"220\" y1=\"15\" y2=\"25\"></line><line stroke=\"#2A5D9E\" stroke-width=\"1.2\" x1=\"311.4375\" x2=\"311.4375\" y1=\"15\" y2=\"25\"></line><text font-size=\"14.45\" fill=\"#2A5D9E\" font-family=\"IBM Plex Mono\" font-weight=\"600\" text-anchor=\"middle\" x=\"265.71875\" y=\"13\">sökt avstånd</text><line stroke=\"#9A959C\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\" x1=\"110\" x2=\"311.4375\" y1=\"190\" y2=\"48\"></line><line stroke=\"#9A959C\" stroke-dasharray=\"4 4\" stroke-width=\"1.2\" x1=\"330\" x2=\"311.4375\" y1=\"190\" y2=\"48\"></line></svg></span><div class=\"spel-en-del\">Bestäm avståndet från M till Q.</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från P kan våglängden bestämmas.</p></li><li><p>Högtalarna ligger 1,6 m på var sin sida om M, så de vågräta avstånden från P är 0,95 m och 2,25 m.</p></li><li><div class=\"facit-matte\">\\[r_1=\\sqrt{4{,}5^2+0{,}95^2}=4{,}599\\ \\mathrm m\\]\\[r_2=\\sqrt{4{,}5^2+2{,}25^2}=5{,}031\\ \\mathrm m\\]\\[\\Delta r_P=5{,}031-4{,}599=0{,}432\\ \\mathrm m\\]</div></li><li><p>Eftersom P är det första minimumet gäller \\(\\Delta r_P=\\lambda/2\\), alltså</p></li><li><div class=\"facit-matte\">\\[\\lambda=2\\cdot0{,}432=0{,}864\\ \\mathrm m\\]</div></li><li><p>Q är nästa maximum längre bort på samma sida.</p></li><li><p>Där ska vägskillnaden vara en hel våglängd.</p></li><li><p>Låt \\(x\\) vara avståndet MQ.</p></li><li><div class=\"facit-matte\">\\[\\sqrt{4{,}5^2+(1{,}6+x)^2}-\\sqrt{4{,}5^2+(1{,}6-x)^2}=0{,}864\\]</div></li><li><p>Lösning av ekvationen ger</p></li><li><div class=\"facit-matte\">\\[x\\approx1{,}33\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Q ligger cirka \\(1{,}33\\ \\mathrm m\\) från M.</p></div></div>",
         "ledtrad": "<p>P är det första minimumet, så vägskillnaden är en halv våglängd.</p>",
@@ -14131,6 +14539,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.1",
     "kap": 3,
     "omr": "elektriska_falt",
@@ -14162,6 +14572,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.2",
     "kap": 3,
     "omr": "elektriska_falt",
@@ -14229,6 +14641,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.3",
     "kap": 3,
     "omr": "elektriska_falt",
@@ -14300,6 +14714,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.4",
     "spel": false,
     "kap": 3,
@@ -14328,6 +14744,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.5",
     "spel": false,
     "kap": 3,
@@ -14397,6 +14815,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.6",
     "spel": false,
     "kap": 3,
@@ -14453,6 +14873,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.7",
     "kap": 3,
     "omr": "magnetism",
@@ -14480,6 +14902,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.8",
     "kap": 3,
     "omr": "magnetism",
@@ -14513,6 +14937,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.9",
     "kap": 3,
     "omr": "orsted",
@@ -14540,6 +14966,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.10",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -14569,6 +14997,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.11",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -14638,6 +15068,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.12",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -14663,6 +15095,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.13",
     "kap": 3,
     "omr": "jordens_magnetfalt",
@@ -14687,6 +15121,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.14",
     "kap": 3,
     "omr": "jordens_magnetfalt",
@@ -14712,6 +15148,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.15",
     "kap": 3,
     "omr": "jordens_magnetfalt",
@@ -14738,6 +15176,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.16",
     "kap": 3,
     "omr": "induktion",
@@ -14763,6 +15203,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.17",
     "kap": 3,
     "omr": "induktion_ledare",
@@ -14835,6 +15277,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.18",
     "kap": 3,
     "omr": "induktion_ledare",
@@ -14894,6 +15338,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.19",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -14919,6 +15365,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.20",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -14965,6 +15413,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.21",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -15057,6 +15507,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.22",
     "kap": 3,
     "omr": "vaxelstrom_spole_kondensator",
@@ -15082,6 +15534,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.23",
     "spel": false,
     "kap": 3,
@@ -15145,6 +15599,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.24",
     "spel": false,
     "kap": 3,
@@ -15226,6 +15682,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.25",
     "kap": 3,
     "omr": "elektriska_falt",
@@ -15253,6 +15711,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.26",
     "kap": 3,
     "omr": "kast_elfalt",
@@ -15283,6 +15743,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.27",
     "kap": 3,
     "omr": "magnetism",
@@ -15307,6 +15769,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.28",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -15333,6 +15797,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.29",
     "kap": 3,
     "omr": "jordens_magnetfalt",
@@ -15359,6 +15825,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.30",
     "kap": 3,
     "omr": "induktion",
@@ -15385,6 +15853,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.31",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -15415,6 +15885,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.32",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -15441,6 +15913,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.33",
     "kap": 3,
     "omr": "orsted",
@@ -15468,6 +15942,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.34",
     "kap": 3,
     "omr": "spolar",
@@ -15495,6 +15971,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.35",
     "kap": 3,
     "omr": "jordens_magnetfalt",
@@ -15522,6 +16000,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.36",
     "kap": 3,
     "omr": "magnetism",
@@ -15546,6 +16026,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.37",
     "kap": 3,
     "omr": "magnetism",
@@ -15570,6 +16052,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.38",
     "kap": 3,
     "omr": "jordens_magnetfalt",
@@ -15598,6 +16082,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.39",
     "kap": 3,
     "omr": "orsted",
@@ -15626,6 +16112,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.40",
     "kap": 3,
     "omr": "magnetism",
@@ -15650,6 +16138,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.41",
     "kap": 3,
     "omr": "magnetism",
@@ -15674,6 +16164,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.42",
     "kap": 3,
     "omr": "spolar",
@@ -15701,6 +16193,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.43",
     "kap": 3,
     "omr": "orsted",
@@ -15732,6 +16226,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.44",
     "kap": 3,
     "omr": "magnetism",
@@ -15760,6 +16256,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.45",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -15786,6 +16284,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.46",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -15811,6 +16311,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.47",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -15836,6 +16338,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.48",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -15901,6 +16405,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.49",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -15926,6 +16432,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.50",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -15951,6 +16459,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.51",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -15976,6 +16486,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.52",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -16001,6 +16513,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.53",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -16026,6 +16540,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.54",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -16055,6 +16571,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.55",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -16082,6 +16600,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.56",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -16107,6 +16627,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.57",
     "omr": "magnetism",
     "niva": "E",
@@ -16131,6 +16653,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.58",
     "omr": "magnetism",
     "niva": "E",
@@ -16155,6 +16679,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.59",
     "omr": "magnetism",
     "niva": "E",
@@ -16179,6 +16705,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.60",
     "omr": "magnetism",
     "niva": "E",
@@ -16203,6 +16731,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.61",
     "omr": "laddade_partiklar",
     "niva": "E",
@@ -16228,6 +16758,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.62",
     "omr": "laddade_partiklar",
     "niva": "E",
@@ -16253,6 +16785,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.63",
     "omr": "spolar",
     "niva": "E",
@@ -16280,6 +16814,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.64",
     "omr": "orsted",
     "niva": "E",
@@ -16307,6 +16843,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.65",
     "omr": "orsted",
     "niva": "E",
@@ -16334,6 +16872,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.66",
     "omr": "orsted",
     "niva": "E",
@@ -16361,6 +16901,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.67",
     "omr": "magnetism",
     "niva": "C",
@@ -16386,6 +16928,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.68",
     "omr": "laddade_partiklar",
     "niva": "E",
@@ -16412,6 +16956,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.69",
     "omr": "magnetism",
     "niva": "C",
@@ -16436,6 +16982,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.70",
     "omr": "spolar",
     "niva": "C",
@@ -16463,6 +17011,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.71",
     "omr": "magnetism",
     "niva": "C",
@@ -16487,6 +17037,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.72",
     "omr": "elektriska_falt",
     "niva": "E",
@@ -16517,6 +17069,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.73",
     "omr": "elektriska_falt",
     "niva": "E",
@@ -16544,6 +17098,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.74",
     "omr": "kast_elfalt",
     "niva": "C",
@@ -16574,6 +17130,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.75",
     "omr": "induktion",
     "niva": "E",
@@ -16600,6 +17158,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.76",
     "omr": "induktion",
     "niva": "C",
@@ -16625,6 +17185,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.77",
     "omr": "vaxelstrom",
     "niva": "E",
@@ -16650,6 +17212,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.78",
     "omr": "vaxelstrom",
     "niva": "C",
@@ -16676,6 +17240,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.79",
     "omr": "vaxelstrom",
     "niva": "C",
@@ -16705,6 +17271,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.80",
     "omr": "kast_elfalt",
     "niva": "E",
@@ -16735,6 +17303,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.81",
     "omr": "elektriska_falt",
     "niva": "E",
@@ -16762,6 +17332,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.82",
     "omr": "kast_elfalt",
     "niva": "C",
@@ -16792,6 +17364,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.83",
     "omr": "elektriska_falt",
     "niva": "C",
@@ -16823,6 +17397,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.84",
     "omr": "elektriska_falt",
     "niva": "C",
@@ -16854,6 +17430,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.85",
     "omr": "kast_elfalt",
     "niva": "C",
@@ -16885,6 +17463,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.86",
     "omr": "induktion",
     "niva": "E",
@@ -16910,6 +17490,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.87",
     "omr": "induktion",
     "niva": "C",
@@ -16936,6 +17518,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.88",
     "omr": "induktion_ledare",
     "niva": "C",
@@ -16965,6 +17549,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.89",
     "omr": "vaxelstrom",
     "niva": "C",
@@ -16993,6 +17579,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.90",
     "omr": "induktion",
     "niva": "C",
@@ -17018,6 +17606,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.91",
     "omr": "induktion_ledare",
     "niva": "A",
@@ -17050,6 +17640,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.92",
     "omr": "induktion",
     "niva": "E",
@@ -17076,6 +17668,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.93",
     "omr": "induktion",
     "niva": "E",
@@ -17102,6 +17696,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.94",
     "omr": "induktion",
     "niva": "E",
@@ -17128,6 +17724,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.95",
     "omr": "induktion",
     "niva": "E",
@@ -17154,6 +17752,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.96",
     "omr": "induktion",
     "niva": "C",
@@ -17180,6 +17780,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.97",
     "omr": "induktion",
     "niva": "C",
@@ -17205,6 +17807,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.98",
     "omr": "induktion",
     "niva": "A",
@@ -17231,6 +17835,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.99",
     "kap": 3,
     "omr": "spolar",
@@ -17258,6 +17864,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.100",
     "kap": 3,
     "omr": "orsted",
@@ -17285,6 +17893,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.101",
     "kap": 3,
     "omr": "orsted",
@@ -17316,6 +17926,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.102",
     "kap": 3,
     "omr": "spolar",
@@ -17343,6 +17955,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.123",
     "kap": 3,
     "omr": "orsted",
@@ -17372,6 +17986,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.124",
     "kap": 3,
     "omr": "orsted",
@@ -17401,6 +18017,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.125",
     "kap": 3,
     "omr": "orsted",
@@ -17430,6 +18048,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.126",
     "kap": 3,
     "omr": "orsted",
@@ -17459,6 +18079,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.127",
     "kap": 3,
     "omr": "spolar",
@@ -17488,6 +18110,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.128",
     "kap": 3,
     "omr": "spolar",
@@ -17517,6 +18141,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.129",
     "kap": 3,
     "omr": "spolar",
@@ -17546,6 +18172,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.145",
     "kap": 3,
     "omr": "orsted",
@@ -17575,6 +18203,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.146",
     "kap": 3,
     "omr": "orsted",
@@ -17605,6 +18235,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.147",
     "kap": 3,
     "omr": "orsted",
@@ -17634,6 +18266,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.148",
     "kap": 3,
     "omr": "orsted",
@@ -17663,6 +18297,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.149",
     "kap": 3,
     "omr": "orsted",
@@ -17692,6 +18328,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.150",
     "kap": 3,
     "omr": "orsted",
@@ -17721,6 +18359,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.151",
     "kap": 3,
     "omr": "orsted",
@@ -17750,6 +18390,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.152",
     "kap": 3,
     "omr": "orsted",
@@ -17779,6 +18421,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.153",
     "kap": 3,
     "omr": "orsted",
@@ -17808,6 +18452,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.154",
     "kap": 3,
     "omr": "orsted",
@@ -17837,6 +18483,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.155",
     "kap": 3,
     "omr": "orsted",
@@ -17866,6 +18514,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.156",
     "kap": 3,
     "omr": "orsted",
@@ -17895,6 +18545,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.157",
     "kap": 3,
     "omr": "orsted",
@@ -17924,6 +18576,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.158",
     "kap": 3,
     "omr": "orsted",
@@ -17954,6 +18608,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.159",
     "kap": 3,
     "omr": "orsted",
@@ -17983,6 +18639,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.160",
     "kap": 3,
     "omr": "orsted",
@@ -19105,6 +19763,8 @@ window.BANK2 = [
     "familjNyckel": "magnetism__kraft_pa_en_stromforande_ledare"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.185",
     "kap": 3,
     "omr": "spolar",
@@ -19135,6 +19795,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.186",
     "kap": 3,
     "omr": "spolar",
@@ -19165,6 +19827,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.187",
     "kap": 3,
     "omr": "spolar",
@@ -19195,6 +19859,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.188",
     "kap": 3,
     "omr": "spolar",
@@ -19225,6 +19891,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.189",
     "kap": 3,
     "omr": "spolar",
@@ -19256,6 +19924,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.190",
     "kap": 3,
     "omr": "spolar",
@@ -19286,6 +19956,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.191",
     "kap": 3,
     "omr": "spolar",
@@ -19316,6 +19988,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.192",
     "kap": 3,
     "omr": "spolar",
@@ -19346,6 +20020,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.209",
     "kap": 3,
     "omr": "spolar",
@@ -19378,6 +20054,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.210",
     "kap": 3,
     "omr": "spolar",
@@ -19410,6 +20088,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.211",
     "kap": 3,
     "omr": "spolar",
@@ -19441,6 +20121,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.212",
     "kap": 3,
     "omr": "spolar",
@@ -19472,6 +20154,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.213",
     "kap": 3,
     "omr": "spolar",
@@ -19504,6 +20188,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.214",
     "kap": 3,
     "omr": "spolar",
@@ -19536,6 +20222,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.215",
     "kap": 3,
     "omr": "spolar",
@@ -19567,6 +20255,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.216",
     "kap": 3,
     "omr": "spolar",
@@ -19598,6 +20288,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.217",
     "kap": 3,
     "omr": "spolar",
@@ -19629,6 +20321,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.218",
     "kap": 3,
     "omr": "spolar",
@@ -19660,6 +20354,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.219",
     "kap": 3,
     "omr": "spolar",
@@ -19691,6 +20387,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.220",
     "kap": 3,
     "omr": "spolar",
@@ -19722,6 +20420,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.221",
     "kap": 3,
     "omr": "spolar",
@@ -19754,6 +20454,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.222",
     "kap": 3,
     "omr": "spolar",
@@ -19786,6 +20488,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.223",
     "kap": 3,
     "omr": "spolar",
@@ -19818,6 +20522,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.224",
     "kap": 3,
     "omr": "spolar",
@@ -19850,6 +20556,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.225",
     "kap": 3,
     "omr": "spolar",
@@ -19881,6 +20589,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.226",
     "kap": 3,
     "omr": "spolar",
@@ -19912,6 +20622,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.227",
     "kap": 3,
     "omr": "spolar",
@@ -19944,6 +20656,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.228",
     "kap": 3,
     "omr": "spolar",
@@ -19976,6 +20690,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.1",
     "kap": 4,
     "omr": "em_vagor",
@@ -20004,6 +20720,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.2",
     "kap": 4,
     "omr": "em_vagor",
@@ -20069,6 +20787,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.3",
     "kap": 4,
     "omr": "em_vagor",
@@ -20094,6 +20814,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.4",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -20118,6 +20840,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.5",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -20182,6 +20906,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.6",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -20206,6 +20932,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.7",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -20235,6 +20963,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.8",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -20261,6 +20991,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.9",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -20288,6 +21020,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.10",
     "kap": 4,
     "omr": "straloptik",
@@ -20316,6 +21050,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.11",
     "kap": 4,
     "omr": "straloptik",
@@ -20362,6 +21098,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.12",
     "kap": 4,
     "omr": "straloptik",
@@ -20391,6 +21129,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.13",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -20415,6 +21155,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.14",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -20479,6 +21221,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.15",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -20543,6 +21287,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.16",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -20571,6 +21317,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.17",
     "kap": 3,
     "omr": "kast_elfalt",
@@ -20620,6 +21368,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.18",
     "kap": 4,
     "omr": "de_broglie",
@@ -20712,6 +21462,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.19",
     "kap": 4,
     "omr": "atomstruktur",
@@ -20739,6 +21491,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.20",
     "kap": 4,
     "omr": "atomstruktur",
@@ -20807,6 +21561,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.21",
     "kap": 4,
     "omr": "atomstruktur",
@@ -20832,6 +21588,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.22",
     "kap": 4,
     "omr": "em_vagor",
@@ -20857,6 +21615,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.23",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -20881,6 +21641,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.24",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -20908,6 +21670,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.25",
     "kap": 4,
     "omr": "straloptik",
@@ -20936,6 +21700,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.26",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -20960,6 +21726,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.27",
     "kap": 4,
     "omr": "de_broglie",
@@ -20989,6 +21757,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.28",
     "kap": 4,
     "omr": "atomstruktur",
@@ -21014,6 +21784,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.29",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -21038,6 +21810,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.30",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -21067,6 +21841,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.31",
     "kap": 3,
     "omr": "kast_elfalt",
@@ -21153,6 +21929,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.32",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21202,6 +21980,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.33",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21232,6 +22012,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.34",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21262,6 +22044,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.35",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21333,6 +22117,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.36",
     "kap": 4,
     "omr": "de_broglie",
@@ -21404,6 +22190,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.37",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21472,6 +22260,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.38",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21544,6 +22334,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.39",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21612,6 +22404,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.40",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21662,6 +22456,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.41",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21692,6 +22488,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.42",
     "kap": 4,
     "omr": "de_broglie",
@@ -21778,6 +22576,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.43",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21849,6 +22649,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.44",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21879,6 +22681,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.45",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21907,6 +22711,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.46",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -21965,6 +22771,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.47",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -22014,6 +22822,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.48",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -22072,6 +22882,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.49",
     "kap": 3,
     "omr": "kast_elfalt",
@@ -22729,6 +23541,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.50",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -22787,6 +23601,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.1",
     "kap": 5,
     "omr": "farg_ljusstyrka",
@@ -22829,6 +23645,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.2",
     "kap": 5,
     "omr": "farg_ljusstyrka",
@@ -22896,6 +23714,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.3",
     "kap": 5,
     "omr": "farg_ljusstyrka",
@@ -22945,6 +23765,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.4",
     "kap": 5,
     "omr": "exoplaneter",
@@ -22973,6 +23795,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.5",
     "kap": 5,
     "omr": "exoplaneter",
@@ -23001,6 +23825,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.6",
     "kap": 5,
     "omr": "exoplaneter",
@@ -23029,6 +23855,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.7",
     "kap": 5,
     "omr": "stjarnornas_utveckling",
@@ -23076,6 +23904,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.8",
     "kap": 5,
     "omr": "stjarnornas_utveckling",
@@ -23103,6 +23933,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.9",
     "kap": 5,
     "omr": "farg_ljusstyrka",
@@ -23135,6 +23967,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.10",
     "kap": 5,
     "omr": "kosmologi",
@@ -23181,6 +24015,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.11",
     "kap": 5,
     "omr": "kosmologi",
@@ -23247,6 +24083,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.12",
     "kap": 5,
     "omr": "kosmologi",
@@ -23275,6 +24113,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.13",
     "kap": 5,
     "omr": "kosmologi",
@@ -23324,6 +24164,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.14",
     "kap": 5,
     "omr": "kosmologi",
@@ -23373,6 +24215,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.15",
     "kap": 5,
     "omr": "kosmologi",
@@ -23405,6 +24249,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.16",
     "kap": 5,
     "omr": "avstandsmatning",
@@ -23487,6 +24333,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.17",
     "kap": 5,
     "omr": "avstandsmatning",
@@ -23539,6 +24387,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.18",
     "kap": 5,
     "omr": "avstandsmatning",
@@ -23598,6 +24448,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.19",
     "kap": 5,
     "omr": "avstandsmatning",
@@ -23668,6 +24520,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.20",
     "kap": 5,
     "omr": "avstandsmatning",
@@ -23739,6 +24593,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.21",
     "kap": 5,
     "omr": "avstandsmatning",
@@ -23791,6 +24647,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.22",
     "kap": 5,
     "omr": "avstandsmatning",
@@ -23840,6 +24698,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.23",
     "kap": 5,
     "omr": "avstandsmatning",
@@ -24029,6 +24889,8 @@ window.BANK2 = [
     "geogebra": false
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.25",
     "kap": 5,
     "omr": "magnituder",
@@ -24101,6 +24963,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.26",
     "kap": 5,
     "omr": "magnituder",
@@ -24132,6 +24996,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.27",
     "kap": 5,
     "omr": "magnituder",
@@ -24220,6 +25086,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.28",
     "kap": 5,
     "omr": "magnituder",
@@ -24308,6 +25176,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.29",
     "kap": 5,
     "omr": "magnituder",
@@ -24836,6 +25706,8 @@ window.BANK2 = [
   ]
 },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.36",
     "kap": 5,
     "omr": "magnituder",
@@ -24867,6 +25739,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.37",
     "kap": 5,
     "omr": "magnituder",
@@ -24937,6 +25811,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.38",
     "kap": 5,
     "omr": "farg_ljusstyrka",
@@ -25121,6 +25997,8 @@ window.BANK2 = [
   "arbetsinsats": 3
 },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.40",
     "kap": 5,
     "omr": "magnituder",
@@ -25436,6 +26314,8 @@ window.BANK2 = [
   "arbetsinsats": 3
 },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.43",
     "kap": 5,
     "omr": "magnituder",
@@ -27224,6 +28104,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.80",
     "kap": 1,
     "omr": "cirkel",
@@ -27316,6 +28198,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.194",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -27340,6 +28224,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.195",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -27364,6 +28250,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.196",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -27389,6 +28277,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.197",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -27414,6 +28304,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.173",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -27473,6 +28365,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.103",
     "kap": 3,
     "omr": "induktion",
@@ -27520,6 +28414,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.104",
     "spel": false,
     "kap": 3,
@@ -27576,6 +28472,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.51",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -27631,6 +28529,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.44",
     "kap": 5,
     "omr": "exoplaneter",
@@ -27823,6 +28723,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.52",
     "kap": 4,
     "omr": "atomstruktur",
@@ -27847,6 +28749,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.53",
     "kap": 4,
     "omr": "em_vagor",
@@ -27874,6 +28778,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.61",
     "kap": 4,
     "omr": "em_vagor",
@@ -27901,6 +28807,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.62",
     "kap": 4,
     "omr": "em_vagor",
@@ -27928,6 +28836,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.63",
     "kap": 4,
     "omr": "em_vagor",
@@ -27955,6 +28865,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.54",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -27981,6 +28893,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.55",
     "kap": 4,
     "omr": "straloptik",
@@ -28009,6 +28923,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.56",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -28055,6 +28971,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.64",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -28081,6 +28999,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.65",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -28107,6 +29027,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.66",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -28133,6 +29055,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.67",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -28159,6 +29083,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.45",
     "kap": 5,
     "omr": "kosmologi",
@@ -28186,6 +29112,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.46",
     "kap": 5,
     "omr": "farg_ljusstyrka",
@@ -28213,6 +29141,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.47",
     "kap": 5,
     "omr": "farg_ljusstyrka",
@@ -28393,6 +29323,8 @@ window.BANK2 = [
   "arbetsinsats": 1
 },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.81",
     "kap": 1,
     "omr": "cirkel",
@@ -28420,6 +29352,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.82",
     "kap": 1,
     "omr": "cirkel",
@@ -28445,6 +29379,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.83",
     "kap": 1,
     "omr": "cirkel",
@@ -28504,6 +29440,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.85",
     "kap": 1,
     "omr": "cirkel",
@@ -28531,6 +29469,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.86",
     "kap": 1,
     "omr": "cirkel",
@@ -28559,6 +29499,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.87",
     "kap": 1,
     "omr": "cirkel",
@@ -28587,6 +29529,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "1.88",
     "kap": 1,
     "omr": "cirkel",
@@ -28615,6 +29559,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.174",
     "kap": 2,
     "omr": "fjadrar",
@@ -28663,6 +29609,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.180",
     "kap": 2,
     "omr": "fjadrar",
@@ -28692,6 +29640,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.181",
     "kap": 2,
     "omr": "fjadrar",
@@ -28721,6 +29671,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.182",
     "kap": 2,
     "omr": "fjadrar",
@@ -28750,6 +29702,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.183",
     "kap": 2,
     "omr": "fjadrar",
@@ -28780,6 +29734,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.184",
     "kap": 2,
     "omr": "fjadrar",
@@ -28810,6 +29766,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.185",
     "kap": 2,
     "omr": "fjadrar",
@@ -30183,6 +31141,7 @@ window.BANK2 = [
     "familjNyckel": "fjadrar__fjaderenergi"
   },
   {
+    "geogebra": false,
     "id": "2.175",
     "kap": 2,
     "omr": "interferens",
@@ -30526,7 +31485,7 @@ window.BANK2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\lambda=\\dfrac{340}{474}\\approx0{,}717\\) m.</p></li><li><p>Första minimum: \\(\\Delta s=0{,}359\\) m.</p></li><li><p>Efter förflyttningen \\(x\\): \\(\\sqrt{(1{,}50+x)^2+3{,}20^2}-\\sqrt{(1{,}50-x)^2+3{,}20^2}=0{,}359\\).</p></li><li><p>Lös numeriskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}425\\) m</p></div>",
     "id": "2.356",
     "miniräknare": true,
-    "geogebra": false,
+    "geogebra": true,
     "familj": "Vägskillnad med Pythagoras sats",
     "svarstyp": "numeriskt",
     "rättSvar": 0.4250075495595971,
@@ -30770,6 +31729,8 @@ window.BANK2 = [
     "familjNyckel": "interferens__maximum_eller_minimum_ur_vagskillnaden"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.176",
     "kap": 2,
     "omr": "pendlar",
@@ -30797,6 +31758,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.105",
     "spel": false,
     "kap": 3,
@@ -31082,6 +32045,8 @@ window.BANK2 = [
     "geogebra": false
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.106",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -31109,6 +32074,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.135",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -31136,6 +32103,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.136",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -31163,6 +32132,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.137",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -31190,6 +32161,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.138",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -31217,6 +32190,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.139",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -31244,6 +32219,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.107",
     "kap": 3,
     "omr": "vaxelstrom",
@@ -31273,6 +32250,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.130",
     "kap": 3,
     "omr": "induktion",
@@ -31300,6 +32279,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.131",
     "kap": 3,
     "omr": "induktion",
@@ -31327,6 +32308,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.132",
     "kap": 3,
     "omr": "induktion",
@@ -31354,6 +32337,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.133",
     "kap": 3,
     "omr": "induktion_ledare",
@@ -31384,6 +32369,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.134",
     "kap": 3,
     "omr": "induktion_ledare",
@@ -31414,6 +32401,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.193",
     "kap": 3,
     "omr": "induktion",
@@ -31442,6 +32431,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.194",
     "kap": 3,
     "omr": "induktion",
@@ -31470,6 +32461,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.195",
     "kap": 3,
     "omr": "induktion",
@@ -31498,6 +32491,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.196",
     "kap": 3,
     "omr": "induktion",
@@ -31807,6 +32802,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.203",
     "kap": 3,
     "omr": "induktion",
@@ -31835,6 +32832,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.204",
     "kap": 3,
     "omr": "induktion",
@@ -31863,6 +32862,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.205",
     "kap": 3,
     "omr": "induktion",
@@ -31890,6 +32891,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.206",
     "kap": 3,
     "omr": "induktion",
@@ -31918,6 +32921,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.207",
     "kap": 3,
     "omr": "induktion",
@@ -31946,6 +32951,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.208",
     "kap": 3,
     "omr": "induktion",
@@ -31974,6 +32981,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.108",
     "spel": false,
     "kap": 3,
@@ -32001,6 +33010,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.109",
     "spel": false,
     "kap": 3,
@@ -32028,6 +33039,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.110",
     "kap": 3,
     "omr": "jordens_magnetfalt",
@@ -32053,6 +33066,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.229",
     "kap": 3,
     "omr": "jordens_magnetfalt",
@@ -32461,6 +33476,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.111",
     "kap": 3,
     "omr": "elektriska_falt",
@@ -32897,6 +33914,8 @@ window.BANK2 = [
     "familjNyckel": "elektriska_falt__elektrisk_kraft_och_faltstyrka"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.112",
     "kap": 3,
     "omr": "vaxelstrom_spole_kondensator",
@@ -32944,6 +33963,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.140",
     "kap": 3,
     "omr": "vaxelstrom_spole_kondensator",
@@ -32971,6 +33992,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.141",
     "kap": 3,
     "omr": "vaxelstrom_spole_kondensator",
@@ -32998,6 +34021,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.142",
     "spel": false,
     "kap": 3,
@@ -33025,6 +34050,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.143",
     "spel": false,
     "kap": 3,
@@ -33052,6 +34079,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.144",
     "spel": false,
     "kap": 3,
@@ -33079,6 +34108,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.57",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -33109,6 +34140,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.49",
     "kap": 5,
     "omr": "stjarnornas_utveckling",
@@ -33207,6 +34240,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.50",
     "kap": 5,
     "omr": "exoplaneter",
@@ -33277,6 +34312,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.55",
     "kap": 5,
     "omr": "exoplaneter",
@@ -33305,6 +34342,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.56",
     "kap": 5,
     "omr": "exoplaneter",
@@ -33333,6 +34372,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.57",
     "kap": 5,
     "omr": "exoplaneter",
@@ -33361,6 +34402,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.64",
     "kap": 5,
     "omr": "exoplaneter",
@@ -33389,6 +34432,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.177",
     "kap": 1,
     "omr": "cirkel",
@@ -34579,6 +35624,8 @@ window.BANK2 = [
     "familjNyckel": "cirkel__kron_dalar_loopar_och_doserade_kurvor"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.113",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34606,6 +35653,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.114",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34662,6 +35711,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.173",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34688,6 +35739,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.174",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34714,6 +35767,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.175",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34740,6 +35795,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.176",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34766,6 +35823,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.177",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34792,6 +35851,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.178",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34818,6 +35879,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.179",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34844,6 +35907,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.180",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34870,6 +35935,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.181",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34896,6 +35963,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.182",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34922,6 +35991,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.183",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -34948,6 +36019,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.184",
     "kap": 3,
     "omr": "laddade_partiklar",
@@ -35942,6 +37015,8 @@ window.BANK2 = [
     "familjNyckel": "laddade_partiklar__magnetisk_kraft_och_banradie"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.51",
     "kap": 5,
     "omr": "kosmologi",
@@ -35991,6 +37066,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.58",
     "kap": 4,
     "omr": "atomstruktur",
@@ -36037,6 +37114,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.59",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -36094,6 +37173,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.68",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -36122,6 +37203,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.69",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -36150,6 +37233,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.70",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -36178,6 +37263,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.71",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -36207,6 +37294,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.60",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -36262,6 +37351,8 @@ window.BANK2 = [
     "traningsniva": 5
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.72",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -36288,6 +37379,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.73",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -36314,6 +37407,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.74",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -36340,6 +37435,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.75",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -36366,6 +37463,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.52",
     "kap": 5,
     "omr": "kosmologi",
@@ -36490,6 +37589,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.58",
     "kap": 5,
     "omr": "kosmologi",
@@ -36517,6 +37618,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.59",
     "kap": 5,
     "omr": "kosmologi",
@@ -36544,6 +37647,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.60",
     "kap": 5,
     "omr": "kosmologi",
@@ -36571,6 +37676,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.53",
     "kap": 5,
     "omr": "avstandsmatning",
@@ -37197,6 +38304,8 @@ window.BANK2 = [
     "familjNyckel": "avstandsmatning__synvinkel_parallax_och_avstandsenheter"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.61",
     "kap": 5,
     "omr": "magnituder",
@@ -37228,6 +38337,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.62",
     "kap": 5,
     "omr": "magnituder",
@@ -37259,6 +38370,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.63",
     "kap": 5,
     "omr": "magnituder",
@@ -37730,6 +38843,8 @@ window.BANK2 = [
     "svarFormat": "numeriskt"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.54",
     "kap": 5,
     "omr": "farg_ljusstyrka",
@@ -37871,6 +38986,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.178",
     "kap": 2,
     "omr": "staende_vagor",
@@ -37930,6 +39047,8 @@ window.BANK2 = [
     "traningsniva": 4
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.186",
     "kap": 2,
     "omr": "vagrorelser",
@@ -37958,6 +39077,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.187",
     "kap": 2,
     "omr": "vagrorelser",
@@ -37986,6 +39107,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.188",
     "kap": 2,
     "omr": "vagrorelser",
@@ -38682,6 +39805,8 @@ window.BANK2 = [
     "familjNyckel": "vagrorelser__vaghastighet_och_vagens_form"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.189",
     "kap": 2,
     "omr": "staende_vagor",
@@ -38713,6 +39838,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.190",
     "kap": 2,
     "omr": "staende_vagor",
@@ -38744,6 +39871,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.191",
     "kap": 2,
     "omr": "staende_vagor",
@@ -38775,6 +39904,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.192",
     "kap": 2,
     "omr": "staende_vagor",
@@ -40585,6 +41716,8 @@ window.BANK2 = [
     "familjNyckel": "staende_vagor__frekvens_vaghastighet_och_strangspanning"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.193",
     "kap": 2,
     "omr": "ljudvagor",
@@ -42061,6 +43194,7 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "geogebra": false,
     "id": "4.301",
     "kap": 4,
     "omr": "straloptik",
@@ -42088,6 +43222,7 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "geogebra": false,
     "id": "4.302",
     "kap": 4,
     "omr": "straloptik",
@@ -42114,6 +43249,7 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "geogebra": false,
     "id": "4.303",
     "kap": 4,
     "omr": "straloptik",
@@ -42141,6 +43277,7 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "geogebra": false,
     "id": "4.304",
     "kap": 4,
     "omr": "straloptik",
@@ -42214,6 +43351,7 @@ window.BANK2 = [
   "arbetsinsats": 1
 },
   {
+    "geogebra": false,
     "id": "4.306",
     "kap": 4,
     "omr": "straloptik",
@@ -42240,6 +43378,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.307",
     "kap": 4,
     "omr": "straloptik",
@@ -42264,6 +43404,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.308",
     "kap": 4,
     "omr": "atomstruktur",
@@ -42289,6 +43431,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.309",
     "kap": 4,
     "omr": "atomstruktur",
@@ -42314,6 +43458,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.310",
     "kap": 4,
     "omr": "atomstruktur",
@@ -42340,6 +43486,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.311",
     "kap": 4,
     "omr": "atomstruktur",
@@ -42365,6 +43513,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.312",
     "kap": 4,
     "omr": "atomstruktur",
@@ -42389,6 +43539,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.313",
     "kap": 4,
     "omr": "atomstruktur",
@@ -42413,6 +43565,7 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "geogebra": false,
     "id": "4.314",
     "kap": 4,
     "omr": "em_vagor",
@@ -42439,6 +43592,7 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "geogebra": false,
     "id": "4.315",
     "kap": 4,
     "omr": "em_vagor",
@@ -42465,6 +43619,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.316",
     "kap": 4,
     "omr": "em_vagor",
@@ -42537,6 +43693,7 @@ window.BANK2 = [
   "arbetsinsats": 1
 },
   {
+    "geogebra": false,
     "id": "4.318",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -42563,6 +43720,7 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "geogebra": false,
     "id": "4.319",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -42589,6 +43747,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.320",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -42614,6 +43774,7 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "geogebra": false,
     "id": "4.321",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -42641,6 +43802,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.322",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -42667,6 +43830,7 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "geogebra": false,
     "id": "4.323",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -42693,6 +43857,7 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "geogebra": false,
     "id": "3.301",
     "kap": 3,
     "omr": "spolar",
@@ -42722,6 +43887,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "3.302",
     "kap": 3,
     "omr": "spolar",
@@ -42749,6 +43916,7 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "geogebra": false,
     "id": "3.303",
     "spel": false,
     "kap": 3,
@@ -42815,6 +43983,8 @@ window.BANK2 = [
     ]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "2.301",
     "kap": 2,
     "omr": "ljud_horsel",
@@ -44506,6 +45676,8 @@ window.BANK2 = [
     "svarVardesiffror": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.301",
     "kap": 5,
     "omr": "kosmologi",
@@ -44533,6 +45705,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Expansionen bromsar in mot stillastående", "ratt": false, "kommentar": "Expansionen accelererar, den bromsar inte in."}, {"txt": "Expansionen fortsätter och avlägsna galaxer blir allt mer isolerade", "ratt": true}, {"txt": "Alla galaxer börjar snart falla mot Vintergatan", "ratt": false, "kommentar": "Galaxerna rör sig bort från varandra, inte mot oss."}, {"txt": "Universum har redan slutat expandera", "ratt": false, "kommentar": "Universum expanderar fortfarande."}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.302",
     "kap": 5,
     "omr": "kosmologi",
@@ -44560,6 +45734,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Den minskar", "ratt": true}, {"txt": "Den är exakt konstant", "ratt": false, "kommentar": "Massan är densamma men volymen växer, så tätheten minskar."}, {"txt": "Den ökar", "ratt": false, "kommentar": "Massan är densamma men volymen växer, så tätheten minskar."}, {"txt": "Den blir alltid noll direkt", "ratt": false, "kommentar": "Tätheten minskar gradvis, den blir inte noll direkt."}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.303",
     "kap": 5,
     "omr": "kosmologi",
@@ -44587,6 +45763,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Big Crunch", "ratt": false, "kommentar": "Big Crunch är en kollaps."}, {"txt": "Big Freeze", "ratt": true}, {"txt": "Big Bang", "ratt": false, "kommentar": "Big Bang beskriver universums början."}, {"txt": "Solvind", "ratt": false, "kommentar": "Solvind är partiklar som strömmar från solen."}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.304",
     "kap": 5,
     "omr": "kosmologi",
@@ -44614,6 +45792,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Att alla stjärnor blir blå", "ratt": false, "kommentar": "Stjärnornas färg avgör inte universums framtid."}, {"txt": "Att ljushastigheten minskar", "ratt": false, "kommentar": "Ljusets hastighet är konstant."}, {"txt": "Att expansionen någon gång vänder till kontraktion", "ratt": true}, {"txt": "Att Hubbles konstant blir exakt 70 för alltid", "ratt": false, "kommentar": "Värdet på Hubbles konstant i dag avgör inte om expansionen vänder."}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.305",
     "kap": 5,
     "omr": "kosmologi",
@@ -44641,6 +45821,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Den bestämmer ljusets färg", "ratt": false, "kommentar": "Mörk energi påverkar inte ljusets färg."}, {"txt": "Den påverkar bara planetsystem", "ratt": false, "kommentar": "Mörk energi märks på mycket stora avstånd, inte i planetsystem."}, {"txt": "Den finns endast inne i stjärnor", "ratt": false, "kommentar": "Mörk energi finns i hela rymden."}, {"txt": "Dess egenskaper påverkar hur expansionen förändras med tiden", "ratt": true}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.306",
     "kap": 5,
     "omr": "kosmologi",
@@ -44668,6 +45850,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Det ökar", "ratt": true}, {"txt": "Det minskar alltid", "ratt": false, "kommentar": "Galaxgrupper som inte hålls ihop av gravitationen glider isär när universum expanderar."}, {"txt": "Det blir exakt noll", "ratt": false, "kommentar": "Avståndet ökar när universum expanderar."}, {"txt": "Det påverkas inte av expansionen", "ratt": false, "kommentar": "Galaxgrupper som inte hålls ihop av gravitationen följer med expansionen."}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.307",
     "kap": 5,
     "omr": "kosmologi",
@@ -44695,6 +45879,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Att universum blir varmare utan gräns", "ratt": false, "kommentar": "Universum blir kallare, inte varmare."}, {"txt": "Att användbara energiskillnader gradvis försvinner", "ratt": true}, {"txt": "Att alla atomer omedelbart sönderfaller", "ratt": false, "kommentar": "Det handlar om en mycket långsam utveckling."}, {"txt": "Att gravitation upphör", "ratt": false, "kommentar": "Gravitationen finns kvar."}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.308",
     "kap": 5,
     "omr": "kosmologi",
@@ -44722,6 +45908,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Universums framtid avgörs enbart av geometrisk krökning", "ratt": false, "kommentar": "Krökningen är inte ensam avgörande. Mörk energi spelar stor roll."}, {"txt": "Endast antalet stjärnor spelar roll", "ratt": false, "kommentar": "Stjärnorna är en liten del av universums innehåll."}, {"txt": "Både materieinnehåll och mörk energis egenskaper spelar roll", "ratt": true}, {"txt": "Framtiden kan bestämmas från en enda galax", "ratt": false, "kommentar": "En enda galax säger för lite om hela universum."}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.309",
     "kap": 5,
     "omr": "stjarnornas_utveckling",
@@ -44746,6 +45934,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Pulsar direkt", "ratt": false, "kommentar": "Pulsarer bildas av mycket tyngre stjärnor."}, {"txt": "Neutronstjärna", "ratt": false, "kommentar": "Neutronstjärnor bildas av mycket tyngre stjärnor."}, {"txt": "Svart hål", "ratt": false, "kommentar": "Svarta hål bildas av de allra tyngsta stjärnorna."}, {"txt": "Vit dvärg", "ratt": true}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.310",
     "kap": 5,
     "omr": "stjarnornas_utveckling",
@@ -44770,6 +45960,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Den övergår direkt till en vit dvärg utan kraftig explosion", "ratt": false, "kommentar": "Mycket massiva stjärnor exploderar som supernovor."}, {"txt": "Den blir alltid en planet", "ratt": false, "kommentar": "En stjärna blir aldrig en planet."}, {"txt": "Supernova", "ratt": true}, {"txt": "Den slutar fusionera efter en dag", "ratt": false, "kommentar": "Fusionen pågår i miljoner år, inte en dag."}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.311",
     "kap": 5,
     "omr": "farg_ljusstyrka",
@@ -44797,6 +45989,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Den visas inte", "ratt": false, "kommentar": "Temperaturen visas på den vågräta axeln."}, {"txt": "Åt höger", "ratt": false, "kommentar": "Temperaturen minskar åt höger."}, {"txt": "Nedåt", "ratt": false, "kommentar": "Den lodräta axeln visar luminositeten."}, {"txt": "Åt vänster", "ratt": true}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.312",
     "kap": 5,
     "omr": "farg_ljusstyrka",
@@ -44824,6 +46018,8 @@ window.BANK2 = [
     "alternativ": [{"txt": "Den måste vara stor", "ratt": true}, {"txt": "Den måste vara mindre än jorden", "ratt": false, "kommentar": "En sval och liten stjärna skulle vara ljussvag."}, {"txt": "Radien är alltid noll", "ratt": false, "kommentar": "En stjärna har alltid en radie."}, {"txt": "Luminositet säger inget alls", "ratt": false, "kommentar": "Luminositeten beror på både temperatur och radie."}]
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.313",
     "kap": 5,
     "omr": "farg_ljusstyrka",
@@ -44880,6 +46076,8 @@ window.BANK2 = [
   "alternativ": [{"txt": "På huvudserien", "ratt": true}, {"txt": "Bland de kallaste superjättarna", "ratt": false, "kommentar": "Solen är ingen superjätte."}, {"txt": "Bland vita dvärgar", "ratt": false, "kommentar": "Solen är inte en vit dvärg ännu."}, {"txt": "Utanför diagrammet", "ratt": false, "kommentar": "Solen ligger mitt på huvudserien."}]
 },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.315",
     "kap": 5,
     "omr": "stjarnornas_utveckling",
@@ -44929,6 +46127,7 @@ window.BANK2 = [
     "typ": "livslängd ur massa–luminositet"
   },
   {
+    "geogebra": false,
     "id": "5.316",
     "kap": 5,
     "omr": "kosmologi",
@@ -44955,6 +46154,7 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "geogebra": false,
     "id": "5.317",
     "kap": 5,
     "omr": "kosmologi",
@@ -44981,6 +46181,7 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "geogebra": false,
     "id": "5.318",
     "kap": 5,
     "omr": "kosmologi",
@@ -45007,6 +46208,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.319",
     "kap": 5,
     "omr": "kosmologi",
@@ -45031,6 +46234,7 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "geogebra": false,
     "id": "5.320",
     "kap": 5,
     "omr": "exoplaneter",
@@ -45057,6 +46261,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.321",
     "kap": 5,
     "omr": "exoplaneter",
@@ -45082,6 +46288,7 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "geogebra": false,
     "id": "5.322",
     "kap": 5,
     "omr": "exoplaneter",
@@ -46789,6 +47996,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.324",
     "kap": 4,
     "omr": "atomstruktur",
@@ -46814,6 +48023,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.325",
     "kap": 4,
     "omr": "atomstruktur",
@@ -46839,6 +48050,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.326",
     "kap": 4,
     "omr": "atomstruktur",
@@ -46864,6 +48077,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.327",
     "kap": 4,
     "omr": "atomstruktur",
@@ -46889,6 +48104,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.328",
     "kap": 4,
     "omr": "atomstruktur",
@@ -47302,6 +48519,8 @@ window.BANK2 = [
     "familjNyckel": "atomstruktur__energinivaer_i_vateatomen"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.329",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -47327,6 +48546,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.330",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -47352,6 +48573,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.331",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -47377,6 +48600,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.332",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -47402,6 +48627,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.333",
     "kap": 4,
     "omr": "vagrorelselara",
@@ -48746,6 +49973,8 @@ window.BANK2 = [
     "familjNyckel": "vagrorelselara__gitterekvationen"
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.334",
     "kap": 4,
     "omr": "em_vagor",
@@ -48771,6 +50000,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.335",
     "kap": 4,
     "omr": "em_vagor",
@@ -48796,6 +50027,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.336",
     "kap": 4,
     "omr": "em_vagor",
@@ -48821,6 +50054,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.337",
     "kap": 4,
     "omr": "em_vagor",
@@ -48846,6 +50081,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.338",
     "kap": 4,
     "omr": "em_vagor",
@@ -48871,6 +50108,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.327",
     "kap": 5,
     "omr": "exoplaneter",
@@ -48896,6 +50135,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.328",
     "kap": 5,
     "omr": "exoplaneter",
@@ -48921,6 +50162,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.329",
     "kap": 5,
     "omr": "exoplaneter",
@@ -48946,6 +50189,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.330",
     "kap": 5,
     "omr": "exoplaneter",
@@ -48971,6 +50216,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.331",
     "kap": 5,
     "omr": "exoplaneter",
@@ -48996,6 +50243,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.339",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -49021,6 +50270,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.340",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -49047,6 +50298,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.341",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -49072,6 +50325,8 @@ window.BANK2 = [
     "traningsniva": 2
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.342",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -49097,6 +50352,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.343",
     "kap": 4,
     "omr": "ljus_partikelstrom",
@@ -49122,6 +50379,8 @@ window.BANK2 = [
     "traningsniva": 3
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.332",
     "kap": 5,
     "omr": "kosmologi",
@@ -49148,6 +50407,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.333",
     "kap": 5,
     "omr": "kosmologi",
@@ -49174,6 +50435,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.334",
     "kap": 5,
     "omr": "kosmologi",
@@ -49199,6 +50462,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.335",
     "kap": 5,
     "omr": "kosmologi",
@@ -49224,6 +50489,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "5.336",
     "kap": 5,
     "omr": "kosmologi",
@@ -49249,6 +50516,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.344",
     "kap": 4,
     "omr": "straloptik",
@@ -49274,6 +50543,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.345",
     "kap": 4,
     "omr": "straloptik",
@@ -49299,6 +50570,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.346",
     "kap": 4,
     "omr": "straloptik",
@@ -49324,6 +50597,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.347",
     "kap": 4,
     "omr": "straloptik",
@@ -49349,6 +50624,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.348",
     "kap": 4,
     "omr": "straloptik",
@@ -49374,6 +50651,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.349",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -49400,6 +50679,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.350",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -49426,6 +50707,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.351",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -49452,6 +50735,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.352",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -49478,6 +50763,8 @@ window.BANK2 = [
     "traningsniva": 1
   },
   {
+    "miniräknare": true,
+    "geogebra": false,
     "id": "4.353",
     "kap": 4,
     "omr": "temperaturstralning",
@@ -53870,7 +55157,7 @@ window.BANK2 = [
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\sin i=1{,}33\\sin(i-10{,}0^\\circ)\\].</div></li><li><p>Lös ekvationen grafiskt eller numeriskt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36{,}7\\) °</p></div>",
     "id": "4.404",
     "miniräknare": true,
-    "geogebra": false,
+    "geogebra": true,
     "familj": "Snells brytningslag",
     "svarstyp": "numeriskt",
     "rättSvar": 36.70457864347342,
@@ -69372,9 +70659,9 @@ window.BANK2 = [
   "kap": 3,
   "omr": "vaxelstrom_spole_kondensator",
   "familj": "Induktiv och kapacitiv reaktans",
-  "t": "<p>Vid 80 Hz har en ideal spole reaktansen 30 Ω. Vilken reaktans har spolen vid 240 Hz?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Induktiv reaktans</p><p>\\(X_L=2\\pi fL\\). Frekvensen tredubblas medan induktansen är densamma.</p></li><li><p class=\"facit-rubrik\">Ny reaktans</p><p>3 · 30 Ω = 90 Ω.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> 90 Ω.</p></div>",
-  "ledtrad": "<p>På vilket sätt ingår frekvensen i spolens reaktans?</p>",
+  "t": "<p>En tongenerator är kopplad till en ideal spole. Vid 80 Hz är spolens reaktans 30 Ω. Hur stor blir reaktansen när frekvensen sänks till 40 Hz?</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Induktiv reaktans \\(X_L=2\\pi fL\\)</p><p>När induktansen är konstant ändras reaktansen i samma proportion som frekvensen.</p></li><li><p class=\"facit-rubrik\">Frekvensen halveras</p><div class=\"facit-matte\">\\[X_{L,2}=\\frac{40}{80}\\cdot 30\\,\\Omega=15\\,\\Omega\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 Ω.</p></div>",
+  "ledtrad": "<p>Hur stor andel av den ursprungliga frekvensen är 40 Hz? Spolens induktans är oförändrad.</p>",
   "niva": "E",
   "poang": "1/0/0",
   "formaga": [
@@ -69389,7 +70676,7 @@ window.BANK2 = [
   "tolerans": 0,
   "miniräknare": true,
   "självrättning": true,
-  "rättSvar": 90,
+  "rättSvar": 15,
   "svarEnhet": "Ω"
 },
 {

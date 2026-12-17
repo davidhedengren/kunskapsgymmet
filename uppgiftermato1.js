@@ -13597,8 +13597,8 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>Bestäm först tangentpunkten och lutningen \\(k=f'(a)\\). Sätt sedan in dem i punkt–riktningsformen \\(y-f(a)=f'(a)(x-a)\\).</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "tangenter_derivata"
@@ -14371,8 +14371,8 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "ledtrad": "<p>Bestäm först tangentpunkten och lutningen \\(k=f'(a)\\). Sätt sedan in dem i punkt–riktningsformen \\(y-f(a)=f'(a)(x-a)\\).</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": false,
     "omrTidigare": [
       "tangenter_derivata"
@@ -14644,8 +14644,8 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "ledtrad": "<p>Bestäm först tangentpunkten och lutningen \\(k=f'(a)\\). Sätt sedan in dem i punkt–riktningsformen \\(y-f(a)=f'(a)(x-a)\\).</p>",
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": false,
     "omrTidigare": [
       "tangenter_derivata"
@@ -15559,8 +15559,8 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>Tangeringspunkten ligger på y-axeln. Vad blir då m i \\(y=kx+m\\)?</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "tangenter_derivata"
@@ -16442,8 +16442,8 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>En tangent bestäms av två saker: punkten på kurvan och lutningen där. Beräkna därför först punktens y-värde och derivatans värde, och sätt sedan in dem i punkt–riktningsformen för en rät linje.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "tangenter_derivata"
@@ -16578,8 +16578,8 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>En tangent bestäms av två saker: punkten på kurvan och lutningen där. Beräkna därför först punktens y-värde och derivatans värde, och sätt sedan in dem i punkt–riktningsformen för en rät linje.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "tangenter_derivata"
@@ -16759,7 +16759,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Bestäm tangentens ekvation till \\(f(x)=x^{2}\\) i punkten där \\(x=2\\).</p><div class=\"fig smal\"><svg width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Grafen till funktionen med punkten där tangenten dras\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"37.5\" y1=\"26\" x2=\"37.5\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"37.5\" y1=\"255.5\" x2=\"37.5\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"37.5\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−2</text><line x1=\"95.0\" y1=\"26\" x2=\"95.0\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"95.0\" y1=\"255.5\" x2=\"95.0\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"95.0\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−1</text><line x1=\"152.5\" y1=\"26\" x2=\"152.5\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"210.0\" y1=\"26\" x2=\"210.0\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"210.0\" y1=\"255.5\" x2=\"210.0\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"210.0\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">1</text><line x1=\"267.5\" y1=\"26\" x2=\"267.5\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"267.5\" y1=\"255.5\" x2=\"267.5\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"267.5\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">2</text><line x1=\"325.0\" y1=\"26\" x2=\"325.0\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"325.0\" y1=\"255.5\" x2=\"325.0\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"325.0\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">3</text><line x1=\"382.5\" y1=\"26\" x2=\"382.5\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"382.5\" y1=\"255.5\" x2=\"382.5\" y2=\"261.5\" stroke=\"#24262b\"/><text x=\"382.5\" y=\"273.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">4</text><line x1=\"26\" y1=\"258.5\" x2=\"394\" y2=\"258.5\" stroke=\"#eceef2\"/><line x1=\"26\" y1=\"219.3\" x2=\"394\" y2=\"219.3\" stroke=\"#eceef2\"/><line x1=\"149.5\" y1=\"219.3\" x2=\"155.5\" y2=\"219.3\" stroke=\"#24262b\"/><text x=\"146.5\" y=\"223.3\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">2</text><line x1=\"26\" y1=\"180.1\" x2=\"394\" y2=\"180.1\" stroke=\"#eceef2\"/><line x1=\"149.5\" y1=\"180.1\" x2=\"155.5\" y2=\"180.1\" stroke=\"#24262b\"/><text x=\"146.5\" y=\"184.1\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">4</text><line x1=\"26\" y1=\"140.9\" x2=\"394\" y2=\"140.9\" stroke=\"#eceef2\"/><line x1=\"149.5\" y1=\"140.9\" x2=\"155.5\" y2=\"140.9\" stroke=\"#24262b\"/><text x=\"146.5\" y=\"144.9\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">6</text><line x1=\"26\" y1=\"101.6\" x2=\"394\" y2=\"101.6\" stroke=\"#eceef2\"/><line x1=\"149.5\" y1=\"101.6\" x2=\"155.5\" y2=\"101.6\" stroke=\"#24262b\"/><text x=\"146.5\" y=\"105.6\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">8</text><line x1=\"26\" y1=\"62.4\" x2=\"394\" y2=\"62.4\" stroke=\"#eceef2\"/><line x1=\"149.5\" y1=\"62.4\" x2=\"155.5\" y2=\"62.4\" stroke=\"#24262b\"/><text x=\"146.5\" y=\"66.4\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">10</text><line x1=\"20\" y1=\"258.5\" x2=\"400\" y2=\"258.5\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M407 258.5 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><text x=\"398\" y=\"249.5\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">x</text><line x1=\"152.5\" y1=\"300\" x2=\"152.5\" y2=\"20\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M152.5 13 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"161.5\" y=\"22\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">y</text><polyline points=\"26.0,163.6 26.9,165.0 27.8,166.4 28.8,167.7 29.7,169.1 30.6,170.4 31.5,171.7 32.4,173.0 33.4,174.3 34.3,175.6 35.2,176.9 36.1,178.2 37.0,179.5 38.0,180.7 38.9,182.0 39.8,183.2 40.7,184.4 41.6,185.6 42.6,186.8 43.5,188.0 44.4,189.2 45.3,190.4 46.2,191.6 47.2,192.7 48.1,193.9 49.0,195.0 49.9,196.1 50.8,197.2 51.8,198.3 52.7,199.4 53.6,200.5 54.5,201.6 55.4,202.7 56.4,203.7 57.3,204.8 58.2,205.8 59.1,206.8 60.0,207.8 61.0,208.8 61.9,209.8 62.8,210.8 63.7,211.8 64.6,212.7 65.6,213.7 66.5,214.6 67.4,215.6 68.3,216.5 69.2,217.4 70.2,218.3 71.1,219.2 72.0,220.1 72.9,221.0 73.8,221.8 74.8,222.7 75.7,223.5 76.6,224.4 77.5,225.2 78.4,226.0 79.4,226.8 80.3,227.6 81.2,228.4 82.1,229.2 83.0,229.9 84.0,230.7 84.9,231.4 85.8,232.1 86.7,232.9 87.6,233.6 88.6,234.3 89.5,235.0 90.4,235.7 91.3,236.3 92.2,237.0 93.2,237.6 94.1,238.3 95.0,238.9 95.9,239.5 96.8,240.2 97.8,240.8 98.7,241.3 99.6,241.9 100.5,242.5 101.4,243.1 102.4,243.6 103.3,244.2 104.2,244.7 105.1,245.2 106.0,245.7 107.0,246.2 107.9,246.7 108.8,247.2 109.7,247.7 110.6,248.1 111.6,248.6 112.5,249.0 113.4,249.5 114.3,249.9 115.2,250.3 116.2,250.7 117.1,251.1 118.0,251.5 118.9,251.8 119.8,252.2 120.8,252.6 121.7,252.9 122.6,253.2 123.5,253.5 124.4,253.9 125.4,254.2 126.3,254.5 127.2,254.7 128.1,255.0 129.0,255.3 130.0,255.5 130.9,255.8 131.8,256.0 132.7,256.2 133.6,256.4 134.6,256.6 135.5,256.8 136.4,257.0 137.3,257.2 138.2,257.3 139.2,257.5 140.1,257.6 141.0,257.7 141.9,257.9 142.8,258.0 143.8,258.1 144.7,258.2 145.6,258.2 146.5,258.3 147.4,258.4 148.4,258.4 149.3,258.5 150.2,258.5 151.1,258.5 152.0,258.5 153.0,258.5 153.9,258.5 154.8,258.5 155.7,258.5 156.6,258.4 157.6,258.4 158.5,258.3 159.4,258.2 160.3,258.2 161.2,258.1 162.2,258.0 163.1,257.9 164.0,257.7 164.9,257.6 165.8,257.5 166.8,257.3 167.7,257.2 168.6,257.0 169.5,256.8 170.4,256.6 171.4,256.4 172.3,256.2 173.2,256.0 174.1,255.8 175.0,255.5 176.0,255.3 176.9,255.0 177.8,254.7 178.7,254.5 179.6,254.2 180.6,253.9 181.5,253.5 182.4,253.2 183.3,252.9 184.2,252.6 185.2,252.2 186.1,251.8 187.0,251.5 187.9,251.1 188.8,250.7 189.8,250.3 190.7,249.9 191.6,249.5 192.5,249.0 193.4,248.6 194.4,248.1 195.3,247.7 196.2,247.2 197.1,246.7 198.0,246.2 199.0,245.7 199.9,245.2 200.8,244.7 201.7,244.2 202.6,243.6 203.6,243.1 204.5,242.5 205.4,241.9 206.3,241.3 207.2,240.8 208.2,240.2 209.1,239.5 210.0,238.9 210.9,238.3 211.8,237.6 212.8,237.0 213.7,236.3 214.6,235.7 215.5,235.0 216.4,234.3 217.4,233.6 218.3,232.9 219.2,232.1 220.1,231.4 221.0,230.7 222.0,229.9 222.9,229.2 223.8,228.4 224.7,227.6 225.6,226.8 226.6,226.0 227.5,225.2 228.4,224.4 229.3,223.5 230.2,222.7 231.2,221.8 232.1,221.0 233.0,220.1 233.9,219.2 234.8,218.3 235.8,217.4 236.7,216.5 237.6,215.6 238.5,214.6 239.4,213.7 240.4,212.7 241.3,211.8 242.2,210.8 243.1,209.8 244.0,208.8 245.0,207.8 245.9,206.8 246.8,205.8 247.7,204.8 248.6,203.7 249.6,202.7 250.5,201.6 251.4,200.5 252.3,199.4 253.2,198.3 254.2,197.2 255.1,196.1 256.0,195.0 256.9,193.9 257.8,192.7 258.8,191.6 259.7,190.4 260.6,189.2 261.5,188.0 262.4,186.8 263.4,185.6 264.3,184.4 265.2,183.2 266.1,182.0 267.0,180.7 268.0,179.5 268.9,178.2 269.8,176.9 270.7,175.6 271.6,174.3 272.6,173.0 273.5,171.7 274.4,170.4 275.3,169.1 276.2,167.7 277.2,166.4 278.1,165.0 279.0,163.6 279.9,162.2 280.8,160.8 281.8,159.4 282.7,158.0 283.6,156.6 284.5,155.2 285.4,153.7 286.4,152.3 287.3,150.8 288.2,149.3 289.1,147.8 290.0,146.3 291.0,144.8 291.9,143.3 292.8,141.8 293.7,140.2 294.6,138.7 295.6,137.1 296.5,135.6 297.4,134.0 298.3,132.4 299.2,130.8 300.2,129.2 301.1,127.6 302.0,126.0 302.9,124.3 303.8,122.7 304.8,121.0 305.7,119.4 306.6,117.7 307.5,116.0 308.4,114.3 309.4,112.6 310.3,110.9 311.2,109.1 312.1,107.4 313.0,105.7 314.0,103.9 314.9,102.1 315.8,100.4 316.7,98.6 317.6,96.8 318.6,95.0 319.5,93.2 320.4,91.3 321.3,89.5 322.2,87.6 323.2,85.8 324.1,83.9 325.0,82.0 325.9,80.2 326.8,78.3 327.8,76.3 328.7,74.4 329.6,72.5 330.5,70.6 331.4,68.6 332.4,66.7 333.3,64.7 334.2,62.7 335.1,60.7 336.0,58.7 337.0,56.7 337.9,54.7 338.8,52.7 339.7,50.6 340.6,48.6 341.6,46.5 342.5,44.5 343.4,42.4 344.3,40.3 345.2,38.2 346.2,36.1 347.1,34.0 348.0,31.8 348.9,29.7 349.8,27.6 350.8,25.4 351.7,23.2 352.6,21.0\" fill=\"none\" stroke=\"#2b6cb0\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"285.4\" y=\"37.0\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\" fill=\"#2b6cb0\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = f(x)</text><line x1=\"235.0\" y1=\"224.4\" x2=\"300.0\" y2=\"135.7\" stroke=\"#c0392b\" stroke-width=\"2.2\" stroke-dasharray=\"7 4\"/><circle cx=\"267.5\" cy=\"180.1\" r=\"4.5\" fill=\"#24262b\"/><text x=\"247.5\" y=\"167.1\" font-family=\"Arial\" font-size=\"18.79\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">P</text></svg></div>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan av \\(x^2\\) är \\(2x\\)</p><div class=\"facit-matte\">\\[k=f'(2)=4\\]</div></li><li><p class=\"facit-rubrik\">Tangeringspunkten ligger på grafen</p><div class=\"facit-matte\">\\[(2,\\,2^2)=(2,\\,4)\\]</div></li><li><p class=\"facit-rubrik\">Enpunktsformen: \\(y-y_1=k(x-x_1)\\)</p><div class=\"facit-matte\">\\[y-4=4(x-2)\\quad\\Rightarrow\\quad y=4x-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x-4\\)</p></div>",
     "familj": "Tangentens ekvation",
@@ -16774,8 +16774,8 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>Bestäm först tangentpunkten och lutningen \\(k=f'(a)\\). Sätt sedan in dem i punkt–riktningsformen \\(y-f(a)=f'(a)(x-a)\\).</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "tangenter_derivata"
@@ -17221,7 +17221,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Bestäm tangentens ekvation till \\(f(x)=x^{3}\\) i punkten där \\(x=1\\).</p><div class=\"fig smal\"><svg width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Grafen till funktionen med punkten där tangenten dras\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"39.6\" y1=\"26\" x2=\"39.6\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"39.6\" y1=\"255.4\" x2=\"39.6\" y2=\"261.4\" stroke=\"#24262b\"/><text x=\"39.6\" y=\"273.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−2</text><line x1=\"107.8\" y1=\"26\" x2=\"107.8\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"107.8\" y1=\"255.4\" x2=\"107.8\" y2=\"261.4\" stroke=\"#24262b\"/><text x=\"107.8\" y=\"273.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−1</text><line x1=\"175.9\" y1=\"26\" x2=\"175.9\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"244.1\" y1=\"26\" x2=\"244.1\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"244.1\" y1=\"255.4\" x2=\"244.1\" y2=\"261.4\" stroke=\"#24262b\"/><text x=\"244.1\" y=\"273.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">1</text><line x1=\"312.2\" y1=\"26\" x2=\"312.2\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"312.2\" y1=\"255.4\" x2=\"312.2\" y2=\"261.4\" stroke=\"#24262b\"/><text x=\"312.2\" y=\"273.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">2</text><line x1=\"380.4\" y1=\"26\" x2=\"380.4\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"380.4\" y1=\"255.4\" x2=\"380.4\" y2=\"261.4\" stroke=\"#24262b\"/><text x=\"380.4\" y=\"273.4\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">3</text><line x1=\"26\" y1=\"258.4\" x2=\"394\" y2=\"258.4\" stroke=\"#eceef2\"/><line x1=\"26\" y1=\"219.9\" x2=\"394\" y2=\"219.9\" stroke=\"#eceef2\"/><line x1=\"172.9\" y1=\"219.9\" x2=\"178.9\" y2=\"219.9\" stroke=\"#24262b\"/><text x=\"169.9\" y=\"223.9\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">2</text><line x1=\"26\" y1=\"181.3\" x2=\"394\" y2=\"181.3\" stroke=\"#eceef2\"/><line x1=\"172.9\" y1=\"181.3\" x2=\"178.9\" y2=\"181.3\" stroke=\"#24262b\"/><text x=\"169.9\" y=\"185.3\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">4</text><line x1=\"26\" y1=\"142.8\" x2=\"394\" y2=\"142.8\" stroke=\"#eceef2\"/><line x1=\"172.9\" y1=\"142.8\" x2=\"178.9\" y2=\"142.8\" stroke=\"#24262b\"/><text x=\"169.9\" y=\"146.8\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">6</text><line x1=\"26\" y1=\"104.2\" x2=\"394\" y2=\"104.2\" stroke=\"#eceef2\"/><line x1=\"172.9\" y1=\"104.2\" x2=\"178.9\" y2=\"104.2\" stroke=\"#24262b\"/><text x=\"169.9\" y=\"108.2\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">8</text><line x1=\"26\" y1=\"65.7\" x2=\"394\" y2=\"65.7\" stroke=\"#eceef2\"/><line x1=\"172.9\" y1=\"65.7\" x2=\"178.9\" y2=\"65.7\" stroke=\"#24262b\"/><text x=\"169.9\" y=\"69.7\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">10</text><line x1=\"26\" y1=\"27.1\" x2=\"394\" y2=\"27.1\" stroke=\"#eceef2\"/><line x1=\"172.9\" y1=\"27.1\" x2=\"178.9\" y2=\"27.1\" stroke=\"#24262b\"/><text x=\"169.9\" y=\"31.1\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">12</text><line x1=\"20\" y1=\"258.4\" x2=\"400\" y2=\"258.4\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M407 258.4 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><text x=\"398\" y=\"249.4\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">x</text><line x1=\"175.9\" y1=\"300\" x2=\"175.9\" y2=\"20\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M175.9 13 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"184.9\" y=\"22\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">y</text><polyline points=\"88.6,299.0 89.5,297.8 90.4,296.5 91.3,295.3 92.2,294.1 93.2,293.0 94.1,291.8 95.0,290.7 95.9,289.6 96.8,288.6 97.8,287.5 98.7,286.5 99.6,285.5 100.5,284.5 101.4,283.6 102.4,282.7 103.3,281.8 104.2,280.9 105.1,280.1 106.0,279.2 107.0,278.4 107.9,277.6 108.8,276.9 109.7,276.1 110.6,275.4 111.6,274.7 112.5,274.0 113.4,273.3 114.3,272.7 115.2,272.0 116.2,271.4 117.1,270.8 118.0,270.3 118.9,269.7 119.8,269.2 120.8,268.7 121.7,268.2 122.6,267.7 123.5,267.2 124.4,266.7 125.4,266.3 126.3,265.9 127.2,265.5 128.1,265.1 129.0,264.7 130.0,264.3 130.9,264.0 131.8,263.7 132.7,263.3 133.6,263.0 134.6,262.7 135.5,262.5 136.4,262.2 137.3,261.9 138.2,261.7 139.2,261.5 140.1,261.2 141.0,261.0 141.9,260.8 142.8,260.6 143.8,260.5 144.7,260.3 145.6,260.1 146.5,260.0 147.4,259.8 148.4,259.7 149.3,259.6 150.2,259.5 151.1,259.4 152.0,259.3 153.0,259.2 153.9,259.1 154.8,259.0 155.7,258.9 156.6,258.9 157.6,258.8 158.5,258.8 159.4,258.7 160.3,258.7 161.2,258.6 162.2,258.6 163.1,258.6 164.0,258.5 164.9,258.5 165.8,258.5 166.8,258.5 167.7,258.5 168.6,258.5 169.5,258.5 170.4,258.4 171.4,258.4 172.3,258.4 173.2,258.4 174.1,258.4 175.0,258.4 176.0,258.4 176.9,258.4 177.8,258.4 178.7,258.4 179.6,258.4 180.6,258.4 181.5,258.4 182.4,258.4 183.3,258.4 184.2,258.4 185.2,258.4 186.1,258.4 187.0,258.4 187.9,258.3 188.8,258.3 189.8,258.3 190.7,258.2 191.6,258.2 192.5,258.2 193.4,258.1 194.4,258.1 195.3,258.0 196.2,257.9 197.1,257.9 198.0,257.8 199.0,257.7 199.9,257.6 200.8,257.5 201.7,257.4 202.6,257.3 203.6,257.1 204.5,257.0 205.4,256.9 206.3,256.7 207.2,256.6 208.2,256.4 209.1,256.2 210.0,256.0 210.9,255.8 211.8,255.6 212.8,255.4 213.7,255.2 214.6,254.9 215.5,254.7 216.4,254.4 217.4,254.1 218.3,253.8 219.2,253.5 220.1,253.2 221.0,252.8 222.0,252.5 222.9,252.1 223.8,251.8 224.7,251.4 225.6,251.0 226.6,250.5 227.5,250.1 228.4,249.6 229.3,249.2 230.2,248.7 231.2,248.2 232.1,247.7 233.0,247.1 233.9,246.6 234.8,246.0 235.8,245.4 236.7,244.8 237.6,244.1 238.5,243.5 239.4,242.8 240.4,242.1 241.3,241.4 242.2,240.7 243.1,240.0 244.0,239.2 245.0,238.4 245.9,237.6 246.8,236.8 247.7,235.9 248.6,235.0 249.6,234.1 250.5,233.2 251.4,232.3 252.3,231.3 253.2,230.3 254.2,229.3 255.1,228.2 256.0,227.2 256.9,226.1 257.8,225.0 258.8,223.8 259.7,222.7 260.6,221.5 261.5,220.2 262.4,219.0 263.4,217.7 264.3,216.4 265.2,215.1 266.1,213.7 267.0,212.4 268.0,211.0 268.9,209.5 269.8,208.1 270.7,206.6 271.6,205.0 272.6,203.5 273.5,201.9 274.4,200.3 275.3,198.6 276.2,197.0 277.2,195.2 278.1,193.5 279.0,191.7 279.9,189.9 280.8,188.1 281.8,186.2 282.7,184.3 283.6,182.4 284.5,180.4 285.4,178.4 286.4,176.4 287.3,174.3 288.2,172.2 289.1,170.1 290.0,167.9 291.0,165.7 291.9,163.5 292.8,161.2 293.7,158.9 294.6,156.5 295.6,154.2 296.5,151.7 297.4,149.3 298.3,146.8 299.2,144.2 300.2,141.7 301.1,139.0 302.0,136.4 302.9,133.7 303.8,131.0 304.8,128.2 305.7,125.4 306.6,122.5 307.5,119.6 308.4,116.7 309.4,113.7 310.3,110.7 311.2,107.7 312.1,104.6 313.0,101.4 314.0,98.3 314.9,95.0 315.8,91.8 316.7,88.5 317.6,85.1 318.6,81.7 319.5,78.3 320.4,74.8 321.3,71.2 322.2,67.7 323.2,64.0 324.1,60.4 325.0,56.7 325.9,52.9 326.8,49.1 327.8,45.3 328.7,41.4 329.6,37.4 330.5,33.4 331.4,29.4 332.4,25.3 333.3,21.1\" fill=\"none\" stroke=\"#2e7d52\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"266.1\" y=\"37.1\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\" fill=\"#2e7d52\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = f(x)</text><line x1=\"202.1\" y1=\"274.7\" x2=\"286.0\" y2=\"203.6\" stroke=\"#8a63c9\" stroke-width=\"2.2\" stroke-dasharray=\"7 4\"/><circle cx=\"244.1\" cy=\"239.2\" r=\"4.5\" fill=\"#24262b\"/><text x=\"224.1\" y=\"226.2\" font-family=\"Arial\" font-size=\"18.79\" font-weight=\"600\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">P</text></svg></div>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f'(x)=3x^2\\)</p><div class=\"facit-matte\">\\[k=f'(1)=3\\]</div></li><li><p class=\"facit-rubrik\">Tangeringspunkten ligger på grafen</p><div class=\"facit-matte\">\\[(1,\\,1^3)=(1,\\,1)\\]</div></li><li><p class=\"facit-rubrik\">Enpunktsformen: \\(y-y_1=k(x-x_1)\\)</p><div class=\"facit-matte\">\\[y-1=3(x-1)\\quad\\Rightarrow\\quad y=3x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x-2\\)</p></div>",
     "familj": "Tangentens ekvation",
@@ -17236,8 +17236,8 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "uttryck",
     "ledtrad": "<p>Bestäm först tangentpunkten och lutningen \\(k=f'(a)\\). Sätt sedan in dem i punkt–riktningsformen \\(y-f(a)=f'(a)(x-a)\\).</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "tangenter_derivata"
@@ -28558,7 +28558,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Bestäm det \\(x\\)-värde där tangenten till kurvan \\(y=x^2+2x\\) har lutningen 6.</p><div class=\"fig smal\"><svg width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Grafen till funktionen\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"39.0\" y1=\"26\" x2=\"39.0\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"39.0\" y1=\"206.3\" x2=\"39.0\" y2=\"212.3\" stroke=\"#24262b\"/><text font-size=\"13.78\" x=\"39.0\" y=\"224.3\" text-anchor=\"middle\" font-family=\"Arial\" fill=\"#5b6270\">−3</text><line x1=\"107.2\" y1=\"26\" x2=\"107.2\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"107.2\" y1=\"206.3\" x2=\"107.2\" y2=\"212.3\" stroke=\"#24262b\"/><text font-size=\"13.78\" x=\"107.2\" y=\"224.3\" text-anchor=\"middle\" font-family=\"Arial\" fill=\"#5b6270\">−2</text><line x1=\"175.5\" y1=\"26\" x2=\"175.5\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"175.5\" y1=\"206.3\" x2=\"175.5\" y2=\"212.3\" stroke=\"#24262b\"/><text font-size=\"13.78\" x=\"175.5\" y=\"224.3\" text-anchor=\"middle\" font-family=\"Arial\" fill=\"#5b6270\">−1</text><line x1=\"243.8\" y1=\"26\" x2=\"243.8\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"312.1\" y1=\"26\" x2=\"312.1\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"312.1\" y1=\"206.3\" x2=\"312.1\" y2=\"212.3\" stroke=\"#24262b\"/><text font-size=\"13.78\" x=\"312.1\" y=\"224.3\" text-anchor=\"middle\" font-family=\"Arial\" fill=\"#5b6270\">1</text><line x1=\"380.3\" y1=\"26\" x2=\"380.3\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"380.3\" y1=\"206.3\" x2=\"380.3\" y2=\"212.3\" stroke=\"#24262b\"/><text font-size=\"13.78\" x=\"380.3\" y=\"224.3\" text-anchor=\"middle\" font-family=\"Arial\" fill=\"#5b6270\">2</text><line x1=\"26\" y1=\"258.5\" x2=\"394\" y2=\"258.5\" stroke=\"#eceef2\"/><line x1=\"240.8\" y1=\"258.5\" x2=\"246.8\" y2=\"258.5\" stroke=\"#24262b\"/><text font-size=\"13.78\" x=\"237.8\" y=\"262.5\" text-anchor=\"end\" font-family=\"Arial\" fill=\"#5b6270\">−1</text><line x1=\"26\" y1=\"209.3\" x2=\"394\" y2=\"209.3\" stroke=\"#eceef2\"/><line x1=\"26\" y1=\"160.0\" x2=\"394\" y2=\"160.0\" stroke=\"#eceef2\"/><line x1=\"240.8\" y1=\"160.0\" x2=\"246.8\" y2=\"160.0\" stroke=\"#24262b\"/><text font-size=\"13.78\" x=\"237.8\" y=\"164.0\" text-anchor=\"end\" font-family=\"Arial\" fill=\"#5b6270\">1</text><line x1=\"26\" y1=\"110.7\" x2=\"394\" y2=\"110.7\" stroke=\"#eceef2\"/><line x1=\"240.8\" y1=\"110.7\" x2=\"246.8\" y2=\"110.7\" stroke=\"#24262b\"/><text font-size=\"13.78\" x=\"237.8\" y=\"114.7\" text-anchor=\"end\" font-family=\"Arial\" fill=\"#5b6270\">2</text><line x1=\"26\" y1=\"61.5\" x2=\"394\" y2=\"61.5\" stroke=\"#eceef2\"/><line x1=\"240.8\" y1=\"61.5\" x2=\"246.8\" y2=\"61.5\" stroke=\"#24262b\"/><text font-size=\"13.78\" x=\"237.8\" y=\"65.5\" text-anchor=\"end\" font-family=\"Arial\" fill=\"#5b6270\">3</text><line x1=\"20\" y1=\"209.3\" x2=\"400\" y2=\"209.3\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M407 209.3 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><text font-size=\"17.54\" x=\"398\" y=\"200.3\" font-family=\"Arial\" font-style=\"italic\">x</text><line x1=\"243.8\" y1=\"300\" x2=\"243.8\" y2=\"20\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M243.8 13 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text font-size=\"17.54\" x=\"252.8\" y=\"22\" font-family=\"Arial\" font-style=\"italic\">y</text><polyline points=\"26.0,22.3 26.9,25.2 27.8,28.0 28.8,30.9 29.7,33.7 30.6,36.6 31.5,39.4 32.4,42.2 33.4,44.9 34.3,47.7 35.2,50.4 36.1,53.2 37.0,55.9 38.0,58.5 38.9,61.2 39.8,63.9 40.7,66.5 41.6,69.1 42.6,71.7 43.5,74.3 44.4,76.8 45.3,79.4 46.2,81.9 47.2,84.4 48.1,86.9 49.0,89.4 49.9,91.8 50.8,94.2 51.8,96.7 52.7,99.1 53.6,101.4 54.5,103.8 55.4,106.1 56.4,108.5 57.3,110.8 58.2,113.1 59.1,115.3 60.0,117.6 61.0,119.8 61.9,122.0 62.8,124.2 63.7,126.4 64.6,128.6 65.6,130.7 66.5,132.9 67.4,135.0 68.3,137.1 69.2,139.2 70.2,141.2 71.1,143.3 72.0,145.3 72.9,147.3 73.8,149.3 74.8,151.2 75.7,153.2 76.6,155.1 77.5,157.0 78.4,158.9 79.4,160.8 80.3,162.7 81.2,164.5 82.1,166.3 83.0,168.1 84.0,169.9 84.9,171.7 85.8,173.5 86.7,175.2 87.6,176.9 88.6,178.6 89.5,180.3 90.4,182.0 91.3,183.6 92.2,185.2 93.2,186.8 94.1,188.4 95.0,190.0 95.9,191.6 96.8,193.1 97.8,194.6 98.7,196.1 99.6,197.6 100.5,199.1 101.4,200.5 102.4,202.0 103.3,203.4 104.2,204.8 105.1,206.2 106.0,207.5 107.0,208.9 107.9,210.2 108.8,211.5 109.7,212.8 110.6,214.0 111.6,215.3 112.5,216.5 113.4,217.7 114.3,218.9 115.2,220.1 116.2,221.3 117.1,222.4 118.0,223.6 118.9,224.7 119.8,225.8 120.8,226.8 121.7,227.9 122.6,228.9 123.5,230.0 124.4,231.0 125.4,231.9 126.3,232.9 127.2,233.9 128.1,234.8 129.0,235.7 130.0,236.6 130.9,237.5 131.8,238.3 132.7,239.2 133.6,240.0 134.6,240.8 135.5,241.6 136.4,242.4 137.3,243.1 138.2,243.8 139.2,244.6 140.1,245.3 141.0,245.9 141.9,246.6 142.8,247.2 143.8,247.9 144.7,248.5 145.6,249.1 146.5,249.6 147.4,250.2 148.4,250.7 149.3,251.3 150.2,251.8 151.1,252.2 152.0,252.7 153.0,253.2 153.9,253.6 154.8,254.0 155.7,254.4 156.6,254.8 157.6,255.1 158.5,255.5 159.4,255.8 160.3,256.1 161.2,256.4 162.2,256.6 163.1,256.9 164.0,257.1 164.9,257.3 165.8,257.5 166.8,257.7 167.7,257.9 168.6,258.0 169.5,258.2 170.4,258.3 171.4,258.4 172.3,258.4 173.2,258.5 174.1,258.5 175.0,258.5 176.0,258.5 176.9,258.5 177.8,258.5 178.7,258.4 179.6,258.4 180.6,258.3 181.5,258.2 182.4,258.0 183.3,257.9 184.2,257.7 185.2,257.6 186.1,257.4 187.0,257.1 187.9,256.9 188.8,256.7 189.8,256.4 190.7,256.1 191.6,255.8 192.5,255.5 193.4,255.1 194.4,254.8 195.3,254.4 196.2,254.0 197.1,253.6 198.0,253.2 199.0,252.7 199.9,252.3 200.8,251.8 201.7,251.3 202.6,250.8 203.6,250.2 204.5,249.7 205.4,249.1 206.3,248.5 207.2,247.9 208.2,247.3 209.1,246.6 210.0,246.0 210.9,245.3 211.8,244.6 212.8,243.9 213.7,243.1 214.6,242.4 215.5,241.6 216.4,240.8 217.4,240.0 218.3,239.2 219.2,238.4 220.1,237.5 221.0,236.6 222.0,235.7 222.9,234.8 223.8,233.9 224.7,233.0 225.6,232.0 226.6,231.0 227.5,230.0 228.4,229.0 229.3,227.9 230.2,226.9 231.2,225.8 232.1,224.7 233.0,223.6 233.9,222.5 234.8,221.3 235.8,220.2 236.7,219.0 237.6,217.8 238.5,216.6 239.4,215.4 240.4,214.1 241.3,212.8 242.2,211.5 243.1,210.2 244.0,208.9 245.0,207.6 245.9,206.2 246.8,204.8 247.7,203.4 248.6,202.0 249.6,200.6 250.5,199.2 251.4,197.7 252.3,196.2 253.2,194.7 254.2,193.2 255.1,191.6 256.0,190.1 256.9,188.5 257.8,186.9 258.8,185.3 259.7,183.7 260.6,182.0 261.5,180.4 262.4,178.7 263.4,177.0 264.3,175.3 265.2,173.5 266.1,171.8 267.0,170.0 268.0,168.2 268.9,166.4 269.8,164.6 270.7,162.8 271.6,160.9 272.6,159.0 273.5,157.1 274.4,155.2 275.3,153.3 276.2,151.3 277.2,149.4 278.1,147.4 279.0,145.4 279.9,143.3 280.8,141.3 281.8,139.3 282.7,137.2 283.6,135.1 284.5,133.0 285.4,130.8 286.4,128.7 287.3,126.5 288.2,124.4 289.1,122.2 290.0,119.9 291.0,117.7 291.9,115.4 292.8,113.2 293.7,110.9 294.6,108.6 295.6,106.2 296.5,103.9 297.4,101.5 298.3,99.2 299.2,96.8 300.2,94.4 301.1,91.9 302.0,89.5 302.9,87.0 303.8,84.5 304.8,82.0 305.7,79.5 306.6,76.9 307.5,74.4 308.4,71.8 309.4,69.2 310.3,66.6 311.2,64.0 312.1,61.3 313.0,58.7 314.0,56.0 314.9,53.3 315.8,50.6 316.7,47.8 317.6,45.1 318.6,42.3 319.5,39.5 320.4,36.7 321.3,33.9 322.2,31.0 323.2,28.2 324.1,25.3 325.0,22.4\" fill=\"none\" stroke=\"#d9822b\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"333.0\" y=\"38.4\" font-family=\"Arial\" font-size=\"14\" font-style=\"italic\" fill=\"#d9822b\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = f(x)</text></svg></div>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Derivatan: \\(f'(x)=2x+2\\)</p><div class=\"facit-matte\">\\[2x+2=6\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 2 och dela med 2</p><div class=\"facit-matte\">\\[x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "familj": "Fördjupade tangentproblem",
@@ -28573,8 +28573,8 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Sätt derivatan lika med 6.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "tangenter_derivata"
@@ -35301,7 +35301,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Bestäm alla primitiva funktioner till \\(f(x)=4 x^{3} + 2 x\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) term för term</p><div class=\"facit-matte\">\\[4\\cdot\\frac{x^4}{4}=x^4,\\qquad 2\\cdot\\frac{x^2}{2}=x^2\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=x^4+x^2+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^4+x^2+C\\)</p></div>",
     "familj": "Konstanten i primitiva funktioner",
@@ -35316,8 +35316,8 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "primitiva",
     "ledtrad": "<p>Vilken funktion har derivatan \\(4x^3\\)? Vilken har derivatan \\(2x\\)? Glöm inte \\(+C\\).</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "primitiva_funktioner"
@@ -40828,7 +40828,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Bestäm en primitiv funktion till</p><p>\\[f(x)=16x^3+2x.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potensregeln baklänges: \\(x^n\\) ger \\(\\dfrac{x^{n+1}}{n+1}\\)</p><p>Ta en term i taget.</p><div class=\"facit-matte\">\\[16x^3\\ \\text{ger}\\ \\frac{16x^4}{4}=4x^4,\\qquad 2x\\ \\text{ger}\\ \\frac{2x^2}{2}=x^2\\]</div></li><li><p class=\"facit-rubrik\">Välj konstanten till noll och kontrollera derivatan</p><p>En primitiv funktion räcker. Vi kan därför välja konstanten till 0. Kontroll: derivatan av 4x⁴+x² är 16x³+2x.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(F(x)=4x^4+x^2\\) är ett exempel.</strong></p></div>",
     "familj": "Bestämma primitiva funktioner",
@@ -40844,7 +40844,7 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "primitiv",
     "ledtrad": "<p>Öka exponenten med ett och dividera med den nya exponenten i varje term.</p>",
-    "traningsniva": 2,
+    "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
@@ -40931,7 +40931,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Beräkna</p><p>\\[\\int_1^4(2x+1)\\,dx.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion term för term</p><div class=\"facit-matte\">\\[F(x)=x^2+x\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[F(4)-F(1)=20-2=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18</p></div>",
     "familj": "Beräkna bestämda integraler",
@@ -40946,8 +40946,8 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "numeriskt",
     "ledtrad": "<p>Bestäm en primitiv funktion till \\(2x+1\\) och beräkna \\(F(4)-F(1)\\).</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "integraler"
@@ -41610,7 +41610,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Bestäm alla primitiva funktioner till \\(f(x)=3 x^{2} - 4 x + 1\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) term för term</p><div class=\"facit-matte\">\\[3x^2\\to x^3,\\qquad -4x\\to-2x^2,\\qquad 1\\to x\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=x^3-2x^2+x+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^3-2x^2+x+C\\)</p></div>",
     "familj": "Konstanten i primitiva funktioner",
@@ -41624,8 +41624,8 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Öka exponenten med 1 och dividera med den nya exponenten för varje potens av \\(x\\). Glöm inte integrationskonstanten.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "primitiva_funktioner"
@@ -41678,7 +41678,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Bestäm alla primitiva funktioner till \\(f(x)=5 x^{4} - 3\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) och konstanten −3</p><div class=\"facit-matte\">\\[5x^4\\to x^5,\\qquad -3\\to-3x\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=x^5-3x+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^5-3x+C\\)</p></div>",
     "familj": "Konstanten i primitiva funktioner",
@@ -41692,8 +41692,8 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>En konstant \\(k\\) får den primitiva termen \\(kx\\). Lägg också till \\(C\\).</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "primitiva_funktioner"
@@ -43509,7 +43509,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Bestäm alla primitiva funktioner till \\[f(x)=5 x^{4} - 2 x + 3.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\) term för term</p><div class=\"facit-matte\">\\[5x^4\\to x^5,\\qquad -2x\\to-x^2,\\qquad 3\\to3x\\]</div></li><li><p class=\"facit-rubrik\">Alla primitiva funktioner: lägg till \\(+C\\)</p><div class=\"facit-matte\">\\[F(x)=x^5-x^2+3x+C\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(F(x)=x^5-x^2+3x+C\\)</p></div>",
     "familj": "Konstanten i primitiva funktioner",
@@ -43524,8 +43524,8 @@ window.BANKMATO1 = [
     ],
     "svarFormat": "primitiva",
     "ledtrad": "<p>Integrera varje term och lägg till \\(C\\).</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "primitiva_funktioner"
@@ -50656,62 +50656,62 @@ window.BANKMATO1 = [
     ]
   },
   {
-  "id": "3.551",
-  "kap": 3,
-  "omr": "primitiva",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "E",
-  "poang": "1/0/0",
-  "t": "<p>Vilken av följande funktioner är en primitiv funktion till \\(f(x)=6x^2-4x+3\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera att \\(F'(x)=f(x)\\)</p><p>Derivera förslaget F(x) = 2x³−2x²+3x term för term.</p><div class=\"facit-matte\">\\[F^{\\prime}(x)=6x^2-4x+3\\]</div></li><li><p class=\"facit-rubrik\">Jämför resultatet med den givna funktionen</p><p>Det är samma funktion som f. Därför är F en primitiv funktion till f.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(F(x)=2x^3-2x^2+3x\\).</strong></p></div>",
-  "familj": "Bestämma primitiva funktioner",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "procedur",
-    "begrepp"
-  ],
-  "ledtrad": "<p>En funktion \\(F\\) är primitiv till \\(f\\) om \\(F'(x)=f(x)\\). Testa alternativen genom att derivera.</p>",
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "omrTidigare": [
-    "primitiva_funktioner"
-  ],
-  "familjTidigare": [
-    "Identifiera primitiv funktion"
-  ],
-  "alternativ": [
-    {
-      "txt": "\\(2x^3-2x^2+3x\\)",
-      "ratt": true,
-      "kommentar": "Derivatan är \\(6x^2-4x+3\\), alltså precis den givna funktionen."
-    },
-    {
-      "txt": "\\(3x^2-4x+3\\)",
-      "ratt": false,
-      "kommentar": "Derivatan av detta förslag är \\(6x-4\\), vilket inte är samma som f."
-    },
-    {
-      "txt": "\\(2x^3-4x^2+3\\)",
-      "ratt": false,
-      "kommentar": "Derivatan blir \\(6x^2-8x\\). Både termen med x och konstanttermen skiljer sig från f."
-    },
-    {
-      "txt": "\\(6x^3-2x^2+3x\\)",
-      "ratt": false,
-      "kommentar": "Derivatan blir \\(18x^2-4x+3\\). Koefficienten framför x² ska vara 6."
-    }
-  ],
-  "visaAlternativ": true
-},
+    "id": "3.551",
+    "kap": 3,
+    "omr": "primitiva",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken av följande funktioner är en primitiv funktion till \\(f(x)=6x^2-4x+3\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera att \\(F'(x)=f(x)\\)</p><p>Derivera förslaget F(x) = 2x³−2x²+3x term för term.</p><div class=\"facit-matte\">\\[F^{\\prime}(x)=6x^2-4x+3\\]</div></li><li><p class=\"facit-rubrik\">Jämför resultatet med den givna funktionen</p><p>Det är samma funktion som f. Därför är F en primitiv funktion till f.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(F(x)=2x^3-2x^2+3x\\).</strong></p></div>",
+    "familj": "Bestämma primitiva funktioner",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "ledtrad": "<p>En funktion \\(F\\) är primitiv till \\(f\\) om \\(F'(x)=f(x)\\). Testa alternativen genom att derivera.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "omrTidigare": [
+      "primitiva_funktioner"
+    ],
+    "familjTidigare": [
+      "Identifiera primitiv funktion"
+    ],
+    "alternativ": [
+      {
+        "txt": "\\(2x^3-2x^2+3x\\)",
+        "ratt": true,
+        "kommentar": "Derivatan är \\(6x^2-4x+3\\), alltså precis den givna funktionen."
+      },
+      {
+        "txt": "\\(3x^2-4x+3\\)",
+        "ratt": false,
+        "kommentar": "Derivatan av detta förslag är \\(6x-4\\), vilket inte är samma som f."
+      },
+      {
+        "txt": "\\(2x^3-4x^2+3\\)",
+        "ratt": false,
+        "kommentar": "Derivatan blir \\(6x^2-8x\\). Både termen med x och konstanttermen skiljer sig från f."
+      },
+      {
+        "txt": "\\(6x^3-2x^2+3x\\)",
+        "ratt": false,
+        "kommentar": "Derivatan blir \\(18x^2-4x+3\\). Koefficienten framför x² ska vara 6."
+      }
+    ],
+    "visaAlternativ": true
+  },
   {
     "id": "3.552",
     "kap": 3,
@@ -55139,63 +55139,63 @@ window.BANKMATO1 = [
     ]
   },
   {
-  "id": "3.727",
-  "kap": 3,
-  "omr": "primitiva",
-  "kurs": [
-    "1b",
-    "1c"
-  ],
-  "niva": "E",
-  "poang": "1/0/0",
-  "t": "<p>Vilken av följande funktioner är en primitiv funktion till \\(f(x)=x^3-2x\\)?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera att \\(F'(x)=f(x)\\)</p><p>Derivera alternativen.</p></li><li><p class=\"facit-rubrik\">Kontrollera alternativet med x⁴/4 − x²</p><p>För \\(x^4/4-x^2\\) gäller</p><p>\\[\\left(\\frac{x^4}{4}-x^2\\right)'=x^3-2x.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(x^4/4-x^2\\).</strong></p></div>",
-  "familj": "Bestämma primitiva funktioner",
-  "geogebra": false,
-  "miniräknare": true,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "procedur",
-    "begrepp"
-  ],
-  "ledtrad": "<p>Derivera alternativen och se vilket som ger x³−2x.</p>",
-  "traningsniva": 2,
-  "arbetsinsats": 1,
-  "spel": true,
-  "kalla": "NP Ma3c vt 2022, uppgift 1",
-  "omrTidigare": [
-    "primitiva_funktioner"
-  ],
-  "familjTidigare": [
-    "Identifiera primitiv funktion"
-  ],
-  "alternativ": [
-    {
-      "txt": "\\(3x^2-2\\)",
-      "ratt": false,
-      "kommentar": "Detta är derivatan av f, inte en primitiv funktion. Deriverar du förslaget får du 6x."
-    },
-    {
-      "txt": "\\(x^4/4-4x\\)",
-      "ratt": false,
-      "kommentar": "Derivatan blir \\(x^3-4\\). Den andra termen ska vara −2x."
-    },
-    {
-      "txt": "\\(x^4/4-x^2\\)",
-      "ratt": true,
-      "kommentar": "Derivatan av \\(x^4/4-x^2\\) är \\(x^3-2x\\), precis som i frågan."
-    },
-    {
-      "txt": "\\(x^4-2x^2\\)",
-      "ratt": false,
-      "kommentar": "Derivatan blir \\(4x^3-4x\\). Båda koefficienterna skiljer sig från den givna funktionen."
-    }
-  ],
-  "visaAlternativ": true
-},
+    "id": "3.727",
+    "kap": 3,
+    "omr": "primitiva",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilken av följande funktioner är en primitiv funktion till \\(f(x)=x^3-2x\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera att \\(F'(x)=f(x)\\)</p><p>Derivera alternativen.</p></li><li><p class=\"facit-rubrik\">Kontrollera alternativet med x⁴/4 − x²</p><p>För \\(x^4/4-x^2\\) gäller</p><p>\\[\\left(\\frac{x^4}{4}-x^2\\right)'=x^3-2x.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(x^4/4-x^2\\).</strong></p></div>",
+    "familj": "Bestämma primitiva funktioner",
+    "geogebra": false,
+    "miniräknare": true,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "procedur",
+      "begrepp"
+    ],
+    "ledtrad": "<p>Derivera alternativen och se vilket som ger x³−2x.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "kalla": "NP Ma3c vt 2022, uppgift 1",
+    "omrTidigare": [
+      "primitiva_funktioner"
+    ],
+    "familjTidigare": [
+      "Identifiera primitiv funktion"
+    ],
+    "alternativ": [
+      {
+        "txt": "\\(3x^2-2\\)",
+        "ratt": false,
+        "kommentar": "Detta är derivatan av f, inte en primitiv funktion. Deriverar du förslaget får du 6x."
+      },
+      {
+        "txt": "\\(x^4/4-4x\\)",
+        "ratt": false,
+        "kommentar": "Derivatan blir \\(x^3-4\\). Den andra termen ska vara −2x."
+      },
+      {
+        "txt": "\\(x^4/4-x^2\\)",
+        "ratt": true,
+        "kommentar": "Derivatan av \\(x^4/4-x^2\\) är \\(x^3-2x\\), precis som i frågan."
+      },
+      {
+        "txt": "\\(x^4-2x^2\\)",
+        "ratt": false,
+        "kommentar": "Derivatan blir \\(4x^3-4x\\). Båda koefficienterna skiljer sig från den givna funktionen."
+      }
+    ],
+    "visaAlternativ": true
+  },
   {
     "id": "3.728",
     "kap": 3,
@@ -55591,7 +55591,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Ange två olika primitiva funktioner till</p><p>\\[f(x)=7x+4.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla primitiva funktioner är</p><p>\\[F(x)=\\frac72x^2+4x+C.\\]</p></li><li><p>Två exempel är \\(\\frac72x^2+4x\\) och \\(\\frac72x^2+4x+1\\).</p></li></ol></div>",
     "familj": "Bestämma primitiva funktioner",
@@ -55605,7 +55605,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Alla primitiva funktioner skiljer sig åt med en konstant. Välj därför två olika värden på \\(C\\).</p>",
-    "traningsniva": 2,
+    "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": false,
     "kalla": "NP Ma3c ht 2013, uppgift 2",
@@ -70022,7 +70022,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Beräkna</p><p>\\[\\int_0^3 2x^2\\,dx.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=2\\cdot\\frac{x^3}{3}=\\frac23x^3\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[\\frac23\\cdot27-0=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18</p></div>",
     "familj": "Beräkna bestämda integraler",
@@ -70036,8 +70036,8 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Integrera först och använd sedan gränserna.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "kalla": "Variant 1 av NP Ma3c vt 2013, uppgift 12",
     "svarFormat": "numeriskt",
@@ -81089,7 +81089,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Ta fram en primitiv funktion term för term.</p>",
-    "traningsniva": 2,
+    "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
@@ -81327,7 +81327,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Höj exponenten med 1 och dividera med den nya exponenten.</p>",
-    "traningsniva": 2,
+    "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
@@ -81350,7 +81350,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Beräkna \\(\\int_0^{10} 4x\\,dx\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Primitiv funktion till \\(x^n\\): \\(\\dfrac{x^{n+1}}{n+1}\\)</p><div class=\"facit-matte\">\\[F(x)=4\\cdot\\frac{x^2}{2}=2x^2\\]</div></li><li><p class=\"facit-rubrik\">Integralkalkylens huvudsats: \\(\\int_a^b f(x)\\,dx=F(b)-F(a)\\)</p><div class=\"facit-matte\">\\[2\\cdot10^2-0=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200</p></div>",
     "familj": "Beräkna bestämda integraler",
@@ -81364,8 +81364,8 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Bestäm en primitiv funktion och sätt in övre och undre gränsen.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "svarFormat": "numeriskt",
     "omrTidigare": [
@@ -81713,8 +81713,8 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Tangentens riktningskoefficient är derivatans värde i punkten.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "svarFormat": "numeriskt",
     "omrTidigare": [
@@ -82752,7 +82752,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Vilken funktion har derivatan \\(3x^2\\)?</p>",
-    "traningsniva": 2,
+    "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
@@ -84800,7 +84800,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Vilken funktion har derivatan \\(4x^3\\)?</p>",
-    "traningsniva": 2,
+    "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
@@ -85560,7 +85560,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Vilken funktion har derivatan \\(4x^3\\)?</p>",
-    "traningsniva": 2,
+    "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
@@ -88039,7 +88039,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Bestäm lutningen för tangenten till kurvan \\(y=3x^2+1\\) i punkten där \\(x=-1\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"460\" height=\"320\" viewBox=\"0 0 460 320\" style=\"max-width:100%;height:auto;color:#243247\" role=\"img\" aria-label=\"Graf och dess tangent vid den angivna punkten\"><g font-family=\"Arial,sans-serif\"><defs><clipPath id=\"plot-3-1033\"><rect x=\"60\" y=\"35\" width=\"340\" height=\"225\"/></clipPath></defs><line x1=\"60\" y1=\"213\" x2=\"405\" y2=\"213\" stroke=\"currentColor\"/><line x1=\"312.5\" y1=\"265\" x2=\"312.5\" y2=\"25\" stroke=\"currentColor\"/><text x=\"415\" y=\"213\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"15.09\" fill=\"currentColor\">x</text><text x=\"324.5\" y=\"22\" text-anchor=\"middle\" dominant-baseline=\"middle\" font-size=\"15.09\" fill=\"currentColor\">y</text><g clip-path=\"url(#plot-3-1033)\"><polyline points=\"65,-81 67.062,-76.295 69.125,-71.629 71.188,-67.002 73.25,-62.415 75.312,-57.867 77.375,-53.359 79.437,-48.89 81.5,-44.46 83.562,-40.07 85.625,-35.719 87.688,-31.407 89.75,-27.135 91.813,-22.902 93.875,-18.709 95.938,-14.555 98,-10.44 100.062,-6.365 102.125,-2.329 104.188,1.668 106.25,5.625 108.312,9.543 110.375,13.421 112.438,17.26 114.5,21.06 116.562,24.82 118.625,28.541 120.687,32.223 122.75,35.865 124.812,39.468 126.875,43.031 128.938,46.555 131,50.04 133.062,53.485 135.125,56.891 137.188,60.258 139.25,63.585 141.312,66.873 143.375,70.121 145.438,73.33 147.5,76.5 149.562,79.63 151.625,82.721 153.688,85.773 155.75,88.785 157.812,91.758 159.875,94.691 161.938,97.585 164,100.44 166.062,103.255 168.125,106.031 170.188,108.768 172.25,111.465 174.312,114.123 176.375,116.741 178.438,119.32 180.5,121.86 182.562,124.36 184.625,126.821 186.688,129.243 188.75,131.625 190.812,133.968 192.875,136.271 194.938,138.535 197,140.76 199.062,142.945 201.125,145.091 203.188,147.198 205.25,149.265 207.312,151.293 209.375,153.281 211.438,155.23 213.5,157.14 215.562,159.01 217.625,160.841 219.688,162.633 221.75,164.385 223.812,166.098 225.875,167.771 227.938,169.405 230,171 232.062,172.555 234.125,174.071 236.188,175.548 238.25,176.985 240.312,178.383 242.375,179.741 244.437,181.06 246.5,182.34 248.562,183.58 250.625,184.781 252.688,185.943 254.75,187.065 256.812,188.148 258.875,189.191 260.938,190.195 263,191.16 265.062,192.085 267.125,192.971 269.188,193.818 271.25,194.625 273.312,195.393 275.375,196.121 277.438,196.81 279.5,197.46 281.562,198.07 283.625,198.641 285.688,199.173 287.75,199.665 289.812,200.118 291.875,200.531 293.938,200.905 296,201.24 298.062,201.535 300.125,201.791 302.188,202.008 304.25,202.185 306.312,202.323 308.375,202.421 310.438,202.48 312.5,202.5 314.562,202.48 316.625,202.421 318.688,202.323 320.75,202.185 322.812,202.008 324.875,201.791 326.938,201.535 329,201.24 331.062,200.905 333.125,200.531 335.188,200.118 337.25,199.665 339.312,199.173 341.375,198.641 343.438,198.07 345.5,197.46 347.562,196.81 349.625,196.121 351.688,195.393 353.75,194.625 355.812,193.818 357.875,192.971 359.938,192.085 362,191.16 364.062,190.195 366.125,189.191 368.188,188.148 370.25,187.065 372.312,185.943 374.375,184.781 376.438,183.58 378.5,182.34 380.562,181.06 382.625,179.741 384.688,178.383 386.75,176.985 388.812,175.548 390.875,174.071 392.938,172.555 395,171\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"/><polyline points=\"65,45 395,297\" fill=\"none\" stroke=\"#28799c\" stroke-width=\"2\" stroke-dasharray=\"6 3\"/></g><circle cx=\"230\" cy=\"171\" r=\"4\" fill=\"#28799c\"/><text x=\"242\" y=\"157\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13.93\" fill=\"currentColor\">x = -1</text><text x=\"70\" y=\"292\" text-anchor=\"start\" dominant-baseline=\"middle\" font-size=\"13.93\" fill=\"currentColor\">Heldragen: graf   Streckad: tangent</text></g></svg></span>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f'(x)=6x\\)</p><div class=\"facit-matte\">\\[f'(-1)=-6\\]</div><p>Negativ lutning: grafen går nedåt där.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-6\\)</p></div>",
     "familj": "Tangentens lutning och punkt med given lutning",
@@ -88053,8 +88053,8 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Tangentens riktningskoefficient är derivatans värde i punkten.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "svarFormat": "numeriskt",
     "omrTidigare": [
@@ -93479,7 +93479,7 @@ window.BANKMATO1 = [
       "1c"
     ],
     "niva": "E",
-    "poang": "2/0/0",
+    "poang": "1/0/0",
     "t": "<p>Bestäm det \\(x\\)-värde där tangenten till \\(f(x)=x^2-6x\\) har lutningen 2.</p><div class=\"fig smal\"><svg width=\"420\" height=\"320\" viewBox=\"0 0 420 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Grafen till funktionen\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"35.9\" y1=\"26\" x2=\"35.9\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"35.9\" y1=\"58.5\" x2=\"35.9\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"35.9\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−2</text><line x1=\"85.6\" y1=\"26\" x2=\"85.6\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"85.6\" y1=\"58.5\" x2=\"85.6\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"85.6\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−1</text><line x1=\"135.3\" y1=\"26\" x2=\"135.3\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"184.9\" y1=\"26\" x2=\"184.9\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"184.9\" y1=\"58.5\" x2=\"184.9\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"184.9\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">1</text><line x1=\"234.6\" y1=\"26\" x2=\"234.6\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"234.6\" y1=\"58.5\" x2=\"234.6\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"234.6\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">2</text><line x1=\"284.2\" y1=\"26\" x2=\"284.2\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"284.2\" y1=\"58.5\" x2=\"284.2\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"284.2\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">3</text><line x1=\"333.9\" y1=\"26\" x2=\"333.9\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"333.9\" y1=\"58.5\" x2=\"333.9\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"333.9\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">4</text><line x1=\"383.6\" y1=\"26\" x2=\"383.6\" y2=\"294\" stroke=\"#eceef2\"/><line x1=\"383.6\" y1=\"58.5\" x2=\"383.6\" y2=\"64.5\" stroke=\"#24262b\"/><text x=\"383.6\" y=\"76.5\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">5</text><line x1=\"26\" y1=\"280.4\" x2=\"394\" y2=\"280.4\" stroke=\"#eceef2\"/><line x1=\"132.3\" y1=\"280.4\" x2=\"138.3\" y2=\"280.4\" stroke=\"#24262b\"/><text x=\"129.3\" y=\"284.4\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−10</text><line x1=\"26\" y1=\"236.6\" x2=\"394\" y2=\"236.6\" stroke=\"#eceef2\"/><line x1=\"132.3\" y1=\"236.6\" x2=\"138.3\" y2=\"236.6\" stroke=\"#24262b\"/><text x=\"129.3\" y=\"240.6\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−8</text><line x1=\"26\" y1=\"192.8\" x2=\"394\" y2=\"192.8\" stroke=\"#eceef2\"/><line x1=\"132.3\" y1=\"192.8\" x2=\"138.3\" y2=\"192.8\" stroke=\"#24262b\"/><text x=\"129.3\" y=\"196.8\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−6</text><line x1=\"26\" y1=\"149.1\" x2=\"394\" y2=\"149.1\" stroke=\"#eceef2\"/><line x1=\"132.3\" y1=\"149.1\" x2=\"138.3\" y2=\"149.1\" stroke=\"#24262b\"/><text x=\"129.3\" y=\"153.1\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−4</text><line x1=\"26\" y1=\"105.3\" x2=\"394\" y2=\"105.3\" stroke=\"#eceef2\"/><line x1=\"132.3\" y1=\"105.3\" x2=\"138.3\" y2=\"105.3\" stroke=\"#24262b\"/><text x=\"129.3\" y=\"109.3\" text-anchor=\"end\" font-family=\"Arial\" font-size=\"13.78\" fill=\"#5b6270\">−2</text><line x1=\"26\" y1=\"61.5\" x2=\"394\" y2=\"61.5\" stroke=\"#eceef2\"/><line x1=\"20\" y1=\"61.5\" x2=\"400\" y2=\"61.5\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M407 61.5 l-9 -4.5 v9 Z\" fill=\"#24262b\"/><text x=\"398\" y=\"52.5\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">x</text><line x1=\"135.3\" y1=\"300\" x2=\"135.3\" y2=\"20\" stroke=\"#24262b\" stroke-width=\"1.6\"/><path d=\"M135.3 13 l-4.5 9 h9 Z\" fill=\"#24262b\"/><text x=\"144.3\" y=\"22\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\">y</text><polyline points=\"120.8,21.3 121.7,23.9 122.6,26.6 123.5,29.2 124.4,31.8 125.4,34.4 126.3,37.0 127.2,39.6 128.1,42.1 129.0,44.7 130.0,47.2 130.9,49.7 131.8,52.2 132.7,54.7 133.6,57.2 134.6,59.6 135.5,62.1 136.4,64.5 137.3,66.9 138.2,69.3 139.2,71.7 140.1,74.0 141.0,76.4 141.9,78.7 142.8,81.0 143.8,83.3 144.7,85.6 145.6,87.9 146.5,90.1 147.4,92.4 148.4,94.6 149.3,96.8 150.2,99.0 151.1,101.2 152.0,103.4 153.0,105.5 153.9,107.7 154.8,109.8 155.7,111.9 156.6,114.0 157.6,116.1 158.5,118.1 159.4,120.2 160.3,122.2 161.2,124.2 162.2,126.2 163.1,128.2 164.0,130.2 164.9,132.1 165.8,134.1 166.8,136.0 167.7,137.9 168.6,139.8 169.5,141.7 170.4,143.6 171.4,145.4 172.3,147.2 173.2,149.1 174.1,150.9 175.0,152.7 176.0,154.4 176.9,156.2 177.8,157.9 178.7,159.7 179.6,161.4 180.6,163.1 181.5,164.8 182.4,166.4 183.3,168.1 184.2,169.7 185.2,171.4 186.1,173.0 187.0,174.6 187.9,176.2 188.8,177.7 189.8,179.3 190.7,180.8 191.6,182.3 192.5,183.8 193.4,185.3 194.4,186.8 195.3,188.3 196.2,189.7 197.1,191.1 198.0,192.6 199.0,194.0 199.9,195.3 200.8,196.7 201.7,198.1 202.6,199.4 203.6,200.7 204.5,202.0 205.4,203.3 206.3,204.6 207.2,205.9 208.2,207.1 209.1,208.4 210.0,209.6 210.9,210.8 211.8,212.0 212.8,213.2 213.7,214.3 214.6,215.5 215.5,216.6 216.4,217.7 217.4,218.8 218.3,219.9 219.2,221.0 220.1,222.0 221.0,223.1 222.0,224.1 222.9,225.1 223.8,226.1 224.7,227.1 225.6,228.0 226.6,229.0 227.5,229.9 228.4,230.8 229.3,231.7 230.2,232.6 231.2,233.5 232.1,234.4 233.0,235.2 233.9,236.0 234.8,236.9 235.8,237.7 236.7,238.4 237.6,239.2 238.5,240.0 239.4,240.7 240.4,241.4 241.3,242.1 242.2,242.8 243.1,243.5 244.0,244.2 245.0,244.8 245.9,245.5 246.8,246.1 247.7,246.7 248.6,247.3 249.6,247.9 250.5,248.4 251.4,249.0 252.3,249.5 253.2,250.0 254.2,250.5 255.1,251.0 256.0,251.4 256.9,251.9 257.8,252.3 258.8,252.8 259.7,253.2 260.6,253.6 261.5,253.9 262.4,254.3 263.4,254.7 264.3,255.0 265.2,255.3 266.1,255.6 267.0,255.9 268.0,256.2 268.9,256.4 269.8,256.7 270.7,256.9 271.6,257.1 272.6,257.3 273.5,257.5 274.4,257.7 275.3,257.8 276.2,258.0 277.2,258.1 278.1,258.2 279.0,258.3 279.9,258.4 280.8,258.4 281.8,258.5 282.7,258.5 283.6,258.5 284.5,258.5 285.4,258.5 286.4,258.5 287.3,258.4 288.2,258.4 289.1,258.3 290.0,258.2 291.0,258.1 291.9,258.0 292.8,257.9 293.7,257.7 294.6,257.6 295.6,257.4 296.5,257.2 297.4,257.0 298.3,256.8 299.2,256.5 300.2,256.3 301.1,256.0 302.0,255.7 302.9,255.4 303.8,255.1 304.8,254.8 305.7,254.5 306.6,254.1 307.5,253.7 308.4,253.3 309.4,252.9 310.3,252.5 311.2,252.1 312.1,251.6 313.0,251.2 314.0,250.7 314.9,250.2 315.8,249.7 316.7,249.2 317.6,248.6 318.6,248.1 319.5,247.5 320.4,246.9 321.3,246.3 322.2,245.7 323.2,245.1 324.1,244.4 325.0,243.8 325.9,243.1 326.8,242.4 327.8,241.7 328.7,241.0 329.6,240.3 330.5,239.5 331.4,238.8 332.4,238.0 333.3,237.2 334.2,236.4 335.1,235.6 336.0,234.7 337.0,233.9 337.9,233.0 338.8,232.1 339.7,231.2 340.6,230.3 341.6,229.4 342.5,228.4 343.4,227.5 344.3,226.5 345.2,225.5 346.2,224.5 347.1,223.5 348.0,222.4 348.9,221.4 349.8,220.3 350.8,219.3 351.7,218.2 352.6,217.1 353.5,215.9 354.4,214.8 355.4,213.6 356.3,212.5 357.2,211.3 358.1,210.1 359.0,208.9 360.0,207.6 360.9,206.4 361.8,205.1 362.7,203.9 363.6,202.6 364.6,201.3 365.5,199.9 366.4,198.6 367.3,197.3 368.2,195.9 369.2,194.5 370.1,193.1 371.0,191.7 371.9,190.3 372.8,188.9 373.8,187.4 374.7,185.9 375.6,184.4 376.5,182.9 377.4,181.4 378.4,179.9 379.3,178.4 380.2,176.8 381.1,175.2 382.0,173.6 383.0,172.0 383.9,170.4 384.8,168.8 385.7,167.1 386.6,165.5 387.6,163.8 388.5,162.1 389.4,160.4 390.3,158.6 391.2,156.9 392.2,155.1 393.1,153.4 394.0,151.6\" fill=\"none\" stroke=\"#1f9aa3\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><text x=\"326.8\" y=\"167.6\" font-family=\"Arial\" font-size=\"17.54\" font-style=\"italic\" fill=\"#1f9aa3\" paint-order=\"stroke\" stroke=\"#fff\" stroke-width=\"4\">y = f(x)</text></svg></div>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f'(x)=2x-6\\) ska vara 2</p><div class=\"facit-matte\">\\[2x-6=2\\]</div></li><li><p class=\"facit-rubrik\">Addera 6 och dela med 2</p><div class=\"facit-matte\">\\[x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\)</p></div>",
     "familj": "Tangentens ekvation",
@@ -93490,8 +93490,8 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Tangentens lutning är derivatans värde.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 2,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
       "tangenter_derivata"

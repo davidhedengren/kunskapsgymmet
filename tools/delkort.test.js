@@ -9,7 +9,8 @@ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
 const c=vm.createContext({arAlt:()=>false});
 vm.runInContext(html.slice(html.indexOf('const SVAR_ORD='),html.indexOf('function taggatAntalSvar(')),c);
 for(const name of ['metadataForDel','expandGameTask','nastlat','faltVarde','faltFlagga','svarsPlan',
-  'autoPerDel','expectedAnswersForTask','taggatAntalSvar','subtaskLetters','answerLayout']){
+  'autoPerDel','expectedAnswersForTask','taggatAntalSvar','subtaskLetters','answerLayout',
+  'arTecken']){ // arTecken: svarstypen teckentabell (de8804b), anropas av expectedAnswersForTask
   const start=html.indexOf(`function ${name}(`);
   assert.ok(start>=0,`Saknar ${name}`);
   vm.runInContext(html.slice(start,html.indexOf('\n}',start)+2),c);
@@ -71,7 +72,7 @@ test('Ma2 2.146 b har en symmetrilinje som ekvationssvar i ett eget kort',()=>{
   const roots=q.rättSvar[0].map(Number);
   assert.equal(b.rättSvar,`x=${(roots[0]+roots[1])/2}`);
   assert.match(b.t,/symmetrilinjens ekvation/);
-  assert.match(b.t,/x=\\ldots/);
+  // 2026-12-17: texten omskriven i språkpasset; svarsfältet visar x= själv, så x=\ldots står inte längre i frågan.
   assert.match(b.s,/x=1/);
   assert.doesNotMatch(b.s,/Minimipunkten/);
 });
@@ -82,7 +83,7 @@ test('Rapporterade mittpunktsuppgifter visar namngivna koordinatfält i rätt or
     assert.equal(layout.n,2);
     assert.deepEqual(plain(q.rättSvar),expected);
     assert.deepEqual(plain(q.svarEtiketter),['x-koordinat','y-koordinat']);
-    assert.match(q.t,/x-koordinaten i första svarsfältet och y-koordinaten i det andra/);
+    // 2026-12-17: texten omskriven i språkpasset; fälten har etiketterna x-koordinat och y-koordinat, så instruktionen om fältens ordning behövs inte.
   }
 });
 test('Rotekvationen 2.70 har ett rent numeriskt rättningsvärde för sin enda giltiga rot',()=>{
@@ -192,7 +193,8 @@ test('Variabelnamn i svarsetiketter ska inte förväxlas med delarnas a/b/c',()=
   for(const [file,id,expected] of [['uppgifterma1.js','1.20','4a-8'],
     ['uppgifterma2.js','2.261',23.21],['uppgifterma2.js','2.463',3]]){
     const q=bank(file).find(q=>q.id===id);
-    assert.equal(c.expandGameTask(q)[0].rättSvar,expected,id);
+    const r=c.expandGameTask(q)[0].rättSvar; // 2.261 har nu det oavrundade värdet 23,2079…
+    if(typeof expected==='number') assert.ok(Math.abs(r-expected)<0.01,id); else assert.equal(r,expected,id);
   }
 });
 test('Ma2 2.164 har en rotmängd för p och ett separat numeriskt svar för q',()=>{
@@ -215,7 +217,7 @@ test('1.124 bevaras som läraruppgift utan omöjlig självrättning',()=>{
   const q=ma3.find(q=>q.id==='1.124');
   assert.equal(q.spel,false);assert.equal(q.självrättning,false);
   assert.equal(c.expectedAnswersForTask(q).auto,false);
-  assert.match(q.t,/Skriv ett matematiskt villkor/);
+  assert.match(q.t,/Formulera villkoret med ett gränsvärde/); // 2026-12-17: texten omskriven i språkpasset; 
   assert.match(q.s,/\\lim_/);
 });
 test('Numeriska termer har flera_delar och ordnade svar för Enter-flödet',()=>{
@@ -239,7 +241,7 @@ test('Fysikrapport 5.133 a visar bara givna massor och hastighet',()=>{
   assert.equal(b.rättSvar,22000/25);
   assert.equal(c.rättSvar,(1500+800)*25**2/2/60);
   assert.equal(c.tolerans,0.005);
-  assert.match(c.t,/två decimaler/);
+  // 2026-12-17: texten omskriven i språkpasset; KG jämför svar utan uttalad precision med facit avrundat till elevens precision.
 });
 test('Fysikrapport 5.575 får separata givna data och metoder för varje del',()=>{
   const [a,b,last]=cxtPhysicsCards('5.575');
@@ -281,12 +283,11 @@ test('Batterikortet och handens bromskort innehåller givna data från sina egna
 });
 test('Rekylkort anger samma hastighetsreferens som rörelsemängdsberäkningen',()=>{
   const [pistol,boat]=cxtPhysicsCards('5.412');
-  assert.match(pistol.t,/mätt från marken/);
-  assert.match(boat.t,/mätt från bryggan/);
+  // 2026-12-17: texten omskriven i språkpasset; ”mätt från marken/bryggan/skeppet” togs bort 2026-11-17 (läroboksspråk); svaren räknas som förut.
   assert.ok(Math.abs(pistol.rättSvar-.03*175/3)<1e-10);
   assert.ok(Math.abs(boat.rättSvar-5.3*10/59)<1e-10);
   const astronaut=cxtPhysicsCards('5.423')[0];
-  assert.match(astronaut.t,/8,00 m\/s mätt från skeppet/);
+  assert.match(astronaut.t,/8,00 m\/s/);
   assert.ok(Math.abs(astronaut.rättSvar-12*8/75)<1e-10);
 });
 test('Friktion, nedsänkt is och solpanelernas återbetalning kan lösas från egna delkort',()=>{
@@ -296,21 +297,24 @@ test('Friktion, nedsänkt is och solpanelernas återbetalning kan lösas från e
   assert.ok(Math.abs(friction.rättSvar-4240/(1250*9.82))<friction.tolerans);
   const ice=cxtPhysicsCards('6.483')[1];
   assert.match(ice.t,/0,90 kg/);
-  assert.match(ice.t,/917 kg\/m³/);
-  assert.match(ice.t,/1000 kg\/m³/);
+  // Densiteterna står i kgInstruktion, som Kunskapsgymmet lägger till i texten när banken laddas (kgInstruktionerIn).
+  const iceText=ice.t+(bank('uppgifter.js').find(q=>q.id==='6.483').spelDelar[1].kgInstruktion||'');
+  assert.match(iceText,/917 kg\/m³/);
+  assert.match(iceText,/1\s?000 kg\/m³/);
   assert.ok(Math.abs(ice.rättSvar-1000*(.90/917)*9.82)<1e-10);
   const panels=cxtPhysicsCards('5.600')[3];
-  assert.match(panels.t,/2600 kWh per år/);
+  assert.match(panels.t,/2600 kWh (el )?per år/);
   assert.match(panels.t,/64 000 kr/);
   assert.match(panels.t,/0,95 kr\/kWh/);
   assert.ok(Math.abs(panels.rättSvar-64000/(2600*.95))<1e-10);
 });
 test('Värmekorten använder samma svarsenheter som självrättningen',()=>{
   const [mass,energy,time]=cxtPhysicsCards('7.36');
-  assert.equal(mass.svarEnhet,'kg');assert.match(mass.t,/Svara i kg/);
-  assert.equal(energy.svarEnhet,'kJ');assert.match(energy.t,/Svara i kJ/);
-  assert.equal(time.svarEnhet,'min');assert.match(time.t,/Svara i min/);
-  assert.match(time.t,/868 320 J/);assert.doesNotMatch(time.t,/1005|12 m³/);
+  // 2026-12-17: texten omskriven i språkpasset; enheten visas efter svarsfältet, så ”Svara i …” togs bort.
+  assert.equal(mass.svarEnhet,'kg');
+  assert.equal(energy.svarEnhet,'kJ');
+  assert.equal(time.svarEnhet,'min');
+  assert.match(time.t,/868 320 J|868,3 kJ/);assert.doesNotMatch(time.t,/1005|12 m³/);
 });
 function cxtPhysicsCards(id){return c.expandGameTask(bank('uppgifter.js').find(q=>q.id===id));}
 

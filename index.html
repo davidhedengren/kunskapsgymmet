@@ -4339,7 +4339,7 @@ async function synkaProfil(){
   }
 }
 
-const BANK_VERSION="2026-12-17-ma3c-algebra-2";
+const BANK_VERSION="2026-12-17-fy1-fristaende-del";
 
 const PASS_KEY="kunskapsgymmet-pagaende-pass";
 const PASS_LIVSTID=12*3600*1000;
@@ -10650,7 +10650,13 @@ function kedjaSyskon(t){
   /* kgFristaendeDelar:true (AI-banken, minimax, felrapport 2026-11-23): delkorten visas som egna,
      fristående kort utan a) → b) → c) i samma kort. Varje delkort har inledningen och figuren själv. */
   if(foralder.kgFristaendeDelar===true) return [];
-  let syskon=[]; try{ syskon=expandGameTask(foralder); }catch(_){ return []; }
+  /* spelDelar[].kgFristaende:true (2026-12-16, användarens finslipning): en enskild del, ofta en begreppsfråga
+     som inte använder inledningens data, lyfts ur kedjan och visas som eget kort med sin egen korta t.
+     Övriga delar bildar fortfarande kedjan a → b → … (Uppgiftslabbet agent/KVALITETSLYFT_FRISTAENDE_DELKORT_2026-12-16.md). */
+  const fri=e=>(foralder.spelDelar||[]).some(d=>d?.kgFristaende===true
+    && String(d.etikett||"").toLowerCase()===String(e||"").toLowerCase());
+  if(fri(t.deluppgift)) return [];
+  let syskon=[]; try{ syskon=expandGameTask(foralder).filter(x=>!fri(x.deluppgift)); }catch(_){ return []; }
   return syskon.length>1 && syskon.some(x=>x.id===t.id) ? syskon : [];
 }
 /* Lärarversionen av uppgiften: spelIntro en gång och sedan delens korta fråga (fraga).

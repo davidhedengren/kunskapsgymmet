@@ -81780,7 +81780,8 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Tänk på hur värmen kan lämna kabeln.</p>",
-        "t": "<p>En 25 m lång förlängningskabel har två kopparledare. Varje ledare har arean 1,5 mm². Strömmen är 10 A.</p><p>Varför kan en hoprullad förlängningskabel bli varmare än en utrullad?</p>",
+        "t": "<p>Varför kan en hoprullad förlängningskabel bli varmare än en utrullad?</p>",
+        "kgFristaende": true,
         "arbetsinsats": 1
       }
     ],
@@ -85033,7 +85034,8 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad händer med båda kraftbidragen om testladdningen byter tecken?</p>",
-        "t": "<p>Två fasta positiva laddningar ligger 10 cm från varandra. Den vänstra har laddningen +9,0 nC och den högra +4,0 nC.</p><div class=\"fig smal\"><svg viewBox=\"0 0 500 180\" width=\"500\" height=\"180\" role=\"img\" aria-label=\"Två laddningar och deras placering\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"100\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"100\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"100\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+9,0 nC</text><circle cx=\"400\" cy=\"86\" r=\"22\" fill=\"#fce8e8\" stroke=\"#bf2835\" stroke-width=\"2\"/><text x=\"400\" y=\"94\" text-anchor=\"middle\" font-size=\"26\" fill=\"#bf2835\">+</text><text x=\"400\" y=\"142\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">+4,0 nC</text><path d=\"M100 34 V48 M400 34 V48 M100 41 H400\" fill=\"none\" stroke=\"#566f85\" stroke-width=\"1.5\"/><text x=\"250\" y=\"26\" text-anchor=\"middle\" font-size=\"20\" fill=\"#243747\">10 cm</text></svg></div><p>Två fasta positiva laddningar har en punkt mellan sig där det resulterande fältet är noll. En liten, laddad testpartikel placeras där. Ändras nollpunktens läge om testladdningens storlek eller tecken ändras?</p>",
+        "t": "<p>Två fasta positiva laddningar har en punkt mellan sig där det resulterande fältet är noll. En liten, laddad testpartikel placeras där. Ändras nollpunktens läge om testladdningens storlek eller tecken ändras?</p>",
+        "kgFristaende": true,
         "arbetsinsats": 1
       }
     ],
@@ -88132,7 +88134,8 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilka storheter bestämmer strömmen genom var och en av de kvarvarande resistorerna?</p>",
-        "t": "<p>Till en knutpunkt går 450 mA. Från den går tre strömmar: I₁ = 180 mA, I₂ och I₃ = 120 mA.</p><span class=\"fig bred\"><svg height=\"220.50436601115067\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"46 33.5688362121582 394.9311218261719 167.46930122375488\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><line x1=\"60\" y1=\"120\" x2=\"200\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><circle cx=\"200\" cy=\"120\" r=\"3.6\" fill=\"#2B2527\"></circle><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"60\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"200\" y1=\"120\" x2=\"320\" y2=\"180\" stroke=\"#2B2527\" stroke-width=\"2.4\" stroke-linecap=\"square\"></line><line x1=\"90\" y1=\"106\" x2=\"132\" y2=\"106\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"></line><polygon points=\"140,106 130,101.4 130,110.6\" fill=\"#2A5D9E\"></polygon><text x=\"115\" y=\"86\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I = 450 mA</text><text x=\"340\" y=\"62\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₁ = 180 mA</text><text x=\"340\" y=\"124\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₂ = ?</text><text x=\"340\" y=\"184\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2A5D9E\">I₃ = 120 mA</text></svg></span><p>Tre resistorer är parallellkopplade. En gren bryts, men spänningen över de andra är oförändrad. Vad händer med strömmarna i de kvarvarande grenarna?</p>",
+        "t": "<p>Tre resistorer är parallellkopplade. En gren bryts, men spänningen över de andra är oförändrad. Vad händer med strömmarna i de kvarvarande grenarna?</p>",
+        "kgFristaende": true,
         "arbetsinsats": 1
       }
     ],
@@ -88866,7 +88869,8 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Fältets riktning gäller en positiv laddning. Hur påverkas den negativa kulan?</p>",
-        "t": "<p>Två parallella plattor har spänningen 12 V mellan sig. Avståndet är \\(2{,}5\\,\\mathrm{cm}\\).</p><span class=\"fig bred\"><svg height=\"313\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"65.400 12.613 354.600 178.979\"><rect x=\"100\" y=\"50\" width=\"240\" height=\"11\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><rect x=\"100\" y=\"170\" width=\"240\" height=\"11\" fill=\"#E8DCC6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"88\" y=\"60\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"14\" font-weight=\"600\" fill=\"#2B2527\">+</text><text x=\"88\" y=\"182\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"14\" font-weight=\"600\" fill=\"#2B2527\">−</text><line x1=\"124\" y1=\"61\" x2=\"124\" y2=\"162\" stroke=\"#9A959C\" stroke-width=\"1.4\" stroke-linecap=\"butt\"/><polygon points=\"124,170 120.6,162 127.4,162\" fill=\"#9A959C\"/><line x1=\"162\" y1=\"61\" x2=\"162\" y2=\"162\" stroke=\"#9A959C\" stroke-width=\"1.4\" stroke-linecap=\"butt\"/><polygon points=\"162,170 158.6,162 165.4,162\" fill=\"#9A959C\"/><line x1=\"200\" y1=\"61\" x2=\"200\" y2=\"162\" stroke=\"#9A959C\" stroke-width=\"1.4\" stroke-linecap=\"butt\"/><polygon points=\"200,170 196.6,162 203.4,162\" fill=\"#9A959C\"/><line x1=\"238\" y1=\"61\" x2=\"238\" y2=\"162\" stroke=\"#9A959C\" stroke-width=\"1.4\" stroke-linecap=\"butt\"/><polygon points=\"238,170 234.6,162 241.4,162\" fill=\"#9A959C\"/><line x1=\"276\" y1=\"61\" x2=\"276\" y2=\"162\" stroke=\"#9A959C\" stroke-width=\"1.4\" stroke-linecap=\"butt\"/><polygon points=\"276,170 272.6,162 279.4,162\" fill=\"#9A959C\"/><line x1=\"314\" y1=\"61\" x2=\"314\" y2=\"162\" stroke=\"#9A959C\" stroke-width=\"1.4\" stroke-linecap=\"butt\"/><polygon points=\"314,170 310.6,162 317.4,162\" fill=\"#9A959C\"/><circle cx=\"238\" cy=\"116\" r=\"11\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"238\" y=\"121\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"13\" font-weight=\"600\" fill=\"#2B2527\">−</text><rect x=\"252\" y=\"101\" width=\"50\" height=\"27\" fill=\"#fff\"/><text x=\"256\" y=\"120\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"11\" font-weight=\"600\" fill=\"#B43123\">−4,0 nC</text><line x1=\"366\" y1=\"61\" x2=\"366\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"361\" y1=\"61\" x2=\"371\" y2=\"61\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"361\" y1=\"170\" x2=\"371\" y2=\"170\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"375\" y=\"119.5\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"10.5\" font-weight=\"400\" fill=\"#5C575E\">2,5 cm</text><text x=\"220\" y=\"30\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#B43123\">U = 12 V</text></svg></span><p>En negativt laddad kula placeras mellan en positiv och en negativ platta. Åt vilket håll är den elektriska kraften på en negativ kula riktad?</p>",
+        "t": "<p>En negativt laddad kula placeras mellan en positiv och en negativ platta. Åt vilket håll är den elektriska kraften på en negativ kula riktad?</p>",
+        "kgFristaende": true,
         "arbetsinsats": 1
       }
     ],
@@ -90036,7 +90040,8 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilken kraft finns kvar när det elektriska fältet stängs av?</p>",
-        "t": "<p>En vattendroppe med laddningen \\(8\\cdot10^{-16}\\,\\mathrm C\\) svävar stilla i ett uppåtriktat elektriskt fält. Fältstyrkan är \\(1{,}2\\cdot10^{5}\\,\\mathrm{V/m}\\).</p><p>En droppe svävar stilla eftersom den elektriska kraften uppåt balanserar tyngdkraften. Vad händer med droppen direkt när fältet stängs av?</p>",
+        "t": "<p>En droppe svävar stilla eftersom den elektriska kraften uppåt balanserar tyngdkraften. Vad händer med droppen direkt när fältet stängs av?</p>",
+        "kgFristaende": true,
         "arbetsinsats": 1
       }
     ],
@@ -93086,7 +93091,8 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Hur beror värmeeffekten i en resistans på strömmen?</p>",
-        "t": "<p>Ett batteri har ems 1,5 V och inre resistans 0,30 Ω.</p><div class=\"fig smal\"><svg width=\"520\" height=\"335.0197628458498\" viewBox=\"-13 -13 506 326\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kopplingsschema: batteri med inre resistans kopplat till en yttre resistor\"><rect x=\"1\" y=\"1\" width=\"478\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"></rect><path d=\"M140.0 50.0 L360.0 50.0 L360.0 250.0 L140.0 250.0 L140.0 50.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"2\"></path><rect x=\"116\" y=\"80\" width=\"48\" height=\"140\" rx=\"6\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"></rect><text x=\"140\" y=\"280\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"13\">batteri</text><rect x=\"124\" y=\"104\" width=\"32\" height=\"12\" fill=\"#fff\" stroke=\"none\"></rect><line x1=\"124\" y1=\"105\" x2=\"156\" y2=\"105\" stroke=\"#24262b\" stroke-width=\"2.5\"></line><line x1=\"132\" y1=\"115\" x2=\"148\" y2=\"115\" stroke=\"#24262b\" stroke-width=\"5\"></line><rect x=\"132.0\" y=\"170.0\" width=\"16\" height=\"40\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"2\"></rect><text x=\"67\" y=\"116\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\">ε = 1,5 V</text><text x=\"63\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\">r = 0,30 Ω</text><rect x=\"352.0\" y=\"128.0\" width=\"16\" height=\"44\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"2\"></rect><text x=\"421\" y=\"156\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\">R = 2,7 Ω</text><circle cx=\"250\" cy=\"50\" r=\"13\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"2\"></circle><text x=\"250\" y=\"56\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\">A</text></svg></div><p>Varför kan ett kortslutet batteri bli varmt?</p>",
+        "t": "<p>Varför kan ett kortslutet batteri bli varmt?</p>",
+        "kgFristaende": true,
         "arbetsinsats": 1
       }
     ],
@@ -93447,7 +93453,8 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Komponenterna är anslutna mellan samma två punkter.</p>",
-        "t": "<p>Ett batteri med ems 1,5 V och inre resistans 0,40 Ω är kopplat till en resistor på 1,2 Ω.</p><span class=\"fig bred\"><svg height=\"262.4576441183443\" width=\"520\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"-14.84921258687973 46 495.1281127333641 249.90415000915527\" role=\"img\" aria-label=\"Kopplingsschema med markerade komponenter och givna värden\"><rect x=\"78\" y=\"72\" width=\"66\" height=\"150\" rx=\"6\" fill=\"none\" stroke=\"#9A959C\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"></rect><text x=\"111\" y=\"280\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"10.5\" font-weight=\"400\" fill=\"#5C575E\">batteri</text><line x1=\"111\" y1=\"60\" x2=\"111\" y2=\"96\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"111\" y1=\"130\" x2=\"111\" y2=\"152\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"111\" y1=\"208\" x2=\"111\" y2=\"230\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"96\" y1=\"108\" x2=\"126\" y2=\"108\" stroke=\"#2B2527\" stroke-width=\"2.6\" stroke-linecap=\"square\"></line><line x1=\"103\" y1=\"118\" x2=\"119\" y2=\"118\" stroke=\"#2B2527\" stroke-width=\"4.5\" stroke-linecap=\"square\"></line><text x=\"131\" y=\"103\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">+</text><text x=\"72\" y=\"117\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#B43123\">ε = 1,5 V</text><rect x=\"101\" y=\"152\" width=\"20\" height=\"56\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"72\" y=\"184\" text-anchor=\"end\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">r = 0,40 Ω</text><line x1=\"111\" y1=\"60\" x2=\"380\" y2=\"60\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"380\" y1=\"60\" x2=\"380\" y2=\"112\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"380\" y1=\"168\" x2=\"380\" y2=\"230\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><line x1=\"380\" y1=\"230\" x2=\"111\" y2=\"230\" stroke=\"#2B2527\" stroke-width=\"2\" stroke-linecap=\"square\"></line><rect x=\"370\" y=\"112\" width=\"20\" height=\"56\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"></rect><text x=\"397\" y=\"144\" text-anchor=\"start\" font-family=\"Arial, sans-serif\" font-size=\"16\" font-weight=\"600\" fill=\"#2B2527\">R = 1,2 Ω</text></svg></span><p>En resistor är kopplad direkt mellan batteriets poler. Hur förhåller sig spänningen över resistorn till batteriets polspänning?</p>",
+        "t": "<p>En resistor är kopplad direkt mellan batteriets poler. Hur förhåller sig spänningen över resistorn till batteriets polspänning?</p>",
+        "kgFristaende": true,
         "arbetsinsats": 1
       }
     ],
@@ -95234,7 +95241,8 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Tänk på kraften på en positiv laddning mellan en plusplatta och en minusplatta.</p>",
-        "t": "<p>Två parallella plattor har spänningen 300 V mellan sig. Avståndet är 1,5 cm.</p><span class=\"fig bred\"><svg height=\"246\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"-10.000 17.600 516.000 204.800\"><rect x=\"90\" y=\"52\" width=\"300\" height=\"12\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><rect x=\"90\" y=\"176\" width=\"300\" height=\"12\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"240\" y=\"40\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"18\" font-weight=\"700\" fill=\"#B43123\">+</text><text x=\"240\" y=\"212\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"18\" font-weight=\"700\" fill=\"#2A5D9E\">&#8722;</text><line x1=\"130\" y1=\"72\" x2=\"130\" y2=\"160\" stroke=\"#9A959C\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"130,168 125.4,158 134.6,158\" fill=\"#9A959C\"/><line x1=\"180\" y1=\"72\" x2=\"180\" y2=\"160\" stroke=\"#9A959C\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"180,168 175.4,158 184.6,158\" fill=\"#9A959C\"/><line x1=\"230\" y1=\"72\" x2=\"230\" y2=\"160\" stroke=\"#9A959C\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"230,168 225.4,158 234.6,158\" fill=\"#9A959C\"/><line x1=\"280\" y1=\"72\" x2=\"280\" y2=\"160\" stroke=\"#9A959C\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"280,168 275.4,158 284.6,158\" fill=\"#9A959C\"/><line x1=\"330\" y1=\"72\" x2=\"330\" y2=\"160\" stroke=\"#9A959C\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"330,168 325.4,158 334.6,158\" fill=\"#9A959C\"/><line x1=\"420\" y1=\"64\" x2=\"420\" y2=\"176\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"415\" y1=\"64\" x2=\"425\" y2=\"64\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><line x1=\"415\" y1=\"176\" x2=\"425\" y2=\"176\" stroke=\"#9A959C\" stroke-width=\"1.2\" stroke-linecap=\"square\"/><text x=\"430\" y=\"124\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"11\" font-weight=\"400\" fill=\"#5C575E\">d = 1,5 cm</text><text x=\"60\" y=\"124\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#B43123\">U = 300 V</text></svg></span><p>En positiv kula placeras mellan en positiv och en negativ platta. Åt vilket håll verkar den elektriska kraften på en positiv kula?</p>",
+        "t": "<p>En positiv kula placeras mellan en positiv och en negativ platta. Åt vilket håll verkar den elektriska kraften på en positiv kula?</p>",
+        "kgFristaende": true,
         "arbetsinsats": 1
       }
     ],
@@ -99370,6 +99378,8 @@ window.BANK = [
       {
         "etikett": "c",
         "fraga": "Varför blir ersättningsresistansen mindre än den minsta enskilda resistorn?",
+        "t": "<p>Två resistorer är parallellkopplade.</p><p>Varför blir ersättningsresistansen mindre än den minsta enskilda resistorn?</p>",
+        "kgFristaende": true,
         "s": "<div class=\"facit-v2\"><p>En parallellkoppling ger fler vägar för strömmen. Vid samma spänning blir strömmen från batteriet summan av grenströmmarna, alltså större än strömmen genom någon ensam resistor.</p><p>Eftersom \\(R=U/I\\) innebär större ström vid samma spänning lägre ersättningsresistans.</p></div>",
         "ledtrad": "<p>Varje ny gren ger strömmen en väg till. Hur påverkar det den totala strömmen vid samma spänning?</p>",
         "niva": "E",
@@ -102392,7 +102402,8 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Batteriets polspänning är ems minus det inre spänningsfallet: \\(U=\\mathcal E-rI\\).</p>",
-        "t": "<p>Ett bilbatteri har ems 12,6 V. Dess inre resistans är 0,012 Ω vid 20 °C och 0,030 Ω vid −20 °C. Startmotorns resistans är 0,020 Ω.</p><p>Varför kan det bli svårare att starta en bil när batteriets inre resistans ökar i kyla?</p>",
+        "t": "<p>Varför kan det bli svårare att starta en bil när batteriets inre resistans ökar i kyla?</p>",
+        "kgFristaende": true,
         "arbetsinsats": 1
       }
     ],
@@ -102783,7 +102794,8 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "1/0/0",
         "ledtrad": "<p>Batteriets polspänning är ems minus det inre spänningsfallet: \\(U=\\mathcal E-rI\\).</p>",
-        "t": "<p>Ett batteri har ems 4,5 V och inre resistans 1,2 Ω. Varje lampa har resistansen 12 Ω. Lamporna kopplas parallellt.</p><div class=\"fig smal\"><svg width=\"520\" height=\"299.5053003533569\" viewBox=\"-13 -13 566 326\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Kopplingsschema: batteri med 3 parallellkopplade lampor\"><rect x=\"1\" y=\"1\" width=\"538\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"></rect><path d=\"M150.0 50.0 L460.0 50.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"2\"></path><path d=\"M150.0 250.0 L460.0 250.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"2\"></path><path d=\"M150.0 50.0 L150.0 250.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"2\"></path><rect x=\"126\" y=\"80\" width=\"48\" height=\"140\" rx=\"6\" fill=\"none\" stroke=\"#6b7280\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"></rect><text x=\"150\" y=\"280\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"15.09\">batteri</text><rect x=\"134\" y=\"104\" width=\"32\" height=\"12\" fill=\"#fff\" stroke=\"none\"></rect><line x1=\"134\" y1=\"105\" x2=\"166\" y2=\"105\" stroke=\"#24262b\" stroke-width=\"2.5\"></line><line x1=\"142\" y1=\"115\" x2=\"158\" y2=\"115\" stroke=\"#24262b\" stroke-width=\"5\"></line><rect x=\"142.0\" y=\"170.0\" width=\"16\" height=\"40\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"2\"></rect><text x=\"77\" y=\"116\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18.57\">ε = 4,5 V</text><text x=\"77\" y=\"196\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18.57\">r = 1,2 Ω</text><path d=\"M280.0 50.0 L280.0 250.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"2\"></path><circle cx=\"280\" cy=\"150\" r=\"13\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"2\"></circle><path d=\"M270.8 140.8 L289.2 159.2 M270.8 159.2 L289.2 140.8\" stroke=\"#24262b\" stroke-width=\"1.8\"></path><circle cx=\"280\" cy=\"50\" r=\"3.5\" fill=\"#24262b\"></circle><circle cx=\"280\" cy=\"250\" r=\"3.5\" fill=\"#24262b\"></circle><path d=\"M370.0 50.0 L370.0 250.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"2\"></path><circle cx=\"370\" cy=\"150\" r=\"13\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"2\"></circle><path d=\"M360.8 140.8 L379.2 159.2 M360.8 159.2 L379.2 140.8\" stroke=\"#24262b\" stroke-width=\"1.8\"></path><circle cx=\"370\" cy=\"50\" r=\"3.5\" fill=\"#24262b\"></circle><circle cx=\"370\" cy=\"250\" r=\"3.5\" fill=\"#24262b\"></circle><path d=\"M460.0 50.0 L460.0 250.0\" fill=\"none\" stroke=\"#24262b\" stroke-width=\"2\"></path><circle cx=\"460\" cy=\"150\" r=\"13\" fill=\"#fff\" stroke=\"#24262b\" stroke-width=\"2\"></circle><path d=\"M450.8 140.8 L469.2 159.2 M450.8 159.2 L469.2 140.8\" stroke=\"#24262b\" stroke-width=\"1.8\"></path><text x=\"370\" y=\"278\" text-anchor=\"middle\" font-family=\"Arial, sans-serif\" font-size=\"18.57\">Varje lampa: 12 Ω</text></svg></div><p>Varför kan varje lampa lysa svagare när fler lampor kopplas parallellt till batteriet?</p>",
+        "t": "<p>Varför kan varje lampa lysa svagare när fler lampor kopplas parallellt till batteriet?</p>",
+        "kgFristaende": true,
         "arbetsinsats": 1
       }
     ],
@@ -103323,7 +103335,8 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Spänningen är oförändrad. Vad händer med U/d när d fördubblas?</p>",
-        "t": "<p>Två parallella plattor har spänningen 90 V mellan sig. Avståndet är 3,0 cm.</p><span class=\"fig bred\"><svg height=\"298\" width=\"620\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"32.421 8.902 405.586 195.202\"><rect x=\"70\" y=\"36\" width=\"280\" height=\"9\" fill=\"#2B2527\"/><rect x=\"70\" y=\"185\" width=\"280\" height=\"9\" fill=\"#2B2527\"/><line x1=\"92\" y1=\"49\" x2=\"92\" y2=\"171\" stroke=\"#9A959C\" stroke-width=\"2.3\"/><polygon points=\"92,181 87.4,171 96.6,171\" fill=\"#9A959C\"/><line x1=\"125.71428571428572\" y1=\"49\" x2=\"125.71428571428572\" y2=\"171\" stroke=\"#9A959C\" stroke-width=\"2.3\"/><polygon points=\"125.71428571428572,181 121.11428571428573,171 130.31428571428572,171\" fill=\"#9A959C\"/><line x1=\"159.42857142857144\" y1=\"49\" x2=\"159.42857142857144\" y2=\"171\" stroke=\"#9A959C\" stroke-width=\"2.3\"/><polygon points=\"159.42857142857144,181 154.82857142857145,171 164.02857142857144,171\" fill=\"#9A959C\"/><line x1=\"193.14285714285714\" y1=\"49\" x2=\"193.14285714285714\" y2=\"171\" stroke=\"#9A959C\" stroke-width=\"2.3\"/><polygon points=\"193.14285714285714,181 188.54285714285714,171 197.74285714285713,171\" fill=\"#9A959C\"/><line x1=\"226.85714285714286\" y1=\"49\" x2=\"226.85714285714286\" y2=\"171\" stroke=\"#9A959C\" stroke-width=\"2.3\"/><polygon points=\"226.85714285714286,181 222.25714285714287,171 231.45714285714286,171\" fill=\"#9A959C\"/><line x1=\"260.57142857142856\" y1=\"49\" x2=\"260.57142857142856\" y2=\"171\" stroke=\"#9A959C\" stroke-width=\"2.3\"/><polygon points=\"260.57142857142856,181 255.97142857142856,171 265.1714285714286,171\" fill=\"#9A959C\"/><line x1=\"294.2857142857143\" y1=\"49\" x2=\"294.2857142857143\" y2=\"171\" stroke=\"#9A959C\" stroke-width=\"2.3\"/><polygon points=\"294.2857142857143,181 289.68571428571425,171 298.8857142857143,171\" fill=\"#9A959C\"/><line x1=\"328\" y1=\"49\" x2=\"328\" y2=\"171\" stroke=\"#9A959C\" stroke-width=\"2.3\"/><polygon points=\"328,181 323.4,171 332.6,171\" fill=\"#9A959C\"/><text x=\"58\" y=\"50\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"17\" font-weight=\"600\" fill=\"#B43123\">+</text><text x=\"58\" y=\"193\" text-anchor=\"end\" font-family=\"IBM Plex Mono\" font-size=\"17\" font-weight=\"600\" fill=\"#2A5D9E\">−</text><text x=\"210\" y=\"27\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#2B2527\">U = 90 V</text><text x=\"366\" y=\"119\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"11.5\" font-weight=\"600\" fill=\"#5C575E\">d = 3,0 cm</text></svg></span><p>Två parallella plattor kopplas till en spänningskälla. Hur ändras fältstyrkan när plattavståndet fördubblas men spänningen är oförändrad?</p>",
+        "t": "<p>Två parallella plattor kopplas till en spänningskälla. Hur ändras fältstyrkan när plattavståndet fördubblas men spänningen är oförändrad?</p>",
+        "kgFristaende": true,
         "arbetsinsats": 1
       }
     ],
@@ -103796,7 +103809,8 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad händer om nytt radon hela tiden kommer in?</p>",
-        "t": "<p>En källare på 120 m³ har radonhalten 300 Bq/m³. Referensvärdet för bostäder i Sverige är 200 Bq/m³.</p><p>Radon sönderfaller, men nytt radon kan tränga in i en källare från marken. Varför räcker det inte att stänga källaren och vänta på att radonhalten ska bli låg?</p>",
+        "t": "<p>Radon sönderfaller, men nytt radon kan tränga in i en källare från marken. Varför räcker det inte att stänga källaren och vänta på att radonhalten ska bli låg?</p>",
+        "kgFristaende": true,
         "miniräknare": true
       }
     ],
@@ -106231,7 +106245,8 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Var finns strålkällan efter inandningen?</p>",
-        "t": "<p>Lungvävnad får 0,80 mGy gammastrålning och 0,15 mGy alfastrålning.</p><p>Alfastrålning stoppas lätt utanför kroppen. Varför kan alfastrålande ämnen ändå vara skadliga när de andas in?</p>",
+        "t": "<p>Alfastrålning stoppas lätt utanför kroppen. Varför kan alfastrålande ämnen ändå vara skadliga när de andas in?</p>",
+        "kgFristaende": true,
         "miniräknare": true
       }
     ],
@@ -107804,7 +107819,8 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilka elektroner ingår i de neutrala atomernas massor?</p>",
-        "t": "<p>Järn-55 sönderfaller genom elektroninfångning till mangan-55. De neutrala atommassorna är 54,938292 u och 54,938049 u.</p><p>Varför används neutrala atomers masskillnad direkt vid elektroninfångning?</p>",
+        "t": "<p>Varför används neutrala atomers masskillnad direkt vid elektroninfångning?</p>",
+        "kgFristaende": true,
         "miniräknare": true
       }
     ],
@@ -111674,7 +111690,8 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "1/0/0",
         "ledtrad": "<p>Använd rörelsemängdens bevarande och Eₖ = p²/(2m).</p>",
-        "t": "<p>Polonium-210 alfasönderfaller till bly-206. Atommassorna är 209,982874 u, 205,974465 u och 4,002602 u för polonium, bly och helium. Kärnan är från början i vila.</p><span class=\"fig bred\"><svg height=\"207.83\" width=\"637.802\" preserveAspectRatio=\"xMidYMid meet\" viewBox=\"72.392 21.161 473.208 154.039\"><text x=\"150\" y=\"40\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"400\" fill=\"#5C575E\">före sönderfallet</text><line x1=\"205\" y1=\"52\" x2=\"205\" y2=\"168\" stroke=\"#C9C8CC\" stroke-width=\"1.4\" stroke-dasharray=\"6 5\"/><circle cx=\"150\" cy=\"110\" r=\"40\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"150\" y=\"116\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#2B2527\">²¹⁰Po</text><text x=\"370\" y=\"40\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"400\" fill=\"#5C575E\">efter sönderfallet</text><circle cx=\"300\" cy=\"130\" r=\"34\" fill=\"#DCEAF6\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"300\" y=\"136\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"14.44\" font-weight=\"600\" fill=\"#2B2527\">²⁰⁶Pb</text><circle cx=\"430\" cy=\"130\" r=\"16\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"430\" y=\"135\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.75\" font-weight=\"600\" fill=\"#2B2527\">α</text><line x1=\"266\" y1=\"130\" x2=\"226\" y2=\"130\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"216.00,130.00 226.00,125.40 226.00,134.60\" fill=\"#2A5D9E\"/><text x=\"240\" y=\"116\" text-anchor=\"middle\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2A5D9E\">rekyl</text><line x1=\"452\" y1=\"130\" x2=\"502\" y2=\"130\" stroke=\"#2A5D9E\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><polygon points=\"512.00,130.00 502.00,134.60 502.00,125.40\" fill=\"#2A5D9E\"/><text x=\"520\" y=\"126\" text-anchor=\"start\" font-family=\"IBM Plex Mono\" font-size=\"15.09\" font-weight=\"600\" fill=\"#2A5D9E\">v</text></svg></span><p>En kärna är i vila innan den sönderfaller i två partiklar. Varför får den lättare partikeln större rörelseenergi?</p>",
+        "t": "<p>En kärna är i vila innan den sönderfaller i två partiklar. Varför får den lättare partikeln större rörelseenergi?</p>",
+        "kgFristaende": true,
         "miniräknare": true
       },
       {
@@ -112359,7 +112376,8 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Tänk både på transporten och tiden efter undersökningen.</p>",
-        "t": "<p>Fluor-18 för PET-undersökningar har halveringstiden 110 minuter. Ett parti med aktiviteten 20 GBq framställs klockan 09:00.</p><p>Anta att ett liknande PET-ämne i stället har halveringstiden 10 dygn. Vad blir skillnaden om samma startaktivitet ges och allt annat är lika?</p>",
+        "t": "<p>Fluor-18 för PET-undersökningar har halveringstiden 110 minuter. Det framställs i en anläggning och transporteras sedan till sjukhuset.</p><p>Anta att ett liknande PET-ämne i stället har halveringstiden 10 dygn. Vad blir skillnaden om samma startaktivitet ges och allt annat är lika?</p>",
+        "kgFristaende": true,
         "miniräknare": true
       }
     ],
@@ -114238,7 +114256,8 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vilken kraft verkar mellan kärnans partiklar på mycket korta avstånd?</p>",
-        "t": "<p>Bly-208 har 82 protoner och 126 neutroner.</p><p>Vad binder samman kärnans protoner och neutroner, samtidigt som protonerna stöter bort varandra elektriskt?</p>",
+        "t": "<p>Vad binder samman kärnans protoner och neutroner, samtidigt som protonerna stöter bort varandra elektriskt?</p>",
+        "kgFristaende": true,
         "miniräknare": true,
         "arbetsinsats": 1
       },
@@ -114897,7 +114916,8 @@ window.BANK = [
         "traningsniva": 3,
         "poang": "1/0/0",
         "ledtrad": "<p>Jämför hur elektronmassorna ingår i de två Q-värdena.</p>",
-        "t": "<p>Kalium-40 kan beta-minus-sönderfalla till kalcium-40 eller bli argon-40 genom beta-plus/elektroninfångning. De neutrala atommassorna är 39,963998 u, 39,962591 u och 39,962383 u.</p><p>Den neutrala moderatomens massa är något större än dotteratomens. När kan elektroninfångning frigöra energi men beta-plus vara omöjligt?</p>",
+        "t": "<p>Den neutrala moderatomens massa är något större än dotteratomens. När kan elektroninfångning frigöra energi men beta-plus vara omöjligt?</p>",
+        "kgFristaende": true,
         "miniräknare": true
       }
     ],
@@ -117391,7 +117411,8 @@ window.BANK = [
         "traningsniva": 1,
         "poang": "1/0/0",
         "ledtrad": "<p>Vad ändrar hur mycket strålning kroppen tar emot?</p>",
-        "t": "<p>En liten strålkälla ger 120 µSv per timme på 1,0 m avstånd. Dosen per timme avtar med avståndet i kvadrat.</p><p>Vilka åtgärder kan minska dosen från en yttre strålkälla?</p>",
+        "t": "<p>Vilka åtgärder kan minska dosen från en yttre strålkälla?</p>",
+        "kgFristaende": true,
         "miniräknare": true
       }
     ],
@@ -117587,7 +117608,8 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Jämför var dosen koncentreras och vad pauserna möjliggör.</p>",
-        "t": "<p>En tumör med massan 0,15 kg får dosen 2,0 Gy per behandling vid 30 behandlingar. Vävnadens specifika värmekapacitet är 4 180 J/(kg·K). Räkna med att absorberad energi blir värme.</p><p>En tumör bestrålas från olika håll under flera behandlingar. Varför kan frisk vävnad få mindre skada än tumören?</p>",
+        "t": "<p>En tumör bestrålas från olika håll under flera behandlingar. Varför kan frisk vävnad få mindre skada än tumören?</p>",
+        "kgFristaende": true,
         "miniräknare": true
       }
     ],
@@ -140422,7 +140444,8 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Rörelsemängden är noll från början och bevaras.</p>",
-        "t": "<p>En stillastående plutonium-239-kärna alfasönderfaller till uran-235 och helium-4. Atommassorna är 239,052163 u, 235,043930 u och 4,002603 u i samma ordning. All frigjord energi blir produkternas rörelseenergi.</p><p>En stillastående kärna sönderfaller i två partiklar. Varför rör de sig åt motsatta håll?</p>",
+        "t": "<p>En stillastående kärna sönderfaller i två partiklar. Varför rör de sig åt motsatta håll?</p>",
+        "kgFristaende": true,
         "miniräknare": true
       },
       {
@@ -160517,7 +160540,8 @@ window.BANK = [
         "traningsniva": 2,
         "poang": "1/0/0",
         "ledtrad": "<p>Tänk både på positronen och de neutrala atomernas elektroner.</p>",
-        "t": "<p>Fluor-18 beta-plus-sönderfaller till syre-18. De neutrala atommassorna är 18,000938 u och 17,999160 u.</p><p>Varför dras två elektronmassor bort vid beta-plus när neutrala atommassor används?</p>",
+        "t": "<p>Varför dras två elektronmassor bort vid beta-plus när neutrala atommassor används?</p>",
+        "kgFristaende": true,
         "miniräknare": true
       }
     ],

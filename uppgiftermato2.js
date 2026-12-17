@@ -106874,7 +106874,7 @@ window.BANKMATO2 = [
   "miniräknare": false,
   "geogebra": false,
   "självrättning": true,
-  "t": "<p>En vridknapp har stopp vid \\(-135^\\circ\\) och \\(+135^\\circ\\). Den står på \\(+110^\\circ\\) och ska vridas till \\(-95^\\circ\\). Vilken vridning i radianer för knappen dit utan att passera ett stopp? Positiv riktning är moturs.</p>",
+  "t": "<p>En vridknapp har stopp vid \\(-135^\\circ\\) och \\(+135^\\circ\\). Den står på \\(+110^\\circ\\) och ska vridas till \\(-95^\\circ\\). Vilken vridning i radianer för knappen dit utan att passera ett stopp? Vridning moturs räknas som positiv.</p>",
   "ledtrad": "<p>Undersök först åt vilket håll knappen kan vridas hela vägen.</p>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj en möjlig väg</p><p>Knappen måste vridas medurs från +110° genom noll till −95°. Vägen moturs runt den andra sidan blockeras av stoppet vid +135°.</p></li><li><p class=\"facit-rubrik\">Räkna om vridningen</p><p>Ändringen är −95° − 110° = −205°. I radianer är det −205π/180 = −41π/36.</p></li></ol><p class=\"facit-svar\"><strong>Svar</strong> \\(-41\\pi/36\\) rad.</p></div>",
   "svarstyp": "alternativ",

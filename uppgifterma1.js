@@ -76,7 +76,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(6-14+9\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addition och subtraktion från vänster: \\(6-14=-8\\)</p><div class=\"facit-matte\">\\[-8+9\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(-8+9=1\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\)</p></div>",
-        "ledtrad": "<p>Räkna från vänster till höger, ett steg i taget.</p>",
+        "ledtrad": "<p>Räkna 6 − 14 först. Hamnar du över eller under noll?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -85,7 +85,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-3-7+12\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addition och subtraktion från vänster: \\(-3-7=-10\\)</p><div class=\"facit-matte\">\\[-10+12\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(-10+12=2\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\)</p></div>",
-        "ledtrad": "<p>Räkna från vänster till höger, ett steg i taget.</p>",
+        "ledtrad": "<p>Två steg åt vänster i rad och sedan 12 åt höger. Var hamnar du efter −3 − 7?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -94,13 +94,13 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-5-(-9)+(-6)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minus ett negativt tal blir plus: \\(-5-(-9)=-5+9=4\\)</p><div class=\"facit-matte\">\\[4+(-6)\\]</div></li><li><p class=\"facit-rubrik\">Plus ett negativt tal blir minus: \\(4+(-6)=4-6=-2\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\)</p></div>",
-        "ledtrad": "<p>Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+        "ledtrad": "<p>Skriv om −(−9) och +(−6) innan du räknar.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Börja på \\(-8\\) på tallinjen och gå 5 steg åt höger.</p><p><strong>b)</strong> Räkna från vänster till höger, ett steg i taget.</p><p><strong>c)</strong> Räkna från vänster till höger, ett steg i taget.</p><p><strong>d)</strong> Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+    "ledtrad": "<p><strong>a)</strong> Börja på \\(-8\\) på tallinjen och gå 5 steg åt höger.</p><p><strong>b)</strong> Räkna 6 − 14 först. Hamnar du över eller under noll?</p><p><strong>c)</strong> Två steg åt vänster i rad och sedan 12 åt höger. Var hamnar du efter −3 − 7?</p><p><strong>d)</strong> Skriv om −(−9) och +(−6) innan du räknar.</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -109,7 +109,8 @@ window.BANKMA1 = [
     ],
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.03",
@@ -311,7 +312,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(-4-(-7)+2\\)</div><div>b) \\(8-(-3)-15\\)</div><div>c) \\(-11-(-5)+9\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −7 är samma sak som att lägga till 7</p><div class=\"facit-matte\">\\[-4-(-7)+2=-4+7+2\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-4+7=3,\\qquad 3+2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −3 är samma sak som att lägga till 3</p><div class=\"facit-matte\">\\[8-(-3)-15=8+3-15\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[8+3=11,\\qquad 11-15=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −5 är samma sak som att lägga till 5</p><div class=\"facit-matte\">\\[-11-(-5)+9=-11+5+9\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-11+5=-6,\\qquad -6+9=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −7 är samma sak som att lägga till 7</p><div class=\"facit-matte\">\\[-4-(-7)+2=-4+7+2\\]</div></li><li><p class=\"facit-rubrik\">−4 + 7 först, sedan + 2</p><div class=\"facit-matte\">\\[-4+7=3\\]</div><div class=\"facit-matte\">\\[3+2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −3 är samma sak som att lägga till 3</p><div class=\"facit-matte\">\\[8-(-3)-15=8+3-15\\]</div></li><li><p class=\"facit-rubrik\">8 + 3 först, sedan − 15</p><div class=\"facit-matte\">\\[8+3=11\\]</div><div class=\"facit-matte\">\\[11-15=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −5 är samma sak som att lägga till 5</p><div class=\"facit-matte\">\\[-11-(-5)+9=-11+5+9\\]</div></li><li><p class=\"facit-rubrik\">−11 + 5 först, sedan + 9</p><div class=\"facit-matte\">\\[-11+5=-6\\]</div><div class=\"facit-matte\">\\[-6+9=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div></div></div></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -332,7 +333,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-4-(-7)+2\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −7 är samma sak som att lägga till 7</p><div class=\"facit-matte\">\\[-4-(-7)+2=-4+7+2\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-4+7=3,\\qquad 3+2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −7 är samma sak som att lägga till 7</p><div class=\"facit-matte\">\\[-4-(-7)+2=-4+7+2\\]</div></li><li><p class=\"facit-rubrik\">−4 + 7 först, sedan + 2</p><div class=\"facit-matte\">\\[-4+7=3\\]</div><div class=\"facit-matte\">\\[3+2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
         "ledtrad": "<p>Vad innebär det att subtrahera ett negativt tal?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -340,7 +341,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(8-(-3)-15\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −3 är samma sak som att lägga till 3</p><div class=\"facit-matte\">\\[8-(-3)-15=8+3-15\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[8+3=11,\\qquad 11-15=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −3 är samma sak som att lägga till 3</p><div class=\"facit-matte\">\\[8-(-3)-15=8+3-15\\]</div></li><li><p class=\"facit-rubrik\">8 + 3 först, sedan − 15</p><div class=\"facit-matte\">\\[8+3=11\\]</div><div class=\"facit-matte\">\\[11-15=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\)</p></div>",
         "ledtrad": "<p>Skilj på subtraktionstecknet och tecknet som hör till talet −3.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -348,7 +349,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-11-(-5)+9\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −5 är samma sak som att lägga till 5</p><div class=\"facit-matte\">\\[-11-(-5)+9=-11+5+9\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-11+5=-6,\\qquad -6+9=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −5 är samma sak som att lägga till 5</p><div class=\"facit-matte\">\\[-11-(-5)+9=-11+5+9\\]</div></li><li><p class=\"facit-rubrik\">−11 + 5 först, sedan + 9</p><div class=\"facit-matte\">\\[-11+5=-6\\]</div><div class=\"facit-matte\">\\[-6+9=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
         "ledtrad": "<p>Skriv först om subtraktionen av −5 som en addition.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -362,7 +363,8 @@ window.BANKMA1 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.09",
@@ -441,7 +443,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(-5+(-8)-(-6)\\)</div><div>b) \\(9+(-12)+7\\)</div><div>c) \\(-14+(-3)+20\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plus ett negativt tal blir minus, minus ett negativt tal blir plus</p><div class=\"facit-matte\">\\[-5+(-8)-(-6)=-5-8+6\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-5-8=-13,\\qquad -13+6=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −12 är samma sak som att dra bort 12</p><div class=\"facit-matte\">\\[9+(-12)+7=9-12+7\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[9-12=-3,\\qquad -3+7=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −3 är samma sak som att dra bort 3</p><div class=\"facit-matte\">\\[-14+(-3)+20=-14-3+20\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-14-3=-17,\\qquad -17+20=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">+(−8) blir − 8 och −(−6) blir + 6</p><div class=\"facit-matte\">\\[-5+(-8)-(-6)=-5-8+6\\]</div></li><li><p class=\"facit-rubrik\">−5 − 8 först, sedan + 6</p><div class=\"facit-matte\">\\[-5-8=-13\\]</div><div class=\"facit-matte\">\\[-13+6=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −12 är samma sak som att dra bort 12</p><div class=\"facit-matte\">\\[9+(-12)+7=9-12+7\\]</div></li><li><p class=\"facit-rubrik\">9 − 12 först, sedan + 7</p><div class=\"facit-matte\">\\[9-12=-3\\]</div><div class=\"facit-matte\">\\[-3+7=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −3 är samma sak som att dra bort 3</p><div class=\"facit-matte\">\\[-14+(-3)+20=-14-3+20\\]</div></li><li><p class=\"facit-rubrik\">−14 − 3 först, sedan + 20</p><div class=\"facit-matte\">\\[-14-3=-17\\]</div><div class=\"facit-matte\">\\[-17+20=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div></div></div></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -462,7 +464,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-5+(-8)-(-6)\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plus ett negativt tal blir minus, minus ett negativt tal blir plus</p><div class=\"facit-matte\">\\[-5+(-8)-(-6)=-5-8+6\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-5-8=-13,\\qquad -13+6=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">+(−8) blir − 8 och −(−6) blir + 6</p><div class=\"facit-matte\">\\[-5+(-8)-(-6)=-5-8+6\\]</div></li><li><p class=\"facit-rubrik\">−5 − 8 först, sedan + 6</p><div class=\"facit-matte\">\\[-5-8=-13\\]</div><div class=\"facit-matte\">\\[-13+6=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7\\)</p></div>",
         "ledtrad": "<p>Vilka av minustecknen hör till ett tal, och vilka visar en operation?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -470,7 +472,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(9+(-12)+7\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −12 är samma sak som att dra bort 12</p><div class=\"facit-matte\">\\[9+(-12)+7=9-12+7\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[9-12=-3,\\qquad -3+7=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −12 är samma sak som att dra bort 12</p><div class=\"facit-matte\">\\[9+(-12)+7=9-12+7\\]</div></li><li><p class=\"facit-rubrik\">9 − 12 först, sedan + 7</p><div class=\"facit-matte\">\\[9-12=-3\\]</div><div class=\"facit-matte\">\\[-3+7=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
         "ledtrad": "<p>Att addera −12 ger en förflyttning åt vilket håll?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -478,7 +480,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-14+(-3)+20\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −3 är samma sak som att dra bort 3</p><div class=\"facit-matte\">\\[-14+(-3)+20=-14-3+20\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-14-3=-17,\\qquad -17+20=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −3 är samma sak som att dra bort 3</p><div class=\"facit-matte\">\\[-14+(-3)+20=-14-3+20\\]</div></li><li><p class=\"facit-rubrik\">−14 − 3 först, sedan + 20</p><div class=\"facit-matte\">\\[-14-3=-17\\]</div><div class=\"facit-matte\">\\[-17+20=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
         "ledtrad": "<p>Hur mycket fattas från summan av de två negativa talen till noll?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -492,7 +494,8 @@ window.BANKMA1 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.12",
@@ -832,7 +835,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(-2+3\\cdot(-4)\\)</div><div>b) \\(7-2\\cdot6\\)</div><div>c) \\(-5+(-3)\\cdot(-2)\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: positivt gånger negativt blir negativt</p><div class=\"facit-matte\">\\[3\\cdot(-4)=-12\\]</div></li><li><p class=\"facit-rubrik\">Att lägga till −12 är att dra bort 12</p><div class=\"facit-matte\">\\[-2+(-12)=-2-12=-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-14\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först</p><div class=\"facit-matte\">\\[2\\cdot6=12\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 12 från 7, och svaret hamnar under noll</p><div class=\"facit-matte\">\\[7-12=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-3)\\cdot(-2)=6\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 6</p><div class=\"facit-matte\">\\[-5+6=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: positivt gånger negativt blir negativt</p><div class=\"facit-matte\">\\[3\\cdot(-4)=-12\\]</div></li><li><p class=\"facit-rubrik\">Att lägga till −12 är att dra bort 12</p><div class=\"facit-matte\">\\[-2+(-12)=-2-12=-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-14\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen 2 · 6 görs före subtraktionen</p><div class=\"facit-matte\">\\[2\\cdot6=12\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 12 från 7, och svaret hamnar under noll</p><div class=\"facit-matte\">\\[7-12=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-3)\\cdot(-2)=6\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 6</p><div class=\"facit-matte\">\\[-5+6=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div></div></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -861,7 +864,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(7-2\\cdot6\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först</p><div class=\"facit-matte\">\\[2\\cdot6=12\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 12 från 7, och svaret hamnar under noll</p><div class=\"facit-matte\">\\[7-12=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen 2 · 6 görs före subtraktionen</p><div class=\"facit-matte\">\\[2\\cdot6=12\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 12 från 7, och svaret hamnar under noll</p><div class=\"facit-matte\">\\[7-12=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\)</p></div>",
         "ledtrad": "<p>Ska du börja med 7 − 2 eller med 2 · 6?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -886,7 +889,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.21",
@@ -962,7 +966,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((-2)(5-8)+4\\)</div><div>b) \\(3(-4+1)-2\\)</div><div>c) \\(-5(2-6)+7\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först</p><div class=\"facit-matte\">\\[5-8=-3\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-2)\\cdot(-3)=6\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 4</p><div class=\"facit-matte\">\\[6+4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först</p><div class=\"facit-matte\">\\[-4+1=-3\\]</div></li><li><p class=\"facit-rubrik\">Positivt gånger negativt blir negativt</p><div class=\"facit-matte\">\\[3\\cdot(-3)=-9\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 2</p><div class=\"facit-matte\">\\[-9-2=-11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först</p><div class=\"facit-matte\">\\[2-6=-4\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-5)\\cdot(-4)=20\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 7</p><div class=\"facit-matte\">\\[20+7=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: 5 − 8</p><div class=\"facit-matte\">\\[5-8=-3\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-2)\\cdot(-3)=6\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 4</p><div class=\"facit-matte\">\\[6+4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: −4 + 1</p><div class=\"facit-matte\">\\[-4+1=-3\\]</div></li><li><p class=\"facit-rubrik\">Positivt gånger negativt blir negativt</p><div class=\"facit-matte\">\\[3\\cdot(-3)=-9\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 2</p><div class=\"facit-matte\">\\[-9-2=-11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: 2 − 6</p><div class=\"facit-matte\">\\[2-6=-4\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-5)\\cdot(-4)=20\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 7</p><div class=\"facit-matte\">\\[20+7=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div></div></div></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -983,7 +987,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((-2)(5-8)+4\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först</p><div class=\"facit-matte\">\\[5-8=-3\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-2)\\cdot(-3)=6\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 4</p><div class=\"facit-matte\">\\[6+4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: 5 − 8</p><div class=\"facit-matte\">\\[5-8=-3\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-2)\\cdot(-3)=6\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 4</p><div class=\"facit-matte\">\\[6+4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
         "ledtrad": "<p>Bestäm parentesens värde först.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -991,7 +995,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(3(-4+1)-2\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först</p><div class=\"facit-matte\">\\[-4+1=-3\\]</div></li><li><p class=\"facit-rubrik\">Positivt gånger negativt blir negativt</p><div class=\"facit-matte\">\\[3\\cdot(-3)=-9\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 2</p><div class=\"facit-matte\">\\[-9-2=-11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: −4 + 1</p><div class=\"facit-matte\">\\[-4+1=-3\\]</div></li><li><p class=\"facit-rubrik\">Positivt gånger negativt blir negativt</p><div class=\"facit-matte\">\\[3\\cdot(-3)=-9\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 2</p><div class=\"facit-matte\">\\[-9-2=-11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11\\)</p></div>",
         "ledtrad": "<p>Talet 3 framför parentesen betyder multiplikation.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -999,7 +1003,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-5(2-6)+7\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först</p><div class=\"facit-matte\">\\[2-6=-4\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-5)\\cdot(-4)=20\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 7</p><div class=\"facit-matte\">\\[20+7=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: 2 − 6</p><div class=\"facit-matte\">\\[2-6=-4\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-5)\\cdot(-4)=20\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 7</p><div class=\"facit-matte\">\\[20+7=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
         "ledtrad": "<p>Vilket tecken har parentesens värde?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -1016,7 +1020,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.24",
@@ -1092,7 +1097,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(-4-3\\cdot(-5)+2\\)</div><div>b) \\(8+(-2)\\cdot7-3\\)</div><div>c) \\(-6-\\frac{18}{-3}+1\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: positivt gånger negativt blir negativt</p><div class=\"facit-matte\">\\[3\\cdot(-5)=-15\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −15 är samma sak som att lägga till 15</p><div class=\"facit-matte\">\\[-4-(-15)+2=-4+15+2\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-4+15=11,\\qquad 11+2=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: negativt gånger positivt blir negativt</p><div class=\"facit-matte\">\\[(-2)\\cdot7=-14\\]</div></li><li><p class=\"facit-rubrik\">Sätt in produkten och räkna från vänster</p><div class=\"facit-matte\">\\[8-14-3=-6-3=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-9\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten först: olika tecken ger negativ kvot</p><div class=\"facit-matte\">\\[\\frac{18}{-3}=-6\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −6 är samma sak som att lägga till 6</p><div class=\"facit-matte\">\\[-6-(-6)+1=-6+6+1\\]</div></li><li><p class=\"facit-rubrik\">−6 och +6 tar ut varandra</p><div class=\"facit-matte\">\\[0+1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: positivt gånger negativt blir negativt</p><div class=\"facit-matte\">\\[3\\cdot(-5)=-15\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −15 är samma sak som att lägga till 15</p><div class=\"facit-matte\">\\[-4-(-15)+2=-4+15+2\\]</div></li><li><p class=\"facit-rubrik\">−4 + 15 först, sedan + 2</p><div class=\"facit-matte\">\\[-4+15=11\\]</div><div class=\"facit-matte\">\\[11+2=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: negativt gånger positivt blir negativt</p><div class=\"facit-matte\">\\[(-2)\\cdot7=-14\\]</div></li><li><p class=\"facit-rubrik\">Sätt in −14 och räkna från vänster</p><div class=\"facit-matte\">\\[8-14-3=-6-3=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-9\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten först: olika tecken ger negativ kvot</p><div class=\"facit-matte\">\\[\\frac{18}{-3}=-6\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −6 är samma sak som att lägga till 6</p><div class=\"facit-matte\">\\[-6-(-6)+1=-6+6+1\\]</div></li><li><p class=\"facit-rubrik\">−6 och +6 tar ut varandra</p><div class=\"facit-matte\">\\[0+1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div></div></div></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -1113,7 +1118,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-4-3\\cdot(-5)+2\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: positivt gånger negativt blir negativt</p><div class=\"facit-matte\">\\[3\\cdot(-5)=-15\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −15 är samma sak som att lägga till 15</p><div class=\"facit-matte\">\\[-4-(-15)+2=-4+15+2\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-4+15=11,\\qquad 11+2=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: positivt gånger negativt blir negativt</p><div class=\"facit-matte\">\\[3\\cdot(-5)=-15\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −15 är samma sak som att lägga till 15</p><div class=\"facit-matte\">\\[-4-(-15)+2=-4+15+2\\]</div></li><li><p class=\"facit-rubrik\">−4 + 15 först, sedan + 2</p><div class=\"facit-matte\">\\[-4+15=11\\]</div><div class=\"facit-matte\">\\[11+2=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13</p></div>",
         "ledtrad": "<p>Beräkna produkten och behåll subtraktionstecknet framför den.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -1121,7 +1126,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(8+(-2)\\cdot7-3\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: negativt gånger positivt blir negativt</p><div class=\"facit-matte\">\\[(-2)\\cdot7=-14\\]</div></li><li><p class=\"facit-rubrik\">Sätt in produkten och räkna från vänster</p><div class=\"facit-matte\">\\[8-14-3=-6-3=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-9\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: negativt gånger positivt blir negativt</p><div class=\"facit-matte\">\\[(-2)\\cdot7=-14\\]</div></li><li><p class=\"facit-rubrik\">Sätt in −14 och räkna från vänster</p><div class=\"facit-matte\">\\[8-14-3=-6-3=-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-9\\)</p></div>",
         "ledtrad": "<p>Multiplikationen görs före både additionen och subtraktionen.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -1146,7 +1151,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.27",
@@ -1514,7 +1520,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(-2{,}8-(-0{,}9)+0{,}4\\)</div><div>b) \\(1{,}3+(-2{,}7)+0{,}6\\)</div><div>c) \\(-4{,}1+2{,}5-0{,}8\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −0,9 är samma sak som att lägga till 0,9</p><div class=\"facit-matte\">\\[-2{,}8-(-0{,}9)+0{,}4=-2{,}8+0{,}9+0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[\\begin{gathered}-2{,}8+0{,}9=-1{,}9,\\\\-1{,}9+0{,}4=-1{,}5\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1{,}5\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −2,7 är samma sak som att dra bort 2,7</p><div class=\"facit-matte\">\\[1{,}3+(-2{,}7)+0{,}6=1{,}3-2{,}7+0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[\\begin{gathered}1{,}3-2{,}7=-1{,}4,\\\\-1{,}4+0{,}6=-0{,}8\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}8\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja på −4,1 och gå 2,5 uppåt</p><div class=\"facit-matte\">\\[-4{,}1+2{,}5=-1{,}6\\]</div></li><li><p class=\"facit-rubrik\">Gå sedan 0,8 nedåt</p><div class=\"facit-matte\">\\[-1{,}6-0{,}8=-2{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2{,}4\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −0,9 är samma sak som att lägga till 0,9</p><div class=\"facit-matte\">\\[-2{,}8-(-0{,}9)+0{,}4\\]</div><div class=\"facit-matte\">\\[=-2{,}8+0{,}9+0{,}4\\]</div></li><li><p class=\"facit-rubrik\">−2,8 + 0,9 först, sedan + 0,4</p><div class=\"facit-matte\">\\[-2{,}8+0{,}9=-1{,}9\\]</div><div class=\"facit-matte\">\\[-1{,}9+0{,}4=-1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1{,}5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −2,7 är samma sak som att dra bort 2,7</p><div class=\"facit-matte\">\\[1{,}3+(-2{,}7)+0{,}6\\]</div><div class=\"facit-matte\">\\[=1{,}3-2{,}7+0{,}6\\]</div></li><li><p class=\"facit-rubrik\">1,3 − 2,7 först, sedan + 0,6</p><div class=\"facit-matte\">\\[1{,}3-2{,}7=-1{,}4\\]</div><div class=\"facit-matte\">\\[-1{,}4+0{,}6=-0{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}8\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Börja på −4,1 och gå 2,5 uppåt</p><div class=\"facit-matte\">\\[-4{,}1+2{,}5=-1{,}6\\]</div></li><li><p class=\"facit-rubrik\">Gå sedan 0,8 nedåt</p><div class=\"facit-matte\">\\[-1{,}6-0{,}8=-2{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2{,}4\\)</p></div></div></div></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -1535,7 +1541,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-2{,}8-(-0{,}9)+0{,}4\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −0,9 är samma sak som att lägga till 0,9</p><div class=\"facit-matte\">\\[-2{,}8-(-0{,}9)+0{,}4=-2{,}8+0{,}9+0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-2{,}8+0{,}9=-1{,}9,\\qquad -1{,}9+0{,}4=-1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1{,}5\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −0,9 är samma sak som att lägga till 0,9</p><div class=\"facit-matte\">\\[-2{,}8-(-0{,}9)+0{,}4\\]</div><div class=\"facit-matte\">\\[=-2{,}8+0{,}9+0{,}4\\]</div></li><li><p class=\"facit-rubrik\">−2,8 + 0,9 först, sedan + 0,4</p><div class=\"facit-matte\">\\[-2{,}8+0{,}9=-1{,}9\\]</div><div class=\"facit-matte\">\\[-1{,}9+0{,}4=-1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1{,}5\\)</p></div>",
         "ledtrad": "<p>Hur skriver du om subtraktion av −0,9?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -1543,7 +1549,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(1{,}3+(-2{,}7)+0{,}6\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −2,7 är samma sak som att dra bort 2,7</p><div class=\"facit-matte\">\\[1{,}3+(-2{,}7)+0{,}6=1{,}3-2{,}7+0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[1{,}3-2{,}7=-1{,}4,\\qquad -1{,}4+0{,}6=-0{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}8\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att lägga till −2,7 är samma sak som att dra bort 2,7</p><div class=\"facit-matte\">\\[1{,}3+(-2{,}7)+0{,}6\\]</div><div class=\"facit-matte\">\\[=1{,}3-2{,}7+0{,}6\\]</div></li><li><p class=\"facit-rubrik\">1,3 − 2,7 först, sedan + 0,6</p><div class=\"facit-matte\">\\[1{,}3-2{,}7=-1{,}4\\]</div><div class=\"facit-matte\">\\[-1{,}4+0{,}6=-0{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}8\\)</p></div>",
         "ledtrad": "<p>Du kan samla de positiva termerna först, om varje tecken följer med.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -1565,7 +1571,8 @@ window.BANKMA1 = [
     ],
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.36",
@@ -1735,7 +1742,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((-6)\\cdot(-2)-5+1\\)</div><div>b) \\(\\frac{20}{-4}-(-3)-2\\)</div><div>c) \\(-2(4+(-7))+5\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-6)\\cdot(-2)=12\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[12-5+1=7+1=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten först: olika tecken ger negativ kvot</p><div class=\"facit-matte\">\\[\\frac{20}{-4}=-5\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −3 är samma sak som att lägga till 3</p><div class=\"facit-matte\">\\[-5-(-3)-2=-5+3-2\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-5+3=-2,\\qquad -2-2=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den inre parentesen först</p><div class=\"facit-matte\">\\[4+(-7)=4-7=-3\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-2)\\cdot(-3)=6\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 5</p><div class=\"facit-matte\">\\[6+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-6)\\cdot(-2)=12\\]</div></li><li><p class=\"facit-rubrik\">12 − 5 först, sedan + 1</p><div class=\"facit-matte\">\\[12-5+1=7+1=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten först: olika tecken ger negativ kvot</p><div class=\"facit-matte\">\\[\\frac{20}{-4}=-5\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −3 är samma sak som att lägga till 3</p><div class=\"facit-matte\">\\[-5-(-3)-2=-5+3-2\\]</div></li><li><p class=\"facit-rubrik\">−5 + 3 först, sedan − 2</p><div class=\"facit-matte\">\\[-5+3=-2\\]</div><div class=\"facit-matte\">\\[-2-2=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den inre parentesen först: 4 + (−7)</p><div class=\"facit-matte\">\\[4+(-7)=4-7=-3\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-2)\\cdot(-3)=6\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 5</p><div class=\"facit-matte\">\\[6+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div></div></div></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -1756,7 +1763,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((-6)\\cdot(-2)-5+1\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-6)\\cdot(-2)=12\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[12-5+1=7+1=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen först: två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-6)\\cdot(-2)=12\\]</div></li><li><p class=\"facit-rubrik\">12 − 5 först, sedan + 1</p><div class=\"facit-matte\">\\[12-5+1=7+1=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
         "ledtrad": "<p>Bestäm produkten först; följ sedan addition och subtraktion.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -1764,7 +1771,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(\\frac{20}{-4}-(-3)-2\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten först: olika tecken ger negativ kvot</p><div class=\"facit-matte\">\\[\\frac{20}{-4}=-5\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −3 är samma sak som att lägga till 3</p><div class=\"facit-matte\">\\[-5-(-3)-2=-5+3-2\\]</div></li><li><p class=\"facit-rubrik\">Räkna från vänster</p><div class=\"facit-matte\">\\[-5+3=-2,\\qquad -2-2=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten först: olika tecken ger negativ kvot</p><div class=\"facit-matte\">\\[\\frac{20}{-4}=-5\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −3 är samma sak som att lägga till 3</p><div class=\"facit-matte\">\\[-5-(-3)-2=-5+3-2\\]</div></li><li><p class=\"facit-rubrik\">−5 + 3 först, sedan − 2</p><div class=\"facit-matte\">\\[-5+3=-2\\]</div><div class=\"facit-matte\">\\[-2-2=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\)</p></div>",
         "ledtrad": "<p>Räkna divisionen innan du hanterar subtraktionen av −3.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -1772,7 +1779,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-2(4+(-7))+5\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den inre parentesen först</p><div class=\"facit-matte\">\\[4+(-7)=4-7=-3\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-2)\\cdot(-3)=6\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 5</p><div class=\"facit-matte\">\\[6+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den inre parentesen först: 4 + (−7)</p><div class=\"facit-matte\">\\[4+(-7)=4-7=-3\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-2)\\cdot(-3)=6\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 5</p><div class=\"facit-matte\">\\[6+5=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
         "ledtrad": "<p>Börja med summan inne i parentesen.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -1789,7 +1796,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.42",
@@ -1865,7 +1873,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((-15+3)(-2)-5\\)</div><div>b) \\((-4-5)\\cdot3+8\\)</div><div>c) \\((7-12)(-4)-6\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först</p><div class=\"facit-matte\">\\[-15+3=-12\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-12)\\cdot(-2)=24\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 5</p><div class=\"facit-matte\">\\[24-5=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: två minskningar ger −9</p><div class=\"facit-matte\">\\[-4-5=-9\\]</div></li><li><p class=\"facit-rubrik\">Negativt gånger positivt blir negativt</p><div class=\"facit-matte\">\\[(-9)\\cdot3=-27\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 8</p><div class=\"facit-matte\">\\[-27+8=-19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-19\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först</p><div class=\"facit-matte\">\\[7-12=-5\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-5)\\cdot(-4)=20\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 6</p><div class=\"facit-matte\">\\[20-6=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: −15 + 3</p><div class=\"facit-matte\">\\[-15+3=-12\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-12)\\cdot(-2)=24\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 5</p><div class=\"facit-matte\">\\[24-5=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: två minskningar ger −9</p><div class=\"facit-matte\">\\[-4-5=-9\\]</div></li><li><p class=\"facit-rubrik\">Negativt gånger positivt blir negativt</p><div class=\"facit-matte\">\\[(-9)\\cdot3=-27\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 8</p><div class=\"facit-matte\">\\[-27+8=-19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-19\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: 7 − 12</p><div class=\"facit-matte\">\\[7-12=-5\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-5)\\cdot(-4)=20\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 6</p><div class=\"facit-matte\">\\[20-6=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14</p></div></div></div></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -1886,7 +1894,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((-15+3)(-2)-5\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först</p><div class=\"facit-matte\">\\[-15+3=-12\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-12)\\cdot(-2)=24\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 5</p><div class=\"facit-matte\">\\[24-5=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: −15 + 3</p><div class=\"facit-matte\">\\[-15+3=-12\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-12)\\cdot(-2)=24\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 5</p><div class=\"facit-matte\">\\[24-5=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19</p></div>",
         "ledtrad": "<p>Är parentesens värde positivt eller negativt?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -1902,7 +1910,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((7-12)(-4)-6\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först</p><div class=\"facit-matte\">\\[7-12=-5\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-5)\\cdot(-4)=20\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 6</p><div class=\"facit-matte\">\\[20-6=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: 7 − 12</p><div class=\"facit-matte\">\\[7-12=-5\\]</div></li><li><p class=\"facit-rubrik\">Två negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-5)\\cdot(-4)=20\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 6</p><div class=\"facit-matte\">\\[20-6=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14</p></div>",
         "ledtrad": "<p>Två parenteser bredvid varandra betyder att värdena multipliceras.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -1919,7 +1927,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.45",
@@ -2307,7 +2316,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((-1)\\cdot7+4\\)</div><div>b) \\((-1)\\cdot(-12)-5\\)</div><div>c) \\(-(-9)-6\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att multiplicera med −1 byter tecken på talet</p><div class=\"facit-matte\">\\[(-1)\\cdot7=-7\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 4</p><div class=\"facit-matte\">\\[-7+4=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att multiplicera med −1 byter tecken på talet</p><div class=\"facit-matte\">\\[(-1)\\cdot(-12)=12\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 5</p><div class=\"facit-matte\">\\[12-5=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet framför parentesen byter tecken på −9</p><div class=\"facit-matte\">\\[-(-9)=9\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 6</p><div class=\"facit-matte\">\\[9-6=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">(−1) · 7 byter tecken på 7</p><div class=\"facit-matte\">\\[(-1)\\cdot7=-7\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 4</p><div class=\"facit-matte\">\\[-7+4=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">(−1) · (−12) byter tecken på −12</p><div class=\"facit-matte\">\\[(-1)\\cdot(-12)=12\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 5</p><div class=\"facit-matte\">\\[12-5=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet framför parentesen byter tecken på −9</p><div class=\"facit-matte\">\\[-(-9)=9\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 6</p><div class=\"facit-matte\">\\[9-6=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div></div></div></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -2328,7 +2337,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((-1)\\cdot7+4\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att multiplicera med −1 byter tecken på talet</p><div class=\"facit-matte\">\\[(-1)\\cdot7=-7\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 4</p><div class=\"facit-matte\">\\[-7+4=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">(−1) · 7 byter tecken på 7</p><div class=\"facit-matte\">\\[(-1)\\cdot7=-7\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 4</p><div class=\"facit-matte\">\\[-7+4=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3\\)</p></div>",
         "ledtrad": "<p>Vad gör multiplikation med −1 med ett tal?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -2336,7 +2345,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((-1)\\cdot(-12)-5\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att multiplicera med −1 byter tecken på talet</p><div class=\"facit-matte\">\\[(-1)\\cdot(-12)=12\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 5</p><div class=\"facit-matte\">\\[12-5=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">(−1) · (−12) byter tecken på −12</p><div class=\"facit-matte\">\\[(-1)\\cdot(-12)=12\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 5</p><div class=\"facit-matte\">\\[12-5=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
         "ledtrad": "<p>Bestäm först det motsatta talet till −12.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -2361,7 +2370,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.54",
@@ -2667,7 +2677,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hugo räknar \\(-4-3\\cdot(-5)\\) från vänster och skriver \\(-7\\cdot(-5)=35\\). Vad är det viktigaste felet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen ska göras före subtraktionen</p><div class=\"facit-matte\">\\[3\\cdot(-5)=-15\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −15 är samma sak som att lägga till 15</p><div class=\"facit-matte\">\\[-4-(-15)=-4+15=11\\]</div></li><li><p class=\"facit-rubrik\">Elevens fel</p><p>Eleven räknade −4 − 3 först, som om det stod en parentes runt −4 − 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Multiplikationen ska göras före subtraktionen; korrekt värde är 11.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationen ska göras före subtraktionen</p><div class=\"facit-matte\">\\[3\\cdot(-5)=-15\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −15 är samma sak som att lägga till 15</p><div class=\"facit-matte\">\\[-4-(-15)=-4+15=11\\]</div></li><li><p class=\"facit-rubrik\">Hugos fel</p><p>Hugo räknade −4 − 3 först, som om det stod en parentes runt −4 − 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Multiplikationen ska göras före subtraktionen; korrekt värde är 11.</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -2706,7 +2716,8 @@ window.BANKMA1 = [
         "txt": "Multiplikationen ska göras före subtraktionen; korrekt värde är 11.",
         "ratt": true
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.63",
@@ -3470,7 +3481,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket påstående om 7 − (−3) stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort ett negativt tal är samma sak som att lägga till det positiva</p><div class=\"facit-matte\">\\[7-(-3)=7+3\\]</div></li><li><p class=\"facit-rubrik\">Addera</p><div class=\"facit-matte\">\\[7+3=10\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med addition</p><div class=\"facit-matte\">\\[10+(-3)=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet är 10, eftersom subtraktion av −3 motsvarar addition av 3.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −3 är samma sak som att lägga till 3</p><div class=\"facit-matte\">\\[7-(-3)=7+3\\]</div></li><li><p class=\"facit-rubrik\">Addera: 7 + 3</p><div class=\"facit-matte\">\\[7+3=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 10 + (−3) ska bli 7</p><div class=\"facit-matte\">\\[10+(-3)=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet är 10, eftersom subtraktion av −3 motsvarar addition av 3.</p></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -3506,7 +3517,8 @@ window.BANKMA1 = [
         "txt": "Värdet är 10, eftersom subtraktion av −3 motsvarar addition av 3.",
         "ratt": true
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.81",
@@ -3752,7 +3764,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilken av divisionerna går inte att utföra?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division kan kontrolleras med multiplikation</p><div class=\"facit-matte\">\\[\\frac{-5}{0}=?\\quad\\text{skulle betyda}\\quad ?\\cdot0=-5\\]</div></li><li><p class=\"facit-rubrik\">Inget tal gånger 0 blir −5</p><p>Alla tal gånger 0 blir 0. Därför saknar \\(\\frac{-5}{0}\\) värde.</p></li><li><p class=\"facit-rubrik\">De andra kvoterna har värden</p><div class=\"facit-matte\">\\[\\frac{0}{-5}=0,\\qquad \\frac{-5}{1}=-5,\\qquad \\frac{-5}{-5}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{-5}{0}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Division kan kontrolleras med multiplikation</p><div class=\"facit-matte\">\\[\\frac{-5}{0}=?\\quad\\text{skulle betyda}\\quad ?\\cdot0=-5\\]</div></li><li><p class=\"facit-rubrik\">Inget tal gånger 0 blir −5</p><p>Alla tal gånger 0 blir 0. Därför saknar \\(\\frac{-5}{0}\\) värde.</p></li><li><p class=\"facit-rubrik\">De andra kvoterna har värden</p><div class=\"facit-matte\">\\[\\frac{0}{-5}=0\\]</div><div class=\"facit-matte\">\\[\\frac{-5}{1}=-5\\]</div><div class=\"facit-matte\">\\[\\frac{-5}{-5}=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{-5}{0}\\)</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -3790,7 +3802,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Ett tal delat med sig självt är 1: \\(\\frac{-5}{-5}=1\\)."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.87",
@@ -4221,7 +4234,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En hiss står på våning −3. Den går 8 våningar upp, sedan 12 våningar ner och därefter 5 våningar upp. På vilken våning stannar hissen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ förflyttningarna</p><p>Uppåt ger en positiv förändring och nedåt en negativ:</p><div class=\"facit-matte\">\\[-3+8=5,\\qquad5-12=-7,\\qquad-7+5=-2.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hissen stannar på våning \\(-2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 upp, 12 ner och 5 upp från våning −3</p><p>Uppåt ger en positiv förändring och nedåt en negativ:</p><div class=\"facit-matte\">\\[-3+8=5\\]</div><div class=\"facit-matte\">\\[5-12=-7\\]</div><div class=\"facit-matte\">\\[-7+5=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hissen stannar på våning \\(-2\\).</p></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -4236,7 +4249,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.96",
@@ -4353,7 +4367,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>För två tal gäller att a &lt; b &lt; 0. Vilken ordning gäller alltid?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kvoterna är positiva</p><p>Negativt delat med negativt blir positivt, så \\(\\frac{a}{b}>0\\) och \\(\\frac{b}{a}>0\\).</p></li><li><p class=\"facit-rubrik\">a ligger längre från noll än b</p><p>Eftersom \\(a&lt;b&lt;0\\) har a större avstånd till noll. Då är \\(\\frac{a}{b}>1\\) och \\(\\frac{b}{a}\\) mellan 0 och 1.</p></li><li><p class=\"facit-rubrik\">Kontrollera med ett exempel, a = −6 och b = −2</p><div class=\"facit-matte\">\\[\\frac{b}{a}=\\frac{-2}{-6}=\\frac{1}{3},\\qquad \\frac{a}{b}=\\frac{-6}{-2}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0&lt;\\frac{b}{a}&lt;1&lt;\\frac{a}{b}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kvoterna är positiva</p><p>Negativt delat med negativt blir positivt, så \\(\\frac{a}{b}>0\\) och \\(\\frac{b}{a}>0\\).</p></li><li><p class=\"facit-rubrik\">a ligger längre från noll än b</p><p>Eftersom \\(a&lt;b&lt;0\\) har a större avstånd till noll. Då är \\(\\frac{a}{b}>1\\) och \\(\\frac{b}{a}\\) mellan 0 och 1.</p></li><li><p class=\"facit-rubrik\">Kontrollera med ett exempel, a = −6 och b = −2</p><div class=\"facit-matte\">\\[\\frac{b}{a}=\\frac{-2}{-6}=\\frac{1}{3}\\]</div><div class=\"facit-matte\">\\[\\frac{a}{b}=\\frac{-6}{-2}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0&lt;\\frac{b}{a}&lt;1&lt;\\frac{a}{b}\\)</p></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -4389,7 +4403,8 @@ window.BANKMA1 = [
         "txt": "\\(0&lt;\\frac{b}{a}&lt;1&lt;\\frac{a}{b}\\)",
         "ratt": true
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.99",
@@ -4540,7 +4555,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Två tal har negativ summa. Måste båda talen vara negativa? Ge ett motexempel om svaret är nej. Beskriv sedan vad som krävs för att summan av ett positivt och ett negativt tal ska vara negativ.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nej.</p></li><li><p>Till exempel är 3 + (−8) = −5, trots att 3 är positivt.</p></li><li><p>Om talen är p och −q, där p och q är positiva, är summan p − q.</p></li><li><p>Den är negativ precis när q &gt; p, alltså när det negativa talets avstånd från noll är större än det positiva talets.</p></li><li><p>Enbart ett motexempel besvarar den första frågan men inte den generella delen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett motexempel: \\(3+(-8)\\)</p><div class=\"facit-matte\">\\[3+(-8)=-5\\]</div><p>Summan är negativ fast 3 är positivt. Båda talen behöver alltså inte vara negativa.</p></li><li><p class=\"facit-rubrik\">Skriv talen som \\(p\\) och \\(-q\\), där \\(p\\) och \\(q\\) är positiva</p><div class=\"facit-matte\">\\[p+(-q)=p-q\\]</div></li><li><p class=\"facit-rubrik\">\\(p-q\\) är negativt när \\(q\\gt p\\)</p><p>Summan blir negativ när det negativa talet ligger längre från noll än det positiva talet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, till exempel är \\(3+(-8)=-5\\). Summan av ett positivt och ett negativt tal är negativ när det negativa talet ligger längre från noll än det positiva.</p></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -4556,7 +4571,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "spel": false,
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.102",
@@ -4865,7 +4881,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Jonna säger: ”0 ÷ (−4) och (−4) ÷ 0 blir båda 0.” Har hon rätt? Använd sambandet mellan multiplikation och division när du förklarar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">0 ÷ (−4) = 0, eftersom</p><div class=\"facit-matte\">\\[\\left(-4\\right)\\cdot 0=0\\]</div></div></li><li><p>(−4) ÷ 0 är inte definierat.</p></li><li><p>Om kvoten vore x skulle 0 · x behöva vara −4, men 0 · x är alltid 0.</p></li><li><p>Elevens första påstående är därför rätt och det andra fel.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera \\(0\\div(-4)\\) med multiplikation</p><div class=\"facit-matte\">\\[0\\div(-4)=0\\]</div><p>Det stämmer, eftersom \\((-4)\\cdot0=0\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera \\((-4)\\div0\\) på samma sätt</p><p>Om kvoten vore \\(x\\) skulle \\(0\\cdot x\\) bli \\(-4\\). Men noll gånger ett tal blir alltid 0.</p></li><li><p class=\"facit-rubrik\">Division med 0 är inte definierad</p><p>Därför har \\((-4)\\div0\\) inget värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jonna har rätt om \\(0\\div(-4)=0\\) men fel om \\((-4)\\div0\\), som inte är definierat.</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -4884,7 +4900,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.108",
@@ -5045,7 +5062,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Sam säger: ”När man subtraherar blir svaret alltid mindre.” Ge ett motexempel. Beskriv sedan hur värdet av a − b förändras jämfört med a när b är positivt, noll respektive negativt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Motexempel: 2 − (−3) = 5, vilket är större än 2.</p></li><li><p>Om b &gt; 0 blir a − b mindre än a.</p></li><li><p>Om b = 0 blir värdet oförändrat.</p></li><li><p>Om b &lt; 0 adderar man i stället det positiva talet −b, så a − b blir större än a.</p></li><li><p>Detta gäller oavsett tecknet på a.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motexempel: \\(2-(-3)\\)</p><div class=\"facit-matte\">\\[2-(-3)=2+3=5\\]</div><p>5 är större än 2, så svaret blev inte mindre.</p></li><li><p class=\"facit-rubrik\">\\(b\\) positivt: \\(a-b\\lt a\\)</p><p>Man går \\(b\\) steg åt vänster från \\(a\\).</p></li><li><p class=\"facit-rubrik\">\\(b=0\\): \\(a-0=a\\)</p><p>Värdet ändras inte.</p></li><li><p class=\"facit-rubrik\">\\(b\\) negativt: \\(a-b\\gt a\\)</p><p>Att dra bort ett negativt tal är att lägga till det motsatta talet \\(-b\\), som är positivt. Det gäller oavsett tecknet på \\(a\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel är \\(2-(-3)=5\\). \\(a-b\\) är mindre än \\(a\\) när \\(b\\gt0\\), lika med \\(a\\) när \\(b=0\\) och större än \\(a\\) när \\(b\\lt0\\).</p></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -5061,7 +5078,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "spel": false,
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.111",
@@ -5351,7 +5369,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Förklara varför (−3) · (−4) = 12 med hjälp av att (−3) · 4 = −12 och att 4 + (−4) = 0. Det räcker inte att bara hänvisa till regeln ”minus gånger minus blir plus”.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Eftersom 4 + (−4) = 0 är</p><div class=\"facit-matte\">\\[\\left(-3\\right)\\cdot \\left(4+\\left(-4\\right)\\right)=0\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Distributiva lagen ger</p><div class=\"facit-matte\">\\[\\left(-3\\right)\\cdot 4+\\left(-3\\right)\\cdot \\left(-4\\right)=0\\]</div></div></li><li><p>Den första produkten är −12.</p></li><li><p>Den andra måste därför vara 12 för att summan ska bli noll.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eftersom \\(4+(-4)=0\\) blir produkten med \\(-3\\) noll</p><div class=\"facit-matte\">\\[(-3)\\cdot\\bigl(4+(-4)\\bigr)=0\\]</div></li><li><p class=\"facit-rubrik\">Distributiva lagen: \\(-3\\) multipliceras med båda termerna</p><div class=\"facit-matte\">\\[(-3)\\cdot4+(-3)\\cdot(-4)=0\\]</div></li><li><p class=\"facit-rubrik\">Den första produkten är känd: \\((-3)\\cdot4=-12\\)</p><div class=\"facit-matte\">\\[-12+(-3)\\cdot(-4)=0\\]</div></li><li><p class=\"facit-rubrik\">Bara 12 ger summan 0 tillsammans med \\(-12\\)</p><div class=\"facit-matte\">\\[(-3)\\cdot(-4)=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-3)\\cdot(-4)\\) måste ta ut \\(-12\\) så att summan blir 0. Därför är \\((-3)\\cdot(-4)=12\\).</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -5370,7 +5388,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.117",
@@ -5449,7 +5468,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Låt a och b vara positiva tal. Förklara varför (−a) · (−b) = ab genom att utgå från b + (−b) = 0 och distributiva lagen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Multiplicera nollan b + (−b) med −a:</p><div class=\"facit-matte\">\\[\\left(-a\\right) \\left(b+\\left(-b\\right)\\right)=0\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Distributiva lagen ger</p><div class=\"facit-matte\">\\[\\left(-a\\right) b+\\left(-a\\right) \\left(-b\\right)=0\\]</div></div></li><li><p>Eftersom (−a)b = −ab måste den andra termen vara ab.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Alltså</p><div class=\"facit-matte\">\\[\\left(-a\\right) \\left(-b\\right)=a b\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eftersom \\(b+(-b)=0\\) blir produkten med \\(-a\\) noll</p><div class=\"facit-matte\">\\[(-a)\\bigl(b+(-b)\\bigr)=0\\]</div></li><li><p class=\"facit-rubrik\">Distributiva lagen: \\(-a\\) multipliceras med båda termerna</p><div class=\"facit-matte\">\\[(-a)b+(-a)(-b)=0\\]</div></li><li><p class=\"facit-rubrik\">Den första termen är \\((-a)b=-ab\\)</p><div class=\"facit-matte\">\\[-ab+(-a)(-b)=0\\]</div></li><li><p class=\"facit-rubrik\">Termen som tar ut \\(-ab\\) måste vara \\(ab\\)</p><div class=\"facit-matte\">\\[(-a)(-b)=ab\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((-a)(-b)\\) måste ta ut \\(-ab\\) så att summan blir 0, alltså är \\((-a)(-b)=ab\\).</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -5468,7 +5487,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.120",
@@ -5544,7 +5564,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Talen a och b uppfyller a &lt; b. Vilket är störst av −a och −b? Förklara varför ditt svar gäller även när a och b har olika tecken.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från a &lt; b följer b − a &gt; 0.</p></li><li><p>Skillnaden mellan −a och −b är (−a) − (−b) = b − a, som är positiv.</p></li><li><p>Alltså är <strong>−a &gt; −b</strong>.</p></li><li><p>På tallinjen motsvarar teckenbytet en spegling i noll, vilket vänder ordningen.</p></li><li><p>Både den algebraiska förklaringen och en tydligt förklarad spegling fungerar oavsett de ursprungliga tecknen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(a\\lt b\\) betyder att \\(b-a\\) är positivt</p><div class=\"facit-matte\">\\[b-a\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Jämför \\(-a\\) och \\(-b\\) med en subtraktion</p><div class=\"facit-matte\">\\[(-a)-(-b)=b-a\\gt0\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är positiv, så \\(-a\\) är störst</p><div class=\"facit-matte\">\\[-a\\gt-b\\]</div></li><li><p class=\"facit-rubrik\">På tallinjen speglas talen i noll</p><p>Speglingen vänder ordningen. Resonemanget använder inte talens tecken, så det gäller även när \\(a\\) är negativt och \\(b\\) positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-a\\) är störst, eftersom \\((-a)-(-b)=b-a\\gt0\\) för alla \\(a\\lt b\\).</p></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -5560,7 +5580,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "spel": false,
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.123",
@@ -5746,7 +5767,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna:</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\((-1)\\cdot7\\)</div><div>b) \\((-1)\\cdot(-12)\\)</div><div>c) \\(-(-9)\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att multiplicera med −1 ger det motsatta talet</p><div class=\"facit-matte\">\\[(-1)\\cdot7=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att multiplicera med −1 ger det motsatta talet</p><div class=\"facit-matte\">\\[(-1)\\cdot(-12)=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet framför ger det motsatta talet till −9</p><div class=\"facit-matte\">\\[-(-9)=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det motsatta talet till 7 är −7</p><div class=\"facit-matte\">\\[(-1)\\cdot7=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det motsatta talet till −12 är 12</p><div class=\"facit-matte\">\\[(-1)\\cdot(-12)=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minustecknet framför ger det motsatta talet till −9</p><div class=\"facit-matte\">\\[-(-9)=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div></div></div></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -5767,7 +5788,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna:</p><div class=\"spel-en-del\">\\((-1)\\cdot7\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att multiplicera med −1 ger det motsatta talet</p><div class=\"facit-matte\">\\[(-1)\\cdot7=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det motsatta talet till 7 är −7</p><div class=\"facit-matte\">\\[(-1)\\cdot7=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7\\)</p></div>",
         "ledtrad": "<p>Multiplikation med −1 ger det motsatta talet.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -5775,7 +5796,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna:</p><div class=\"spel-en-del\">\\((-1)\\cdot(-12)\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att multiplicera med −1 ger det motsatta talet</p><div class=\"facit-matte\">\\[(-1)\\cdot(-12)=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det motsatta talet till −12 är 12</p><div class=\"facit-matte\">\\[(-1)\\cdot(-12)=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
         "ledtrad": "<p>Vilket tal ligger lika långt från noll på andra sidan?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -5800,7 +5821,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.129",
@@ -5881,7 +5903,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket räknetecken ska stå i rutan för att likheten \\(-6\\,\\square\\,(-2)=3\\) ska stämma?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva alla fyra räknesätt</p><div class=\"facit-matte\">\\[-6+(-2)=-8,\\qquad -6-(-2)=-4\\]</div><div class=\"facit-matte\">\\[(-6)\\cdot(-2)=12,\\qquad (-6)\\div(-2)=3\\]</div></li><li><p class=\"facit-rubrik\">Bara division ger 3</p><p>Kontroll: \\(3\\cdot(-2)=-6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ÷</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva alla fyra räknesätt</p><div class=\"facit-matte\">\\[-6+(-2)=-8\\]</div><div class=\"facit-matte\">\\[-6-(-2)=-4\\]</div><div class=\"facit-matte\">\\[(-6)\\cdot(-2)=12\\]</div><div class=\"facit-matte\">\\[(-6)\\div(-2)=3\\]</div></li><li><p class=\"facit-rubrik\">Bara \\((-6)\\div(-2)\\) ger 3</p><p>Kontroll: \\(3\\cdot(-2)=-6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ÷</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -5919,7 +5941,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Med plus blir det \\(-6+(-2)=-8\\)."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.132",
@@ -12361,7 +12384,7 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En hiss står på våning 4 och åker ned 7 våningar. Vilken våning hamnar den på om entréplanet är våning 0 och våningarna numreras med alla heltal i följd?</p>",
+    "t": "<p>En hiss står på våning 4 och åker ned 7 våningar. Entréplanet är våning 0, och våningarna under det har negativa nummer. På vilken våning stannar hissen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nedåt är en negativ förflyttning</p><div class=\"facit-matte\">\\[4-7\\]</div></li><li><p class=\"facit-rubrik\">Fyra våningar ned till 0, sedan tre till</p><div class=\"facit-matte\">\\[4-7=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våning −3</p></div>",
     "familj": "Negativa tal i vardagen",
     "geogebra": false,
@@ -12380,7 +12403,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Negativa tal i praktiska situationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.317",
@@ -12460,7 +12484,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Temperaturen är 2 °C och sjunker först 5 °C. Därefter sjunker den ytterligare 4 °C. Vilken temperatur blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två sänkningar dras bort efter varandra</p><div class=\"facit-matte\">\\[2-5-4\\]</div></li><li><p class=\"facit-rubrik\">Räkna en sänkning i taget</p><div class=\"facit-matte\">\\[2-5=-3,\\qquad -3-4=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −7 °C</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två sänkningar dras bort efter varandra</p><div class=\"facit-matte\">\\[2-5-4\\]</div></li><li><p class=\"facit-rubrik\">Först 5 grader ned, sedan 4 till</p><div class=\"facit-matte\">\\[2-5=-3\\]</div><div class=\"facit-matte\">\\[-3-4=-7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −7 °C</p></div>",
     "familj": "Negativa tal i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -12479,7 +12503,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Negativa tal i praktiska situationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.320",
@@ -12558,7 +12583,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket uttryck har värdet −16?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna varje uttryck</p><div class=\"facit-matte\">\\[(-4)^2=(-4)\\cdot(-4)=16\\]</div><div class=\"facit-matte\">\\[-4^2=-(4\\cdot4)=-16\\]</div><div class=\"facit-matte\">\\[(-4)^3=(-4)\\cdot(-4)\\cdot(-4)=-64\\]</div></li><li><p class=\"facit-rubrik\">Välj det som blir −16</p><p>I \\(-4^2\\) står minustecknet utanför kvadraten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv varje potens som en produkt</p><div class=\"facit-matte\">\\[(-4)^2=(-4)\\cdot(-4)=16\\]</div><div class=\"facit-matte\">\\[-4^2=-(4\\cdot4)=-16\\]</div><div class=\"facit-matte\">\\[(-4)^3=(-4)\\cdot(-4)\\cdot(-4)=-64\\]</div></li><li><p class=\"facit-rubrik\">Bara \\(-4^2\\) blir −16</p><p>I \\(-4^2\\) står minustecknet utanför kvadraten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4^2\\)</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -12592,7 +12617,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "Tre faktorer −4 ger \\(-64\\), inte −16."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.323",
@@ -12606,7 +12632,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\((-2)^4-3^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-2)^4=(-2)(-2)(-2)(-2)=16\\]</div></li><li><p class=\"facit-rubrik\">Den andra potensen</p><div class=\"facit-matte\">\\[3^2=9\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera</p><div class=\"facit-matte\">\\[16-9=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((-2)^4\\): fyra negativa faktorer ger positiv produkt</p><div class=\"facit-matte\">\\[(-2)^4=(-2)(-2)(-2)(-2)=16\\]</div></li><li><p class=\"facit-rubrik\">\\(3^2\\) är en vanlig kvadrat</p><div class=\"facit-matte\">\\[3^2=9\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: 16 − 9</p><div class=\"facit-matte\">\\[16-9=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -12624,7 +12650,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Potensuttryck med negativa tal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.324",
@@ -12638,7 +12665,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(-(-3)^2+2^3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera −3 och behåll minustecknet framför</p><div class=\"facit-matte\">\\[-(-3)^2=-(9)=-9\\]</div></li><li><p class=\"facit-rubrik\">Den andra potensen</p><div class=\"facit-matte\">\\[2^3=8\\]</div></li><li><p class=\"facit-rubrik\">Addera</p><div class=\"facit-matte\">\\[-9+8=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadrera −3 och behåll minustecknet framför</p><div class=\"facit-matte\">\\[-(-3)^2=-(9)=-9\\]</div></li><li><p class=\"facit-rubrik\">Potensen \\(2^3\\)</p><div class=\"facit-matte\">\\[2^3=8\\]</div></li><li><p class=\"facit-rubrik\">Addera: −9 + 8</p><div class=\"facit-matte\">\\[-9+8=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -12656,7 +12683,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Potensuttryck med negativa tal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.325",
@@ -13277,8 +13305,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En hiss står på våning 3 och åker 7 våningar ned. Vilken våning hamnar den på om entréplanet räknas som våning 0?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nedåt är en negativ förflyttning</p><div class=\"facit-matte\">\\[3-7\\]</div></li><li><p class=\"facit-rubrik\">Tre våningar ned till 0, sedan fyra till</p><div class=\"facit-matte\">\\[3-7=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Våning −4</p></div>",
+    "t": "<p>I en frågesport har Lova 3 poäng. Hon svarar sedan fel på sju frågor i rad, och varje fel svar ger −1 poäng. Hur många poäng har hon då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje fel svar ger −1 poäng</p><div class=\"facit-matte\">\\[3+7\\cdot(-1)=3-7\\]</div></li><li><p class=\"facit-rubrik\">Tre poäng går åt till att nå 0, sedan fyra till</p><div class=\"facit-matte\">\\[3-7=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −4 poäng</p></div>",
     "familj": "Negativa tal i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -13290,13 +13318,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna med våning 0 när hissen passerar entrén.</p>",
+    "ledtrad": "<p>Hur många av de sju felen behövs för att poängen ska bli 0?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Negativa tal i praktiska situationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.408",
@@ -13309,8 +13338,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En dykare befinner sig 6 m under vattenytan, alltså på nivån −6 m. Dykaren stiger 2,5 m. Vilken nivå befinner sig dykaren på då?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att stiga betyder att nivån ökar</p><div class=\"facit-matte\">\\[-6+2{,}5\\]</div></li><li><p class=\"facit-rubrik\">2,5 m räcker inte upp till ytan</p><div class=\"facit-matte\">\\[-6+2{,}5=-3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −3,5 m</p></div>",
+    "t": "<p>Vid en brygga mäts vattennivån mot en markering. På morgonen är nivån −6 cm, alltså 6 cm under markeringen. Efter ett regn har vattnet stigit 2,5 cm. Vilken nivå visar mätningen nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att nivån stiger betyder att 2,5 cm läggs till</p><div class=\"facit-matte\">\\[-6+2{,}5\\]</div></li><li><p class=\"facit-rubrik\">2,5 cm räcker inte upp till markeringen</p><div class=\"facit-matte\">\\[-6+2{,}5=-3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −3,5 cm</p></div>",
     "familj": "Negativa tal i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -13322,14 +13351,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Att stiga ger en positiv förändring, men nivån kan fortfarande vara negativ.</p>",
-    "svarEnhet": "m",
+    "ledtrad": "<p>Stiger vattnet tillräckligt mycket för att nå upp till markeringen?</p>",
+    "svarEnhet": "cm",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Negativa tal i praktiska situationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.409",
@@ -16833,7 +16863,7 @@ window.BANKMA1 = [
     "poang": "0/0/3",
     "familj": "Negativa tal och prioriteringsregler",
     "t": "<p>Två heltal har summan −10. Hur stor kan deras produkt som mest bli? Kan produkten bli hur negativ som helst?</p><p>Generalisera: summan är −N, där N är ett positivt heltal. Bestäm den största möjliga produkten för både jämna och udda N. Motivera att ingen annan taluppdelning ger en större produkt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För summan −10 ger −5 och −5 produkten 25.</p></li><li><p>Att det är störst kan visas generellt.</p></li><li><p>Kalla talen \\(a\\) och \\(b\\).</p></li><li><p>Eftersom \\(a+b=-N\\) gäller</p></li><li><p>\\[4ab=(a+b)^2-(a-b)^2=N^2-(a-b)^2.\\]</p></li><li><p>Produkten blir alltså störst när \\((a-b)^2\\) är så liten som möjligt.</p></li><li><p>Om \\(N\\) är jämnt kan talen vara lika: \\(a=b=-N/2\\).</p></li><li><p>Då är största produkten \\(N^2/4\\).</p></li><li><p>Om \\(N\\) är udda kan två heltal med summan \\(-N\\) inte vara lika.</p></li><li><p>Minsta möjliga skillnad är då 1.</p></li><li><p>Talen \\(-(N-1)/2\\) och \\(-(N+1)/2\\) ger största produkten \\((N^2-1)/4\\).</p></li><li><p>Det finns däremot ingen minsta produkt.</p></li><li><p>Välj \\(a=k\\) och \\(b=-N-k\\) för positiva heltal \\(k\\).</p></li><li><p>Produkten är \\(-k(N+k)\\), som kan bli hur negativ som helst.</p></li><li><p>För \\(N=10\\) är alltså maximum 25 men någon undre gräns finns inte.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Har du bevisat maximum, behandlat jämna och udda \\(N\\) och visat varför produkten saknar undre gräns?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Summan −10: ju närmare varandra talen ligger, desto större produkt</p><p>Paren \\(-1\\) och \\(-9\\), \\(-3\\) och \\(-7\\) samt \\(-5\\) och \\(-5\\) ger 9, 21 och 25.</p><div class=\"facit-matte\">\\[(-5)\\cdot(-5)=25\\]</div></li><li><p class=\"facit-rubrik\">Generellt med \\(a+b=-N\\): kvadreringsreglerna ger \\(4ab\\)</p><div class=\"facit-matte\">\\[4ab=(a+b)^2-(a-b)^2\\]</div><div class=\"facit-matte\">\\[4ab=N^2-(a-b)^2\\]</div></li><li><p class=\"facit-rubrik\">Produkten är störst när \\((a-b)^2\\) är minst</p><p>Talen ska alltså ligga så nära varandra som möjligt.</p></li><li><p class=\"facit-rubrik\">Jämnt \\(N\\): talen kan vara lika</p><div class=\"facit-matte\">\\[a=b=-\\tfrac{N}{2}\\]</div><div class=\"facit-matte\">\\[ab=\\tfrac{N^2}{4}\\]</div></li><li><p class=\"facit-rubrik\">Udda \\(N\\): minsta skillnaden är 1</p><div class=\"facit-matte\">\\[a=-\\tfrac{N-1}{2}\\ \\text{och}\\ b=-\\tfrac{N+1}{2}\\]</div><div class=\"facit-matte\">\\[ab=\\tfrac{N^2-1}{4}\\]</div></li><li><p class=\"facit-rubrik\">Ingen minsta produkt: välj \\(a=k\\) och \\(b=-N-k\\)</p><div class=\"facit-matte\">\\[ab=k(-N-k)=-k(N+k)\\]</div><p>När det positiva heltalet \\(k\\) växer blir produkten hur negativ som helst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För summan −10 är största produkten 25 (\\(-5\\) och \\(-5\\)), men produkten kan bli hur negativ som helst. Största produkten är \\(N^2/4\\) för jämna \\(N\\) och \\((N^2-1)/4\\) för udda \\(N\\).</p></div>",
     "ledtrad": "<p>Vad händer med produkten när två tal med samma summa ligger närmare varandra? Kan du koppla produkten till kvadraten på deras skillnad?</p>",
     "geogebra": false,
     "miniräknare": false,
@@ -16851,7 +16881,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Största produkt med given negativ summa"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.591",
@@ -20570,7 +20601,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(-7+12\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Starta på −7 och gå 12 steg åt höger</p><p>Sju steg tar dig till 0, och fem steg blir kvar.</p></li><li><p class=\"facit-rubrik\">Räkna</p><div class=\"facit-matte\">\\[-7+12=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Starta på −7 och gå 12 steg åt höger</p><p>Sju steg tar dig till 0, och fem steg blir kvar.</p></li><li><p class=\"facit-rubrik\">Sju steg till 0 och fem steg till</p><div class=\"facit-matte\">\\[-7+12=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -20582,10 +20613,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på en tallinje. Åt vilket håll ska du gå, och hur många steg?</p>",
+    "ledtrad": "<p>Hur många av de 12 stegen åt höger behövs för att nå noll?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.700",
@@ -20599,7 +20631,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(-3-8\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Starta på −3 och gå 8 steg åt vänster</p><p>Att dra bort ett positivt tal betyder att gå åt vänster.</p></li><li><p class=\"facit-rubrik\">Räkna</p><div class=\"facit-matte\">\\[-3-8=-11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Starta på −3 och gå 8 steg åt vänster</p><p>Att dra bort ett positivt tal betyder att gå åt vänster.</p></li><li><p class=\"facit-rubrik\">Tre steg till −3 från noll och åtta steg till</p><div class=\"facit-matte\">\\[-3-8=-11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11\\)</p></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -20611,10 +20643,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på en tallinje. Åt vilket håll ska du gå, och hur många steg?</p>",
+    "ledtrad": "<p>Du står redan under noll och går ännu längre åt vänster. Hur långt från noll hamnar du?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.701",
@@ -20628,7 +20661,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(6-(-4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −4 är samma sak som att lägga till 4</p><div class=\"facit-matte\">\\[6-(-4)=6+4\\]</div></li><li><p class=\"facit-rubrik\">Addera</p><div class=\"facit-matte\">\\[6+4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort −4 är samma sak som att lägga till 4</p><div class=\"facit-matte\">\\[6-(-4)=6+4\\]</div></li><li><p class=\"facit-rubrik\">Addera: 6 + 4</p><div class=\"facit-matte\">\\[6+4=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
     "familj": "Addition och subtraktion med negativa tal",
     "geogebra": false,
     "miniräknare": false,
@@ -20640,10 +20673,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tänk på en tallinje. Åt vilket håll ska du gå, och hur många steg?</p>",
+    "ledtrad": "<p>Tänk dig att du har 6 kr och att en skuld på 4 kr stryks. Hur mycket har du då?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.702",
@@ -20669,13 +20703,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm tecknet först och räkna sedan med talens storlek.</p>",
+    "ledtrad": "<p>Båda faktorerna är negativa. Vilket tecken får produkten?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.703",
@@ -20701,13 +20736,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm tecknet först och räkna sedan med talens storlek.</p>",
+    "ledtrad": "<p>Vilket tal gånger \\(-3\\) blir \\(-24\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.704",
@@ -143164,7 +143200,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(-2\\cdot(-3)^2-(-2)^3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenserna först</p><div class=\"facit-matte\">\\[(-3)^2=9,\\qquad (-2)^3=-8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera</p><div class=\"facit-matte\">\\[-2\\cdot9=-18\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −8 är att lägga till 8</p><div class=\"facit-matte\">\\[-18-(-8)=-18+8=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Potenserna först: \\((-3)^2\\) och \\((-2)^3\\)</p><div class=\"facit-matte\">\\[(-3)^2=9\\]</div><div class=\"facit-matte\">\\[(-2)^3=-8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: −2 · 9</p><div class=\"facit-matte\">\\[-2\\cdot9=-18\\]</div></li><li><p class=\"facit-rubrik\">Att dra bort −8 är att lägga till 8</p><div class=\"facit-matte\">\\[-18-(-8)=-18+8=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-10\\)</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -143182,7 +143218,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.873",
@@ -143262,7 +143299,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\((-1)^{15}+(-1)^{20}-(-1)^{7}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">−1 upphöjt till ett udda tal blir −1, till ett jämnt tal blir 1</p><div class=\"facit-matte\">\\[\\begin{gathered}(-1)^{15}=-1,\\quad (-1)^{20}=1,\\\\(-1)^{7}=-1\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdena</p><div class=\"facit-matte\">\\[-1+1-(-1)=-1+1+1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">−1 upphöjt till ett udda tal blir −1, till ett jämnt tal blir 1</p><div class=\"facit-matte\">\\[\\begin{gathered}(-1)^{15}=-1,\\quad (-1)^{20}=1,\\\\(-1)^{7}=-1\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in −1, 1 och −1</p><div class=\"facit-matte\">\\[-1+1-(-1)=-1+1+1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -143280,7 +143317,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.876",
@@ -143447,7 +143485,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Två tal har summan \\(-5\\). Om man subtraherar det mindre talet från det större får man 11. Bestäm det större talet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det större talet x och det mindre y</p><div class=\"facit-matte\">\\[x+y=-5,\\qquad x-y=11\\]</div></li><li><p class=\"facit-rubrik\">Addera likheterna så att y försvinner</p><div class=\"facit-matte\">\\[2x=-5+11=6\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Det mindre talet</p><div class=\"facit-matte\">\\[y=-5-3=-8\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera skillnaden</p><div class=\"facit-matte\">\\[3-(-8)=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalla det större talet x och det mindre y</p><div class=\"facit-matte\">\\[x+y=-5\\]</div><div class=\"facit-matte\">\\[x-y=11\\]</div></li><li><p class=\"facit-rubrik\">Addera likheterna så att y försvinner</p><div class=\"facit-matte\">\\[2x=-5+11=6\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Det mindre talet</p><div class=\"facit-matte\">\\[y=-5-3=-8\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera skillnaden</p><div class=\"facit-matte\">\\[3-(-8)=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -143466,7 +143504,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.881",
@@ -143514,7 +143553,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Beräkna summan \\(1-2+3-4+5-6+\\ldots+99-100\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Para ihop termerna två och två</p><div class=\"facit-matte\">\\[(1-2)+(3-4)+\\ldots+(99-100)\\]</div></li><li><p class=\"facit-rubrik\">Varje par blir −1, och det finns 50 par</p><div class=\"facit-matte\">\\[100\\div2=50\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera</p><div class=\"facit-matte\">\\[50\\cdot(-1)=-50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-50\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Para ihop termerna två och två</p><div class=\"facit-matte\">\\[(1-2)+(3-4)+\\ldots+(99-100)\\]</div></li><li><p class=\"facit-rubrik\">Varje par blir −1, och det finns 50 par</p><div class=\"facit-matte\">\\[100\\div2=50\\]</div></li><li><p class=\"facit-rubrik\">50 par med värdet −1 vardera</p><div class=\"facit-matte\">\\[50\\cdot(-1)=-50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-50\\)</p></div>",
     "familj": "Negativa tal i vardagen",
     "geogebra": false,
     "miniräknare": false,
@@ -143533,7 +143572,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Mönster och medelvärden med negativa tal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.883",
@@ -149482,7 +149522,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(a^2-2ab+b^2\\) när \\(a=-3\\) och \\(b=4\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in talen med parentes runt</p><div class=\"facit-matte\">\\[(-3)^2-2\\cdot(-3)\\cdot4+4^2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna termerna</p><div class=\"facit-matte\">\\[9+24+16\\]</div></li><li><p class=\"facit-rubrik\">Addera</p><div class=\"facit-matte\">\\[9+24+16=49\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med kvadreringsregeln</p><div class=\"facit-matte\">\\[(a-b)^2=(-3-4)^2=(-7)^2=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in talen med parentes runt</p><div class=\"facit-matte\">\\[(-3)^2-2\\cdot(-3)\\cdot4+4^2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna termerna</p><div class=\"facit-matte\">\\[9+24+16\\]</div></li><li><p class=\"facit-rubrik\">Addera termerna: 9 + 24 + 16</p><div class=\"facit-matte\">\\[9+24+16=49\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med kvadreringsregeln</p><div class=\"facit-matte\">\\[(a-b)^2=(-3-4)^2=(-7)^2=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -149500,7 +149540,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1067",
@@ -149580,7 +149621,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Två tal har produkten \\(-12\\) och summan 1. Vad är summan av talens kvadrater?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta två tal med produkten −12 och summan 1</p><div class=\"facit-matte\">\\[4\\cdot(-3)=-12,\\qquad 4+(-3)=1\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera</p><div class=\"facit-matte\">\\[4^2+(-3)^2=16+9=25\\]</div></li><li><p class=\"facit-rubrik\">Utan att hitta talen</p><div class=\"facit-matte\">\\[\\begin{gathered}a^2+b^2 =(a+b)^2-2ab\\\\=1^2-2\\cdot(-12) =1+24 =25\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta två tal med produkten −12 och summan 1</p><div class=\"facit-matte\">\\[4\\cdot(-3)=-12\\]</div><div class=\"facit-matte\">\\[4+(-3)=1\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera och addera</p><div class=\"facit-matte\">\\[4^2+(-3)^2=16+9=25\\]</div></li><li><p class=\"facit-rubrik\">Utan att hitta talen</p><div class=\"facit-matte\">\\[\\begin{gathered}a^2+b^2 =(a+b)^2-2ab\\\\=1^2-2\\cdot(-12) =1+24 =25\\end{gathered}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25</p></div>",
     "familj": "Negativa tal och prioriteringsregler",
     "geogebra": false,
     "miniräknare": false,
@@ -149599,7 +149640,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Räkna med negativa tal och prioriteringsregler"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1127",
@@ -150129,7 +150171,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Temperaturen i ett kallt förråd är −5 °C på morgonen. Den stiger 12 °C och sjunker sedan 8 °C. Vilken temperatur blir det?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen läggs till</p><div class=\"facit-matte\">\\[-5+12=7\\]</div></li><li><p class=\"facit-rubrik\">Minskningen dras bort</p><div class=\"facit-matte\">\\[7-8=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −1 °C</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen 12 °C läggs till −5 °C</p><div class=\"facit-matte\">\\[-5+12=7\\]</div></li><li><p class=\"facit-rubrik\">Sänkningen 8 °C dras bort</p><div class=\"facit-matte\">\\[7-8=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −1 °C</p></div>",
   "familj": "Beräkna med negativa tal",
   "formaga": [
     "procedur"
@@ -150141,7 +150183,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>En temperaturökning läggs till. En minskning dras bort.</p>",
+  "ledtrad": "<p>Når temperaturen över noll när den stiger 12 grader från −5 °C?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -150150,7 +150192,8 @@ window.BANKMA1 = [
     "uppgift": 2,
     "variant": 0
   },
-  "svarEnhet": "°C"
+  "svarEnhet": "°C",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1083",
@@ -150164,7 +150207,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Temperaturen i en frys är −12 °C på morgonen. Den stiger 7 °C och sjunker sedan 5 °C. Vilken temperatur blir det?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen läggs till</p><div class=\"facit-matte\">\\[-12+7=-5\\]</div></li><li><p class=\"facit-rubrik\">Minskningen dras bort</p><div class=\"facit-matte\">\\[-5-5=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −10 °C</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen 7 °C läggs till −12 °C</p><div class=\"facit-matte\">\\[-12+7=-5\\]</div></li><li><p class=\"facit-rubrik\">Sänkningen 5 °C dras bort</p><div class=\"facit-matte\">\\[-5-5=-10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −10 °C</p></div>",
   "familj": "Beräkna med negativa tal",
   "formaga": [
     "procedur"
@@ -150176,7 +150219,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>En temperaturökning läggs till. En minskning dras bort.</p>",
+  "ledtrad": "<p>Räcker en ökning på 7 grader för att nå noll från −12 °C?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -150185,7 +150228,8 @@ window.BANKMA1 = [
     "uppgift": 2,
     "variant": 1
   },
-  "svarEnhet": "°C"
+  "svarEnhet": "°C",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1084",
@@ -150199,7 +150243,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Temperaturen utomhus är −8 °C på morgonen. Den stiger 11 °C och sjunker sedan 6 °C. Vilken temperatur blir det?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen läggs till</p><div class=\"facit-matte\">\\[-8+11=3\\]</div></li><li><p class=\"facit-rubrik\">Minskningen dras bort</p><div class=\"facit-matte\">\\[3-6=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −3 °C</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen 11 °C läggs till −8 °C</p><div class=\"facit-matte\">\\[-8+11=3\\]</div></li><li><p class=\"facit-rubrik\">Sänkningen 6 °C dras bort</p><div class=\"facit-matte\">\\[3-6=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −3 °C</p></div>",
   "familj": "Beräkna med negativa tal",
   "formaga": [
     "procedur"
@@ -150211,7 +150255,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>En temperaturökning läggs till. En minskning dras bort.</p>",
+  "ledtrad": "<p>Skriv ökningen med plustecken och sänkningen med minustecken: −8 + 11 − 6.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -150220,7 +150264,8 @@ window.BANKMA1 = [
     "uppgift": 2,
     "variant": 2
   },
-  "svarEnhet": "°C"
+  "svarEnhet": "°C",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1085",
@@ -151889,8 +151934,8 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "1/0/0",
-  "t": "<p>Välj två negativa tal \\(a\\) och \\(b\\) så att \\(a-b=6\\). Svara med \\((a;b)\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort ett negativt tal blir addition</p><div class=\"facit-matte\">\\[a-b=a-(-8)=a+8\\]</div></li><li><p class=\"facit-rubrik\">Välj ett negativt a och lägg till 6 för att få b</p><div class=\"facit-matte\">\\[a=-2\\quad\\Rightarrow\\quad b=-2-6=-8\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att skillnaden blir rätt</p><div class=\"facit-matte\">\\[-2-(-8)=-2+8=6\\]</div></li><li><p class=\"facit-rubrik\">Det finns många rätta svar</p><p>Båda talen ska vara negativa och b ska vara 6 mindre än a.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\((-2;-8)\\).</p></div>",
+  "t": "<p>Välj två negativa tal \\(a\\) och \\(b\\) så att \\(a-b=6\\).</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(a-b=6\\) betyder att \\(b\\) ligger 6 steg till vänster om \\(a\\)</p><div class=\"facit-matte\">\\[b=a-6\\]</div></li><li><p class=\"facit-rubrik\">Välj \\(a=-2\\)</p><div class=\"facit-matte\">\\[b=-2-6=-8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(-2-(-8)\\)</p><div class=\"facit-matte\">\\[-2-(-8)=-2+8=6\\]</div></li><li><p class=\"facit-rubrik\">Det finns många rätta svar</p><p>Båda talen ska vara negativa och \\(b\\) ska vara 6 mindre än \\(a\\), till exempel \\((-1;-7)\\) eller \\((-10;-16)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\((-2;-8)\\).</p></div>",
   "familj": "Beräkna med negativa tal",
   "formaga": [
     "begrepp",
@@ -151903,7 +151948,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "negativt_talpar",
-  "ledtrad": "<p>Att subtrahera ett negativt tal är samma sak som att addera dess positiva motsvarighet.</p>",
+  "ledtrad": "<p>Om \\(a-b=6\\), ligger \\(b\\) till höger eller till vänster om \\(a\\) på tallinjen?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -151914,7 +151959,9 @@ window.BANKMA1 = [
   },
   "svarVillkor": {
     "skillnad": 6
-  }
+  },
+  "kgInstruktion": "Svara med \\((a;b)\\).",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1122",
@@ -151927,8 +151974,8 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "1/0/0",
-  "t": "<p>Välj två negativa tal \\(a\\) och \\(b\\) så att \\(a-b=9\\). Svara med \\((a;b)\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort ett negativt tal blir addition</p><div class=\"facit-matte\">\\[a-b=a-(-12)=a+12\\]</div></li><li><p class=\"facit-rubrik\">Välj ett negativt a och lägg till 9 för att få b</p><div class=\"facit-matte\">\\[a=-3\\quad\\Rightarrow\\quad b=-3-9=-12\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att skillnaden blir rätt</p><div class=\"facit-matte\">\\[-3-(-12)=-3+12=9\\]</div></li><li><p class=\"facit-rubrik\">Det finns många rätta svar</p><p>Båda talen ska vara negativa och b ska vara 9 mindre än a.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\((-3;-12)\\).</p></div>",
+  "t": "<p>Välj två negativa tal \\(a\\) och \\(b\\) så att \\(a-b=9\\).</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(b\\) ur \\(a-b=9\\)</p><div class=\"facit-matte\">\\[b=a-9\\]</div></li><li><p class=\"facit-rubrik\">Välj \\(a=-3\\)</p><div class=\"facit-matte\">\\[b=-3-9=-12\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(-3-(-12)\\)</p><div class=\"facit-matte\">\\[-3-(-12)=-3+12=9\\]</div></li><li><p class=\"facit-rubrik\">Varje negativt \\(a\\) fungerar</p><p>Om \\(a\\) är negativt blir \\(b=a-9\\) ännu mer negativt. Därför finns det oändligt många svar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\((-3;-12)\\).</p></div>",
   "familj": "Beräkna med negativa tal",
   "formaga": [
     "begrepp",
@@ -151941,7 +151988,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "negativt_talpar",
-  "ledtrad": "<p>Att subtrahera ett negativt tal är samma sak som att addera dess positiva motsvarighet.</p>",
+  "ledtrad": "<p>Välj ett negativt tal som \\(a\\) först. Vilket \\(b\\) ger då skillnaden 9?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -151952,7 +151999,9 @@ window.BANKMA1 = [
   },
   "svarVillkor": {
     "skillnad": 9
-  }
+  },
+  "kgInstruktion": "Svara med \\((a;b)\\).",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1123",
@@ -151965,8 +152014,8 @@ window.BANKMA1 = [
   ],
   "niva": "E",
   "poang": "1/0/0",
-  "t": "<p>Välj två negativa tal \\(a\\) och \\(b\\) så att \\(a-b=4\\). Svara med \\((a;b)\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Att dra bort ett negativt tal blir addition</p><div class=\"facit-matte\">\\[a-b=a-(-5)=a+5\\]</div></li><li><p class=\"facit-rubrik\">Välj ett negativt a och lägg till 4 för att få b</p><div class=\"facit-matte\">\\[a=-1\\quad\\Rightarrow\\quad b=-1-4=-5\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att skillnaden blir rätt</p><div class=\"facit-matte\">\\[-1-(-5)=-1+5=4\\]</div></li><li><p class=\"facit-rubrik\">Det finns många rätta svar</p><p>Båda talen ska vara negativa och b ska vara 4 mindre än a.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\((-1;-5)\\).</p></div>",
+  "t": "<p>Välj två negativa tal \\(a\\) och \\(b\\) så att \\(a-b=4\\).</p>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På tallinjen ligger \\(a\\) 4 steg till höger om \\(b\\)</p><div class=\"facit-matte\">\\[a-b=4\\]</div></li><li><p class=\"facit-rubrik\">Välj \\(a=-1\\) och gå 4 steg åt vänster</p><div class=\"facit-matte\">\\[b=-1-4=-5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(-1-(-5)\\)</p><div class=\"facit-matte\">\\[-1-(-5)=-1+5=4\\]</div></li><li><p class=\"facit-rubrik\">Andra par fungerar också</p><p>Till exempel \\((-6;-10)\\). Båda talen ska vara negativa och ligga 4 steg från varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\((-1;-5)\\).</p></div>",
   "familj": "Beräkna med negativa tal",
   "formaga": [
     "begrepp",
@@ -151979,7 +152028,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "negativt_talpar",
-  "ledtrad": "<p>Att subtrahera ett negativt tal är samma sak som att addera dess positiva motsvarighet.</p>",
+  "ledtrad": "<p>Markera ett negativt tal på en tallinje. Vilket tal ligger 4 steg till vänster om det?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -151990,7 +152039,9 @@ window.BANKMA1 = [
   },
   "svarVillkor": {
     "skillnad": 4
-  }
+  },
+  "kgInstruktion": "Svara med \\((a;b)\\).",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1124",
@@ -182704,7 +182755,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-5-8+2\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addition och subtraktion från vänster: \\(-5-8=-13\\)</p><div class=\"facit-matte\">\\[-13+2\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(-13+2=-11\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-11\\)</p></div>",
-        "ledtrad": "<p>Räkna från vänster till höger, ett steg i taget.</p>",
+        "ledtrad": "<p>Två steg åt vänster i rad: var hamnar du efter −5 − 8?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -182713,15 +182764,16 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-12-(-7)+4\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minus ett negativt tal blir plus: \\(-12-(-7)=-12+7=-5\\)</p><div class=\"facit-matte\">\\[-5+4\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(-5+4=-1\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-1\\)</p></div>",
-        "ledtrad": "<p>Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+        "ledtrad": "<p>Skriv −(−7) som +7 innan du räknar vidare.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Börja på \\(-6\\) på tallinjen och gå 4 steg åt höger.</p><p><strong>b)</strong> Börja på \\(3\\) på tallinjen och gå 9 steg åt vänster.</p><p><strong>c)</strong> Räkna från vänster till höger, ett steg i taget.</p><p><strong>d)</strong> Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+    "ledtrad": "<p><strong>a)</strong> Börja på \\(-6\\) på tallinjen och gå 4 steg åt höger.</p><p><strong>b)</strong> Börja på \\(3\\) på tallinjen och gå 9 steg åt vänster.</p><p><strong>c)</strong> Två steg åt vänster i rad: var hamnar du efter −5 − 8?</p><p><strong>d)</strong> Skriv −(−7) som +7 innan du räknar vidare.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1303",
@@ -182805,9 +182857,10 @@ window.BANKMA1 = [
     "rättSvar": -21,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Att addera ett negativt tal är samma sak som att subtrahera motsvarande positiva tal.</p>",
+    "ledtrad": "<p>Att lägga till −6 betyder att gå 6 steg åt vänster från −15.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1305",
@@ -182858,7 +182911,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-9+(-4)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plus ett negativt tal blir minus: \\(-9+(-4)=-9-4=-13\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-13\\)</p></div>",
-        "ledtrad": "<p>Att addera ett negativt tal är samma sak som att subtrahera motsvarande positiva tal.</p>",
+        "ledtrad": "<p>Plustecknet och −4 betyder tillsammans 4 steg åt vänster från −9.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -182867,15 +182920,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(6-(-11)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minus ett negativt tal blir plus: \\(6-(-11)=6+11=17\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(17\\)</p></div>",
-        "ledtrad": "<p>Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+        "ledtrad": "<p>Att ta bort en skuld på 11 kr är som att få 11 kr. Skriv −(−11) som +11.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Börja på \\(8\\) på tallinjen och gå 13 steg åt vänster.</p><p><strong>b)</strong> Att addera ett negativt tal är samma sak som att subtrahera motsvarande positiva tal.</p><p><strong>c)</strong> Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+    "ledtrad": "<p><strong>a)</strong> Börja på \\(8\\) på tallinjen och gå 13 steg åt vänster.</p><p><strong>b)</strong> Plustecknet och −4 betyder tillsammans 4 steg åt vänster från −9.</p><p><strong>c)</strong> Att ta bort en skuld på 11 kr är som att få 11 kr. Skriv −(−11) som +11.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1306",
@@ -182902,9 +182956,10 @@ window.BANKMA1 = [
     "rättSvar": 5,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+    "ledtrad": "<p>Skriv −(−8) som +8. Var hamnar du om du går 8 steg åt höger från −3?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1307",
@@ -182966,7 +183021,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-25-(-40)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minus ett negativt tal blir plus: \\(-25-(-40)=-25+40=15\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\)</p></div>",
-        "ledtrad": "<p>Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+        "ledtrad": "<p>Ersätt −(−40) med +40 och räkna −25 + 40.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -182975,15 +183030,16 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-18+(-7)-(-30)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plus ett negativt tal blir minus: \\(-18+(-7)=-18-7=-25\\)</p><div class=\"facit-matte\">\\[-25-(-30)\\]</div></li><li><p class=\"facit-rubrik\">Minus ett negativt tal blir plus: \\(-25-(-30)=-25+30=5\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\)</p></div>",
-        "ledtrad": "<p>Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+        "ledtrad": "<p>Skriv om båda: +(−7) blir −7 och −(−30) blir +30.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Börja på \\(-20\\) på tallinjen och gå 35 steg åt höger.</p><p><strong>b)</strong> Börja på \\(14\\) på tallinjen och gå 30 steg åt vänster.</p><p><strong>c)</strong> Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p><p><strong>d)</strong> Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+    "ledtrad": "<p><strong>a)</strong> Börja på \\(-20\\) på tallinjen och gå 35 steg åt höger.</p><p><strong>b)</strong> Börja på \\(14\\) på tallinjen och gå 30 steg åt vänster.</p><p><strong>c)</strong> Ersätt −(−40) med +40 och räkna −25 + 40.</p><p><strong>d)</strong> Skriv om båda: +(−7) blir −7 och −(−30) blir +30.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1308",
@@ -183023,7 +183079,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-11+4-9\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addition och subtraktion från vänster: \\(-11+4=-7\\)</p><div class=\"facit-matte\">\\[-7-9\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(-7-9=-16\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-16\\)</p></div>",
-        "ledtrad": "<p>Räkna från vänster till höger, ett steg i taget.</p>",
+        "ledtrad": "<p>Räkna −11 + 4 först. Åt vilket håll går du sedan när du drar bort 9?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -183032,15 +183088,16 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(7-(-3)-15\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minus ett negativt tal blir plus: \\(7-(-3)=7+3=10\\)</p><div class=\"facit-matte\">\\[10-15\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(10-15=-5\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\)</p></div>",
-        "ledtrad": "<p>Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+        "ledtrad": "<p>Börja med 7 − (−3). Blir resultatet större eller mindre än 7?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Räkna från vänster till höger, ett steg i taget.</p><p><strong>b)</strong> Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+    "ledtrad": "<p><strong>a)</strong> Räkna −11 + 4 först. Åt vilket håll går du sedan när du drar bort 9?</p><p><strong>b)</strong> Börja med 7 − (−3). Blir resultatet större eller mindre än 7?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1309",
@@ -183091,7 +183148,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-60-(-25)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minus ett negativt tal blir plus: \\(-60-(-25)=-60+25=-35\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-35\\)</p></div>",
-        "ledtrad": "<p>Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p>",
+        "ledtrad": "<p>Att dra bort −25 är att lägga till 25. Når du upp till noll från −60?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -183100,15 +183157,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-38+(-17)+50\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plus ett negativt tal blir minus: \\(-38+(-17)=-38-17=-55\\)</p><div class=\"facit-matte\">\\[-55+50\\]</div></li><li><p class=\"facit-rubrik\">Addera: \\(-55+50=-5\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-5\\)</p></div>",
-        "ledtrad": "<p>Att addera ett negativt tal är samma sak som att subtrahera motsvarande positiva tal.</p>",
+        "ledtrad": "<p>Samla de två negativa talen först. Räcker 50 för att nå över noll?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Börja på \\(-100\\) på tallinjen och gå 45 steg åt höger.</p><p><strong>b)</strong> Att subtrahera ett negativt tal är samma sak som att addera motsvarande positiva tal.</p><p><strong>c)</strong> Att addera ett negativt tal är samma sak som att subtrahera motsvarande positiva tal.</p>",
+    "ledtrad": "<p><strong>a)</strong> Börja på \\(-100\\) på tallinjen och gå 45 steg åt höger.</p><p><strong>b)</strong> Att dra bort −25 är att lägga till 25. Når du upp till noll från −60?</p><p><strong>c)</strong> Samla de två negativa talen först. Räcker 50 för att nå över noll?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1310",
@@ -183152,7 +183210,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-4\\cdot 6\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(-4\\cdot 6=-24\\) (olika tecken ger minus)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-24\\)</p></div>",
-        "ledtrad": "<p>Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p>",
+        "ledtrad": "<p>Faktorerna har olika tecken. Vilket tecken får produkten?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -183161,7 +183219,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-7\\cdot (-3)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(-7\\cdot (-3)=21\\) (samma tecken ger plus)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(21\\)</p></div>",
-        "ledtrad": "<p>Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p>",
+        "ledtrad": "<p>Båda faktorerna är negativa. Räkna 7 · 3 och bestäm sedan tecknet.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -183170,7 +183228,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-36\\div (-4)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera: \\(-36\\div (-4)=9\\) (samma tecken ger plus)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9\\)</p></div>",
-        "ledtrad": "<p>Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p>",
+        "ledtrad": "<p>Täljaren och nämnaren har samma tecken. Hur många gånger går 4 i 36?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -183179,15 +183237,16 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-2\\cdot (-5)\\cdot (-3)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(-2\\cdot (-5)=10\\) (samma tecken ger plus)</p><div class=\"facit-matte\">\\[10\\cdot (-3)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(10\\cdot (-3)=-30\\) (olika tecken ger minus)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-30\\)</p></div>",
-        "ledtrad": "<p>Räkna två tal i taget från vänster. Samma tecken ger plus och olika tecken ger minus.</p>",
+        "ledtrad": "<p>Räkna antalet negativa faktorer. Blir det ett jämnt eller ett udda antal?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p><p><strong>b)</strong> Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p><p><strong>c)</strong> Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p><p><strong>d)</strong> Räkna två tal i taget från vänster. Samma tecken ger plus och olika tecken ger minus.</p>",
+    "ledtrad": "<p><strong>a)</strong> Faktorerna har olika tecken. Vilket tecken får produkten?</p><p><strong>b)</strong> Båda faktorerna är negativa. Räkna 7 · 3 och bestäm sedan tecknet.</p><p><strong>c)</strong> Täljaren och nämnaren har samma tecken. Hur många gånger går 4 i 36?</p><p><strong>d)</strong> Räkna antalet negativa faktorer. Blir det ett jämnt eller ett udda antal?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1311",
@@ -183214,9 +183273,10 @@ window.BANKMA1 = [
     "rättSvar": -8,
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p>",
+    "ledtrad": "<p>Vilket tal gånger 6 blir \\(-48\\)?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1312",
@@ -183256,7 +183316,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(5\\cdot (-8)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(5\\cdot (-8)=-40\\) (olika tecken ger minus)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-40\\)</p></div>",
-        "ledtrad": "<p>Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p>",
+        "ledtrad": "<p>Tänk på fem skulder på 8 kr var. Hur stor är skulden totalt?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -183265,15 +183325,16 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-63\\div (-9)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera: \\(-63\\div (-9)=7\\) (samma tecken ger plus)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7\\)</p></div>",
-        "ledtrad": "<p>Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p>",
+        "ledtrad": "<p>Vilket tal gånger \\(-9\\) blir \\(-63\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p>",
+    "ledtrad": "<p><strong>a)</strong> Tänk på fem skulder på 8 kr var. Hur stor är skulden totalt?</p><p><strong>b)</strong> Vilket tal gånger \\(-9\\) blir \\(-63\\)?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1313",
@@ -183315,7 +183376,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-9\\cdot (-9)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(-9\\cdot (-9)=81\\) (samma tecken ger plus)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(81\\)</p></div>",
-        "ledtrad": "<p>Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p>",
+        "ledtrad": "<p>Två lika negativa faktorer. Kan produkten bli negativ?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -183324,7 +183385,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-72\\div 8\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera: \\(-72\\div 8=-9\\) (olika tecken ger minus)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-9\\)</p></div>",
-        "ledtrad": "<p>Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p>",
+        "ledtrad": "<p>Hur många gånger går 8 i 72? Bestäm sedan tecknet.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -183333,15 +183394,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-4\\cdot (-2)\\cdot (-5)\\cdot (-1)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera: \\(-4\\cdot (-2)=8\\) (samma tecken ger plus)</p><div class=\"facit-matte\">\\[8\\cdot (-5)\\cdot (-1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(8\\cdot (-5)=-40\\) (olika tecken ger minus)</p><div class=\"facit-matte\">\\[-40\\cdot (-1)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(-40\\cdot (-1)=40\\) (samma tecken ger plus)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(40\\)</p></div>",
-        "ledtrad": "<p>Räkna två tal i taget från vänster. Samma tecken ger plus och olika tecken ger minus.</p>",
+        "ledtrad": "<p>Fyra negativa faktorer: är antalet jämnt eller udda?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p><p><strong>b)</strong> Räkna först utan tecken. Samma tecken ger plus och olika tecken ger minus.</p><p><strong>c)</strong> Räkna två tal i taget från vänster. Samma tecken ger plus och olika tecken ger minus.</p>",
+    "ledtrad": "<p><strong>a)</strong> Två lika negativa faktorer. Kan produkten bli negativ?</p><p><strong>b)</strong> Hur många gånger går 8 i 72? Bestäm sedan tecknet.</p><p><strong>c)</strong> Fyra negativa faktorer: är antalet jämnt eller udda?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1314",
@@ -183548,7 +183610,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-5\\cdot (-4)-30\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation före subtraktion: \\(-5\\cdot (-4)=20\\) (samma tecken ger plus)</p><div class=\"facit-matte\">\\[20-30\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(20-30=-10\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-10\\)</p></div>",
-        "ledtrad": "<p>Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p>",
+        "ledtrad": "<p>Räkna −5 · (−4) först. Vilket tecken får produkten?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -183557,7 +183619,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\((-8+2)\\cdot (-3)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(-8+2=-6\\)</p><div class=\"facit-matte\">\\[-6\\cdot (-3)\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera: \\(-6\\cdot (-3)=18\\) (samma tecken ger plus)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\)</p></div>",
-        "ledtrad": "<p>Börja med det som står inom parentes.</p>",
+        "ledtrad": "<p>Vad blir −8 + 2? Multiplicera sedan med −3.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
@@ -183566,15 +183628,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna.</p><div class=\"spel-en-del\">\\(-24\\div (3-9)\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parentesen först: \\(3-9=-6\\)</p><div class=\"facit-matte\">\\[-24\\div (-6)\\]</div></li><li><p class=\"facit-rubrik\">Dividera: \\(-24\\div (-6)=4\\) (samma tecken ger plus)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\)</p></div>",
-        "ledtrad": "<p>Börja med det som står inom parentes.</p>",
+        "ledtrad": "<p>Nämnaren 3 − 9 räknas först. Är den positiv eller negativ?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Vilken räkneoperation ska göras först: multiplikation eller subtraktion?</p><p><strong>b)</strong> Börja med det som står inom parentes.</p><p><strong>c)</strong> Börja med det som står inom parentes.</p>",
+    "ledtrad": "<p><strong>a)</strong> Räkna −5 · (−4) först. Vilket tecken får produkten?</p><p><strong>b)</strong> Vad blir −8 + 2? Multiplicera sedan med −3.</p><p><strong>c)</strong> Nämnaren 3 − 9 räknas först. Är den positiv eller negativ?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1318",

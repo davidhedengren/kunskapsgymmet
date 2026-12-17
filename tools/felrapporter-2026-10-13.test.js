@@ -4,7 +4,7 @@ const html=fs.readFileSync(path.join(__dirname,'../index.html'),'utf8');
 const c=vm.createContext({window:{},hjalp:{grader:true},state:{lastIds:[],passHistory:[],currentTask:{}},SEDDA_KARENS_MAX:250,MANGD_FORMAT:new Set(['mängd']),arAlt:()=>false});
 vm.runInContext(html.slice(html.indexOf('const MATTEFUNKTIONER='),html.indexOf('function explicitMultiplikation(')),c);
 vm.runInContext(html.slice(html.indexOf('const SVAR_ORD='),html.indexOf('function taggatAntalSvar(')),c);
-for(const name of ['latexToPlain','normalizeDecimalComma','normalizeMathInput','explicitMultiplikation','isPureNumberExpression','tillNerdamer','numericValue','raknTolka','primtalsfaktoriseringRatt','stadaSvar','naraNog','hogerled','taltolk','formatRatt','visatFacitTal','visatFacitUttryck','visatSvar','uppgiftsAlder','farskaUppgifter','metadataForDel','expandGameTask','nastlat','faltVarde','faltFlagga','svarsPlan','autoPerDel','expectedAnswersForTask','taggatAntalSvar','subtaskLetters','answerLayout','samlatMangdsvarTillatet','parentesSaknas','checkAnswer']){
+for(const name of ['latexToPlain','normalizeDecimalComma','normalizeMathInput','explicitMultiplikation','isPureNumberExpression','tillNerdamer','numericValue','raknTolka','primtalsfaktoriseringRatt','stadaSvar','naraNog','hogerled','taltolk','formatRatt','visatFacitTal','visatFacitUttryck','visatSvar','uppgiftsAlder','farskaUppgifter','metadataForDel','expandGameTask','nastlat','faltVarde','faltFlagga','svarsPlan','autoPerDel','expectedAnswersForTask','taggatAntalSvar','subtaskLetters','answerLayout','samlatMangdsvarTillatet','parentesSaknas','arTecken','kontrolleraTabell','checkAnswer']){ // 2026-12-17: checkAnswer anropar arTecken och kontrolleraTabell
  const start=html.indexOf(`function ${name}(`);assert.ok(start>=0,name);vm.runInContext(html.slice(start,html.indexOf('\n}',start)+2),c);
 }
 const value=s=>c.numericValue(c.tillNerdamer(c.normalizeMathInput(s)));
@@ -44,10 +44,10 @@ test('Vinkeldelkort har separata ordnade R/v-fält med grader och angiven precis
 });
 test('Namngivna fält rättas i ordning också inne i heluppgiftens del; rötter förblir oordnade',()=>{
  const run=(q,inputs)=>{c.state={currentTask:q,answered:false,partIndex:0,partResults:[]};let result;
- c.document={getElementById:id=>({value:inputs[+id.split('-')[1]]})};c.delSvarRatt=(a,b,u,tol)=>Math.abs(Number(a)-Number(b))<=(tol||1e-8);
+ c.document={getElementById:id=>({value:inputs[+id.split('-')[1]]}),querySelector:()=>null}; /* 2026-12-17: checkAnswer frågar efter tabell-samtidigt */c.delSvarRatt=(a,b,u,tol)=>Math.abs(Number(a)-Number(b))<=(tol||1e-8);
  c.markPart=()=>{};c.facitText=()=>'';c.gaVidare=()=>{};c.finishAttempt=r=>{result=r;};c.toast=()=>{};
  c.checkAnswer();return result||c.state.partResults;};
- const parent=m4.find(q=>q.id==='1.131');assert.deepEqual(plain(run(parent,['5','53.1'])),[true,true]);assert.deepEqual(plain(run(parent,['53.1','5'])),[false,false]);
+ const parent=m4.find(q=>q.id==='1.131');/* 2026-12-17: 1.131 a är numera 4sin x+3cos x, v=36,9° */assert.deepEqual(plain(run(parent,['5','36.9'])),[true,true]);assert.deepEqual(plain(run(parent,['36.9','5'])),[false,false]);
  const roots=m2.find(q=>q.id==='2.57');assert.deepEqual(plain(run(roots,['-3','2'])),[true,true]);assert.deepEqual(plain(run(roots,['2','2'])),[true,false]);
 });
 test('Urvalet förbrukar hela poolen före repetition och balanserar alla följande varv',()=>{

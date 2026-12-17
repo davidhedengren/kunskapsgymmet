@@ -22,5 +22,6 @@ test('Fy1 8.158: alla delkort börjar med samma inledning och diagram', () => {
 test('rättningen och kedjan har de nya reglerna', () => {
   assert.match(html, /const utanParentes=String\(hogerled\(anv\)\)\.trim\(\)\.match\(/);
   assert.match(html, /Noder med en bokstav får skrivas utan skiljetecken/);
-  assert.match(html, /const figurer=l\.slice\(k,n\)\.filter\(/);
+  // 5fed25e (2026-12-04): varje del behåller hela sitt innehåll efter inledningen, så figurer kan inte försvinna.
+  assert.match(html, /const delar=listor\.map\(l=>l\.slice\(k\)\.join\(""\)\);/);
 });

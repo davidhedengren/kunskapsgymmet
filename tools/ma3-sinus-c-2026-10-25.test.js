@@ -1,7 +1,7 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('fs'),vm=require('vm'),path=require('path');
 const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../uppgiftermato1.js'),'utf8'),ctx);const bank=JSON.parse(JSON.stringify(ctx.window.BANKMATO1)),q=n=>bank.find(t=>t.id==='4.'+n),s=x=>Math.sin(x*Math.PI/180),c=x=>Math.cos(x*Math.PI/180),near=(a,b)=>assert.ok(Math.abs(a-b)<1e-7,`${a} ≠ ${b}`),heron=(a,b,c)=>{const p=(a+b+c)/2;return Math.sqrt(p*(p-a)*(p-b)*(p-c));};
 test('18 granskade C-kort, minst 20 i området, tydliga svarsfält och rätt verktyg',()=>{
- for(const n of [52,...Array.from({length:17},(_,i)=>532+i)]){const t=q(n);assert.equal(t.omr,'sinussatsen');assert.equal(t.traningsniva,3);assert.deepEqual(t.kurs,['1c']);assert.equal(t.spel,true);assert.equal(t.miniräknare,true);assert.equal(t.geogebra,false);}
+ for(const n of [52,...Array.from({length:17},(_,i)=>532+i)]){const t=q(n);assert.equal(t.omr,'sinussatsen');assert.equal(t.traningsniva,t.id==='4.548'?4:3); /* 2026-11-03: 4.548 flyttad till nivå 4 (fellogg-2026-11-03-0915) */assert.deepEqual(t.kurs,['1c']);assert.equal(t.spel,true);assert.equal(t.miniräknare,true);assert.equal(t.geogebra,false);}
  assert.ok(bank.filter(t=>t.omr==='sinussatsen'&&t.traningsniva===3&&t.spel!==false).length>=20);assert.equal(q(536).svarsstruktur,'mängd');assert.equal(q(52).alternativ.findIndex(x=>x.ratt),2);assert.ok(20*s(42)/12>1);
 });
 test('Omväg, area, omkrets och sidförhållanden kontrolleras i ursprungliga villkor',()=>{

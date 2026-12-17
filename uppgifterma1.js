@@ -80876,15 +80876,15 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En ramp stiger 3 m på 4 m horisontellt.</p><span class=\"fig smal\"><svg width=\"400\" height=\"210\" viewBox=\"0 0 400 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ramp som stiger 3 m på 4 m horisontellt, vinkeln v vid marken\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"30\" y1=\"170\" x2=\"370\" y2=\"170\" stroke=\"#2B2527\" stroke-width=\"2\"/><polygon points=\"60,170 300,170 300,50\" fill=\"#F7F5F3\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"287,170 287,157 300,157\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.5\"/><path d=\"M 105,170 A 45 45 0 0 0 100.2,149.9\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"112\" y=\"162\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\" fill=\"#B43123\">v</text><text x=\"180\" y=\"192\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#2B2527\" text-anchor=\"middle\">4 m</text><text x=\"312\" y=\"116\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#2B2527\">3 m</text><text x=\"160\" y=\"96\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#50494B\" text-anchor=\"middle\">ramp</text></svg></span><p>Hur många grader är vinkeln \\(v\\) mellan rampen och marken?</p>",
+    "t": "<p>En trappa stiger 3 m på 4 m horisontellt.</p><span class=\"fig smal\"><svg width=\"400\" height=\"210\" viewBox=\"0 0 400 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Trappa som stiger 3 m på 4 m horisontellt, vinkeln v vid marken\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"30\" y1=\"170\" x2=\"370\" y2=\"170\" stroke=\"#2B2527\" stroke-width=\"2\"/><polygon points=\"60,170 300,170 300,50\" fill=\"#F7F5F3\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"287,170 287,157 300,157\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.5\"/><path d=\"M 105,170 A 45 45 0 0 0 100.2,149.9\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"112\" y=\"162\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"18\" fill=\"#B43123\">v</text><text x=\"180\" y=\"192\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#2B2527\" text-anchor=\"middle\">4 m</text><text x=\"312\" y=\"116\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#2B2527\">3 m</text><text x=\"160\" y=\"96\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#50494B\" text-anchor=\"middle\">trappa</text></svg></span><p>Hur många grader är vinkeln \\(v\\) mellan trappan och det vågräta?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Stigningen är motstående katet och 4 m är närliggande, alltså</p><div class=\"facit-matte\">\\[\\tan v=3/4=0{,}75\\].</div></div></li><li><div class=\"facit-matte\">\\[v=\\tan^{-1}(0,75)\\approx36{,}9^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36{,}9^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{3}{4}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}75\\approx36{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 36,9°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 36.9,
-    "tolerans": 0.1,
+    "rättSvar": 36.86989764584402,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -80895,7 +80895,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.04",
@@ -81335,13 +81338,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett symmetriskt tak är 14 m brett och stiger 2,6 m från takfot till nock. Bestäm takets lutningsvinkel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva takbredden är den vågräta kateten</p><div class=\"facit-matte\">\\[\\frac{14}{2}=7\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{2{,}6}{7}\\approx20{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20{,}4^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva taket är en rätvinklig triangel</p><p>Den vågräta kateten är halva bredden.</p><div class=\"facit-matte\">\\[\\frac{14}{2}=7\\]</div></li><li><p class=\"facit-rubrik\">Höjden och halva bredden är kateter: \\(\\tan v=\\frac{2{,}6}{7}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{2{,}6}{7}\\approx20{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 20,4°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 20.4,
-    "tolerans": 0.1,
+    "rättSvar": 20.37643521383639,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -81352,7 +81355,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.16",
@@ -81365,24 +81371,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>För en spetsig vinkel \\(v\\) gäller att \\(\\cos v=0{,}642\\). Hur många grader är \\(v\\)?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Använd invers cosinus eftersom cosinusvärdet är givet:</p><div class=\"facit-matte\">\\[v=\\cos^{-1}(0,642)\\approx50{,}1^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(50{,}1^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers cosinus går från cosinusvärdet till vinkeln: \\(v=\\cos^{-1}0{,}642\\)</p><div class=\"facit-matte\">\\[v\\approx50{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 50,1°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "50.1",
-    "tolerans": 0.1,
+    "rättSvar": 50.058883358748595,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>När cosinusvärdet är känt får du vinkeln med invers cosinus.</p>",
+    "ledtrad": "<p>Cosinusvärdet är känt. Vilken knapp går baklänges från cosinusvärdet till vinkeln?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.17",
@@ -82121,20 +82130,20 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En 230 cm hög garderob står vinkelrätt mot golvet. Garderobens bakre nederkant står mot väggen, men väggen lutar bakåt. Därför är det en springa på 3,2 cm mellan garderobens bakre överkant och väggen.</p><span class=\"fig smal\"><svg width=\"400\" height=\"250\" viewBox=\"0 0 400 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Lodrät garderob mot en vägg som lutar bakåt, springa 3,2 cm upptill, vinkeln v mellan vägg och golv\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"30\" y1=\"210\" x2=\"370\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"150\" y1=\"210\" x2=\"115\" y2=\"50\" stroke=\"#2B2527\" stroke-width=\"5\"/><text x=\"70\" y=\"120\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#50494B\">vägg</text><rect x=\"150\" y=\"55\" width=\"95\" height=\"155\" fill=\"#F3E3DF\" stroke=\"#B43123\" stroke-width=\"2.5\"/><text x=\"197\" y=\"140\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#7A2318\" text-anchor=\"middle\">garderob</text><line x1=\"116.1\" y1=\"55\" x2=\"150\" y2=\"55\" stroke=\"#315F91\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"140\" y=\"38\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" text-anchor=\"middle\">3,2 cm</text><line x1=\"262\" y1=\"55\" x2=\"262\" y2=\"210\" stroke=\"#315F91\" stroke-width=\"1.5\"/><line x1=\"256\" y1=\"55\" x2=\"268\" y2=\"55\" stroke=\"#315F91\" stroke-width=\"1.5\"/><line x1=\"256\" y1=\"210\" x2=\"268\" y2=\"210\" stroke=\"#315F91\" stroke-width=\"1.5\"/><text x=\"272\" y=\"137\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\">230 cm</text><path d=\"M 178,210 A 28 28 0 0 0 144.0,182.6\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"170\" y=\"196\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"17\" fill=\"#2B2527\">v</text><text x=\"200\" y=\"236\" font-family=\"Arial,sans-serif\" font-size=\"12\" fill=\"#50494B\" text-anchor=\"middle\">Figuren är inte skalenlig – väggens lutning är kraftigt överdriven.</text></svg></span><p>a) Hur många grader lutar väggen jämfört med lodlinjen?</p><p>b) Hur stor är vinkeln \\(v\\) mellan väggen och golvet i figuren?</p>",
+    "t": "<p>En 210 cm hög bokhylla står vinkelrätt mot golvet. Bokhyllans bakre nederkant står mot väggen, men väggen lutar bakåt. Därför är det en springa på 2,5 cm mellan bokhyllans bakre överkant och väggen.</p><span class=\"fig smal\"><svg width=\"400\" height=\"250\" viewBox=\"0 0 400 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Lodrät bokhylla mot en vägg som lutar bakåt, springa 2,5 cm upptill, vinkeln v mellan vägg och golv\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"30\" y1=\"210\" x2=\"370\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"150\" y1=\"210\" x2=\"115\" y2=\"50\" stroke=\"#2B2527\" stroke-width=\"5\"/><text x=\"70\" y=\"120\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#50494B\">vägg</text><rect x=\"150\" y=\"55\" width=\"95\" height=\"155\" fill=\"#F3E3DF\" stroke=\"#B43123\" stroke-width=\"2.5\"/><text x=\"197\" y=\"140\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#7A2318\" text-anchor=\"middle\">bokhylla</text><line x1=\"116.1\" y1=\"55\" x2=\"150\" y2=\"55\" stroke=\"#315F91\" stroke-width=\"1.5\" stroke-dasharray=\"4 3\"/><text x=\"140\" y=\"38\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" text-anchor=\"middle\">2,5 cm</text><line x1=\"262\" y1=\"55\" x2=\"262\" y2=\"210\" stroke=\"#315F91\" stroke-width=\"1.5\"/><line x1=\"256\" y1=\"55\" x2=\"268\" y2=\"55\" stroke=\"#315F91\" stroke-width=\"1.5\"/><line x1=\"256\" y1=\"210\" x2=\"268\" y2=\"210\" stroke=\"#315F91\" stroke-width=\"1.5\"/><text x=\"272\" y=\"137\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\">210 cm</text><path d=\"M 178,210 A 28 28 0 0 0 144.0,182.6\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"170\" y=\"196\" font-family=\"Georgia,serif\" font-style=\"italic\" font-size=\"17\" fill=\"#2B2527\">v</text><text x=\"200\" y=\"236\" font-family=\"Arial,sans-serif\" font-size=\"12\" fill=\"#50494B\" text-anchor=\"middle\">Figuren är inte skalenlig – väggens lutning är kraftigt överdriven.</text></svg></span><p>a) Hur många grader lutar väggen jämfört med lodlinjen?</p><p>b) Hur stor är vinkeln \\(v\\) mellan väggen och golvet i figuren?</p>",
     "kgInstruktion": "Avrunda båda vinklarna till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Garderobens höjd 230 cm och springan 3,2 cm är kateter i en rätvinklig triangel, där springan står mot väggens lutningsvinkel \\(\\delta\\): \\(\\tan\\delta=\\dfrac{3{,}2}{230}\\), så \\(\\delta\\approx0{,}8^\\circ\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Väggen lutar bort från golvet på garderobens sida, så</p><div class=\"facit-matte\">\\[v=90^\\circ+0{,}8^\\circ=90{,}8^\\circ\\].</div></div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(0{,}8^\\circ\\) b) \\(90{,}8^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bokhyllans höjd och springan är kateter i en smal rätvinklig triangel</p><p>Springan på 2,5 cm ligger mitt emot väggens lutningsvinkel δ mot lodlinjen.</p></li><li><p class=\"facit-rubrik\">a) Båda kateterna är kända: \\(\\tan\\delta=\\frac{2{,}5}{210}\\)</p><div class=\"facit-matte\">\\[\\delta=\\tan^{-1}\\frac{2{,}5}{210}\\approx0{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">b) Väggen lutar bort från bokhyllan</p><div class=\"facit-matte\">\\[v=90^\\circ+0{,}7^\\circ=90{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) Cirka 0,7° b) Cirka 90,7°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.8,
-      90.8
+      0.6820603931726519,
+      90.68206039317265
     ],
     "tolerans": [
       0.05,
-      0.05
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -82151,7 +82160,16 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "°",
+      "°"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.38",
@@ -82735,13 +82753,13 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Hypotenusan i en rätvinklig triangel är 10 längdenheter. Kateten mitt emot vinkeln \\(v\\) är 6 längdenheter. Hur stor är \\(v\\) i grader?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Här gäller</p><div class=\"facit-matte\">\\[\\sin v=6/10=0{,}60\\].</div></div></li><li><div class=\"facit-matte\">\\[v=\\sin^{-1}(0,60)\\approx36{,}9^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36{,}9^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kateten mitt emot v och hypotenusan: \\(\\sin v=\\frac{6}{10}\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}0{,}6\\approx36{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 36,9°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 36.9,
-    "tolerans": 0.1,
+    "rättSvar": 36.86989764584402,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -82752,7 +82770,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.52",
@@ -82764,13 +82785,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En rektangulär skiva är 2,8 m lång och 1,9 m hög. Bestäm vinkeln mellan diagonalen och den långa sidan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1{,}9}{2{,}8}\\approx34{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(34{,}2^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen delar skivan i två rätvinkliga trianglar</p><p>Kateterna är skivans sidor, 2,8 m och 1,9 m.</p></li><li><p class=\"facit-rubrik\">Vinkeln ligger vid den långa sidan, så 1,9 m ligger mitt emot: \\(\\tan v=\\frac{1{,}9}{2{,}8}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1{,}9}{2{,}8}\\approx34{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 34,2°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 34.2,
-    "tolerans": 0.1,
+    "rättSvar": 34.15969454566944,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -82781,7 +82802,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.53",
@@ -82794,24 +82818,27 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>Vilken spetsig vinkel har cosinusvärdet 0,615?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur cosinusvärdet: \\(v=\\cos^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}0{,}615\\approx52{,}0^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(52{,}0^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers cosinus: \\(v=\\cos^{-1}0{,}615\\)</p><div class=\"facit-matte\">\\[v\\approx52{,}0^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(\\cos52{,}0^\\circ\\approx0{,}616\\), nära 0,615.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 52,0°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 52,
-    "tolerans": 0.1,
+    "rättSvar": 52.04807971075356,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>När \\(\\cos v\\) är känt får du vinkeln med invers cosinus.</p>",
+    "ledtrad": "<p>Tryck \\(\\cos^{-1}\\) och sedan 0,615. Kontrollera att räknaren räknar i grader.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.54",
@@ -82823,13 +82850,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En vägskylt anger 8,5 % lutning. Hur många grader motsvarar det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>8,5 % lutning betyder</p><div class=\"facit-matte\">\\[\\tan v=0{,}085\\].</div></div></li><li><div class=\"facit-matte\">\\[v=\\tan^{-1}(0,085)\\approx4{,}9^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(4{,}9^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är höjden genom den vågräta sträckan: \\(\\tan v=0{,}085\\)</p><p>8,5 % betyder 8,5 m upp på 100 m vågrätt.</p></li><li><p class=\"facit-rubrik\">Invers tangens</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}085\\approx4{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,9°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 4.9,
-    "tolerans": 0.1,
+    "rättSvar": 4.858462919034287,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp"
@@ -82840,7 +82867,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.55",
@@ -82852,13 +82882,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En 7,5 m lång vajer är spänd mellan två fästen. Det ena fästet sitter 4,2 m högre än det andra. Vilken vinkel bildar vajern med horisontalplanet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur sinusvärdet: \\(v=\\sin^{-1}(\\ldots)\\)</p><p>Vajern är hypotenusa och höjdskillnaden motstående katet.</p><div class=\"facit-matte\">\\[v=\\sin^{-1}\\frac{4{,}2}{7{,}5}\\approx34{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(34{,}1^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vajern är hypotenusan och höjdskillnaden ligger mitt emot vinkeln: \\(\\sin v=\\frac{4{,}2}{7{,}5}\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}\\frac{4{,}2}{7{,}5}\\approx34{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 34,1°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 34.1,
-    "tolerans": 0.1,
+    "rättSvar": 34.05579774256791,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -82869,7 +82899,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.56",
@@ -82882,13 +82915,13 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>En väg stiger 6 m på en horisontell sträcka av 100 m. Lutningen är alltså 6 %. Hur många grader lutar vägen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>6 % lutning betyder</p><div class=\"facit-matte\">\\[\\tan v=6/100=0{,}06\\].</div></div></li><li><div class=\"facit-matte\">\\[v=\\tan^{-1}(0,06)\\approx3{,}43^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(3{,}4^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{6}{100}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}06\\approx3{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför procent och grader</p><p>6 % lutning är bara 3,4°. Lutning i procent och vinkel i grader är olika mått.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 3,4°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 3.43,
-    "tolerans": 0.05,
+    "rättSvar": 3.433630362450522,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp"
@@ -82899,7 +82932,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.57",
@@ -82910,25 +82946,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en rätvinklig triangel gäller \\(\\sin v=0{,}60\\). Bestäm \\(v\\) i grader.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur sinusvärdet: \\(v=\\sin^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}0{,}60\\approx36{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36{,}9^\\circ\\)</p></div>",
+    "t": "<p>En rulltrappa är byggd så att du stiger 0,50 m för varje meter du åker längs trappan. Vilken vinkel bildar rulltrappan med det vågräta?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Trappan är hypotenusan och höjden ligger mitt emot vinkeln: \\(\\sin v=\\frac{0{,}50}{1}\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}0{,}50=30^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 36.9,
-    "tolerans": 0.1,
+    "rättSvar": 30,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Vinkeln fås genom att använda invers sinus på 0,60.</p>",
+    "ledtrad": "<p>Rita en rätvinklig triangel där rulltrappan är 1 m lång. Hur högt kommer du?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.58",
@@ -82940,20 +82979,20 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><p>a) En väg lutar 5 %. Hur många grader motsvarar det?<br>b) En mycket brant skidbacke lutar 47 grader. Hur många procents lutning motsvarar det?<br>c) En ramp lutar 12 %. Hur många grader är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Lutningen i procent är \\(\\tan v\\) uttryckt i procent, eftersom \\(\\tan v=\\frac{\\text{höjd}}{\\text{horisontellt}}\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\tan v=0{,}05\\Rightarrow v=\\tan^{-1}(0{,}05)\\approx\\)<strong>\\(2{,}9^\\circ\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\tan47^\\circ\\approx1{,}072\\), alltså <strong>ungefär 107 %</strong>.</p></li><li><p>Att lutningen överstiger 100 % betyder att backen faller mer än den går framåt</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v=\\tan^{-1}(0{,}12)\\approx\\)<strong>\\(6{,}8^\\circ\\)</strong></p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m vågrätt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter vågrätt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m vågrätt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div></div></div></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      2.9,
-      107,
-      6.8
+      2.862405226111748,
+      107.23687100246826,
+      6.84277341263094
     ],
     "tolerans": [
-      0.05,
-      1,
-      0.05
+      1e-09,
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -82961,9 +83000,9 @@ window.BANKMA1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarFormat": [
-      "grader",
-      "procent",
-      "grader"
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
@@ -82971,16 +83010,16 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><div class=\"spel-en-del\">En väg lutar 5 %. Hur många grader motsvarar det?</div>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först upp rätt samband för sinus, cosinus eller tangens.</p></li><li><p>När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\),</p></li><li><p>\\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p></li><li><p>Lutningen i procent är \\(\\tan v\\) uttryckt i procent, eftersom \\(\\tan v=\\frac{\\text{höjd}}{\\text{horisontellt}}\\).</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tan v=0{,}05\\Rightarrow v=\\tan^{-1}(0{,}05)\\approx\\)<strong>\\(2{,}9^\\circ\\)</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp rätt samband för sinus, cosinus eller tangens. När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\), \\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 % betyder 5 m upp på 100 m vågrätt: \\(\\tan v=0{,}05\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}05\\approx2{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,9°</p></div>",
+        "ledtrad": "<p>Skriv 5 % som en kvot mellan höjd och vågrät sträcka.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><div class=\"spel-en-del\">En mycket brant skidbacke lutar 47 grader. Hur många procents lutning motsvarar det?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först upp rätt samband för sinus, cosinus eller tangens.</p></li><li><p>När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\),</p></li><li><p>\\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p></li><li><p>Lutningen i procent är \\(\\tan v\\) uttryckt i procent, eftersom \\(\\tan v=\\frac{\\text{höjd}}{\\text{horisontellt}}\\).</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tan47^\\circ\\approx1{,}072\\), alltså <strong>ungefär 107 %</strong>. Att lutningen överstiger 100 % betyder att backen faller mer än den går framåt</p></div></div>",
-        "ledtrad": "<p>Skriv först upp rätt samband för sinus, cosinus eller tangens. När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\), \\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen i procent är tangens för vinkeln: \\(\\tan47^\\circ\\approx1{,}072\\)</p><p>Backen stiger 1,072 m för varje meter vågrätt, alltså 107 m på 100 m.</p><div class=\"facit-matte\">\\[1{,}072=107\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Mer än 100 %</p><p>100 % lutning är 45°. En backe som är brantare än 45° lutar mer än 100 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 107 %</p></div>",
+        "ledtrad": "<p>Här är vinkeln given. Räkna ut tangens för vinkeln och skriv kvoten i procent.</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
@@ -82988,8 +83027,8 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>En vägskylt som visar 7 % betyder att höjdskillnaden är 7 m för varje 100 m i horisontell riktning.</p><div class=\"spel-en-del\">En ramp lutar 12 %. Hur många grader är det?</div>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först upp rätt samband för sinus, cosinus eller tangens.</p></li><li><p>När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\),</p></li><li><p>\\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p></li><li><p>Lutningen i procent är \\(\\tan v\\) uttryckt i procent, eftersom \\(\\tan v=\\frac{\\text{höjd}}{\\text{horisontellt}}\\).</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=\\tan^{-1}(0{,}12)\\approx\\)<strong>\\(6{,}8^\\circ\\)</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp rätt samband för sinus, cosinus eller tangens. När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\), \\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 % betyder 12 m upp på 100 m vågrätt: \\(\\tan v=0{,}12\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}12\\approx6{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,8°</p></div>",
+        "ledtrad": "<p>Skriv 12 % som ett tangensvärde och använd invers tangens.</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -83000,7 +83039,13 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": [
+      "°",
+      "%",
+      "°"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.59",
@@ -83012,7 +83057,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken räknarfunktion används för att bestämma en spetsig vinkel \\(v\\) när \\(\\tan v=0{,}75\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För att gå från ett tangentvärde till vinkeln används invers tangens.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(\\tan^{-1}(0,75)\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå baklänges från tangensvärdet till vinkeln med invers tangens</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}75\\approx36{,}9^\\circ\\]</div></li><li><p class=\"facit-rubrik\">\\(\\tan(0{,}75)\\) ger något annat</p><p>\\(\\tan(0{,}75)\\) är tangens för vinkeln 0,75°, inte vinkeln vars tangens är 0,75.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tan^{-1}(0{,}75)\\)</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
@@ -83030,7 +83075,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
     ],
-    "alternativ": [{"txt": "\\(\\tan(0,75)\\)", "ratt": false, "kommentar": "tan(0,75) räknar ut tangens för vinkeln 0,75°, inte vinkeln."}, {"txt": "\\(\\tan^{-1}(0,75)\\)", "ratt": true}, {"txt": "\\(1/\\tan(0,75)\\)", "ratt": false, "kommentar": "Det ger inte vinkeln."}, {"txt": "\\(\\cos^{-1}(0,75)\\)", "ratt": false, "kommentar": "Det är tangens som är 0,75, inte cosinus."}]
+    "alternativ": [
+      {
+        "txt": "\\(\\tan(0,75)\\)",
+        "ratt": false,
+        "kommentar": "tan(0,75) räknar ut tangens för vinkeln 0,75°, inte vinkeln."
+      },
+      {
+        "txt": "\\(\\tan^{-1}(0,75)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(1/\\tan(0,75)\\)",
+        "ratt": false,
+        "kommentar": "Det ger inte vinkeln."
+      },
+      {
+        "txt": "\\(\\cos^{-1}(0,75)\\)",
+        "ratt": false,
+        "kommentar": "Det är tangens som är 0,75, inte cosinus."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.60",
@@ -83042,18 +83108,18 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I en rätvinklig triangel är hypotenusan 1,4 gånger så lång som en av kateterna. Bestäm triangelns två spetsiga vinklar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För vinkeln intill kateten gäller \\(\\cos v=\\frac{1}{1{,}4}\\), alltså \\(v\\approx44{,}4°\\).</p></li><li><p>Den andra spetsiga vinkeln är <strong>45,6°</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj kateten som längdenhet</p><p>Kalla kateten 1. Då är hypotenusan 1,4.</p></li><li><p class=\"facit-rubrik\">Vinkeln intill kateten: \\(\\cos v=\\frac{1}{1{,}4}\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}\\frac{1}{1{,}4}\\approx44{,}4^\\circ\\]</div></li><li><p class=\"facit-rubrik\">De spetsiga vinklarna är tillsammans 90°</p><div class=\"facit-matte\">\\[90^\\circ-44{,}4^\\circ=45{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 44,4° och 45,6°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      44.4,
-      45.6
+      44.415308597192976,
+      45.584691402807024
     ],
     "tolerans": [
-      0.1,
-      0.1
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -83070,7 +83136,16 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "°",
+      "°"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.61",
@@ -85458,13 +85533,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En gångväg stiger 1,4 m på 9,0 m horisontellt. Bestäm lutningsvinkeln.</p><span class=\"fig smal\"><svg width=\"430\" height=\"136\" viewBox=\"0 0 430 136\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rätvinklig triangel med utsatta mått\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"134\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"46.0,90.5 332.0,90.5 332.0,46.0\" fill=\"#F7F5F3\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"319.0,90.5 319.0,77.5 332.0,77.5\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"189.0\" y=\"111.5\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">9,0 m</text><text x=\"342.0\" y=\"73.2\" font-family=\"sans-serif\" font-size=\"13\">1,4 m</text><path d=\"M 72.0 90.5 A 26 26 0 0 0 71.7 86.5\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"79.0\" y=\"69.7\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">v</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1,4 m är höjdskillnaden och 9,0 m den horisontella sträckan:</p><div class=\"facit-matte\">\\[\\tan v=1{,}4/9{,}0\\Rightarrow v=\\tan^{-1}(1,4/9,0)\\approx8{,}8^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(8{,}8^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjdökningen och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1{,}4}{9{,}0}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1{,}4}{9{,}0}\\approx8{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,8°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 8.8,
-    "tolerans": 0.1,
+    "rättSvar": 8.841814560191672,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -85475,7 +85550,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.116",
@@ -85488,7 +85566,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>Vilka uträkningar ger vinkeln \\(v\\) i figuren?</p><span class=\"fig smal\"><svg width=\"430\" height=\"262\" viewBox=\"0 0 430 262\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rätvinklig triangel med utsatta mått\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"260\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"46.0,216.0 272.7,216.0 272.7,46.0\" fill=\"#F7F5F3\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"259.7,216.0 259.7,203.0 272.7,203.0\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"159.3\" y=\"237.0\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">8,0 cm</text><text x=\"282.7\" y=\"136.0\" font-family=\"sans-serif\" font-size=\"13\">6,0 cm</text><text x=\"135.5\" y=\"114.6\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"13\">10,0 cm</text><path d=\"M 72.0 216.0 A 26 26 0 0 0 66.8 200.4\" fill=\"none\" stroke=\"#50494B\" stroke-width=\"1.6\"/><text x=\"81.0\" y=\"208.0\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">v</text></svg></span>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sett från \\(v\\) är motstående katet 6,0 cm, närliggande katet 8,0 cm och hypotenusan 10,0 cm.</p></li><li><div class=\"facit-matte\">\\[\\sin v=6/10\\],</div></li><li><p>\\(\\cos v=8/10\\) och \\(\\tan v=6/8\\).</p></li><li><p>För att få själva vinkeln används arcusfunktionerna.</p></li><li><p>Därför ger \\(\\sin^{-1}(6{,}0/10{,}0)\\),</p></li><li><p>\\(\\cos^{-1}(8{,}0/10{,}0)\\) och \\(\\tan^{-1}(6{,}0/8{,}0)\\) vinkeln \\(v\\).</p></li><li><p>\\(\\sin(6{,}0/10{,}0)\\) ger bara ett sinusvärde, \\(\\tan^{-1}(8{,}0/6{,}0)\\) ger den andra spetsiga vinkeln och \\(\\cos^{-1}(6{,}0/8{,}0)\\) jämför fel sidor.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna sett från v</p><p>Kateten 6,0 cm ligger mitt emot v, kateten 8,0 cm intill v och 10,0 cm är hypotenusan.</p></li><li><p class=\"facit-rubrik\">Tre kvoter med rätt sidor</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\sin v=\\frac{6{,}0}{10{,}0}\\\\&\\cos v=\\frac{8{,}0}{10{,}0}\\\\&\\tan v=\\frac{6{,}0}{8{,}0}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Arcusfunktionerna ger vinkeln</p><p>Därför ger \\(\\sin^{-1}(6{,}0/10{,}0)\\), \\(\\cos^{-1}(8{,}0/10{,}0)\\) och \\(\\tan^{-1}(6{,}0/8{,}0)\\) samma vinkel, cirka 36,9°. \\(\\sin(6{,}0/10{,}0)\\) ger ett sinusvärde, inte en vinkel, och \\(\\tan^{-1}(8{,}0/6{,}0)\\) ger den andra spetsiga vinkeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\sin^{-1}(6{,}0/10{,}0)\\), \\(\\cos^{-1}(8{,}0/10{,}0)\\) och \\(\\tan^{-1}(6{,}0/8{,}0)\\)</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
@@ -85537,7 +85615,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.117",
@@ -85549,13 +85628,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>I en rätvinklig triangel är kateterna 7 cm och 11 cm långa. Hur stor är vinkeln mellan hypotenusan och kateten som är 11 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För vinkeln mellan den närliggande kateten och hypotenusan gäller</p><div class=\"facit-matte\">\\[\\tan v=7/11\\].</div></div></li><li><div class=\"facit-matte\">\\[v=\\tan^{-1}(7/11)\\approx32{,}5^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(32{,}5^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ligger vid kateten 11 cm</p><p>Då ligger kateten 7 cm mitt emot vinkeln.</p></li><li><p class=\"facit-rubrik\">Båda kateterna är kända: \\(\\tan v=\\frac{7}{11}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{7}{11}\\approx32{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32,5°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "32.5",
-    "tolerans": 0.1,
+    "rättSvar": 32.47119229084849,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -85566,7 +85645,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.118",
@@ -88050,20 +88132,20 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Hur många grader är den spetsiga vinkeln \\(v\\)?</p><p>a) \\(\\sin v=0{,}60\\)<br>b) \\(\\cos v=0{,}80\\)<br>c) \\(\\tan v=1{,}5\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Använd arcusfunktionerna, på räknaren ofta märkta sin⁻¹, cos⁻¹ och tan⁻¹.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v=\\sin^{-1}(0{,}60)\\approx\\)<strong>\\(36{,}9^\\circ\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v=\\cos^{-1}(0{,}80)\\approx\\)<strong>\\(36{,}9^\\circ\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(v=\\tan^{-1}(1{,}5)\\approx\\)<strong>\\(56{,}3^\\circ\\)</strong></p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers sinus: \\(v=\\sin^{-1}0{,}60\\)</p><div class=\"facit-matte\">\\[v\\approx36{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 36,9°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers cosinus: \\(v=\\cos^{-1}0{,}80\\)</p><div class=\"facit-matte\">\\[v\\approx36{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 36,9°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers tangens: \\(v=\\tan^{-1}1{,}5\\)</p><div class=\"facit-matte\">\\[v\\approx56{,}3^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 56,3°</p></div></div></div></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      36.9,
-      36.9,
-      56.3
+      36.86989764584402,
+      36.86989764584401,
+      56.309932474020215
     ],
     "tolerans": [
-      0.05,
-      0.05,
-      0.05
+      1e-09,
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -88076,8 +88158,8 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Hur många grader är den spetsiga vinkeln \\(v\\)?</p><div class=\"spel-en-del\">\\(\\sin v=0{,}60\\)</div>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först upp rätt samband för sinus, cosinus eller tangens.</p></li><li><p>När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\),</p></li><li><p>\\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p></li><li><p>Använd arcusfunktionerna, på räknaren ofta märkta sin⁻¹, cos⁻¹ och tan⁻¹.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=\\sin^{-1}(0{,}60)\\approx\\)<strong>\\(36{,}9^\\circ\\)</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp rätt samband för sinus, cosinus eller tangens. När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\), \\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers sinus: \\(v=\\sin^{-1}0{,}60\\)</p><div class=\"facit-matte\">\\[v\\approx36{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 36,9°</p></div>",
+        "ledtrad": "<p>Sinusvärdet är känt. Använd \\(\\sin^{-1}\\).</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
@@ -88085,8 +88167,8 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Hur många grader är den spetsiga vinkeln \\(v\\)?</p><div class=\"spel-en-del\">\\(\\cos v=0{,}80\\)</div>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först upp rätt samband för sinus, cosinus eller tangens.</p></li><li><p>När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\),</p></li><li><p>\\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p></li><li><p>Använd arcusfunktionerna, på räknaren ofta märkta sin⁻¹, cos⁻¹ och tan⁻¹.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=\\cos^{-1}(0{,}80)\\approx\\)<strong>\\(36{,}9^\\circ\\)</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp rätt samband för sinus, cosinus eller tangens. När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\), \\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers cosinus: \\(v=\\cos^{-1}0{,}80\\)</p><div class=\"facit-matte\">\\[v\\approx36{,}9^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 36,9°</p></div>",
+        "ledtrad": "<p>Cosinusvärdet är känt. Använd \\(\\cos^{-1}\\).</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
@@ -88094,8 +88176,8 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Hur många grader är den spetsiga vinkeln \\(v\\)?</p><div class=\"spel-en-del\">\\(\\tan v=1{,}5\\)</div>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Skriv först upp rätt samband för sinus, cosinus eller tangens.</p></li><li><p>När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\),</p></li><li><p>\\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p></li><li><p>Använd arcusfunktionerna, på räknaren ofta märkta sin⁻¹, cos⁻¹ och tan⁻¹.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(v=\\tan^{-1}(1{,}5)\\approx\\)<strong>\\(56{,}3^\\circ\\)</strong></p></div></div>",
-        "ledtrad": "<p>Skriv först upp rätt samband för sinus, cosinus eller tangens. När du ska bestämma vinkeln använder du motsvarande arcusfunktion; på räknaren skrivs den ofta \\(\\sin^{-1}\\), \\(\\cos^{-1}\\) eller \\(\\tan^{-1}\\).</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers tangens: \\(v=\\tan^{-1}1{,}5\\)</p><div class=\"facit-matte\">\\[v\\approx56{,}3^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 56,3°</p></div>",
+        "ledtrad": "<p>Tangensvärdet är känt. Är vinkeln större eller mindre än 45°?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -88106,7 +88188,18 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": [
+      "numeriskt",
+      "numeriskt",
+      "numeriskt"
+    ],
+    "svarEnhet": [
+      "°",
+      "°",
+      "°"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.173",
@@ -88321,26 +88414,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hypotenusan i en rätvinklig triangel är 10 längdenheter. Kateten intill vinkeln \\(v\\) är 8 längdenheter. Hur stor är \\(v\\) i grader?</p>",
+    "t": "<p>I en rätvinklig triangel är kateten intill vinkeln \\(v\\) 7,0 cm och hypotenusan 10 cm. Hur stor är \\(v\\)?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Här är 8 närliggande katet och 10 hypotenusan, alltså</p><div class=\"facit-matte\">\\[\\cos v=8/10=0{,}80\\].</div></div></li><li><div class=\"facit-matte\">\\[v=\\cos^{-1}(0,80)\\approx36{,}9^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36{,}9^\\circ\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kateten intill v och hypotenusan: \\(\\cos v=\\frac{7{,}0}{10}\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}0{,}70\\approx45{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 45,6°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 36.9,
-    "tolerans": 0.1,
+    "rättSvar": 45.5729959991943,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>8/10 är närliggande katet dividerad med hypotenusan, alltså ett cosinusvärde.</p>",
+    "ledtrad": "<p>Den kända kateten ligger intill v. Vilket samband har den och hypotenusan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.179",
@@ -91700,25 +91796,27 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För vilken spetsig vinkel \\(v\\) gäller \\(\\sin v=0{,}5\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur sinusvärdet: \\(v=\\sin^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}0{,}5=30^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers sinus: \\(v=\\sin^{-1}0{,}5\\)</p><div class=\"facit-matte\">\\[v=30^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med en halv liksidig triangel</p><p>Kateten mitt emot 30° är hälften så lång som hypotenusan, så sinus för 30° är 0,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 30,
-    "tolerans": 0.06,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Vilken knapp på räknaren ger vinkeln när sin-värdet är känt?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Vilken vinkel har en motstående katet som är hälften så lång som hypotenusan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.429",
@@ -91730,25 +91828,27 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en rätvinklig triangel är \\(\\cos v=0{,}5\\). Hur stor är vinkeln \\(v\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur cosinusvärdet: \\(v=\\cos^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}0{,}5=60^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers cosinus: \\(v=\\cos^{-1}0{,}5\\)</p><div class=\"facit-matte\">\\[v=60^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med en halv liksidig triangel</p><p>Höjden delar basen mitt itu. Kateten intill 60° är då hälften av hypotenusan, så cosinus för 60° är 0,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 60,
-    "tolerans": 0.06,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
+    "svarFormat": "numeriskt",
     "ledtrad": "<p>Tänk på en liksidig triangel som delas mitt itu. För vilken vinkel är den närliggande kateten hälften så lång som hypotenusan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.430",
@@ -91760,25 +91860,27 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>För en spetsig vinkel \\(v\\) gäller \\(\\tan v=1\\). Hur många grader är \\(v\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}1=45^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers tangens: \\(v=\\tan^{-1}1\\)</p><div class=\"facit-matte\">\\[v=45^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: lika långa kateter</p><p>När tangens är 1 är kateterna lika långa. Triangeln är likbent, och båda spetsiga vinklarna är 45°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 45°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 45,
-    "tolerans": 0.06,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Vilken knapp på räknaren ger vinkeln när tan-värdet är känt?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>När tan v = 1 är kateterna lika långa. Vad betyder det för vinklarna?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.431",
@@ -91791,25 +91893,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En spetsig vinkel \\(v\\) har sinusvärdet 0,8. Beräkna \\(v\\) i grader.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur sinusvärdet: \\(v=\\sin^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}0{,}8\\approx53{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(53{,}1^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers sinus: \\(v=\\sin^{-1}0{,}8\\)</p><div class=\"facit-matte\">\\[v\\approx53{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 53,1°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 53.1,
-    "tolerans": 0.06,
+    "rättSvar": 53.13010235415599,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Vilken knapp på räknaren ger vinkeln när sin-värdet är känt?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Använd \\(\\sin^{-1}\\). Kontrollera att räknaren räknar i grader.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.432",
@@ -91822,25 +91926,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>För en spetsig vinkel \\(v\\) gäller \\(\\cos v=0{,}25\\). Hur stor är \\(v\\) i grader?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur cosinusvärdet: \\(v=\\cos^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}0{,}25\\approx75{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(75{,}5^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers cosinus: \\(v=\\cos^{-1}0{,}25\\)</p><div class=\"facit-matte\">\\[v\\approx75{,}5^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Ett litet cosinusvärde betyder att kateten intill v är kort jämfört med hypotenusan. Då är vinkeln stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 75,5°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 75.5,
-    "tolerans": 0.06,
+    "rättSvar": 75.52248781407008,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Vilken knapp på räknaren ger vinkeln när cos-värdet är känt?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Cosinusvärdet 0,25 är litet. Blir vinkeln stor eller liten?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.433",
@@ -91853,25 +91959,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Hur många grader är den spetsiga vinkeln \\(v\\) om \\(\\tan v=2{,}5\\)?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}2{,}5\\approx68{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(68{,}2^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers tangens: \\(v=\\tan^{-1}2{,}5\\)</p><div class=\"facit-matte\">\\[v\\approx68{,}2^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Tangensvärdet är större än 1, så kateten mitt emot v är längre än kateten intill. Då är vinkeln större än 45°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 68,2°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 68.2,
-    "tolerans": 0.06,
+    "rättSvar": 68.19859051364818,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Vilken knapp på räknaren ger vinkeln när tan-värdet är känt?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Tangensvärdet är större än 1. Är vinkeln större eller mindre än 45°?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.434",
@@ -91884,25 +91992,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>För en spetsig vinkel \\(v\\) gäller \\(\\sin v=0{,}35\\). Hur många grader är \\(v\\)?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur sinusvärdet: \\(v=\\sin^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}0{,}35\\approx20{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20{,}5^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers sinus: \\(v=\\sin^{-1}0{,}35\\)</p><div class=\"facit-matte\">\\[v\\approx20{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 20,5°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 20.5,
-    "tolerans": 0.06,
+    "rättSvar": 20.487315114722662,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Vilken knapp på räknaren ger vinkeln när sin-värdet är känt?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Använd den inversa funktionen till sinus.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.435",
@@ -91915,25 +92025,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilken spetsig vinkel har tangensvärdet 0,6?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}6\\approx31{,}0^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(31{,}0^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers tangens: \\(v=\\tan^{-1}0{,}6\\)</p><div class=\"facit-matte\">\\[v\\approx31{,}0^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 31,0°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 31,
-    "tolerans": 0.06,
+    "rättSvar": 30.96375653207352,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Vilken knapp på räknaren ger vinkeln när tan-värdet är känt?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Tangensvärdet 0,6 är mindre än 1, så vinkeln är mindre än 45°. Använd \\(\\tan^{-1}\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.436",
@@ -91946,25 +92058,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Hur många grader är vinkeln \\(v\\) i triangeln?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">5 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">13 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sett från v är de kända sidorna motstående katet och hypotenusan.</p></li><li><div class=\"facit-matte\">\\[\\sin v=\\frac{5}{13}\\].</div></li><li><div class=\"facit-matte\">\\[v=\\sin^{-1}\\left(\\frac{5}{13}\\right)\\approx22{,}6^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>22,6°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan 13 cm och kateten mitt emot v: \\(\\sin v=\\frac{5}{13}\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}\\frac{5}{13}\\approx22{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 22,6°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 22.6,
-    "tolerans": 0.06,
+    "rättSvar": 22.61986494804043,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Namnge de kända sidorna sett från vinkeln v. Vilket samband innehåller båda?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Sidan 13 cm är hypotenusan. Var ligger 5 cm sett från v?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.437",
@@ -91975,27 +92089,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur många grader är vinkeln \\(v\\) i triangeln?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">6 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">10 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
+    "t": "<p>Bestäm vinkeln \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">6 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">10 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sett från v är de kända sidorna närliggande katet och hypotenusan.</p></li><li><div class=\"facit-matte\">\\[\\cos v=\\frac{6}{10}\\].</div></li><li><div class=\"facit-matte\">\\[v=\\cos^{-1}\\left(\\frac{6}{10}\\right)\\approx53{,}1^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>53,1°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan 10 cm och kateten intill v: \\(\\cos v=\\frac{6}{10}\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}\\frac{6}{10}\\approx53{,}1^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 53,1°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 53.1,
-    "tolerans": 0.06,
+    "rättSvar": 53.13010235415599,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Namnge de kända sidorna sett från vinkeln v. Vilket samband innehåller båda?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Ligger sidan 6 cm mitt emot v eller intill v?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.438",
@@ -92006,27 +92122,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur många grader är vinkeln \\(v\\) i triangeln?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">4 cm</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">7 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
+    "t": "<p>Beräkna \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">4 cm</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">7 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sett från v är de kända sidorna motstående katet och närliggande katet.</p></li><li><div class=\"facit-matte\">\\[\\tan v=\\frac{7}{4}\\].</div></li><li><div class=\"facit-matte\">\\[v=\\tan^{-1}\\left(\\frac{7}{4}\\right)\\approx60{,}3^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>60,3°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kateterna är kända, 7 cm mitt emot v: \\(\\tan v=\\frac{7}{4}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{7}{4}\\approx60{,}3^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 60,3°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 60.3,
-    "tolerans": 0.06,
+    "rättSvar": 60.25511870305778,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Namnge de kända sidorna sett från vinkeln v. Vilket samband innehåller båda?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Ingen av sidorna är hypotenusan. Vilket samband har bara kateter?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.439",
@@ -92037,27 +92155,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur många grader är vinkeln \\(v\\) i triangeln?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">9 cm</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">3 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
+    "t": "<p>Hur stor är vinkeln \\(v\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">9 cm</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">3 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sett från v är de kända sidorna motstående katet och närliggande katet.</p></li><li><div class=\"facit-matte\">\\[\\tan v=\\frac{3}{9}\\].</div></li><li><div class=\"facit-matte\">\\[v=\\tan^{-1}\\left(\\frac{3}{9}\\right)\\approx18{,}4^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>18,4°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kateterna är kända, 3 cm mitt emot v: \\(\\tan v=\\frac{3}{9}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{3}{9}\\approx18{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 18,4°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 18.4,
-    "tolerans": 0.06,
+    "rättSvar": 18.43494882292201,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Namnge de kända sidorna sett från vinkeln v. Vilket samband innehåller båda?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Vilken av kateterna ligger mitt emot v? Den ska stå i täljaren.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.440",
@@ -92068,27 +92188,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur många grader är vinkeln \\(v\\) i triangeln?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">11 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">15 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
+    "t": "<p>Vilken storlek har vinkeln \\(v\\)?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">11 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">15 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sett från v är de kända sidorna närliggande katet och hypotenusan.</p></li><li><div class=\"facit-matte\">\\[\\cos v=\\frac{11}{15}\\].</div></li><li><div class=\"facit-matte\">\\[v=\\cos^{-1}\\left(\\frac{11}{15}\\right)\\approx42{,}8^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>42,8°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan 15 cm och kateten intill v: \\(\\cos v=\\frac{11}{15}\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}\\frac{11}{15}\\approx42{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 42,8°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 42.8,
-    "tolerans": 0.06,
+    "rättSvar": 42.833428066067256,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Namnge de kända sidorna sett från vinkeln v. Vilket samband innehåller båda?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Den längsta sidan är hypotenusan. Vilket samband har den och kateten intill v?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.441",
@@ -92099,27 +92221,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur många grader är vinkeln \\(v\\) i triangeln?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">2,5 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">8 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
+    "t": "<p>Beräkna vinkeln \\(v\\) i grader.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">2,5 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">8 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sett från v är de kända sidorna motstående katet och hypotenusan.</p></li><li><div class=\"facit-matte\">\\[\\sin v=\\frac{2{,}5}{8}\\].</div></li><li><div class=\"facit-matte\">\\[v=\\sin^{-1}\\left(\\frac{2{,}5}{8}\\right)\\approx18{,}2^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>18,2°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan 8 cm och kateten mitt emot v: \\(\\sin v=\\frac{2{,}5}{8}\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}\\frac{2{,}5}{8}\\approx18{,}2^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 18,2°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 18.2,
-    "tolerans": 0.06,
+    "rättSvar": 18.20995686428301,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Namnge de kända sidorna sett från vinkeln v. Vilket samband innehåller båda?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Hypotenusan är 8 cm. Ställ upp sinus och använd \\(\\sin^{-1}\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.442",
@@ -92130,27 +92254,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur många grader är vinkeln \\(v\\) i triangeln?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">12 cm</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">5 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
+    "t": "<p>Bestäm \\(v\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><path d=\"M 88 190 A 38 38 0 0 0 82.3 170.0\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">v</text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">8 cm</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">5 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sett från v är de kända sidorna närliggande katet och motstående katet.</p></li><li><div class=\"facit-matte\">\\[\\tan v=\\frac{5}{12}\\].</div></li><li><div class=\"facit-matte\">\\[v=\\tan^{-1}\\left(\\frac{5}{12}\\right)\\approx22{,}6^\\circ\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>22,6°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kateterna är kända, 5 cm mitt emot v: \\(\\tan v=\\frac{5}{8}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{5}{8}\\approx32{,}0^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 32,0°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 22.6,
-    "tolerans": 0.06,
+    "rättSvar": 32.005383208083494,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Namnge de kända sidorna sett från vinkeln v. Vilket samband innehåller båda?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Båda sidorna är kateter. Vilken ligger mitt emot v?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma vinklar med invers trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.571",
@@ -92163,7 +92289,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>I en kub dras en rymddiagonal från ett hörn i bottenytan till det motsatta hörnet i toppytan.</p><p>Hur stor är vinkeln mellan rymddiagonalen och bottenytan?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt kubens sida vara 1.</p></li><li><div class=\"facit-berakning\"><p>Rymddiagonalens projektion på bottenytan är bottenytans diagonal,</p><div class=\"facit-matte\">\\[\\sqrt{1^2+1^2}=\\sqrt2\\].</div></div></li><li><p>Rymddiagonalen, bottendiagonalen och en lodrät kant bildar en rätvinklig triangel.</p></li><li><p>Kateterna är \\(\\sqrt2\\) (vågrät) och 1 (lodrät).</p></li><li><p>\\[\\tan v=\\frac{1}{\\sqrt2}\\;\\Rightarrow\\;v=\\tan^{-1}\\frac1{\\sqrt2}\\approx35{,}3^\\circ.\\]</p></li></ol><p class=\"facit-svar\">Svaret är detsamma för alla kuber, eftersom vinkeln inte beror på storleken.</p><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(35{,}3^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt kubens sida vara 1 och hitta en rätvinklig triangel</p><p>Rymddiagonalen, bottenytans diagonal och en lodrät kant bildar en rätvinklig triangel. Den räta vinkeln ligger i bottenytans hörn under rymddiagonalens slutpunkt.</p></li><li><p class=\"facit-rubrik\">Bottenytans diagonal med Pythagoras sats: \\(d^2=1^2+1^2\\)</p><div class=\"facit-matte\">\\[d=\\sqrt2\\]</div></li><li><p class=\"facit-rubrik\">Den lodräta kanten ligger mitt emot vinkeln och bottendiagonalen intill: \\(\\tan v=\\frac{1}{\\sqrt2}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1}{\\sqrt2}\\approx35{,}3^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Kubens storlek spelar ingen roll</p><p>Med sidan a blir kvoten \\(\\frac{a}{a\\sqrt2}=\\frac{1}{\\sqrt2}\\) ändå.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 35,3°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "problemlösning",
@@ -92177,9 +92303,11 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "arbetsinsats": 3,
     "svarstyp": "numeriskt",
-    "rättSvar": 35.3,
-    "tolerans": 0.1,
-    "svarEnhet": "°"
+    "rättSvar": 35.264389682754654,
+    "tolerans": 1e-09,
+    "svarEnhet": "°",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.579",
@@ -92192,7 +92320,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>En 6,0 m lång stege lutar mot en vertikal vägg och bildar vinkeln \\(75^\\circ\\) med marken. Stegens fot glider 1,0 m längre ut från väggen, medan stegens topp ligger an mot väggen.</p><p>Vilken vinkel bildar stegen med marken nu?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från början står foten \\(6{,}0\\cdot\\cos75^\\circ\\approx1{,}553\\) m från väggen.</p></li><li><p>Efter glidningen är avståndet \\(2{,}553\\) m.</p></li><li><p>Stegen är fortfarande 6,0 m lång, och den är hypotenusa:</p></li><li><p>\\[\\cos v=\\frac{2{,}553}{6{,}0}\\approx0{,}4255\\;\\Rightarrow\\;v\\approx64{,}8^\\circ.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(64{,}8^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fotens avstånd från väggen före: \\(\\cos75^\\circ=\\frac{x}{6{,}0}\\)</p><div class=\"facit-matte\">\\[x=6{,}0\\cos75^\\circ\\approx1{,}553\\]</div></li><li><p class=\"facit-rubrik\">Foten glider 1,0 m längre ut</p><div class=\"facit-matte\">\\[1{,}553+1{,}0=2{,}553\\]</div></li><li><p class=\"facit-rubrik\">Stegen är fortfarande hypotenusan: \\(\\cos v=\\frac{2{,}553}{6{,}0}\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}0{,}4255\\approx64{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 64,8°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "problemlösning"
@@ -92205,9 +92333,11 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
-    "rättSvar": 64.8,
-    "tolerans": 0.1,
-    "svarEnhet": "°"
+    "rättSvar": 64.81858874533118,
+    "tolerans": 1e-09,
+    "svarEnhet": "°",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.443",
@@ -166028,7 +166158,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En rät linje har lutningen 0,4. Hur stor spetsig vinkel bildar linjen med x-axeln?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}(\\ldots)\\)</p><p>Lutningen är tangens för vinkeln mot x-axeln.</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(21{,}8^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen är tangens för vinkeln mot x-axeln: \\(\\tan v=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "formaga": [
       "procedur"
@@ -166039,12 +166169,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Använd \\(\\tan^{-1}\\) på räknaren.</p>",
+    "ledtrad": "<p>Linjen stiger 0,4 för varje steg åt höger. Vilket trigonometriskt samband är det?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 21.8,
     "tolerans": 0.05,
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.801",
@@ -166057,7 +166188,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>I en rätvinklig triangel är kateten intill vinkeln \\(v\\) 90 % så lång som hypotenusan. Hur stor är \\(v\\)?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur cosinusvärdet: \\(v=\\cos^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}0{,}9\\approx25{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25{,}8^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan närliggande katet och hypotenusan: \\(\\cos v=0{,}90\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}0{,}90\\approx25{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 25,8°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "formaga": [
       "procedur"
@@ -166068,12 +166199,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Använd \\(\\cos^{-1}\\) på räknaren.</p>",
+    "ledtrad": "<p>Kvoten mellan kateten intill v och hypotenusan är 0,90. Vilket samband är det?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 25.8,
     "tolerans": 0.05,
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.802",
@@ -166086,7 +166218,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilken spetsig vinkel har sinusvärdet 0,25?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur sinusvärdet: \\(v=\\sin^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}0{,}25\\approx14{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14{,}5^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Invers sinus: \\(v=\\sin^{-1}0{,}25\\)</p><div class=\"facit-matte\">\\[v\\approx14{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 14,5°</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "formaga": [
       "procedur"
@@ -166097,12 +166229,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Använd \\(\\sin^{-1}\\) på räknaren.</p>",
+    "ledtrad": "<p>Sinusvärdet är känt. Vilken knapp ger vinkeln?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 14.5,
     "tolerans": 0.05,
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.803",
@@ -166115,7 +166248,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En 4,0 m lång stege står lutad mot en vägg. Stegens fot står 1,2 m från väggen.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"230\" height=\"254\" viewBox=\"0 0 230 254\" role=\"img\" aria-label=\"Rätvinklig triangel där stegen är hypotenusan 4,0 m, avståndet till väggen är 1,2 m och vinkeln v ligger mellan stegen och marken.\"><title>Rätvinklig triangel där stegen är hypotenusan 4,0 m, avståndet till väggen är 1,2 m och vinkeln v ligger mellan stegen och marken.</title><rect x=\"1\" y=\"1\" width=\"228\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"50,210 140,210 140,40\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M126 210 V196 H140\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><path d=\"M84 210 A34 34 0 0 0 65.9 180.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"87.5\" y=\"187.0\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"96.0\" y=\"201.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">v</text><rect x=\"70.0\" y=\"219.0\" width=\"50.0\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"95.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">1,2 m</text><rect x=\"37.0\" y=\"104.0\" width=\"50.0\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"83.0\" y=\"117.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">4,0 m</text></svg></span><p>Vilken vinkel bildar stegen med marken?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur cosinusvärdet: \\(v=\\cos^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[\\cos v=\\frac{1{,}2}{4{,}0}=0{,}3\\quad\\Rightarrow\\quad v\\approx72{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(72{,}5^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen är hypotenusan och avståndet till väggen ligger intill vinkeln: \\(\\cos v=\\frac{1{,}2}{4{,}0}\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}0{,}3\\approx72{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 72,5°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "procedur"
@@ -166131,7 +166264,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 72.5,
     "tolerans": 0.05,
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.804",
@@ -166144,7 +166278,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Snöret till en drake är sträckt och 50 m långt. Draken är 32 m högre upp än den ände av snöret som du håller i.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"330\" height=\"209\" viewBox=\"0 0 330 209\" role=\"img\" aria-label=\"Rätvinklig triangel där snöret är hypotenusan 50 m, höjden är 32 m och vinkeln v ligger mellan snöret och marken.\"><title>Rätvinklig triangel där snöret är hypotenusan 50 m, höjden är 32 m och vinkeln v ligger mellan snöret och marken.</title><rect x=\"1\" y=\"1\" width=\"328\" height=\"207\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"50,165 240,165 240,40\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M226 165 V151 H240\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><path d=\"M84 165 A34 34 0 0 0 78.4 146.3\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"87.5\" y=\"142.0\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"96.0\" y=\"156.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">v</text><rect x=\"244.0\" y=\"94.5\" width=\"41.6\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"248.0\" y=\"107.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">32 m</text><rect x=\"95.4\" y=\"81.5\" width=\"41.6\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"133.0\" y=\"94.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">50 m</text></svg></span><p>Hur stor vinkel bildar snöret med marken?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur sinusvärdet: \\(v=\\sin^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[\\sin v=\\frac{32}{50}=0{,}64\\quad\\Rightarrow\\quad v\\approx39{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(39{,}8^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snöret är hypotenusan och höjden ligger mitt emot vinkeln: \\(\\sin v=\\frac{32}{50}\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}0{,}64\\approx39{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 39,8°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "procedur"
@@ -166160,7 +166294,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 39.8,
     "tolerans": 0.05,
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.805",
@@ -166173,7 +166308,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En ramp får luta högst 1 : 12. Den får alltså stiga högst 1 m på en horisontell sträcka av 12 m. Vilken är den största tillåtna lutningsvinkeln för rampen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac1{12}\\approx4{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}8^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1}{12}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{1}{12}\\approx4{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,8°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "procedur"
@@ -166184,12 +166319,13 @@ window.BANKMA1 = [
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Höjd och sidled är kateter.</p>",
+    "ledtrad": "<p>Rampen stiger 1 m på 12 m vågrätt. Vilka sidor i triangeln är det?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 4.8,
     "tolerans": 0.05,
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.806",
@@ -166202,7 +166338,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En 8,0 m hög flaggstång kastar en 11,0 m lång skugga.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"350\" height=\"234\" viewBox=\"0 0 350 234\" role=\"img\" aria-label=\"Rätvinklig triangel där skuggan är 11,0 m, flaggstången är 8,0 m och vinkeln v ligger vid skuggans ände.\"><title>Rätvinklig triangel där skuggan är 11,0 m, flaggstången är 8,0 m och vinkeln v ligger vid skuggans ände.</title><rect x=\"1\" y=\"1\" width=\"348\" height=\"232\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"50,190 260,190 260,40\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><path d=\"M246 190 V176 H260\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"1.5\"/><path d=\"M84 190 A34 34 0 0 0 77.7 170.2\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"87.5\" y=\"167.0\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"96.0\" y=\"181.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">v</text><rect x=\"125.8\" y=\"199.0\" width=\"58.4\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"155.0\" y=\"212.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">11,0 m</text><rect x=\"264.0\" y=\"107.0\" width=\"50.0\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"268.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#172b3a\" font-weight=\"bold\">8,0 m</text></svg></span><p>Vilken vinkel \\(v\\) bildar solstrålarna med marken?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{8{,}0}{11{,}0}\\approx36{,}0^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36{,}0^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flaggstången ligger mitt emot v och skuggan intill: \\(\\tan v=\\frac{8{,}0}{11{,}0}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{8{,}0}{11{,}0}\\approx36{,}0^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 36,0°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "procedur"
@@ -166218,7 +166354,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 36.0,
     "tolerans": 0.05,
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.807",
@@ -166231,7 +166368,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Ett symmetriskt sadeltak är 10 m brett. Varje takstol från takfot till nock är 6,0 m lång.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"210\" viewBox=\"0 0 380 210\" role=\"img\" aria-label=\"Symmetriskt tak som en likbent triangel med basen 10 m och sidorna 6,0 m. Vinkeln v är mellan takstolen och takfoten.\"><title>Symmetriskt tak som en likbent triangel med basen 10 m och sidorna 6,0 m. Vinkeln v är mellan takstolen och takfoten.</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40,170 340,170 190,60\" fill=\"#f3e2d6\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"190.0\" y1=\"60.0\" x2=\"190.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><path d=\"M74 170 A34 34 0 0 0 67.5 150\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"79.5\" y=\"146.0\" width=\"17.0\" height=\"20\" rx=\"3\" fill=\"#fff\"/><text x=\"88.0\" y=\"160.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">v</text><rect x=\"169.2\" y=\"181.0\" width=\"41.6\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"190.0\" y=\"194.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">10 m</text><rect x=\"59.0\" y=\"92.0\" width=\"50.0\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"105.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#172b3a\" font-weight=\"bold\">6,0 m</text></svg></span><p>Hur stor är takets lutningsvinkel \\(v\\)?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Höjden delar taket i två rätvinkliga trianglar med basen 5 m.</p></li><li><div class=\"facit-matte\">\\[\\cos v=\\frac5{6{,}0}\\]</div></li><li><div class=\"facit-matte\">\\[v\\approx33{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 33,6°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden delar taket i två rätvinkliga trianglar</p><p>Varje halva har den vågräta kateten 5 m och hypotenusan 6,0 m.</p></li><li><p class=\"facit-rubrik\">Takstolen är hypotenusan och halva bredden ligger intill v: \\(\\cos v=\\frac{5}{6{,}0}\\)</p><div class=\"facit-matte\">\\[v=\\cos^{-1}\\frac{5}{6{,}0}\\approx33{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 33,6°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "problemlösning"
@@ -166247,7 +166384,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 33.6,
     "tolerans": 0.05,
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.808",
@@ -166259,7 +166397,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en rätvinklig triangel känner du till hypotenusan och den katet som ligger intill vinkeln \\(v\\). Vilken räknarfunktion ska du använda för att bestämma \\(v\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Närliggande katet delat med hypotenusan är \\(\\cos v\\). Då ger \\(\\cos^{-1}\\) vinkeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^{-1}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kända sidor: \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><p>Närliggande katet delat med hypotenusan ger cosinusvärdet.</p></li><li><p class=\"facit-rubrik\">Invers cosinus ger vinkeln</p><div class=\"facit-matte\">\\[v=\\cos^{-1}\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\cos^{-1}\\)</p></div>",
     "familj": "Vinkel ur ett trigonometriskt värde",
     "formaga": [
       "begrepp"
@@ -166294,7 +166432,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "cos ger ett förhållande, inte en vinkel."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.809",
@@ -166307,7 +166446,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Höjdskillnaden i en backe är 120 m. Det horisontella avståndet mellan backens början och slut är 0,8 km. Vilken lutningsvinkel har backen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}8\\ \\mathrm{km}=800\\ \\mathrm m\\]</div></li><li><div class=\"facit-matte\">\\[\\tan v=\\frac{120}{800}=0{,}15\\]</div></li><li><div class=\"facit-matte\">\\[v\\approx8{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,5°</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma enhet för båda sträckorna</p><div class=\"facit-matte\">\\[0{,}8\\ \\text{km}=800\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{120}{800}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}15\\approx8{,}5^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,5°</p></div>",
     "familj": "Vinkel ur sidor och figurer",
     "formaga": [
       "procedur"
@@ -166323,7 +166462,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 8.5,
     "tolerans": 0.05,
-    "svarEnhet": "°"
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.810",

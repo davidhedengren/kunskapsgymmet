@@ -117298,7 +117298,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "2/1/1",
     "t": "<p>Positiva heltal \\(c\\) och \\(d\\) uppfyller \\(\\frac{c}{18}=\\frac{5}{d}\\).</p><p>a) Ge ett möjligt par \\((c,d)\\).<br>b) Beskriv alla möjliga positiva heltalspar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Korsmultiplicera:</p><div class=\"facit-matte\">\\[cd=18\\cdot 5=90\\].</div></div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett exempel är ((c,d)=(9,10)).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla positiva faktorpar till 90 fungerar.</p></li><li><p>Med ordnade par blir de ((1,90),(2,45),(3,30),(5,18),(6,15),(9,10)) samt paren i omvänd ordning.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Korsmultiplicera: om \\(\\dfrac{a}{b}=\\dfrac{c}{d}\\) är \\(ad=bc\\)</p><div class=\"facit-matte\">\\[c\\cdot d=18\\cdot5=90\\]</div></li><li><p class=\"facit-rubrik\">Välj två positiva heltal med produkten 90</p><p>Till exempel är \\(9\\cdot10=90\\). Kontroll:</p><div class=\"facit-matte\">\\[\\frac{9}{18}=\\frac12=\\frac{5}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel \\((c,d)=(9,10)\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Villkoret är att produkten \\(cd\\) är 90</p><p>Varje par av positiva heltal med produkten 90 fungerar, och inga andra par.</p></li><li><p class=\"facit-rubrik\">Alla faktorpar till 90</p><div class=\"facit-matte\">\\[\\begin{aligned}&(1,90),\\ (2,45),\\ (3,30)\\\\&(5,18),\\ (6,15),\\ (9,10)\\end{aligned}\\]</div><p>Varje par fungerar också i omvänd ordning, till exempel \\((90,1)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla par med \\(cd=90\\), alltså de sex faktorparen ovan och samma par i omvänd ordning (12 par).</p></div></div></div></div>",
     "familj": "Problemlösning i vardagen",
     "geogebra": false,
     "miniräknare": true,
@@ -117316,7 +117316,8 @@ window.BANKMA1 = [
     "omrTidigare": "problemlosning",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.04",
@@ -117364,7 +117365,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En annons säger: ”Priset sänks först 20 % och sedan ytterligare 20 %, alltså totalt 40 %.” Förklara varför påståendet är fel och bestäm den verkliga totala sänkningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Den andra sänkningen beräknas på det redan sänkta priset.</p></li><li><div class=\"facit-berakning\"><p>Total faktor:</p><div class=\"facit-matte\">\\[0{,}8\\cdot0{,}8=0{,}64\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Total sänkning 36 %.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den andra sänkningen räknas på det redan sänkta priset</p><p>Pröva med ett pris på 100 kr.</p><div class=\"facit-matte\">\\[\\begin{aligned}&100\\cdot0{,}80=80\\text{ kr}\\\\&80\\cdot0{,}80=64\\text{ kr}\\end{aligned}\\]</div><p>Den andra sänkningen är bara 16 kr, inte 20 kr.</p></li><li><p class=\"facit-rubrik\">Flera förändringar: multiplicera förändringsfaktorerna</p><div class=\"facit-matte\">\\[0{,}80\\cdot0{,}80=0{,}64\\]</div><p>Priset blir 64 % av det ursprungliga, alltså 36 % lägre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendet är fel eftersom den andra sänkningen räknas på ett lägre pris. Den totala sänkningen är 36 %.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -117384,7 +117385,8 @@ window.BANKMA1 = [
     "omrTidigare": "kritisk_granskning",
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.06",
@@ -117991,8 +117993,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Tre personer delar på 4 500 kr. Anna får dubbelt så mycket som Björn. Cecilia får 500 kr mer än Björn.</p><p>Hur mycket får var och en?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt Björn få \\(x\\) kr.</p></li><li><p>Då får Anna \\(2x\\) och Cecilia \\(x+500\\).</p></li><li><div class=\"facit-matte\">\\[x+2x+(x+500)=4500\\Rightarrow 4x=4000\\Rightarrow x=1000\\].</div></li><li><p><strong>Anna 2 000 kr, Björn 1 000 kr, Cecilia 1 500 kr.</strong> Summan är 4 500 kr.</p></li></ol></div>",
+    "t": "<p>Anna, Björn och Cecilia har sålt en soffa som de köpte tillsammans och delar på de 4 500 kr de fick. Anna får dubbelt så mycket som Björn, och Cecilia får 500 kr mer än Björn. Hur mycket får var och en?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inför en variabel för Björns del</p><p>Låt Björn få \\(x\\) kr. Då får Anna \\(2x\\) kr och Cecilia \\(x+500\\) kr.</p></li><li><p class=\"facit-rubrik\">Summan av delarna är 4 500 kr</p><div class=\"facit-matte\">\\[\\begin{aligned}&x+2x+(x+500)=4\\,500\\\\&4x+500=4\\,500\\\\&4x=4\\,000\\\\&x=1\\,000\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut Annas och Cecilias delar och kontrollera summan</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Anna: }2\\cdot1\\,000=2\\,000\\\\&\\text{Cecilia: }1\\,000+500=1\\,500\\\\&2\\,000+1\\,000+1\\,500=4\\,500\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Anna får 2 000 kr, Björn 1 000 kr och Cecilia 1 500 kr.</p></div>",
     "familj": "Problemlösning i vardagen",
     "geogebra": false,
     "miniräknare": true,
@@ -118007,7 +118009,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Låt Björns andel vara x. Skriv då Annas och Cecilias andelar med hjälp av x och använd att summan är 4 500 kr.</p>",
+    "ledtrad": "<p>Låt Björns del vara x kr. Skriv Annas och Cecilias delar med x och använd att summan är 4 500 kr.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -118025,7 +118027,8 @@ window.BANKMA1 = [
     "omrTidigare": "problemlosning",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.18",
@@ -118039,13 +118042,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En buss har 52 platser. Vid första hållplatsen stiger 18 personer på. Vid nästa stiger 9 av och 15 på. Hur många lediga platser finns sedan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter den andra hållplatsen finns \\(18-9+15=24\\) passagerare på bussen.</p></li><li><div class=\"facit-berakning\"><p>Antalet lediga platser är då</p><div class=\"facit-matte\">\\[52-24=28\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 lediga platser.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ antalet passagerare hållplats för hållplats</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Efter första: }18\\\\&\\text{Efter andra: }18-9+15=24\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lediga platser = alla platser − passagerare</p><div class=\"facit-matte\">\\[52-24=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 lediga platser.</p></div>",
     "familj": "Problemlösning i vardagen",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "28",
-    "tolerans": null,
+    "rättSvar": 28,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp"
@@ -118057,7 +118060,10 @@ window.BANKMA1 = [
     "omrTidigare": "problemlosning",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "platser",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.19",
@@ -118175,25 +118181,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kommunbudget är 240 miljoner kronor. 15 % går till en viss verksamhet. Hur mycket är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent av ett tal: \\(\\text{andel i decimalform}\\cdot\\text{det hela}\\)</p><div class=\"facit-matte\">\\[0{,}15\\cdot240=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 miljoner kronor</p></div>",
+    "t": "<p>En kommun har en budget på 240 miljoner kronor. 15 % av budgeten går till fritid och kultur. Hur många miljoner kronor är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del = andel · det hela</p><p>15 % skrivs 0,15.</p><div class=\"facit-matte\">\\[0{,}15\\cdot240=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 miljoner kronor.</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "36",
-    "tolerans": null,
+    "rättSvar": 36,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>15 % betyder 0,15 av hela budgeten 240 miljoner.</p>",
+    "ledtrad": "<p>15 % är 0,15 av hela budgeten på 240 miljoner kronor.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "Mkr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.22",
@@ -118207,13 +118216,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett hushåll minskar sin elanvändning från 9 600 kWh till 8 160 kWh per år. Hur stor är minskningen i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minskningen är \\(9\\,600-8\\,160=1\\,440\\) kWh.</p></li><li><p>Relativt ursprungsvärdet blir</p></li><li><div class=\"facit-matte\">\\[\\frac{1\\,440}{9\\,600}=0{,}15=15\\,\\%\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen i kWh</p><div class=\"facit-matte\">\\[9\\,600-8\\,160=1\\,440\\]</div></li><li><p class=\"facit-rubrik\">Procentuell minskning: \\(\\dfrac{\\text{minskningen}}{\\text{värdet före}}\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,440}{9\\,600}=0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elanvändningen har minskat med 15 %.</p></div>",
     "familj": "Hållbar utveckling",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "15",
-    "tolerans": null,
+    "rättSvar": 15,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -118225,7 +118234,10 @@ window.BANKMA1 = [
     "omrTidigare": "hallbar_utveckling",
     "familjTidigare": [
       "Hållbarhetsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.23",
@@ -118239,7 +118251,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Diagrammet visar värdena 96 och 100 men y-axeln börjar vid 94.</p><span class=\"fig\"><svg width=\"380\" height=\"250\" viewBox=\"0 0 380 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"stapeldiagram med beskuren y-axel\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#d8d8d8\"/><line x1=\"55\" y1=\"205.0\" x2=\"345\" y2=\"205.0\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"208.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.22\">94</text><line x1=\"55\" y1=\"155.0\" x2=\"345\" y2=\"155.0\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"158.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.22\">96</text><line x1=\"55\" y1=\"105.0\" x2=\"345\" y2=\"105.0\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"108.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.22\">98</text><line x1=\"55\" y1=\"55.0\" x2=\"345\" y2=\"55.0\" stroke=\"#e8e8e8\"/><text x=\"48\" y=\"58.0\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"11.22\">100</text><rect x=\"95\" y=\"155.0\" width=\"70\" height=\"50.0\" fill=\"#f5f5f5\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"130\" y=\"225\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.72\">A</text><text x=\"130\" y=\"148.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">96</text><rect x=\"225\" y=\"55.0\" width=\"70\" height=\"150.0\" fill=\"#f5f5f5\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"260\" y=\"225\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.72\">B</text><text x=\"260\" y=\"48.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12.47\">100</text><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"205\" stroke=\"#333\"/><line x1=\"55\" y1=\"205\" x2=\"345\" y2=\"205\" stroke=\"#333\"/></svg></span><p>Varför kan diagrammet uppfattas som missvisande?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När y-axeln börjar nära datavärdena fyller en liten absolut skillnad en stor del av den synliga axeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Den avklippta y-axeln gör den relativa visuella skillnaden mycket större än den faktiska skillnaden 4 enheter.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför staplarnas höjd i diagrammet</p><p>Axeln börjar vid 94. Stapel A är därför 2 enheter hög och stapel B 6 enheter, så B ser tre gånger så hög ut.</p></li><li><p class=\"facit-rubrik\">Procentuell förändring: \\(\\dfrac{\\text{nytt}-\\text{gammalt}}{\\text{gammalt}}\\)</p><div class=\"facit-matte\">\\[\\frac{100-96}{96}\\approx0{,}042\\]</div><p>I verkligheten är B bara drygt 4 % större än A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den avklippta y-axeln gör den relativa visuella skillnaden mycket större än den faktiska skillnaden 4 enheter.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -118259,7 +118271,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
     ],
-    "alternativ": [{"txt": "Diagrammet är fel eftersom 96 och 100 inte går att rita på samma axel.", "ratt": false, "kommentar": "96 och 100 går att rita på samma axel. Problemet är var axeln börjar."}, {"txt": "Den avklippta y-axeln gör den relativa visuella skillnaden mycket större än den faktiska skillnaden 4 enheter.", "ratt": true}, {"txt": "Diagrammet är missvisande eftersom y-axlar alltid måste sluta vid 100.", "ratt": false, "kommentar": "Det finns ingen sådan regel. Problemet är att axeln inte börjar vid 0."}, {"txt": "Diagrammet visar ingen skillnad eftersom staplarna har samma bredd.", "ratt": false, "kommentar": "Staplarnas höjd skiljer sig mycket, även om bredden är densamma."}]
+    "alternativ": [
+      {
+        "txt": "Diagrammet är fel eftersom 96 och 100 inte går att rita på samma axel.",
+        "ratt": false,
+        "kommentar": "96 och 100 går att rita på samma axel. Problemet är var axeln börjar."
+      },
+      {
+        "txt": "Den avklippta y-axeln gör den relativa visuella skillnaden mycket större än den faktiska skillnaden 4 enheter.",
+        "ratt": true
+      },
+      {
+        "txt": "Diagrammet är missvisande eftersom y-axlar alltid måste sluta vid 100.",
+        "ratt": false,
+        "kommentar": "Det finns ingen sådan regel. Problemet är att axeln inte börjar vid 0."
+      },
+      {
+        "txt": "Diagrammet visar ingen skillnad eftersom staplarna har samma bredd.",
+        "ratt": false,
+        "kommentar": "Staplarnas höjd skiljer sig mycket, även om bredden är densamma."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.24",
@@ -118272,8 +118305,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Ett diagram över ett pris visar y-axeln från 98 kr till 104 kr. Priset går från 100 kr till 102 kr och ser därför ut att ungefär tredubblas.</p><p>a) Hur stor är den verkliga procentuella ökningen?<br>b) Förklara varför diagrammet kan uppfattas som missvisande.<br>c) Hur skulle utseendet förändras om y-axeln började vid 0?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Den verkliga ökningen är</p><div class=\"facit-matte\">\\[\\frac{102-100}{100}=0{,}02=2\\,\\%\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Y-axeln visar bara intervallet 98–104 kr.</p></li><li><p>Två kronors skillnad upptar därför en stor del av den synliga höjden och ser mycket större ut än den relativa förändringen.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med en y-axel från 0 skulle 100 och 102 ligga nästan lika högt.</p></li><li><p>Den visuella skillnaden skulle då bättre motsvara ökningen på 2 %.</p></li></ol></div></div></div>",
+    "t": "<p>En nyhetssajt visar hur priset på ett paket kaffe har ändrats. Priset har gått från 100 kr till 102 kr, men i diagrammet ser det ut som om priset har fördubblats.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 225\" width=\"340\" height=\"225\" role=\"img\" aria-label=\"stapeldiagram över kaffepriset där y-axeln börjar vid 98 kr\" style=\"max-width:100%;height:auto\"><title>stapeldiagram över kaffepriset där y-axeln börjar vid 98 kr</title><rect width=\"340\" height=\"225\" fill=\"#fff\"/><text x=\"12.0\" y=\"22.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\">Pris (kr)</text><line x1=\"60.0\" y1=\"190.0\" x2=\"320.0\" y2=\"190.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><text x=\"52.0\" y=\"194.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\">98</text><line x1=\"60.0\" y1=\"140.0\" x2=\"320.0\" y2=\"140.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><text x=\"52.0\" y=\"144.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\">100</text><line x1=\"60.0\" y1=\"90.0\" x2=\"320.0\" y2=\"90.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><text x=\"52.0\" y=\"94.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\">102</text><line x1=\"60.0\" y1=\"40.0\" x2=\"320.0\" y2=\"40.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><text x=\"52.0\" y=\"44.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\">104</text><rect x=\"100.0\" y=\"140.0\" width=\"70.0\" height=\"50.0\" rx=\"0\" fill=\"#cfe3f0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><text x=\"135.0\" y=\"132.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">100 kr</text><text x=\"135.0\" y=\"210.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">januari</text><rect x=\"210.0\" y=\"90.0\" width=\"70.0\" height=\"100.0\" rx=\"0\" fill=\"#cfe3f0\" stroke=\"#0b6fa4\" stroke-width=\"2\"/><text x=\"245.0\" y=\"82.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">102 kr</text><text x=\"245.0\" y=\"210.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\">juni</text><line x1=\"60.0\" y1=\"30.0\" x2=\"60.0\" y2=\"190.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><line x1=\"60.0\" y1=\"190.0\" x2=\"320.0\" y2=\"190.0\" stroke=\"#203746\" stroke-width=\"1.6\"/></svg></span><p>a) Hur många procent har priset ökat?<br>b) Förklara varför diagrammet kan uppfattas som missvisande.<br>c) Hur skulle diagrammet se ut om y-axeln började vid 0?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procentuell förändring: \\(\\dfrac{\\text{nytt}-\\text{gammalt}}{\\text{gammalt}}\\)</p><div class=\"facit-matte\">\\[\\frac{102-100}{100}=0{,}02=2\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset har ökat med 2 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Staplarna börjar vid 98 kr, inte vid 0</p><p>I diagrammet är stapeln för januari 2 kr hög och stapeln för juni 4 kr hög. Därför ser juni-stapeln dubbelt så hög ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Y-axeln börjar vid 98 kr, så en ökning med 2 % ser ut som en fördubbling.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Med y-axeln från 0 blir staplarna 100 och 102 kr höga</p><div class=\"facit-matte\">\\[\\frac{102}{100}=1{,}02\\]</div><p>Juni-stapeln blir bara 2 % högre än januari-stapeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Staplarna skulle bli nästan lika höga, vilket stämmer med den verkliga ökningen.</p></div></div></div></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -118300,14 +118333,15 @@ window.BANKMA1 = [
       null,
       null
     ],
-    "ledtrad": "<p>Beräkna först den faktiska relativa ökningen. Jämför sedan 2 kr med axelintervallet 98–104 respektive 0–104.</p>",
+    "ledtrad": "<p>Räkna först ut den verkliga ökningen. Hur höga är staplarna i diagrammet om man räknar från 98 kr?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": false,
     "omrTidigare": "kritisk_granskning",
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.25",
@@ -118435,8 +118469,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>I ett alternativt tidsystem delas dygnet i 12 nya timmar, varje ny timme i 80 nya minuter.</p><p>a) Vad visar vanlig 24-timmarsklocka när den nya klockan visar 06:00?<br>b) Vad visar den nya klockan när vanlig tid är 18:00? Motivera med andel av dygnet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>06:00 är halva det alternativa dygnet.</p></li><li><p>Halva ett vanligt dygn är <strong>12:00</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>18:00 är (3/4) av ett vanligt dygn. (3/4) av 12 nya timmar är 9, alltså <strong>09:00</strong> i det nya systemet.</p></li></ol></div></div></div>",
+    "t": "<p>I ett påhittat tidssystem delas dygnet i 12 nya timmar, och varje ny timme har 80 nya minuter.</p><p>a) Vad visar vanlig 24-timmarsklocka när den nya klockan visar 06:00?<br>b) Vad visar den nya klockan när vanlig tid är 18:00? Motivera med andel av dygnet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttryck klockslaget som en andel av dygnet</p><div class=\"facit-matte\">\\[\\frac{6}{12}=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Samma andel av ett vanligt dygn</p><div class=\"facit-matte\">\\[\\frac12\\cdot24=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den vanliga klockan visar 12.00.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel av dygnet som har gått klockan 18.00</p><div class=\"facit-matte\">\\[\\frac{18}{24}=\\frac34\\]</div></li><li><p class=\"facit-rubrik\">Samma andel av 12 nya timmar</p><div class=\"facit-matte\">\\[\\frac34\\cdot12=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den nya klockan visar 09.00.</p></div></div></div></div>",
     "familj": "Matematikens historia",
     "geogebra": false,
     "miniräknare": true,
@@ -118455,7 +118489,8 @@ window.BANKMA1 = [
     "omrTidigare": "matematikens_historia",
     "familjTidigare": [
       "Matematikens historia och utveckling"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.29",
@@ -118469,7 +118504,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ge ett exempel på hur ett matematiskt verktyg eller begrepp kan förändras när samhällets behov förändras.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett exempel är standardiserade måttenheter.</p></li><li><p>Handel, byggande och naturvetenskap kräver att olika personer menar samma sak med en meter eller ett kilogram.</p></li><li><p>Ett annat exempel är hur logaritmer och senare digitala verktyg utvecklats för att förenkla eller automatisera beräkningar.</p></li><li><p>Ett fullgott svar ska både ange ett matematiskt verktyg/begrepp och förklara vilket förändrat behov som gjorde det användbart.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exempel: gemensamma måttenheter</p><p>Förr hade olika orter egna mått, till exempel olika långa alnar. Metern och kilogrammet infördes på 1700- och 1800-talet.</p></li><li><p class=\"facit-rubrik\">Förklara vilket behov som förändrades</p><p>När handel, industri och naturvetenskap växte behövde alla mena samma sak med en meter eller ett kilogram.</p></li><li><p class=\"facit-rubrik\">Andra godtagbara exempel</p><p>Positionssystemet med nolla när handeln krävde snabbare räkning, logaritmtabeller när astronomer och sjöfarare behövde göra stora multiplikationer och kalkylprogram när företag fick stora mängder data.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel metern och kilogrammet, som standardiserades när handel och industri krävde att alla menade samma sak med ett mått.</p></div>",
     "familj": "Matematikens historia",
     "geogebra": false,
     "miniräknare": true,
@@ -118487,7 +118522,8 @@ window.BANKMA1 = [
     "omrTidigare": "matematikens_historia",
     "familjTidigare": [
       "Matematikens historia och utveckling"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.30",
@@ -118719,8 +118755,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett tal står i mitten av en figur. Till vänster multipliceras talet med 3 och därefter adderas 4. Till höger multipliceras talet med 5 och därefter subtraheras 10. Resultaten är lika.</p><p>Bestäm talet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt talet vara \\(x\\).</p></li><li><p>Vänster väg ger \\(3x+4\\) och höger väg ger \\(5x-10\\).</p></li><li><p>Eftersom resultaten är lika:</p><div class=\"facit-matte\">\\[3x+4=5x-10\\Rightarrow14=2x\\Rightarrow x=7\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7.</p></div>",
+    "t": "<p>Elin tänker på ett tal. Om hon multiplicerar talet med 3 och lägger till 4 får hon samma resultat som om hon multiplicerar talet med 5 och drar bort 10. Vilket tal tänker Elin på?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt talet vara \\(x\\) och skriv båda räknesätten</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x+4\\\\&5x-10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Resultaten är lika, så uttrycken bildar en ekvation</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x+4=5x-10\\\\&14=2x\\\\&x=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[\\begin{aligned}&3\\cdot7+4=25\\\\&5\\cdot7-10=25\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Elin tänker på talet 7.</p></div>",
     "familj": "Problemlösning i vardagen",
     "geogebra": false,
     "miniräknare": true,
@@ -118732,14 +118768,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Låt talet vara \\(x\\). Vilken ekvation får du när de två uttrycken ska ge samma resultat?</p>",
+    "ledtrad": "<p>Låt talet vara \\(x\\). Vilken ekvation får du när de två räknesätten ska ge samma resultat?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": "problemlosning",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.36",
@@ -118820,7 +118857,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En kommun har 42 000 invånare. Befolkningen växer med 1,8 % per år.</p><p>Hur många invånare har kommunen efter 5 år enligt modellen? Diskutera också en anledning att vara försiktig med att lita på modellen på lång sikt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Modellen är</p><div class=\"facit-matte\">\\[P(t)=42\\,000\\cdot1{,}018^t\\].</div></div></li><li><p>Efter fem år:</p></li><li><p>\\(P(5)\\approx45\\,919\\).</p></li><li><p><strong>Prognos:</strong> cirka 45 919 invånare.</p></li><li><p>Modellen antar samma procentuella tillväxt varje år.</p></li><li><p>På längre sikt kan till exempel flyttning, födelsetal, bostadsbyggande eller arbetsmarknad förändras, så antagandet behöver inte fortsätta gälla.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentiell modell: \\(y=C\\cdot a^t\\)</p><p>En ökning med 1,8 % ger förändringsfaktorn 1,018.</p><div class=\"facit-matte\">\\[P(t)=42\\,000\\cdot1{,}018^t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[P(5)=42\\,000\\cdot1{,}018^5\\approx45\\,919\\]</div></li><li><p class=\"facit-rubrik\">Modellen förutsätter samma procentuella ökning varje år</p><p>På lång sikt kan inflyttning, födelsetal, bostadsbyggande och arbetsmarknad ändras, så ökningen behöver inte vara 1,8 % varje år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 45 900 invånare efter 5 år. Modellen bygger på att ökningen är 1,8 % varje år, vilket är osäkert på lång sikt.</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": false,
     "miniräknare": true,
@@ -118838,7 +118875,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.39",
@@ -118852,7 +118890,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Ett hushålls koldioxidutsläpp var 5,2 ton per år. Efter några förändringar är utsläppen 3,9 ton per år.</p><p>a) Hur många procent har utsläppen minskat?<br>b) Hushållet vill fortsätta minska utsläppen med 25 % per år från 3,9 ton. Skriv en modell för utsläppen \\(U(n)\\) i ton per år efter \\(n\\) år.<br>c) Efter hur många hela år är utsläppen enligt modellen under 2 ton?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minskningen är \\((5{,}2-3{,}9)/5{,}2=\\)<strong>25 %</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter \\(n\\) år: <strong>\\(U(n)=3{,}9\\cdot0{,}75^n\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(U(2)\\approx2{,}19\\) ton men \\(U(3)\\approx1{,}65\\) ton.</p></li><li><p>Första hela året under 2 ton är därför <strong>3</strong>.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procentuell minskning: \\(\\dfrac{\\text{minskningen}}{\\text{värdet före}}\\)</p><div class=\"facit-matte\">\\[\\frac{5{,}2-3{,}9}{5{,}2}=\\frac{1{,}3}{5{,}2}=0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utsläppen har minskat med 25 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En minskning med 25 % ger förändringsfaktorn 0,75</p><div class=\"facit-matte\">\\[1-0{,}25=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Exponentiell modell: \\(U(n)=C\\cdot a^n\\)</p><p>Startvärdet är 3,9 ton.</p><div class=\"facit-matte\">\\[U(n)=3{,}9\\cdot0{,}75^n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(U(n)=3{,}9\\cdot0{,}75^n\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut utsläppen år för år med modellen</p><div class=\"facit-matte\">\\[\\begin{aligned}&U(2)=3{,}9\\cdot0{,}75^2\\approx2{,}19\\\\&U(3)=3{,}9\\cdot0{,}75^3\\approx1{,}65\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Första hela året under 2 ton</p><p>Efter 2 år är utsläppen fortfarande över 2 ton, men efter 3 år är de under.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 3 år.</p></div></div></div></div>",
     "familj": "Hållbar utveckling",
     "geogebra": false,
     "miniräknare": true,
@@ -118868,7 +118906,7 @@ window.BANKMA1 = [
       "modellering"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Efter startminskningen används samma faktor 0,75 varje år. För sista delen behöver du hitta första heltalet som ger mindre än 2.</p>",
+    "ledtrad": "<p>Jämför minskningen med utsläppen före. En minskning med 25 % per år ger samma förändringsfaktor varje år.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -118877,30 +118915,30 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett hushålls koldioxidutsläpp var 5,2 ton per år. Efter några förändringar är utsläppen 3,9 ton per år.</p><p>Hur många procent har utsläppen minskat?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minskningen är ((5,2-3,9)/5,2=)<strong>25 %</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procentuell minskning: \\(\\dfrac{\\text{minskningen}}{\\text{värdet före}}\\)</p><div class=\"facit-matte\">\\[\\frac{5{,}2-3{,}9}{5{,}2}=\\frac{1{,}3}{5{,}2}=0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utsläppen har minskat med 25 %.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Efter startminskningen används samma faktor 0,75 varje år. För sista delen behöver du hitta första heltalet som ger mindre än 2.</p>",
+        "ledtrad": "<p>Jämför minskningen i ton med utsläppen före förändringarna.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Ett hushålls koldioxidutsläpp var 5,2 ton per år. Efter några förändringar är utsläppen 3,9 ton per år.</p><p>Hushållet vill fortsätta minska utsläppen med 25 % per år från 3,9 ton. Skriv en modell för utsläppen \\(U(n)\\) i ton per år efter \\(n\\) år.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter n år: <strong>\\(U(n)=3{,}9\\cdot0{,}75^n\\)</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En minskning med 25 % ger förändringsfaktorn 0,75</p><div class=\"facit-matte\">\\[1-0{,}25=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Exponentiell modell: \\(U(n)=C\\cdot a^n\\)</p><p>Startvärdet är 3,9 ton.</p><div class=\"facit-matte\">\\[U(n)=3{,}9\\cdot0{,}75^n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(U(n)=3{,}9\\cdot0{,}75^n\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Efter startminskningen används samma faktor 0,75 varje år. För sista delen behöver du hitta första heltalet som ger mindre än 2.</p>",
+        "ledtrad": "<p>Vilken förändringsfaktor hör till en minskning med 25 %? Startvärdet är 3,9 ton.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Ett hushålls koldioxidutsläpp var 5,2 ton per år. Efter några förändringar är utsläppen 3,9 ton per år.</p><p>Efter hur många hela år är utsläppen enligt modellen under 2 ton?</p><p><em>Du kan använda modellen \\(U(n)=3{,}9\\cdot0{,}75^n\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(U(2)\\approx2{,}19\\) ton men \\(U(3)\\approx1{,}65\\) ton.</p></li><li><p>Första hela året under 2 ton är därför <strong>3</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna ut utsläppen år för år med modellen</p><div class=\"facit-matte\">\\[\\begin{aligned}&U(2)=3{,}9\\cdot0{,}75^2\\approx2{,}19\\\\&U(3)=3{,}9\\cdot0{,}75^3\\approx1{,}65\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Första hela året under 2 ton</p><p>Efter 2 år är utsläppen fortfarande över 2 ton, men efter 3 år är de under.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 3 år.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Efter startminskningen används samma faktor 0,75 varje år. För sista delen behöver du hitta första heltalet som ger mindre än 2.</p>",
+        "ledtrad": "<p>Sätt in \\(n=1,2,3,\\ldots\\) i modellen tills värdet är under 2 ton.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -118908,7 +118946,8 @@ window.BANKMA1 = [
     "omrTidigare": "hallbar_utveckling",
     "familjTidigare": [
       "Hållbarhetsberäkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.40",
@@ -118922,7 +118961,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En webbsida frågar sina besökare om de gillar sidan. 92 % svarar ja. Nämn en tydlig anledning att vara försiktig med att använda resultatet för hela befolkningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Personer som besöker en viss webbplats – och dessutom väljer att svara – kan skilja sig mycket från hela befolkningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Besökarna på webbsidan är ett självselekterat urval och behöver inte representera hela befolkningen.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara besökare på sidan kan svara</p><p>De som besöker sidan gillar den troligen mer än andra. Deras svar behöver inte likna hela befolkningens.</p></li><li><p class=\"facit-rubrik\">Självselekterat urval: de svarande väljer själva att vara med</p><p>De som tycker mycket, åt ena eller andra hållet, svarar oftare än andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Besökarna på webbsidan är ett självselekterat urval och behöver inte representera hela befolkningen.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -118941,7 +118980,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
     ],
-    "alternativ": [{"txt": "92 % kan inte vara en andel eftersom procent bara får användas upp till 50 %.", "ratt": false, "kommentar": "Procent kan vara allt upp till 100 %."}, {"txt": "Besökarna på webbsidan är ett självselekterat urval och behöver inte representera hela befolkningen.", "ratt": true}, {"txt": "Resultatet är säkert representativt eftersom fler än hälften svarade ja.", "ratt": false, "kommentar": "Att många svarar ja gör inte urvalet representativt."}, {"txt": "Problemet är enbart att 92 inte är ett heltal.", "ratt": false, "kommentar": "Det spelar ingen roll om 92 är ett heltal. Problemet är vilka som svarar."}]
+    "alternativ": [
+      {
+        "txt": "92 % är för högt för att vara ett riktigt resultat.",
+        "ratt": false,
+        "kommentar": "Ett högt resultat kan vara riktigt. Problemet är vilka som har svarat."
+      },
+      {
+        "txt": "Besökarna på webbsidan är ett självselekterat urval och behöver inte representera hela befolkningen.",
+        "ratt": true
+      },
+      {
+        "txt": "Resultatet är säkert representativt eftersom fler än hälften svarade ja.",
+        "ratt": false,
+        "kommentar": "Att många svarar ja gör inte urvalet representativt."
+      },
+      {
+        "txt": "Man måste veta det exakta antalet svar innan andelen går att räkna ut.",
+        "ratt": false,
+        "kommentar": "Andelen 92 % är redan uträknad. Även tusentals svar från besökare på sidan säger inget säkert om hela befolkningen."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.41",
@@ -119026,7 +119086,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Varför har människor historiskt utvecklat och standardiserat sätt att mäta längd, area och tid?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mätning utvecklades ur praktiska behov av att kunna <strong>jämföra och kommunicera storheter</strong>, till exempel i handel, byggande, jordbruk och tidsplanering.</p></li></ol><p class=\"facit-svar\"><strong>Svar: För att handel, byggande, jordbruk och planering kräver jämförbara mått.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mått behövs när människor ska jämföra och samarbeta</p><p>Vid handel måste köpare och säljare mena samma sak med en viss mängd. Vid byggen och lantmäteri måste längder och areor stämma, och jordbruket behövde en kalender för sådd och skörd.</p></li><li><p class=\"facit-rubrik\">Därför standardiseras enheterna</p><p>Om alla använder samma meter, kilogram och sekund kan mått jämföras mellan orter och länder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> För att handel, byggande, jordbruk och planering kräver jämförbara mått.</p></div>",
     "familj": "Matematikens historia",
     "geogebra": false,
     "miniräknare": true,
@@ -119045,7 +119105,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Matematikens historia och utveckling"
     ],
-    "alternativ": [{"txt": "För att mätning gör positionssystem onödiga.", "ratt": false, "kommentar": "Positionssystem handlar om hur tal skrivs, inte om mätning."}, {"txt": "För att alla geometriska figurer måste ha heltalsmått.", "ratt": false, "kommentar": "Figurer kan ha mått som inte är heltal."}, {"txt": "För att handel, byggande, jordbruk och planering kräver jämförbara mått.", "ratt": true}, {"txt": "För att naturen alltid använder samma lokala måttenheter.", "ratt": false, "kommentar": "Naturen har inga måttenheter. Det är människor som har bestämt dem."}]
+    "alternativ": [
+      {
+        "txt": "För att mätning gör positionssystem onödiga.",
+        "ratt": false,
+        "kommentar": "Positionssystem handlar om hur tal skrivs, inte om mätning."
+      },
+      {
+        "txt": "För att alla geometriska figurer måste ha heltalsmått.",
+        "ratt": false,
+        "kommentar": "Figurer kan ha mått som inte är heltal."
+      },
+      {
+        "txt": "För att handel, byggande, jordbruk och planering kräver jämförbara mått.",
+        "ratt": true
+      },
+      {
+        "txt": "För att naturen alltid använder samma lokala måttenheter.",
+        "ratt": false,
+        "kommentar": "Naturen har inga måttenheter. Det är människor som har bestämt dem."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.43",
@@ -121325,7 +121406,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En annons säger: ”90 % av våra testpersoner rekommenderar produkten.” Det visar sig att 18 av 20 personer rekommenderade den. Förklara varför påståendet är matematiskt korrekt men ändå kan ge en starkare bild än undersökningen motiverar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>18/20 är 90 %.</p></li><li><p>Men <strong>stickprovet är mycket litet</strong>, och vi vet inte hur personerna valdes.</p></li><li><p>Därför är generaliseringen osäker.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{18}{20}=0{,}90=90\\,\\%\\]</div><p>Siffran i annonsen stämmer.</p></li><li><p class=\"facit-rubrik\">Bara 20 testpersoner ger ett osäkert resultat</p><p>Om en person hade svarat annorlunda hade andelen blivit 85 % eller 95 %. Med så få personer kan slumpen påverka resultatet mycket.</p></li><li><p class=\"facit-rubrik\">Vi vet inte hur testpersonerna valdes</p><p>Om företaget valde personer som redan gillade produkten säger resultatet lite om andra kunder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andelen 90 % stämmer, men 20 personer är få och vi vet inte hur de valdes. Resultatet går därför inte att lita på för alla kunder.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -121344,7 +121425,8 @@ window.BANKMA1 = [
     "omrTidigare": "kritisk_granskning",
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.94",
@@ -121357,8 +121439,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Andelen som svarar ja ökar från 20 % till 25 %. En rubrik säger: ”Ökning med 5 %.” Vilken formulering är mest korrekt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden är 25−20=5 <strong>procentenheter</strong>.</p></li><li><p>Relativt utgångsvärdet 20 % är ökningen (5/20=25%).</p></li></ol><p class=\"facit-svar\"><strong>Svar: Andelen ökade med 5 procentenheter, vilket motsvarar en relativ ökning på 25 %.</strong></p></div>",
+    "t": "<p>Andelen elever som cyklar till skolan ökar från 20 % till 25 %. Skoltidningen skriver: ”Ökning med 5 %.” Vilken formulering är mest korrekt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan två procentsatser mäts i procentenheter</p><div class=\"facit-matte\">\\[25\\,\\%-20\\,\\%=5\\text{ procentenheter}\\]</div></li><li><p class=\"facit-rubrik\">Relativ förändring: \\(\\dfrac{\\text{förändringen}}{\\text{startvärdet}}\\)</p><div class=\"facit-matte\">\\[\\frac{5}{20}=0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andelen ökade med 5 procentenheter, vilket motsvarar en relativ ökning på 25 %.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -121377,7 +121459,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
     ],
-    "alternativ": [{"txt": "Andelen ökade med 5 procentenheter, vilket motsvarar en relativ ökning på 25 %.", "ratt": true}, {"txt": "Andelen ökade med exakt 5 % relativt, eftersom 25−20=5.", "ratt": false, "kommentar": "25 − 20 = 5 är procentenheter. Den relativa ökningen är 5/20 = 25 %."}, {"txt": "Andelen ökade med 25 procentenheter och 5 % relativt.", "ratt": false, "kommentar": "Det är omvänt: 5 procentenheter och 25 % relativt."}, {"txt": "Ingen ökning skedde eftersom båda talen är procenttal.", "ratt": false, "kommentar": "Andelen har ökat från 20 % till 25 %."}]
+    "alternativ": [
+      {
+        "txt": "Andelen ökade med 5 procentenheter, vilket motsvarar en relativ ökning på 25 %.",
+        "ratt": true
+      },
+      {
+        "txt": "Andelen ökade med exakt 5 % relativt, eftersom 25−20=5.",
+        "ratt": false,
+        "kommentar": "25 − 20 = 5 är procentenheter. Den relativa ökningen är 5/20 = 25 %."
+      },
+      {
+        "txt": "Andelen ökade med 25 procentenheter och 5 % relativt.",
+        "ratt": false,
+        "kommentar": "Det är omvänt: 5 procentenheter och 25 % relativt."
+      },
+      {
+        "txt": "Ingen ökning skedde eftersom båda talen är procenttal.",
+        "ratt": false,
+        "kommentar": "Andelen har ökat från 20 % till 25 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.95",
@@ -121391,7 +121494,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En graf över försäljning börjar y-axeln vid 980 i stället för 0 och visar en ökning från 1 000 till 1 020. Förklara hur grafen kan ge ett överdrivet intryck.</p><span class=\"fig\"><svg width=\"430\" height=\"260\" viewBox=\"0 0 430 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stapeldiagram där y-axeln börjar vid 980 i stället för 0\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"215\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16.8\" font-weight=\"600\">Försäljning (st)</text><line x1=\"66\" y1=\"210.0\" x2=\"400\" y2=\"210.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"214.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">980</text><line x1=\"66\" y1=\"174.8\" x2=\"400\" y2=\"174.8\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"178.8\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">990</text><line x1=\"66\" y1=\"139.6\" x2=\"400\" y2=\"139.6\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"143.6\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">1000</text><line x1=\"66\" y1=\"104.4\" x2=\"400\" y2=\"104.4\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"108.4\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">1010</text><line x1=\"66\" y1=\"69.2\" x2=\"400\" y2=\"69.2\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"73.2\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">1020</text><line x1=\"66\" y1=\"34.0\" x2=\"400\" y2=\"34.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"38.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">1030</text><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"66\" y1=\"210\" x2=\"400\" y2=\"210\"/><line x1=\"66\" y1=\"210\" x2=\"66\" y2=\"28\"/></g><rect x=\"106.1\" y=\"139.6\" width=\"86.8\" height=\"70.4\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"149.5\" y=\"132.6\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" font-weight=\"700\" fill=\"#2B2527\">1000</text><text x=\"149.5\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16.8\" fill=\"#50494B\">januari</text><rect x=\"273.1\" y=\"69.2\" width=\"86.8\" height=\"140.8\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"316.5\" y=\"62.2\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" font-weight=\"700\" fill=\"#2B2527\">1020</text><text x=\"316.5\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16.8\" fill=\"#50494B\">februari</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Den avklippta y-axeln gör den lilla ökningen på 2 % visuellt mycket större än den är.</p></li><li><p>Med y-axeln från noll ser samma ökning ut så här:</p></li></ol><span class=\"fig\"><svg width=\"430\" height=\"260\" viewBox=\"0 0 430 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Samma data med y-axeln från noll, där staplarna ser nästan lika höga ut\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"215\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16.8\" font-weight=\"600\">Försäljning (st), y-axel från 0</text><line x1=\"66\" y1=\"210.0\" x2=\"400\" y2=\"210.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"214.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">0</text><line x1=\"66\" y1=\"180.7\" x2=\"400\" y2=\"180.7\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"184.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">200</text><line x1=\"66\" y1=\"151.3\" x2=\"400\" y2=\"151.3\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"155.3\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">400</text><line x1=\"66\" y1=\"122.0\" x2=\"400\" y2=\"122.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"126.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">600</text><line x1=\"66\" y1=\"92.7\" x2=\"400\" y2=\"92.7\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"96.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">800</text><line x1=\"66\" y1=\"63.3\" x2=\"400\" y2=\"63.3\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"67.3\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">1000</text><line x1=\"66\" y1=\"34.0\" x2=\"400\" y2=\"34.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"38.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">1200</text><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"66\" y1=\"210\" x2=\"400\" y2=\"210\"/><line x1=\"66\" y1=\"210\" x2=\"66\" y2=\"28\"/></g><rect x=\"106.1\" y=\"63.3\" width=\"86.8\" height=\"146.7\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"149.5\" y=\"56.3\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" font-weight=\"700\" fill=\"#2B2527\">1000</text><text x=\"149.5\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16.8\" fill=\"#50494B\">januari</text><rect x=\"273.1\" y=\"60.4\" width=\"86.8\" height=\"149.6\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"316.5\" y=\"53.4\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" font-weight=\"700\" fill=\"#2B2527\">1020</text><text x=\"316.5\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16.8\" fill=\"#50494B\">februari</text></svg></span></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procentuell förändring: \\(\\dfrac{\\text{nytt}-\\text{gammalt}}{\\text{gammalt}}\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,020-1\\,000}{1\\,000}=0{,}02=2\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Axeln börjar vid 980, inte vid 0</p><p>I grafen ligger 1 000 två steg över axelns början och 1 020 fyra steg över. Ökningen ser därför ut som en fördubbling.</p></li><li><p class=\"facit-rubrik\">Med y-axeln från 0 syns hur liten ökningen är</p><span class=\"fig\"><svg width=\"430\" height=\"260\" viewBox=\"0 0 430 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Samma data med y-axeln från noll, där staplarna ser nästan lika höga ut\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"215\" y=\"22\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16.8\" font-weight=\"600\">Försäljning (st), y-axel från 0</text><line x1=\"66\" y1=\"210.0\" x2=\"400\" y2=\"210.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"214.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">0</text><line x1=\"66\" y1=\"180.7\" x2=\"400\" y2=\"180.7\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"184.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">200</text><line x1=\"66\" y1=\"151.3\" x2=\"400\" y2=\"151.3\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"155.3\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">400</text><line x1=\"66\" y1=\"122.0\" x2=\"400\" y2=\"122.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"126.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">600</text><line x1=\"66\" y1=\"92.7\" x2=\"400\" y2=\"92.7\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"96.7\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">800</text><line x1=\"66\" y1=\"63.3\" x2=\"400\" y2=\"63.3\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"67.3\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">1000</text><line x1=\"66\" y1=\"34.0\" x2=\"400\" y2=\"34.0\" stroke=\"#ECE9E5\" stroke-width=\"1\"/><text x=\"58\" y=\"38.0\" text-anchor=\"end\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" fill=\"#50494B\">1200</text><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"66\" y1=\"210\" x2=\"400\" y2=\"210\"/><line x1=\"66\" y1=\"210\" x2=\"66\" y2=\"28\"/></g><rect x=\"106.1\" y=\"63.3\" width=\"86.8\" height=\"146.7\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"149.5\" y=\"56.3\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" font-weight=\"700\" fill=\"#2B2527\">1000</text><text x=\"149.5\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16.8\" fill=\"#50494B\">januari</text><rect x=\"273.1\" y=\"60.4\" width=\"86.8\" height=\"149.6\" fill=\"#315F91\" opacity=\"0.85\"/><text x=\"316.5\" y=\"53.4\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.11\" font-weight=\"700\" fill=\"#2B2527\">1020</text><text x=\"316.5\" y=\"230\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"16.8\" fill=\"#50494B\">februari</text></svg></span></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ökningen är bara 2 %, men eftersom y-axeln börjar vid 980 ser den ut som en fördubbling.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -121410,7 +121513,8 @@ window.BANKMA1 = [
     "omrTidigare": "kritisk_granskning",
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.96",
@@ -121424,7 +121528,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/3",
     "t": "<p>Två skolor jämför andelen godkända elever:</p><table class='data'><tr><th></th><th>Program 1</th><th>Program 2</th></tr><tr><th>Skola X</th><td>9 av 10</td><td>80 av 100</td></tr><tr><th>Skola Y</th><td>85 av 100</td><td>7 av 10</td></tr></table><p>a) Jämför skolorna inom varje program.<br>b) Jämför total andel godkända.<br>c) Förklara hur X kan vara bättre i båda programmen men sämre totalt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Program 1: X 90 %, Y 85 %.</p></li><li><p>Program 2: X 80 %, Y 70 %.</p></li></ol><p class=\"facit-svar\"><strong>X är högre i båda.</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>X: \\(\\frac{89}{110}\\approx80{,}9\\%\\).</p></li><li><p>Y: \\(\\frac{92}{110}\\approx83{,}6\\%\\).</p></li></ol><p class=\"facit-svar\"><strong>Y är högre totalt.</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gruppstorlekarna är mycket olika.</p></li><li><p>X har nästan alla elever i program 2, där båda skolorna har lägre andel, medan Y har nästan alla i program 1.</p></li></ol><p class=\"facit-svar\"><strong>Den sammanvägda jämförelsen påverkas därför kraftigt av fördelningen mellan programmen.</strong></p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\) i varje program</p><p>Program 1: X har 9/10 = 90 % och Y har 85/100 = 85 %.</p><p>Program 2: X har 80/100 = 80 % och Y har 7/10 = 70 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> X har högre andel godkända i båda programmen.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop godkända och elever för varje skola</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{X: }\\frac{9+80}{10+100}=\\frac{89}{110}\\approx80{,}9\\,\\%\\\\&\\text{Y: }\\frac{85+7}{100+10}=\\frac{92}{110}\\approx83{,}6\\,\\%\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Totalt har Y högre andel godkända.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skolorna har olika många elever i programmen</p><p>X har 100 av sina 110 elever i program 2, där andelen godkända är lägre på båda skolorna. Y har 100 av sina 110 elever i program 1, där andelen är högre.</p></li><li><p class=\"facit-rubrik\">Totalen är ett vägt medelvärde</p><p>X:s totala andel hamnar därför nära 80 % och Y:s nära 85 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala andelen styrs mest av det program där skolan har flest elever, och programmen har olika höga andelar godkända.</p></div></div></div></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -121443,7 +121547,8 @@ window.BANKMA1 = [
     "omrTidigare": "kritisk_granskning",
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.97",
@@ -121457,7 +121562,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Sex elever får först poängen 5, 6, 6, 7, 7, 8. Vid nästa mätning är poängen 5, 6, 6, 7, 7, 20. En lärare säger: ”Gruppens typiska resultat har förbättrats tydligt eftersom medelvärdet har ökat.” Granska slutsatsen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Före: medelvärdet är (39/6=6,5), medianen (6,5).</p></li><li><p>Efter: medelvärdet blir (51/6=8,5), men medianen är fortfarande (6,5).</p></li><li><p>Ökningen i medelvärdet drivs helt av det avvikande värdet 20.</p></li><li><p><strong>Slutsats:</strong> Det är missvisande att säga att gruppens typiska resultat tydligt förbättrats utan att diskutera spridningen och avvikaren.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärde = summan / antalet</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Före: }\\frac{39}{6}=6{,}5\\\\&\\text{Efter: }\\frac{51}{6}=8{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Medianen är medelvärdet av de två mittersta värdena</p><p>Både före och efter är de mittersta värdena 6 och 7, så medianen är 6,5.</p></li><li><p class=\"facit-rubrik\">Bara en elev har fått ett annat resultat</p><p>Den sjätte eleven gick från 8 till 20 poäng. De andra fem har samma poäng som förut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slutsatsen håller inte. Medelvärdet ökar bara på grund av en elev, medan medianen är oförändrad 6,5. Det typiska resultatet har inte förbättrats.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -121476,7 +121581,8 @@ window.BANKMA1 = [
     "omrTidigare": "kritisk_granskning",
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.98",
@@ -121489,27 +121595,30 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett pris höjs med 50 % och sänks sedan med 50 %. Hur stort är slutpriset som andel av ursprungspriset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringsfaktorerna är 1,50 respektive 0,50.</p></li><li><p>Tillsammans ger de</p></li><li><div class=\"facit-matte\">\\[1{,}50\\cdot0{,}50=0{,}75\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> slutpriset är 75 % av ursprungspriset.</p></div>",
+    "t": "<p>Värdet på en fond ökar med 50 % ett år och minskar med 50 % året efter. Hur stort är fondens värde efter de två åren, i procent av värdet från början?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorer</p><p>En ökning med 50 % ger faktorn 1,50 och en minskning med 50 % ger 0,50.</p></li><li><p class=\"facit-rubrik\">Flera förändringar: multiplicera förändringsfaktorerna</p><div class=\"facit-matte\">\\[1{,}50\\cdot0{,}50=0{,}75=75\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera med ett startvärde på 100 kr</p><div class=\"facit-matte\">\\[\\begin{aligned}&100\\cdot1{,}50=150\\\\&150\\cdot0{,}50=75\\end{aligned}\\]</div><p>Minskningen räknas på 150 kr och blir därför större i kronor än ökningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fonden är värd 75 % av startvärdet.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 75,
-    "tolerans": 0.01,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Använd ett startpris på 100 kr eller multiplicera förändringsfaktorerna.</p>",
+    "ledtrad": "<p>Pröva med att fonden är värd 100 kr från början. Minskningen räknas på det nya, högre värdet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": "kritisk_granskning",
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.99",
@@ -121522,8 +121631,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett områdes genomsnittliga elanvändning per hushåll minskar med 10 %, samtidigt som antalet hushåll ökar med 20 %. Hur förändras områdets totala elanvändning, om dessa är de enda förändringarna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Total elanvändning kan ses som antal hushåll gånger användning per hushåll.</p></li><li><p>Den sammanlagda förändringsfaktorn blir</p></li><li><div class=\"facit-matte\">\\[1{,}20\\cdot0{,}90=1{,}08\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: Totalen ökar med 8 %.</strong></p></div>",
+    "t": "<p>En pizzeria höjer priset på sina pizzor med 20 %. Efter höjningen säljer den 10 % färre pizzor. Hur förändras pizzerians intäkter från pizzorna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intäkt = pris · antal sålda pizzor</p></li><li><p class=\"facit-rubrik\">Flera förändringar: multiplicera förändringsfaktorerna</p><div class=\"facit-matte\">\\[1{,}20\\cdot0{,}90=1{,}08\\]</div><p>Faktorn 1,08 betyder en ökning med 8 %.</p></li><li><p class=\"facit-rubrik\">Kontrollera med påhittade tal</p><p>100 pizzor för 100 kr ger 10 000 kr. Efteråt säljs 90 pizzor för 120 kr, alltså 10 800 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intäkterna ökar med 8 %.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -121534,7 +121643,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Multiplicera förändringen i antal hushåll med förändringen per hushåll.</p>",
+    "ledtrad": "<p>Intäkten är pris gånger antal. Vilka förändringsfaktorer har priset och antalet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -121542,7 +121651,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
     ],
-    "alternativ": [{"txt": "Den minskar med 10 %.", "ratt": false, "kommentar": "Ökningen av antalet hushåll räknas inte med."}, {"txt": "Den minskar med 8 %.", "ratt": false, "kommentar": "Faktorn blir 0,9 · 1,2 = 1,08, alltså en ökning."}, {"txt": "Den ökar med 8 %.", "ratt": true}, {"txt": "Den ökar med 10 %.", "ratt": false, "kommentar": "Procentsatser kan inte adderas. Förändringsfaktorerna multipliceras: 0,9 · 1,2 = 1,08."}]
+    "alternativ": [
+      {
+        "txt": "Intäkterna ökar med 10 %.",
+        "ratt": false,
+        "kommentar": "Procentsatser kan inte adderas eller subtraheras. Multiplicera förändringsfaktorerna: 1,20 · 0,90 = 1,08."
+      },
+      {
+        "txt": "Intäkterna ökar med 8 %.",
+        "ratt": true
+      },
+      {
+        "txt": "Intäkterna ökar med 20 %.",
+        "ratt": false,
+        "kommentar": "Då har du inte räknat med att pizzerian säljer färre pizzor."
+      },
+      {
+        "txt": "Intäkterna minskar med 8 %.",
+        "ratt": false,
+        "kommentar": "Faktorn 1,20 · 0,90 = 1,08 är större än 1, så intäkterna ökar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.100",
@@ -121556,7 +121686,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Medellönen på ett företag är 42 000 kr. En person säger: ”Då tjänar de flesta ungefär 42 000 kr.” Är slutsatsen säker?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nej.</strong> Ett medelvärde visar inte hur lönerna är fördelade.</p></li><li><p>Några mycket höga löner kan höja medelvärdet.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärde = summan av lönerna / antalet anställda</p><p>Medelvärdet säger hur stor lönen skulle vara om alla fick lika mycket. Det säger inte hur lönerna är fördelade.</p></li><li><p class=\"facit-rubrik\">Några höga löner kan dra upp medelvärdet</p><p>Om tio personer tjänar 30 000 kr och en chef tjänar 162 000 kr blir medellönen 42 000 kr, fast ingen tjänar 42 000 kr.</p><div class=\"facit-matte\">\\[\\frac{10\\cdot30\\,000+162\\,000}{11}=42\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Medellönen visar inte hur lönerna är fördelade, så de flesta kan tjäna mycket mer eller mindre än 42 000 kr.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -121575,7 +121705,8 @@ window.BANKMA1 = [
     "omrTidigare": "kritisk_granskning",
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.101",
@@ -121589,7 +121720,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En butik höjer först ett pris med 30 % och sänker det sedan med 30 %. Butiken påstår att priset är tillbaka på ursprungsnivån.</p><p>Undersök påståendet med utgångspunkt i ett pris på 200 kr och förklara varför resonemanget är fel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Efter höjningen: \\(200\\cdot1{,}30=260\\) kr.</p></li><li><p>Efter sänkningen: \\(260\\cdot0{,}70=182\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Priset är 182 kr, alltså 9 % lägre än ursprungspriset – inte tillbaka på samma nivå.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Felet är att de båda procenttalen räknas på olika belopp.</p></li><li><p>Höjningen på 30 % beräknas på 200 kr, medan sänkningen på 30 % beräknas på det högre beloppet 260 kr, och blir därför större i kronor.</p></li><li><p>Med förändringsfaktorer syns det direkt: \\(1{,}30\\cdot0{,}70=0{,}91\\), alltså en total minskning med 9 %.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna höjningen och sänkningen i tur och ordning</p><div class=\"facit-matte\">\\[\\begin{aligned}&200\\cdot1{,}30=260\\text{ kr}\\\\&260\\cdot0{,}70=182\\text{ kr}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sänkningen räknas på ett större belopp</p><p>Höjningen är 30 % av 200 kr, alltså 60 kr. Sänkningen är 30 % av 260 kr, alltså 78 kr.</p></li><li><p class=\"facit-rubrik\">Flera förändringar: multiplicera förändringsfaktorerna</p><div class=\"facit-matte\">\\[1{,}30\\cdot0{,}70=0{,}91\\]</div><p>Priset blir 91 % av det ursprungliga, alltså 9 % lägre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset blir 182 kr, inte 200 kr. Påståendet är fel eftersom sänkningen räknas på det högre priset.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -121608,7 +121739,8 @@ window.BANKMA1 = [
     "omrTidigare": "kritisk_granskning",
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.102",
@@ -121622,7 +121754,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/3",
     "t": "<p>I en kommun minskar den genomsnittliga energianvändningen per hushåll med 15 %, men antalet hushåll ökar med 25 %.</p><p>a) Hur förändras total energianvändning?<br>b) Kommunen vill att total användning ska vara 10 % lägre än från början trots 25 % fler hushåll. Hur stor minskning per hushåll krävs?<br>c) Förklara varför ett påstående om ”15 % lägre energianvändning” måste ange om det gäller per hushåll eller totalt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalfaktorn är \\(0{,}85\\cdot1{,}25=1{,}0625\\), alltså en <strong>ökning med 6,25 %</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(q\\) vara den nya faktorn för användningen per hushåll.</p></li><li><p>Kravet är \\(1{,}25q=0{,}90\\), så \\(q=0{,}72\\).</p></li><li><p>Det krävs alltså en <strong>minskning med 28 % per hushåll</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett procenttal måste kopplas till rätt referensstorhet.</p></li><li><p>Lägre användning per hushåll kan samtidigt ge högre total användning om antalet hushåll ökar tillräckligt mycket.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total energianvändning = antal hushåll · användning per hushåll</p></li><li><p class=\"facit-rubrik\">Flera förändringar: multiplicera förändringsfaktorerna</p><div class=\"facit-matte\">\\[1{,}25\\cdot0{,}85=1{,}0625\\]</div><p>Faktorn är större än 1, alltså en ökning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den totala energianvändningen ökar med 6,25 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Låt \\(q\\) vara förändringsfaktorn per hushåll</p><p>Totalt ska faktorn bli 0,90.</p><div class=\"facit-matte\">\\[1{,}25\\cdot q=0{,}90\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(q\\)</p><div class=\"facit-matte\">\\[q=\\frac{0{,}90}{1{,}25}=0{,}72\\]</div><p>Faktorn 0,72 betyder en minskning med 28 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Användningen per hushåll måste minska med 28 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett procenttal måste ha något att räknas på</p><p>”15 % lägre” kan gälla varje hushåll eller hela kommunen.</p></li><li><p class=\"facit-rubrik\">Per hushåll och totalt kan gå åt olika håll</p><p>I a) minskar användningen per hushåll med 15 %, men den totala användningen ökar eftersom det blir fler hushåll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utan att veta vad procenten räknas på går det inte att säga om den totala användningen har minskat.</p></div></div></div></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -121660,7 +121792,8 @@ window.BANKMA1 = [
     "omrTidigare": "kritisk_granskning",
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.103",
@@ -121673,26 +121806,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två resalternativ ger 42 kg respektive 28 kg koldioxidutsläpp. Hur många procent lägre är det andra alternativets utsläpp jämfört med det första?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skillnaden är \\(42-28=14\\) kg.</p></li><li><div class=\"facit-berakning\"><p>Jämfört med det första alternativets 42 kg blir minskningen</p><div class=\"facit-matte\">\\[\\frac{14}{42}=\\frac13\\approx0{,}333\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 33,3 % lägre.</p></div>",
+    "t": "<p>En resa med bil ger 42 kg koldioxidutsläpp. Samma resa med buss ger 28 kg. Hur många procent lägre är utsläppen med buss än med bil?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen i kg</p><div class=\"facit-matte\">\\[42-28=14\\]</div></li><li><p class=\"facit-rubrik\">Procentuell minskning: \\(\\dfrac{\\text{minskningen}}{\\text{värdet före}}\\)</p><p>Jämförelsevärdet är bilens 42 kg.</p><div class=\"facit-matte\">\\[\\frac{14}{42}=\\frac13\\approx0{,}333=33{,}3\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utsläppen är cirka 33 % lägre med buss.</p></div>",
     "familj": "Hållbar utveckling",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "33.3",
-    "tolerans": 0.1,
+    "rättSvar": 33.333333333333336,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Procentuell minskning beräknas med det första alternativets 42 kg som jämförelsevärde.</p>",
+    "ledtrad": "<p>Procentuell minskning räknas med bilens 42 kg som jämförelsevärde.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": "hallbar_utveckling",
     "familjTidigare": [
       "Hållbarhetsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.104",
@@ -121705,8 +121841,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En arbetsplats jämför två pendlingsalternativ under 220 arbetsdagar.</p><p>A ger 2,4 kg utsläpp per dag.<br>B ger 0,9 kg per dag men kräver dessutom en engångsinsats som motsvarar 180 kg utsläpp.</p><p>Vilket alternativ ger minst utsläpp under det första året?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A: (2,4·220=528) kg.</p></li><li><p>B: (0,9·220+180=378) kg.</p></li><li><p><strong>Alternativ B</strong> ger minst utsläpp, 150 kg mindre det första året.</p></li></ol></div>",
+    "t": "<p>Lisa ska välja hur hon tar sig till jobbet under årets 220 arbetsdagar.</p><p>A: Hon kör bil, vilket ger 2,4 kg koldioxidutsläpp per dag.<br>B: Hon åker buss och cyklar en del av vägen. Det ger 0,9 kg per dag, men hon måste köpa en cykel, och tillverkningen av cykeln har gett utsläpp på 180 kg.</p><p>Vilket alternativ ger minst utsläpp under det första året?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utsläpp under året = utsläpp per dag · antal dagar</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{A: }2{,}4\\cdot220=528\\text{ kg}\\\\&\\text{B: }0{,}9\\cdot220+180=378\\text{ kg}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><div class=\"facit-matte\">\\[528-378=150\\]</div><p>B ger 150 kg mindre utsläpp det första året, trots cykeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alternativ B</p></div>",
     "familj": "Hållbar utveckling",
     "geogebra": false,
     "miniräknare": true,
@@ -121725,7 +121861,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Hållbarhetsberäkningar"
     ],
-    "alternativ": [{"txt": "Alternativ A", "ratt": false, "kommentar": "A ger 2,4 · 220 = 528 kg, medan B ger 0,9 · 220 + 180 = 378 kg."}, {"txt": "Alternativ B", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Alternativ A",
+        "ratt": false,
+        "kommentar": "A ger 2,4 · 220 = 528 kg, medan B ger 0,9 · 220 + 180 = 378 kg."
+      },
+      {
+        "txt": "Alternativ B",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.105",
@@ -121738,26 +121885,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>12 solpaneler producerar i genomsnitt 340 kWh vardera under ett år. Hur stor blir den totala produktionen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal paneler gånger produktion per panel</p><div class=\"facit-matte\">\\[12\\cdot340=4\\,080\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 080 kWh</p></div>",
+    "t": "<p>En villa har 12 solpaneler på taket. Varje panel producerar i genomsnitt 340 kWh på ett år. Hur mycket producerar panelerna tillsammans på ett år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total produktion = antal paneler · produktion per panel</p><div class=\"facit-matte\">\\[12\\cdot340=4\\,080\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Panelerna producerar 4 080 kWh på ett år.</p></div>",
     "familj": "Hållbar utveckling",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "4080",
-    "tolerans": null,
+    "rättSvar": 4080,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Alla 12 paneler antas producera 340 kWh vardera. Multiplicera antal paneler med produktion per panel.</p>",
+    "ledtrad": "<p>Alla 12 paneler producerar lika mycket. Multiplicera antalet paneler med produktionen per panel.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": "hallbar_utveckling",
     "familjTidigare": [
       "Hållbarhetsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kWh",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.106",
@@ -121771,13 +121921,13 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En region vill att de totala utsläppen om 8 år ska vara 25 % lägre än idag. Samtidigt väntas befolkningen öka med 1,5 % per år.</p><p>Antag att utsläppen per person minskar med samma procent varje år.</p><p>Hur stor årlig procentuell minskning per person krävs för att regionens totala mål ska nås?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt q vara den årliga faktorn för utsläpp per person.</p></li><li><p>Befolkningen får faktor 1,015 per år, så total utsläppsfaktor per år blir \\(1{,}015q\\).</p></li><li><p>Målet ger \\((1{,}015q)^8=0{,}75\\), alltså \\(q=0{,}75^{1/8}/1{,}015\\approx0{,}95042\\).</p></li><li><p>Per person krävs därför en årlig minskning på cirka <strong>4,96 %</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totala utsläpp = befolkning · utsläpp per person</p><p>Låt \\(q\\) vara den årliga förändringsfaktorn för utsläppen per person. Befolkningen har faktorn 1,015 per år.</p><p>De totala utsläppen får då faktorn \\(1{,}015q\\) varje år.</p></li><li><p class=\"facit-rubrik\">Efter 8 år ska utsläppen vara 75 % av dagens</p><div class=\"facit-matte\">\\[(1{,}015q)^8=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Dra åttonde roten ur båda leden</p><div class=\"facit-matte\">\\[\\begin{aligned}&1{,}015q=0{,}75^{1/8}\\approx0{,}96468\\\\&q\\approx\\frac{0{,}96468}{1{,}015}\\approx0{,}95042\\end{aligned}\\]</div><p>Ekvationen kan också lösas grafiskt i GeoGebra.</p></li><li><p class=\"facit-rubrik\">Faktorn 0,95042 betyder en minskning</p><div class=\"facit-matte\">\\[1-0{,}95042=0{,}04958\\approx4{,}96\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Utsläppen per person måste minska med cirka 4,96 % per år.</p></div>",
     "familj": "Hållbar utveckling",
     "geogebra": true,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "4.96",
-    "tolerans": 0.01,
+    "rättSvar": 4.957770447260145,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp"
@@ -121789,7 +121939,10 @@ window.BANKMA1 = [
     "omrTidigare": "hallbar_utveckling",
     "familjTidigare": [
       "Hållbarhetsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.107",
@@ -121802,14 +121955,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En verksamhet minskar sitt matsvinn från 250 kg till 190 kg per vecka. Hur många kilogram mindre svinn blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan före och efter</p><div class=\"facit-matte\">\\[250-190=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 kg mindre per vecka</p></div>",
+    "t": "<p>En skolrestaurang minskar sitt matsvinn från 250 kg till 190 kg per vecka. Hur många kilogram mindre svinn blir det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen = värdet före − värdet efter</p><div class=\"facit-matte\">\\[250-190=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svinnet minskar med 60 kg per vecka.</p></div>",
     "familj": "Hållbar utveckling",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "60",
-    "tolerans": null,
+    "rättSvar": 60,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp"
@@ -121821,7 +121974,10 @@ window.BANKMA1 = [
     "omrTidigare": "hallbar_utveckling",
     "familjTidigare": [
       "Hållbarhetsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.108",
@@ -121834,26 +121990,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Den genomsnittliga elanvändningen per hushåll minskar med 12 %, samtidigt som antalet hushåll ökar med 10 %.</p><p>Hur förändras den totala elanvändningen om inget annat ändras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Total användning påverkas både av användningen per hushåll och antalet hushåll.</p></li><li><div class=\"facit-berakning\"><p>Förändringsfaktorn blir</p><div class=\"facit-matte\">\\[0{,}88\\cdot1{,}10=0{,}968\\].</div></div></li><li><p>96,8 % återstår, alltså <strong>minskar totalen med 3,2 %</strong>.</p></li></ol></div>",
+    "t": "<p>Ett badhus sänker entrépriset med 12 %. Efter sänkningen kommer det 10 % fler besökare. Med hur många procent minskar badhusets intäkter från entréerna?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intäkt = entrépris · antal besökare</p></li><li><p class=\"facit-rubrik\">Flera förändringar: multiplicera förändringsfaktorerna</p><div class=\"facit-matte\">\\[0{,}88\\cdot1{,}10=0{,}968\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 0,968 är mindre än 1, alltså en minskning</p><div class=\"facit-matte\">\\[1-0{,}968=0{,}032=3{,}2\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Intäkterna minskar med 3,2 %.</p></div>",
     "familj": "Hållbar utveckling",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "3.2",
-    "tolerans": null,
+    "rättSvar": 3.2,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Du kan inte lägga ihop −12 % och +10 %. Multiplicera i stället förändringsfaktorerna.</p>",
+    "ledtrad": "<p>Du kan inte räkna −12 % + 10 %. Skriv förändringsfaktorerna för priset och för antalet besökare och multiplicera dem.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": "hallbar_utveckling",
     "familjTidigare": [
       "Hållbarhetsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.109",
@@ -121866,26 +122025,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett hushåll minskar sin elanvändning från 12 500 kWh till 10 750 kWh per år. Hur stor är minskningen i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minskningen är \\(12\\,500-10\\,750=1\\,750\\) kWh.</p></li><li><p>Relativt ursprungsvärdet:</p><div class=\"facit-matte\">\\[\\frac{1\\,750}{12\\,500}=0{,}14\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 %.</p></div>",
+    "t": "<p>Familjen Berg minskar sin vattenförbrukning från 250 m³ till 215 m³ per år genom att duscha kortare. Hur många procent har förbrukningen minskat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen i m³</p><div class=\"facit-matte\">\\[250-215=35\\]</div></li><li><p class=\"facit-rubrik\">Procentuell minskning: \\(\\dfrac{\\text{minskningen}}{\\text{värdet före}}\\)</p><div class=\"facit-matte\">\\[\\frac{35}{250}=0{,}14=14\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förbrukningen har minskat med 14 %.</p></div>",
     "familj": "Hållbar utveckling",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "14",
-    "tolerans": null,
+    "rättSvar": 14,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Dividera minskningen med ursprungsvärdet 12 500 kWh.</p>",
+    "ledtrad": "<p>Dela minskningen med förbrukningen före.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": "hallbar_utveckling",
     "familjTidigare": [
       "Hållbarhetsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.110",
@@ -121898,14 +122060,14 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En verksamhet har 80 ton avfall per år och återvinner 45 % av det. Nästa år minskar den totala mängden avfall med 10 %, samtidigt som mängden återvunnet avfall ökar med 20 %.</p><p>Hur stor andel av avfallet återvinns då?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först återvinns (0,45·80=36) ton.</p></li><li><p>Nästa år blir den återvunna mängden (36·1,20=43,2) ton och total avfallsmängd (80·0,90=72) ton.</p></li><li><p>Andelen är (43,2/72=)<strong>60 %</strong>.</p></li></ol></div>",
+    "t": "<p>Ett företag har 80 ton avfall per år och återvinner 45 % av det. Nästa år minskar den totala mängden avfall med 10 %, samtidigt som mängden återvunnet avfall ökar med 20 %.</p><p>Hur stor andel av avfallet återvinns då?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Återvunnen mängd i dag</p><div class=\"facit-matte\">\\[0{,}45\\cdot80=36\\text{ ton}\\]</div></li><li><p class=\"facit-rubrik\">Både den återvunna och den totala mängden ändras</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Återvunnet: }36\\cdot1{,}20=43{,}2\\\\&\\text{Totalt: }80\\cdot0{,}90=72\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{43{,}2}{72}=0{,}60=60\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 % av avfallet återvinns.</p></div>",
     "familj": "Hållbar utveckling",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "60.0",
-    "tolerans": null,
+    "rättSvar": 60,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -121917,7 +122079,10 @@ window.BANKMA1 = [
     "omrTidigare": "hallbar_utveckling",
     "familjTidigare": [
       "Hållbarhetsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.111",
@@ -121930,14 +122095,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En person använder i genomsnitt 120 liter vatten per dag. Ungefär hur många kubikmeter blir det på ett år? Använd 365 dagar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På ett år används \\(120\\cdot365=43\\,800\\) liter.</p></li><li><p>Eftersom 1 000 liter är 1 m³ blir det \\(43{,}8\\) m³.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 43,8 m³.</p></div>",
+    "t": "<p>En person använder i genomsnitt 120 liter vatten per dag. Hur många kubikmeter blir det på ett år? Använd 365 dagar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Liter per år = liter per dag · antal dagar</p><div class=\"facit-matte\">\\[120\\cdot365=43\\,800\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Omvandla: \\(1\\,000\\text{ liter}=1\\text{ m}^3\\)</p><div class=\"facit-matte\">\\[\\frac{43\\,800}{1\\,000}=43{,}8\\text{ m}^3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det blir 43,8 m³ på ett år.</p></div>",
     "familj": "Hållbar utveckling",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 43.8,
-    "tolerans": 0.1,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp"
@@ -121949,7 +122114,10 @@ window.BANKMA1 = [
     "omrTidigare": "hallbar_utveckling",
     "familjTidigare": [
       "Hållbarhetsberäkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m³",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.112",
@@ -121963,24 +122131,24 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En verksamhets utsläpp är 1 200 ton per år och fördelas så här:</p><p>el 50 %, transporter 30 %, uppvärmning 20 %.</p><p>Planerade åtgärder minskar elutsläppen med 25 %, transportutsläppen med 40 % och uppvärmningsutsläppen med 10 %.</p><span class=\"fig\"><svg width=\"440\" height=\"250\" viewBox=\"0 0 440 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"stapeldiagram över utsläpp\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"80\" y=\"52.8\" width=\"65\" height=\"152.2\" fill=\"#F4F2EF\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"112.5\" y=\"45.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">600</text><text x=\"112.5\" y=\"225\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">el</text><rect x=\"180\" y=\"113.7\" width=\"65\" height=\"91.3\" fill=\"#F4F2EF\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"212.5\" y=\"106.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">360</text><text x=\"212.5\" y=\"225\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">transport</text><rect x=\"280\" y=\"144.1\" width=\"65\" height=\"60.9\" fill=\"#F4F2EF\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"312.5\" y=\"137.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">240</text><text x=\"312.5\" y=\"225\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">värme</text><line x1=\"55\" y1=\"205\" x2=\"415\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"1.7\"/></svg></span><p>a) Når verksamheten målet att minska de totala utsläppen med 30 %?<br>b) Om bara uppvärmningen kan förbättras ytterligare, hur många procent av de <em>återstående</em> uppvärmningsutsläppen måste då tas bort för att precis nå målet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ursprungligen: el 600 ton, transporter 360 ton, uppvärmning 240 ton.</p></li><li><p>Efter åtgärder: 450 + 216 + 216 = <strong>882 ton</strong>.</p></li><li><p>Det är 318 ton mindre, alltså <strong>26,5 %</strong>.</p></li><li><p>Målet 30 % nås därför <strong>inte</strong>.</p></li><li><p>30 % minskning kräver högst 840 ton.</p></li><li><p>Ytterligare 42 ton måste bort.</p></li><li><p>Av kvarvarande 216 ton uppvärmningsutsläpp är (42/216≈)<strong>19,4 %</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om andelarna till ton</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{El: }0{,}50\\cdot1\\,200=600\\\\&\\text{Transport: }0{,}30\\cdot1\\,200=360\\\\&\\text{Värme: }0{,}20\\cdot1\\,200=240\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nytt värde = förändringsfaktor · gammalt värde</p><div class=\"facit-matte\">\\[\\begin{aligned}&600\\cdot0{,}75=450\\\\&360\\cdot0{,}60=216\\\\&240\\cdot0{,}90=216\\\\&450+216+216=882\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Målet: 30 % lägre betyder att 70 % får vara kvar</p><div class=\"facit-matte\">\\[0{,}70\\cdot1\\,200=840\\]</div><p>882 ton är mer än 840 ton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, utsläppen blir 882 ton, men målet kräver högst 840 ton.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högst 70 % av 1 200 ton får vara kvar</p><div class=\"facit-matte\">\\[0{,}70\\cdot1\\,200=840\\]</div></li><li><p class=\"facit-rubrik\">Så mycket mer måste bort</p><div class=\"facit-matte\">\\[882-840=42\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\) av de återstående uppvärmningsutsläppen</p><div class=\"facit-matte\">\\[\\frac{42}{216}\\approx0{,}194=19{,}4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ytterligare 19,4 % av de återstående uppvärmningsutsläppen måste bort.</p></div></div></div></div>",
     "familj": "Hållbar utveckling",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
       "nej",
-      19.4
+      19.444444444444446
     ],
     "tolerans": [
       null,
-      0.1
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Översätt först varje procentandel till ton. Jämför sedan totalsumman med 70 % av 1 200 ton.</p>",
+    "ledtrad": "<p>Räkna om varje procentandel till ton. Jämför sedan summan med 70 % av 1 200 ton.</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": true,
@@ -121998,20 +122166,20 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En verksamhets utsläpp är 1 200 ton per år och fördelas så här:</p><p>el 50 %, transporter 30 %, uppvärmning 20 %.</p><p>Planerade åtgärder minskar elutsläppen med 25 %, transportutsläppen med 40 % och uppvärmningsutsläppen med 10 %.</p><span class=\"fig\"><svg width=\"440\" height=\"250\" viewBox=\"0 0 440 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"stapeldiagram över utsläpp\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"80\" y=\"52.8\" width=\"65\" height=\"152.2\" fill=\"#F4F2EF\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"112.5\" y=\"45.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">600</text><text x=\"112.5\" y=\"225\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">el</text><rect x=\"180\" y=\"113.7\" width=\"65\" height=\"91.3\" fill=\"#F4F2EF\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"212.5\" y=\"106.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">360</text><text x=\"212.5\" y=\"225\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">transport</text><rect x=\"280\" y=\"144.1\" width=\"65\" height=\"60.9\" fill=\"#F4F2EF\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"312.5\" y=\"137.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">240</text><text x=\"312.5\" y=\"225\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">värme</text><line x1=\"55\" y1=\"205\" x2=\"415\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"1.7\"/></svg></span><p>Når verksamheten målet att minska de totala utsläppen med 30 %?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ursprungligen är utsläppen 600 ton el, 360 ton transporter och 240 ton uppvärmning.</p></li><li><p>Efter åtgärderna återstår \\(450+216+216=882\\) ton.</p></li><li><p>Minskningen är \\(318/1200=26{,}5\\,\\%\\), så 30 %-målet nås inte.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna om andelarna till ton</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{El: }0{,}50\\cdot1\\,200=600\\\\&\\text{Transport: }0{,}30\\cdot1\\,200=360\\\\&\\text{Värme: }0{,}20\\cdot1\\,200=240\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Nytt värde = förändringsfaktor · gammalt värde</p><div class=\"facit-matte\">\\[\\begin{aligned}&600\\cdot0{,}75=450\\\\&360\\cdot0{,}60=216\\\\&240\\cdot0{,}90=216\\\\&450+216+216=882\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Målet: 30 % lägre betyder att 70 % får vara kvar</p><div class=\"facit-matte\">\\[0{,}70\\cdot1\\,200=840\\]</div><p>882 ton är mer än 840 ton.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, utsläppen blir 882 ton, men målet kräver högst 840 ton.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Översätt först varje procentandel till ton. Jämför sedan totalsumman med 70 % av 1 200 ton.</p>",
+        "ledtrad": "<p>Räkna ut hur många ton varje del är före och efter åtgärderna. Hur mycket får vara kvar om utsläppen ska minska med 30 %?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En verksamhets utsläpp är 1 200 ton per år och fördelas så här:</p><p>el 50 %, transporter 30 %, uppvärmning 20 %.</p><p>Planerade åtgärder minskar elutsläppen med 25 %, transportutsläppen med 40 % och uppvärmningsutsläppen med 10 %.</p><span class=\"fig\"><svg width=\"440\" height=\"250\" viewBox=\"0 0 440 250\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"stapeldiagram över utsläpp\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"80\" y=\"52.8\" width=\"65\" height=\"152.2\" fill=\"#F4F2EF\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"112.5\" y=\"45.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">600</text><text x=\"112.5\" y=\"225\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">el</text><rect x=\"180\" y=\"113.7\" width=\"65\" height=\"91.3\" fill=\"#F4F2EF\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"212.5\" y=\"106.7\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">360</text><text x=\"212.5\" y=\"225\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">transport</text><rect x=\"280\" y=\"144.1\" width=\"65\" height=\"60.9\" fill=\"#F4F2EF\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"312.5\" y=\"137.1\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">240</text><text x=\"312.5\" y=\"225\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.44\">värme</text><line x1=\"55\" y1=\"205\" x2=\"415\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"1.7\"/></svg></span><p>Om bara uppvärmningen kan förbättras ytterligare, hur många procent av de <em>återstående</em> uppvärmningsutsläppen måste då tas bort för att precis nå målet?</p><p><em>Efter de planerade åtgärderna återstår totalt 882 ton, varav 216 ton kommer från uppvärmning.</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En minskning med 30 % kräver högst \\(0{,}70\\cdot1200=840\\) ton totalt.</p></li><li><p>Ytterligare 42 ton måste bort från de 216 ton som återstår från uppvärmningen: \\(42/216\\approx19{,}4\\,\\%\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högst 70 % av 1 200 ton får vara kvar</p><div class=\"facit-matte\">\\[0{,}70\\cdot1\\,200=840\\]</div></li><li><p class=\"facit-rubrik\">Så mycket mer måste bort</p><div class=\"facit-matte\">\\[882-840=42\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\) av de återstående uppvärmningsutsläppen</p><div class=\"facit-matte\">\\[\\frac{42}{216}\\approx0{,}194=19{,}4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ytterligare 19,4 % av de återstående uppvärmningsutsläppen måste bort.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Översätt först varje procentandel till ton. Jämför sedan totalsumman med 70 % av 1 200 ton.</p>",
+        "ledtrad": "<p>Hur många ton får utsläppen vara som mest? Jämför med 882 ton och dela skillnaden med 216 ton.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -122019,7 +122187,12 @@ window.BANKMA1 = [
     "omrTidigare": "hallbar_utveckling",
     "familjTidigare": [
       "Hållbarhetsberäkningar"
-    ]
+    ],
+    "svarEnhet": [
+      null,
+      "%"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.113",
@@ -122032,14 +122205,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En kommun har 84 000 invånare. Befolkningen ökar med 1,2 % på ett år. Hur många invånare motsvarar ökningen ungefär?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent av ett tal: \\(\\text{andel i decimalform}\\cdot\\text{det hela}\\)</p><div class=\"facit-matte\">\\[0{,}012\\cdot84\\,000=1\\,008\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1 008 personer</p></div>",
+    "t": "<p>En kommun har 84 000 invånare. Befolkningen ökar med 1,2 % på ett år. Hur många fler invånare har kommunen efter ett år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Del = andel · det hela</p><p>1,2 % skrivs 0,012.</p><div class=\"facit-matte\">\\[0{,}012\\cdot84\\,000=1\\,008\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kommunen får 1 008 fler invånare.</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "1008",
-    "tolerans": 1,
+    "rättSvar": 1008,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -122050,7 +122223,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "invånare",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.114",
@@ -122063,14 +122239,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>120 personer har i genomsnitt 18 minuters restid till en servicepunkt. 80 personer har i genomsnitt 32 minuter.</p><p>Bestäm den genomsnittliga restiden för alla 200 personer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Viktat medelvärde: total restid delat med antal personer</p><div class=\"facit-matte\">\\[\\frac{120\\cdot18+80\\cdot32}{200}=\\frac{2\\,160+2\\,560}{200}\\]</div></li><li><p class=\"facit-rubrik\">Beräkna</p><div class=\"facit-matte\">\\[\\frac{4\\,720}{200}=23{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23,6 minuter</p></div>",
+    "t": "<p>120 personer har i genomsnitt 18 minuters resväg till närmaste vårdcentral. 80 personer har i genomsnitt 32 minuter.</p><p>Hur lång är den genomsnittliga restiden för alla 200 personer?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Total restid för varje grupp = antal · medelvärde</p><div class=\"facit-matte\">\\[\\begin{aligned}&120\\cdot18=2\\,160\\text{ min}\\\\&80\\cdot32=2\\,560\\text{ min}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Viktat medelvärde = total restid / antal personer</p><div class=\"facit-matte\">\\[\\frac{2\\,160+2\\,560}{200}=\\frac{4\\,720}{200}=23{,}6\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Svaret ligger närmare 18 än 32 minuter, eftersom gruppen med 18 minuter är större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den genomsnittliga restiden är 23,6 minuter.</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "23.6",
-    "tolerans": null,
+    "rättSvar": 23.6,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -122081,7 +122257,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "minuter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.115",
@@ -122095,13 +122274,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En skola har plats för 900 elever och har just nu 765 elever. Hur stor andel av platserna är fyllda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{765}{900}=0{,}85=85\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 85 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{765}{900}=0{,}85=85\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 85 % av platserna är fyllda.</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "85",
-    "tolerans": null,
+    "rättSvar": 85,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -122112,7 +122291,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.116",
@@ -122125,25 +122307,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En kommun har 30 000 invånare och befolkningen modelleras med 1,8 % årlig ökning.</p><p>Efter hur många hela år är befolkningen enligt modellen för första gången större än 35 000?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lös digitalt</p><div class=\"facit-matte\">\\[30\\,000\\cdot1{,}018^t=35\\,000\\].</div></div></li><li><p>Det ger \\(t\\approx8{,}64\\).</p></li><li><p>Vid 8 hela år är gränsen ännu inte passerad, men vid 9 år är den det.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 9 år.</strong></p></div>",
+    "t": "<p>En kommun har 30 000 invånare. Befolkningen väntas öka med 2,5 % per år.</p><p>Efter hur många hela år har kommunen för första gången mer än 35 000 invånare?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentiell modell: \\(y=C\\cdot a^t\\)</p><div class=\"facit-matte\">\\[P(t)=30\\,000\\cdot1{,}025^t\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(P(t)=35\\,000\\) grafiskt i GeoGebra</p><p>Rita \\(y=30\\,000\\cdot1{,}025^x\\) och \\(y=35\\,000\\). Skärningspunkten har \\(x\\approx6{,}24\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera de hela åren runt skärningen</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(6)=30\\,000\\cdot1{,}025^6\\approx34\\,791\\\\&P(7)=30\\,000\\cdot1{,}025^7\\approx35\\,661\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 7 år.</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": true,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "9",
-    "tolerans": null,
+    "rättSvar": 7,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Den digitala lösningen ligger mellan år 8 och 9. Frågan gäller första hela år då värdet är större än gränsen.</p>",
+    "ledtrad": "<p>Skriv en modell med förändringsfaktorn 1,025. Lös ekvationen digitalt eller pröva olika hela år.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "år",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.117",
@@ -122156,25 +122341,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett månadskort kostar 720 kr. En person gör 40 enkelresor under månaden. Vad blir kostnaden per resa om månadskortet används?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{720}{40}=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 kr per resa</p></div>",
+    "t": "<p>Ett årskort på gymmet kostar 4 680 kr. Sara tränar 3 gånger i veckan under årets alla 52 veckor. Vad kostar varje träningspass med årskortet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal pass på ett år = pass per vecka · antal veckor</p><div class=\"facit-matte\">\\[3\\cdot52=156\\]</div></li><li><p class=\"facit-rubrik\">Pris per pass = årskortets pris / antal pass</p><div class=\"facit-matte\">\\[\\frac{4\\,680}{156}=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje pass kostar 30 kr.</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": false,
-    "miniräknare": false,
+    "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "18",
-    "tolerans": null,
+    "rättSvar": 30,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Fördela månadskortets kostnad på de 40 resorna.</p>",
+    "ledtrad": "<p>Räkna först ut hur många gånger Sara tränar på ett år.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.118",
@@ -122188,7 +122376,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En kommun består av två områden med olika tillväxt:</p><span class=\"fig\"><svg width=\"420\" height=\"215\" viewBox=\"0 0 420 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tabell över två områdens befolkning och tillväxt\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"45\" y=\"42\" width=\"330\" height=\"135\" fill=\"#fff\" stroke=\"#2B2527\"/>\n<line x1=\"45\" y1=\"87\" x2=\"375\" y2=\"87\" stroke=\"#B8B4BA\"/>\n<line x1=\"45\" y1=\"132\" x2=\"375\" y2=\"132\" stroke=\"#B8B4BA\"/>\n<line x1=\"155\" y1=\"42\" x2=\"155\" y2=\"177\" stroke=\"#B8B4BA\"/>\n<line x1=\"265\" y1=\"42\" x2=\"265\" y2=\"177\" stroke=\"#B8B4BA\"/>\n<text x=\"100\" y=\"70\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">område</text>\n<text x=\"210\" y=\"70\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">start</text>\n<text x=\"320\" y=\"70\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">årlig ändring</text>\n<text x=\"100\" y=\"115\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">A</text>\n<text x=\"210\" y=\"115\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">24 000</text>\n<text x=\"320\" y=\"115\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">+1,0 %</text>\n<text x=\"100\" y=\"160\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">B</text>\n<text x=\"210\" y=\"160\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">16 000</text>\n<text x=\"320\" y=\"160\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">+3,5 %</text>\n</svg></span><p>Modellerna är alltså \\(A(t)=24\\,000\\cdot1{,}01^t\\) och \\(B(t)=16\\,000\\cdot1{,}035^t\\).</p><p>Efter hur många hela år överstiger kommunens totala befolkning 45 000? Förklara varför man inte kan använda en enda av procentsatserna 1,0 % eller 3,5 % på hela startbefolkningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modellera områdena var för sig:</p><div class=\"facit-matte\">\\[A(t)=24\\,000\\cdot1{,}01^t\\],</div></li><li><div class=\"facit-matte\">\\[B(t)=16\\,000\\cdot1{,}035^t\\].</div></li><li><div class=\"facit-berakning\"><p>Lös digitalt</p><div class=\"facit-matte\">\\[A(t)+B(t)=45\\,000\\].</div></div></li><li><p>Det ger \\(t\\approx5{,}84\\), så summan passerar 45 000 första gången efter <strong>6 hela år</strong>.</p></li><li><p>Man kan inte använda 1,0 % eller 3,5 % på hela startbefolkningen, eftersom de två delarna har olika storlek och olika relativa förändringar.</p></li><li><p>Kommunens sammanlagda förändringsfaktor blir därför inte konstant lika med någon av procentsatserna.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellera områdena var för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&A(t)=24\\,000\\cdot1{,}01^t\\\\&B(t)=16\\,000\\cdot1{,}035^t\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(A(t)+B(t)=45\\,000\\) grafiskt</p><p>Rita \\(y=A(x)+B(x)\\) och \\(y=45\\,000\\) i GeoGebra. Skärningen har \\(x\\approx5{,}84\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera de hela åren</p><div class=\"facit-matte\">\\[\\begin{aligned}&A(5)+B(5)\\approx44\\,227\\\\&A(6)+B(6)\\approx45\\,145\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">En procentsats för hela kommunen fungerar inte</p><p>Områdena växer olika snabbt. Räknar man 1,0 % på alla 40 000 invånare blir ökningen för liten, och med 3,5 % blir den för stor.</p><p>B:s andel av kommunen växer dessutom, så den sammanlagda ökningen i procent ändras från år till år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 6 år. Områdena växer olika snabbt, så ingen av procentsatserna gäller för hela kommunen.</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": true,
     "miniräknare": true,
@@ -122206,7 +122394,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.119",
@@ -122220,13 +122409,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Antalet invånare ökar från 32 000 till 33 280 på ett år. Hur stor är ökningen i procent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Ökningen är</p><div class=\"facit-matte\">\\[33\\,280-32\\,000=1\\,280\\].</div></div></li><li><div class=\"facit-berakning\"><p>Relativt 32 000 blir det</p><div class=\"facit-matte\">\\[1\\,280/32\\,000=0{,}04\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökningen</p><div class=\"facit-matte\">\\[33\\,280-32\\,000=1\\,280\\]</div></li><li><p class=\"facit-rubrik\">Procentuell förändring: \\(\\dfrac{\\text{nytt}-\\text{gammalt}}{\\text{gammalt}}\\)</p><div class=\"facit-matte\">\\[\\frac{1\\,280}{32\\,000}=0{,}04=4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet invånare har ökat med 4 %.</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "4",
-    "tolerans": null,
+    "rättSvar": 4,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -122237,7 +122426,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.120",
@@ -122250,25 +122442,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Enkelbiljett kostar 32 kr. Ett månadskort kostar 690 kr.</p><p>Från hur många enkelresor under en månad blir månadskortet billigare?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Månadskortet är billigare när \\(32n&gt;690\\).</p></li><li><p>Eftersom \\(690/32\\approx 21{,}56\\) måste n vara minst <strong>22 resor</strong>.</p></li></ol></div>",
+    "t": "<p>En enkelbiljett på bussen kostar 32 kr och ett månadskort kostar 690 kr.</p><p>Från hur många enkelresor under en månad blir månadskortet billigare?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kostnad med enkelbiljetter: \\(32n\\) kr för \\(n\\) resor</p></li><li><p class=\"facit-rubrik\">Månadskortet är billigare när \\(32n\\gt690\\)</p><div class=\"facit-matte\">\\[n\\gt\\frac{690}{32}\\approx21{,}6\\]</div></li><li><p class=\"facit-rubrik\">Antalet resor är ett heltal, så pröva 21 och 22</p><div class=\"facit-matte\">\\[\\begin{aligned}&21\\cdot32=672\\lt690\\\\&22\\cdot32=704\\gt690\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från 22 resor i månaden.</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "22",
-    "tolerans": null,
+    "rättSvar": 22,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Jämför kostnaden \\(32n\\) med 690 kr. Eftersom antalet resor är ett heltal behöver du avrunda åt rätt håll.</p>",
+    "ledtrad": "<p>Jämför kostnaden \\(32n\\) kr med 690 kr. Antalet resor är ett heltal, så tänk på åt vilket håll du ska avrunda.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "resor",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.121",
@@ -122282,13 +122477,13 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En kommun har 48 000 invånare. Av dem är 18 % minst 65 år. Gruppen 65+ väntas öka med 3,5 % per år medan övriga invånare ökar med 0,5 % per år.</p><p>Efter hur många hela år utgör gruppen 65+ för första gången mer än 22 % av kommunens befolkning? Bygg modellen själv.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>65+-gruppen är från början 8 640 personer och övriga 39 360.</p></li><li><p>Efter \\(t\\) år är andelen</p></li><li><p>\\[\\frac{8640\\cdot1{,}035^t}{8640\\cdot1{,}035^t+39\\,360\\cdot1{,}005^t}.\\]</p></li><li><p>Andelen passerar 22 % vid ungefär \\(t=8{,}52\\), så första hela året över 22 % är <strong>9 år</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp befolkningen i två grupper</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{65+: }0{,}18\\cdot48\\,000=8\\,640\\\\&\\text{Övriga: }48\\,000-8\\,640=39\\,360\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Modellera grupperna var för sig</p><p>\\(A(t)\\) är antalet som är 65 år eller äldre och \\(B(t)\\) antalet övriga.</p><div class=\"facit-matte\">\\[\\begin{aligned}&A(t)=8\\,640\\cdot1{,}035^t\\\\&B(t)=39\\,360\\cdot1{,}005^t\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Andel: \\(\\dfrac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\text{andel}=\\frac{A(t)}{A(t)+B(t)}\\]</div></li><li><p class=\"facit-rubrik\">Pröva hela år kring gränsen 22 %</p><div class=\"facit-matte\">\\[\\begin{aligned}&t=8:\\ \\text{andel}\\approx21{,}7\\,\\%\\\\&t=9:\\ \\text{andel}\\approx22{,}2\\,\\%\\end{aligned}\\]</div><p>Andelen kan också ritas i GeoGebra tillsammans med linjen y = 0,22.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 9 år.</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": true,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "9",
-    "tolerans": null,
+    "rättSvar": 9,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "modellering",
@@ -122300,7 +122495,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "år",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.122",
@@ -122314,13 +122512,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kommun har 54 000 invånare och en yta på 180 km². Bestäm befolkningstätheten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Befolkningstätheten är antal invånare dividerat med area:</p><div class=\"facit-matte\">\\[54\\,000/180=300\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 invånare/km².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Befolkningstäthet = antal invånare / area</p><div class=\"facit-matte\">\\[\\frac{54\\,000}{180}=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 invånare/km².</p></div>",
     "familj": "Matematik i samhällslivet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 300,
-    "tolerans": null,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -122331,7 +122529,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Samhällsdata och samhällsekonomiska beräkningar"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "invånare/km²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.123",
@@ -122846,13 +123047,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En förening hyr en lokal för 3 600 kr. Varje deltagare betalar 150 kr. Föreningen vill dessutom få minst 1 200 kr över. Hur många deltagare behövs minst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) vara antalet deltagare.</p></li><li><p>Intäkten är \\(150x\\) kr.</p></li><li><p>För att både täcka hyran och få 1 200 kr över krävs</p></li><li><p>\\(150x-3\\,600\\ge1\\,200\\Rightarrow150x\\ge4\\,800\\Rightarrow x\\ge32\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> minst 32 deltagare.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intäkten måste täcka både hyran och överskottet</p><div class=\"facit-matte\">\\[3\\,600+1\\,200=4\\,800\\]</div></li><li><p class=\"facit-rubrik\">Intäkten är \\(150x\\) kr för \\(x\\) deltagare</p><div class=\"facit-matte\">\\[\\begin{aligned}&150x\\ge4\\,800\\\\&x\\ge\\frac{4\\,800}{150}=32\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera</p><div class=\"facit-matte\">\\[32\\cdot150=4\\,800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det behövs minst 32 deltagare.</p></div>",
     "familj": "Problemlösning i vardagen",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "32",
-    "tolerans": null,
+    "rättSvar": 32,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp"
@@ -122864,7 +123065,10 @@ window.BANKMA1 = [
     "omrTidigare": "problemlosning",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "deltagare",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.136",
@@ -122878,7 +123082,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Under lång tid användes romerska siffror i Europa, till exempel MCMLXXXIV för 1984. Med tiden ersattes de av det indo-arabiska positionssystem vi använder i dag.</p><p>Ge två matematiska skäl till varför positionssystemet vann, och koppla dem till hur man räknar.</p><p><em>Endast rimliga och motiverade skäl krävs.</em></p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Exempel på godtagbara skäl:</p></li><li><p><strong>1. Positionssystemet har en symbol för noll och låter siffrans plats ange dess värde.</strong> I 1984 betyder siffran 9 talet 900 just på grund av sin position.</p></li><li><p>Romerska siffror saknar noll och bygger på att addera och subtrahera symbolvärden, vilket gör att samma tal kan kräva många tecken.</p></li><li><p><strong>2. Uppställda beräkningar blir möjliga.</strong> Addition, subtraktion, multiplikation och division kan göras siffra för siffra med minnessiffror, eftersom varje position motsvarar en potens av tio.</p></li><li><p>Att multiplicera MCMLXXXIV med till exempel XLVII går inte att göra med någon motsvarande enkel algoritm.</p></li><li><p>Andra godtagbara svar: enklare att skriva stora tal kompakt, enklare att jämföra tal i storleksordning, och att systemet naturligt kan utvidgas med decimaler.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skäl 1: siffrans plats anger dess värde, och nollan håller platsen</p><p>I 1984 betyder 9 talet 900 just på grund av sin plats. Romerska siffror saknar nolla och bygger på att symboler adderas och subtraheras.</p></li><li><p class=\"facit-rubrik\">Skäl 2: positionerna gör uppställningar möjliga</p><p>Varje plats är värd tio gånger mer än platsen till höger. Därför kan man addera, subtrahera och multiplicera siffra för siffra med minnessiffror. MCMLXXXIV · XLVII går inte att räkna på samma sätt.</p></li><li><p class=\"facit-rubrik\">Andra godtagbara skäl</p><p>Stora tal blir korta att skriva, det är lätt att jämföra tals storlek och systemet kan utvidgas med decimaler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Positionssystemet har en nolla och låter platsen ange värdet. Därför kan man räkna med uppställningar siffra för siffra, vilket inte går med romerska siffror.</p></div>",
     "familj": "Matematikens historia",
     "geogebra": false,
     "miniräknare": true,
@@ -122897,7 +123101,8 @@ window.BANKMA1 = [
     "omrTidigare": "matematikens_historia",
     "familjTidigare": [
       "Matematikens historia och utveckling"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.137",
@@ -122910,8 +123115,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En reklam säger: ”Dubbelt så många väljer produkt A som produkt B.” I undersökningen valde 8 personer A och 4 personer B. Nämn en anledning att vara försiktig med slutsatsen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>8 är verkligen dubbelt 4, men totalt deltog bara 12 personer.</p></li><li><p>Resultatet kan därför vara mycket känsligt för slumpvariation, och representativiteten beror dessutom på hur personerna valdes.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Den relativa skillnaden är korrekt beskriven, men stickprovet är mycket litet och urvalsmetoden är okänd.</strong></p></div>",
+    "t": "<p>Ett kafé skriver på sin skylt: ”Dubbelt så många väljer vår nya kanelbulle som den gamla!” I en provsmakning valde 8 personer den nya och 4 personer den gamla. Nämn en anledning att vara försiktig med påståendet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten stämmer</p><div class=\"facit-matte\">\\[\\frac{8}{4}=2\\]</div></li><li><p class=\"facit-rubrik\">Men bara 12 personer har svarat</p><p>Om två personer hade valt annorlunda hade det blivit 6 mot 6. Med så få svar kan slumpen avgöra resultatet.</p></li><li><p class=\"facit-rubrik\">Vi vet inte hur de 12 valdes</p><p>Om de som provsmakade var stamkunder eller anställda behöver de inte likna alla kunder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den relativa skillnaden är korrekt beskriven, men stickprovet är mycket litet och urvalsmetoden är okänd.</p></div>",
     "familj": "Kritisk granskning av påståenden",
     "geogebra": false,
     "miniräknare": true,
@@ -122922,7 +123127,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Skilj på om kvoten 8/4 är matematisk korrekt och hur starkt underlag 12 personer ger för en större population.</p>",
+    "ledtrad": "<p>Skilj på om kvoten 8/4 stämmer och hur mycket 12 personer kan säga om alla kunder.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
@@ -122930,7 +123135,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Kritisk granskning av grafer och slutsatser"
     ],
-    "alternativ": [{"txt": "Påståendet är tillförlitligt enbart därför att 8 är dubbelt så stort som 4.", "ratt": false, "kommentar": "8 är dubbelt så mycket som 4, men så få svar säger inte mycket om alla kunder."}, {"txt": "Påståendet är fel eftersom ”dubbelt” bara får användas när minst 100 personer deltar.", "ratt": false, "kommentar": "Det finns ingen sådan regel. Problemet är att så få har svarat."}, {"txt": "Den relativa skillnaden är korrekt beskriven, men stickprovet är mycket litet och urvalsmetoden är okänd.", "ratt": true}, {"txt": "Slutsatsen är säker eftersom små stickprov alltid ger mindre slumpvariation.", "ratt": false, "kommentar": "Det är tvärtom. Små stickprov ger större slumpvariation."}]
+    "alternativ": [
+      {
+        "txt": "Påståendet är tillförlitligt enbart därför att 8 är dubbelt så stort som 4.",
+        "ratt": false,
+        "kommentar": "8 är dubbelt så mycket som 4, men så få svar säger inte mycket om alla kunder."
+      },
+      {
+        "txt": "Påståendet är fel eftersom ”dubbelt” bara får användas när minst 100 personer deltar.",
+        "ratt": false,
+        "kommentar": "Det finns ingen sådan regel. Problemet är att så få har svarat."
+      },
+      {
+        "txt": "Den relativa skillnaden är korrekt beskriven, men stickprovet är mycket litet och urvalsmetoden är okänd.",
+        "ratt": true
+      },
+      {
+        "txt": "Slutsatsen är säker eftersom små stickprov alltid ger mindre slumpvariation.",
+        "ratt": false,
+        "kommentar": "Det är tvärtom. Små stickprov ger större slumpvariation."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.138",
@@ -122977,13 +123203,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En biograf har 180 platser. Vid en föreställning är 35 % av platserna tomma. Hur många personer sitter i salongen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen upptagna platser</p><div class=\"facit-matte\">\\[100\\ \\%-35\\ \\%=65\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Procent av ett tal: \\(\\text{andel i decimalform}\\cdot\\text{det hela}\\)</p><div class=\"facit-matte\">\\[0{,}65\\cdot180=117\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 117 personer</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen upptagna platser</p><div class=\"facit-matte\">\\[100\\,\\%-35\\,\\%=65\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Del = andel · det hela</p><div class=\"facit-matte\">\\[0{,}65\\cdot180=117\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 117 personer sitter i salongen.</p></div>",
     "familj": "Problemlösning i vardagen",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "117",
-    "tolerans": null,
+    "rättSvar": 117,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp"
@@ -122995,7 +123221,10 @@ window.BANKMA1 = [
     "omrTidigare": "problemlosning",
     "familjTidigare": [
       "Algebraiska samband och problemlösning"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "personer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.140",
@@ -123097,7 +123326,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "4/4/4",
     "t": "<p>En förenklad kalender har 360 dagar per år. En annan har 330 dagar. Samma historiska händelse motsvarar år 600 i den första kalendern och år 0 i den andra.</p><p>a) Förklara varför årtalen därefter växer snabbare i 330-dagarskalendern.<br>b) Skriv en linjär modell för dess årtal \\(H\\) som funktion av den första kalenderns årtal \\(M\\).<br>c) Bestäm när kalendrarna visar samma årtal enligt modellen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Under 360 vanliga dagar hinner 330-dagarskalendern gå</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{360}{330}=\\frac{12}{11}\\]</div></li><li><p>år.</p></li><li><p>Dess årtal ökar därför snabbare.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(M=600\\) är \\(H=0\\).</p></li><li><p>Modellen blir</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[H=\\frac{12}{11}(M-600)\\].</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[H=M\\]:</div></div></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac{12}{11}(M-600)=M\\Rightarrow12M-7200=11M\\Rightarrow M=7200\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Kalendrarna visar samma årtal vid \\(M=H=7200\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför årslängderna</p><p>På 360 dagar går ett år i den första kalendern. Under samma tid går i den andra kalendern</p><div class=\"facit-matte\">\\[\\frac{360}{330}=\\frac{12}{11}\\approx1{,}09\\text{ år}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Åren i 330-dagarskalendern är kortare, så dess årtal ökar med \\(\\tfrac{12}{11}\\) år för varje år i den första kalendern.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjär modell: \\(H=k(M-M_0)\\)</p><p>Lutningen är \\(k=\\tfrac{12}{11}\\), och \\(H=0\\) när \\(M=600\\).</p></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[H=\\frac{12}{11}(M-600)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H=\\dfrac{12}{11}(M-600)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kalendrarna visar samma årtal när \\(H=M\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{12}{11}(M-600)=M\\\\&12(M-600)=11M\\\\&12M-7200=11M\\\\&M=7200\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båda kalendrarna visar år 7200.</p></div></div></div></div>",
     "familj": "Matematikens historia",
     "geogebra": false,
     "miniräknare": true,
@@ -123117,7 +123346,8 @@ window.BANKMA1 = [
     "omrTidigare": "matematikens_historia",
     "familjTidigare": [
       "Matematikens historia och utveckling"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.142",
@@ -123624,7 +123854,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken egenskap är central i det hindu-arabiska decimalsystemet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det hindu-arabiska decimalsystemet är ett <strong>positionssystem med bas 10</strong> och använder noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Det är ett positionssystem med bas 10.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Siffrans plats avgör dess värde</p><p>I 507 betyder 5 fem hundratal och 7 sju ental. Nollan visar att det inte finns några tiotal.</p><p>Varje plats är värd tio gånger mer än platsen till höger, så basen är 10.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är ett positionssystem med bas 10</p></div>",
     "familj": "Matematikens historia",
     "geogebra": false,
     "miniräknare": true,
@@ -123643,7 +123873,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Matematikens historia och utveckling"
     ],
-    "alternativ": [{"txt": "Det är ett positionssystem med bas 10", "ratt": true}, {"txt": "Det saknar noll", "ratt": false, "kommentar": "Nollan är en viktig del av decimalsystemet."}, {"txt": "Det använder bara bokstäver", "ratt": false, "kommentar": "Decimalsystemet använder siffrorna 0–9, inte bokstäver."}, {"txt": "Det har bas 60", "ratt": false, "kommentar": "Bas 60 användes av babylonierna. Decimalsystemet har bas 10."}]
+    "alternativ": [
+      {
+        "txt": "Det är ett positionssystem med bas 10",
+        "ratt": true
+      },
+      {
+        "txt": "Det saknar noll",
+        "ratt": false,
+        "kommentar": "Nollan är en viktig del av decimalsystemet."
+      },
+      {
+        "txt": "Det använder bara bokstäver",
+        "ratt": false,
+        "kommentar": "Decimalsystemet använder siffrorna 0–9, inte bokstäver."
+      },
+      {
+        "txt": "Det har bas 60",
+        "ratt": false,
+        "kommentar": "Bas 60 användes av babylonierna. Decimalsystemet har bas 10."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.411",
@@ -123657,7 +123908,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken matematiker förknippas starkt med den axiomatiska framställningen av geometri i verket Elementa?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Euklides</strong> förknippas med den axiomatiska framställningen av geometrin i <em>Elementa</em>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Euklides.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Euklides skrev Elementa omkring 300 f.Kr.</p><p>Där byggs geometrin upp från några få axiom, alltså grundpåståenden som tas för givna, och allt annat bevisas från dem.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Euklides</p></div>",
     "familj": "Matematikens historia",
     "geogebra": false,
     "miniräknare": true,
@@ -123676,7 +123927,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Matematikens historia och utveckling"
     ],
-    "alternativ": [{"txt": "Gauss", "ratt": false, "kommentar": "Gauss levde på 1800-talet. Elementa skrevs i antikens Grekland."}, {"txt": "Euklides", "ratt": true}, {"txt": "Euler", "ratt": false, "kommentar": "Euler levde på 1700-talet. Elementa skrevs i antikens Grekland."}, {"txt": "Pascal", "ratt": false, "kommentar": "Pascal levde på 1600-talet och förknippas med sannolikhetslära."}]
+    "alternativ": [
+      {
+        "txt": "Gauss",
+        "ratt": false,
+        "kommentar": "Gauss levde på 1800-talet. Elementa skrevs i antikens Grekland."
+      },
+      {
+        "txt": "Euklides",
+        "ratt": true
+      },
+      {
+        "txt": "Euler",
+        "ratt": false,
+        "kommentar": "Euler levde på 1700-talet. Elementa skrevs i antikens Grekland."
+      },
+      {
+        "txt": "Pascal",
+        "ratt": false,
+        "kommentar": "Pascal levde på 1600-talet och förknippas med sannolikhetslära."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.412",
@@ -123690,7 +123962,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vem förknippas med införandet av koordinatgeometri och sambandet mellan algebra och geometri?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>René Descartes</strong> förknippas starkt med koordinatgeometri och kopplingen mellan algebra och geometri.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Descartes.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Descartes kopplade ihop algebra och geometri på 1600-talet</p><p>Med ett koordinatsystem kan en punkt beskrivas med två tal och en linje eller kurva med en ekvation, till exempel \\(y=2x+1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Descartes</p></div>",
     "familj": "Matematikens historia",
     "geogebra": false,
     "miniräknare": true,
@@ -123709,7 +123981,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Matematikens historia och utveckling"
     ],
-    "alternativ": [{"txt": "Fibonacci", "ratt": false, "kommentar": "Fibonacci förknippas med talföljden och med att sprida de hindu-arabiska siffrorna i Europa."}, {"txt": "Pythagoras ensam", "ratt": false, "kommentar": "Pythagoras levde i antiken och förknippas med satsen om rätvinkliga trianglar."}, {"txt": "Descartes", "ratt": true}, {"txt": "Cantor", "ratt": false, "kommentar": "Cantor förknippas med mängdlära och oändligheter."}]
+    "alternativ": [
+      {
+        "txt": "Fibonacci",
+        "ratt": false,
+        "kommentar": "Fibonacci förknippas med talföljden och med att sprida de hindu-arabiska siffrorna i Europa."
+      },
+      {
+        "txt": "Pythagoras",
+        "ratt": false,
+        "kommentar": "Pythagoras levde i antiken och förknippas med satsen om rätvinkliga trianglar."
+      },
+      {
+        "txt": "Descartes",
+        "ratt": true
+      },
+      {
+        "txt": "Cantor",
+        "ratt": false,
+        "kommentar": "Cantor förknippas med mängdlära och oändligheter."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.413",
@@ -123723,7 +124016,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket hjälpmedel utvecklades på 1600-talet för att förenkla stora multiplikationer genom att omvandla dem till additioner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Logaritmer</strong> utvecklades på 1600-talet och gjorde det möjligt att omvandla multiplikationer till enklare additionsberäkningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Logaritmer.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Logaritmtabeller gjorde multiplikation till addition</p><p>Napier och Briggs gav ut logaritmtabeller i början av 1600-talet. Astronomer och sjöfarare kunde slå upp två tal, addera och slå upp svaret i stället för att multiplicera långa tal för hand.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Logaritmer</p></div>",
     "familj": "Matematikens historia",
     "geogebra": false,
     "miniräknare": true,
@@ -123742,7 +124035,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Matematikens historia och utveckling"
     ],
-    "alternativ": [{"txt": "Negativa tal", "ratt": false, "kommentar": "Negativa tal gör inte multiplikationer enklare."}, {"txt": "Venn-diagram", "ratt": false, "kommentar": "Venndiagram används för att visa mängder."}, {"txt": "Primtal", "ratt": false, "kommentar": "Primtal studerades redan i antiken och förenklar inte multiplikationer."}, {"txt": "Logaritmer", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Negativa tal",
+        "ratt": false,
+        "kommentar": "Negativa tal gör inte multiplikationer enklare."
+      },
+      {
+        "txt": "Venndiagram",
+        "ratt": false,
+        "kommentar": "Venndiagram används för att visa mängder."
+      },
+      {
+        "txt": "Primtal",
+        "ratt": false,
+        "kommentar": "Primtal studerades redan i antiken och förenklar inte multiplikationer."
+      },
+      {
+        "txt": "Logaritmer",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.414",
@@ -123756,7 +124070,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilka två namn förknippas oberoende med utvecklingen av differential- och integralkalkylen på 1600-talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Newton och Leibniz</strong> utvecklade differential- och integralkalkylen oberoende av varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Newton och Leibniz.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Newton och Leibniz arbetade oberoende av varandra</p><p>Newton i England och Leibniz i Tyskland utvecklade differential- och integralkalkylen under andra halvan av 1600-talet. Leibniz beteckningar, som \\(\\dfrac{dy}{dx}\\) och \\(\\int\\), används fortfarande.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Newton och Leibniz</p></div>",
     "familj": "Matematikens historia",
     "geogebra": false,
     "miniräknare": true,
@@ -123775,7 +124089,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Matematikens historia och utveckling"
     ],
-    "alternativ": [{"txt": "Gauss och Cantor", "ratt": false, "kommentar": "Gauss och Cantor levde senare, på 1800-talet."}, {"txt": "Euklides och Ptolemaios", "ratt": false, "kommentar": "Euklides och Ptolemaios levde i antiken."}, {"txt": "Newton och Leibniz", "ratt": true}, {"txt": "Pascal och Fermat endast", "ratt": false, "kommentar": "Pascal och Fermat förknippas främst med sannolikhetslära."}]
+    "alternativ": [
+      {
+        "txt": "Gauss och Cantor",
+        "ratt": false,
+        "kommentar": "Gauss och Cantor levde senare, på 1800-talet."
+      },
+      {
+        "txt": "Euklides och Ptolemaios",
+        "ratt": false,
+        "kommentar": "Euklides och Ptolemaios levde i antiken."
+      },
+      {
+        "txt": "Newton och Leibniz",
+        "ratt": true
+      },
+      {
+        "txt": "Pascal och Fermat",
+        "ratt": false,
+        "kommentar": "Pascal och Fermat förknippas främst med sannolikhetslära."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.415",
@@ -123789,7 +124124,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket påstående om romerska siffror är korrekt jämfört med vårt decimalsystem?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Romerska siffror saknar ett positionsvärdessystem av samma typ som decimalsystemet, vilket gör skriftliga beräkningsalgoritmer mer omständliga.</p></li></ol><p class=\"facit-svar\"><strong>Svar: De saknar ett positionsvärdessystem av samma typ som decimalsystemet.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I decimalsystemet avgör platsen värdet</p><p>I 204 betyder 2 två hundratal, och nollan visar att tiotal saknas.</p></li><li><p class=\"facit-rubrik\">Romerska siffror har fasta värden</p><p>X betyder alltid 10 var det än står, och det finns ingen nolla. Därför går det inte att ställa upp talen i kolumner och räkna siffra för siffra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De saknar ett positionsvärdessystem av samma typ som decimalsystemet</p></div>",
     "familj": "Matematikens historia",
     "geogebra": false,
     "miniräknare": true,
@@ -123808,7 +124143,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Matematikens historia och utveckling"
     ],
-    "alternativ": [{"txt": "De saknar ett positionsvärdessystem av samma typ som decimalsystemet", "ratt": true}, {"txt": "De bildar ett modernt positionssystem med noll", "ratt": false, "kommentar": "Romerska siffror saknar noll och är inget positionssystem."}, {"txt": "De använder bas 2", "ratt": false, "kommentar": "Romerska siffror bygger på tecken som I, V, X och C, inte på bas 2."}, {"txt": "De kan bara skriva tal under 100", "ratt": false, "kommentar": "Romerska siffror kan skriva större tal, till exempel M = 1 000."}]
+    "alternativ": [
+      {
+        "txt": "De saknar ett positionsvärdessystem av samma typ som decimalsystemet",
+        "ratt": true
+      },
+      {
+        "txt": "De bildar ett modernt positionssystem med noll",
+        "ratt": false,
+        "kommentar": "Romerska siffror saknar noll och är inget positionssystem."
+      },
+      {
+        "txt": "De använder bas 2",
+        "ratt": false,
+        "kommentar": "Romerska siffror bygger på tecken som I, V, X och C, inte på bas 2."
+      },
+      {
+        "txt": "De kan bara skriva tal under 100",
+        "ratt": false,
+        "kommentar": "Romerska siffror kan skriva större tal, till exempel M = 1 000."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.416",

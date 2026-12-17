@@ -19,7 +19,7 @@ test('ingen uppmaning att använda GeoGebra i normalfördelning med digitala ver
 
 /* Utvidgat samma dag till hela Ma2 (tools/ma2-geogebra-uppmaningar-2026-11-06.py). Läraren: "Om geogebra-taggen är på
    så får de själva förstå att de ska använda geogebra." Kvar står bara meningar där GeoGebra är situationen eller ämnet. */
-const SITUATION = /ritar [^.]* i GeoGebra|GeoGebra visar|I GeoGebra syns|ritas i GeoGebra|Beskriv hur du i GeoGebra|hur bör GeoGebra användas|för in [^.]* i GeoGebra|analyserar [^.]* i GeoGebra|GeoGebra har anpassat|GeoGebra anpassar|Vilka värden ska du skriva in i GeoGebras|I GeoGebra har någon|hur man kan (?:göra|bestämma detta) i GeoGebra/;
+const SITUATION = /ritar [^.]* i GeoGebra|GeoGebra visar|GeoGebra ger|I GeoGebra syns|ritas i GeoGebra|Beskriv hur du i GeoGebra|hur bör GeoGebra användas|för in [^.]* i GeoGebra|analyserar [^.]* i GeoGebra|GeoGebra har anpassat|GeoGebra anpassar|Vilka värden ska du skriva in i GeoGebras|I GeoGebra har någon|hur man kan (?:göra|bestämma detta) i GeoGebra/;
 test('ingen uppmaning att använda GeoGebra någonstans i Ma2-frågorna', () => {
   let kvar = 0;
   for (const u of bank) {
@@ -27,7 +27,7 @@ test('ingen uppmaning att använda GeoGebra någonstans i Ma2-frågorna', () => 
     for (const m of t.match(/[^.?!]*GeoGebra[^.?!]*/g) || []) { assert.match(m, SITUATION, `${u.id}: ${m}`); kvar++; }
     assert.doesNotMatch(t, /Använd GeoGebra|Använd Sx i GeoGebra|med (?:hjälp av )?GeoGebra/, u.id);
   }
-  assert.ok(kvar <= 15, `${kvar} omnämnanden`);
+  assert.ok(kvar <= 18, `${kvar} omnämnanden`); // 2026-12-17: 2.1939, 4.2209 och 4.2249 (december) beskriver vad GeoGebra visar
   assert.match(byId.get('4.28').t, /Talen är 6, 8, 9, 9, 11, 17\./);
   assert.match(ren(byId.get('4.05').t), /Ange vilket material, 1 eller 2, som har minst standardavvikelse\.\s+Använd Sx för spridningen/);
 });
@@ -39,7 +39,7 @@ test('de rapporterade uppgifterna saknar uppmaningen, men verktyget är tillåte
     assert.equal(u.geogebra, true, id);
     assert.match(u.s, /GeoGebra/, id);
   }
-  assert.match(byId.get('4.2126').t, /Hur stor får standardavvikelsen högst vara\? \(Svara i cl med två decimaler\.\)/);
+  assert.match(byId.get('4.2126').t, /hur stor standardavvikelsen högst får vara/); assert.match(byId.get('4.2126').kgInstruktion, /Avrunda till två decimaler\./); /* 2026-12-17: avrundningen i kgInstruktion */
 });
 
 test('frågor där GeoGebra är själva ämnet finns kvar', () => {

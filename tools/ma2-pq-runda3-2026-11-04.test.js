@@ -33,7 +33,7 @@ test('Funktionsvärden, rötter och extremvärden motsvarar rättningsnycklarna'
  const f=x=>x*x-5*x+6;assert.equal(f(4),Number(get('2.245').rättSvar[0]));for(const x of get('2.245').rättSvar[1].map(Number))assert.equal(f(x),0);
  const h=x=>x*x-6*x+5;assert.deepEqual(get('2.297').rättSvar,[-3,'ja',5]);assert.equal(h(2),-3);assert.equal(h(1),0);assert.equal(h(5),0);
  const q=get('2.302'),[lo,hi,s,m]=q.rättSvar,ff=x=>x*x-6*x+8;assert.equal(ff(lo),0);assert.equal(ff(hi),0);assert.ok(lo<hi);assert.equal((lo+hi)/2,s);assert.equal(ff(s),m);assert.ok(ff(s-1)>m&&ff(s+1)>m);
- assert.equal(q.svarsstruktur,'ordnad');assert.deepEqual(q.svarEtiketter.slice(0,2),['Mindre nollstället','Större nollstället']);assert.match(q.t,/stigande ordning/);
+ assert.equal(q.svarsstruktur,'ordnad');assert.deepEqual(q.svarEtiketter.slice(0,2),['Mindre nollstället','Större nollstället']);assert.match(q.t+' '+(q.kgInstruktion||''),/stigande ordning/); /* 2026-12-17: i kgInstruktion */
  for(const x of get('2.303').rättSvar)assert.equal(x*x-4*x+3,x-1);
 });
 test('Substitution, bråk och givna rötter ger alla tillåtna svar',()=>{

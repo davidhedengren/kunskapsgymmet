@@ -80903,14 +80903,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En lina är 18 m lång och bildar vinkeln 52° med marken. Hur stor är höjdskillnaden mellan linans ändar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Linans längd 18 m är hypotenusan.</p></li><li><p>Höjdskillnaden ligger mittemot vinkeln \\(52^\\circ\\), så sinus är rätt samband:</p></li><li><p>\\[\\sin52^\\circ=\\frac{h}{18}.\\]</p></li><li><p>Lös ut \\(h\\):</p></li><li><p>\\[h=18\\sin52^\\circ\\approx14{,}2\\text{ m}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> höjdskillnaden är cirka \\(14{,}2\\) m.</p></div>",
+    "t": "<p>En spänd lina från en klippkant ner till marken är 24 m lång och bildar vinkeln 40° med marken. Hur stor är höjdskillnaden mellan linans ändar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linan är hypotenusan och höjdskillnaden ligger mitt emot 40°: \\(\\sin40^\\circ=\\frac{h}{24}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[h=24\\sin40^\\circ\\approx15{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,4 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "14.2",
-    "tolerans": 0.1,
+    "rättSvar": 15.426902632476942,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -80919,10 +80919,13 @@ window.BANKMA1 = [
       "Problemlösning med rätvinklig trigonometri",
       "Trigonometri i rättvinkliga trianglar och problemlösning"
     ],
-    "ledtrad": "<p>Linan är hypotenusan och höjdskillnaden ligger mittemot 52°.</p>",
+    "ledtrad": "<p>Linan är den längsta sidan. Ligger höjdskillnaden mitt emot vinkeln eller intill den?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.05",
@@ -81383,13 +81386,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>I halvcirkeln är den horisontella sträckan 6,2 cm och vinkeln 24°.</p><span class=\"fig\"><svg width=\"400\" height=\"263\" viewBox=\"0 0 400 263\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cirkel med korrekt markerad vinkel\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"261\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><circle cx=\"170\" cy=\"129.2\" r=\"125.0\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"129.2\" r=\"4\" fill=\"#2B2527\"/><line x1=\"170\" y1=\"129.2\" x2=\"284.2\" y2=\"180\" stroke=\"#B43123\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"129.2\" x2=\"170\" y2=\"180\" stroke=\"#777\"/><line x1=\"170\" y1=\"180\" x2=\"284.2\" y2=\"180\" stroke=\"#2B2527\" stroke-width=\"2\"/><rect x=\"170\" y=\"165\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#2B2527\"/><text x=\"227.1\" y=\"201\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\">6,2 cm</text><text x=\"232.1\" y=\"145.6\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#B43123\">r</text><text x=\"178\" y=\"121.2\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11\">O</text><polyline points=\"260.2,180.0 260.2,179.4 260.2,178.9 260.3,178.3 260.3,177.8 260.4,177.2 260.4,176.7 260.5,176.1 260.6,175.6 260.7,175.0 260.8,174.5 261.0,173.9 261.1,173.4 261.3,172.8 261.5,172.3 261.6,171.8 261.8,171.3 262.0,170.8 262.3,170.2\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"245.1\" y=\"175.7\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#315F91\">24°</text></svg></span><p>Bestäm radien \\(r\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cosinus: \\(\\cos v=\\frac{\\text{närliggande katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[\\cos24^\\circ=\\frac{6{,}2}{r}\\quad\\Rightarrow\\quad r=\\frac{6{,}2}{\\cos24^\\circ}\\approx6{,}79\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,79 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är hypotenusan och 6,2 cm ligger intill 24°: \\(\\cos24^\\circ=\\frac{6{,}2}{r}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[r=\\frac{6{,}2}{\\cos24^\\circ}\\approx6{,}79\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,79 cm</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "6.79",
-    "tolerans": 0.01,
+    "rättSvar": 6.78674492673749,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -81401,7 +81404,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Radien är hypotenusan i den markerade rätvinkliga triangeln. Den kända 6,2-sträckan ligger intill 24°.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.18",
@@ -81413,13 +81419,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Från marknivå, 14 m från en flaggstångs fot, är vinkeln upp till toppen 27°. Hur hög är flaggstången?</p><span class=\"fig\"><svg width=\"380\" height=\"230\" viewBox=\"0 0 380 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"rätvinklig triangel med korrekt markerad vinkel\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><path d=\"M60 180 L295.5 180 L295.5 60.0 Z\" fill=\"#F7F5F2\" stroke=\"#2B2527\" stroke-width=\"2\"/><rect x=\"280.5\" y=\"165\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"1.4\"/><text x=\"177.8\" y=\"202\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\">14 m</text><text x=\"306.5\" y=\"120.0\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\">h</text><polyline points=\"87.0,180.0 87.0,179.3 87.0,178.6 86.9,177.9 86.9,177.2 86.8,176.5 86.7,175.8 86.5,175.1 86.4,174.4 86.3,173.7 86.1,173.0 85.9,172.3 85.7,171.7 85.5,171.0 85.2,170.3 84.9,169.7 84.7,169.0 84.4,168.4 84.1,167.7\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"102.8\" y=\"173.7\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#B43123\">27°</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>14 m är närliggande katet och höjden är motstående, så</p><div class=\"facit-matte\">\\[\\tan27^\\circ=h/14\\].</div></div></li><li><p>\\(h=14\\tan27^\\circ\\approx7{,}1\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 7,1 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden ligger mitt emot 27° och de 14 m intill: \\(\\tan27^\\circ=\\frac{h}{14}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[h=14\\tan27^\\circ\\approx7{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,1 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 7.1,
-    "tolerans": 0.1,
+    "rättSvar": 7.133356292922003,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -81431,7 +81437,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>14 m är närliggande katet och flaggstångens höjd är motstående katet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.19",
@@ -81911,18 +81920,18 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En mast står precis vid stranden på andra sidan en kanal. Rakt mittemot masten är vinkeln upp till toppen 52°. Från en punkt 18 m längre bort på samma linje är vinkeln 33°. Båda vinklarna mäts från marknivå på samma höjd som mastens fot.</p><p>Bestäm kanalens bredd och mastens höjd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><p>w är kanalens bredd och h mastens höjd.</p><div class=\"facit-matte\">\\[h=w\\tan52^\\circ=(w+18)\\tan33^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[w(\\tan52^\\circ-\\tan33^\\circ)=18\\tan33^\\circ\\quad\\Rightarrow\\quad w\\approx18{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in w</p><div class=\"facit-matte\">\\[h=18{,}5\\tan52^\\circ\\approx23{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> bredden cirka 18,5 m och höjden cirka 23,7 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden med båda vinklarna: \\(\\tan v=\\frac{h}{\\text{avståndet}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h=w\\tan52^\\circ\\\\&h=(w+18)\\tan33^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma höjd: sätt uttrycken lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&w\\tan52^\\circ=(w+18)\\tan33^\\circ\\\\&w(\\tan52^\\circ-\\tan33^\\circ)=18\\tan33^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kanalens bredd</p><div class=\"facit-matte\">\\[w=\\frac{18\\tan33^\\circ}{\\tan52^\\circ-\\tan33^\\circ}\\approx18{,}5\\]</div></li><li><p class=\"facit-rubrik\">Mastens höjd</p><div class=\"facit-matte\">\\[h=w\\tan52^\\circ\\approx23{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredden cirka 18,5 m och höjden cirka 23,7 m</p></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      18.5,
-      23.7
+      18.53878768571502,
+      23.72856616933503
     ],
     "tolerans": [
-      0.2,
-      0.2
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -81940,7 +81949,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "kanalbredd i m",
       "masthöjd i m"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.32",
@@ -81979,13 +81989,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En väg lutar 12°. Mätt horisontellt är avståndet mellan vägsträckans ändpunkter 40 m. Hur lång är sträckan längs vägen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>40 m är närliggande katet och ledningen är hypotenusan, alltså</p><div class=\"facit-matte\">\\[\\cos12^\\circ=40/L\\].</div></div></li><li><p>\\(L=40/\\cos12^\\circ\\approx40{,}9\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 40,9 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 40 m ligger intill 12°, och vägen är hypotenusan: \\(\\cos12^\\circ=\\frac{40}{L}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[L=\\frac{40}{\\cos12^\\circ}\\approx40{,}9\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Vägen är bara lite längre än 40 m, eftersom lutningen är liten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 40,9 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 40.9,
-    "tolerans": 0.1,
+    "rättSvar": 40.89362379460117,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -81997,7 +82007,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>40 m är närliggande katet och den lutande vägen är hypotenusan.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.34",
@@ -82009,13 +82022,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En 5,0 m lång stege står mot en vägg. Foten står 1,4 m från väggen.</p><p>Bestäm vinkeln mellan stegen och marken.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur cosinusvärdet: \\(v=\\cos^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[\\cos v=\\frac{1{,}4}{5{,}0}=0{,}28\\quad\\Rightarrow\\quad v\\approx73{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(73{,}7^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 1,4 m ligger intill vinkeln och stegen är hypotenusan: \\(\\cos v=\\frac{1{,}4}{5{,}0}=0{,}28\\)</p></li><li><p class=\"facit-rubrik\">Vinkeln med inversen till cosinus</p><div class=\"facit-matte\">\\[v=\\cos^{-1}0{,}28\\approx73{,}7^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 73,7°</p></div>",
     "familj": "Vinklar i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 73.7,
-    "tolerans": 0.1,
+    "rättSvar": 73.73979529168804,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -82027,7 +82040,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Stegen är hypotenusan. Foten 1,4 m från väggen är närliggande katet till markvinkeln.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.35",
@@ -82039,13 +82055,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En 8,0 m hög stolpe kastar en skugga. Solens höjdvinkel är 38°. Hur lång är skuggan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skuggan är närliggande katet och 8,0 m är motstående, så</p><div class=\"facit-matte\">\\[\\tan38^\\circ=8{,}0/x\\].</div></div></li><li><p>\\(x=8{,}0/\\tan38^\\circ\\approx10{,}2\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 10,2 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stolpen ligger mitt emot 38° och skuggan intill: \\(\\tan38^\\circ=\\frac{8{,}0}{x}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[x=\\frac{8{,}0}{\\tan38^\\circ}\\approx10{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10,2 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 10.2,
-    "tolerans": 0.1,
+    "rättSvar": 10.23953305754463,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -82057,7 +82073,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Stolpens höjd är motstående katet och skuggan är närliggande. Här söker du den närliggande sidan.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.37",
@@ -82236,13 +82255,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Två punkter på plan mark ligger på samma räta linje fram till ett torn. Avståndet mellan punkterna är 25 m. Från den bortre punkten är vinkeln upp till tornets topp 31° och från den närmare är den 47°.</p><span class=\"fig\"><svg width=\"410\" height=\"245\" viewBox=\"0 0 410 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"torn med två korrekt markerade elevationsvinklar\"><rect x=\"1\" y=\"1\" width=\"408\" height=\"243\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"45\" y1=\"185\" x2=\"380\" y2=\"185\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"350\" y1=\"185\" x2=\"350\" y2=\"75.0\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"166.9\" y1=\"185\" x2=\"350\" y2=\"75.0\" stroke=\"#315F91\" stroke-width=\"2.2\"/><line x1=\"247.4\" y1=\"185\" x2=\"350\" y2=\"75.0\" stroke=\"#B43123\" stroke-width=\"2.2\"/><line x1=\"166.9\" y1=\"208\" x2=\"247.4\" y2=\"208\" stroke=\"#777\"/><path d=\"M166.9 203 v10 M247.4 203 v10\" stroke=\"#777\"/><text x=\"207.2\" y=\"226\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\">25 m</text><text x=\"360\" y=\"130.0\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\">h</text><polyline points=\"188.9,185.0 188.9,184.3 188.9,183.7 188.8,183.0 188.8,182.4 188.7,181.7 188.6,181.1 188.4,180.4 188.3,179.8 188.1,179.1 187.9,178.5 187.7,177.9 187.5,177.2 187.3,176.6 187.0,176.0 186.7,175.4 186.4,174.8 186.1,174.2 185.8,173.7\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"204.5\" y=\"178.6\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\" fill=\"#315F91\">31°</text><polyline points=\"269.4,185.0 269.4,184.0 269.3,183.0 269.2,182.0 269.1,181.0 268.9,180.0 268.6,179.1 268.3,178.1 268.0,177.2 267.6,176.2 267.2,175.3 266.7,174.4 266.2,173.6 265.7,172.7 265.1,171.9 264.5,171.1 263.8,170.3 263.1,169.6 262.4,168.9\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"283.2\" y=\"173.4\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\" fill=\"#B43123\">47°</text></svg></span><p>Bestäm tornets höjd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><p>x är avståndet från den närmare punkten till tornet.</p><div class=\"facit-matte\">\\[h=x\\tan47^\\circ=(x+25)\\tan31^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[x(\\tan47^\\circ-\\tan31^\\circ)=25\\tan31^\\circ\\quad\\Rightarrow\\quad x\\approx31{,}9\\]</div></li><li><p class=\"facit-rubrik\">Sätt in x</p><div class=\"facit-matte\">\\[h=31{,}9\\tan47^\\circ\\approx34{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 34,2 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden från båda punkterna: \\(\\tan v=\\frac{h}{\\text{avståndet}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h=x\\tan47^\\circ\\\\&h=(x+25)\\tan31^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma höjd: sätt uttrycken lika</p><div class=\"facit-matte\">\\[x=\\frac{25\\tan31^\\circ}{\\tan47^\\circ-\\tan31^\\circ}\\approx31{,}9\\]</div></li><li><p class=\"facit-rubrik\">Tornets höjd</p><div class=\"facit-matte\">\\[h=31{,}9\\tan47^\\circ\\approx34{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 34,2 m</p></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 34.2,
-    "tolerans": 0.1,
+    "rättSvar": 34.16400159584694,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -82254,7 +82273,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Låt avståndet från den närmare punkten till tornet vara \\(x\\). Skriv tornets höjd på två sätt med tangens.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.41",
@@ -82964,13 +82986,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En staglina bildar vinkeln 52° med marken och fästs 6,0 m upp på en mast. Hur lång är linan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>6,0 m är motstående katet och linan är hypotenusan, så</p><div class=\"facit-matte\">\\[\\sin52^\\circ=6{,}0/L\\].</div></div></li><li><p>\\(L=6{,}0/\\sin52^\\circ\\approx7{,}6\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 7,6 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden 6,0 m ligger mitt emot 52°, och linan är hypotenusan: \\(\\sin52^\\circ=\\frac{6{,}0}{L}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[L=\\frac{6{,}0}{\\sin52^\\circ}\\approx7{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,6 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 7.6,
-    "tolerans": 0.1,
+    "rättSvar": 7.614109290435472,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -82982,7 +83004,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>6,0 m är motstående katet och staglinan är hypotenusan.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.62",
@@ -82994,13 +83019,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En fiskare håller två spön med spetsarna 1,0 m över vattenytan. Båda linorna är sträckta och betena ligger på samma djup. Den kortare linan bildar vinkeln 38° med vattenytan. Den andra linan är 12 m längre och bildar vinkeln 24°.</p><span class=\"fig\"><svg width=\"460\" height=\"245\" viewBox=\"0 0 460 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"två fiskelinor med korrekt markerade vinklar\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"243\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"30\" y1=\"95\" x2=\"430\" y2=\"95\" stroke=\"#2A8EBB\" stroke-width=\"2.5\"/><circle cx=\"70\" cy=\"65\" r=\"4\" fill=\"#2B2527\"/><line x1=\"70\" y1=\"65\" x2=\"236.4\" y2=\"195\" stroke=\"#B43123\" stroke-width=\"2.3\"/><line x1=\"70\" y1=\"65\" x2=\"362.0\" y2=\"195\" stroke=\"#315F91\" stroke-width=\"2.3\"/><line x1=\"70\" y1=\"65\" x2=\"70\" y2=\"195\" stroke=\"#777\" stroke-dasharray=\"5 4\"/><line x1=\"70\" y1=\"195\" x2=\"377.0\" y2=\"195\" stroke=\"#777\" stroke-dasharray=\"5 4\"/><text font-size=\"15.09\" x=\"131.2\" y=\"145.5\" font-family=\"IBM Plex Mono,monospace\">x</text><text font-size=\"15.09\" x=\"220.0\" y=\"115.0\" font-family=\"IBM Plex Mono,monospace\">x + 12</text><text font-size=\"13.84\" x=\"94.0\" y=\"66.5\" font-family=\"IBM Plex Mono,monospace\">1,0 m</text><text font-size=\"15.09\" x=\"78\" y=\"145\" font-family=\"IBM Plex Mono,monospace\">d</text><text font-size=\"13.84\" x=\"35\" y=\"87\" font-family=\"IBM Plex Mono,monospace\">vattenyta</text><polyline points=\"214.4,195.0 214.4,194.2 214.5,193.4 214.5,192.6 214.6,191.8 214.8,191.0 214.9,190.2 215.1,189.4 215.3,188.6 215.6,187.8 215.9,187.1 216.2,186.3 216.5,185.6 216.9,184.9 217.3,184.1 217.7,183.5 218.1,182.8 218.6,182.1 219.1,181.5\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"200.5\" y=\"186.6\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#B43123\">38°</text><polyline points=\"340.0,195.0 340.0,194.5 340.0,194.0 340.0,193.5 340.1,193.0 340.1,192.4 340.2,191.9 340.3,191.4 340.4,190.9 340.5,190.4 340.6,189.9 340.7,189.4 340.8,188.9 341.0,188.4 341.1,188.0 341.3,187.5 341.5,187.0 341.7,186.5 341.9,186.1\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text font-size=\"15.09\" x=\"324.8\" y=\"191.1\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" fill=\"#315F91\">24°</text></svg></span><p>Bestäm betenas djup.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong></p><div class=\"facit-matte\">\\[x\\sin38^\\circ=(x+12)\\sin24^\\circ\\],</div></div></li><li><p>\\(x\\approx23{,}4\\) m och höjdskillnaden från spöspetsen blir \\(H\\approx14{,}4\\) m,</p></li><li><p><strong>Djupet är \\(d\\approx13{,}4 m\\)</strong>,</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linans lodräta sträcka: \\(L\\sin v\\)</p><p>Betena ligger lika djupt, så båda linorna når lika långt ner.</p><div class=\"facit-matte\">\\[x\\sin38^\\circ=(x+12)\\sin24^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut den kortare linan</p><div class=\"facit-matte\">\\[x=\\frac{12\\sin24^\\circ}{\\sin38^\\circ-\\sin24^\\circ}\\approx23{,}4\\]</div></li><li><p class=\"facit-rubrik\">Lodrätt avstånd från spetsen</p><div class=\"facit-matte\">\\[H=23{,}4\\sin38^\\circ\\approx14{,}4\\]</div></li><li><p class=\"facit-rubrik\">Spetsarna är 1,0 m över vattnet</p><div class=\"facit-matte\">\\[d=14{,}4-1{,}0\\approx13{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13,4 m</p></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 13.4,
-    "tolerans": 0.15,
+    "rättSvar": 13.38290005348407,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -83014,7 +83039,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Låt den kortare linan vara \\(x\\). Båda betena ligger lika långt lodrätt under spöspetsen, så de två vertikalkomponenterna ska vara lika.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.63",
@@ -83026,13 +83054,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En takkant ligger 5,5 m över plan mark. Från en punkt på marken är vinkeln upp till takkanten 34°. Hur långt är det från punkten till marken rakt under takkanten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>5,5 m är motstående katet och avståndet är närliggande, så</p><div class=\"facit-matte\">\\[\\tan34^\\circ=5{,}5/x\\].</div></div></li><li><p>\\(x=5{,}5/\\tan34^\\circ\\approx8{,}2\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 8,2 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden 5,5 m ligger mitt emot 34° och avståndet intill: \\(\\tan34^\\circ=\\frac{5{,}5}{x}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[x=\\frac{5{,}5}{\\tan34^\\circ}\\approx8{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,2 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 8.2,
-    "tolerans": 0.1,
+    "rättSvar": 8.15408532682007,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -83044,7 +83072,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>5,5 m är motstående katet och avståndet från väggen är närliggande.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.64",
@@ -83056,7 +83087,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/3/0",
     "t": "<p>Figuren visar två rätvinkliga trianglar med en gemensam vertikal sida.</p><span class=\"fig\"><svg width=\"410\" height=\"230\" viewBox=\"0 0 410 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"två rätvinkliga trianglar med korrekta vinkelmarkeringar\"><rect x=\"1\" y=\"1\" width=\"408\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"122.2\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"330\" y1=\"180\" x2=\"330\" y2=\"60.0\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"122.2\" y1=\"180\" x2=\"330\" y2=\"60.0\" stroke=\"#B43123\" stroke-width=\"2.5\"/><line x1=\"210.0\" y1=\"180\" x2=\"330\" y2=\"60.0\" stroke=\"#315F91\" stroke-width=\"2.5\"/><rect x=\"315\" y=\"165\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#2B2527\"/><text x=\"213.1\" y=\"85.5\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\" fill=\"#B43123\">130 cm</text><text x=\"342\" y=\"120.0\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\">x</text><text x=\"270.0\" y=\"202\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\">y</text><polyline points=\"147.2,180.0 147.1,179.3 147.1,178.5 147.1,177.8 147.0,177.1 146.9,176.4 146.8,175.7 146.6,174.9 146.5,174.2 146.3,173.5 146.1,172.8 145.9,172.1 145.6,171.4 145.4,170.8 145.1,170.1 144.8,169.4 144.5,168.8 144.2,168.1 143.8,167.5\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"162.7\" y=\"173.1\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\" fill=\"#B43123\">30°</text><polyline points=\"235.0,180.0 235.0,178.9 234.9,177.8 234.8,176.7 234.6,175.7 234.4,174.6 234.1,173.5 233.8,172.5 233.5,171.4 233.1,170.4 232.7,169.4 232.2,168.5 231.7,167.5 231.1,166.6 230.5,165.7 229.8,164.8 229.2,163.9 228.4,163.1 227.7,162.3\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"249.7\" y=\"167.5\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\" fill=\"#315F91\">45°</text></svg></span><p>a) Bestäm de markerade längderna \\(x\\) och \\(y\\).<br>b) Hur stor är skillnaden mellan trianglarnas omkretsar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> I stora triangeln: \\(x=130\\sin30^\\circ=65\\) cm.</p></li><li><p>I den lilla triangeln är vinkeln 45°, alltså \\(y=x=65\\) cm och hypotenusan \\(65\\sqrt2\\) cm.</p></li><li><p>Stora triangelns bas är \\(130\\cos30^\\circ=65\\sqrt3\\) cm.</p></li><li><p>Skillnad i omkrets: \\((130+65+65\\sqrt3)-(65+65+65\\sqrt2)\\approx\\)<strong>85,7 cm</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den stora triangeln: \\(x\\) ligger mitt emot 30°, \\(\\sin30^\\circ=\\frac{x}{130}\\)</p><div class=\"facit-matte\">\\[x=130\\sin30^\\circ=65\\]</div></li><li><p class=\"facit-rubrik\">Den lilla triangeln har vinkeln 45°</p><p>Då är den andra spetsiga vinkeln också 45°, och kateterna är lika långa.</p><div class=\"facit-matte\">\\[y=x=65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=65\\) cm och \\(y=65\\) cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stora triangelns bas: \\(\\cos30^\\circ=\\frac{b}{130}\\)</p><div class=\"facit-matte\">\\[b=130\\cos30^\\circ=65\\sqrt3\\approx112{,}6\\]</div></li><li><p class=\"facit-rubrik\">Lilla triangelns hypotenusa: \\(c^2=65^2+65^2\\)</p><div class=\"facit-matte\">\\[c=65\\sqrt2\\approx91{,}9\\]</div></li><li><p class=\"facit-rubrik\">Omkretsarna var för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&O_\\text{stor}\\approx130+65+112{,}6=307{,}6\\\\&O_\\text{liten}\\approx65+65+91{,}9=221{,}9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan omkretsarna</p><div class=\"facit-matte\">\\[307{,}6-221{,}9\\approx85{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 85,7 cm</p></div></div></div></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -83066,14 +83097,14 @@ window.BANKMA1 = [
         65,
         65
       ],
-      85.7
+      85.65942093772583
     ],
     "tolerans": [
       [
-        0.1,
-        0.1
+        1e-09,
+        1e-09
       ],
-      0.2
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -83100,26 +83131,30 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Figuren visar två rätvinkliga trianglar med en gemensam vertikal sida.</p><span class=\"fig\"><svg width=\"410\" height=\"230\" viewBox=\"0 0 410 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"två rätvinkliga trianglar med korrekta vinkelmarkeringar\"><rect x=\"1\" y=\"1\" width=\"408\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"122.2\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"330\" y1=\"180\" x2=\"330\" y2=\"60.0\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"122.2\" y1=\"180\" x2=\"330\" y2=\"60.0\" stroke=\"#B43123\" stroke-width=\"2.5\"/><line x1=\"210.0\" y1=\"180\" x2=\"330\" y2=\"60.0\" stroke=\"#315F91\" stroke-width=\"2.5\"/><rect x=\"315\" y=\"165\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#2B2527\"/><text x=\"213.1\" y=\"85.5\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\" fill=\"#B43123\">130 cm</text><text x=\"342\" y=\"120.0\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\">x</text><text x=\"270.0\" y=\"202\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\">y</text><polyline points=\"147.2,180.0 147.1,179.3 147.1,178.5 147.1,177.8 147.0,177.1 146.9,176.4 146.8,175.7 146.6,174.9 146.5,174.2 146.3,173.5 146.1,172.8 145.9,172.1 145.6,171.4 145.4,170.8 145.1,170.1 144.8,169.4 144.5,168.8 144.2,168.1 143.8,167.5\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"162.7\" y=\"173.1\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\" fill=\"#B43123\">30°</text><polyline points=\"235.0,180.0 235.0,178.9 234.9,177.8 234.8,176.7 234.6,175.7 234.4,174.6 234.1,173.5 233.8,172.5 233.5,171.4 233.1,170.4 232.7,169.4 232.2,168.5 231.7,167.5 231.1,166.6 230.5,165.7 229.8,164.8 229.2,163.9 228.4,163.1 227.7,162.3\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"249.7\" y=\"167.5\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\" fill=\"#315F91\">45°</text></svg></span><p>Bestäm de markerade längderna \\(x\\) och \\(y\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I den stora triangeln är \\(x=130\\sin30^\\circ=65\\) cm.</p></li><li><p>Den lilla triangeln har vinkeln 45°, så kateterna är lika långa och \\(y=65\\) cm.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den stora triangeln: \\(x\\) ligger mitt emot 30°, \\(\\sin30^\\circ=\\frac{x}{130}\\)</p><div class=\"facit-matte\">\\[x=130\\sin30^\\circ=65\\]</div></li><li><p class=\"facit-rubrik\">Den lilla triangeln har vinkeln 45°</p><p>Då är den andra spetsiga vinkeln också 45°, och kateterna är lika långa.</p><div class=\"facit-matte\">\\[y=x=65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=65\\) cm och \\(y=65\\) cm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Börja med den stora triangeln för att få den gemensamma höjden \\(x\\). I 45°-triangeln blir kateterna lika långa.</p>",
+        "ledtrad": "<p>Börja med den stora triangeln. Vilken kvot ger den lodräta sidan?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["x", "y"]
+        "svarEtiketter": [
+          "x",
+          "y"
+        ]
       },
       {
         "etikett": "b",
         "t": "<p>Figuren visar två rätvinkliga trianglar med en gemensam vertikal sida.</p><span class=\"fig\"><svg width=\"410\" height=\"230\" viewBox=\"0 0 410 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"två rätvinkliga trianglar med korrekta vinkelmarkeringar\"><rect x=\"1\" y=\"1\" width=\"408\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"122.2\" y1=\"180\" x2=\"330\" y2=\"180\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"330\" y1=\"180\" x2=\"330\" y2=\"60.0\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"122.2\" y1=\"180\" x2=\"330\" y2=\"60.0\" stroke=\"#B43123\" stroke-width=\"2.5\"/><line x1=\"210.0\" y1=\"180\" x2=\"330\" y2=\"60.0\" stroke=\"#315F91\" stroke-width=\"2.5\"/><rect x=\"315\" y=\"165\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#2B2527\"/><text x=\"213.1\" y=\"85.5\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\" fill=\"#B43123\">130 cm</text><text x=\"342\" y=\"120.0\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\">x</text><text x=\"270.0\" y=\"202\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\">y</text><polyline points=\"147.2,180.0 147.1,179.3 147.1,178.5 147.1,177.8 147.0,177.1 146.9,176.4 146.8,175.7 146.6,174.9 146.5,174.2 146.3,173.5 146.1,172.8 145.9,172.1 145.6,171.4 145.4,170.8 145.1,170.1 144.8,169.4 144.5,168.8 144.2,168.1 143.8,167.5\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"162.7\" y=\"173.1\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\" fill=\"#B43123\">30°</text><polyline points=\"235.0,180.0 235.0,178.9 234.9,177.8 234.8,176.7 234.6,175.7 234.4,174.6 234.1,173.5 233.8,172.5 233.5,171.4 233.1,170.4 232.7,169.4 232.2,168.5 231.7,167.5 231.1,166.6 230.5,165.7 229.8,164.8 229.2,163.9 228.4,163.1 227.7,162.3\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"249.7\" y=\"167.5\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.45\" fill=\"#315F91\">45°</text></svg></span><p>Hur stor är skillnaden mellan trianglarnas omkretsar?</p><p><em>Du kan använda \\(x=65\\) cm och \\(y=65\\) cm.</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Stora triangelns bas är</p><div class=\"facit-matte\">\\[130\\cos30^\\circ=65\\sqrt3\\].</div></div></li><li><p>Den lilla triangelns hypotenusa är \\(65\\sqrt2\\).</p></li><li><p>Skillnaden mellan omkretsarna blir \\((130+65+65\\sqrt3)-(65+65+65\\sqrt2)\\approx85{,}7\\) cm.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stora triangelns bas: \\(\\cos30^\\circ=\\frac{b}{130}\\)</p><div class=\"facit-matte\">\\[b=130\\cos30^\\circ=65\\sqrt3\\approx112{,}6\\]</div></li><li><p class=\"facit-rubrik\">Lilla triangelns hypotenusa: \\(c^2=65^2+65^2\\)</p><div class=\"facit-matte\">\\[c=65\\sqrt2\\approx91{,}9\\]</div></li><li><p class=\"facit-rubrik\">Omkretsarna var för sig</p><div class=\"facit-matte\">\\[\\begin{aligned}&O_\\text{stor}\\approx130+65+112{,}6=307{,}6\\\\&O_\\text{liten}\\approx65+65+91{,}9=221{,}9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden mellan omkretsarna</p><div class=\"facit-matte\">\\[307{,}6-221{,}9\\approx85{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 85,7 cm</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Börja med den stora triangeln för att få den gemensamma höjden \\(x\\). I 45°-triangeln blir kateterna lika långa.</p>",
+        "ledtrad": "<p>Bestäm den saknade sidan i varje triangel och lägg ihop sidorna.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.65",
@@ -83131,18 +83166,18 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/3/0",
     "t": "<p>Ett skåp är 232 cm högt och 60 cm djupt. Rumshöjden är 239 cm.</p><p>a) Kan skåpet monteras liggande på rygg på golvet och sedan resas upp? Motivera ditt svar.<br>b) Skåpet står nu vinkelrätt mot golvet, med bakre nederkanten mot väggen. Det kortaste avståndet från skåpets bakre överkant till väggen är 3,2 cm. Hur stor är den spetsiga vinkeln mellan väggen och golvet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Under uppresningen behövs minst diagonalen \\(\\sqrt{232^2+60^2}\\approx239{,}6\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Nej, 239 cm räcker inte.</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Avvikelsen från lodlinjen är</p><div class=\"facit-matte\">\\[v=\\sin^{-1}(\\frac{3,2}{232})\\approx0{,}79^\\circ\\].</div></div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Vinkeln mellan vägg och golv är cirka \\(89{,}21^\\circ\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Under uppresningen når skåpets diagonal högst</p><p>Höjden och djupet är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=232^2+60^2\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{57\\,424}\\approx239{,}6\\]</div></li><li><p class=\"facit-rubrik\">Jämför med rumshöjden</p><p>239,6 cm är mer än 239 cm, så skåpet tar i taket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, diagonalen är cirka 239,6 cm, längre än rumshöjden.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väggen lutar från skåpets lodräta bakkant: \\(\\sin u=\\frac{3{,}2}{232}\\)</p><div class=\"facit-matte\">\\[u=\\sin^{-1}\\frac{3{,}2}{232}\\approx0{,}79^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln mellan väggen och golvet</p><div class=\"facit-matte\">\\[90^\\circ-0{,}79^\\circ\\approx89{,}21^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 89,21°</p></div></div></div></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
       "nej",
-      89.21
+      89.20968832524865
     ],
     "tolerans": [
       null,
-      0.05
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -83171,24 +83206,25 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett skåp är 232 cm högt och 60 cm djupt. Rumshöjden är 239 cm.</p><p>Kan skåpet monteras liggande på rygg på golvet och sedan resas upp? Motivera ditt svar.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Under uppresningen behövs minst diagonalen \\(\\sqrt{232^2+60^2}\\approx239{,}6\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Nej, 239 cm räcker inte.</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Under uppresningen når skåpets diagonal högst</p><p>Höjden och djupet är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=232^2+60^2\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{57\\,424}\\approx239{,}6\\]</div></li><li><p class=\"facit-rubrik\">Jämför med rumshöjden</p><p>239,6 cm är mer än 239 cm, så skåpet tar i taket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, diagonalen är cirka 239,6 cm, längre än rumshöjden.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I a jämförs skåpets diagonal med takhöjden. I b ger 3,2 cm sidoförskjutning över 232 cm en liten avvikelse från 90°.</p>",
+        "ledtrad": "<p>Vilken sträcka avgör hur högt skåpet når när det reses?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Ett skåp är 232 cm högt och 60 cm djupt. Rumshöjden är 239 cm.</p><p>Skåpet står nu vinkelrätt mot golvet, med bakre nederkanten mot väggen. Det kortaste avståndet från skåpets bakre överkant till väggen är 3,2 cm. Hur stor är den spetsiga vinkeln mellan väggen och golvet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Avvikelsen från lodlinjen är</p><div class=\"facit-matte\">\\[v=\\sin^{-1}(\\frac{3,2}{232})\\approx0{,}79^\\circ\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väggen lutar från skåpets lodräta bakkant: \\(\\sin u=\\frac{3{,}2}{232}\\)</p><div class=\"facit-matte\">\\[u=\\sin^{-1}\\frac{3{,}2}{232}\\approx0{,}79^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Vinkeln mellan väggen och golvet</p><div class=\"facit-matte\">\\[90^\\circ-0{,}79^\\circ\\approx89{,}21^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 89,21°</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I a jämförs skåpets diagonal med takhöjden. I b ger 3,2 cm sidoförskjutning över 232 cm en liten avvikelse från 90°.</p>",
+        "ledtrad": "<p>Skåpet står lodrätt. Hur mycket lutar väggen från lodlinjen över 232 cm?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.66",
@@ -83199,14 +83235,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Foten på en 3,6 m lång stege står på plan mark. Stegen lutar mot en vägg i 74° vinkel mot marken. På vilken höjd ligger stegens topp?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sinus: \\(\\sin v=\\frac{\\text{motstående katet}}{\\text{hypotenusan}}\\)</p><div class=\"facit-matte\">\\[h=3{,}6\\sin74^\\circ\\approx3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 m</p></div>",
+    "t": "<p>En rak rutschkana är 3,6 m lång och lutar 34° mot marken. Hur högt över marken ligger rutschkanans översta del?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rutschkanan är hypotenusan och höjden ligger mitt emot 34°: \\(\\sin34^\\circ=\\frac{h}{3{,}6}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[h=3{,}6\\sin34^\\circ\\approx2{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,0 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "3.5",
-    "tolerans": 0.1,
+    "rättSvar": 2.013094452494689,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -83215,10 +83251,13 @@ window.BANKMA1 = [
       "Problemlösning med rätvinklig trigonometri",
       "Trigonometri i rättvinkliga trianglar och problemlösning"
     ],
-    "ledtrad": "<p>Stegen är hypotenusan och höjden är sidan mitt emot 74°.</p>",
+    "ledtrad": "<p>Rutschkanan är hypotenusan. Vilken sida ligger mitt emot vinkeln mot marken?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.67",
@@ -83230,17 +83269,17 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "2/2/0",
     "t": "<p>Ett tak har lutningen 1:2,5. Det stiger 1 m på 2,5 m horisontellt.</p><span class=\"fig\"><svg width=\"430\" height=\"230\" viewBox=\"0 0 430 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"taklutning som höjd genom horisontell sträcka\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"175\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"212.5\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<text x=\"143.75\" y=\"200\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">2,5</text>\n<text x=\"230.5\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.11\">1</text>\n<text x=\"129\" y=\"171\" font-family=\"monospace\" font-size=\"14.11\" text-anchor=\"middle\">v</text>\n</svg></span><p>a) Bestäm takvinkeln.<br>b) Om förhållandet ändras till 1:1,25, blir vinkeln då dubbelt så stor? Motivera ditt svar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lutningsförhållandet ger</p><div class=\"facit-matte\">\\[\\tan v=1/2{,}5=0{,}4\\].</div></div></li><li><div class=\"facit-berakning\"><p>Därför är</p><div class=\"facit-matte\">\\[v=\\tan^{-1}(0{,}4)\\approx21{,}8^\\circ\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det nya förhållandet ger \\(\\tan v=1/1{,}25=0{,}8\\), alltså \\(v\\approx38{,}7^\\circ\\).</p></li><li><p>Det är inte dubbelt så mycket som 21,8°.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> a) cirka 21,8°. b) Nej.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nya lutningen: \\(\\tan v=\\frac{1}{1{,}25}=0{,}8\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}8\\approx38{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>\\(2\\cdot21{,}8^\\circ=43{,}6^\\circ\\), men vinkeln blir bara 38,7°. Vinkeln växer inte i takt med kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, vinkeln blir cirka 38,7°, inte 43,6°.</p></div></div></div></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      21.8,
+      21.80140948635181,
       "nej"
     ],
     "tolerans": [
-      0.1,
+      1e-09,
       null
     ],
     "självrättning": [
@@ -83257,7 +83296,7 @@ window.BANKMA1 = [
       "b) dubbelt?"
     ],
     "svarFormat": [
-      "grader",
+      "numeriskt",
       "kort_text"
     ],
     "manuellKomplettering": [
@@ -83277,24 +83316,29 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett tak har lutningen 1:2,5. Det stiger 1 m på 2,5 m horisontellt.</p><span class=\"fig\"><svg width=\"430\" height=\"230\" viewBox=\"0 0 430 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"taklutning som höjd genom horisontell sträcka\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"175\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"212.5\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<text x=\"143.75\" y=\"200\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">2,5</text>\n<text x=\"230.5\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.11\">1</text>\n<text x=\"129\" y=\"171\" font-family=\"monospace\" font-size=\"14.11\" text-anchor=\"middle\">v</text>\n</svg></span><p>Bestäm takvinkeln.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lutningsförhållandet ger</p><div class=\"facit-matte\">\\[\\tan v=1/2{,}5=0{,}4\\].</div></div></li><li><div class=\"facit-berakning\"><p>Därför är</p><div class=\"facit-matte\">\\[v=\\tan^{-1}(0{,}4)\\approx21{,}8^\\circ\\].</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{1}{2{,}5}=0{,}4\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}4\\approx21{,}8^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,8°</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Lutningsförhållandet 1:2,5 betyder \\(\\tan v=1/2{,}5\\). I b måste den nya vinkeln beräknas; vinklar är inte proportionella mot lutningskvoten.</p>",
+        "ledtrad": "<p>Lutningen 1:2,5 är kvoten mellan två kateter.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Ett tak har lutningen 1:2,5. Det stiger 1 m på 2,5 m horisontellt.</p><span class=\"fig\"><svg width=\"430\" height=\"230\" viewBox=\"0 0 430 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"taklutning som höjd genom horisontell sträcka\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"175\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"212.5\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#2B2527\" stroke-width=\"3\"/>\n<line x1=\"75\" y1=\"175\" x2=\"212.5\" y2=\"120\" stroke=\"#B43123\" stroke-width=\"3\"/>\n<text x=\"143.75\" y=\"200\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">2,5</text>\n<text x=\"230.5\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.11\">1</text>\n<text x=\"129\" y=\"171\" font-family=\"monospace\" font-size=\"14.11\" text-anchor=\"middle\">v</text>\n</svg></span><p>Om förhållandet ändras till 1:1,25, blir vinkeln då dubbelt så stor? Motivera ditt svar.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det nya förhållandet ger \\(\\tan v=1/1{,}25=0{,}8\\), alltså \\(v\\approx38{,}7^\\circ\\).</p></li><li><p>Det är inte dubbelt så mycket som 21,8°.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nya lutningen: \\(\\tan v=\\frac{1}{1{,}25}=0{,}8\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}8\\approx38{,}7^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>\\(2\\cdot21{,}8^\\circ=43{,}6^\\circ\\), men vinkeln blir bara 38,7°. Vinkeln växer inte i takt med kvoten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, vinkeln blir cirka 38,7°, inte 43,6°.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Lutningsförhållandet 1:2,5 betyder \\(\\tan v=1/2{,}5\\). I b måste den nya vinkeln beräknas; vinklar är inte proportionella mot lutningskvoten.</p>",
+        "ledtrad": "<p>Beräkna den nya vinkeln och jämför med dubbla den gamla.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "svarEnhet": [
+      "°",
+      null
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.68",
@@ -83305,14 +83349,14 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>Från punkt A på plan mark är vinkeln upp till ett torns topp 28°. När du går 35 m rakt mot tornet kommer du till punkt B, där vinkeln är 41°. Vinklarna mäts från marknivå.</p><p>Hur högt är tornet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Låt avståndet från B till tornet vara \\(x\\) och höjden \\(h\\).</p></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[h=x\\tan41^\\circ=(x+35)\\tan28^\\circ\\].</div></div></li><li><p>\\(x=35\\tan28^\\circ/(\\tan41^\\circ-\\tan28^\\circ)\\approx55{,}1\\) m.</p></li><li><p>\\(h=x\\tan41^\\circ\\approx\\)<strong>47,9 m</strong>.</p></li></ol></div>",
+    "t": "<p>Från en punkt på en slätt syns toppen av ett berg under höjdvinkeln 9°. Efter 2,0 km rakt mot berget är höjdvinkeln 14°. Hur högt är berget över slätten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden från båda punkterna: \\(\\tan v=\\frac{h}{\\text{avståndet}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h=x\\tan14^\\circ\\\\&h=(x+2\\,000)\\tan9^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma höjd: sätt uttrycken lika</p><div class=\"facit-matte\">\\[x=\\frac{2\\,000\\tan9^\\circ}{\\tan14^\\circ-\\tan9^\\circ}\\approx3\\,483\\]</div></li><li><p class=\"facit-rubrik\">Bergets höjd</p><div class=\"facit-matte\">\\[h=3\\,483\\tan14^\\circ\\approx868\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 870 m</p></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "47.9",
-    "tolerans": 0.1,
+    "rättSvar": 868.4435730006894,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -83321,10 +83365,13 @@ window.BANKMA1 = [
       "Problemlösning med rätvinklig trigonometri",
       "Trigonometri i rättvinkliga trianglar och problemlösning"
     ],
-    "ledtrad": "<p>Låt avståndet från den närmare punkten B till tornet vara \\(x\\). Höjden är både \\(x\\tan41^\\circ\\) och \\((x+35)\\tan28^\\circ\\).</p>",
+    "ledtrad": "<p>Låt avståndet från den andra punkten till berget vara \\(x\\). Skriv höjden på två sätt med tangens.</p>",
     "traningsniva": 4,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.70",
@@ -83336,13 +83383,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En flaggstång står på plan mark. Från en punkt 24 m från stångens fot mäts vinkeln upp till toppen till 31°. Mätinstrumentet hålls 1,6 m över marken.</p><p>Bestäm flaggstångens höjd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Höjden över instrumentet är \\(24\\tan31^\\circ\\approx14{,}42\\) m.</p></li><li><p>Lägg till 1,6 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Cirka 16,0 m.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden över instrumentet: \\(\\tan31^\\circ=\\frac{h_1}{24}\\)</p><div class=\"facit-matte\">\\[h_1=24\\tan31^\\circ\\approx14{,}42\\]</div></li><li><p class=\"facit-rubrik\">Lägg till instrumentets höjd</p><div class=\"facit-matte\">\\[14{,}42+1{,}6\\approx16{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 16,0 m</p></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "16.0",
-    "tolerans": 0.1,
+    "rättSvar": 16.02065485666145,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -83354,7 +83401,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Tangens ger höjdskillnaden från instrumentets nivå till toppen. Lägg sedan tillbaka instrumenthöjden 1,6 m.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.71",
@@ -87570,13 +87620,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Varje steg i en rak trappa är 29 cm djupt och 17 cm högt. Bestäm trappans vinkel mot horisontalplanet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln ur tangensvärdet: \\(v=\\tan^{-1}(\\ldots)\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{17}{29}\\approx30{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30{,}4^\\circ\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett trappsteg är en liten rätvinklig triangel</p><p>Höjden 17 cm och djupet 29 cm är kateter.</p></li><li><p class=\"facit-rubrik\">Två kateter: \\(\\tan v=\\frac{17}{29}\\)</p><div class=\"facit-matte\">\\[v=\\tan^{-1}\\frac{17}{29}\\approx30{,}4^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 30,4°</p></div>",
     "familj": "Vinklar i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "30.4",
-    "tolerans": 0.1,
+    "rättSvar": 30.379126011368342,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -87588,7 +87638,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Ett trappsteg ger en liten rätvinklig triangel med höjd 17 cm och horisontell sträcka 29 cm.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.167",
@@ -87600,18 +87653,18 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Från en punkt på plan mark är vinkeln upp till toppen av ett torn 28°. När du mäter från en punkt 30 m närmare tornet är vinkeln 41°. Båda vinklarna mäts från marknivå.</p><p>a) Hur långt är det från den närmare punkten till tornets fot?<br>b) Hur högt är tornet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt avståndet efter förflyttningen vara \\(x\\).</p></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[h=x\\tan41^\\circ=(x+30)\\tan28^\\circ\\].</div></div></li><li><p>\\(x\\approx47{,}2\\) m och <strong>\\(h\\approx41{,}0\\) m</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden från båda punkterna: \\(\\tan v=\\frac{h}{\\text{avståndet}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h=x\\tan41^\\circ\\\\&h=(x+30)\\tan28^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma höjd: sätt uttrycken lika</p><div class=\"facit-matte\">\\[x=\\frac{30\\tan28^\\circ}{\\tan41^\\circ-\\tan28^\\circ}\\approx47{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 47,3 m</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tornet ligger mitt emot 41°: \\(\\tan41^\\circ=\\frac{h}{x}\\)</p><div class=\"facit-matte\">\\[h=x\\tan41^\\circ\\approx41{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 41,1 m</p></div></div></div></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      47.2,
-      41
+      47.252237218020156,
+      41.075743145771234
     ],
     "tolerans": [
-      0.2,
-      0.2
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -87636,25 +87689,26 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Från en punkt på plan mark är vinkeln upp till toppen av ett torn 28°. När du mäter från en punkt 30 m närmare tornet är vinkeln 41°. Båda vinklarna mäts från marknivå.</p><p>Hur långt är det från den närmare punkten till tornets fot?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) vara avståndet från den närmare punkten till tornets fot och \\(h\\) tornets höjd.</p></li><li><div class=\"facit-berakning\"><p>Då gäller</p><div class=\"facit-matte\">\\[h=x\\tan41^\\circ=(x+30)\\tan28^\\circ\\].</div></div></li><li><p>Lösningen ger \\(x\\approx47{,}2\\) m.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden från båda punkterna: \\(\\tan v=\\frac{h}{\\text{avståndet}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h=x\\tan41^\\circ\\\\&h=(x+30)\\tan28^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma höjd: sätt uttrycken lika</p><div class=\"facit-matte\">\\[x=\\frac{30\\tan28^\\circ}{\\tan41^\\circ-\\tan28^\\circ}\\approx47{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 47,3 m</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Låt det närmare avståndet vara \\(x\\). Skriv samma höjd med både 41° och 28°.</p>",
+        "ledtrad": "<p>Låt avståndet vara \\(x\\). Skriv tornets höjd på två sätt med tangens.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Från en punkt på plan mark är vinkeln upp till toppen av ett torn 28°. När du mäter från en punkt 30 m närmare tornet är vinkeln 41°. Båda vinklarna mäts från marknivå.</p><p>Hur högt är tornet?</p><p><em>Du kan använda att avståndet från den närmare punkten till tornets fot är cirka 47,2 m.</em></p>",
+        "t": "<p>Från en punkt på plan mark är vinkeln upp till toppen av ett torn 28°. När du mäter från en punkt 30 m närmare tornet är vinkeln 41°. Båda vinklarna mäts från marknivå.</p><p>Hur högt är tornet?</p><p><em>Du kan använda att avståndet från den närmare punkten till tornets fot är cirka 47,3 m.</em></p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med \\(x\\approx47{,}2\\) m blir \\(h=x\\tan41^\\circ\\approx41{,}0\\) m.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tornet ligger mitt emot 41°: \\(\\tan41^\\circ=\\frac{h}{x}\\)</p><div class=\"facit-matte\">\\[h=x\\tan41^\\circ\\approx41{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 41,1 m</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Låt det närmare avståndet vara \\(x\\). Skriv samma höjd med både 41° och 28°.</p>",
+        "ledtrad": "<p>Använd avståndet från den närmare punkten och vinkeln där.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.168",
@@ -87666,18 +87720,18 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "2/2/0",
     "t": "<p>Ett borrhål ska nå en punkt 140 m under markytan. Hålet borras i en rak linje som bildar vinkeln 12° med lodlinjen.</p><span class=\"fig\"><svg width=\"440\" height=\"300\" viewBox=\"0 0 440 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"sned borrning med vinkel mot lodlinjen och givet djup\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"45\" y1=\"45\" x2=\"395\" y2=\"45\" stroke=\"#6B7D5D\" stroke-width=\"3\"/>\n<line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"250\" stroke=\"#777\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n<line x1=\"300\" y1=\"45\" x2=\"256.4\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"5\"/>\n<line x1=\"340\" y1=\"45\" x2=\"340\" y2=\"250\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<text x=\"348\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.44\">140 m</text>\n<text x=\"256\" y=\"97\" font-family=\"monospace\" font-size=\"14.44\">12°</text>\n<line x1=\"256.4\" y1=\"250\" x2=\"300\" y2=\"250\" stroke=\"#B43123\" stroke-width=\"2\"/>\n</svg></span><p>a) Hur långt borrhål behövs?<br>b) Hur stor blir den horisontella förskjutningen nere på 140 m djup?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><span class=\"fig\"><svg width=\"420\" height=\"260\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Borrhål, lodrätt djup och horisontell förskjutning\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"90\" y1=\"40\" x2=\"90\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"90\" y1=\"210\" x2=\"245\" y2=\"210\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"90\" y1=\"40\" x2=\"245\" y2=\"210\" stroke=\"#2B6CB0\" stroke-width=\"4\"/><rect x=\"90\" y=\"194\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"#777\" stroke-width=\"1.4\"/><path d=\"M90 82 A42 42 0 0 1 116 86\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"3\"/><strong>Steg 1:</strong> <text x=\"123\" y=\"82\" font-family=\"monospace\" font-size=\"13\">12°</text><text x=\"64\" y=\"130\" transform=\"rotate(-90 64 130)\" font-family=\"monospace\" font-size=\"13\">140 m</text><text x=\"175\" y=\"228\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13\">x</text><text x=\"165\" y=\"118\" font-family=\"monospace\" font-size=\"13\" fill=\"#2B6CB0\">L</text></svg></span><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sidan 140 m ligger intill vinkeln 12°:</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\cos12^\\circ=\\frac{140}{L}\\]</p></li><li><p>\\[L=\\frac{140}{\\cos12^\\circ}\\approx143{,}1\\text{ m}\\]</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den horisontella förskjutningen är motstående katet:</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\tan12^\\circ=\\frac{x}{140}\\]</p></li><li><p>\\[x=140\\tan12^\\circ\\approx29{,}8\\text{ m}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: borrhålet behöver vara cirka 143,1 m långt och förskjutningen blir cirka 29,8 m.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet 140 m ligger intill 12° (vinkeln mäts från lodlinjen): \\(\\cos12^\\circ=\\frac{140}{L}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[L=\\frac{140}{\\cos12^\\circ}\\approx143{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 143,1 m</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förskjutningen ligger mitt emot 12° och djupet intill: \\(\\tan12^\\circ=\\frac{x}{140}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[x=140\\tan12^\\circ\\approx29{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 29,8 m</p></div></div></div></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      143.1,
-      29.8
+      143.12768328110408,
+      29.757918633803097
     ],
     "tolerans": [
-      0.15,
-      0.15
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -87697,24 +87751,25 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett borrhål ska nå en punkt 140 m under markytan. Hålet borras i en rak linje som bildar vinkeln 12° med lodlinjen.</p><span class=\"fig\"><svg width=\"440\" height=\"300\" viewBox=\"0 0 440 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"sned borrning med vinkel mot lodlinjen och givet djup\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"45\" y1=\"45\" x2=\"395\" y2=\"45\" stroke=\"#6B7D5D\" stroke-width=\"3\"/>\n<line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"250\" stroke=\"#777\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n<line x1=\"300\" y1=\"45\" x2=\"256.4\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"5\"/>\n<line x1=\"340\" y1=\"45\" x2=\"340\" y2=\"250\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<text x=\"348\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.44\">140 m</text>\n<text x=\"256\" y=\"97\" font-family=\"monospace\" font-size=\"14.44\">12°</text>\n<line x1=\"256.4\" y1=\"250\" x2=\"300\" y2=\"250\" stroke=\"#B43123\" stroke-width=\"2\"/>\n</svg></span><p>Hur långt borrhål behövs?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sidan 140 m ligger intill vinkeln 12°:</p></li><li><p>\\[\\cos12^\\circ=\\frac{140}{L}\\]</p></li><li><p>\\[L=\\frac{140}{\\cos12^\\circ}\\approx143{,}1\\text{ m}\\]</p></li><li><p><strong></strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Djupet 140 m ligger intill 12° (vinkeln mäts från lodlinjen): \\(\\cos12^\\circ=\\frac{140}{L}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[L=\\frac{140}{\\cos12^\\circ}\\approx143{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 143,1 m</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vinkeln 12° mäts från lodlinjen. Djupet 140 m är därför närliggande katet, inte motstående.</p>",
+        "ledtrad": "<p>Vinkeln mäts från lodlinjen. Ligger djupet intill vinkeln eller mitt emot den?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Ett borrhål ska nå en punkt 140 m under markytan. Hålet borras i en rak linje som bildar vinkeln 12° med lodlinjen.</p><span class=\"fig\"><svg width=\"440\" height=\"300\" viewBox=\"0 0 440 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"sned borrning med vinkel mot lodlinjen och givet djup\"><rect x=\"1\" y=\"1\" width=\"438\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<line x1=\"45\" y1=\"45\" x2=\"395\" y2=\"45\" stroke=\"#6B7D5D\" stroke-width=\"3\"/>\n<line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"250\" stroke=\"#777\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/>\n<line x1=\"300\" y1=\"45\" x2=\"256.4\" y2=\"250\" stroke=\"#2B2527\" stroke-width=\"5\"/>\n<line x1=\"340\" y1=\"45\" x2=\"340\" y2=\"250\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<text x=\"348\" y=\"147.5\" font-family=\"monospace\" font-size=\"14.44\">140 m</text>\n<text x=\"256\" y=\"97\" font-family=\"monospace\" font-size=\"14.44\">12°</text>\n<line x1=\"256.4\" y1=\"250\" x2=\"300\" y2=\"250\" stroke=\"#B43123\" stroke-width=\"2\"/>\n</svg></span><p>Hur stor blir den horisontella förskjutningen nere på 140 m djup?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den horisontella förskjutningen är motstående katet:</p></li><li><p>\\[\\tan12^\\circ=\\frac{x}{140}\\]</p></li><li><p>\\[x=140\\tan12^\\circ\\approx29{,}8\\text{ m}\\]</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förskjutningen ligger mitt emot 12° och djupet intill: \\(\\tan12^\\circ=\\frac{x}{140}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[x=140\\tan12^\\circ\\approx29{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 29,8 m</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vinkeln 12° mäts från lodlinjen. Djupet 140 m är därför närliggande katet, inte motstående.</p>",
+        "ledtrad": "<p>Förskjutningen och djupet är kateter.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.169",
@@ -87726,13 +87781,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Solens höjdvinkel är 11,5°. En flaggstång kastar en 24 m lång skugga. Hur hög är flaggstången?</p><span class=\"fig\"><svg width=\"420\" height=\"260\" viewBox=\"0 0 420 260\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"rätvinklig triangel med mått\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"258\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"65\" y1=\"205\" x2=\"345.0\" y2=\"205\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"345.0\" y1=\"205\" x2=\"345.0\" y2=\"148.03335616136417\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"65\" y1=\"205\" x2=\"345.0\" y2=\"148.03335616136417\" stroke=\"#2B2527\" stroke-width=\"3\"/><rect x=\"325.0\" y=\"185\" width=\"20\" height=\"20\" fill=\"none\" stroke=\"#777\" stroke-width=\"2\"/><text x=\"205.0\" y=\"233\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">24 m</text><text x=\"365.0\" y=\"176.51667808068208\" font-family=\"monospace\" font-size=\"13.78\">h</text><path d=\"M 99.0 205.0 A 34 34 0 0 0 98.3 198.2\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.5\"/><text x=\"113\" y=\"190\" font-family=\"monospace\" font-size=\"13.78\">11,5°</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tangens: \\(\\tan v=\\frac{\\text{motstående katet}}{\\text{närliggande katet}}\\)</p><div class=\"facit-matte\">\\[h=24\\tan11{,}5^\\circ\\approx4{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,9 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stången ligger mitt emot 11,5° och skuggan intill: \\(\\tan11{,}5^\\circ=\\frac{h}{24}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[h=24\\tan11{,}5^\\circ\\approx4{,}9\\]</div></li><li><p class=\"facit-rubrik\">Rimlighet</p><p>Solen står lågt, så skuggan är mycket längre än stången.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,9 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "4.9",
-    "tolerans": 0.1,
+    "rättSvar": 4.8828551861687846,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -87744,7 +87799,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Skuggan är närliggande katet och flaggstången motstående till solens höjdvinkel.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.170",
@@ -87757,7 +87815,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>Två spöspetsar hålls på samma höjd och betena ligger lika djupt. Båda linorna är sträckta. Den kortare linan är \\(x\\) meter och lutar 42° mot horisontalplanet. Den andra är 8 m längre och lutar 26°.</p><p>Vilken av ekvationerna beskriver linorna?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den lodräta komponenten av en lina med längd \\(L\\) och vinkel \\(v\\) mot horisontalplanet är \\(L\\sin v\\).</p></li><li><p>Eftersom betena ligger på samma höjd ska de lodräta komponenterna vara lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(x\\sin42^\\circ=(x+8)\\sin26^\\circ\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linans lodräta sträcka: \\(\\sin v=\\frac{\\text{lodrät sträcka}}{L}\\)</p><p>En lina med längden \\(L\\) och vinkeln \\(v\\) når \\(L\\sin v\\) nedåt.</p></li><li><p class=\"facit-rubrik\">Betena ligger lika djupt</p><div class=\"facit-matte\">\\[x\\sin42^\\circ=(x+8)\\sin26^\\circ\\]</div><p>Tangens och cosinus beskriver inte den lodräta sträckan med linans längd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\sin42^\\circ=(x+8)\\sin26^\\circ\\)</p></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -87776,7 +87834,28 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "\\(x\\tan42^\\circ=(x+8)\\tan26^\\circ\\)", "ratt": false, "kommentar": "Tangens ger den vågräta sträckan, men det är höjden som är lika."}, {"txt": "\\(x\\sin26^\\circ=(x+8)\\sin42^\\circ\\)", "ratt": false, "kommentar": "Vinklarna har bytt plats. Den kortare linan lutar 42°."}, {"txt": "\\(x\\cos42^\\circ=(x+8)\\cos26^\\circ\\)", "ratt": false, "kommentar": "Cosinus ger den vågräta sträckan, men det är höjden som är lika."}, {"txt": "\\(x\\sin42^\\circ=(x+8)\\sin26^\\circ\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(x\\tan42^\\circ=(x+8)\\tan26^\\circ\\)",
+        "ratt": false,
+        "kommentar": "Tangens ger den vågräta sträckan, men det är höjden som är lika."
+      },
+      {
+        "txt": "\\(x\\sin26^\\circ=(x+8)\\sin42^\\circ\\)",
+        "ratt": false,
+        "kommentar": "Vinklarna har bytt plats. Den kortare linan lutar 42°."
+      },
+      {
+        "txt": "\\(x\\cos42^\\circ=(x+8)\\cos26^\\circ\\)",
+        "ratt": false,
+        "kommentar": "Cosinus ger den vågräta sträckan, men det är höjden som är lika."
+      },
+      {
+        "txt": "\\(x\\sin42^\\circ=(x+8)\\sin26^\\circ\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.171",
@@ -88143,13 +88222,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Cirkeln har medelpunkten \\(O\\). Den horisontella sträckan är 5,4 cm och bildar rät vinkel med den vertikala linjen. Vinkeln vid cirkelns kant är 21°.</p><span class=\"fig\"><svg width=\"400\" height=\"263\" viewBox=\"0 0 400 263\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"cirkel med korrekt markerad vinkel\"><rect x=\"1\" y=\"1\" width=\"398\" height=\"261\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><circle cx=\"170\" cy=\"138.5\" r=\"115.7\" fill=\"none\" stroke=\"#2B2527\" stroke-width=\"2\"/><circle cx=\"170\" cy=\"138.5\" r=\"4\" fill=\"#2B2527\"/><line x1=\"170\" y1=\"138.5\" x2=\"278.0\" y2=\"180\" stroke=\"#B43123\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"138.5\" x2=\"170\" y2=\"180\" stroke=\"#777\"/><line x1=\"170\" y1=\"180\" x2=\"278.0\" y2=\"180\" stroke=\"#2B2527\" stroke-width=\"2\"/><rect x=\"170\" y=\"165\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#2B2527\"/><text x=\"224.0\" y=\"201\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\">5,4 cm</text><text x=\"229.0\" y=\"150.3\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#B43123\">r</text><text x=\"178\" y=\"130.5\" font-family=\"IBM Plex Mono,monospace\" font-size=\"11\">O</text><polyline points=\"254.0,180.0 254.0,179.5 254.0,179.0 254.0,178.5 254.1,178.0 254.1,177.6 254.2,177.1 254.2,176.6 254.3,176.1 254.4,175.6 254.5,175.1 254.6,174.7 254.7,174.2 254.8,173.7 255.0,173.3 255.1,172.8 255.3,172.3 255.4,171.9 255.6,171.4\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"238.7\" y=\"176.7\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\" fill=\"#315F91\">21°</text></svg></span><p>Bestäm radien.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Radien är hypotenusan och 5,4 cm är närliggande katet till 21°.</p></li><li><p>\\(\\cos21^\\circ=5{,}4/r\\Rightarrow r=5{,}4/\\cos21^\\circ\\approx5{,}8\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar: cirka 5,8 cm.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är hypotenusan och 5,4 cm ligger intill 21°: \\(\\cos21^\\circ=\\frac{5{,}4}{r}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[r=\\frac{5{,}4}{\\cos21^\\circ}\\approx5{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 5,8 cm</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "5.8",
-    "tolerans": 0.1,
+    "rättSvar": 5.784182965639957,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -88161,7 +88240,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Identifiera radien som hypotenusa i den rätvinkliga triangeln. Den kända 5,4-sträckan ligger intill 21°.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.181",
@@ -88202,15 +88284,15 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En 6,0 m lång stege lutar mot en vägg och bildar vinkeln \\(68^\\circ\\) med marken. Hur högt upp på väggen når den?</p>",
-    "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Stegen är hypotenusan och höjden motstående katet:</p></li><li><p>\\(h=6{,}0\\sin68^\\circ\\approx5{,}56\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 5,56 m.</p></div>",
+    "t": "<p>Stegen på en brandbil är utdragen 22 m och lutar 68° mot marken. Hur högt når stegen över stegens fot?</p>",
+    "kgInstruktion": "Avrunda till en decimal.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen är hypotenusan och höjden ligger mitt emot 68°: \\(\\sin68^\\circ=\\frac{h}{22}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[h=22\\sin68^\\circ\\approx20{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 20,4 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "5.56",
-    "tolerans": 0.01,
+    "rättSvar": 20.39804480046932,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -88219,10 +88301,13 @@ window.BANKMA1 = [
       "Problemlösning med rätvinklig trigonometri",
       "Trigonometri i rättvinkliga trianglar och problemlösning"
     ],
-    "ledtrad": "<p>Stegen är hypotenusan och höjden motstående katet till 68°.</p>",
+    "ledtrad": "<p>Stegen är hypotenusan, och höjden står lodrätt mitt emot vinkeln.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.183",
@@ -88347,13 +88432,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En cylindrisk tunnel har diametern 20 m. Vägen ligger 6 m över tunnelns lägsta punkt.</p><span class=\"fig\"><svg width=\"420\" height=\"230\" viewBox=\"0 0 420 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tunnel med korrekt markerad vinkel v\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><circle cx=\"205\" cy=\"100\" r=\"100\" fill=\"#F8EFCB\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"113.3\" y1=\"140\" x2=\"296.7\" y2=\"140\" stroke=\"#555\" stroke-width=\"6\"/><line x1=\"113.3\" y1=\"140\" x2=\"205\" y2=\"100\" stroke=\"#B43123\" stroke-width=\"2.4\"/><line x1=\"205\" y1=\"100\" x2=\"205\" y2=\"140\" stroke=\"#777\" stroke-dasharray=\"5 4\"/><text x=\"213\" y=\"122.0\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.39\">4 m</text><text x=\"233\" y=\"76\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.39\">r = 10 m</text><polyline points=\"137.3,140.0 137.3,139.5 137.3,138.9 137.3,138.4 137.2,137.8 137.2,137.3 137.1,136.7 137.0,136.2 136.9,135.6 136.8,135.1 136.7,134.6 136.6,134.0 136.5,133.5 136.3,133.0 136.1,132.4 136.0,131.9 135.8,131.4 135.6,130.9 135.3,130.4\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><text x=\"162.9\" y=\"159.6\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13.52\" fill=\"#B43123\">v</text></svg></span><p>Bestäm vinkeln \\(v\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Vägen ligger 4 m under centrum, Halva kordan är</p><div class=\"facit-matte\">\\[\\sqrt{10^2-4^2}=\\sqrt{84}\\],</div></div></li><li><div class=\"facit-matte\">\\[\\tan v=4/\\sqrt{84}\\],</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(v\\approx23{,}6^\\circ\\)</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägen ligger 4 m under medelpunkten</p><div class=\"facit-matte\">\\[10-6=4\\]</div></li><li><p class=\"facit-rubrik\">Radien 10 m är hypotenusan och 4 m ligger mitt emot v: \\(\\sin v=\\frac{4}{10}\\)</p><div class=\"facit-matte\">\\[v=\\sin^{-1}0{,}4\\approx23{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23,6°</p></div>",
     "familj": "Trigonometri i flera steg",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 23.6,
-    "tolerans": 0.1,
+    "rättSvar": 23.578178478201835,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -88365,7 +88450,10 @@ window.BANKMA1 = [
     "ledtrad": "<p>Tunnelradien är 10 m. Vägen ligger 4 m under centrum. Bestäm först halva kordans längd med Pythagoras.</p>",
     "traningsniva": 4,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarFormat": "numeriskt",
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.186",
@@ -89866,13 +89954,13 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En ramp lutar 8° mot marken. Avståndet mellan rampens ändar är 6,0 m mätt längs marken. Hur lång är rampen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rampens längd är hypotenusan \\(L\\).</p></li><li><p>\\(\\cos8^\\circ=6{,}0/L\\), alltså \\(L=6{,}0/\\cos8^\\circ\\approx6{,}1\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>6,1 m</strong>.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 6,0 m längs marken ligger intill 8°, och rampen är hypotenusan: \\(\\cos8^\\circ=\\frac{6{,}0}{L}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[L=\\frac{6{,}0}{\\cos8^\\circ}\\approx6{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,1 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 6.1,
-    "tolerans": 0.11,
+    "rättSvar": 6.058965435111708,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -89885,7 +89973,9 @@ window.BANKMA1 = [
     "ledtrad": "<p>6,0 m är närliggande katet; rampens längd är hypotenusan.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.231",
@@ -89898,13 +89988,13 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En vajer bildar vinkeln 35° med marken och når 12 m upp på en mast. Hur lång är vajern från markfästet till masten?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Höjden är motstående katet och vajern hypotenusa:</p><div class=\"facit-matte\">\\[\\sin35^\\circ=12/L\\].</div></div></li><li><p>Därför \\(L=12/\\sin35^\\circ\\approx20{,}9\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>20,9 m</strong>.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden 12 m ligger mitt emot 35°, och vajern är hypotenusan: \\(\\sin35^\\circ=\\frac{12}{L}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[L=\\frac{12}{\\sin35^\\circ}\\approx20{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 20,9 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 20.9,
-    "tolerans": 0.11,
+    "rättSvar": 20.921361547453177,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -89917,7 +90007,9 @@ window.BANKMA1 = [
     "ledtrad": "<p>12 m är motstående katet; vajern är hypotenusan.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.232",
@@ -89929,14 +90021,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En stig stiger 18 m i höjd och lutar 12° mot horisontalplanet. Hur lång är stigen?</p>",
-    "kgInstruktion": "Avrunda till närmaste meter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Välj rätt kvot:</strong> Höjdskillnaden 18 m är motstående katet och stigens längd är hypotenusan.</p></li><li><div class=\"facit-berakning\"><p>Därför används</p><div class=\"facit-matte\">\\[\\sin12^\\circ=18/L\\].</div></div></li><li><p>\\(\\sin12^\\circ=18/L\\), så \\(L=18/\\sin12^\\circ\\approx86{,}6\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>87 m</strong>.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden 18 m ligger mitt emot 12°, och stigen är hypotenusan: \\(\\sin12^\\circ=\\frac{18}{L}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[L=\\frac{18}{\\sin12^\\circ}\\approx86{,}6\\approx87\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 87 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 87,
-    "tolerans": 0.11,
+    "rättSvar": 86.57521820539435,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -89949,7 +90040,9 @@ window.BANKMA1 = [
     "ledtrad": "<p>18 m är motstående katet till 12° och stigens längd är hypotenusan.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.233",
@@ -89962,13 +90055,13 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Du mäter från marknivå 25 m från foten av ett torn. Vinkeln upp till toppen är 41°. Hur högt är tornet?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Välj rätt kvot:</strong> Tornets höjd är motstående katet och 25 m är närliggande katet.</p></li><li><div class=\"facit-berakning\"><p>Därför används</p><div class=\"facit-matte\">\\[\\tan41^\\circ=h/25\\].</div></div></li><li><div class=\"facit-matte\">\\[\\tan41^\\circ=h/25\\].</div></li><li><p>Alltså \\(h=25\\tan41^\\circ\\approx21{,}7\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>21,7 m</strong>.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tornet ligger mitt emot 41° och de 25 m intill: \\(\\tan41^\\circ=\\frac{h}{25}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[h=25\\tan41^\\circ\\approx21{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 21,7 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 21.7,
-    "tolerans": 0.11,
+    "rättSvar": 21.732168445405666,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -89981,7 +90074,9 @@ window.BANKMA1 = [
     "ledtrad": "<p>25 m är närliggande katet och tornhöjden motstående.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.234",
@@ -89994,13 +90089,13 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>En lina är 18,0 m lång och går från marken till toppen av en stolpe. Vinkeln mellan linan och marken är 52°. Hur långt från stolpens fot är linan fäst i marken?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det horisontella avståndet är närliggande katet: \\(x=18{,}0\\cos52^\\circ\\approx11{,}1\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>11,1 m</strong>.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linan är hypotenusan och avståndet längs marken ligger intill 52°: \\(\\cos52^\\circ=\\frac{x}{18{,}0}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[x=18{,}0\\cos52^\\circ\\approx11{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 11,1 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 11.1,
-    "tolerans": 0.11,
+    "rättSvar": 11.081906555861849,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -90013,7 +90108,9 @@ window.BANKMA1 = [
     "ledtrad": "<p>18,0 m är hypotenusan; det horisontella avståndet är närliggande katet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.235",
@@ -91782,26 +91879,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En 5,0 m lång stege lutar mot en vägg och bildar vinkeln 70° med marken. Hur högt upp på väggen når stegen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><p>Stegen är hypotenusa och höjden är motstående katet till 70°: 5,0 · sin 70°.</p></li><li><p>Resultatet blir cirka 4,7 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4,7 m</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen är hypotenusan och höjden ligger mitt emot 70°: \\(\\sin70^\\circ=\\frac{h}{5{,}0}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[h=5{,}0\\sin70^\\circ\\approx4{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,7 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 4.7,
-    "tolerans": 0.06,
+    "rättSvar": 4.698463103929542,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "ledtrad": "<p>Stegen är den längsta sidan. Vilken sida ligger mitt emot vinkeln 70°?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.444",
@@ -91814,26 +91912,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En 4,0 m lång stege lutar mot en vägg och bildar vinkeln 75° med marken. Hur långt från väggen står stegens fot?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><p>Avståndet till väggen är närliggande katet: 4,0 · cos 75°.</p></li><li><p>Resultatet blir cirka 1 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>1 m</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen är hypotenusan och avståndet till väggen ligger intill 75°: \\(\\cos75^\\circ=\\frac{x}{4{,}0}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[x=4{,}0\\cos75^\\circ\\approx1{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 1,0 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 1,
-    "tolerans": 0.06,
+    "rättSvar": 1.035276180410083,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "ledtrad": "<p>Stegens fot och väggen: ligger avståndet intill vinkeln mot marken eller mitt emot den?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.445",
@@ -91844,28 +91943,29 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En flaggstång kastar en 9,0 m lång skugga när solstrålarna bildar vinkeln 40° med marken. Hur hög är flaggstången?</p>",
+    "t": "<p>En gran kastar en 9,0 m lång skugga när solstrålarna bildar vinkeln 40° med marken. Hur hög är granen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><p>Skuggan är närliggande katet och höjden motstående katet: 9,0 · tan 40°.</p></li><li><p>Resultatet blir cirka 7,6 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>7,6 m</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Granen ligger mitt emot 40° och skuggan intill: \\(\\tan40^\\circ=\\frac{h}{9{,}0}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[h=9{,}0\\tan40^\\circ\\approx7{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,6 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 7.6,
-    "tolerans": 0.06,
+    "rättSvar": 7.55189668059552,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "ledtrad": "<p>Granen och skuggan är kateter. Vilken trigonometrisk kvot jämför två kateter?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.446",
@@ -91878,26 +91978,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En rullstolsramp ska höja sig 0,50 m och får luta högst 4,8° mot marken. Vilken är den kortaste ramp som klarar kravet?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><p>Höjden är motstående katet och rampen hypotenusa: 0,50/sin 4,8°.</p></li><li><p>Resultatet blir cirka 6 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>6 m</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden 0,50 m ligger mitt emot 4,8°, och rampen är hypotenusan: \\(\\sin4{,}8^\\circ=\\frac{0{,}50}{L}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[L=\\frac{0{,}50}{\\sin4{,}8^\\circ}\\approx6{,}0\\]</div></li><li><p class=\"facit-rubrik\">Tolka kravet</p><p>En brantare ramp blir kortare. Den kortaste tillåtna rampen har lutningen exakt 4,8°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 6,0 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 6,
-    "tolerans": 0.06,
+    "rättSvar": 5.9752974035709325,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "ledtrad": "<p>Vilken sida är rampen, och vilken sida ligger mitt emot lutningsvinkeln?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.447",
@@ -91910,26 +92011,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En drake flyger i en 30 m lång, spänd lina som bildar vinkeln 55° med marken. Linans nedre ände är fäst vid marken. Hur högt flyger draken?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><p>Linan är hypotenusa: 30 · sin 55°.</p></li><li><p>Resultatet blir cirka 24,6 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>24,6 m</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linan är hypotenusan och höjden ligger mitt emot 55°: \\(\\sin55^\\circ=\\frac{h}{30}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[h=30\\sin55^\\circ\\approx24{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 24,6 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 24.6,
-    "tolerans": 0.06,
+    "rättSvar": 24.574561328669756,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "ledtrad": "<p>Draken flyger rakt ovanför en punkt på marken. Vilken sida ligger mitt emot 55°?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.448",
@@ -91942,26 +92044,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Ett tak har lutningen 27°. Det horisontella avståndet från takfoten till nocken är 4,5 m. Hur mycket högre ligger nocken än takfoten?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><p>Det vågräta avståndet är närliggande katet: 4,5 · tan 27°.</p></li><li><p>Resultatet blir cirka 2,3 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>2,3 m</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjdskillnaden ligger mitt emot 27° och de 4,5 m intill: \\(\\tan27^\\circ=\\frac{h}{4{,}5}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[h=4{,}5\\tan27^\\circ\\approx2{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,3 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 2.3,
-    "tolerans": 0.06,
+    "rättSvar": 2.29286452272493,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "ledtrad": "<p>Båda sidorna är kateter: den vågräta sträckan och höjdskillnaden.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.449",
@@ -91974,25 +92077,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En väg stiger 60 m på en horisontell sträcka av 800 m. Vilken vinkel bildar vägen med horisontalplanet?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><p>tan v = 60/800, så v = tan⁻¹(0,075).</p></li><li><p>Resultatet blir cirka 4,3°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4,3°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden och den vågräta sträckan är kateter: \\(\\tan v=\\frac{60}{800}=0{,}075\\)</p></li><li><p class=\"facit-rubrik\">Vinkeln med inversen till tangens</p><div class=\"facit-matte\">\\[v=\\tan^{-1}0{,}075\\approx4{,}3^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 4,3°</p></div>",
     "familj": "Vinklar i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 4.3,
-    "tolerans": 0.06,
+    "rättSvar": 4.289153328819018,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Vilka två sidor känner du? Är någon av dem hypotenusan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.450",
@@ -92004,27 +92109,27 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du ser en båt från en utsiktsplats 25 m över vattnet. Siktlinjen till båten lutar 12° nedåt från horisontalplanet. Hur långt är det horisontellt från utsiktsplatsen till båten?</p>",
-    "kgInstruktion": "Avrunda till närmaste meter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><p>Höjden är motstående katet och avståndet närliggande katet: 25/tan 12°.</p></li><li><p>Resultatet blir cirka 118 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>118 m</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkeln vid båten är också 12°</p><p>Siktlinjen lutar lika mycket mot vattenytan som mot det vågräta planet vid utsiktsplatsen.</p></li><li><p class=\"facit-rubrik\">Höjden 25 m ligger mitt emot 12° och avståndet intill: \\(\\tan12^\\circ=\\frac{25}{x}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[x=\\frac{25}{\\tan12^\\circ}\\approx118\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 118 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 118,
-    "tolerans": 0.6,
+    "rättSvar": 117.61575273696135,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "ledtrad": "<p>Rita triangeln med båten i ett hörn. Höjden och det vågräta avståndet är kateter.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.451",
@@ -92037,25 +92142,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En 6,0 m lång planka lutar mot en mur och når 2,4 m upp. Vilken vinkel bildar plankan med marken?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><p>sin v = 2,4/6,0 = 0,4, så v = sin⁻¹(0,4).</p></li><li><p>Resultatet blir cirka 23,6°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>23,6°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden ligger mitt emot vinkeln och plankan är hypotenusan: \\(\\sin v=\\frac{2{,}4}{6{,}0}=0{,}4\\)</p></li><li><p class=\"facit-rubrik\">Vinkeln med inversen till sinus</p><div class=\"facit-matte\">\\[v=\\sin^{-1}0{,}4\\approx23{,}6^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 23,6°</p></div>",
     "familj": "Vinklar i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 23.6,
-    "tolerans": 0.06,
+    "rättSvar": 23.578178478201835,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Plankan är hypotenusan. Ligger höjden mitt emot vinkeln mot marken?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.452",
@@ -92067,27 +92174,27 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett flygplan stiger med vinkeln 8° mot marken. Hur mycket har flygplanets höjd ökat när det har flugit 5 000 m längs sin bana?</p>",
-    "kgInstruktion": "Avrunda till närmaste meter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><p>Banan är hypotenusa: 5 000 · sin 8°.</p></li><li><p>Resultatet blir cirka 696 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>696 m</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Banan är hypotenusan och höjdökningen ligger mitt emot 8°: \\(\\sin8^\\circ=\\frac{h}{5\\,000}\\)</p></li><li><p class=\"facit-rubrik\">Lös ut den sökta sidan</p><div class=\"facit-matte\">\\[h=5\\,000\\sin8^\\circ\\approx696\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 696 m</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 696,
-    "tolerans": 0.6,
+    "rättSvar": 695.8655048003272,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "ledtrad": "<p>De 5 000 m mäts längs banan. Är det en katet eller hypotenusan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.453",
@@ -92099,25 +92206,27 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En av de spetsiga vinklarna i en rätvinklig triangel är 38°. Hur stor är den andra spetsiga vinkeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Vinkelsumman är 180°:</p><div class=\"facit-matte\">\\[180^{\\circ}-90^{\\circ}-38^{\\circ}=52^{\\circ}\\]</div></div></li><li><p>Resultatet blir cirka 52°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>52°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelsumman i en triangel är 180°</p><div class=\"facit-matte\">\\[38^\\circ+90^\\circ+v=180^\\circ\\]</div></li><li><p class=\"facit-rubrik\">Lös ut den andra spetsiga vinkeln</p><div class=\"facit-matte\">\\[v=180^\\circ-90^\\circ-38^\\circ=52^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52°</p></div>",
     "familj": "Sträckor i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 52,
-    "tolerans": 0.6,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Vinklarna i en triangel har summan 180°, och en av dem är rät.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.454",
@@ -92130,25 +92239,27 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En linbana stiger 350 m i höjd. Linan är rak och 1 200 m lång. Vilken vinkel bildar linan med horisontalplanet?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rita en rätvinklig triangel och markera vad som är känt och vad som söks.</p></li><li><p>sin v = 350/1 200, så v = sin⁻¹(350/1 200).</p></li><li><p>Resultatet blir cirka 17°.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>17°</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden ligger mitt emot vinkeln och linan är hypotenusan: \\(\\sin v=\\frac{350}{1\\,200}\\)</p></li><li><p class=\"facit-rubrik\">Vinkeln med inversen till sinus</p><div class=\"facit-matte\">\\[v=\\sin^{-1}\\frac{350}{1\\,200}\\approx17{,}0^\\circ\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 17,0°</p></div>",
     "familj": "Vinklar i tillämpningar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 17,
-    "tolerans": 0.06,
+    "rättSvar": 16.95776330000415,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "grader",
-    "ledtrad": "<p>Rita en skiss. Vilken sida är hypotenusa, och vilka sidor är motstående och närliggande katet till den kända vinkeln?</p>",
+    "svarFormat": "numeriskt",
+    "ledtrad": "<p>Linan är den längsta sidan. Vilken kvot använder höjden och hypotenusan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Problemlösning med rätvinklig trigonometri"
-    ]
+    ],
+    "svarEnhet": "°",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.573",
@@ -92160,8 +92271,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/3",
     "t": "<p>Från en båt i punkten \\(A\\) syns toppen av en fyr under höjdvinkeln \\(12^\\circ\\). Du ror 200 m rakt mot fyren till punkten \\(B\\). Där är höjdvinkeln \\(20^\\circ\\).</p><div class=\"fig smal\"><svg width=\"460\" height=\"152\" viewBox=\"0 0 460 152\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"En fyr med höjden h observeras från punkterna A och B på havet. Höjdvinkeln är 12 grader från A och 20 grader från B, och AB är 200 m\"><rect x=\"1\" y=\"1\" width=\"458\" height=\"150\" rx=\"10\" fill=\"#fff\" stroke=\"#e2e8f0\"/><line x1=\"20\" y1=\"118\" x2=\"440\" y2=\"118\" stroke=\"#24262b\" stroke-width=\"2\"/><rect x=\"413\" y=\"40.3\" width=\"14\" height=\"77.7\" fill=\"#e8edf5\" stroke=\"#24262b\" stroke-width=\"2\"/><line x1=\"54.6\" y1=\"118\" x2=\"420.0\" y2=\"40.3\" stroke=\"#315f9e\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M100.6 118 A46 46 0 0 0 99.6 108.4\" fill=\"none\" stroke=\"#315f9e\" stroke-width=\"2\"/><text x=\"151\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">12°</text><circle cx=\"54.6\" cy=\"118\" r=\"3.5\" fill=\"#24262b\"/><line x1=\"206.6\" y1=\"118\" x2=\"420.0\" y2=\"40.3\" stroke=\"#315f9e\" stroke-width=\"1.8\" stroke-dasharray=\"6 4\"/><path d=\"M252.6 118 A46 46 0 0 0 249.8 102.3\" fill=\"none\" stroke=\"#315f9e\" stroke-width=\"2\"/><text x=\"303\" y=\"115\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"13\">20°</text><circle cx=\"206.6\" cy=\"118\" r=\"3.5\" fill=\"#24262b\"/><text x=\"55\" y=\"140\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\">A</text><text x=\"207\" y=\"140\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\">B</text><text x=\"131\" y=\"140\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"14\">200 m</text><text x=\"442\" y=\"85\" text-anchor=\"middle\" font-family=\"Arial\" font-size=\"16\" font-style=\"italic\">h</text></svg></div><p>Hur hög är fyren?</p>",
-    "kgInstruktion": "Avrunda till närmaste meter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla fyrens höjd \\(h\\) och avståndet från \\(B\\) till fyren \\(d\\).</p></li><li><p>Två rätvinkliga trianglar ger</p></li><li><p>\\[h=d\\cdot\\tan20^\\circ\\quad\\text{och}\\quad h=(d+200)\\tan12^\\circ.\\]</p></li><li><p>Sätt uttrycken lika: \\(d\\tan20^\\circ=(d+200)\\tan12^\\circ\\), alltså</p></li><li><p>\\[d=\\frac{200\\tan12^\\circ}{\\tan20^\\circ-\\tan12^\\circ}\\approx\\frac{42{,}51}{0{,}1514}\\approx280{,}8\\text{ m}.\\]</p></li><li><p>\\(h\\approx280{,}8\\cdot\\tan20^\\circ\\approx102\\) m.</p></li><li><p>Kontroll: \\((280{,}8+200)\\cdot\\tan12^\\circ\\approx102\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 102 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden från båda punkterna: \\(\\tan v=\\frac{h}{\\text{avståndet}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h=d\\tan20^\\circ\\\\&h=(d+200)\\tan12^\\circ\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Samma höjd: sätt uttrycken lika</p><div class=\"facit-matte\">\\[d=\\frac{200\\tan12^\\circ}{\\tan20^\\circ-\\tan12^\\circ}\\approx280{,}8\\]</div></li><li><p class=\"facit-rubrik\">Fyrens höjd</p><div class=\"facit-matte\">\\[h=280{,}8\\tan20^\\circ\\approx102\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 102 m</p></div>",
     "familj": "Trigonometri i flera steg",
     "formaga": [
       "problemlösning",
@@ -92175,9 +92285,11 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "arbetsinsats": 3,
     "svarstyp": "numeriskt",
-    "rättSvar": 102.2,
-    "tolerans": 0.6,
-    "svarEnhet": "m"
+    "rättSvar": 102.18926761282209,
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.584",
@@ -92190,7 +92302,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Från toppen av en 40 m hög klippa ser man två båtar som ligger rakt ut från klippan, i samma riktning. Sänkningsvinkeln mot den närmaste båten är \\(30^\\circ\\) och mot den bortre båten \\(20^\\circ\\).</p><p>Hur långt är det mellan båtarna?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sänkningsvinkeln från toppen är lika stor som höjdvinkeln från båten upp mot toppen (alternatvinklar).</p></li><li><p>Avstånd till närmaste båten: \\(\\frac{40}{\\tan30^\\circ}\\approx69{,}28\\) m.</p></li><li><p>Avstånd till bortre båten: \\(\\frac{40}{\\tan20^\\circ}\\approx109{,}90\\) m.</p></li><li><p>Avståndet mellan båtarna: \\(109{,}90-69{,}28\\approx40{,}6\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 40,6 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sänkningsvinkeln är lika stor som höjdvinkeln vid båten</p><p>Det vågräta planet vid toppen och vattenytan är parallella.</p></li><li><p class=\"facit-rubrik\">Klippan ligger mitt emot vinkeln vid båten: \\(\\tan v=\\frac{40}{x}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x_1=\\frac{40}{\\tan30^\\circ}\\approx69{,}28\\\\&x_2=\\frac{40}{\\tan20^\\circ}\\approx109{,}90\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Avståndet mellan båtarna</p><div class=\"facit-matte\">\\[109{,}90-69{,}28\\approx40{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 40,6 m</p></div>",
     "familj": "Vinklar i tillämpningar",
     "formaga": [
       "problemlösning",
@@ -92204,9 +92316,11 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
-    "rättSvar": 40.6,
-    "tolerans": 0.1,
-    "svarEnhet": "m"
+    "rättSvar": 40.6170644754298,
+    "tolerans": 1e-09,
+    "svarEnhet": "m",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.455",

@@ -6052,7 +6052,7 @@ window.BANKMATO1 = [
       "Förstå och beräkna gränsvärden",
       "Beräkna och tolka gränsvärden"
     ],
-    "ledtrad": "<p>Kontinuitet i en punkt betyder att vänstergränsvärde, högergränsvärde och funktionsvärde ska mötas i samma värde. För en styckvis funktion räcker det därför inte att bara sätta in punkten i ena uttrycket.</p>",
+    "ledtrad": "<p>Förkorta kvoten för \\(x\\ne a\\). Vilket uttryck i \\(a\\) närmar sig kvoten när \\(x\\) närmar sig \\(a\\)?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
@@ -10852,8 +10852,8 @@ window.BANKMATO1 = [
   },
   {
     "id": "1.276",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -10862,7 +10862,7 @@ window.BANKMATO1 = [
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"395\" height=\"270\" viewBox=\"0 0 395 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Graf till en rationell funktion\"><rect x=\"1\" y=\"1\" width=\"393\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><line x1=\"48.0\" y1=\"20\" x2=\"48.0\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"48.0\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">-4</text><line x1=\"87.1\" y1=\"20\" x2=\"87.1\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"87.1\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">-3</text><line x1=\"126.2\" y1=\"20\" x2=\"126.2\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"126.2\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">-2</text><line x1=\"165.4\" y1=\"20\" x2=\"165.4\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"165.4\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">-1</text><line x1=\"204.5\" y1=\"20\" x2=\"204.5\" y2=\"234\" stroke=\"#F0EFF2\" /><line x1=\"243.6\" y1=\"20\" x2=\"243.6\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"243.6\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">1</text><line x1=\"282.8\" y1=\"20\" x2=\"282.8\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"282.8\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">2</text><line x1=\"321.9\" y1=\"20\" x2=\"321.9\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"321.9\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">3</text><line x1=\"361.0\" y1=\"20\" x2=\"361.0\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"361.0\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">4</text><line x1=\"48\" y1=\"234.0\" x2=\"365\" y2=\"234.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"238.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">-6</text><line x1=\"48\" y1=\"217.5\" x2=\"365\" y2=\"217.5\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"221.5\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">-5</text><line x1=\"48\" y1=\"201.0\" x2=\"365\" y2=\"201.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"205.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">-4</text><line x1=\"48\" y1=\"184.5\" x2=\"365\" y2=\"184.5\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"188.5\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">-3</text><line x1=\"48\" y1=\"168.0\" x2=\"365\" y2=\"168.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"172.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">-2</text><line x1=\"48\" y1=\"151.5\" x2=\"365\" y2=\"151.5\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"155.5\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">-1</text><line x1=\"48\" y1=\"135.0\" x2=\"365\" y2=\"135.0\" stroke=\"#F0EFF2\" /><line x1=\"48\" y1=\"118.5\" x2=\"365\" y2=\"118.5\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"122.5\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">1</text><line x1=\"48\" y1=\"102.0\" x2=\"365\" y2=\"102.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"106.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">2</text><line x1=\"48\" y1=\"85.5\" x2=\"365\" y2=\"85.5\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"89.5\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">3</text><line x1=\"48\" y1=\"69.0\" x2=\"365\" y2=\"69.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"73.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">4</text><line x1=\"48\" y1=\"52.5\" x2=\"365\" y2=\"52.5\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"56.5\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">5</text><line x1=\"48\" y1=\"36.0\" x2=\"365\" y2=\"36.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"40.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">6</text><line x1=\"204.5\" y1=\"20\" x2=\"204.5\" y2=\"234\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><line x1=\"48\" y1=\"135.0\" x2=\"365\" y2=\"135.0\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><path d=\"M 48.0 139.1 L 48.6 139.1 L 49.3 139.2 L 49.9 139.2 L 50.5 139.2 L 51.1 139.2 L 51.8 139.2 L 52.4 139.2 L 53.0 139.3 L 53.6 139.3 L 54.3 139.3 L 54.9 139.3 L 55.5 139.3 L 56.1 139.4 L 56.8 139.4 L 57.4 139.4 L 58.0 139.4 L 58.6 139.4 L 59.3 139.4 L 59.9 139.5 L 60.5 139.5 L 61.1 139.5 L 61.8 139.5 L 62.4 139.5 L 63.0 139.6 L 63.6 139.6 L 64.3 139.6 L 64.9 139.6 L 65.5 139.6 L 66.2 139.7 L 66.8 139.7 L 67.4 139.7 L 68.0 139.7 L 68.7 139.8 L 69.3 139.8 L 69.9 139.8 L 70.5 139.8 L 71.2 139.8 L 71.8 139.9 L 72.4 139.9 L 73.0 139.9 L 73.7 139.9 L 74.3 140.0 L 74.9 140.0 L 75.5 140.0 L 76.2 140.0 L 76.8 140.1 L 77.4 140.1 L 78.0 140.1 L 78.7 140.1 L 79.3 140.2 L 79.9 140.2 L 80.6 140.2 L 81.2 140.2 L 81.8 140.3 L 82.4 140.3 L 83.1 140.3 L 83.7 140.3 L 84.3 140.4 L 84.9 140.4 L 85.6 140.4 L 86.2 140.5 L 86.8 140.5 L 87.4 140.5 L 88.1 140.5 L 88.7 140.6 L 89.3 140.6 L 89.9 140.6 L 90.6 140.7 L 91.2 140.7 L 91.8 140.7 L 92.4 140.8 L 93.1 140.8 L 93.7 140.8 L 94.3 140.9 L 95.0 140.9 L 95.6 140.9 L 96.2 141.0 L 96.8 141.0 L 97.5 141.0 L 98.1 141.1 L 98.7 141.1 L 99.3 141.1 L 100.0 141.2 L 100.6 141.2 L 101.2 141.2 L 101.8 141.3 L 102.5 141.3 L 103.1 141.4 L 103.7 141.4 L 104.3 141.4 L 105.0 141.5 L 105.6 141.5 L 106.2 141.6 L 106.8 141.6 L 107.5 141.7 L 108.1 141.7 L 108.7 141.7 L 109.3 141.8 L 110.0 141.8 L 110.6 141.9 L 111.2 141.9 L 111.9 142.0 L 112.5 142.0 L 113.1 142.1 L 113.7 142.1 L 114.4 142.2 L 115.0 142.2 L 115.6 142.3 L 116.2 142.3 L 116.9 142.4 L 117.5 142.4 L 118.1 142.5 L 118.7 142.5 L 119.4 142.6 L 120.0 142.6 L 120.6 142.7 L 121.2 142.8 L 121.9 142.8 L 122.5 142.9 L 123.1 142.9 L 123.7 143.0 L 124.4 143.1 L 125.0 143.1 L 125.6 143.2 L 126.2 143.2 L 126.9 143.3 L 127.5 143.4 L 128.1 143.5 L 128.8 143.5 L 129.4 143.6 L 130.0 143.7 L 130.6 143.7 L 131.3 143.8 L 131.9 143.9 L 132.5 144.0 L 133.1 144.0 L 133.8 144.1 L 134.4 144.2 L 135.0 144.3 L 135.6 144.4 L 136.3 144.5 L 136.9 144.5 L 137.5 144.6 L 138.1 144.7 L 138.8 144.8 L 139.4 144.9 L 140.0 145.0 L 140.6 145.1 L 141.3 145.2 L 141.9 145.3 L 142.5 145.4 L 143.2 145.5 L 143.8 145.6 L 144.4 145.7 L 145.0 145.9 L 145.7 146.0 L 146.3 146.1 L 146.9 146.2 L 147.5 146.3 L 148.2 146.5 L 148.8 146.6 L 149.4 146.7 L 150.0 146.9 L 150.7 147.0 L 151.3 147.1 L 151.9 147.3 L 152.5 147.4 L 153.2 147.6 L 153.8 147.7 L 154.4 147.9 L 155.0 148.1 L 155.7 148.2 L 156.3 148.4 L 156.9 148.6 L 157.6 148.8 L 158.2 148.9 L 158.8 149.1 L 159.4 149.3 L 160.1 149.5 L 160.7 149.7 L 161.3 149.9 L 161.9 150.2 L 162.6 150.4 L 163.2 150.6 L 163.8 150.9 L 164.4 151.1 L 165.1 151.4 L 165.7 151.6 L 166.3 151.9 L 166.9 152.2 L 167.6 152.5 L 168.2 152.8 L 168.8 153.1 L 169.4 153.4 L 170.1 153.8 L 170.7 154.1 L 171.3 154.5 L 171.9 154.8 L 172.6 155.2 L 173.2 155.6 L 173.8 156.0 L 174.5 156.5 L 175.1 156.9 L 175.7 157.4 L 176.3 157.9 L 177.0 158.4 L 177.6 159.0 L 178.2 159.6 L 178.8 160.2 L 179.5 160.8 L 180.1 161.4 L 180.7 162.1 L 181.3 162.9 L 182.0 163.6 L 182.6 164.5 L 183.2 165.3 L 183.8 166.2 L 184.5 167.2 L 185.1 168.3 L 185.7 169.4 L 186.3 170.6 L 187.0 171.8 L 187.6 173.2 L 188.2 174.7 L 188.8 176.2 L 189.5 178.0 L 190.1 179.8 L 190.7 181.9 L 191.4 184.1 L 192.0 186.6 L 192.6 189.3 L 193.2 192.3 L 193.9 195.7 L 194.5 199.5 L 195.1 203.7 L 195.7 208.7 L 196.4 214.3 L 197.0 220.9 L 197.6 228.7 L 198.2 238.1 L 198.9 249.6\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"2.5\" /><path d=\"M 210.1 20.4 L 210.8 31.9 L 211.4 41.3 L 212.0 49.1 L 212.6 55.7 L 213.3 61.3 L 213.9 66.3 L 214.5 70.5 L 215.1 74.3 L 215.8 77.7 L 216.4 80.7 L 217.0 83.4 L 217.6 85.9 L 218.3 88.1 L 218.9 90.2 L 219.5 92.0 L 220.2 93.8 L 220.8 95.3 L 221.4 96.8 L 222.0 98.2 L 222.7 99.4 L 223.3 100.6 L 223.9 101.7 L 224.5 102.8 L 225.2 103.7 L 225.8 104.7 L 226.4 105.5 L 227.0 106.4 L 227.7 107.1 L 228.3 107.9 L 228.9 108.6 L 229.5 109.2 L 230.2 109.8 L 230.8 110.4 L 231.4 111.0 L 232.0 111.6 L 232.7 112.1 L 233.3 112.6 L 233.9 113.1 L 234.5 113.5 L 235.2 114.0 L 235.8 114.4 L 236.4 114.8 L 237.1 115.2 L 237.7 115.5 L 238.3 115.9 L 238.9 116.2 L 239.6 116.6 L 240.2 116.9 L 240.8 117.2 L 241.4 117.5 L 242.1 117.8 L 242.7 118.1 L 243.3 118.4 L 243.9 118.6 L 244.6 118.9 L 245.2 119.1 L 245.8 119.4 L 246.4 119.6 L 247.1 119.8 L 247.7 120.1 L 248.3 120.3 L 248.9 120.5 L 249.6 120.7 L 250.2 120.9 L 250.8 121.1 L 251.5 121.2 L 252.1 121.4 L 252.7 121.6 L 253.3 121.8 L 254.0 121.9 L 254.6 122.1 L 255.2 122.3 L 255.8 122.4 L 256.5 122.6 L 257.1 122.7 L 257.7 122.9 L 258.3 123.0 L 259.0 123.1 L 259.6 123.3 L 260.2 123.4 L 260.8 123.5 L 261.5 123.7 L 262.1 123.8 L 262.7 123.9 L 263.3 124.0 L 264.0 124.1 L 264.6 124.3 L 265.2 124.4 L 265.8 124.5 L 266.5 124.6 L 267.1 124.7 L 267.7 124.8 L 268.4 124.9 L 269.0 125.0 L 269.6 125.1 L 270.2 125.2 L 270.9 125.3 L 271.5 125.4 L 272.1 125.5 L 272.7 125.5 L 273.4 125.6 L 274.0 125.7 L 274.6 125.8 L 275.2 125.9 L 275.9 126.0 L 276.5 126.0 L 277.1 126.1 L 277.7 126.2 L 278.4 126.3 L 279.0 126.3 L 279.6 126.4 L 280.2 126.5 L 280.9 126.5 L 281.5 126.6 L 282.1 126.7 L 282.8 126.8 L 283.4 126.8 L 284.0 126.9 L 284.6 126.9 L 285.3 127.0 L 285.9 127.1 L 286.5 127.1 L 287.1 127.2 L 287.8 127.2 L 288.4 127.3 L 289.0 127.4 L 289.6 127.4 L 290.3 127.5 L 290.9 127.5 L 291.5 127.6 L 292.1 127.6 L 292.8 127.7 L 293.4 127.7 L 294.0 127.8 L 294.6 127.8 L 295.3 127.9 L 295.9 127.9 L 296.5 128.0 L 297.1 128.0 L 297.8 128.1 L 298.4 128.1 L 299.0 128.2 L 299.7 128.2 L 300.3 128.3 L 300.9 128.3 L 301.5 128.3 L 302.2 128.4 L 302.8 128.4 L 303.4 128.5 L 304.0 128.5 L 304.7 128.6 L 305.3 128.6 L 305.9 128.6 L 306.5 128.7 L 307.2 128.7 L 307.8 128.8 L 308.4 128.8 L 309.0 128.8 L 309.7 128.9 L 310.3 128.9 L 310.9 128.9 L 311.5 129.0 L 312.2 129.0 L 312.8 129.0 L 313.4 129.1 L 314.1 129.1 L 314.7 129.1 L 315.3 129.2 L 315.9 129.2 L 316.6 129.2 L 317.2 129.3 L 317.8 129.3 L 318.4 129.3 L 319.1 129.4 L 319.7 129.4 L 320.3 129.4 L 320.9 129.5 L 321.6 129.5 L 322.2 129.5 L 322.8 129.5 L 323.4 129.6 L 324.1 129.6 L 324.7 129.6 L 325.3 129.7 L 325.9 129.7 L 326.6 129.7 L 327.2 129.7 L 327.8 129.8 L 328.4 129.8 L 329.1 129.8 L 329.7 129.8 L 330.3 129.9 L 331.0 129.9 L 331.6 129.9 L 332.2 129.9 L 332.8 130.0 L 333.5 130.0 L 334.1 130.0 L 334.7 130.0 L 335.3 130.1 L 336.0 130.1 L 336.6 130.1 L 337.2 130.1 L 337.8 130.2 L 338.5 130.2 L 339.1 130.2 L 339.7 130.2 L 340.3 130.2 L 341.0 130.3 L 341.6 130.3 L 342.2 130.3 L 342.8 130.3 L 343.5 130.4 L 344.1 130.4 L 344.7 130.4 L 345.3 130.4 L 346.0 130.4 L 346.6 130.5 L 347.2 130.5 L 347.9 130.5 L 348.5 130.5 L 349.1 130.5 L 349.7 130.6 L 350.4 130.6 L 351.0 130.6 L 351.6 130.6 L 352.2 130.6 L 352.9 130.6 L 353.5 130.7 L 354.1 130.7 L 354.7 130.7 L 355.4 130.7 L 356.0 130.7 L 356.6 130.8 L 357.2 130.8 L 357.9 130.8 L 358.5 130.8 L 359.1 130.8 L 359.7 130.8 L 360.4 130.9 L 361.0 130.9\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"2.5\" /><text x=\"377\" y=\"139.0\" font-size=\"14.14\" fill=\"#2B2527\">x</text><text x=\"194.5\" y=\"16\" font-size=\"14.14\" fill=\"#2B2527\">y</text></svg></span><p>Figuren visar grafen till \\(f(x)=1/x\\). Beskriv vad som händer med \\(f(x)\\) när \\(x\\) närmar sig 0 från vänster respektive från höger.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från vänster går funktionsvärdena mot mycket stora negativa värden.</p></li><li><p>Från höger går de mot mycket stora positiva värden.</p></li><li><p>Något ändligt gränsvärde vid 0 finns därför inte.</p></li></ol></div></div>",
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "resonemang",
@@ -10874,20 +10874,22 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Förstå och beräkna gränsvärden",
-      "Beräkna och tolka gränsvärden"
+      "Beräkna och tolka gränsvärden",
+      "Beräkna gränsvärden"
     ],
     "ledtrad": "<p>Viktigt steg: I en skarvpunkt är huvudfrågan om de två funktionsdelarna möts utan hopp. Sätt därför de två sidornas värden lika i skarven och lös det villkor som uppstår.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": false,
     "omrTidigare": [
-      "gransvarde_kontinuitet"
+      "gransvarde_kontinuitet",
+      "gransvarde"
     ]
   },
   {
     "id": "1.277",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -10896,7 +10898,7 @@ window.BANKMATO1 = [
     "poang": "0/2/0",
     "t": "<span class=\"fig smal\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"395\" height=\"270\" viewBox=\"0 0 395 270\" style=\"max-width:100%;height:auto\" role=\"img\" aria-label=\"Graf till en funktion\"><rect x=\"1\" y=\"1\" width=\"393\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\" /><line x1=\"48.0\" y1=\"20\" x2=\"48.0\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"48.0\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">-4</text><line x1=\"87.1\" y1=\"20\" x2=\"87.1\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"87.1\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">-3</text><line x1=\"126.2\" y1=\"20\" x2=\"126.2\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"126.2\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">-2</text><line x1=\"165.4\" y1=\"20\" x2=\"165.4\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"165.4\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">-1</text><line x1=\"204.5\" y1=\"20\" x2=\"204.5\" y2=\"234\" stroke=\"#F0EFF2\" /><line x1=\"243.6\" y1=\"20\" x2=\"243.6\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"243.6\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">1</text><line x1=\"282.8\" y1=\"20\" x2=\"282.8\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"282.8\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">2</text><line x1=\"321.9\" y1=\"20\" x2=\"321.9\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"321.9\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">3</text><line x1=\"361.0\" y1=\"20\" x2=\"361.0\" y2=\"234\" stroke=\"#F0EFF2\" /><text x=\"361.0\" y=\"255\" text-anchor=\"middle\" font-size=\"12.96\" fill=\"#6B6670\">4</text><line x1=\"48\" y1=\"234.0\" x2=\"365\" y2=\"234.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"238.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">-1</text><line x1=\"48\" y1=\"201.0\" x2=\"365\" y2=\"201.0\" stroke=\"#F0EFF2\" /><line x1=\"48\" y1=\"168.0\" x2=\"365\" y2=\"168.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"172.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">1</text><line x1=\"48\" y1=\"135.0\" x2=\"365\" y2=\"135.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"139.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">2</text><line x1=\"48\" y1=\"102.0\" x2=\"365\" y2=\"102.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"106.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">3</text><line x1=\"48\" y1=\"69.0\" x2=\"365\" y2=\"69.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"73.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">4</text><line x1=\"48\" y1=\"36.0\" x2=\"365\" y2=\"36.0\" stroke=\"#F0EFF2\" /><text x=\"39\" y=\"40.0\" text-anchor=\"end\" font-size=\"12.96\" fill=\"#6B6670\">5</text><line x1=\"204.5\" y1=\"20\" x2=\"204.5\" y2=\"234\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><line x1=\"48\" y1=\"201.0\" x2=\"365\" y2=\"201.0\" stroke=\"#2B2527\" stroke-width=\"1.5\" /><path d=\"M 48.0 69.0 L 48.6 69.5 L 49.3 70.1 L 49.9 70.6 L 50.5 71.1 L 51.1 71.6 L 51.8 72.2 L 52.4 72.7 L 53.0 73.2 L 53.6 73.8 L 54.3 74.3 L 54.9 74.8 L 55.5 75.3 L 56.1 75.9 L 56.8 76.4 L 57.4 76.9 L 58.0 77.4 L 58.6 78.0 L 59.3 78.5 L 59.9 79.0 L 60.5 79.6 L 61.1 80.1 L 61.8 80.6 L 62.4 81.1 L 63.0 81.7 L 63.6 82.2 L 64.3 82.7 L 64.9 83.3 L 65.5 83.8 L 66.2 84.3 L 66.8 84.8 L 67.4 85.4 L 68.0 85.9 L 68.7 86.4 L 69.3 87.0 L 69.9 87.5 L 70.5 88.0 L 71.2 88.5 L 71.8 89.1 L 72.4 89.6 L 73.0 90.1 L 73.7 90.6 L 74.3 91.2 L 74.9 91.7 L 75.5 92.2 L 76.2 92.8 L 76.8 93.3 L 77.4 93.8 L 78.0 94.3 L 78.7 94.9 L 79.3 95.4 L 79.9 95.9 L 80.6 96.5 L 81.2 97.0 L 81.8 97.5 L 82.4 98.0 L 83.1 98.6 L 83.7 99.1 L 84.3 99.6 L 84.9 100.2 L 85.6 100.7 L 86.2 101.2 L 86.8 101.7 L 87.4 102.3 L 88.1 102.8 L 88.7 103.3 L 89.3 103.8 L 89.9 104.4 L 90.6 104.9 L 91.2 105.4 L 91.8 106.0 L 92.4 106.5 L 93.1 107.0 L 93.7 107.5 L 94.3 108.1 L 95.0 108.6 L 95.6 109.1 L 96.2 109.7 L 96.8 110.2 L 97.5 110.7 L 98.1 111.2 L 98.7 111.8 L 99.3 112.3 L 100.0 112.8 L 100.6 113.4 L 101.2 113.9 L 101.8 114.4 L 102.5 114.9 L 103.1 115.5 L 103.7 116.0 L 104.3 116.5 L 105.0 117.0 L 105.6 117.6 L 106.2 118.1 L 106.8 118.6 L 107.5 119.2 L 108.1 119.7 L 108.7 120.2 L 109.3 120.7 L 110.0 121.3 L 110.6 121.8 L 111.2 122.3 L 111.9 122.9 L 112.5 123.4 L 113.1 123.9 L 113.7 124.4 L 114.4 125.0 L 115.0 125.5 L 115.6 126.0 L 116.2 126.6 L 116.9 127.1 L 117.5 127.6 L 118.1 128.1 L 118.7 128.7 L 119.4 129.2 L 120.0 129.7 L 120.6 130.2 L 121.2 130.8 L 121.9 131.3 L 122.5 131.8 L 123.1 132.4 L 123.7 132.9 L 124.4 133.4 L 125.0 133.9 L 125.6 134.5 L 126.2 135.0 L 126.9 135.5 L 127.5 136.1 L 128.1 136.6 L 128.8 137.1 L 129.4 137.6 L 130.0 138.2 L 130.6 138.7 L 131.3 139.2 L 131.9 139.8 L 132.5 140.3 L 133.1 140.8 L 133.8 141.3 L 134.4 141.9 L 135.0 142.4 L 135.6 142.9 L 136.3 143.4 L 136.9 144.0 L 137.5 144.5 L 138.1 145.0 L 138.8 145.6 L 139.4 146.1 L 140.0 146.6 L 140.6 147.1 L 141.3 147.7 L 141.9 148.2 L 142.5 148.7 L 143.2 149.3 L 143.8 149.8 L 144.4 150.3 L 145.0 150.8 L 145.7 151.4 L 146.3 151.9 L 146.9 152.4 L 147.5 153.0 L 148.2 153.5 L 148.8 154.0 L 149.4 154.5 L 150.0 155.1 L 150.7 155.6 L 151.3 156.1 L 151.9 156.6 L 152.5 157.2 L 153.2 157.7 L 153.8 158.2 L 154.4 158.8 L 155.0 159.3 L 155.7 159.8 L 156.3 160.3 L 156.9 160.9 L 157.6 161.4 L 158.2 161.9 L 158.8 162.5 L 159.4 163.0 L 160.1 163.5 L 160.7 164.0 L 161.3 164.6 L 161.9 165.1 L 162.6 165.6 L 163.2 166.2 L 163.8 166.7 L 164.4 167.2 L 165.1 167.7 L 165.7 168.3 L 166.3 168.8 L 166.9 169.3 L 167.6 169.8 L 168.2 170.4 L 168.8 170.9 L 169.4 171.4 L 170.1 172.0 L 170.7 172.5 L 171.3 173.0 L 171.9 173.5 L 172.6 174.1 L 173.2 174.6 L 173.8 175.1 L 174.5 175.7 L 175.1 176.2 L 175.7 176.7 L 176.3 177.2 L 177.0 177.8 L 177.6 178.3 L 178.2 178.8 L 178.8 179.4 L 179.5 179.9 L 180.1 180.4 L 180.7 180.9 L 181.3 181.5 L 182.0 182.0 L 182.6 182.5 L 183.2 183.0 L 183.8 183.6 L 184.5 184.1 L 185.1 184.6 L 185.7 185.2 L 186.3 185.7 L 187.0 186.2 L 187.6 186.7 L 188.2 187.3 L 188.8 187.8 L 189.5 188.3 L 190.1 188.9 L 190.7 189.4 L 191.4 189.9 L 192.0 190.4 L 192.6 191.0 L 193.2 191.5 L 193.9 192.0 L 194.5 192.6 L 195.1 193.1 L 195.7 193.6 L 196.4 194.1 L 197.0 194.7 L 197.6 195.2 L 198.2 195.7 L 198.9 196.2 L 199.5 196.8 L 200.1 197.3 L 200.7 197.8 L 201.4 198.4 L 202.0 198.9 L 202.6 199.4 L 203.2 199.9 L 203.9 200.5 L 204.5 201.0 L 205.1 200.5 L 205.8 199.9 L 206.4 199.4 L 207.0 198.9 L 207.6 198.4 L 208.3 197.8 L 208.9 197.3 L 209.5 196.8 L 210.1 196.2 L 210.8 195.7 L 211.4 195.2 L 212.0 194.7 L 212.6 194.1 L 213.3 193.6 L 213.9 193.1 L 214.5 192.6 L 215.1 192.0 L 215.8 191.5 L 216.4 191.0 L 217.0 190.4 L 217.6 189.9 L 218.3 189.4 L 218.9 188.9 L 219.5 188.3 L 220.2 187.8 L 220.8 187.3 L 221.4 186.7 L 222.0 186.2 L 222.7 185.7 L 223.3 185.2 L 223.9 184.6 L 224.5 184.1 L 225.2 183.6 L 225.8 183.0 L 226.4 182.5 L 227.0 182.0 L 227.7 181.5 L 228.3 180.9 L 228.9 180.4 L 229.5 179.9 L 230.2 179.4 L 230.8 178.8 L 231.4 178.3 L 232.0 177.8 L 232.7 177.2 L 233.3 176.7 L 233.9 176.2 L 234.5 175.7 L 235.2 175.1 L 235.8 174.6 L 236.4 174.1 L 237.1 173.5 L 237.7 173.0 L 238.3 172.5 L 238.9 172.0 L 239.6 171.4 L 240.2 170.9 L 240.8 170.4 L 241.4 169.8 L 242.1 169.3 L 242.7 168.8 L 243.3 168.3 L 243.9 167.7 L 244.6 167.2 L 245.2 166.7 L 245.8 166.2 L 246.4 165.6 L 247.1 165.1 L 247.7 164.6 L 248.3 164.0 L 248.9 163.5 L 249.6 163.0 L 250.2 162.5 L 250.8 161.9 L 251.5 161.4 L 252.1 160.9 L 252.7 160.3 L 253.3 159.8 L 254.0 159.3 L 254.6 158.8 L 255.2 158.2 L 255.8 157.7 L 256.5 157.2 L 257.1 156.6 L 257.7 156.1 L 258.3 155.6 L 259.0 155.1 L 259.6 154.5 L 260.2 154.0 L 260.8 153.5 L 261.5 153.0 L 262.1 152.4 L 262.7 151.9 L 263.3 151.4 L 264.0 150.8 L 264.6 150.3 L 265.2 149.8 L 265.8 149.3 L 266.5 148.7 L 267.1 148.2 L 267.7 147.7 L 268.4 147.1 L 269.0 146.6 L 269.6 146.1 L 270.2 145.6 L 270.9 145.0 L 271.5 144.5 L 272.1 144.0 L 272.7 143.4 L 273.4 142.9 L 274.0 142.4 L 274.6 141.9 L 275.2 141.3 L 275.9 140.8 L 276.5 140.3 L 277.1 139.8 L 277.7 139.2 L 278.4 138.7 L 279.0 138.2 L 279.6 137.6 L 280.2 137.1 L 280.9 136.6 L 281.5 136.1 L 282.1 135.5 L 282.8 135.0 L 283.4 134.5 L 284.0 133.9 L 284.6 133.4 L 285.3 132.9 L 285.9 132.4 L 286.5 131.8 L 287.1 131.3 L 287.8 130.8 L 288.4 130.2 L 289.0 129.7 L 289.6 129.2 L 290.3 128.7 L 290.9 128.1 L 291.5 127.6 L 292.1 127.1 L 292.8 126.6 L 293.4 126.0 L 294.0 125.5 L 294.6 125.0 L 295.3 124.4 L 295.9 123.9 L 296.5 123.4 L 297.1 122.9 L 297.8 122.3 L 298.4 121.8 L 299.0 121.3 L 299.7 120.7 L 300.3 120.2 L 300.9 119.7 L 301.5 119.2 L 302.2 118.6 L 302.8 118.1 L 303.4 117.6 L 304.0 117.0 L 304.7 116.5 L 305.3 116.0 L 305.9 115.5 L 306.5 114.9 L 307.2 114.4 L 307.8 113.9 L 308.4 113.4 L 309.0 112.8 L 309.7 112.3 L 310.3 111.8 L 310.9 111.2 L 311.5 110.7 L 312.2 110.2 L 312.8 109.7 L 313.4 109.1 L 314.1 108.6 L 314.7 108.1 L 315.3 107.5 L 315.9 107.0 L 316.6 106.5 L 317.2 106.0 L 317.8 105.4 L 318.4 104.9 L 319.1 104.4 L 319.7 103.8 L 320.3 103.3 L 320.9 102.8 L 321.6 102.3 L 322.2 101.7 L 322.8 101.2 L 323.4 100.7 L 324.1 100.2 L 324.7 99.6 L 325.3 99.1 L 325.9 98.6 L 326.6 98.0 L 327.2 97.5 L 327.8 97.0 L 328.4 96.5 L 329.1 95.9 L 329.7 95.4 L 330.3 94.9 L 331.0 94.3 L 331.6 93.8 L 332.2 93.3 L 332.8 92.8 L 333.5 92.2 L 334.1 91.7 L 334.7 91.2 L 335.3 90.6 L 336.0 90.1 L 336.6 89.6 L 337.2 89.1 L 337.8 88.5 L 338.5 88.0 L 339.1 87.5 L 339.7 87.0 L 340.3 86.4 L 341.0 85.9 L 341.6 85.4 L 342.2 84.8 L 342.8 84.3 L 343.5 83.8 L 344.1 83.3 L 344.7 82.7 L 345.3 82.2 L 346.0 81.7 L 346.6 81.1 L 347.2 80.6 L 347.9 80.1 L 348.5 79.6 L 349.1 79.0 L 349.7 78.5 L 350.4 78.0 L 351.0 77.4 L 351.6 76.9 L 352.2 76.4 L 352.9 75.9 L 353.5 75.3 L 354.1 74.8 L 354.7 74.3 L 355.4 73.8 L 356.0 73.2 L 356.6 72.7 L 357.2 72.2 L 357.9 71.6 L 358.5 71.1 L 359.1 70.6 L 359.7 70.1 L 360.4 69.5 L 361.0 69.0\" fill=\"none\" stroke=\"#C74440\" stroke-width=\"2.5\" /><text x=\"377\" y=\"205.0\" font-size=\"14.14\" fill=\"#2B2527\">x</text><text x=\"194.5\" y=\"16\" font-size=\"14.14\" fill=\"#2B2527\">y</text></svg></span><p>Figuren visar grafen till \\(f(x)=|x|\\). Bestäm ändringskvoten från \\(x=0\\) till \\(x=h\\) för \\(h&gt;0\\) respektive \\(h&lt;0\\). Vad innebär resultatet för tangenten i origo?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För \\(h&gt;0\\) blir kvoten \\(|h|/h=1\\).</p></li><li><p>För \\(h&lt;0\\) blir den \\(|h|/h=-1\\).</p></li><li><p>Lutningen blir alltså olika från höger och vänster, så någon entydig tangentlutning finns inte i origo.</p></li></ol></div></div>",
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "text",
@@ -10909,14 +10911,16 @@ window.BANKMATO1 = [
     ],
     "familjTidigare": [
       "Förstå och beräkna gränsvärden",
-      "Beräkna och tolka gränsvärden"
+      "Beräkna och tolka gränsvärden",
+      "Beräkna gränsvärden"
     ],
     "ledtrad": "<p>Ändringskvoten från \\(x=0\\) till \\(x=h\\) är \\(\\frac{f(h)-f(0)}{h}=\\frac{|h|}{h}\\). Vad är \\(|h|\\) när \\(h\\gt0\\) och när \\(h\\lt0\\)?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": false,
     "omrTidigare": [
-      "gransvarde_kontinuitet"
+      "gransvarde_kontinuitet",
+      "gransvarde"
     ]
   },
   {
@@ -12722,8 +12726,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
+    "niva": "C",
+    "poang": "0/1/0",
     "t": "<p>Bestäm konstanten \\(A\\) så att</p><p>\\[\\lim_{x\\to\\infty}\\frac{Ax}{4x+A}=\\frac17.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela täljare och nämnare med x</p><div class=\"facit-matte\">\\[\\frac{Ax}{4x+A}=\\frac{A}{4+\\frac Ax}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\tfrac Ax\\) går mot 0</p><div class=\"facit-matte\">\\[\\frac{A}{4+\\frac Ax}\\to\\frac A4\\]</div></li><li><p class=\"facit-rubrik\">Sätt gränsvärdet lika med \\(\\tfrac17\\)</p><div class=\"facit-matte\">\\[\\frac A4=\\frac17\\quad\\Rightarrow\\quad A=\\frac47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=\\tfrac47\\) (4/7)</p></div>",
     "familj": "Gränsvärden med parameter",
@@ -12738,7 +12742,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Dividera täljare och nämnare med x.</p>",
-    "traningsniva": 2,
+    "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "kalla": "NP Ma3c ht 2013, uppgift 15",
@@ -12757,8 +12761,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
+    "niva": "C",
+    "poang": "0/1/0",
     "t": "<p>Bestäm</p><p>\\[\\lim_{x\\to\\infty}\\sqrt{\\frac{16x}{4x+9}}.\\]</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela täljare och nämnare under roten med x</p><div class=\"facit-matte\">\\[\\frac{16x}{4x+9}=\\frac{16}{4+\\frac9x}\\]</div></li><li><p class=\"facit-rubrik\">\\(\\tfrac9x\\to0\\), så bråket går mot 4</p><div class=\"facit-matte\">\\[\\frac{16}{4}=4\\]</div></li><li><p class=\"facit-rubrik\">Roten ur gränsvärdet</p><div class=\"facit-matte\">\\[\\sqrt4=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
     "familj": "Gränsvärden när x växer obegränsat och i modeller",
@@ -12773,7 +12777,7 @@ window.BANKMATO1 = [
       "procedur"
     ],
     "ledtrad": "<p>Förenkla bråket under rottecknet genom att dividera med x.</p>",
-    "traningsniva": 2,
+    "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "kalla": "NP Ma3c ht 2012, uppgift 9b",
@@ -32569,8 +32573,8 @@ window.BANKMATO1 = [
   },
   {
     "id": "3.51",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -32579,7 +32583,7 @@ window.BANKMATO1 = [
     "poang": "2/0/0",
     "t": "<p>Undersök om gränsvärdet</p><p>\\[\\lim_{x\\to0}\\frac{|x|}{x}\\]</p><p>finns. Motivera med vänster- och högergränsvärde.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För \\(x&gt;0\\) är \\(|x|/x=1\\), medan uttrycket är \\(-1\\) för \\(x&lt;0\\).</p></li><li><p>Vänstergränsvärdet är alltså \\(-1\\) och högergränsvärdet \\(1\\).</p></li><li><p>Eftersom de är olika finns inget tvåsidigt gränsvärde.</p></li></ol></div>",
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "resonemang",
@@ -32595,10 +32599,12 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": false,
     "omrTidigare": [
-      "gransvarde_kontinuitet"
+      "gransvarde_kontinuitet",
+      "gransvarde"
     ],
     "familjTidigare": [
-      "Vänster- och högergränsvärde"
+      "Vänster- och högergränsvärde",
+      "Beräkna gränsvärden"
     ]
   },
   {
@@ -71400,8 +71406,8 @@ window.BANKMATO1 = [
   },
   {
     "id": "1.483",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -71410,7 +71416,7 @@ window.BANKMATO1 = [
     "poang": "1/0/0",
     "t": "<p>För funktionen \\(f\\) gäller att</p><p>\\[f(x)=\\begin{cases}2x+1,&amp; x&lt;2\\\\6,&amp; x\\ge2.\\end{cases}\\]</p><p>Bestäm vänstergränsvärdet \\(\\lim_{x\\to2^-}f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från vänster gäller \\(x\\lt2\\)</p><p>Då används formeln \\(2x+1\\), inte 6.</p></li><li><p class=\"facit-rubrik\">Låt x gå mot 2 i den formeln</p><div class=\"facit-matte\">\\[\\lim_{x\\to2^-}(2x+1)=2\\cdot2+1=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5</p></div>",
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
@@ -71427,10 +71433,12 @@ window.BANKMATO1 = [
     "spel": true,
     "svarFormat": "numeriskt",
     "omrTidigare": [
-      "gransvarde_kontinuitet"
+      "gransvarde_kontinuitet",
+      "gransvarde"
     ],
     "familjTidigare": [
-      "Vänster- och högergränsvärde"
+      "Vänster- och högergränsvärde",
+      "Beräkna gränsvärden"
     ]
   },
   {
@@ -72595,8 +72603,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
+    "niva": "C",
+    "poang": "0/1/0",
     "t": "<p>Bestäm \\(\\lim_{x\\to9}\\frac{\\sqrt{x}-3}{x-9}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Insättning ger \\(\\tfrac00\\) – förläng med konjugatet \\(\\sqrt x+3\\)</p><div class=\"facit-matte\">\\[\\frac{(\\sqrt x-3)(\\sqrt x+3)}{(x-9)(\\sqrt x+3)}=\\frac{x-9}{(x-9)(\\sqrt x+3)}\\]</div></li><li><p class=\"facit-rubrik\">Stryk \\((x-9)\\)</p><div class=\"facit-matte\">\\[=\\frac{1}{\\sqrt x+3}\\qquad(x\\ne9)\\]</div></li><li><p class=\"facit-rubrik\">Låt x gå mot 9</p><div class=\"facit-matte\">\\[\\frac{1}{\\sqrt9+3}=\\frac16\\approx0{,}167\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\tfrac16\\approx0{,}167\\)</p></div>",
     "familj": "Beräkna gränsvärden",
@@ -72611,7 +72619,7 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "ledtrad": "Förläng bråket med konjugatet \\(\\sqrt{x}+3\\).",
-    "traningsniva": 2,
+    "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "svarFormat": "numeriskt",
@@ -79661,8 +79669,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
+    "niva": "C",
+    "poang": "0/1/0",
     "t": "<p>Bestäm \\(k\\) så att gränsvärdet \\(\\lim_{x\\to2}\\frac{kx^2-4}{x-2}\\) är ändligt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren går mot 0, så täljaren måste också göra det</p><div class=\"facit-matte\">\\[k\\cdot2^2-4=0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 4</p><div class=\"facit-matte\">\\[4k=4\\quad\\Rightarrow\\quad k=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: med \\(k=1\\) går det att förkorta</p><div class=\"facit-matte\">\\[\\frac{x^2-4}{x-2}=x+2\\ \\to\\ 4\\]</div><p>Gränsvärdet blir ändligt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1</p></div>",
     "familj": "Gränsvärden med parameter",
@@ -79677,8 +79685,8 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "ledtrad": "<p>Om nämnaren går mot 0 måste även täljaren göra det för att ett ändligt gränsvärde ska vara möjligt.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 1,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
     "spel": true,
     "svarFormat": "numeriskt",
     "omrTidigare": [
@@ -79696,8 +79704,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "1/0/0",
+    "niva": "C",
+    "poang": "0/1/0",
     "t": "<p>Bestäm \\(k\\) så att gränsvärdet \\(\\lim_{x\\to3}\\frac{x^2+kx-18}{x-3}\\) är ändligt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Täljaren ska bli 0 när \\(x=3\\)</p><div class=\"facit-matte\">\\[3^2+3k-18=0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 3</p><div class=\"facit-matte\">\\[3k=9\\quad\\Rightarrow\\quad k=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: täljaren får faktorn \\((x-3)\\)</p><div class=\"facit-matte\">\\[x^2+3x-18=(x-3)(x+6)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "familj": "Gränsvärden med parameter",
@@ -79712,8 +79720,8 @@ window.BANKMATO1 = [
       "begrepp"
     ],
     "ledtrad": "<p>Sätt \\(x=3\\) i täljaren och kräv att den också ska bli 0.</p>",
-    "traningsniva": 2,
-    "arbetsinsats": 1,
+    "traningsniva": 3,
+    "arbetsinsats": 2,
     "spel": true,
     "svarFormat": "numeriskt",
     "omrTidigare": [
@@ -80145,8 +80153,8 @@ window.BANKMATO1 = [
   },
   {
     "id": "3.816",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -80155,7 +80163,7 @@ window.BANKMATO1 = [
     "poang": "1/0/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=2x+1\\) för \\(x&lt;1\\) och \\(f(x)=x+4\\) för \\(x\\ge1\\). Bestäm \\(\\lim_{x\\to1}f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänstergränsvärdet</p><div class=\"facit-matte\">\\[\\lim_{x\\to1^-}(2x+1)=3\\]</div></li><li><p class=\"facit-rubrik\">Högergränsvärdet</p><div class=\"facit-matte\">\\[\\lim_{x\\to1^+}(x+4)=5\\]</div></li><li><p class=\"facit-rubrik\">Ett gränsvärde kräver att båda sidorna är lika</p><p>\\(3\\ne5\\), så gränsvärdet finns inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvärdet finns inte.</p></div>",
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "alternativ",
@@ -80170,10 +80178,12 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": [
-      "gransvarde_kontinuitet"
+      "gransvarde_kontinuitet",
+      "gransvarde"
     ],
     "familjTidigare": [
-      "Vänster- och högergränsvärde"
+      "Vänster- och högergränsvärde",
+      "Beräkna gränsvärden"
     ],
     "alternativ": [
       {
@@ -111096,13 +111106,13 @@ window.BANKMATO1 = [
   },
   {
     "id": "1.941",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
     ],
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "niva": "E",
     "poang": "1/0/0",
     "traningsniva": 1,
@@ -111121,7 +111131,13 @@ window.BANKMATO1 = [
     "rättSvar": 2,
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
-    "tolerans": 1e-09
+    "tolerans": 1e-09,
+    "omrTidigare": [
+      "gransvarde"
+    ],
+    "familjTidigare": [
+      "Beräkna gränsvärden"
+    ]
   },
   {
     "id": "1.942",
@@ -175080,21 +175096,21 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "°C",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad händer med \\(e^{-0{,}05t}\\) när t blir mycket stort?</p>",
     "tillagd": "ma3 gransvarde 2026-12-09"
   },
   {
     "id": "1.1502",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
     ],
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "niva": "E",
     "poang": "2/0/0",
     "traningsniva": 1,
@@ -175151,7 +175167,13 @@ window.BANKMATO1 = [
         "arbetsinsats": 2
       }
     ],
-    "tillagd": "ma3 gransvarde 2026-12-09"
+    "tillagd": "ma3 gransvarde 2026-12-09",
+    "omrTidigare": [
+      "gransvarde"
+    ],
+    "familjTidigare": [
+      "Beräkna gränsvärden"
+    ]
   },
   {
     "id": "1.1503",
@@ -175226,8 +175248,8 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Dela varje term i täljaren med x.</p>",
     "tillagd": "ma3 gransvarde 2026-12-09"
@@ -175286,8 +175308,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "m/s",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad händer med \\(e^{-0{,}2t}\\) när t blir mycket stort?</p>",
     "tillagd": "ma3 gransvarde 2026-12-09"
@@ -175316,8 +175338,8 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Sätt in x = 2 och sätt uttrycket lika med 0.</p>",
     "tillagd": "ma3 gransvarde 2026-12-09"
@@ -175577,8 +175599,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
+    "niva": "C",
+    "poang": "0/1/0",
     "t": "<p>Bestäm \\(k\\) så att gränsvärdet \\(\\displaystyle\\lim_{x\\to3}\\frac{x^2+kx+6}{x-3}\\) blir ändligt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren blir 0 där \\(x=3\\). Då måste täljaren också bli 0</p><div class=\"facit-matte\">\\[\\begin{aligned}&9+3k+6=0\\\\&3k=-15\\\\&k=-5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: med \\(k=-5\\) går täljaren att faktorisera och förkorta</p><div class=\"facit-matte\">\\[\\frac{x^2-5x+6}{x-3}=\\frac{(x-2)(x-3)}{x-3}=x-2\\to1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-5\\)</p></div>",
     "familj": "Gränsvärden med parameter",
@@ -175593,7 +175615,7 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 2,
+    "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Om nämnaren går mot 0 måste täljaren också göra det. Sätt in x = 3 i täljaren.</p>",
@@ -175601,8 +175623,8 @@ window.BANKMATO1 = [
   },
   {
     "id": "1.1516",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -175611,7 +175633,7 @@ window.BANKMATO1 = [
     "poang": "2/0/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x+1\\) för \\(x\\lt2\\) och \\(f(x)=x^2\\) för \\(x\\ge2\\).</p><p>Finns \\(\\displaystyle\\lim_{x\\to2}f(x)\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänstergränsvärdet: \\(\\lim_{x\\to2^-}(x+1)\\)</p><div class=\"facit-matte\">\\[2+1=3\\]</div></li><li><p class=\"facit-rubrik\">Högergränsvärdet: \\(\\lim_{x\\to2^+}x^2\\)</p><div class=\"facit-matte\">\\[2^2=4\\]</div></li><li><p class=\"facit-rubrik\">Olika värden från de två sidorna</p><p>Därför finns inte \\(\\lim_{x\\to2}f(x)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, gränsvärdena från vänster och höger är olika.</p></div>",
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "formaga": [
       "begrepp"
     ],
@@ -175647,17 +175669,23 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Bestäm vad f(x) närmar sig från vänster och från höger var för sig.</p>",
-    "tillagd": "ma3 gransvarde 2026-12-09"
+    "tillagd": "ma3 gransvarde 2026-12-09",
+    "omrTidigare": [
+      "gransvarde"
+    ],
+    "familjTidigare": [
+      "Beräkna gränsvärden"
+    ]
   },
   {
     "id": "1.1517",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
     ],
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "niva": "E",
     "poang": "2/0/0",
     "traningsniva": 2,
@@ -175714,7 +175742,13 @@ window.BANKMATO1 = [
         "arbetsinsats": 2
       }
     ],
-    "tillagd": "ma3 gransvarde 2026-12-09"
+    "tillagd": "ma3 gransvarde 2026-12-09",
+    "omrTidigare": [
+      "gransvarde"
+    ],
+    "familjTidigare": [
+      "Beräkna gränsvärden"
+    ]
   },
   {
     "id": "1.1518",
@@ -187713,8 +187747,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "°C",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad händer med e upphöjt till ett stort negativt tal?</p>",
     "tillagd": "ma3 gransvarde 2 2026-12-10"
@@ -187792,16 +187826,16 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Båda termerna i täljaren innehåller x. Bryt ut x.</p>",
     "tillagd": "ma3 gransvarde 2 2026-12-10"
   },
   {
     "id": "1.1568",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -187810,7 +187844,7 @@ window.BANKMATO1 = [
     "poang": "1/0/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\) för \\(x\\lt3\\) och \\(f(x)=x+21\\) för \\(x\\ge3\\).</p><p>Bestäm högergränsvärdet \\(\\displaystyle\\lim_{x\\to3^+}f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högergränsvärdet \\(\\lim\\limits_{x\\to3^+}\\) använder uttrycket för \\(x\\gt 3\\)</p><p>Till höger om 3 gäller \\(f(x)=x+21\\).</p></li><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to3^+}(x+21)=3+21=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to3^+}f(x)=24\\)</p></div>",
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "formaga": [
       "procedur"
     ],
@@ -187825,7 +187859,13 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Från höger betyder x-värden som är lite större än 3. Vilket uttryck gäller där?</p>",
-    "tillagd": "ma3 gransvarde 2 2026-12-10"
+    "tillagd": "ma3 gransvarde 2 2026-12-10",
+    "omrTidigare": [
+      "gransvarde"
+    ],
+    "familjTidigare": [
+      "Beräkna gränsvärden"
+    ]
   },
   {
     "id": "1.1569",
@@ -188011,8 +188051,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
+    "niva": "C",
+    "poang": "0/1/0",
     "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to121}\\frac{x-121}{\\sqrt{x}-11}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a-b)(a+b)=a^2-b^2\\) med \\(a=\\sqrt x\\) och \\(b=11\\)</p><div class=\"facit-matte\">\\[x-121=(\\sqrt x-11)(\\sqrt x+11)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och förkorta: \\(\\dfrac{(x-a)\\,g(x)}{x-a}=g(x)\\) för \\(x\\ne a\\)</p><div class=\"facit-matte\">\\[\\frac{(\\sqrt x-11)(\\sqrt x+11)}{\\sqrt x-11}=\\sqrt x+11\\]</div></li><li><p class=\"facit-rubrik\">Sätt in</p><div class=\"facit-matte\">\\[\\lim_{x\\to121}(\\sqrt x+11)=11+11=22\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to121}\\frac{x-121}{\\sqrt{x}-11}=22\\)</p></div>",
     "familj": "Beräkna gränsvärden",
@@ -188026,7 +188066,7 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 2,
+    "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Skriv x − 121 som (√x)² − 11² och använd konjugatregeln.</p>",
@@ -188100,8 +188140,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
+    "niva": "C",
+    "poang": "0/1/0",
     "t": "<p>Bestäm \\(k\\) så att gränsvärdet \\(\\displaystyle\\lim_{x\\to2}\\frac{x^2+kx-3}{x-2}\\) blir ändligt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren går mot 0, så täljaren måste vara 0 för \\(x=2\\): \\((x-2)\\) är då en faktor</p><div class=\"facit-matte\">\\[\\begin{aligned}&2^2+2k-3=0\\\\&1+2k=0\\\\&k=-0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{x^2-0{,}5x-3}{x-2}=\\frac{(x-2)(x+1{,}5)}{x-2}=x+1{,}5\\to3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}5\\)</p></div>",
     "familj": "Gränsvärden med parameter",
@@ -188115,7 +188155,7 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 2,
+    "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad måste täljaren vara när x = 2 för att uttrycket ska gå att förkorta?</p>",
@@ -188123,8 +188163,8 @@ window.BANKMATO1 = [
   },
   {
     "id": "1.1579",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -188133,7 +188173,7 @@ window.BANKMATO1 = [
     "poang": "2/0/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax+2\\) för \\(x\\lt4\\) och \\(f(x)=3x+12\\) för \\(x\\ge4\\).</p><p>Bestäm \\(a\\) så att \\(\\displaystyle\\lim_{x\\to4}f(x)\\) finns.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet finns när \\(\\lim\\limits_{x\\to4^-}f(x)=\\lim\\limits_{x\\to4^+}f(x)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\lim_{x\\to4^-}f(x)=4a+2\\\\&\\lim_{x\\to4^+}f(x)=3\\cdot4+12=24\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt dem lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&4a+2=24\\\\&a=5{,}5\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5{,}5\\)</p></div>",
-    "familj": "Gränsvärden med parameter",
+    "familj": "Vänster- och högergränsvärden",
     "formaga": [
       "procedur"
     ],
@@ -188148,7 +188188,13 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vänster- och högergränsvärdet måste vara lika. Vad blir de när x går mot 4?</p>",
-    "tillagd": "ma3 gransvarde 2 2026-12-10"
+    "tillagd": "ma3 gransvarde 2 2026-12-10",
+    "omrTidigare": [
+      "gransvarde"
+    ],
+    "familjTidigare": [
+      "Gränsvärden med parameter"
+    ]
   },
   {
     "id": "1.1580",
@@ -196831,8 +196877,8 @@ window.BANKMATO1 = [
   },
   {
     "id": "1.1661",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -196841,7 +196887,7 @@ window.BANKMATO1 = [
     "poang": "1/0/0",
     "t": "<p>Figuren visar grafen till funktionen \\(f\\). De ofyllda ringarna hör inte till grafen, men den fyllda punkten gör det.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 320\" width=\"380\" height=\"320\" role=\"img\" aria-label=\"Grafen till f består av två räta linjer. Till vänster om x = 2 går linjen mot en ofylld ring i (2, 3). Till höger om x = 2 går linjen genom (3, −2) och (5, −1) mot en ofylld ring i (2; −2,5). Den fyllda punkten (2, 1) hör till grafen.\" style=\"max-width:100%;height:auto\"><title>Grafen till f består av två räta linjer. Till vänster om x = 2 går linjen mot en ofylld ring i (2, 3). Till höger om x = 2 går linjen genom (3, −2) och (5, −1) mot en ofylld ring i (2; −2,5). Den fyllda punkten (2, 1) hör till grafen.</title><rect width=\"380\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"83.2\" y1=\"280.0\" x2=\"83.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"120.4\" y1=\"280.0\" x2=\"120.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"157.5\" y1=\"280.0\" x2=\"157.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"194.7\" y1=\"280.0\" x2=\"194.7\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"231.9\" y1=\"280.0\" x2=\"231.9\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"269.1\" y1=\"280.0\" x2=\"269.1\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"306.2\" y1=\"280.0\" x2=\"306.2\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"343.4\" y1=\"280.0\" x2=\"343.4\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"362.0\" y2=\"280.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"250.9\" x2=\"362.0\" y2=\"250.9\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"221.8\" x2=\"362.0\" y2=\"221.8\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"192.7\" x2=\"362.0\" y2=\"192.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.6\" x2=\"362.0\" y2=\"163.6\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"134.4\" x2=\"362.0\" y2=\"134.4\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"105.3\" x2=\"362.0\" y2=\"105.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"76.2\" x2=\"362.0\" y2=\"76.2\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"47.1\" x2=\"362.0\" y2=\"47.1\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"163.6\" x2=\"363.0\" y2=\"163.6\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,163.6 363.0,167.6 363.0,159.5\" fill=\"#203746\"/><line x1=\"120.4\" y1=\"280.0\" x2=\"120.4\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"120.4,8.0 124.4,17.0 116.3,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"159.6\" x2=\"46.0\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"83.2\" y1=\"159.6\" x2=\"83.2\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"120.4\" y1=\"159.6\" x2=\"120.4\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"157.5\" y1=\"159.6\" x2=\"157.5\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"194.7\" y1=\"159.6\" x2=\"194.7\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"231.9\" y1=\"159.6\" x2=\"231.9\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"269.1\" y1=\"159.6\" x2=\"269.1\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"306.2\" y1=\"159.6\" x2=\"306.2\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"343.4\" y1=\"159.6\" x2=\"343.4\" y2=\"167.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.4\" y1=\"280.0\" x2=\"124.4\" y2=\"280.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.4\" y1=\"250.9\" x2=\"124.4\" y2=\"250.9\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.4\" y1=\"221.8\" x2=\"124.4\" y2=\"221.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.4\" y1=\"192.7\" x2=\"124.4\" y2=\"192.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.4\" y1=\"163.6\" x2=\"124.4\" y2=\"163.6\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.4\" y1=\"134.4\" x2=\"124.4\" y2=\"134.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.4\" y1=\"105.3\" x2=\"124.4\" y2=\"105.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.4\" y1=\"76.2\" x2=\"124.4\" y2=\"76.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.4\" y1=\"47.1\" x2=\"124.4\" y2=\"47.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"116.4\" y1=\"18.0\" x2=\"124.4\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><rect x=\"95.4\" y=\"272.0\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"95.4\" y=\"242.9\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"95.4\" y=\"213.8\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"95.4\" y=\"184.7\" width=\"19.0\" height=\"16\" fill=\"#fff\"/><rect x=\"102.9\" y=\"97.3\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"102.9\" y=\"68.2\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"102.9\" y=\"39.1\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><rect x=\"102.9\" y=\"10.0\" width=\"11.5\" height=\"16\" fill=\"#fff\"/><polyline points=\"46.0,192.7 46.6,192.2 47.2,191.7 47.8,191.2 48.4,190.8 49.1,190.3 49.7,189.8 50.3,189.3 50.9,188.8 51.5,188.4 52.1,187.9 52.7,187.4 53.3,186.9 54.0,186.4 54.6,186.0 55.2,185.5 55.8,185.0 56.4,184.5 57.0,184.0 57.6,183.6 58.2,183.1 58.8,182.6 59.5,182.1 60.1,181.6 60.7,181.2 61.3,180.7 61.9,180.2 62.5,179.7 63.1,179.3 63.7,178.8 64.4,178.3 65.0,177.8 65.6,177.3 66.2,176.9 66.8,176.4 67.4,175.9 68.0,175.4 68.6,174.9 69.3,174.5 69.9,174.0 70.5,173.5 71.1,173.0 71.7,172.5 72.3,172.1 72.9,171.6 73.5,171.1 74.1,170.6 74.8,170.1 75.4,169.7 76.0,169.2 76.6,168.7 77.2,168.2 77.8,167.8 78.4,167.3 79.0,166.8 79.7,166.3 80.3,165.8 80.9,165.4 81.5,164.9 82.1,164.4 82.7,163.9 83.3,163.4 83.9,163.0 84.5,162.5 85.2,162.0 85.8,161.5 86.4,161.0 87.0,160.6 87.6,160.1 88.2,159.6 88.8,159.1 89.4,158.6 90.1,158.2 90.7,157.7 91.3,157.2 91.9,156.7 92.5,156.3 93.1,155.8 93.7,155.3 94.3,154.8 94.9,154.3 95.6,153.9 96.2,153.4 96.8,152.9 97.4,152.4 98.0,151.9 98.6,151.5 99.2,151.0 99.8,150.5 100.5,150.0 101.1,149.5 101.7,149.1 102.3,148.6 102.9,148.1 103.5,147.6 104.1,147.2 104.7,146.7 105.4,146.2 106.0,145.7 106.6,145.2 107.2,144.8 107.8,144.3 108.4,143.8 109.0,143.3 109.6,142.8 110.2,142.4 110.9,141.9 111.5,141.4 112.1,140.9 112.7,140.4 113.3,140.0 113.9,139.5 114.5,139.0 115.1,138.5 115.8,138.0 116.4,137.6 117.0,137.1 117.6,136.6 118.2,136.1 118.8,135.7 119.4,135.2 120.0,134.7 120.6,134.2 121.3,133.7 121.9,133.3 122.5,132.8 123.1,132.3 123.7,131.8 124.3,131.3 124.9,130.9 125.5,130.4 126.2,129.9 126.8,129.4 127.4,128.9 128.0,128.5 128.6,128.0 129.2,127.5 129.8,127.0 130.4,126.5 131.0,126.1 131.7,125.6 132.3,125.1 132.9,124.6 133.5,124.2 134.1,123.7 134.7,123.2 135.3,122.7 135.9,122.2 136.6,121.8 137.2,121.3 137.8,120.8 138.4,120.3 139.0,119.8 139.6,119.4 140.2,118.9 140.8,118.4 141.5,117.9 142.1,117.4 142.7,117.0 143.3,116.5 143.9,116.0 144.5,115.5 145.1,115.0 145.7,114.6 146.3,114.1 147.0,113.6 147.6,113.1 148.2,112.7 148.8,112.2 149.4,111.7 150.0,111.2 150.6,110.7 151.2,110.3 151.9,109.8 152.5,109.3 153.1,108.8 153.7,108.3 154.3,107.9 154.9,107.4 155.5,106.9 156.1,106.4 156.7,105.9 157.4,105.5 158.0,105.0 158.6,104.5 159.2,104.0 159.8,103.6 160.4,103.1 161.0,102.6 161.6,102.1 162.3,101.6 162.9,101.2 163.5,100.7 164.1,100.2 164.7,99.7 165.3,99.2 165.9,98.8 166.5,98.3 167.1,97.8 167.8,97.3 168.4,96.8 169.0,96.4 169.6,95.9 170.2,95.4 170.8,94.9 171.4,94.4 172.0,94.0 172.7,93.5 173.3,93.0 173.9,92.5 174.5,92.1 175.1,91.6 175.7,91.1 176.3,90.6 176.9,90.1 177.6,89.7 178.2,89.2 178.8,88.7 179.4,88.2 180.0,87.7 180.6,87.3 181.2,86.8 181.8,86.3 182.4,85.8 183.1,85.3 183.7,84.9 184.3,84.4 184.9,83.9 185.5,83.4 186.1,82.9 186.7,82.5 187.3,82.0 188.0,81.5 188.6,81.0 189.2,80.6 189.8,80.1 190.4,79.6 191.0,79.1 191.6,78.6 192.2,78.2 192.8,77.7\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"196.6,235.6 197.3,235.3 197.9,235.1 198.6,234.8 199.3,234.5 200.0,234.3 200.7,234.0 201.4,233.7 202.1,233.4 202.8,233.2 203.5,232.9 204.1,232.6 204.8,232.4 205.5,232.1 206.2,231.8 206.9,231.6 207.6,231.3 208.3,231.0 209.0,230.7 209.7,230.5 210.4,230.2 211.0,229.9 211.7,229.7 212.4,229.4 213.1,229.1 213.8,228.9 214.5,228.6 215.2,228.3 215.9,228.0 216.6,227.8 217.2,227.5 217.9,227.2 218.6,227.0 219.3,226.7 220.0,226.4 220.7,226.2 221.4,225.9 222.1,225.6 222.8,225.3 223.4,225.1 224.1,224.8 224.8,224.5 225.5,224.3 226.2,224.0 226.9,223.7 227.6,223.5 228.3,223.2 229.0,222.9 229.7,222.7 230.3,222.4 231.0,222.1 231.7,221.8 232.4,221.6 233.1,221.3 233.8,221.0 234.5,220.8 235.2,220.5 235.9,220.2 236.5,220.0 237.2,219.7 237.9,219.4 238.6,219.1 239.3,218.9 240.0,218.6 240.7,218.3 241.4,218.1 242.1,217.8 242.7,217.5 243.4,217.3 244.1,217.0 244.8,216.7 245.5,216.4 246.2,216.2 246.9,215.9 247.6,215.6 248.3,215.4 249.0,215.1 249.6,214.8 250.3,214.6 251.0,214.3 251.7,214.0 252.4,213.7 253.1,213.5 253.8,213.2 254.5,212.9 255.2,212.7 255.8,212.4 256.5,212.1 257.2,211.9 257.9,211.6 258.6,211.3 259.3,211.0 260.0,210.8 260.7,210.5 261.4,210.2 262.0,210.0 262.7,209.7 263.4,209.4 264.1,209.2 264.8,208.9 265.5,208.6 266.2,208.3 266.9,208.1 267.6,207.8 268.3,207.5 268.9,207.3 269.6,207.0 270.3,206.7 271.0,206.5 271.7,206.2 272.4,205.9 273.1,205.6 273.8,205.4 274.5,205.1 275.1,204.8 275.8,204.6 276.5,204.3 277.2,204.0 277.9,203.8 278.6,203.5 279.3,203.2 280.0,202.9 280.7,202.7 281.4,202.4 282.0,202.1 282.7,201.9 283.4,201.6 284.1,201.3 284.8,201.1 285.5,200.8 286.2,200.5 286.9,200.3 287.6,200.0 288.2,199.7 288.9,199.4 289.6,199.2 290.3,198.9 291.0,198.6 291.7,198.4 292.4,198.1 293.1,197.8 293.8,197.6 294.4,197.3 295.1,197.0 295.8,196.7 296.5,196.5 297.2,196.2 297.9,195.9 298.6,195.7 299.3,195.4 300.0,195.1 300.7,194.9 301.3,194.6 302.0,194.3 302.7,194.0 303.4,193.8 304.1,193.5 304.8,193.2 305.5,193.0 306.2,192.7 306.9,192.4 307.5,192.2 308.2,191.9 308.9,191.6 309.6,191.3 310.3,191.1 311.0,190.8 311.7,190.5 312.4,190.3 313.1,190.0 313.7,189.7 314.4,189.5 315.1,189.2 315.8,188.9 316.5,188.6 317.2,188.4 317.9,188.1 318.6,187.8 319.3,187.6 320.0,187.3 320.6,187.0 321.3,186.8 322.0,186.5 322.7,186.2 323.4,185.9 324.1,185.7 324.8,185.4 325.5,185.1 326.2,184.9 326.8,184.6 327.5,184.3 328.2,184.1 328.9,183.8 329.6,183.5 330.3,183.2 331.0,183.0 331.7,182.7 332.4,182.4 333.0,182.2 333.7,181.9 334.4,181.6 335.1,181.4 335.8,181.1 336.5,180.8 337.2,180.5 337.9,180.3 338.6,180.0 339.3,179.7 339.9,179.5 340.6,179.2 341.3,178.9 342.0,178.7 342.7,178.4 343.4,178.1 344.1,177.9 344.8,177.6 345.5,177.3 346.1,177.0 346.8,176.8 347.5,176.5 348.2,176.2 348.9,176.0 349.6,175.7 350.3,175.4 351.0,175.2 351.7,174.9 352.3,174.6 353.0,174.3 353.7,174.1 354.4,173.8 355.1,173.5 355.8,173.3 356.5,173.0 357.2,172.7 357.9,172.5 358.6,172.2 359.2,171.9 359.9,171.6 360.6,171.4 361.3,171.1 362.0,170.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"194.7\" cy=\"134.4\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"77.6\" y=\"32.6\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = f(x)</text><rect x=\"36.0\" y=\"142.6\" width=\"20.0\" height=\"16\" fill=\"#fff\"/><rect x=\"151.5\" y=\"169.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"188.7\" y=\"169.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"225.9\" y=\"169.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"263.1\" y=\"169.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"300.2\" y=\"142.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><rect x=\"337.4\" y=\"142.6\" width=\"12.0\" height=\"16\" fill=\"#fff\"/><text x=\"46.0\" y=\"154.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"157.5\" y=\"181.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><text x=\"194.7\" y=\"181.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"231.9\" y=\"181.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"269.1\" y=\"181.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"306.2\" y=\"154.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"343.4\" y=\"154.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">6</text><text x=\"112.4\" y=\"284.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><text x=\"112.4\" y=\"255.4\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><text x=\"112.4\" y=\"226.3\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><text x=\"112.4\" y=\"197.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><text x=\"112.4\" y=\"109.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><text x=\"112.4\" y=\"80.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><text x=\"112.4\" y=\"51.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><text x=\"112.4\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"370.0\" y=\"154.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x</text><text x=\"129.4\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y</text><circle cx=\"194.7\" cy=\"76.2\" r=\"5\" fill=\"#ffffff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/><circle cx=\"194.7\" cy=\"236.3\" r=\"5\" fill=\"#ffffff\" stroke=\"#0b6fa4\" stroke-width=\"2.2\"/></svg></span><p>Bestäm högergränsvärdet \\(\\displaystyle\\lim_{x\\to2^+}f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högergränsvärdet \\(\\lim\\limits_{x\\to2^+}f(x)\\) är det \\(y\\)-värde grafen närmar sig när \\(x\\) kommer till 2 från höger</p><p>Till höger om 2 följer man den nedre linjen. Den går genom \\((3,\\,-2)\\) och \\((5,\\,-1)\\) och stiger 0,5 per steg i \\(x\\).</p></li><li><p class=\"facit-rubrik\">Följ linjen ett steg åt vänster från (3, −2)</p><p>När \\(x\\) minskar med 1 minskar \\(y\\) med 0,5. Linjen når ringen i \\((2;\\,-2{,}5)\\).</p></li><li><p class=\"facit-rubrik\">Den fyllda punkten och den vänstra linjen påverkar inte högergränsvärdet</p><p>De visar att \\(f(2)=1\\) och att vänstergränsvärdet är 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to2^+}f(x)=-2{,}5\\)</p></div>",
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "formaga": [
       "begrepp"
     ],
@@ -196856,7 +196902,13 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Från höger betyder att du följer grafen från x-värden större än 2. Var hamnar du?</p>",
-    "tillagd": "ma3 gransvarde 3 2026-12-15"
+    "tillagd": "ma3 gransvarde 3 2026-12-15",
+    "omrTidigare": [
+      "gransvarde"
+    ],
+    "familjTidigare": [
+      "Beräkna gränsvärden"
+    ]
   },
   {
     "id": "1.1662",
@@ -196939,8 +196991,8 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Dela upp bråket i två bråk. Vad händer med 1/(5x) när x är mycket stort?</p>",
     "tillagd": "ma3 gransvarde 3 2026-12-15"
@@ -196970,16 +197022,16 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "°C",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad händer med e upphöjt till ett allt mer negativt tal?</p>",
     "tillagd": "ma3 gransvarde 3 2026-12-15"
   },
   {
     "id": "1.1666",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -196988,7 +197040,7 @@ window.BANKMATO1 = [
     "poang": "1/0/0",
     "t": "<p>För en funktion \\(f\\) gäller att \\(\\displaystyle\\lim_{x\\to1^-}f(x)=3\\) och \\(\\displaystyle\\lim_{x\\to1^+}f(x)=5\\).</p><p>Vad gäller för \\(\\displaystyle\\lim_{x\\to1}f(x)\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet finns när \\(\\lim\\limits_{x\\to a^-}f(x)=\\lim\\limits_{x\\to a^+}f(x)\\)</p><p>Här närmar sig f(x) talet 3 från vänster men talet 5 från höger.</p></li><li><p class=\"facit-rubrik\">De ensidiga gränsvärdena är olika</p><p>Då finns det inget tal som \\(f(x)\\) närmar sig från båda hållen, och \\(\\lim\\limits_{x\\to1}f(x)\\) finns inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gränsvärdet finns inte.</p></div>",
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "formaga": [
       "begrepp"
     ],
@@ -197024,7 +197076,13 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Kommer f(x) nära samma tal från båda hållen?</p>",
-    "tillagd": "ma3 gransvarde 3 2026-12-15"
+    "tillagd": "ma3 gransvarde 3 2026-12-15",
+    "omrTidigare": [
+      "gransvarde"
+    ],
+    "familjTidigare": [
+      "Beräkna gränsvärden"
+    ]
   },
   {
     "id": "1.1667",
@@ -197049,8 +197107,8 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Insättning ger 0/0. Båda termerna i täljaren innehåller x.</p>",
     "tillagd": "ma3 gransvarde 3 2026-12-15"
@@ -197080,8 +197138,8 @@ window.BANKMATO1 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vad händer med 0,8ᵗ när t blir stort? Pröva t = 10 och t = 30.</p>",
     "tillagd": "ma3 gransvarde 3 2026-12-15"
@@ -197117,8 +197175,8 @@ window.BANKMATO1 = [
   },
   {
     "id": "1.1670",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -197127,7 +197185,7 @@ window.BANKMATO1 = [
     "poang": "1/0/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^3+1\\) för \\(x\\lt-3\\) och \\(f(x)=x\\) för \\(x\\ge-3\\).</p><p>Beräkna vänstergränsvärdet \\(\\displaystyle\\lim_{x\\to-3^-}f(x)\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänstergränsvärdet \\(\\lim\\limits_{x\\to-3^-}\\) använder uttrycket för \\(x\\lt-3\\)</p><p>Till vänster om \\(-3\\) gäller \\(f(x)=x^3+1\\).</p></li><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-3^-}(x^3+1)=(-3)^3+1=-27+1=-26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to-3^-}f(x)=-26\\)</p></div>",
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "formaga": [
       "procedur"
     ],
@@ -197142,7 +197200,13 @@ window.BANKMATO1 = [
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Från vänster betyder x-värden som är lite mindre än −3. Vilket uttryck gäller där?</p>",
-    "tillagd": "ma3 gransvarde 3 2026-12-15"
+    "tillagd": "ma3 gransvarde 3 2026-12-15",
+    "omrTidigare": [
+      "gransvarde"
+    ],
+    "familjTidigare": [
+      "Beräkna gränsvärden"
+    ]
   },
   {
     "id": "1.1671",
@@ -197260,8 +197324,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
+    "niva": "C",
+    "poang": "0/1/0",
     "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to1}\\frac{x^2-1}{x^2+3x-4}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Både täljare och nämnare är noll när x = 1, så båda har faktorn (x − 1)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2-1=(x-1)(x+1)\\\\&x^2+3x-4=(x-1)(x+4)\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och förkorta: \\(\\dfrac{(x-a)\\,g(x)}{x-a}=g(x)\\) för \\(x\\ne a\\)</p><div class=\"facit-matte\">\\[\\frac{(x-1)(x+1)}{(x-1)(x+4)}=\\frac{x+1}{x+4}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in x = 1</p><div class=\"facit-matte\">\\[\\frac{1+1}{1+4}=\\frac25=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to1}\\frac{x^2-1}{x^2+3x-4}=0{,}4\\)</p></div>",
     "familj": "Beräkna gränsvärden",
@@ -197275,7 +197339,7 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 2,
+    "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Faktorisera både täljaren och nämnaren. Vilken faktor finns i båda?</p>",
@@ -197349,8 +197413,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
+    "niva": "C",
+    "poang": "0/1/0",
     "t": "<p>Bestäm \\(k\\) så att gränsvärdet \\(\\displaystyle\\lim_{x\\to4}\\frac{x^2+kx+3}{x-4}\\) blir ändligt.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren går mot 0, så täljaren måste vara 0 för \\(x=4\\). Då är \\((x-4)\\) en faktor</p><div class=\"facit-matte\">\\[\\begin{aligned}&4^2+4k+3=0\\\\&4k=-19\\\\&k=-4{,}75\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[x^2-4{,}75x+3=(x-4)(x-0{,}75)\\quad\\Rightarrow\\quad\\frac{(x-4)(x-0{,}75)}{x-4}=x-0{,}75\\to3{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-4{,}75\\)</p></div>",
     "familj": "Gränsvärden med parameter",
@@ -197364,7 +197428,7 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 2,
+    "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Om täljaren inte är noll när x = 4 blir bråket hur stort som helst. Vilket villkor ger det?</p>",
@@ -197401,8 +197465,8 @@ window.BANKMATO1 = [
   },
   {
     "id": "1.1679",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -197411,7 +197475,7 @@ window.BANKMATO1 = [
     "poang": "2/0/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=ax^2\\) för \\(x\\lt2\\) och \\(f(x)=x+7\\) för \\(x\\ge2\\).</p><p>Bestäm \\(a\\) så att \\(\\displaystyle\\lim_{x\\to2}f(x)\\) finns.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränsvärdet finns när \\(\\lim\\limits_{x\\to a^-}f(x)=\\lim\\limits_{x\\to a^+}f(x)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\lim_{x\\to2^-}ax^2=4a\\\\&\\lim_{x\\to2^+}(x+7)=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt dem lika</p><div class=\"facit-matte\">\\[\\begin{aligned}&4a=9\\\\&a=2{,}25\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2{,}25\\)</p></div>",
-    "familj": "Gränsvärden med parameter",
+    "familj": "Vänster- och högergränsvärden",
     "formaga": [
       "procedur"
     ],
@@ -197426,7 +197490,13 @@ window.BANKMATO1 = [
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Räkna ut vänster- och högergränsvärdet. Det ena innehåller a.</p>",
-    "tillagd": "ma3 gransvarde 3 2026-12-15"
+    "tillagd": "ma3 gransvarde 3 2026-12-15",
+    "omrTidigare": [
+      "gransvarde"
+    ],
+    "familjTidigare": [
+      "Gränsvärden med parameter"
+    ]
   },
   {
     "id": "1.1680",
@@ -197485,8 +197555,8 @@ window.BANKMATO1 = [
       "1b",
       "1c"
     ],
-    "niva": "E",
-    "poang": "2/0/0",
+    "niva": "C",
+    "poang": "0/1/0",
     "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to-4}\\frac{x^3+x^2-12x}{x+4}\\).</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(x\\) och faktorisera: \\(x^2+x-12=(x+4)(x-3)\\)</p><div class=\"facit-matte\">\\[x^3+x^2-12x=x(x^2+x-12)=x(x+4)(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera och förkorta: \\(\\dfrac{(x-a)\\,g(x)}{x-a}=g(x)\\) för \\(x\\ne a\\)</p><div class=\"facit-matte\">\\[\\frac{x(x+4)(x-3)}{x+4}=x(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-4}x(x-3)=(-4)\\cdot(-7)=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to-4}\\frac{x^3+x^2-12x}{x+4}=28\\)</p></div>",
     "familj": "Beräkna gränsvärden",
@@ -197500,7 +197570,7 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 2,
+    "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Bryt först ut x ur täljaren. Kan det som blir kvar faktoriseras med (x + 4)?</p>",
@@ -197684,8 +197754,8 @@ window.BANKMATO1 = [
   },
   {
     "id": "1.1687",
-    "kap": 1,
-    "omr": "gransvarde",
+    "kap": 3,
+    "omr": "deriverbarhet",
     "kurs": [
       "1b",
       "1c"
@@ -197694,7 +197764,7 @@ window.BANKMATO1 = [
     "poang": "0/1/0",
     "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=\\dfrac{x^2-4}{x-2}\\) för \\(x\\lt2\\) och \\(f(x)=\\dfrac{x^2-5x+6}{x-2}\\) för \\(x\\gt2\\).</p><p>Beräkna vänster- och högergränsvärdet när \\(x\\to2\\). Finns \\(\\displaystyle\\lim_{x\\to2}f(x)\\)?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänster om 2, med konjugatregeln \\((a-b)(a+b)=a^2-b^2\\)</p><div class=\"facit-matte\">\\[\\frac{x^2-4}{x-2}=\\frac{(x-2)(x+2)}{x-2}=x+2\\to4\\]</div></li><li><p class=\"facit-rubrik\">Höger om 2: \\(x^2-5x+6=(x-2)(x-3)\\)</p><div class=\"facit-matte\">\\[\\frac{(x-2)(x-3)}{x-2}=x-3\\to-1\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet finns när \\(\\lim\\limits_{x\\to a^-}f(x)=\\lim\\limits_{x\\to a^+}f(x)\\)</p><p>Här är \\(4\\ne-1\\), så \\(\\lim\\limits_{x\\to2}f(x)\\) finns inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vänstergränsvärdet är 4 och högergränsvärdet är −1. Gränsvärdet finns inte.</p></div>",
-    "familj": "Beräkna gränsvärden",
+    "familj": "Vänster- och högergränsvärden",
     "formaga": [
       "procedur",
       "resonemang"
@@ -197725,7 +197795,13 @@ window.BANKMATO1 = [
       "vänstergränsvärdet",
       "högergränsvärdet"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "omrTidigare": [
+      "gransvarde"
+    ],
+    "familjTidigare": [
+      "Beräkna gränsvärden"
+    ]
   },
   {
     "id": "1.1688",
@@ -197908,5 +197984,374 @@ window.BANKMATO1 = [
     "spel": true,
     "ledtrad": "<p>Hur stor mängd måste det vara i kroppen för att det som bryts ned under ett dygn ska vara lika mycket som en dos?</p>",
     "tillagd": "ma3 gransvarde 3 2026-12-15"
+  },
+  {
+    "id": "1.1693",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(\\displaystyle\\lim_{x\\to5}\\,(8x-3)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to5}(8x-3)=8\\cdot5-3=40-3=37\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to5}(8x-3)=37\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 37,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Uttrycket är ett polynom. Sätt in x = 5.</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
+  },
+  {
+    "id": "1.1694",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(\\displaystyle\\lim_{x\\to-2}\\,(x^3-7)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to-2}(x^3-7)=(-2)^3-7=-8-7=-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to-2}(x^3-7)=-15\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -15,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = −2. Vad blir (−2)³?</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
+  },
+  {
+    "id": "1.1695",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to4}\\,(x^2+2x+2)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to4}(x^2+2x+2)=4^2+2\\cdot4+2=16+8+2=26\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to4}(x^2+2x+2)=26\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 26,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 4 i varje term.</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
+  },
+  {
+    "id": "1.1696",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to2}\\,(5^x+2^x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Funktionen är kontinuerlig, så sätt in \\(x=2\\): \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to2}(5^x+2^x)=5^2+2^2=25+4=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to2}(5^x+2^x)=29\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 29,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Det finns inget som gör insättning omöjlig. Vad är 5² och 2²?</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
+  },
+  {
+    "id": "1.1697",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Bestäm \\(\\displaystyle\\lim_{x\\to1}\\frac{x+6}{x+4}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren är inte noll, så sätt in direkt: \\(\\lim\\limits_{x\\to a}\\dfrac{p(x)}{q(x)}=\\dfrac{p(a)}{q(a)}\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to1}\\frac{x+6}{x+4}=\\frac{1+6}{1+4}=\\frac75=1{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to1}\\frac{x+6}{x+4}=1{,}4\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.4,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Blir nämnaren noll om du sätter in x = 1?</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
+  },
+  {
+    "id": "1.1698",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to2}\\frac{x+7}{x+3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nämnaren är inte noll, så sätt in direkt: \\(\\lim\\limits_{x\\to a}\\dfrac{p(x)}{q(x)}=\\dfrac{p(a)}{q(a)}\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to2}\\frac{x+7}{x+3}=\\frac{2+7}{2+3}=\\frac95=1{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to2}\\frac{x+7}{x+3}=1{,}8\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.8,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Sätt in x = 2 i täljaren och i nämnaren.</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
+  },
+  {
+    "id": "1.1699",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to\\infty}\\left(31-\\frac{4}{x}\\right)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal delat med ett allt större tal går mot noll: \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\frac4x\\to0\\]</div></li><li><p class=\"facit-rubrik\">Bara konstanten blir kvar</p><div class=\"facit-matte\">\\[\\lim_{x\\to\\infty}\\left(31-\\frac4x\\right)=31-0=31\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to\\infty}\\left(31-\\frac{4}{x}\\right)=31\\)</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 31,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Vad händer med 4/x när x blir mycket stort?</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
+  },
+  {
+    "id": "1.1700",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vad händer med \\(\\dfrac{5}{x}\\) när \\(x\\) växer obegränsat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal delat med ett allt större tal går mot noll: \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\)</p><p>För \\(x=10\\) är \\(\\dfrac5x=0{,}5\\), för \\(x=1000\\) är \\(\\dfrac5x=0{,}005\\) och för \\(x=1\\,000\\,000\\) är \\(\\dfrac5x=0{,}000005\\).</p></li><li><p class=\"facit-rubrik\">Kvoten blir mindre och mindre men är alltid positiv</p><p>Den kommer allt närmare 0: \\(\\lim\\limits_{x\\to\\infty}\\dfrac5x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac5x\\) närmar sig 0.</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "begrepp"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "alternativ",
+    "rättSvar": "Kvoten närmar sig 0",
+    "tolerans": null,
+    "svarFormat": "text",
+    "alternativ": [
+      {
+        "txt": "Kvoten närmar sig 5",
+        "ratt": false,
+        "kommentar": "Täljaren är 5, men nämnaren växer. Pröva x = 1000."
+      },
+      {
+        "txt": "Kvoten närmar sig 0",
+        "ratt": true
+      },
+      {
+        "txt": "Kvoten växer obegränsat",
+        "ratt": false,
+        "kommentar": "Nämnaren växer, inte täljaren. Då blir kvoten mindre."
+      },
+      {
+        "txt": "Kvoten närmar sig 1",
+        "ratt": false,
+        "kommentar": "Kvoten blir 1 bara när x = 5. Sedan fortsätter den att minska."
+      }
+    ],
+    "självrättning": true,
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "ledtrad": "<p>Pröva x = 10, x = 1000 och x = 1 000 000.</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
+  },
+  {
+    "id": "1.1701",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to-6}\\frac{x^2+6x}{x+6}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Insättning ger \\(\\dfrac00\\). Bryt ut \\(x\\) i täljaren: \\(x^2+6x=x(x+6)\\)</p><div class=\"facit-matte\">\\[\\frac{x(x+6)}{x+6}=x\\quad(x\\ne-6)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in x = −6</p><div class=\"facit-matte\">\\[\\lim_{x\\to-6}x=-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to-6}\\frac{x^2+6x}{x+6}=-6\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": -6,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Båda termerna i täljaren innehåller x. Bryt ut x och förkorta.</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
+  },
+  {
+    "id": "1.1702",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to3}\\frac{4x^2-36}{x-3}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Insättning ger \\(\\dfrac00\\). Bryt ut 4 och använd konjugatregeln: \\(a^2-b^2=(a-b)(a+b)\\)</p><div class=\"facit-matte\">\\[4x^2-36=4(x^2-9)=4(x-3)(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med \\(x-3\\)</p><div class=\"facit-matte\">\\[\\frac{4(x-3)(x+3)}{x-3}=4(x+3)\\quad(x\\ne3)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in x = 3</p><div class=\"facit-matte\">\\[\\lim_{x\\to3}4(x+3)=4\\cdot6=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to3}\\frac{4x^2-36}{x-3}=24\\)</p></div>",
+    "familj": "Beräkna gränsvärden",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 24,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Bryt först ut 4 ur täljaren. Känner du igen x² − 9?</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
+  },
+  {
+    "id": "1.1703",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{x+3}{5x}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp bråket: \\(\\dfrac{a+b}{c}=\\dfrac ac+\\dfrac bc\\)</p><div class=\"facit-matte\">\\[\\frac{x+3}{5x}=\\frac{x}{5x}+\\frac{3}{5x}=\\frac15+\\frac{3}{5x}\\]</div></li><li><p class=\"facit-rubrik\">Ett tal delat med ett allt större tal går mot noll: \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to\\infty}\\left(0{,}2+\\frac{3}{5x}\\right)=0{,}2+0=0{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{x+3}{5x}=0{,}2\\)</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 0.2,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dela upp bråket i två bråk. Vad blir x/(5x)?</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
+  },
+  {
+    "id": "1.1704",
+    "kap": 1,
+    "omr": "gransvarde",
+    "kurs": [
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "2/0/0",
+    "t": "<p>Beräkna \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{7x+4}{4x-1}\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera med högsta potensen av \\(x\\): \\(\\dfrac{c}{x}\\to0\\) när \\(x\\to\\infty\\)</p><div class=\"facit-matte\">\\[\\frac{7x+4}{4x-1}=\\frac{7+\\frac4x}{4-\\frac1x}\\]</div></li><li><p class=\"facit-rubrik\">Gränsvärdet</p><div class=\"facit-matte\">\\[\\lim_{x\\to\\infty}\\frac{7+\\frac4x}{4-\\frac1x}=\\frac{7+0}{4-0}=\\frac74=1{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to\\infty}\\frac{7x+4}{4x-1}=1{,}75\\)</p></div>",
+    "familj": "Gränsvärden när x växer obegränsat och i modeller",
+    "formaga": [
+      "procedur"
+    ],
+    "miniräknare": false,
+    "geogebra": false,
+    "svarstyp": "numeriskt",
+    "rättSvar": 1.75,
+    "tolerans": 1e-09,
+    "svarFormat": "numeriskt",
+    "självrättning": true,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "ledtrad": "<p>Dividera täljare och nämnare med x. Vilka termer går mot 0?</p>",
+    "tillagd": "ma3 gransvarde enkla 2026-12-17"
   }
 ];

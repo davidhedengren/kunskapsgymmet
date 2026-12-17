@@ -97632,7 +97632,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/4/0",
     "t": "<p>En symmetrisk fyrsidig tärning har talen 1, 2, 4 och 7. Två sådana tärningar kastas.</p><p>a) Vilken summa är mest sannolik?<br>b) Hur stor är sannolikheten att minst en tärning visar ett jämnt tal?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Uppräkning av 16 ordnade utfall visar att <strong>summan 8</strong> förekommer flest gånger (1+7,7+1,4+4).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Komplementet är båda udda:</p><div class=\"facit-matte\">\\[(\\frac{2}{4})^2=\\frac{1}{4}\\].</div></div></li><li><p>Alltså <strong>3/4</strong>.</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv upp alla 16 summor, en rad för första tärningen</p><div class=\"facit-matte\">\\[\\begin{aligned}&1:\\ 2,\\ 3,\\ 5,\\ 8\\\\&2:\\ 3,\\ 4,\\ 6,\\ 9\\\\&4:\\ 5,\\ 6,\\ 8,\\ 11\\\\&7:\\ 8,\\ 9,\\ 11,\\ 14\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Räkna hur ofta varje summa förekommer</p><p>Summan 8 förekommer tre gånger (1 + 7, 4 + 4 och 7 + 1). Ingen annan summa förekommer mer än två gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen jämn: båda visar 1 eller 7</p><div class=\"facit-matte\">\\[P(\\text{båda udda})=\\frac24\\cdot\\frac24=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac14=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{4}\\)</p></div></div></div></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -97656,15 +97656,15 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En symmetrisk fyrsidig tärning har talen 1, 2, 4 och 7. Två sådana tärningar kastas.</p><div class=\"spel-en-del\">Vilken summa är mest sannolik?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> Uppräkning av 16 ordnade utfall visar att <strong>summan 8</strong> förekommer flest gånger (1+7,7+1,4+4).</p></div></div>",
-        "ledtrad": "<p>Dela upp försöket i steg. Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv upp alla 16 summor, en rad för första tärningen</p><div class=\"facit-matte\">\\[\\begin{aligned}&1:\\ 2,\\ 3,\\ 5,\\ 8\\\\&2:\\ 3,\\ 4,\\ 6,\\ 9\\\\&4:\\ 5,\\ 6,\\ 8,\\ 11\\\\&7:\\ 8,\\ 9,\\ 11,\\ 14\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Räkna hur ofta varje summa förekommer</p><p>Summan 8 förekommer tre gånger (1 + 7, 4 + 4 och 7 + 1). Ingen annan summa förekommer mer än två gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
+        "ledtrad": "<p>Ställ upp alla 16 kombinationer i en tabell och räkna hur ofta varje summa kommer.</p>",
         "niva": "C"
       },
       {
         "etikett": "b",
         "t": "<p>En symmetrisk fyrsidig tärning har talen 1, 2, 4 och 7. Två sådana tärningar kastas.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att minst en tärning visar ett jämnt tal?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> Komplementet är båda udda: \\((\\frac{2}{4})^2=\\frac{1}{4}\\). Alltså <strong>3/4</strong>.</p></div></div>",
-        "ledtrad": "<p>Dela upp försöket i steg. Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen jämn: båda visar 1 eller 7</p><div class=\"facit-matte\">\\[P(\\text{båda udda})=\\frac24\\cdot\\frac24=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac14=\\frac34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{4}\\)</p></div>",
+        "ledtrad": "<p>Bara 2 och 4 är jämna. Räkna motsatsen: att båda visar udda tal.</p>",
         "niva": "C"
       }
     ],
@@ -97678,11 +97678,12 @@ window.BANKMA1 = [
     ],
     "svarFormat": [
       "numeriskt",
-      "bråk"
+      "sannolikhet"
     ],
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.06",
@@ -98218,7 +98219,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>Tre oberoende hjul visar heltal. På hjul A är sannolikheten för udda tal 0,40, på B är resultatet alltid jämnt och på C alltid udda.</p><p>Vilket påstående är korrekt om sannolikheten att summan av de tre resultaten blir udda?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>B är alltid jämn och C alltid udda, så B+C är alltid udda.</p></li><li><p>För att totalsumman ska vara udda måste A då vara jämn.</p></li><li><p>Det sker med sannolikheten \\(1-0{,}40=0{,}60\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: 60 %, eftersom B+C alltid är udda och A därför måste vara jämn.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B + C är alltid udda</p><p>Ett jämnt tal plus ett udda tal blir udda.</p></li><li><p class=\"facit-rubrik\">Totalsumman blir udda om A är jämnt</p><p>Udda + jämnt = udda, men udda + udda = jämnt.</p><div class=\"facit-matte\">\\[P(\\text{A jämnt})=1-0{,}40=0{,}60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 %, eftersom B+C alltid är udda och A därför måste vara jämn.</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -98237,7 +98238,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Sannolikhet i flera steg"
     ],
-    "alternativ": [{"txt": "60 %, eftersom B+C alltid är udda och A därför måste vara jämn.", "ratt": true}, {"txt": "40 %, eftersom B+C alltid är udda och A därför måste vara udda.", "ratt": false, "kommentar": "B+C är udda. Om A också är udda blir summan jämn."}, {"txt": "60 %, eftersom B+C alltid är jämn och A därför måste vara udda.", "ratt": false, "kommentar": "Ett jämnt och ett udda tal har udda summa."}, {"txt": "40 %, eftersom B+C alltid är jämn och A därför måste vara jämn.", "ratt": false, "kommentar": "B är jämnt och C udda, så deras summa är udda."}]
+    "alternativ": [
+      {
+        "txt": "60 %, eftersom B+C alltid är udda och A därför måste vara jämn.",
+        "ratt": true
+      },
+      {
+        "txt": "40 %, eftersom B+C alltid är udda och A därför måste vara udda.",
+        "ratt": false,
+        "kommentar": "B+C är udda. Om A också är udda blir summan jämn."
+      },
+      {
+        "txt": "60 %, eftersom B+C alltid är jämn och A därför måste vara udda.",
+        "ratt": false,
+        "kommentar": "Ett jämnt och ett udda tal har udda summa."
+      },
+      {
+        "txt": "40 %, eftersom B+C alltid är jämn och A därför måste vara jämn.",
+        "ratt": false,
+        "kommentar": "B är jämnt och C udda, så deras summa är udda."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.21",
@@ -98251,7 +98273,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En spelare träffar ett mål med sannolikheten 0,30 per försök. Två försök antas oberoende.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram för två oberoende försök med sannolikheten 0,30\"><title>Träddiagram för två oberoende försök med sannolikheten 0,30</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"85.0\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">träff</text><rect x=\"38.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">träff</text><rect x=\"42.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"66.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,09</text><rect x=\"138.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">miss</text><rect x=\"138.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"162.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,21</text><rect x=\"281.4\" y=\"110.0\" width=\"49.3\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#3F7A55\" font-weight=\"700\">miss</text><rect x=\"230.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">träff</text><rect x=\"234.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"258.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,21</text><rect x=\"330.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">miss</text><rect x=\"330.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"354.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,49</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">0,3</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">0,3</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,7</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,7</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">0,3</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,7</text></svg></span><p>Bestäm sannolikheten för exakt en träff.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li><li><p>Träff–miss eller miss–träff:</p></li><li><p>\\(0{,}30\\cdot0{,}70+0{,}70\\cdot0{,}30=\\)<strong>0,42</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en träff: träff–miss eller miss–träff</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{T, M})=0{,}30\\cdot0{,}70=0{,}21\\\\&P(\\text{M, T})=0{,}70\\cdot0{,}30=0{,}21\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för vägarna som ger händelsen</p><div class=\"facit-matte\">\\[0{,}21+0{,}21=0{,}42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,42</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -98270,7 +98292,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Sannolikhet i flera steg"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.22",
@@ -98643,7 +98666,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Två vanliga sexsidiga tärningar kastas. Givet att produkten av talen är jämn, hur stor är sannolikheten att summan också är jämn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Jämn produkt innebär att inte båda är udda: \\(36-9=27\\) möjliga ordnade utfall.</p></li><li><p>Jämn summa kräver samma paritet.</p></li><li><p>Under villkoret jämn produkt återstår bara båda jämna: \\(3\\cdot3=9\\) utfall.</p></li><li><p><strong>\\(\\frac{9}{27}=\\frac{1}{3}\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämn produkt: inte båda udda</p><div class=\"facit-matte\">\\[36-3\\cdot3=27\\text{ utfall}\\]</div></li><li><p class=\"facit-rubrik\">Jämn summa: båda jämna eller båda udda</p><p>Båda udda är redan uteslutna, så bara båda jämna återstår: \\(3\\cdot3=9\\) utfall.</p></li><li><p class=\"facit-rubrik\">Andelen av de 27 utfallen</p><div class=\"facit-matte\">\\[\\frac9{27}=\\frac13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{3}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -98661,7 +98684,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.34",
@@ -98750,21 +98775,21 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En skytt träffar målet med sannolikheten 0,7 vid varje skott, oberoende av tidigare skott. Skytten skjuter två skott.</p><p>a) Rita ett träddiagram som visar de fyra möjliga utfallen med sannolikheter.<br>b) Bestäm sannolikheten att träffa båda skotten.<br>c) Bestäm sannolikheten att träffa exakt ett av skotten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Diagrammet har två grenar i varje steg: <strong>träff (0,7)</strong> och <strong>miss (0,3)</strong>, upprepat för skott 1 och skott 2, med fyra slutgrenar: träff-träff, träff-miss, miss-träff, miss-miss</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(0{,}7\\cdot0{,}7=\\)<strong>0,49</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Träff-miss eller miss-träff: \\(0{,}7\\cdot0{,}3+0{,}3\\cdot0{,}7=0{,}21+0{,}21=\\)<strong>0,42</strong></p></li></ol></div></div></div></div>",
+    "t": "<p>En skytt träffar målet med sannolikheten 0,8 vid varje skott, oberoende av tidigare skott. Skytten skjuter två skott.</p><p>a) Rita ett träddiagram som visar de fyra möjliga utfallen med sannolikheter.<br>b) Bestäm sannolikheten att träffa båda skotten.<br>c) Bestäm sannolikheten att träffa exakt ett av skotten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Två grenar i varje steg: träff 0,8 och miss 0,2</p><p>Från varje punkt går en gren för träff och en för miss. Trädet får fyra vägar:</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{TT}:\\ 0{,}8\\cdot0{,}8=0{,}64\\\\&\\text{TM}:\\ 0{,}8\\cdot0{,}2=0{,}16\\\\&\\text{MT}:\\ 0{,}2\\cdot0{,}8=0{,}16\\\\&\\text{MM}:\\ 0{,}2\\cdot0{,}2=0{,}04\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">b) Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[P(\\text{båda träffar})=0{,}8\\cdot0{,}8=0{,}64\\]</div></li><li><p class=\"facit-rubrik\">c) Exakt en träff: vägarna TM och MT</p><div class=\"facit-matte\">\\[0{,}16+0{,}16=0{,}32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> b) 0,64, c) 0,32</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
       null,
-      0.49,
-      0.42
+      0.64,
+      0.32
     ],
     "tolerans": [
       null,
-      0.001,
-      0.001
+      1e-09,
+      1e-09
     ],
     "självrättning": [
       false,
@@ -98781,7 +98806,7 @@ window.BANKMA1 = [
       "b) båda träff",
       "c) exakt en träff"
     ],
-    "ledtrad": "<p>I trädet har varje skott grenarna träff 0,7 och miss 0,3. Multiplicera längs en väg och addera skilda vägar när det behövs.</p>",
+    "ledtrad": "<p>Varje skott har grenarna träff och miss. Multiplicera längs en väg och lägg ihop vägarna som ger exakt en träff.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": false,
@@ -98792,7 +98817,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.36",
@@ -98839,7 +98865,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/4",
     "t": "<p>På en aktivitet deltar 240 personer. Varje person kastar först en tärning. Vid 1–2 får personen kasta en pil mot en tavla. Vid 3–6 får personen dra ett kort ur en vanlig kortlek.</p><p>Totalt 18 personer antingen träffar tavlans högsta poäng eller drar en dam. Bestäm sannolikheten att en pilkastare träffar högsta poängen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Låt \\(x\\) vara sannolikheten att träffa högsta poängen.</p></li><li><div class=\"facit-matte\">\\[\\frac26x+\\frac46\\cdot\\frac4{52}=\\frac{18}{240}\\].</div></li><li><div class=\"facit-matte\">\\[\\frac{x}{3}+\\frac{2}{39}=\\frac3{40}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(x=\\frac{37}{520}\\approx7{,}12\\%\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som träffade högsta poängen eller drog en dam</p><div class=\"facit-matte\">\\[\\frac{18}{240}=\\frac3{40}\\]</div></li><li><p class=\"facit-rubrik\">Två vägar: pil och högsta poäng, eller kort och dam</p><p>Kalla sannolikheten att en pilkastare träffar högsta poängen \\(x\\). 4 av 52 kort är damer.</p><div class=\"facit-matte\">\\[\\frac26\\cdot x+\\frac46\\cdot\\frac4{52}=\\frac3{40}\\]</div></li><li><p class=\"facit-rubrik\">Förenkla och lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac x3+\\frac2{39}=\\frac3{40}\\\\&\\frac x3=\\frac{117-80}{1\\,560}=\\frac{37}{1\\,560}\\\\&x=\\frac{37}{520}\\approx0{,}071\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{37}{520}\\approx7{,}1\\,\\%\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -98857,7 +98883,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.38",
@@ -98872,7 +98900,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>Tre lyckohjul snurras en gång vardera.</p><span class=\"fig\"><svg width=\"430\" height=\"210\" viewBox=\"0 0 430 210\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><circle cx=\"75\" cy=\"100\" r=\"46\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"75\" y=\"32\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"15.29\">A</text><line x1=\"75\" y1=\"100\" x2=\"75.0\" y2=\"54.0\" stroke=\"#777\"/><text x=\"94.8\" y=\"84.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">1</text><line x1=\"75\" y1=\"100\" x2=\"121.0\" y2=\"100.0\" stroke=\"#777\"/><text x=\"94.8\" y=\"123.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">2</text><line x1=\"75\" y1=\"100\" x2=\"75.0\" y2=\"146.0\" stroke=\"#777\"/><text x=\"55.2\" y=\"123.8\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">3</text><line x1=\"75\" y1=\"100\" x2=\"29.0\" y2=\"100.0\" stroke=\"#777\"/><text x=\"55.2\" y=\"84.2\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">4</text><circle cx=\"215\" cy=\"100\" r=\"46\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"215\" y=\"32\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"15.29\">B</text><line x1=\"215\" y1=\"100\" x2=\"215.0\" y2=\"54.0\" stroke=\"#777\"/><text x=\"239.2\" y=\"90.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">2</text><line x1=\"215\" y1=\"100\" x2=\"254.8\" y2=\"123.0\" stroke=\"#777\"/><text x=\"215.0\" y=\"132.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">5</text><line x1=\"215\" y1=\"100\" x2=\"175.2\" y2=\"123.0\" stroke=\"#777\"/><text x=\"190.8\" y=\"90.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">8</text><circle cx=\"350\" cy=\"100\" r=\"46\" fill=\"#fff\" stroke=\"#2B2527\" stroke-width=\"2\"/><text x=\"350\" y=\"32\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"15.29\">C</text><line x1=\"350\" y1=\"100\" x2=\"350.0\" y2=\"54.0\" stroke=\"#777\"/><text x=\"378.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">1</text><line x1=\"350\" y1=\"100\" x2=\"350.0\" y2=\"146.0\" stroke=\"#777\"/><text x=\"322.0\" y=\"104.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"14.11\">3</text></svg></span><p>Hur stor är sannolikheten att summan blir udda?</p>",
     "kgInstruktion": "Svara i procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li><li><p>C ger alltid udda.</p></li><li><p>A och B måste därför ha samma paritet.</p></li><li><p>\\(\\frac12\\cdot\\frac13+\\frac12\\cdot\\frac23=\\)<strong>50 %</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">C ger alltid udda</p><p>Summan blir udda när A + B är jämn, alltså när A och B har samma paritet.</p></li><li><p class=\"facit-rubrik\">A och B båda udda eller båda jämna</p><div class=\"facit-matte\">\\[\\frac12\\cdot\\frac13+\\frac12\\cdot\\frac23=\\frac16+\\frac26=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Skriv som procent</p><div class=\"facit-matte\">\\[\\frac12=50\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(50\\,\\%\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -98891,7 +98919,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Sannolikhet i flera steg"
     ],
-    "svarFormat": "procent"
+    "svarFormat": "procent",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.39",
@@ -99018,7 +99047,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En sexsidig tärning kastas två gånger. Bestäm sannolikheten att få sexa båda gångerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li><li><p>\\(\\frac{1}{6}\\cdot1/6=\\)<strong>1/36</strong></p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sexa i ett kast</p><div class=\"facit-matte\">\\[P(\\text{sexa})=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac16\\cdot\\frac16=\\frac1{36}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{36}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": false,
@@ -99036,7 +99065,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.42",
@@ -99423,28 +99454,29 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En spelare har 20 % chans att vinna varje omgång. Omgångarna är oberoende. Hur stor är sannolikheten att vinna minst en gång på fyra omgångar?</p>",
+    "t": "<p>En spelare har 15 % chans att vinna varje omgång. Omgångarna är oberoende. Hur stor är sannolikheten att vinna minst en gång på tre omgångar?</p>",
     "kgInstruktion": "Svara i procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det är enklare att ta komplementet.</p></li><li><div class=\"facit-berakning\"><p>Sannolikheten att förlora alla fyra är</p><div class=\"facit-matte\">\\[0{,}8^4=0{,}4096\\].</div></div></li><li><p>Alltså</p></li><li><div class=\"facit-matte\">\\[P(\\text{minst en vinst})=1-0{,}4096=0{,}5904\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 59,04 % (ca 59 %).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen vinst: förlust i alla tre omgångarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{tre förluster})\\\\&=0{,}85^3=0{,}614125\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}614125=0{,}385875\\approx38{,}6\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(38{,}6\\,\\%\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 59.04,
-    "tolerans": 0.5,
+    "rättSvar": 38.5875,
+    "tolerans": 0.006,
     "självrättning": true,
     "formaga": [
       "problemlösning",
       "begrepp"
     ],
-    "ledtrad": "<p>Räkna först sannolikheten att spelaren förlorar alla fyra omgångarna.</p>",
+    "ledtrad": "<p>Räkna först sannolikheten att förlora alla tre omgångarna.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
     ],
-    "svarFormat": "procent"
+    "svarFormat": "procent",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.53",
@@ -99457,19 +99489,19 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En spelare har träffsannolikheten 0,25 per oberoende kast. Spelet avslutas när spelaren träffar eller efter högst fyra kast.</p><p>Spelaren går med vinst endast om träffen kommer senast på tredje kastet. Bestäm sannolikheten för vinst och sannolikheten för att spelet går till fjärde kastet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li><li><p>Vinst = träff inom tre kast = \\(1-0{,}75^3=\\)<strong>0,578125</strong>.</p></li><li><p>Spelet går till fjärde kastet om de tre första missas: <strong>\\(0{,}75^3=0{,}421875\\)</strong>.</p></li></ol></div>",
+    "t": "<p>En spelare har träffsannolikheten 0,3 per oberoende kast. Spelet avslutas när spelaren träffar eller efter högst fyra kast.</p><p>Spelaren går med vinst endast om träffen kommer senast på tredje kastet. Bestäm sannolikheten för vinst och sannolikheten för att spelet går till fjärde kastet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Spelet går till fjärde kastet när de tre första missar</p><div class=\"facit-matte\">\\[P(\\text{tre missar})=0{,}7^3=0{,}343\\]</div></li><li><p class=\"facit-rubrik\">Vinst: träff senast på tredje kastet, \\(P=1-P(\\text{tre missar})\\)</p><div class=\"facit-matte\">\\[1-0{,}343=0{,}657\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> vinst 0,657, fjärde kastet 0,343</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      0.578125,
-      0.421875
+      0.657,
+      0.343
     ],
     "tolerans": [
-      0.001,
-      0.001
+      1e-09,
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
@@ -99481,14 +99513,15 @@ window.BANKMA1 = [
       "Sannolikhet för fjärde kast"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Vinst kräver en träff på kast 1, 2 eller 3. Spelet går till kast 4 precis när de tre första kasten har missats.</p>",
+    "ledtrad": "<p>Spelet når fjärde kastet precis när de tre första kasten missar.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.54",
@@ -103491,7 +103524,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två övergångsställen passeras. Vid det första är sannolikheten för rött 0,30 och vid det andra 0,40. Ljusen är oberoende av varandra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram i två steg med sannolikheterna 0,70 och 0,60\"><title>Träddiagram i två steg med sannolikheterna 0,70 och 0,60</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f0f4f1\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f8f0ee\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#A6432F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"89.4\" y=\"110.0\" width=\"49.3\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#3F7A55\" font-weight=\"700\">grön</text><rect x=\"42.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">grön</text><rect x=\"42.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"66.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,42</text><rect x=\"142.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"138.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"162.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,28</text><rect x=\"285.8\" y=\"110.0\" width=\"40.5\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"234.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">grön</text><rect x=\"234.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"258.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,18</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#f1e1de\" stroke=\"#A6432F\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">röd</text><rect x=\"330.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"354.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,12</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,7</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,6</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">0,4</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">0,3</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,6</text><rect x=\"338.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e0bdb6\" stroke-width=\"1\"/><text x=\"356.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#A6432F\" font-weight=\"700\">0,4</text></svg></span><p>Hur stor är sannolikheten att få rött precis en gång?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li><li><div class=\"facit-berakning\"><p>Rött-grönt:</p><div class=\"facit-matte\">\\[0{,}30\\cdot0{,}60=0{,}18\\].</div></div></li><li><div class=\"facit-berakning\"><p>Grönt-rött:</p><div class=\"facit-matte\">\\[0{,}70\\cdot0{,}40=0{,}28\\].</div></div></li><li><p><strong>0,46 = 46 %</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rött precis en gång: rött–grönt eller grönt–rött</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{R, G})=0{,}30\\cdot0{,}60=0{,}18\\\\&P(\\text{G, R})=0{,}70\\cdot0{,}40=0{,}28\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för vägarna som ger händelsen</p><div class=\"facit-matte\">\\[0{,}18+0{,}28=0{,}46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}46=46\\,\\%\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -103509,7 +103542,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Sannolikhet i flera steg"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.156",
@@ -103556,7 +103590,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Ett mynt singlas två gånger. Träddiagrammet visar utfallen.</p><p>a) Vilket värde ska stå vid båda frågetecknen i diagrammet?<br>b) Bestäm sannolikheten för krona båda gångerna.<br>c) Bestäm sannolikheten för minst en krona.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram för två myntkast med två luckor att fylla i\"><title>Träddiagram för två myntkast med två luckor att fylla i</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"85.0\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"38.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"134.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"276.9\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"230.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"234.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"258.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,25</text><rect x=\"326.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"133.9\" y=\"63.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"144.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">0,5</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,5</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,5</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">0,5</text><rect x=\"338.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"348.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla grenar från en punkt ska summera till 1.</p></li><li><p>Den saknade sannolikheten vid \"krona\" i första kastet är \\(1-0{,}5=0{,}5\\), och vid andra grenens \"klave\" är den <strong>0,5</strong> i båda fallen</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplicera längs grenarna krona–krona: \\(0{,}5\\cdot0{,}5=\\)<strong>0,25</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De grenar som ger minst en krona är krona-krona, krona-klave och klave-krona: \\(0{,}25+0{,}25+0{,}25=\\)<strong>0,75</strong>.</p></li><li><div class=\"facit-berakning\"><p>Enklare:</p><div class=\"facit-matte\">\\[1-P(\\text{ingen krona})=1-0{,}25=0{,}75\\]</div></div></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenarna från samma punkt har summan 1</p><div class=\"facit-matte\">\\[1-0{,}5=0{,}5\\]</div><p>Det gäller vid varje förgrening, både i första och andra kastet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[P(\\text{krona, krona})=0{,}5\\cdot0{,}5=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen krona: klave båda gångerna</p><div class=\"facit-matte\">\\[P(\\text{klave, klave})=0{,}5\\cdot0{,}5=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}25=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,75</p></div></div></div></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -103582,24 +103616,24 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett mynt singlas två gånger. Träddiagrammet visar utfallen.</p><div class=\"spel-en-del\">Fyll i de saknade sannolikheterna i diagrammet.</div><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram för två myntkast med två luckor att fylla i\"><title>Träddiagram för två myntkast med två luckor att fylla i</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"85.0\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"38.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"134.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"276.9\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"230.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"234.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"258.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,25</text><rect x=\"326.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"133.9\" y=\"63.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"144.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">0,5</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,5</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,5</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">0,5</text><rect x=\"338.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"348.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> Alla grenar från en punkt ska summera till 1. Den saknade sannolikheten vid \"krona\" i första kastet är \\(1-0{,}5=0{,}5\\), och vid andra grenens \"klave\" är den <strong>0,5</strong> i båda fallen</p></div></div>",
-        "ledtrad": "<p>Dela upp försöket i steg. Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grenarna från samma punkt har summan 1</p><div class=\"facit-matte\">\\[1-0{,}5=0{,}5\\]</div><p>Det gäller vid varje förgrening, både i första och andra kastet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5</p></div>",
+        "ledtrad": "<p>Krona och klave från samma punkt ska tillsammans bli 1.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Ett mynt singlas två gånger. Träddiagrammet visar utfallen.</p><div class=\"spel-en-del\">Bestäm sannolikheten för krona båda gångerna.</div><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram för två myntkast med två luckor att fylla i\"><title>Träddiagram för två myntkast med två luckor att fylla i</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"85.0\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"38.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"134.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"276.9\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"230.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"234.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"258.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,25</text><rect x=\"326.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"133.9\" y=\"63.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"144.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">0,5</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,5</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,5</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">0,5</text><rect x=\"338.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"348.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> Multiplicera längs grenarna krona–krona: \\(0{,}5\\cdot0{,}5=\\)<strong>0,25</strong></p></div></div>",
-        "ledtrad": "<p>Dela upp försöket i steg. Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[P(\\text{krona, krona})=0{,}5\\cdot0{,}5=0{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,25</p></div>",
+        "ledtrad": "<p>Följ vägen krona–krona och multiplicera.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Ett mynt singlas två gånger. Träddiagrammet visar utfallen.</p><div class=\"spel-en-del\">Bestäm sannolikheten för minst en krona.</div><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"284\" viewBox=\"0 0 420 284\" role=\"img\" aria-label=\"Träddiagram för två myntkast med två luckor att fylla i\"><title>Träddiagram för två myntkast med två luckor att fylla i</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"176.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"85.0\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"38.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"134.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"276.9\" y=\"110.0\" width=\"58.1\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"230.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">krona</text><rect x=\"234.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"258.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#4b4560\">0,25</text><rect x=\"326.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">klave</text><rect x=\"133.9\" y=\"63.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"144.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text><rect x=\"45.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"63.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">0,5</text><rect x=\"146.0\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"164.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,5</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">0,5</text><rect x=\"237.8\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"255.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">0,5</text><rect x=\"338.0\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"348.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">?</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> De grenar som ger minst en krona är krona-krona, krona-klave och klave-krona: \\(0{,}25+0{,}25+0{,}25=\\)<strong>0,75</strong>. Enklare: \\(1-P(\\text{ingen krona})=1-0{,}25=0{,}75\\)</p></div></div>",
-        "ledtrad": "<p>Dela upp försöket i steg. Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen krona: klave båda gångerna</p><div class=\"facit-matte\">\\[P(\\text{klave, klave})=0{,}5\\cdot0{,}5=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}25=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,75</p></div>",
+        "ledtrad": "<p>Det finns bara en väg utan krona. Vilken?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -103615,7 +103649,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.158",
@@ -103698,7 +103733,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>I en klass med 40 elever har 32 rätt på uppgift 1, 20 rätt på både 1 och 2 och 8 rätt på alla tre. Ingen har rätt på en senare uppgift utan att också ha rätt på de tidigare.</p><p>Hur stor är sannolikheten att en slumpmässigt vald elev har exakt ett eller exakt två rätt?</p>",
     "kgInstruktion": "Svara i procent.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li><li><p>Exakt ett: 12.</p></li><li><p>Exakt två: 12.</p></li><li><p>Totalt 24 av 40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>60 %</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rätten kommer i ordning, så grupperna kan räknas ut med subtraktion</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{exakt ett rätt}:\\ 32-20=12\\\\&\\text{exakt två rätt}:\\ 20-8=12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P=\\frac{12+12}{40}=\\frac{24}{40}=60\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\,\\%\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -103716,7 +103751,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.161",
@@ -103730,7 +103766,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett rättvist mynt kastas tre gånger. Bestäm sannolikheten att få krona alla tre gångerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li><li><p>\\((\\frac{1}{2})^3=\\)<strong>\\(\\frac{1}{8}=12{,}5\\%\\)</strong></p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krona i ett kast</p><div class=\"facit-matte\">\\[P(\\text{krona})=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac12\\cdot\\frac12\\cdot\\frac12=\\frac18=12{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{8}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": false,
@@ -103748,7 +103784,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.162",
@@ -103795,7 +103833,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "3/5/3",
     "t": "<p>En spelare träffar ett mål med sannolikheten 0,12 per kast. Kasten är oberoende av varandra. En spelomgång fortsätter tills första träffen. Varje kast kostar 1 poäng och en träff ger 5 poäng.</p><p>a) Bestäm sannolikheten för träff på första kastet.<br>b) Bestäm sannolikheten att den första träffen kommer på tredje kastet.<br>c) Hur stor blir nettovinsten om den första träffen kommer på fjärde kastet?<br>d) Hur stor är sannolikheten att spelaren går med vinst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(0{,}12\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Två missar och sedan träff:</p><div class=\"facit-matte\">\\[0{,}88^2\\cdot0{,}12=0{,}092928\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fyra kast kostar 4 poäng och träffen ger 5, så nettovinsten är \\(5-4=1\\) poäng.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Spelaren går plus om första träffen kommer senast på kast 4.</p></li><li><p>Komplementet är fyra missar: \\(1-0{,}88^4\\approx0{,}4003\\).</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Träff på första kastet är ett enda steg</p><div class=\"facit-matte\">\\[P(\\text{träff})=0{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,12</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Miss, miss och sedan träff</p><div class=\"facit-matte\">\\[0{,}88\\cdot0{,}88\\cdot0{,}12=0{,}092928\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,092928</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra kast kostar 4 poäng, träffen ger 5</p><div class=\"facit-matte\">\\[5-4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 poäng</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinst om första träffen kommer senast på fjärde kastet</p><p>Vid femte kastet är kostnaden 5 poäng, lika mycket som vinsten.</p></li><li><p class=\"facit-rubrik\">Ingen träff på fyra kast: \\(P=0{,}88^4\\)</p><div class=\"facit-matte\">\\[1-0{,}88^4\\approx1-0{,}5997=0{,}4003\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}4003\\)</p></div></div></div></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -103825,39 +103863,39 @@ window.BANKMA1 = [
       "d)"
     ],
     "svarFormat": [
+      "sannolikhet",
+      "sannolikhet",
       "numeriskt",
-      "numeriskt",
-      "numeriskt",
-      "numeriskt"
+      "sannolikhet"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
         "t": "<p>En spelare träffar ett mål med sannolikheten 0,12 per kast. En spelomgång fortsätter tills första träffen. Varje kast kostar 1 poäng och en träff ger 5 poäng.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att spelaren träffar på första kastet?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 0,12.</p></div></div>",
-        "ledtrad": "<p>Dela upp försöket i steg. Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Träff på första kastet är ett enda steg</p><div class=\"facit-matte\">\\[P(\\text{träff})=0{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,12</p></div>",
+        "ledtrad": "<p>Sannolikheten står i uppgiften.</p>",
         "niva": "A"
       },
       {
         "etikett": "b",
         "t": "<p>En spelare träffar ett mål med sannolikheten 0,12 per kast. En spelomgång fortsätter tills första träffen. Varje kast kostar 1 poäng och en träff ger 5 poäng.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att den första träffen kommer på tredje kastet?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}88^2\\cdot0{,}12=0{,}092928\\).</p></div></div>",
-        "ledtrad": "<p>Dela upp försöket i steg. Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Miss, miss och sedan träff</p><div class=\"facit-matte\">\\[0{,}88\\cdot0{,}88\\cdot0{,}12=0{,}092928\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,092928</p></div>",
+        "ledtrad": "<p>Den första träffen på tredje kastet betyder två missar först.</p>",
         "niva": "A"
       },
       {
         "etikett": "c",
         "t": "<p>En spelare träffar ett mål med sannolikheten 0,12 per kast. En spelomgång fortsätter tills första träffen. Varje kast kostar 1 poäng och en träff ger 5 poäng.</p><div class=\"spel-en-del\">Hur stor blir nettovinsten om den första träffen kommer på fjärde kastet?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> Fyra kast kostar 4 poäng och träffen ger 5 poäng, så nettovinsten blir \\(5-4=1\\) poäng.</p></div></div>",
-        "ledtrad": "<p>Dela upp försöket i steg. Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra kast kostar 4 poäng, träffen ger 5</p><div class=\"facit-matte\">\\[5-4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 poäng</p></div>",
+        "ledtrad": "<p>Hur mycket har fyra kast kostat?</p>",
         "niva": "A"
       },
       {
         "etikett": "d",
         "t": "<p>En spelare träffar ett mål med sannolikheten 0,12 per kast. En spelomgång fortsätter tills första träffen. Varje kast kostar 1 poäng och en träff ger 5 poäng.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att spelaren går med vinst?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Dela upp försöket i steg.</p></li><li><p>Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> Plus fås om träff sker inom fyra kast: \\(1-0{,}88^4\\approx\\)<strong>0,4003</strong>.</p></div></div>",
-        "ledtrad": "<p>Dela upp försöket i steg. Multiplicera sannolikheter längs samma väg och addera sannolikheterna för olika vägar som leder till det önskade resultatet.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinst om första träffen kommer senast på fjärde kastet</p><p>Vid femte kastet är kostnaden 5 poäng, lika mycket som vinsten.</p></li><li><p class=\"facit-rubrik\">Ingen träff på fyra kast: \\(P=0{,}88^4\\)</p><div class=\"facit-matte\">\\[1-0{,}88^4\\approx1-0{,}5997=0{,}4003\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\approx0{,}4003\\)</p></div>",
+        "ledtrad": "<p>Vilket är det sista kast där en träff fortfarande ger vinst? Räkna motsatsen.</p>",
         "niva": "A"
       }
     ],
@@ -103867,7 +103905,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.164",
@@ -104041,14 +104080,14 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett lotteri har 400 lotter numrerade 1–400. En lott vinner om numret slutar på 7. Du köper fem olika lotter utan återläggning.</p><p>Bestäm sannolikheten att minst en av lotterna vinner.</p>",
-    "kgInstruktion": "Svara i procent och avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Det finns 40 vinstlotter och 360 nitlotter.</p></li><li><p>Komplementet är fem nitlotter:</p><div class=\"facit-matte\">\\[P(\\text{ingen vinst})=\\frac{360}{400}\\cdot\\frac{359}{399}\\cdot\\frac{358}{398}\\cdot\\frac{357}{397}\\cdot\\frac{356}{396}\\approx0{,}58884\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(P(\\text{minst en})=1-0{,}58884\\approx41{,}1\\%\\)</strong></p></div></div>",
+    "kgInstruktion": "Svara i procent.",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Var tionde lott vinner</p><p>Numren 7, 17, 27, … 397 vinner: 40 vinstlotter och 360 nitlotter.</p></li><li><p class=\"facit-rubrik\">Ingen vinst: fem nitlotter, antalet minskar för varje lott</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{ingen vinst})\\\\&=\\frac{360}{400}\\cdot\\frac{359}{399}\\cdot\\frac{358}{398}\\cdot\\frac{357}{397}\\cdot\\frac{356}{396}\\\\&\\approx0{,}5888\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}5888\\approx0{,}411=41{,}1\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka \\(41{,}1\\,\\%\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 41.1,
-    "tolerans": 0.1,
+    "rättSvar": 41.1161,
+    "tolerans": 0.006,
     "självrättning": true,
     "formaga": [
       "problemlösning",
@@ -104061,7 +104100,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Sannolikhet i flera steg"
     ],
-    "svarFormat": "procent"
+    "svarFormat": "procent",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.171",
@@ -104074,26 +104114,27 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>25 elever svarar slumpmässigt på sex flervalsfrågor. Varje fråga har fem svarsalternativ och exakt ett är rätt. Ungefär hur många elever kan man förvänta sig får minst ett rätt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> För en elev är</p><div class=\"facit-matte\">\\[P(\\text{minst ett rätt})=1-(\\frac{4}{5})^6\\approx0{,}7379\\].</div></div></li><li><div class=\"facit-matte\">\\[25\\cdot0{,}7379\\approx18{,}4\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Ungefär 18 elever.</strong></p></div></div>",
+    "t": "<p>200 personer köper var sin skraplott med tre rutor. Varje ruta ger vinst med sannolikheten 0,1, oberoende av de andra rutorna. Ungefär hur många av personerna kan man förvänta sig vinner på minst en ruta?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen vinst på en lott: alla tre rutor är nitar</p><div class=\"facit-matte\">\\[P(\\text{tre nitar})=0{,}9^3=0{,}729\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-0{,}729=0{,}271\\]</div></li><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal}\\)</p><div class=\"facit-matte\">\\[200\\cdot0{,}271=54{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 54 personer</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "18",
+    "rättSvar": "54",
     "tolerans": 1,
     "självrättning": true,
     "formaga": [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>För en elev: räkna först sannolikheten för minst ett rätt som komplement till sex fel. Multiplicera sedan med 25 och avrunda till ett helt antal elever.</p>",
+    "ledtrad": "<p>Räkna först sannolikheten att en lott inte ger någon vinst alls.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.172",
@@ -107314,7 +107355,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hugo ska till en stuga och väljer på måfå en av två vägar. Bara den ena vägen leder rätt. Vid stugan tar han på måfå en av tre nycklar, och bara en av dem passar. Hur stor är sannolikheten att han både väljer rätt väg och tar rätt nyckel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Både rätt väg och ett lyckat försök krävs.</p></li><li><p>Sannolikheten längs den vägen är</p></li><li><div class=\"facit-matte\">\\[\\frac12\\cdot\\frac13=\\frac16\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: \\(1/6\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vägvalet: en av två vägar är rätt</p><div class=\"facit-matte\">\\[P(\\text{rätt väg})=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Nyckeln: en av tre nycklar passar</p><div class=\"facit-matte\">\\[P(\\text{rätt nyckel})=\\frac13\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac12\\cdot\\frac13=\\frac16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{6}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -107325,14 +107366,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "ledtrad": "<p>Båda stegen måste lyckas, så följ samma väg genom försöket och multiplicera de två sannolikheterna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.263",
@@ -107346,7 +107388,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett lag vinner första matchen med sannolikheten \\(\\frac35\\) och den andra med sannolikheten \\(\\frac23\\). Matcherna antas oberoende. Vilket uttryck ger sannolikheten att laget vinner båda matcherna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För att laget ska vinna <strong>båda</strong> matcherna måste de två vinsterna inträffa på samma väg.</p></li><li><p>Vid oberoende matcher multipliceras sannolikheterna:</p><div class=\"facit-matte\">\\[\\frac35\\cdot\\frac23=\\frac25\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: \\(\\frac35\\cdot\\frac23\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda matcherna ska vinnas: en enda väg i trädet</p><p>Vinst i första och vinst i andra matchen.</p></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac35\\cdot\\frac23=\\frac6{15}=\\frac25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac35\\cdot\\frac23\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -107364,7 +107406,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Sannolikhet i flera steg"
     ],
-    "alternativ": [{"txt": "\\(\\frac35+\\frac23\\)", "ratt": false, "kommentar": "Båda matcherna ska vinnas, så sannolikheterna ska multipliceras."}, {"txt": "\\(1-\\frac35\\cdot\\frac23\\)", "ratt": false, "kommentar": "Det är sannolikheten att laget inte vinner båda."}, {"txt": "\\(\\frac35\\cdot\\frac13+\\frac25\\cdot\\frac23\\)", "ratt": false, "kommentar": "Det är sannolikheten att laget vinner exakt en match."}, {"txt": "\\(\\frac35\\cdot\\frac23\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(\\frac35+\\frac23\\)",
+        "ratt": false,
+        "kommentar": "Båda matcherna ska vinnas, så sannolikheterna ska multipliceras."
+      },
+      {
+        "txt": "\\(1-\\frac35\\cdot\\frac23\\)",
+        "ratt": false,
+        "kommentar": "Det är sannolikheten att laget inte vinner båda."
+      },
+      {
+        "txt": "\\(\\frac35\\cdot\\frac13+\\frac25\\cdot\\frac23\\)",
+        "ratt": false,
+        "kommentar": "Det är sannolikheten att laget vinner exakt en match."
+      },
+      {
+        "txt": "\\(\\frac35\\cdot\\frac23\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.264",
@@ -107378,7 +107441,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En robot ska utföra två moment som lyckas eller misslyckas oberoende av varandra. Sannolikheten att det första momentet lyckas är \\(\\frac47\\), och sannolikheten att båda lyckas är \\(\\frac27\\). Hur stor är sannolikheten att det andra momentet lyckas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt sannolikheten i steg 2 vara \\(p\\).</p></li><li><p>Då</p></li><li><p>\\(\\frac47p=\\frac27\\), vilket ger \\(p=\\frac12\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(1/2\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><p>Kalla sannolikheten att det andra momentet lyckas \\(p\\).</p><div class=\"facit-matte\">\\[\\frac47\\cdot p=\\frac27\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(\\frac47\\)</p><div class=\"facit-matte\">\\[p=\\frac27\\cdot\\frac74=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{2}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -107390,14 +107453,15 @@ window.BANKMA1 = [
       "problemlösning",
       "begrepp"
     ],
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "ledtrad": "<p>Den givna sannolikheten för båda stegen är produkten av sannolikheterna för steg 1 och steg 2.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.265",
@@ -107411,7 +107475,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En maskin godkänner en detalj med sannolikheten \\(\\frac25\\). Om den godkänns klarar detaljen nästa test med sannolikheten \\(\\frac34\\). Ella räknar \\(\\frac25+\\frac34\\). Vilken bedömning är bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Detaljen måste först godkännas och sedan klara testet.</p></li><li><p>Därför multipliceras sannolikheterna längs samma väg:</p><div class=\"facit-matte\">\\[\\frac25\\cdot\\frac34=\\frac3{10}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: Metoden är fel, eftersom båda stegen måste inträffa längs samma väg och sannolikheterna därför multipliceras.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda stegen ska ske, ett i taget</p><p>Detaljen ska först godkännas och sedan klara testet. Det är en väg, inte två alternativ.</p></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac25\\cdot\\frac34=\\frac6{20}=\\frac3{10}\\]</div><p>Ellas summa \\(\\frac25+\\frac34\\) är större än 1 och kan inte vara en sannolikhet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Metoden är fel, eftersom båda stegen måste inträffa längs samma väg och sannolikheterna därför multipliceras.</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -107430,7 +107494,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Sannolikhet i flera steg"
     ],
-    "alternativ": [{"txt": "Metoden är rätt, eftersom sannolikheter i flera steg alltid adderas.", "ratt": false, "kommentar": "Båda stegen ska inträffa, så sannolikheterna ska multipliceras."}, {"txt": "Metoden är fel, eftersom sannolikheten i steg 2 ska subtraheras från sannolikheten i steg 1.", "ratt": false, "kommentar": "Sannolikheterna ska multipliceras, inte subtraheras."}, {"txt": "Metoden är fel, eftersom båda stegen måste inträffa längs samma väg och sannolikheterna därför multipliceras.", "ratt": true}, {"txt": "Metoden är rätt, eftersom ”om den godkänns” gör händelserna ömsesidigt uteslutande.", "ratt": false, "kommentar": "Händelserna sker efter varandra. Båda ska inträffa, så de ska multipliceras."}]
+    "alternativ": [
+      {
+        "txt": "Metoden är rätt, eftersom sannolikheter i flera steg alltid adderas.",
+        "ratt": false,
+        "kommentar": "Båda stegen ska inträffa, så sannolikheterna ska multipliceras."
+      },
+      {
+        "txt": "Metoden är fel, eftersom sannolikheten i steg 2 ska subtraheras från sannolikheten i steg 1.",
+        "ratt": false,
+        "kommentar": "Sannolikheterna ska multipliceras, inte subtraheras."
+      },
+      {
+        "txt": "Metoden är fel, eftersom båda stegen måste inträffa längs samma väg och sannolikheterna därför multipliceras.",
+        "ratt": true
+      },
+      {
+        "txt": "Metoden är rätt, eftersom ”om den godkänns” gör händelserna ömsesidigt uteslutande.",
+        "ratt": false,
+        "kommentar": "Händelserna sker efter varandra. Båda ska inträffa, så de ska multipliceras."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.266",
@@ -107444,7 +107529,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Två oberoende kontroller klaras med sannolikheterna \\(\\frac56\\) respektive \\(\\frac45\\).</p><p>a) Bestäm sannolikheten att båda kontrollerna klaras.<br>b) Bestäm sannolikheten att minst en av kontrollerna klaras.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda klaras:</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[\\frac56\\cdot\\frac45=\\frac23\\].</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet är att båda misslyckas:</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[1-\\frac16\\cdot\\frac15=1-\\frac1{30}=\\frac{29}{30}\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(2/3\\) &nbsp; b) \\(29/30\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac56\\cdot\\frac45=\\frac{20}{30}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{3}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen klaras: båda misslyckas</p><div class=\"facit-matte\">\\[P(\\text{ingen})=\\frac16\\cdot\\frac15=\\frac1{30}\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac1{30}=\\frac{29}{30}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{29}{30}\\)</p></div></div></div></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -107463,8 +107548,8 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": [
-      "bråk",
-      "bråk"
+      "sannolikhet",
+      "sannolikhet"
     ],
     "ledtrad": "<p>I a) följer du vägen där båda klaras. I b) är komplementet att ingen kontroll klaras.</p>",
     "traningsniva": 2,
@@ -107480,27 +107565,28 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Två oberoende kontroller klaras med sannolikheterna \\(\\frac56\\) respektive \\(\\frac45\\).</p><p>Bestäm sannolikheten att båda kontrollerna klaras.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda klaras:</p><div class=\"facit-matte\">\\[\\frac56\\cdot\\frac45=\\frac23\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac56\\cdot\\frac45=\\frac{20}{30}=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{3}\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I a) följer du vägen där båda klaras. I b) är komplementet att ingen kontroll klaras.</p>",
+        "ledtrad": "<p>Båda kontrollerna ska klaras. Följ den vägen i trädet.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Två oberoende kontroller klaras med sannolikheterna \\(\\frac56\\) respektive \\(\\frac45\\).</p><p>Bestäm sannolikheten att minst en av kontrollerna klaras.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet är att båda misslyckas:</p><div class=\"facit-matte\">\\[1-\\frac16\\cdot\\frac15=1-\\frac1{30}=\\frac{29}{30}\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen klaras: båda misslyckas</p><div class=\"facit-matte\">\\[P(\\text{ingen})=\\frac16\\cdot\\frac15=\\frac1{30}\\]</div></li><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><div class=\"facit-matte\">\\[1-\\frac1{30}=\\frac{29}{30}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{29}{30}\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I a) följer du vägen där båda klaras. I b) är komplementet att ingen kontroll klaras.</p>",
+        "ledtrad": "<p>Motsatsen till minst en är att ingen kontroll klaras.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.267",
@@ -107514,7 +107600,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Två oberoende händelser A och B har sannolikheterna \\(P(A)=\\frac38\\) och \\(P(B)=\\frac25\\). Bestäm sannolikheten att exakt en av händelserna inträffar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt en kan ske på två sätt:</p><div class=\"facit-matte\">\\[P(A\\cap B^c)=\\frac38\\cdot\\frac35=\\frac9{40}\\]</div></li><li><div class=\"facit-matte\">\\[P(A^c\\cap B)=\\frac58\\cdot\\frac25=\\frac{10}{40}\\]</div></li><li><p>Summan är \\(\\frac{19}{40}\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(19/40\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en: A men inte B, eller B men inte A</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(A\\text{, inte }B)=\\frac38\\cdot\\frac35=\\frac9{40}\\\\&P(\\text{inte }A\\text{, }B)=\\frac58\\cdot\\frac25=\\frac{10}{40}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för vägarna som ger händelsen</p><div class=\"facit-matte\">\\[\\frac9{40}+\\frac{10}{40}=\\frac{19}{40}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{19}{40}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -107526,14 +107612,15 @@ window.BANKMA1 = [
       "problemlösning",
       "begrepp"
     ],
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "ledtrad": "<p>Skriv de två skilda fallen A men inte B, respektive B men inte A.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.268",
@@ -107547,7 +107634,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En produkt klarar två oberoende tester med sannolikheterna 0,70 respektive 0,90.</p><p>Bestäm sannolikheten att produkten klarar <strong>exakt ett</strong> av testerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt ett test kan klaras som klarar–missar eller missar–klarar:</p><div class=\"facit-matte\">\\[0{,}70\\cdot0{,}10+0{,}30\\cdot0{,}90=0{,}07+0{,}27=0{,}34\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 0,34.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt ett: klarar första men inte andra, eller tvärtom</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{K, M})=0{,}70\\cdot0{,}10=0{,}07\\\\&P(\\text{M, K})=0{,}30\\cdot0{,}90=0{,}27\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för vägarna som ger händelsen</p><div class=\"facit-matte\">\\[0{,}07+0{,}27=0{,}34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,34</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -107559,14 +107646,15 @@ window.BANKMA1 = [
       "problemlösning",
       "begrepp"
     ],
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "ledtrad": "<p>”Exakt ett” består av två olika vägar. Ta med båda.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.269",
@@ -107580,7 +107668,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Sannolikheten att klara det första provet i en uttagning är \\(\\frac14\\). Bara den som klarar det första provet får göra det andra. Sannolikheten att klara båda proven är \\(\\frac16\\). Hur stor är sannolikheten att den som har klarat det första provet också klarar det andra?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt den sökta villkorade sannolikheten vara \\(p\\).</p></li><li><p>Då gäller</p></li><li><div class=\"facit-matte\">\\[\\frac14\\cdot p=\\frac16\\].</div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[p=\\frac{1/6}{1/4}=\\frac23\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: \\(2/3\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><p>Kalla sannolikheten att klara det andra provet \\(p\\).</p><div class=\"facit-matte\">\\[\\frac14\\cdot p=\\frac16\\]</div></li><li><p class=\"facit-rubrik\">Dela båda leden med \\(\\frac14\\)</p><div class=\"facit-matte\">\\[p=\\frac16\\cdot\\frac41=\\frac46=\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{2}{3}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -107592,14 +107680,15 @@ window.BANKMA1 = [
       "problemlösning",
       "begrepp"
     ],
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "ledtrad": "<p>Produkten av sannolikheten för steg 1 och den villkorade sannolikheten för steg 2 är (1/6).</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.270",
@@ -107776,7 +107865,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du kastar ett mynt och därefter en vanlig sexsidig tärning. Hur många möjliga ordnade utfall finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Myntet har 2 utfall och tärningen 6.</p></li><li><div class=\"facit-berakning\"><p>Multiplikationsprincipen ger</p><div class=\"facit-matte\">\\[2\\cdot6=12\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>12</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>Myntet ger 2 utfall, och till vart och ett kan tärningen ge 6.</p><div class=\"facit-matte\">\\[2\\cdot6=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -107795,7 +107884,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.276",
@@ -107809,7 +107899,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kod består av en bokstav vald bland A, B, C och därefter två siffror där varje siffra kan vara 0–9. Upprepning är tillåten. Hur många koder finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Det finns 3 val för bokstaven och 10 val för vardera siffran:</p><div class=\"facit-matte\">\\[3\\cdot10\\cdot10=300\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>300</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>3 val för bokstaven och 10 val för vardera siffran.</p><div class=\"facit-matte\">\\[3\\cdot10\\cdot10=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -107828,7 +107918,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.277",
@@ -107842,7 +107933,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En meny består av 4 huvudrätter, 3 drycker och 2 desserter. Hur många olika kompletta menyer kan väljas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>En komplett meny har en huvudrätt, en dryck och en dessert.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -107861,7 +107952,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.278",
@@ -107875,7 +107967,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tre trafikljus kan oberoende visa rött, gult eller grönt. Hur många olika ordnade kombinationer av färger finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[3\\cdot3\\cdot3=3^3=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>Varje ljus har 3 färger, och ljusen är olika platser i ordningen.</p><div class=\"facit-matte\">\\[3\\cdot3\\cdot3=3^3=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -107894,7 +107986,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.279",
@@ -107908,7 +108001,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tvåsiffrig kod byggs av siffrorna 1, 2, 3, 4 och 5 utan att samma siffra får användas två gånger. Hur många koder finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><p>Andra siffran får inte vara samma som den första, så 4 val återstår.</p><div class=\"facit-matte\">\\[5\\cdot4=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>Första siffran har 5 val. Den får inte upprepas, så andra siffran har 4 val.</p><div class=\"facit-matte\">\\[5\\cdot4=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -107927,7 +108020,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.280",
@@ -110414,7 +110508,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du har 3 tröjor och 4 par byxor. På hur många sätt kan du kombinera en tröja med ett par byxor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>Varje tröja kan kombineras med alla 4 par byxor.</p><div class=\"facit-matte\">\\[3\\cdot4=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -110426,13 +110520,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många val finns i varje steg? Varje val kan kombineras med alla val i nästa steg.</p>",
+    "ledtrad": "<p>Tänk dig att du väljer tröja först. Hur många byxor kan varje tröja paras med?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.465",
@@ -110445,8 +110540,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En restaurang har 3 förrätter, 5 huvudrätter och 2 efterrätter. Hur många olika trerättersmiddagar kan man välja?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplikationsprincipen: multiplicera antalet val i varje steg.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[3\\cdot 5\\cdot 2=30\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>30</strong></p></div></div>",
+    "t": "<p>I en glassbar kan du välja mellan 3 sorters strut, 5 glassmaker och 2 toppingar. Hur många olika glassar med en strut, en smak och en topping kan du beställa?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>Du väljer en strut, en smak och en topping.</p><div class=\"facit-matte\">\\[3\\cdot5\\cdot2=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -110458,13 +110553,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många val finns i varje steg? Varje val kan kombineras med alla val i nästa steg.</p>",
+    "ledtrad": "<p>Hur många val finns för struten, smaken och toppingen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.466",
@@ -110477,8 +110573,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kod består av tre siffror, 0–9. Siffror får upprepas. Hur många koder finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplikationsprincipen: multiplicera antalet val i varje steg.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[10\\cdot 10\\cdot 10=1\\,000\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>1000</strong></p></div></div>",
+    "t": "<p>Ett cykellås har tre hjul med siffrorna 0–9. Hur många olika koder kan låset ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>Vart och ett av de tre hjulen kan stå på 10 siffror.</p><div class=\"facit-matte\">\\[10\\cdot10\\cdot10=1\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 000</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -110490,13 +110586,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många val finns i varje steg? Varje val kan kombineras med alla val i nästa steg.</p>",
+    "ledtrad": "<p>Hur många lägen har varje hjul? Alla hjul vrids oberoende av varandra.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.467",
@@ -110510,7 +110607,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En PIN-kod har fyra siffror, 0–9, och siffror får upprepas. Hur många PIN-koder finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplikationsprincipen: multiplicera antalet val i varje steg.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[10^{4}=10\\,000\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>10 000</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>Var och en av de fyra platserna har 10 val.</p><div class=\"facit-matte\">\\[10\\cdot10\\cdot10\\cdot10=10^4=10\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 000</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -110522,13 +110619,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många val finns i varje steg? Varje val kan kombineras med alla val i nästa steg.</p>",
+    "ledtrad": "<p>Fyra platser med tio val på varje. Skriv produkten som en potens.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.468",
@@ -110542,7 +110640,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En registreringsskylt i ett spel består av en bokstav (26 möjliga) följd av en siffra (0–9). Hur många skyltar finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplikationsprincipen: multiplicera antalet val i varje steg.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[26\\cdot 10=260\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>260</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>26 val för bokstaven och 10 för siffran.</p><div class=\"facit-matte\">\\[26\\cdot10=260\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 260</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -110554,13 +110652,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många val finns i varje steg? Varje val kan kombineras med alla val i nästa steg.</p>",
+    "ledtrad": "<p>Varje bokstav kan följas av vilken siffra som helst.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.469",
@@ -110574,8 +110673,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett mynt kastas två gånger. Hur stor är sannolikheten att det först blir krona och sedan klave?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac12\\cdot\\frac12=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac14\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ordningen är bestämd: krona i första kastet, klave i andra</p><p>Det är en enda väg i trädet.</p></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac12\\cdot\\frac12=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{4}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": false,
@@ -110586,14 +110684,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Multiplicera sannolikheterna längs vägen i ett träddiagram.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur stor är sannolikheten för krona i första kastet? Och för klave i det andra?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.470",
@@ -110607,7 +110706,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Elin går till skolan med sannolikheten 0,7 och cyklar annars. Om hon går kommer hon för sent med sannolikheten 0,1. Om hon cyklar kommer hon för sent med sannolikheten 0,05.</p><p>Hur stor är sannolikheten att hon kommer för sent?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Gren går:</p><div class=\"facit-matte\">\\[0{,}7\\cdot 0{,}1=0{,}07\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Gren cyklar:</p><div class=\"facit-matte\">\\[0{,}3\\cdot 0{,}05=0{,}015\\]</div></div></li><li><p>Addera grenarna: 0,085.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>0,085</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg 1: går och kommer för sent</p><div class=\"facit-matte\">\\[0{,}7\\cdot0{,}1=0{,}07\\]</div></li><li><p class=\"facit-rubrik\">Väg 2: cyklar och kommer för sent</p><div class=\"facit-matte\">\\[0{,}3\\cdot0{,}05=0{,}015\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för vägarna som ger händelsen</p><div class=\"facit-matte\">\\[0{,}07+0{,}015=0{,}085\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,085</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -110619,13 +110718,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Rita ett träddiagram. Multiplicera längs varje gren och addera de grenar som ger det sökta resultatet.</p>",
+    "ledtrad": "<p>Hon kan komma för sent på två sätt: när hon går eller när hon cyklar. Hur ofta cyklar hon?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.471",
@@ -110639,7 +110739,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En butik får 40 % av sina varor från leverantör A och resten från B. Av A:s varor är 25 % skadade vid leverans och av B:s 10 %.</p><p>Hur stor är sannolikheten att en slumpvis vald vara är skadad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Gren A:</p><div class=\"facit-matte\">\\[0{,}4\\cdot 0{,}25=0{,}1\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Gren B:</p><div class=\"facit-matte\">\\[0{,}6\\cdot 0{,}1=0{,}06\\]</div></div></li><li><p>Addera grenarna: 0,16.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>0,16</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg 1: från A och skadad</p><div class=\"facit-matte\">\\[0{,}4\\cdot0{,}25=0{,}10\\]</div></li><li><p class=\"facit-rubrik\">Väg 2: från B och skadad</p><div class=\"facit-matte\">\\[0{,}6\\cdot0{,}10=0{,}06\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för vägarna som ger händelsen</p><div class=\"facit-matte\">\\[0{,}10+0{,}06=0{,}16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,16</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -110651,13 +110751,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Rita ett träddiagram. Multiplicera längs varje gren och addera de grenar som ger det sökta resultatet.</p>",
+    "ledtrad": "<p>Rita ett träd med leverantören först och skadad eller hel sedan. Hur stor andel kommer från B?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.472",
@@ -110671,7 +110772,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En fotbollsmatch spelas hemma med sannolikheten 0,5. Laget vinner hemma med sannolikheten 0,8 och borta med sannolikheten 0,3.</p><p>Hur stor är sannolikheten att laget vinner?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Gren hemma:</p><div class=\"facit-matte\">\\[0{,}5\\cdot 0{,}8=0{,}4\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Gren borta:</p><div class=\"facit-matte\">\\[0{,}5\\cdot 0{,}3=0{,}15\\]</div></div></li><li><p>Addera grenarna: 0,55.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>0,55</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väg 1: hemmamatch och vinst</p><div class=\"facit-matte\">\\[0{,}5\\cdot0{,}8=0{,}40\\]</div></li><li><p class=\"facit-rubrik\">Väg 2: bortamatch och vinst</p><div class=\"facit-matte\">\\[0{,}5\\cdot0{,}3=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för vägarna som ger händelsen</p><div class=\"facit-matte\">\\[0{,}40+0{,}15=0{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,55</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -110683,13 +110784,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Rita ett träddiagram. Multiplicera längs varje gren och addera de grenar som ger det sökta resultatet.</p>",
+    "ledtrad": "<p>Laget kan vinna både hemma och borta. Räkna varje väg för sig.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.473",
@@ -110703,8 +110805,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två tärningar kastas. Hur stor är sannolikheten att summan blir 7?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kombinationerna (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) ger 6 av 36 utfall.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{6}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två tärningar ger 6 · 6 = 36 lika sannolika utfall</p><p>Summan 7 fås med (1, 6), (2, 5), (3, 4), (4, 3), (5, 2) och (6, 1).</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P=\\frac6{36}=\\frac16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{6}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -110715,14 +110816,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många lika sannolika utfall finns totalt? Räkna de gynnsamma systematiskt, till exempel i en tabell.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur många av de 36 utfallen har summan 7? Börja med att första tärningen visar 1.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.474",
@@ -110735,9 +110837,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två tärningar kastas. Hur stor är sannolikheten att summan blir 10?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\frac{\\text{antal gynnsamma utfall}}{\\text{antal möjliga utfall}}\\)</p><p>Summan 10 fås med (4, 6), (5, 5) och (6, 4) av 36 lika möjliga utfall.</p><div class=\"facit-matte\">\\[\\frac{3}{36}=\\frac1{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{12}\\)</p></div>",
+    "t": "<p>I ett brädspel står din pjäs tio rutor från mål. Du kastar två tärningar och flyttar summan. Hur stor är sannolikheten att du hamnar exakt i mål på nästa kast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två tärningar ger 36 lika sannolika utfall</p><p>Exakt i mål betyder summan 10. Den fås med (4, 6), (5, 5) och (6, 4).</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P=\\frac3{36}=\\frac1{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{12}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -110748,14 +110849,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många lika sannolika utfall finns totalt? Räkna de gynnsamma systematiskt, till exempel i en tabell.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Summan 10 kräver stora tal. Vilka par ger 10?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.475",
@@ -110769,8 +110871,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två tärningar kastas. Hur stor är sannolikheten att produkten blir ett jämnt tal?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Produkten är udda bara om båda är udda: 3 · 3 = 9 utfall.</p></li><li><p>36 − 9 = 27 utfall ger jämn produkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{3}{4}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Produkten är udda bara om båda talen är udda</p><div class=\"facit-matte\">\\[3\\cdot3=9\\text{ utfall}\\]</div></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{jämn produkt})\\\\&=\\frac{36-9}{36}=\\frac{27}{36}=\\frac34\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{3}{4}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": true,
@@ -110781,14 +110882,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många lika sannolika utfall finns totalt? Räkna de gynnsamma systematiskt, till exempel i en tabell.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>När blir en produkt udda? Räkna de utfallen och dra bort dem.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.476",
@@ -110802,8 +110904,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett prov har tre frågor med fyra svarsalternativ var, varav ett rätt. Du gissar på alla. Hur stor är sannolikheten att alla svar blir rätt?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac14\\cdot\\frac14\\cdot\\frac14=\\frac1{64}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{64}\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rätt gissning på en fråga</p><div class=\"facit-matte\">\\[P(\\text{rätt})=\\frac14\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera längs vägen: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac14\\cdot\\frac14\\cdot\\frac14=\\frac1{64}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{64}\\)</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "geogebra": false,
     "miniräknare": false,
@@ -110814,14 +110915,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Hur många lika sannolika utfall finns totalt? Räkna de gynnsamma systematiskt, till exempel i en tabell.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Gissningarna påverkar inte varandra. Hur stor är chansen att gissa rätt på en fråga?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Sannolikhet i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.477",
@@ -110835,7 +110937,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På hur många sätt kan fyra personer ställa sig i en kö?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första platsen: 4 val, andra: 3, tredje: 2, fjärde: 1.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[4\\cdot 3\\cdot 2\\cdot 1=24\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>24</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>Första platsen: 4 val. Den personen är upptagen, så andra platsen har 3 val, sedan 2 och 1.</p><div class=\"facit-matte\">\\[4\\cdot3\\cdot2\\cdot1=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": false,
@@ -110847,13 +110949,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många val finns i varje steg? Minskar antalet val för varje steg?</p>",
+    "ledtrad": "<p>Hur många kan stå först? Hur många är kvar till andra platsen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.478",
@@ -110867,7 +110970,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett lösenord består av två bokstäver från A–Z (26 bokstäver). Bokstäver får upprepas. Hur många lösenord finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: multiplicera antalet val i varje steg</p><div class=\"facit-matte\">\\[26\\cdot26=676\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 676</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen: antal sätt \\(=n_1\\cdot n_2\\cdot\\ldots\\)</p><p>Bokstäver får upprepas, så båda platserna har 26 val.</p><div class=\"facit-matte\">\\[26\\cdot26=676\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 676</p></div>",
     "familj": "Antal utfall i flera steg",
     "geogebra": false,
     "miniräknare": true,
@@ -110879,13 +110982,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur många val finns i varje steg? Minskar antalet val för varje steg?</p>",
+    "ledtrad": "<p>Får samma bokstav användas två gånger? Hur många val har då andra platsen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen och antal utfall"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.574",
@@ -110899,8 +111003,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Lag A och lag B spelar en serie i bäst av tre matcher. Det lag som först vinner två matcher vinner serien. Lag A vinner varje match med sannolikheten 0,6, oberoende av tidigare matcher.</p><p>Hur stor är sannolikheten att lag A vinner serien?</p>",
-    "kgInstruktion": "Avrunda till tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A vinner serien på något av dessa sätt:</p></li></ol><ul><li>AA: \\(0{,}6\\cdot0{,}6=0{,}36\\)</li><li>ABA: \\(0{,}6\\cdot0{,}4\\cdot0{,}6=0{,}144\\)</li><li>BAA: \\(0{,}4\\cdot0{,}6\\cdot0{,}6=0{,}144\\)</li></ul><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[P=0{,}36+0{,}144+0{,}144=0{,}648.\\]</p></li><li><p>Ett lag som vinner 60 % av matcherna vinner alltså nästan 65 % av serierna.</p></li><li><p>Det bättre laget gynnas av att man spelar fler matcher.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,648</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A vinner serien på tre sätt: AA, ABA eller BAA</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{AA}:\\ 0{,}6\\cdot0{,}6=0{,}36\\\\&\\text{ABA}:\\ 0{,}6\\cdot0{,}4\\cdot0{,}6=0{,}144\\\\&\\text{BAA}:\\ 0{,}4\\cdot0{,}6\\cdot0{,}6=0{,}144\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för vägarna som ger händelsen</p><div class=\"facit-matte\">\\[0{,}36+0{,}144+0{,}144=0{,}648\\]</div></li><li><p class=\"facit-rubrik\">Jämför med en enda match</p><p>Ett lag som vinner 60 % av matcherna vinner nästan 65 % av serierna. Det bättre laget gynnas av att man spelar fler matcher.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,648</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "formaga": [
       "problemlösning",
@@ -110915,8 +111018,9 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 0.648,
-    "tolerans": 0.001,
-    "svarFormat": "sannolikhet"
+    "tolerans": 1e-09,
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.479",
@@ -157919,7 +158023,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/2",
     "t": "<p>På en skolfest snurrar 180 elever ett lyckohjul. Med sannolikheten \\(\\frac14\\) får eleven kasta en basketboll mot korgen. Annars får eleven dra en lott, och var tionde lott vinner. Den som träffar korgen eller drar en vinstlott får ett pris. Totalt fick 27 elever pris.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"254\" viewBox=\"0 0 420 254\" role=\"img\" aria-label=\"Träddiagram: basket med sannolikheten 1/4, därefter träff x och miss 1 − x. Lott med sannolikheten 3/4, därefter vinst 1/10 och nit 9/10.\"><title>Träddiagram: basket med sannolikheten 1/4, därefter träff x och miss 1 − x. Lott med sannolikheten 3/4, därefter vinst 1/10 och nit 9/10.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"252\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#faf0ec\"/><rect x=\"215.0\" y=\"98.0\" width=\"182.0\" height=\"146.0\" rx=\"12\" fill=\"#eff2f6\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"114.0\" y2=\"110.0\" stroke=\"#C2410C\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"66.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"114.0\" y1=\"134.0\" x2=\"162.0\" y2=\"208.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"210.0\" y1=\"36.0\" x2=\"306.0\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"258.0\" y2=\"208.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"306.0\" y1=\"134.0\" x2=\"354.0\" y2=\"208.0\" stroke=\"#6b7280\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"210.0\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"80.5\" y=\"110.0\" width=\"66.9\" height=\"24\" rx=\"12\" fill=\"#f5e1d8\" stroke=\"#C2410C\" stroke-width=\"1.6\"/><text x=\"114.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#C2410C\" font-weight=\"700\">basket</text><rect x=\"38.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"66.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">träff</text><rect x=\"138.6\" y=\"208.0\" width=\"46.8\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"162.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">miss</text><rect x=\"281.4\" y=\"110.0\" width=\"49.3\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"306.0\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#315F91\" font-weight=\"700\">lott</text><rect x=\"230.5\" y=\"208.0\" width=\"55.0\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"258.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">vinst</text><rect x=\"334.7\" y=\"208.0\" width=\"38.6\" height=\"24\" rx=\"12\" fill=\"#e7e8eb\" stroke=\"#6b7280\" stroke-width=\"1.6\"/><text x=\"354.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">nit</text><rect x=\"117.8\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#eabcaa\" stroke-width=\"1\"/><text x=\"135.9\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#C2410C\" font-weight=\"700\">1/4</text><rect x=\"61.9\" y=\"161.0\" width=\"20.1\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#f2cfa8\" stroke-width=\"1\"/><text x=\"72.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#D97706\" font-weight=\"700\">x</text><rect x=\"146.0\" y=\"161.0\" width=\"52.3\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"172.2\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">1 − x</text><rect x=\"266.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"284.1\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#315F91\" font-weight=\"700\">3/4</text><rect x=\"229.8\" y=\"161.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"251.9\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#3F7A55\" font-weight=\"700\">1/10</text><rect x=\"338.0\" y=\"161.0\" width=\"44.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbced3\" stroke-width=\"1\"/><text x=\"360.1\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"13\" fill=\"#6b7280\" font-weight=\"700\">9/10</text></svg></span><p>Hur stor är sannolikheten \\(x\\) att en elev som kastar basket träffar korgen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Andelen elever som fick pris är \\(\\frac{27}{180}=0{,}15\\).</p></li><li><div class=\"facit-matte\">\\[\\frac14\\cdot x+\\frac34\\cdot\\frac1{10}=0{,}15\\]</div></li><li><div class=\"facit-matte\">\\[0{,}25x+0{,}075=0{,}15\\]</div></li><li><div class=\"facit-matte\">\\[0{,}25x=0{,}075\\]</div></li><li><div class=\"facit-matte\">\\[x=0{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}3\\), alltså 30 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som fick pris</p><div class=\"facit-matte\">\\[\\frac{27}{180}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Två vägar till pris: basket och träff, eller lott och vinst</p><div class=\"facit-matte\">\\[\\frac14\\cdot x+\\frac34\\cdot\\frac1{10}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}25x+0{,}075=0{,}15\\\\&0{,}25x=0{,}075\\\\&x=0{,}3\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}3\\), alltså 30 %</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "formaga": [
       "problemlösning",
@@ -157935,7 +158039,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "sannolikhet",
     "rättSvar": 0.3,
-    "tolerans": 0.001
+    "tolerans": 0.001,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.617",
@@ -157949,8 +158054,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/1",
     "t": "<p>Ella, Saga och Nora skjuter var sin straff. Ella gör mål med sannolikheten 0,9, Saga med 0,5 och Nora med 0,2. Skotten är oberoende av varandra.</p><p>Hur stor är sannolikheten att laget gör ett eller två mål?</p>",
-    "kgInstruktion": "Svara i decimalform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna bort de två andra fallen: tre mål och inga mål.</p></li><li><div class=\"facit-matte\">\\[P(3)=0{,}9\\cdot0{,}5\\cdot0{,}2=0{,}09\\]</div></li><li><div class=\"facit-matte\">\\[P(0)=0{,}1\\cdot0{,}5\\cdot0{,}8=0{,}04\\]</div></li><li><div class=\"facit-matte\">\\[1-0{,}09-0{,}04=0{,}87\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,87</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna bort de två andra fallen: tre mål och inga mål</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(3\\text{ mål})=0{,}9\\cdot0{,}5\\cdot0{,}2=0{,}09\\\\&P(0\\text{ mål})=0{,}1\\cdot0{,}5\\cdot0{,}8=0{,}04\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Alla fall tillsammans har sannolikheten 1</p><div class=\"facit-matte\">\\[1-0{,}09-0{,}04=0{,}87\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,87</p></div>",
     "familj": "Sannolikhet med träddiagram",
     "formaga": [
       "problemlösning",
@@ -157966,7 +158070,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "sannolikhet",
     "rättSvar": 0.87,
-    "tolerans": 0.001
+    "tolerans": 0.001,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.618",

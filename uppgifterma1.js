@@ -97508,7 +97508,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Den första sensorn fungerar med sannolikheten 0,90 och den andra med sannolikheten 0,80. Sensorerna fungerar oberoende av varandra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"284\" viewBox=\"0 0 500 284\" role=\"img\" aria-label=\"Träddiagram för två oberoende sensorer med sannolikheterna 0,90 och 0,80\"><title>Träddiagram för två oberoende sensorer med sannolikheterna 0,90 och 0,80</title><rect x=\"1\" y=\"1\" width=\"498\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"222.2\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><rect x=\"255.2\" y=\"98.0\" width=\"222.2\" height=\"176.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"250.2\" y1=\"36.0\" x2=\"134.1\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"134.1\" y1=\"134.0\" x2=\"76.0\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"134.1\" y1=\"134.0\" x2=\"192.1\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"250.2\" y1=\"36.0\" x2=\"366.3\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"366.3\" y1=\"134.0\" x2=\"308.2\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"366.3\" y1=\"134.0\" x2=\"424.3\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"250.2\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"78.6\" y=\"110.0\" width=\"111.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"134.1\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17.67\" fill=\"#315F91\" font-weight=\"700\">S1 fungerar</text><rect x=\"24.0\" y=\"208.0\" width=\"104.1\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"76.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">S2 fungerar</text><rect x=\"52.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"76.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,72</text><rect x=\"160.6\" y=\"208.0\" width=\"63.1\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"192.1\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">S2 fel</text><rect x=\"169.0\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"192.1\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,18</text><rect x=\"332.8\" y=\"110.0\" width=\"66.9\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"366.3\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17.67\" fill=\"#3F7A55\" font-weight=\"700\">S1 fel</text><rect x=\"256.2\" y=\"208.0\" width=\"104.1\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"308.2\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">S2 fungerar</text><rect x=\"285.1\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"308.2\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,08</text><rect x=\"392.7\" y=\"208.0\" width=\"63.1\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"424.3\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">S2 fel</text><rect x=\"401.2\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"424.3\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,02</text><rect x=\"148.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"166.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#315F91\" font-weight=\"700\">0,9</text><rect x=\"60.9\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"79.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">0,8</text><rect x=\"171.1\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"189.2\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">0,2</text><rect x=\"316.2\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"334.3\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#3F7A55\" font-weight=\"700\">0,1</text><rect x=\"293.1\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"311.2\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">0,8</text><rect x=\"403.3\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"421.4\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">0,2</text></svg></span><p>a) Hur stor är sannolikheten att båda fungerar?<br>b) Hur stor är sannolikheten att bara den första sensorn fungerar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Identifiera händelserna</p><p>Båda sensorerna ska fungera. Sannolikheterna är 0,90 respektive 0,80. Eftersom sensorerna är oberoende multiplicerar vi sannolikheterna.</p></li><li><p class=\"facit-rubrik\">Multiplicera</p><div class=\"facit-matte\">\\[P(\\text{båda fungerar})=0{,}90\\cdot0{,}80=0{,}72.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}72\\), alltså \\(72\\,\\%\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm sannolikheten för att sensor 2 inte fungerar</p><p>Sensor 2 fungerar med sannolikheten 0,80. Den fungerar därför inte med sannolikheten</p><div class=\"facit-matte\">\\[1-0{,}80=0{,}20.\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera för den efterfrågade kombinationen</p><p>Sensor 1 ska fungera samtidigt som sensor 2 inte fungerar. Oberoendet ger</p><div class=\"facit-matte\">\\[P(\\text{sensor 1 fungerar, sensor 2 inte})=0{,}90\\cdot0{,}20=0{,}18.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}18\\), alltså \\(18\\,\\%\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><p>Sensorerna är oberoende, så sannolikheterna för att var och en fungerar multipliceras.</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{båda fungerar})\\\\&=0{,}90\\cdot0{,}80=0{,}72\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}72\\), alltså \\(72\\,\\%\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><p>Sensor 2 ska inte fungera.</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{sensor 2 fungerar inte})\\\\&=1-0{,}80=0{,}20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><p>Sensor 1 fungerar och sensor 2 fungerar inte.</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{bara sensor 1})\\\\&=0{,}90\\cdot0{,}20=0{,}18\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}18\\), alltså \\(18\\,\\%\\)</p></div></div></div></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -97529,16 +97529,16 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Den första sensorn fungerar med sannolikheten 0,90 och den andra med sannolikheten 0,80. Sensorerna fungerar oberoende av varandra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"284\" viewBox=\"0 0 500 284\" role=\"img\" aria-label=\"Träddiagram för två oberoende sensorer med sannolikheterna 0,90 och 0,80\"><title>Träddiagram för två oberoende sensorer med sannolikheterna 0,90 och 0,80</title><rect x=\"1\" y=\"1\" width=\"498\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"222.2\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><rect x=\"255.2\" y=\"98.0\" width=\"222.2\" height=\"176.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"250.2\" y1=\"36.0\" x2=\"134.1\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"134.1\" y1=\"134.0\" x2=\"76.0\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"134.1\" y1=\"134.0\" x2=\"192.1\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"250.2\" y1=\"36.0\" x2=\"366.3\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"366.3\" y1=\"134.0\" x2=\"308.2\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"366.3\" y1=\"134.0\" x2=\"424.3\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"250.2\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"78.6\" y=\"110.0\" width=\"111.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"134.1\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17.67\" fill=\"#315F91\" font-weight=\"700\">S1 fungerar</text><rect x=\"24.0\" y=\"208.0\" width=\"104.1\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"76.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">S2 fungerar</text><rect x=\"52.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"76.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,72</text><rect x=\"160.6\" y=\"208.0\" width=\"63.1\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"192.1\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">S2 fel</text><rect x=\"169.0\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"192.1\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,18</text><rect x=\"332.8\" y=\"110.0\" width=\"66.9\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"366.3\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17.67\" fill=\"#3F7A55\" font-weight=\"700\">S1 fel</text><rect x=\"256.2\" y=\"208.0\" width=\"104.1\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"308.2\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">S2 fungerar</text><rect x=\"285.1\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"308.2\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,08</text><rect x=\"392.7\" y=\"208.0\" width=\"63.1\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"424.3\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">S2 fel</text><rect x=\"401.2\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"424.3\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,02</text><rect x=\"148.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"166.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#315F91\" font-weight=\"700\">0,9</text><rect x=\"60.9\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"79.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">0,8</text><rect x=\"171.1\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"189.2\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">0,2</text><rect x=\"316.2\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"334.3\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#3F7A55\" font-weight=\"700\">0,1</text><rect x=\"293.1\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"311.2\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">0,8</text><rect x=\"403.3\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"421.4\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">0,2</text></svg></span><div class=\"spel-en-del\">Hur stor är sannolikheten att båda fungerar?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Identifiera händelserna</p><p>Båda sensorerna ska fungera. Sannolikheterna är 0,90 respektive 0,80. Eftersom sensorerna är oberoende multiplicerar vi sannolikheterna.</p></li><li><p class=\"facit-rubrik\">Multiplicera</p><div class=\"facit-matte\">\\[P(\\text{båda fungerar})=0{,}90\\cdot0{,}80=0{,}72.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}72\\), alltså \\(72\\,\\%\\).</p></div>",
-        "ledtrad": "<p>När händelserna är oberoende påverkar den ena inte den andra. Sannolikheten att båda inträffar fås därför genom att multiplicera sannolikheterna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><p>Sensorerna är oberoende, så sannolikheterna för att var och en fungerar multipliceras.</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{båda fungerar})\\\\&=0{,}90\\cdot0{,}80=0{,}72\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}72\\), alltså \\(72\\,\\%\\)</p></div>",
+        "ledtrad": "<p>Båda sensorerna ska fungera, och de påverkar inte varandra.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Den första sensorn fungerar med sannolikheten 0,90 och den andra med sannolikheten 0,80. Sensorerna fungerar oberoende av varandra.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"500\" height=\"284\" viewBox=\"0 0 500 284\" role=\"img\" aria-label=\"Träddiagram för två oberoende sensorer med sannolikheterna 0,90 och 0,80\"><title>Träddiagram för två oberoende sensorer med sannolikheterna 0,90 och 0,80</title><rect x=\"1\" y=\"1\" width=\"498\" height=\"282\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"23.0\" y=\"98.0\" width=\"222.2\" height=\"176.0\" rx=\"12\" fill=\"#eff2f6\"/><rect x=\"255.2\" y=\"98.0\" width=\"222.2\" height=\"176.0\" rx=\"12\" fill=\"#f0f4f1\"/><line x1=\"250.2\" y1=\"36.0\" x2=\"134.1\" y2=\"110.0\" stroke=\"#315F91\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"134.1\" y1=\"134.0\" x2=\"76.0\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"134.1\" y1=\"134.0\" x2=\"192.1\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"250.2\" y1=\"36.0\" x2=\"366.3\" y2=\"110.0\" stroke=\"#3F7A55\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"366.3\" y1=\"134.0\" x2=\"308.2\" y2=\"208.0\" stroke=\"#B7791F\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><line x1=\"366.3\" y1=\"134.0\" x2=\"424.3\" y2=\"208.0\" stroke=\"#6B4C93\" stroke-width=\"2.8\" stroke-linecap=\"round\"/><circle cx=\"250.2\" cy=\"30.0\" r=\"6\" fill=\"#2b3440\"/><rect x=\"78.6\" y=\"110.0\" width=\"111.0\" height=\"24\" rx=\"12\" fill=\"#dee5ed\" stroke=\"#315F91\" stroke-width=\"1.6\"/><text x=\"134.1\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17.67\" fill=\"#315F91\" font-weight=\"700\">S1 fungerar</text><rect x=\"24.0\" y=\"208.0\" width=\"104.1\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"76.0\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">S2 fungerar</text><rect x=\"52.9\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"76.0\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,72</text><rect x=\"160.6\" y=\"208.0\" width=\"63.1\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"192.1\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">S2 fel</text><rect x=\"169.0\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"192.1\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,18</text><rect x=\"332.8\" y=\"110.0\" width=\"66.9\" height=\"24\" rx=\"12\" fill=\"#e0eae4\" stroke=\"#3F7A55\" stroke-width=\"1.6\"/><text x=\"366.3\" y=\"127.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"17.67\" fill=\"#3F7A55\" font-weight=\"700\">S1 fel</text><rect x=\"256.2\" y=\"208.0\" width=\"104.1\" height=\"24\" rx=\"12\" fill=\"#f3eadb\" stroke=\"#B7791F\" stroke-width=\"1.6\"/><text x=\"308.2\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">S2 fungerar</text><rect x=\"285.1\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"308.2\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,08</text><rect x=\"392.7\" y=\"208.0\" width=\"63.1\" height=\"24\" rx=\"12\" fill=\"#e7e2ee\" stroke=\"#6B4C93\" stroke-width=\"1.6\"/><text x=\"424.3\" y=\"225.0\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">S2 fel</text><rect x=\"401.2\" y=\"240.0\" width=\"46.2\" height=\"22\" rx=\"5\" fill=\"#f4f1fa\" stroke=\"#d9d2e9\" stroke-width=\"1\"/><text x=\"424.3\" y=\"256.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#4b4560\">0,02</text><rect x=\"148.0\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#b7c7d8\" stroke-width=\"1\"/><text x=\"166.0\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#315F91\" font-weight=\"700\">0,9</text><rect x=\"60.9\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"79.0\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">0,8</text><rect x=\"171.1\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"189.2\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">0,2</text><rect x=\"316.2\" y=\"63.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#bcd0c4\" stroke-width=\"1\"/><text x=\"334.3\" y=\"77.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#3F7A55\" font-weight=\"700\">0,1</text><rect x=\"293.1\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#e6d0b1\" stroke-width=\"1\"/><text x=\"311.2\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#B7791F\" font-weight=\"700\">0,8</text><rect x=\"403.3\" y=\"161.0\" width=\"36.2\" height=\"19\" rx=\"4\" fill=\"#fff\" stroke=\"#cbc0d9\" stroke-width=\"1\"/><text x=\"421.4\" y=\"175.0\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,Consolas,monospace\" font-size=\"16.41\" fill=\"#6B4C93\" font-weight=\"700\">0,2</text></svg></span><div class=\"spel-en-del\">Hur stor är sannolikheten att bara den första sensorn fungerar?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm sannolikheten för att sensor 2 inte fungerar</p><p>Sensor 2 fungerar med sannolikheten 0,80. Den fungerar därför inte med sannolikheten</p><div class=\"facit-matte\">\\[1-0{,}80=0{,}20.\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera för den efterfrågade kombinationen</p><p>Sensor 1 ska fungera samtidigt som sensor 2 inte fungerar. Oberoendet ger</p><div class=\"facit-matte\">\\[P(\\text{sensor 1 fungerar, sensor 2 inte})=0{,}90\\cdot0{,}20=0{,}18.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}18\\), alltså \\(18\\,\\%\\).</p></div>",
-        "ledtrad": "<p>När händelserna är oberoende påverkar den ena inte den andra. Sannolikheten att båda inträffar fås därför genom att multiplicera sannolikheterna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><p>Sensor 2 ska inte fungera.</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{sensor 2 fungerar inte})\\\\&=1-0{,}80=0{,}20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><p>Sensor 1 fungerar och sensor 2 fungerar inte.</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{bara sensor 1})\\\\&=0{,}90\\cdot0{,}20=0{,}18\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}18\\), alltså \\(18\\,\\%\\)</p></div>",
+        "ledtrad": "<p>Hur stor är sannolikheten att den andra sensorn inte fungerar?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -97550,7 +97550,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.03",
@@ -97964,7 +97965,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "2/2/0",
     "t": "<p>För varje frö i en påse är chansen att det gror 75 %. Fröna gror oberoende av varandra.</p><p>a) Hur många frön kan du förvänta dig ska gro om du sår 40 frön?<br>b) Du sår två frön. Hur stor är sannolikheten att båda gror?<br>c) Du sår två frön. Hur stor är sannolikheten att bara ett av dem gror?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}75\\cdot40=30\\]</div></li><li><p class=\"facit-rubrik\">b) Oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}75\\cdot0{,}75=0{,}5625\\]</div></li><li><p class=\"facit-rubrik\">c) Två sätt: första gror och andra inte, eller tvärtom</p><div class=\"facit-matte\">\\[0{,}75\\cdot0{,}25+0{,}25\\cdot0{,}75=2\\cdot0{,}1875=0{,}375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 30 frön b) 0,5625 c) 0,375</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal frön}\\)</p><div class=\"facit-matte\">\\[0{,}75\\cdot40=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 frön</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{båda gror})\\\\&=0{,}75\\cdot0{,}75=0{,}5625\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5625</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det första gror och det andra inte, eller tvärtom</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{gror, gror inte})=0{,}75\\cdot0{,}25\\\\&=0{,}1875\\\\&P(\\text{gror inte, gror})=0{,}25\\cdot0{,}75\\\\&=0{,}1875\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för de olika ordningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{bara ett gror})\\\\&=2\\cdot0{,}1875=0{,}375\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,375</p></div></div></div></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
@@ -97985,21 +97986,21 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>För varje frö i en påse är chansen att det gror 75 %. Fröna gror oberoende av varandra.</p><div class=\"spel-en-del\">Hur många frön kan du förvänta dig ska gro om du sår 40 frön?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal försök}\\)</p><div class=\"facit-matte\">\\[0{,}75\\cdot40=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 frön</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förväntat antal: \\(\\text{sannolikhet}\\cdot\\text{antal frön}\\)</p><div class=\"facit-matte\">\\[0{,}75\\cdot40=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 frön</p></div>",
         "ledtrad": "<p>Hur många är 75 % av 40 frön?</p>",
         "niva": "C"
       },
       {
         "etikett": "b",
         "t": "<p>För varje frö i en påse är chansen att det gror 75 %. Fröna gror oberoende av varandra.</p><div class=\"spel-en-del\">Du sår två frön. Hur stor är sannolikheten att båda gror?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}75\\cdot0{,}75=0{,}5625\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5625</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{båda gror})\\\\&=0{,}75\\cdot0{,}75=0{,}5625\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5625</p></div>",
         "ledtrad": "<p>Båda fröna ska gro. Vilken sannolikhet har du för vart och ett?</p>",
         "niva": "C"
       },
       {
         "etikett": "c",
         "t": "<p>För varje frö i en påse är chansen att det gror 75 %. Fröna gror oberoende av varandra.</p><div class=\"spel-en-del\">Du sår två frön. Hur stor är sannolikheten att bara ett av dem gror?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två sätt: första gror och andra inte, eller tvärtom</p><div class=\"facit-matte\">\\[0{,}75\\cdot0{,}25+0{,}25\\cdot0{,}75=2\\cdot0{,}1875=0{,}375\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,375</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det första gror och det andra inte, eller tvärtom</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{gror, gror inte})=0{,}75\\cdot0{,}25\\\\&=0{,}1875\\\\&P(\\text{gror inte, gror})=0{,}25\\cdot0{,}75\\\\&=0{,}1875\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för de olika ordningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{bara ett gror})\\\\&=2\\cdot0{,}1875=0{,}375\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,375</p></div>",
         "ledtrad": "<p>Det kan vara antingen det första eller det andra fröet som gror.</p>",
         "niva": "C"
       }
@@ -98015,7 +98016,8 @@ window.BANKMA1 = [
       null,
       "sannolikhet",
       "sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.15",
@@ -98030,7 +98032,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Ett rättvist mynt kastas två gånger. Påverkar resultatet i första kastet sannolikheten för krona i det andra kastet?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje myntkast är ett nytt försök.</p></li><li><p>Oavsett vad första kastet visar är sannolikheten för krona i det andra kastet \\(1/2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: Nej, sannolikheten är fortfarande \\(1/2\\).</strong> Kasten är oberoende.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Myntet har inget minne</p><p>Det andra kastet görs på samma sätt oavsett hur det första blev.</p></li><li><p class=\"facit-rubrik\">Oberoende händelser</p><p>Sannolikheten för krona är \\(\\frac12\\) i varje kast.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, sannolikheten är fortfarande \\(\\frac12\\).</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": true,
@@ -98048,7 +98050,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
     ],
-    "alternativ": [{"txt": "Ja, sannolikheten ändras efter första kastet.", "ratt": false, "kommentar": "Mynten har inget minne. Sannolikheten är densamma i varje kast."}, {"txt": "Ja, men bara om första kastet blev krona.", "ratt": false, "kommentar": "Mynten har inget minne. Sannolikheten är densamma i varje kast."}, {"txt": "Nej, sannolikheten är fortfarande \\(1/2\\).", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Ja, sannolikheten ändras efter första kastet.",
+        "ratt": false,
+        "kommentar": "Mynten har inget minne. Sannolikheten är densamma i varje kast."
+      },
+      {
+        "txt": "Ja, men bara om första kastet blev krona.",
+        "ratt": false,
+        "kommentar": "Mynten har inget minne. Sannolikheten är densamma i varje kast."
+      },
+      {
+        "txt": "Nej, sannolikheten är fortfarande \\(1/2\\).",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.16",
@@ -98870,7 +98888,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Händelserna \\(A\\) och \\(B\\) är oberoende. Sannolikheten för \\(A\\) är 0,75 och sannolikheten att minst en av händelserna inträffar är 0,90. Hur stor är sannolikheten för \\(B\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Komplementet till ”minst en inträffar” är att varken \\(A\\) eller \\(B\\) inträffar.</p></li><li><p>Eftersom händelserna är oberoende:</p><div class=\"facit-matte\">\\[(1-0,75)(1-P(B))=0{,}10\\].</div></li><li><div class=\"facit-matte\">\\[0{,}25(1-P(B))=0{,}10\\Rightarrow1-P(B)=0{,}40\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: \\(P(B)=0{,}60\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><p>Ingen inträffar om varken \\(A\\) eller \\(B\\) inträffar. Med \\(q=P(B)\\):</p><div class=\"facit-matte\">\\[1-(1-0{,}75)(1-q)=0{,}90\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(1-q\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}25(1-q)=0{,}10\\\\&1-q=0{,}4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bestäm \\(q\\)</p><div class=\"facit-matte\">\\[q=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(B)=0{,}6\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": true,
@@ -98889,7 +98907,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.40",
@@ -102156,7 +102175,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Sannolikheten för händelsen \\(A\\) är 0,40 och för händelsen \\(B\\) är den 0,50. Sannolikheten att båda inträffar är 0,20. Är händelserna oberoende av varandra? Vilken förklaring stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Om A och B är oberoende ska sannolikheten att båda inträffar vara produkten av sannolikheterna:</p><div class=\"facit-matte\">\\[0{,}40\\cdot0{,}50=0{,}20\\].</div></div></li><li><p>Det är exakt den givna sannolikheten, så händelserna är oberoende.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Händelserna är oberoende, eftersom \\(0{,}40\\cdot0{,}50=0{,}20\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende om \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[P(A)\\cdot P(B)=0{,}40\\cdot0{,}50=0{,}20\\]</div></li><li><p class=\"facit-rubrik\">Jämför med det givna värdet</p><p>\\(P(A\\text{ och }B)=0{,}20\\), samma som produkten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Händelserna är oberoende, eftersom \\(0{,}40\\cdot0{,}50=0{,}20\\).</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": true,
@@ -102175,7 +102194,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
     ],
-    "alternativ": [{"txt": "Händelserna är oberoende, eftersom \\(0{,}40\\cdot0{,}50=0{,}20\\).", "ratt": true}, {"txt": "Händelserna är beroende, eftersom A och B har olika sannolikheter.", "ratt": false, "kommentar": "Händelser kan vara oberoende och ändå ha olika sannolikheter."}, {"txt": "Händelserna är beroende, eftersom \\(0{,}40+0{,}50\\ne1\\).", "ratt": false, "kommentar": "A och B behöver inte ha summan 1."}, {"txt": "Det går inte att avgöra utan att känna till alla möjliga utfall.", "ratt": false, "kommentar": "Det räcker att jämföra P(A och B) med P(A) · P(B)."}]
+    "alternativ": [
+      {
+        "txt": "Händelserna är oberoende, eftersom \\(0{,}40\\cdot0{,}50=0{,}20\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Händelserna är beroende, eftersom A och B har olika sannolikheter.",
+        "ratt": false,
+        "kommentar": "Händelser kan vara oberoende och ändå ha olika sannolikheter."
+      },
+      {
+        "txt": "Händelserna är beroende, eftersom \\(0{,}40+0{,}50\\ne1\\).",
+        "ratt": false,
+        "kommentar": "A och B behöver inte ha summan 1."
+      },
+      {
+        "txt": "Det går inte att avgöra utan att känna till alla möjliga utfall.",
+        "ratt": false,
+        "kommentar": "Det räcker att jämföra P(A och B) med P(A) · P(B)."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.130",
@@ -102189,7 +102229,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En basketspelare skjuter tre straffkast. Chansen att träffa är 0,65 i varje kast och kasten är oberoende av varandra. Hur stor är sannolikheten för exakt två träffar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt två träffar kan placeras på tre sätt: TTM, TMT eller MTT.</p></li><li><p>Varje sådan följd har sannolikheten \\(0{,}65^2\\cdot0{,}35\\).</p></li><li><div class=\"facit-matte\">\\[3\\cdot0{,}65^2\\cdot0{,}35=0{,}443625\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: cirka 0,44 (44 %).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Missen kan komma i något av de tre kasten</p><p>TTM, TMT och MTT, där T är träff och M miss.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}65\\cdot0{,}65\\cdot0{,}35=0{,}147875\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för de olika ordningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{exakt två})=3\\cdot0{,}147875\\\\&=0{,}443625\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}443625\\approx0{,}44\\)</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
@@ -102207,7 +102247,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.131",
@@ -102220,27 +102261,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Du sår två frön. Vart och ett har 80 % chans att gro, och de gror oberoende av varandra. Hur stor är sannolikheten att bara ett av fröna gror?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt ett frö gror om det första gror och det andra inte gör det, eller tvärtom:</p><div class=\"facit-matte\">\\[2\\cdot0{,}80\\cdot0{,}20=0{,}32\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: 32 % (0,32).</strong></p></div>",
+    "t": "<p>En cykel har en framlampa och en baklampa. Efter vintern fungerar varje lampa med sannolikheten 0,85, oberoende av den andra. Hur stor är sannolikheten att bara en av lamporna fungerar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två ordningar ger att bara en lampa fungerar</p><p>Framlampan fungerar och baklampan inte, eller tvärtom.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}85\\cdot0{,}15=0{,}1275\\\\&0{,}15\\cdot0{,}85=0{,}1275\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för de olika ordningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{bara en})=2\\cdot0{,}1275\\\\&=0{,}255\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,255, alltså 25,5 %</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "32",
-    "tolerans": 0.05,
+    "rättSvar": 0.255,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Det finns två ordningar som ger exakt ett grott frö.</p>",
+    "ledtrad": "<p>Det finns två sätt: bara framlampan eller bara baklampan fungerar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
     ],
-    "svarFormat": "procent"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.132",
@@ -102254,7 +102296,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett rättvist mynt kastas tre gånger. Hur stor är sannolikheten att få exakt två kronor?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två kronor på tre kast kan komma som KKL, KLK eller LKK.</p></li><li><p>Det finns tre gynnsamma följder av totalt åtta lika sannolika följder.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(3/8\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla utfall med tre kast</p><p>Varje kast har två utfall, så det finns \\(2^3=8\\) lika sannolika utfall.</p></li><li><p class=\"facit-rubrik\">Exakt två kronor</p><p>KKL, KLK och LKK, alltså 3 utfall.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P=\\frac38\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac38\\)</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
@@ -102272,7 +102314,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.133",
@@ -102286,7 +102330,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Du singlar slant och kastar en vanlig tärning.</p><p>a) Hur stor är sannolikheten att du får krona och en sexa?<br>b) Hur stor är sannolikheten att du får klave och ett jämnt tal på tärningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När händelserna är oberoende påverkar den ena inte den andra.</p></li><li><p>Sannolikheten att båda inträffar fås därför genom att multiplicera sannolikheterna.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac12\\cdot\\frac16=\\)<strong>\\(\\frac{1}{12}\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\frac12\\cdot\\frac36=\\)<strong>\\(\\frac{1}{4}\\)</strong>.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{krona och sexa})=\\frac12\\cdot\\frac16\\\\&=\\frac{1}{12}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{12}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämnt tal på tärningen</p><p>2, 4 och 6, alltså \\(P(\\text{jämnt})=\\frac36=\\frac12\\).</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{klave och jämnt})=\\frac12\\cdot\\frac12\\\\&=\\frac14\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac14\\)</p></div></div></div></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -102307,16 +102351,16 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Du singlar slant och kastar en vanlig tärning.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att du får krona och en sexa?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> När händelserna är oberoende påverkar den ena inte den andra.</p></li><li><p>Sannolikheten att båda inträffar fås därför genom att multiplicera sannolikheterna.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\cdot\\frac16=\\)<strong>\\(\\frac{1}{12}\\)</strong>.</p></div></div>",
-        "ledtrad": "<p>När händelserna är oberoende påverkar den ena inte den andra. Sannolikheten att båda inträffar fås därför genom att multiplicera sannolikheterna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{krona och sexa})=\\frac12\\cdot\\frac16\\\\&=\\frac{1}{12}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{12}\\)</p></div>",
+        "ledtrad": "<p>Myntet och tärningen påverkar inte varandra. Multiplicera.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Du singlar slant och kastar en vanlig tärning.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att du får klave och ett jämnt tal på tärningen?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> När händelserna är oberoende påverkar den ena inte den andra.</p></li><li><p>Sannolikheten att båda inträffar fås därför genom att multiplicera sannolikheterna.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac12\\cdot\\frac36=\\)<strong>\\(\\frac{1}{4}\\)</strong>.</p></div></div>",
-        "ledtrad": "<p>När händelserna är oberoende påverkar den ena inte den andra. Sannolikheten att båda inträffar fås därför genom att multiplicera sannolikheterna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämnt tal på tärningen</p><p>2, 4 och 6, alltså \\(P(\\text{jämnt})=\\frac36=\\frac12\\).</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{klave och jämnt})=\\frac12\\cdot\\frac12\\\\&=\\frac14\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac14\\)</p></div>",
+        "ledtrad": "<p>Hur stor är sannolikheten för ett jämnt tal på tärningen?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
@@ -102327,7 +102371,12 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "svarFormat": [
+      "sannolikhet",
+      "sannolikhet"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.134",
@@ -102341,9 +102390,9 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Två oberoende sensorer A och B fungerar med sannolikheterna \\(p\\) respektive \\(q\\), där \\(p\\ge q\\). Sannolikheten att minst en fungerar är 0,92 och sannolikheten att exakt en fungerar är 0,44. Bestäm \\(p\\) och \\(q\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Minst en fungerar ger</p><div class=\"facit-matte\">\\[p+q-pq=0{,}92\\].</div></div></li><li><div class=\"facit-berakning\"><p>Exakt en fungerar ger</p><div class=\"facit-matte\">\\[p(1-q)+(1-p)q=p+q-2pq=0{,}44\\].</div></div></li><li><p>Subtraktion ger \\(pq=0{,}48\\), och därmed \\(p+q=1{,}40\\).</p></li><li><p>Då är \\(p\\) och \\(q\\) rötterna till \\(t^2-1{,}40t+0{,}48=0\\), alltså 0,80 och 0,60.</p></li><li><p>Eftersom \\(p\\ge q\\): <strong>\\(p=0{,}80\\), \\(q=0{,}60\\).</strong></p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P=p+q-pq\\)</p><div class=\"facit-matte\">\\[p+q-pq=0{,}92\\]</div></li><li><p class=\"facit-rubrik\">Exakt en: \\(P=p(1-q)+(1-p)q=p+q-2pq\\)</p><div class=\"facit-matte\">\\[p+q-2pq=0{,}44\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera ekvationerna</p><div class=\"facit-matte\">\\[\\begin{aligned}&pq=0{,}92-0{,}44=0{,}48\\\\&p+q=0{,}92+0{,}48=1{,}4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">p och q är lösningar till \\(t(1{,}4-t)=0{,}48\\)</p><p>Om \\(p=t\\) är \\(q=1{,}4-t\\). Rita \\(y=t(1{,}4-t)\\) och linjen \\(y=0{,}48\\). Graferna skär varandra där \\(t=0{,}6\\) och \\(t=0{,}8\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" role=\"img\" aria-label=\"Grafen till y = t(1,4 − t), en nedåtvänd parabel, och den vågräta linjen y = 0,48. De skär varandra där t = 0,6 och t = 0,8.\" style=\"max-width:100%;height:auto\"><title>Grafen till y = t(1,4 − t), en nedåtvänd parabel, och den vågräta linjen y = 0,48. De skär varandra där t = 0,6 och t = 0,8.</title><rect width=\"360\" height=\"250\" fill=\"#fff\"/><line x1=\"86.5\" y1=\"210.0\" x2=\"86.5\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"123.0\" y1=\"210.0\" x2=\"123.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"159.5\" y1=\"210.0\" x2=\"159.5\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"196.0\" y1=\"210.0\" x2=\"196.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"232.5\" y1=\"210.0\" x2=\"232.5\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"269.0\" y1=\"210.0\" x2=\"269.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"305.5\" y1=\"210.0\" x2=\"305.5\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"166.4\" x2=\"342.0\" y2=\"166.4\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"122.7\" x2=\"342.0\" y2=\"122.7\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"79.1\" x2=\"342.0\" y2=\"79.1\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"35.5\" x2=\"342.0\" y2=\"35.5\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"343.0\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,210.0 343.0,214.1 343.0,205.9\" fill=\"#203746\"/><line x1=\"50.0\" y1=\"210.0\" x2=\"50.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"50.0,8.0 54.0,17.0 46.0,17.0\" fill=\"#203746\"/><line x1=\"86.5\" y1=\"206.0\" x2=\"86.5\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"86.5\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,4</text><line x1=\"123.0\" y1=\"206.0\" x2=\"123.0\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"123.0\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,5</text><line x1=\"159.5\" y1=\"206.0\" x2=\"159.5\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"159.5\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,6</text><line x1=\"196.0\" y1=\"206.0\" x2=\"196.0\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"196.0\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,7</text><line x1=\"232.5\" y1=\"206.0\" x2=\"232.5\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"232.5\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,8</text><line x1=\"269.0\" y1=\"206.0\" x2=\"269.0\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"269.0\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,9</text><line x1=\"305.5\" y1=\"206.0\" x2=\"305.5\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"305.5\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"46.0\" y1=\"166.4\" x2=\"54.0\" y2=\"166.4\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"170.9\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,35</text><line x1=\"46.0\" y1=\"122.7\" x2=\"54.0\" y2=\"122.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"127.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,4</text><line x1=\"46.0\" y1=\"79.1\" x2=\"54.0\" y2=\"79.1\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"83.6\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,45</text><line x1=\"46.0\" y1=\"35.5\" x2=\"54.0\" y2=\"35.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"42.0\" y=\"40.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,5</text><text x=\"350.0\" y=\"201.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">t</text><text x=\"59.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"50.0\" y1=\"52.9\" x2=\"342.0\" y2=\"52.9\" stroke=\"#b13b19\" stroke-width=\"1.8\" stroke-dasharray=\"7 5\"/><polyline points=\"50.0,183.8 51.2,181.5 52.4,179.2 53.7,176.9 54.9,174.7 56.1,172.4 57.3,170.2 58.5,168.0 59.7,165.8 61.0,163.7 62.2,161.5 63.4,159.4 64.6,157.3 65.8,155.2 67.0,153.1 68.2,151.1 69.5,149.1 70.7,147.1 71.9,145.1 73.1,143.1 74.3,141.2 75.5,139.2 76.8,137.3 78.0,135.4 79.2,133.5 80.4,131.7 81.6,129.9 82.9,128.1 84.1,126.3 85.3,124.5 86.5,122.7 87.7,121.0 88.9,119.3 90.2,117.6 91.4,115.9 92.6,114.2 93.8,112.6 95.0,111.0 96.2,109.4 97.5,107.8 98.7,106.2 99.9,104.7 101.1,103.2 102.3,101.7 103.5,100.2 104.7,98.7 106.0,97.3 107.2,95.9 108.4,94.5 109.6,93.1 110.8,91.7 112.0,90.3 113.3,89.0 114.5,87.7 115.7,86.4 116.9,85.2 118.1,83.9 119.3,82.7 120.6,81.5 121.8,80.3 123.0,79.1 124.2,77.9 125.4,76.8 126.7,75.7 127.9,74.6 129.1,73.5 130.3,72.5 131.5,71.4 132.7,70.4 133.9,69.4 135.2,68.4 136.4,67.5 137.6,66.5 138.8,65.6 140.0,64.7 141.2,63.8 142.5,63.0 143.7,62.1 144.9,61.3 146.1,60.5 147.3,59.7 148.5,58.9 149.8,58.2 151.0,57.5 152.2,56.7 153.4,56.1 154.6,55.4 155.9,54.7 157.1,54.1 158.3,53.5 159.5,52.9 160.7,52.3 161.9,51.8 163.1,51.3 164.4,50.7 165.6,50.2 166.8,49.8 168.0,49.3 169.2,48.9 170.4,48.5 171.7,48.1 172.9,47.7 174.1,47.3 175.3,47.0 176.5,46.7 177.7,46.4 179.0,46.1 180.2,45.8 181.4,45.6 182.6,45.4 183.8,45.2 185.1,45.0 186.3,44.8 187.5,44.7 188.7,44.5 189.9,44.4 191.1,44.3 192.3,44.3 193.6,44.2 194.8,44.2 196.0,44.2 197.2,44.2 198.4,44.2 199.6,44.3 200.9,44.3 202.1,44.4 203.3,44.5 204.5,44.7 205.7,44.8 206.9,45.0 208.2,45.2 209.4,45.4 210.6,45.6 211.8,45.8 213.0,46.1 214.2,46.4 215.5,46.7 216.7,47.0 217.9,47.3 219.1,47.7 220.3,48.1 221.6,48.5 222.8,48.9 224.0,49.3 225.2,49.8 226.4,50.2 227.6,50.7 228.9,51.3 230.1,51.8 231.3,52.3 232.5,52.9 233.7,53.5 234.9,54.1 236.1,54.7 237.4,55.4 238.6,56.1 239.8,56.7 241.0,57.5 242.2,58.2 243.4,58.9 244.7,59.7 245.9,60.5 247.1,61.3 248.3,62.1 249.5,63.0 250.8,63.8 252.0,64.7 253.2,65.6 254.4,66.5 255.6,67.5 256.8,68.4 258.1,69.4 259.3,70.4 260.5,71.4 261.7,72.5 262.9,73.5 264.1,74.6 265.3,75.7 266.6,76.8 267.8,77.9 269.0,79.1 270.2,80.3 271.4,81.5 272.6,82.7 273.9,83.9 275.1,85.2 276.3,86.4 277.5,87.7 278.7,89.0 280.0,90.3 281.2,91.7 282.4,93.1 283.6,94.5 284.8,95.9 286.0,97.3 287.2,98.7 288.5,100.2 289.7,101.7 290.9,103.2 292.1,104.7 293.3,106.2 294.5,107.8 295.8,109.4 297.0,111.0 298.2,112.6 299.4,114.2 300.6,115.9 301.9,117.6 303.1,119.3 304.3,121.0 305.5,122.7 306.7,124.5 307.9,126.3 309.1,128.1 310.4,129.9 311.6,131.7 312.8,133.5 314.0,135.4 315.2,137.3 316.4,139.2 317.7,141.2 318.9,143.1 320.1,145.1 321.3,147.1 322.5,149.1 323.8,151.1 325.0,153.1 326.2,155.2 327.4,157.3 328.6,159.4 329.8,161.5 331.1,163.7 332.3,165.8 333.5,168.0 334.7,170.2 335.9,172.4 337.1,174.7 338.4,176.9 339.6,179.2 340.8,181.5 342.0,183.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"159.5\" cy=\"52.9\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"151.5\" y=\"40.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">t = 0,6</text><circle cx=\"232.5\" cy=\"52.9\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"240.5\" y=\"40.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">t = 0,8</text><text x=\"86.5\" y=\"67.7\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 0,48</text></svg></span></li><li><p class=\"facit-rubrik\">Alternativ: pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&t^2-1{,}4t+0{,}48=0\\\\&t=0{,}7\\pm\\sqrt{0{,}49-0{,}48}\\\\&=0{,}7\\pm0{,}1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Villkoret \\(p\\ge q\\)</p><p>Alltså är \\(p=0{,}8\\) och \\(q=0{,}6\\). Kontroll: \\(1-0{,}2\\cdot0{,}4=0{,}92\\) och \\(0{,}8\\cdot0{,}4+0{,}2\\cdot0{,}6=0{,}44\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0{,}8\\) och \\(q=0{,}6\\)</p></div>",
     "familj": "Exakt antal träffar",
-    "geogebra": false,
+    "geogebra": true,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -102372,7 +102421,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.135",
@@ -102386,7 +102436,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sannolikheten för regn är 0,3 på lördag och 0,4 på söndag. Hur stor är sannolikheten att det regnar båda dagarna om du antar att dagarnas väder är oberoende?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När händelserna är oberoende påverkar den ena inte den andra.</p></li><li><p>Sannolikheten att båda inträffar fås därför genom att multiplicera sannolikheterna.</p></li><li><p>\\(0{,}3\\cdot0{,}4=\\)<strong>0,12</strong></p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{regn båda dagarna})=0{,}3\\cdot0{,}4\\\\&=0{,}12\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,12</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -102404,7 +102454,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.136",
@@ -102418,7 +102469,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett system består av tre komponenter. Varje komponent fungerar med sannolikheten 0,90, oberoende av de andra. Om någon komponent går sönder stannar systemet.</p><p>a) Hur stor är sannolikheten att systemet fungerar?<br>b) Hur stor är sannolikheten att systemet stannar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Alla tre måste fungera:</p><div class=\"facit-matte\">\\[0{,}90^3=0{,}729\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>”Systemet fungerar inte” är komplementet:</p><div class=\"facit-matte\">\\[1-0{,}729=0{,}271\\].</div></div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar: a) 0,729  b) 0,271.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systemet fungerar bara om alla tre komponenterna fungerar</p><p>Alla tre ska fungera samtidigt.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{fungerar})=0{,}90^3\\\\&=0{,}729\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,729</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><p>Systemet stannar om det inte fungerar.</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{stannar})=1-0{,}729\\\\&=0{,}271\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,271</p></div></div></div></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": true,
@@ -102439,16 +102490,16 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett system består av tre komponenter. Varje komponent fungerar med sannolikheten 0,90, oberoende av de andra. Om någon komponent går sönder stannar systemet.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att systemet fungerar?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Alla tre komponenter måste fungera</strong></p><p>Multiplicera de tre oberoende sannolikheterna: \\(0{,}90\\cdot0{,}90\\cdot0{,}90=0{,}729\\).</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}9^3=\\)<strong>0,729</strong>.</p></div></div>",
-        "ledtrad": "<p>Hur många komponenter måste fungera samtidigt?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systemet fungerar bara om alla tre komponenterna fungerar</p><p>Alla tre ska fungera samtidigt.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{fungerar})=0{,}90^3\\\\&=0{,}729\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,729</p></div>",
+        "ledtrad": "<p>Alla tre komponenterna måste fungera.</p>",
         "niva": "C",
         "poang": "0/1/0"
       },
       {
         "etikett": "b",
         "t": "<p>Ett system består av tre komponenter. Varje komponent fungerar med sannolikheten 0,90, oberoende av de andra. Om någon komponent går sönder stannar systemet.</p><div class=\"spel-en-del\">Hur stor är sannolikheten att systemet stannar?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Använd komplementhändelsen</strong></p><p>Sannolikheten att alla tre fungerar är \\(0{,}90^3=0{,}729\\). Sannolikheten att systemet stannar är därför \\(1-0{,}729=0{,}271\\).</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>0,271</strong>.</p></div></div>",
-        "ledtrad": "<p>Hur stor är sannolikheten att alla tre komponenterna fungerar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><p>Systemet stannar om det inte fungerar.</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{stannar})=1-0{,}729\\\\&=0{,}271\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,271</p></div>",
+        "ledtrad": "<p>Systemet stannar när det inte fungerar. Använd a.</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
@@ -102460,7 +102511,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.137",
@@ -102473,26 +102525,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två oberoende händelser har sannolikheterna 0,4 och 0,3. Bestäm sannolikheten att båda inträffar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När händelserna är oberoende påverkar den ena inte den andra.</p></li><li><p>Sannolikheten att båda inträffar fås därför genom att multiplicera sannolikheterna.</p></li><li><p><strong>\\(0{,}4\\cdot0{,}3=0{,}12\\)</strong>.</p></li></ol></div>",
+    "t": "<p>Leo glömmer nycklarna hemma med sannolikheten 0,10 och mobilen med sannolikheten 0,15. Det ena påverkar inte det andra. Hur stor är sannolikheten att han glömmer både nycklarna och mobilen samma dag?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{glömmer båda})=0{,}10\\cdot0{,}15\\\\&=0{,}015\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,015</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "0.12",
+    "rättSvar": "0.015",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>För oberoende händelser är \\(P(A\\cap B)=P(A)P(B)\\).</p>",
+    "ledtrad": "<p>Multiplicera sannolikheterna för de två händelserna.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.138",
@@ -102506,7 +102559,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En symmetrisk tärning har \\(n\\) sidor och exakt en röd sida. Sannolikheten att få rött fyra gånger i rad är \\(\\frac{1}{625}\\). Hur många sidor har tärningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>En röd sida betyder</p><div class=\"facit-matte\">\\[P(\\text{rött})=1/n\\].</div></div></li><li><p>Fyra röda i rad har därför sannolikheten \\((1/n)^4\\).</p></li><li><p>\\((1/n)^4=1/625=1/5^4\\), alltså \\(n=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: 5 sidor.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><p>Sannolikheten för rött är \\(\\frac1n\\) i varje kast.</p><div class=\"facit-matte\">\\[\\left(\\frac1n\\right)^4=\\frac{1}{625}\\]</div></li><li><p class=\"facit-rubrik\">Jämför nämnarna</p><div class=\"facit-matte\">\\[n^4=625\\]</div></li><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 4 är 625?</p><div class=\"facit-matte\">\\[5^4=5\\cdot5\\cdot5\\cdot5=625\\ \\Rightarrow\\ n=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=5\\)</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
@@ -102524,7 +102577,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.139",
@@ -103183,9 +103237,9 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Du upprepar ett försök där sannolikheten att lyckas är \\(p\\) varje gång. Försöken är oberoende. Sannolikheten att lyckas exakt en gång på två försök är 0,42.</p><p>a) Vilka två värden kan \\(p\\) ha?<br>b) Hur stor är sannolikheten att lyckas minst två gånger på tre försök? Beräkna den för båda värdena på \\(p\\).<br>c) För vilket av värdena på \\(p\\) är sannolikheten i b större än 50 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(2p(1-p)=0{,}42\\Rightarrow p^2-p+0{,}21=0\\), vilket ger \\(p=0{,}30\\) eller \\(p=0{,}70\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid tre försök är</p><div class=\"facit-matte\">\\[P(\\text{minst 2})=3p^2(1-p)+p^3\\].</div></div></li><li><p>För \\(p=0{,}30\\) blir det 0,216 och för \\(p=0{,}70\\) blir det 0,784.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bara \\(p=0{,}70\\) ger en sannolikhet större än 0,5.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar: 0,30; 0,70; 0,216; 0,784; 0,70.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en lyckad på två försök</p><p>Lyckas–misslyckas eller misslyckas–lyckas:</p><div class=\"facit-matte\">\\[2p(1-p)=0{,}42\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen grafiskt</p><p>Rita \\(y=2p(1-p)\\) och linjen \\(y=0{,}42\\). Graferna skär varandra där \\(p=0{,}3\\) och \\(p=0{,}7\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" role=\"img\" aria-label=\"Grafen till y = 2p(1 − p), en nedåtvänd parabel, och den vågräta linjen y = 0,42. De skär varandra där p = 0,3 och p = 0,7.\" style=\"max-width:100%;height:auto\"><title>Grafen till y = 2p(1 − p), en nedåtvänd parabel, och den vågräta linjen y = 0,42. De skär varandra där p = 0,3 och p = 0,7.</title><rect width=\"360\" height=\"250\" fill=\"#fff\"/><line x1=\"102.4\" y1=\"210.0\" x2=\"102.4\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"158.8\" y1=\"210.0\" x2=\"158.8\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"215.1\" y1=\"210.0\" x2=\"215.1\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"271.5\" y1=\"210.0\" x2=\"271.5\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"327.9\" y1=\"210.0\" x2=\"327.9\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"178.0\" x2=\"342.0\" y2=\"178.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"146.0\" x2=\"342.0\" y2=\"146.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"114.0\" x2=\"342.0\" y2=\"114.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"82.0\" x2=\"342.0\" y2=\"82.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"50.0\" x2=\"342.0\" y2=\"50.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"210.0\" x2=\"343.0\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,210.0 343.0,214.1 343.0,205.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"210.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"102.4\" y1=\"206.0\" x2=\"102.4\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"102.4\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,2</text><line x1=\"158.8\" y1=\"206.0\" x2=\"158.8\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"158.8\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,4</text><line x1=\"215.1\" y1=\"206.0\" x2=\"215.1\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"215.1\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,6</text><line x1=\"271.5\" y1=\"206.0\" x2=\"271.5\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"271.5\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,8</text><line x1=\"327.9\" y1=\"206.0\" x2=\"327.9\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"327.9\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"178.0\" x2=\"50.0\" y2=\"178.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"182.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,1</text><line x1=\"42.0\" y1=\"146.0\" x2=\"50.0\" y2=\"146.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"150.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,2</text><line x1=\"42.0\" y1=\"114.0\" x2=\"50.0\" y2=\"114.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"118.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,3</text><line x1=\"42.0\" y1=\"82.0\" x2=\"50.0\" y2=\"82.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"86.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,4</text><line x1=\"42.0\" y1=\"50.0\" x2=\"50.0\" y2=\"50.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"54.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,5</text><text x=\"350.0\" y=\"201.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">p</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"75.6\" x2=\"342.0\" y2=\"75.6\" stroke=\"#b13b19\" stroke-width=\"1.8\" stroke-dasharray=\"7 5\"/><polyline points=\"46.0,210.0 47.2,207.3 48.4,204.6 49.6,201.9 50.8,199.3 52.0,196.7 53.2,194.1 54.4,191.5 55.6,189.0 56.8,186.5 58.0,184.0 59.2,181.5 60.4,179.0 61.6,176.6 62.8,174.2 64.0,171.8 65.2,169.4 66.4,167.1 67.6,164.8 68.8,162.5 70.0,160.2 71.2,158.0 72.4,155.8 73.6,153.6 74.8,151.4 76.0,149.2 77.2,147.1 78.3,145.0 79.5,142.9 80.7,140.8 81.9,138.8 83.1,136.8 84.3,134.8 85.5,132.8 86.7,130.9 87.9,129.0 89.1,127.1 90.3,125.2 91.5,123.3 92.7,121.5 93.9,119.7 95.1,117.9 96.3,116.2 97.5,114.4 98.7,112.7 99.9,111.0 101.1,109.3 102.3,107.7 103.5,106.1 104.7,104.5 105.9,102.9 107.1,101.3 108.3,99.8 109.5,98.3 110.7,96.8 111.9,95.4 113.1,93.9 114.3,92.5 115.5,91.1 116.7,89.8 117.9,88.4 119.1,87.1 120.3,85.8 121.5,84.5 122.7,83.3 123.9,82.0 125.1,80.8 126.3,79.7 127.5,78.5 128.7,77.4 129.9,76.2 131.1,75.2 132.3,74.1 133.5,73.0 134.7,72.0 135.9,71.0 137.1,70.1 138.3,69.1 139.5,68.2 140.6,67.3 141.8,66.4 143.0,65.5 144.2,64.7 145.4,63.9 146.6,63.1 147.8,62.3 149.0,61.6 150.2,60.9 151.4,60.2 152.6,59.5 153.8,58.8 155.0,58.2 156.2,57.6 157.4,57.0 158.6,56.5 159.8,55.9 161.0,55.4 162.2,54.9 163.4,54.5 164.6,54.0 165.8,53.6 167.0,53.2 168.2,52.8 169.4,52.5 170.6,52.2 171.8,51.8 173.0,51.6 174.2,51.3 175.4,51.1 176.6,50.9 177.8,50.7 179.0,50.5 180.2,50.4 181.4,50.2 182.6,50.2 183.8,50.1 185.0,50.0 186.2,50.0 187.4,50.0 188.6,50.0 189.8,50.1 191.0,50.1 192.2,50.2 193.4,50.3 194.6,50.5 195.8,50.6 197.0,50.8 198.2,51.0 199.4,51.2 200.6,51.5 201.8,51.8 203.0,52.1 204.1,52.4 205.3,52.7 206.5,53.1 207.7,53.5 208.9,53.9 210.1,54.3 211.3,54.8 212.5,55.3 213.7,55.8 214.9,56.3 216.1,56.9 217.3,57.4 218.5,58.0 219.7,58.6 220.9,59.3 222.1,60.0 223.3,60.7 224.5,61.4 225.7,62.1 226.9,62.9 228.1,63.6 229.3,64.4 230.5,65.3 231.7,66.1 232.9,67.0 234.1,67.9 235.3,68.8 236.5,69.8 237.7,70.7 238.9,71.7 240.1,72.7 241.3,73.8 242.5,74.8 243.7,75.9 244.9,77.0 246.1,78.2 247.3,79.3 248.5,80.5 249.7,81.7 250.9,82.9 252.1,84.2 253.3,85.4 254.5,86.7 255.7,88.0 256.9,89.4 258.1,90.7 259.3,92.1 260.5,93.5 261.7,94.9 262.9,96.4 264.1,97.9 265.3,99.4 266.4,100.9 267.6,102.4 268.8,104.0 270.0,105.6 271.2,107.2 272.4,108.9 273.6,110.5 274.8,112.2 276.0,113.9 277.2,115.6 278.4,117.4 279.6,119.2 280.8,121.0 282.0,122.8 283.2,124.6 284.4,126.5 285.6,128.4 286.8,130.3 288.0,132.3 289.2,134.2 290.4,136.2 291.6,138.2 292.8,140.2 294.0,142.3 295.2,144.4 296.4,146.5 297.6,148.6 298.8,150.7 300.0,152.9 301.2,155.1 302.4,157.3 303.6,159.6 304.8,161.8 306.0,164.1 307.2,166.4 308.4,168.7 309.6,171.1 310.8,173.5 312.0,175.9 313.2,178.3 314.4,180.8 315.6,183.2 316.8,185.7 318.0,188.2 319.2,190.8 320.4,193.3 321.6,195.9 322.8,198.5 324.0,201.2 325.2,203.8 326.4,206.5 327.6,209.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"130.6\" cy=\"75.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"122.6\" y=\"63.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">p = 0,3</text><circle cx=\"243.3\" cy=\"75.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"251.3\" y=\"63.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">p = 0,7</text><text x=\"187.0\" y=\"94.8\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 0,42</text></svg></span></li><li><p class=\"facit-rubrik\">Alternativ: pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&p^2-p+0{,}21=0\\\\&p=0{,}5\\pm\\sqrt{0{,}25-0{,}21}\\\\&=0{,}5\\pm0{,}2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0{,}3\\) eller \\(p=0{,}7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst två av tre: exakt två eller tre</p><div class=\"facit-matte\">\\[P=3p^2(1-p)+p^3\\]</div></li><li><p class=\"facit-rubrik\">\\(p=0{,}3\\)</p><div class=\"facit-matte\">\\[3\\cdot0{,}09\\cdot0{,}7+0{,}027=0{,}216\\]</div></li><li><p class=\"facit-rubrik\">\\(p=0{,}7\\)</p><div class=\"facit-matte\">\\[3\\cdot0{,}49\\cdot0{,}3+0{,}343=0{,}784\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,216 för \\(p=0{,}3\\) och 0,784 för \\(p=0{,}7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med 0,5</p><p>0,216 är mindre än 0,5 och 0,784 är större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0{,}7\\)</p></div></div></div></div>",
     "familj": "Exakt antal träffar",
-    "geogebra": false,
+    "geogebra": true,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -103236,32 +103290,35 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Du gör två oberoende försök med samma sannolikhet \\(p\\) att lyckas varje gång. Sannolikheten att lyckas exakt en gång är 0,42. Vilka två värden kan \\(p\\) ha?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(2p(1-p)=0{,}42\\Rightarrow p^2-p+0{,}21=0\\), vilket ger \\(p=0{,}30\\) eller \\(p=0{,}70\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en lyckad på två försök</p><p>Lyckas–misslyckas eller misslyckas–lyckas:</p><div class=\"facit-matte\">\\[2p(1-p)=0{,}42\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen grafiskt</p><p>Rita \\(y=2p(1-p)\\) och linjen \\(y=0{,}42\\). Graferna skär varandra där \\(p=0{,}3\\) och \\(p=0{,}7\\).</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 250\" width=\"360\" height=\"250\" role=\"img\" aria-label=\"Grafen till y = 2p(1 − p), en nedåtvänd parabel, och den vågräta linjen y = 0,42. De skär varandra där p = 0,3 och p = 0,7.\" style=\"max-width:100%;height:auto\"><title>Grafen till y = 2p(1 − p), en nedåtvänd parabel, och den vågräta linjen y = 0,42. De skär varandra där p = 0,3 och p = 0,7.</title><rect width=\"360\" height=\"250\" fill=\"#fff\"/><line x1=\"102.4\" y1=\"210.0\" x2=\"102.4\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"158.8\" y1=\"210.0\" x2=\"158.8\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"215.1\" y1=\"210.0\" x2=\"215.1\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"271.5\" y1=\"210.0\" x2=\"271.5\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"327.9\" y1=\"210.0\" x2=\"327.9\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"178.0\" x2=\"342.0\" y2=\"178.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"146.0\" x2=\"342.0\" y2=\"146.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"114.0\" x2=\"342.0\" y2=\"114.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"82.0\" x2=\"342.0\" y2=\"82.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"50.0\" x2=\"342.0\" y2=\"50.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"210.0\" x2=\"343.0\" y2=\"210.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,210.0 343.0,214.1 343.0,205.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"210.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"102.4\" y1=\"206.0\" x2=\"102.4\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"102.4\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,2</text><line x1=\"158.8\" y1=\"206.0\" x2=\"158.8\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"158.8\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,4</text><line x1=\"215.1\" y1=\"206.0\" x2=\"215.1\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"215.1\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,6</text><line x1=\"271.5\" y1=\"206.0\" x2=\"271.5\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"271.5\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,8</text><line x1=\"327.9\" y1=\"206.0\" x2=\"327.9\" y2=\"214.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"327.9\" y=\"228.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"42.0\" y1=\"178.0\" x2=\"50.0\" y2=\"178.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"182.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,1</text><line x1=\"42.0\" y1=\"146.0\" x2=\"50.0\" y2=\"146.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"150.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,2</text><line x1=\"42.0\" y1=\"114.0\" x2=\"50.0\" y2=\"114.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"118.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,3</text><line x1=\"42.0\" y1=\"82.0\" x2=\"50.0\" y2=\"82.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"86.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,4</text><line x1=\"42.0\" y1=\"50.0\" x2=\"50.0\" y2=\"50.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"54.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">0,5</text><text x=\"350.0\" y=\"201.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">p</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><line x1=\"46.0\" y1=\"75.6\" x2=\"342.0\" y2=\"75.6\" stroke=\"#b13b19\" stroke-width=\"1.8\" stroke-dasharray=\"7 5\"/><polyline points=\"46.0,210.0 47.2,207.3 48.4,204.6 49.6,201.9 50.8,199.3 52.0,196.7 53.2,194.1 54.4,191.5 55.6,189.0 56.8,186.5 58.0,184.0 59.2,181.5 60.4,179.0 61.6,176.6 62.8,174.2 64.0,171.8 65.2,169.4 66.4,167.1 67.6,164.8 68.8,162.5 70.0,160.2 71.2,158.0 72.4,155.8 73.6,153.6 74.8,151.4 76.0,149.2 77.2,147.1 78.3,145.0 79.5,142.9 80.7,140.8 81.9,138.8 83.1,136.8 84.3,134.8 85.5,132.8 86.7,130.9 87.9,129.0 89.1,127.1 90.3,125.2 91.5,123.3 92.7,121.5 93.9,119.7 95.1,117.9 96.3,116.2 97.5,114.4 98.7,112.7 99.9,111.0 101.1,109.3 102.3,107.7 103.5,106.1 104.7,104.5 105.9,102.9 107.1,101.3 108.3,99.8 109.5,98.3 110.7,96.8 111.9,95.4 113.1,93.9 114.3,92.5 115.5,91.1 116.7,89.8 117.9,88.4 119.1,87.1 120.3,85.8 121.5,84.5 122.7,83.3 123.9,82.0 125.1,80.8 126.3,79.7 127.5,78.5 128.7,77.4 129.9,76.2 131.1,75.2 132.3,74.1 133.5,73.0 134.7,72.0 135.9,71.0 137.1,70.1 138.3,69.1 139.5,68.2 140.6,67.3 141.8,66.4 143.0,65.5 144.2,64.7 145.4,63.9 146.6,63.1 147.8,62.3 149.0,61.6 150.2,60.9 151.4,60.2 152.6,59.5 153.8,58.8 155.0,58.2 156.2,57.6 157.4,57.0 158.6,56.5 159.8,55.9 161.0,55.4 162.2,54.9 163.4,54.5 164.6,54.0 165.8,53.6 167.0,53.2 168.2,52.8 169.4,52.5 170.6,52.2 171.8,51.8 173.0,51.6 174.2,51.3 175.4,51.1 176.6,50.9 177.8,50.7 179.0,50.5 180.2,50.4 181.4,50.2 182.6,50.2 183.8,50.1 185.0,50.0 186.2,50.0 187.4,50.0 188.6,50.0 189.8,50.1 191.0,50.1 192.2,50.2 193.4,50.3 194.6,50.5 195.8,50.6 197.0,50.8 198.2,51.0 199.4,51.2 200.6,51.5 201.8,51.8 203.0,52.1 204.1,52.4 205.3,52.7 206.5,53.1 207.7,53.5 208.9,53.9 210.1,54.3 211.3,54.8 212.5,55.3 213.7,55.8 214.9,56.3 216.1,56.9 217.3,57.4 218.5,58.0 219.7,58.6 220.9,59.3 222.1,60.0 223.3,60.7 224.5,61.4 225.7,62.1 226.9,62.9 228.1,63.6 229.3,64.4 230.5,65.3 231.7,66.1 232.9,67.0 234.1,67.9 235.3,68.8 236.5,69.8 237.7,70.7 238.9,71.7 240.1,72.7 241.3,73.8 242.5,74.8 243.7,75.9 244.9,77.0 246.1,78.2 247.3,79.3 248.5,80.5 249.7,81.7 250.9,82.9 252.1,84.2 253.3,85.4 254.5,86.7 255.7,88.0 256.9,89.4 258.1,90.7 259.3,92.1 260.5,93.5 261.7,94.9 262.9,96.4 264.1,97.9 265.3,99.4 266.4,100.9 267.6,102.4 268.8,104.0 270.0,105.6 271.2,107.2 272.4,108.9 273.6,110.5 274.8,112.2 276.0,113.9 277.2,115.6 278.4,117.4 279.6,119.2 280.8,121.0 282.0,122.8 283.2,124.6 284.4,126.5 285.6,128.4 286.8,130.3 288.0,132.3 289.2,134.2 290.4,136.2 291.6,138.2 292.8,140.2 294.0,142.3 295.2,144.4 296.4,146.5 297.6,148.6 298.8,150.7 300.0,152.9 301.2,155.1 302.4,157.3 303.6,159.6 304.8,161.8 306.0,164.1 307.2,166.4 308.4,168.7 309.6,171.1 310.8,173.5 312.0,175.9 313.2,178.3 314.4,180.8 315.6,183.2 316.8,185.7 318.0,188.2 319.2,190.8 320.4,193.3 321.6,195.9 322.8,198.5 324.0,201.2 325.2,203.8 326.4,206.5 327.6,209.2\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"130.6\" cy=\"75.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"122.6\" y=\"63.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">p = 0,3</text><circle cx=\"243.3\" cy=\"75.6\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"251.3\" y=\"63.6\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">p = 0,7</text><text x=\"187.0\" y=\"94.8\" fill=\"#b13b19\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">y = 0,42</text></svg></span></li><li><p class=\"facit-rubrik\">Alternativ: pq-formeln</p><div class=\"facit-matte\">\\[\\begin{aligned}&p^2-p+0{,}21=0\\\\&p=0{,}5\\pm\\sqrt{0{,}25-0{,}21}\\\\&=0{,}5\\pm0{,}2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0{,}3\\) eller \\(p=0{,}7\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Det kan vara det första eller det andra försöket som lyckas. Hur kan du skriva sannolikheten för var och en av de två ordningarna med \\(p\\)?</p>",
+        "ledtrad": "<p>Exakt en lyckad kan komma i första eller andra försöket. Ställ upp en ekvation och lös den grafiskt.</p>",
         "traningsniva": 5,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Du gör tre oberoende försök. Sannolikheten \\(p\\) att lyckas är densamma varje gång. Hur stor är sannolikheten att lyckas minst två gånger om \\(p=0{,}3\\)? Hur stor är den om \\(p=0{,}7\\)?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid tre försök är</p><div class=\"facit-matte\">\\[P(\\text{minst 2})=3p^2(1-p)+p^3\\].</div></div></li><li><p>För \\(p=0{,}30\\) blir det 0,216 och för \\(p=0{,}70\\) blir det 0,784.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst två av tre: exakt två eller tre</p><div class=\"facit-matte\">\\[P=3p^2(1-p)+p^3\\]</div></li><li><p class=\"facit-rubrik\">\\(p=0{,}3\\)</p><div class=\"facit-matte\">\\[3\\cdot0{,}09\\cdot0{,}7+0{,}027=0{,}216\\]</div></li><li><p class=\"facit-rubrik\">\\(p=0{,}7\\)</p><div class=\"facit-matte\">\\[3\\cdot0{,}49\\cdot0{,}3+0{,}343=0{,}784\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,216 för \\(p=0{,}3\\) och 0,784 för \\(p=0{,}7\\)</p></div>",
         "niva": "A",
         "poang": "0/0/1",
-        "ledtrad": "<p>Minst två lyckade försök kan betyda exakt två eller alla tre. Hur många ordningar finns det med exakt två lyckade försök?</p>",
+        "ledtrad": "<p>Minst två betyder exakt två eller alla tre.</p>",
         "traningsniva": 5,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["p = 0,3", "p = 0,7"]
+        "svarEtiketter": [
+          "p = 0,3",
+          "p = 0,7"
+        ]
       },
       {
         "etikett": "c",
         "t": "<p>Du gör tre oberoende försök. När chansen att lyckas i varje försök är \\(p=0{,}3\\) är sannolikheten för minst två lyckade försök 0,216. När \\(p=0{,}7\\) är den 0,784. För vilket värde på \\(p\\) är chansen att lyckas minst två gånger större än 50 %?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Bara \\(p=0{,}70\\) ger en sannolikhet större än 0,5.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med 0,5</p><p>0,216 är mindre än 0,5 och 0,784 är större.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(p=0{,}7\\)</p></div>",
         "niva": "A",
         "poang": "0/0/1",
-        "ledtrad": "<p>Jämför sannolikheten för minst två lyckade försök i varje fall med 0,5.</p>",
+        "ledtrad": "<p>Vilket av värdena i b är större än 0,5?</p>",
         "traningsniva": 5,
         "arbetsinsats": 2
       }
@@ -103273,7 +103330,8 @@ window.BANKMA1 = [
       null,
       null,
       "sannolikhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.155",
@@ -103458,7 +103516,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du singlar slant och kastar en vanlig sexsidig tärning. Hur stor är sannolikheten att du får krona och att tärningen visar mer än 4?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När händelserna är oberoende påverkar den ena inte den andra.</p></li><li><p>Sannolikheten att båda inträffar fås därför genom att multiplicera sannolikheterna.</p></li><li><p>\\(\\frac12\\cdot\\frac26=\\)<strong>\\(\\frac{1}{6}\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten för var och en</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{krona})=\\frac12\\\\&P(\\text{mer än 4})=\\frac26=\\frac13\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[P=\\frac12\\cdot\\frac13=\\frac16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac16\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -103476,7 +103534,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.160",
@@ -103705,7 +103765,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En maskin startar med sannolikheten 0,95 vid varje startförsök. Försöken är oberoende. Hur stor är sannolikheten att maskinen startar vid båda försöken om du provar två gånger?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När händelserna är oberoende påverkar den ena inte den andra.</p></li><li><p>Sannolikheten att båda inträffar fås därför genom att multiplicera sannolikheterna.</p></li><li><p>\\(0{,}95^2=\\)<strong>0,9025</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{startar båda gångerna})\\\\&=0{,}95\\cdot0{,}95\\\\&=0{,}9025\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9025</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": true,
@@ -103723,7 +103783,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
     ],
-    "svarFormat": "sannolikhet"
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.166",
@@ -107932,7 +107993,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Mira singlar slant tre gånger. Hon räknar ut att sannolikheten för exakt två kronor är \\((1/2)^3=1/8\\). Vad har hon missat?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\((1/2)^3=1/8\\) är sannolikheten för <em>en bestämd följd</em>, till exempel KKL.</p></li><li><p>Exakt två kronor kan ske som KKL, KLK eller LKK.</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(3/8\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\((1/2)^3\\) är sannolikheten för en bestämd ordning</p><p>Till exempel KKL, alltså krona, krona, klave.</p></li><li><p class=\"facit-rubrik\">Två kronor kan komma i tre ordningar</p><p>KKL, KLK och LKK.</p></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för de olika ordningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{exakt två kronor})=3\\cdot\\frac18\\\\&=\\frac38\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon har bara räknat en ordning. Det finns tre ordningar, så sannolikheten är \\(\\frac38\\).</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
@@ -107951,7 +108012,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
     ],
-    "alternativ": [{"txt": "Det finns två möjliga placeringar av de två kronorna, så sannolikheten är \\(2/8\\).", "ratt": false, "kommentar": "Två kronor kan komma i kast 1 och 2, 1 och 3 eller 2 och 3. Det är tre placeringar."}, {"txt": "Det finns tre möjliga placeringar av de två kronorna, så sannolikheten är \\(3/8\\).", "ratt": true}, {"txt": "Man ska räkna komplementet till tre kronor, så sannolikheten är \\(7/8\\).", "ratt": false, "kommentar": "7/8 är sannolikheten för att inte få tre kronor."}, {"txt": "Myntkasten är beroende, så produkten \\((1/2)^3\\) får inte användas.", "ratt": false, "kommentar": "Myntkasten är oberoende, så produkten får användas."}]
+    "alternativ": [
+      {
+        "txt": "Det finns två möjliga placeringar av de två kronorna, så sannolikheten är \\(2/8\\).",
+        "ratt": false,
+        "kommentar": "Två kronor kan komma i kast 1 och 2, 1 och 3 eller 2 och 3. Det är tre placeringar."
+      },
+      {
+        "txt": "Det finns tre möjliga placeringar av de två kronorna, så sannolikheten är \\(3/8\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Man ska räkna komplementet till tre kronor, så sannolikheten är \\(7/8\\).",
+        "ratt": false,
+        "kommentar": "7/8 är sannolikheten för att inte få tre kronor."
+      },
+      {
+        "txt": "Myntkasten är beroende, så produkten \\((1/2)^3\\) får inte användas.",
+        "ratt": false,
+        "kommentar": "Myntkasten är oberoende, så produkten får användas."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.406",
@@ -107966,7 +108048,7 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>Träffchansen är 0,30 i vart och ett av två oberoende försök. Vilket uttryck ger sannolikheten för exakt en träff?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exakt en träff kan ske som träff–miss eller miss–träff.</p></li><li><p>Varje ordning har sannolikheten \\(0{,}30\\cdot0{,}70\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: \\(2\\cdot0{,}30\\cdot0{,}70\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en träff kan komma på två sätt</p><p>Träff–miss eller miss–träff.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><p>Varje ordning har sannolikheten</p><div class=\"facit-matte\">\\[0{,}30\\cdot0{,}70\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för de olika ordningarna</p><div class=\"facit-matte\">\\[P(\\text{exakt en})=2\\cdot0{,}30\\cdot0{,}70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\cdot0{,}30\\cdot0{,}70\\)</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
@@ -107985,7 +108067,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
     ],
-    "alternativ": [{"txt": "\\(0{,}30^2\\)", "ratt": false, "kommentar": "0,30² är sannolikheten för två träffar."}, {"txt": "\\(1-0{,}30^2\\)", "ratt": false, "kommentar": "1 − 0,30² är sannolikheten att inte få två träffar."}, {"txt": "\\(2\\cdot0{,}30\\cdot0{,}70\\)", "ratt": true}, {"txt": "\\(0{,}30+0{,}70\\)", "ratt": false, "kommentar": "0,30 + 0,70 = 1, och det är inte sannolikheten för exakt en träff."}]
+    "alternativ": [
+      {
+        "txt": "\\(0{,}30^2\\)",
+        "ratt": false,
+        "kommentar": "0,30² är sannolikheten för två träffar."
+      },
+      {
+        "txt": "\\(1-0{,}30^2\\)",
+        "ratt": false,
+        "kommentar": "1 − 0,30² är sannolikheten att inte få två träffar."
+      },
+      {
+        "txt": "\\(2\\cdot0{,}30\\cdot0{,}70\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(0{,}30+0{,}70\\)",
+        "ratt": false,
+        "kommentar": "0,30 + 0,70 = 1, och det är inte sannolikheten för exakt en träff."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.407",
@@ -107999,7 +108102,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett rättvist mynt kastas fyra gånger. Bestäm sannolikheten att få <strong>minst tre</strong> kronor.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Minst tre kronor betyder exakt tre eller exakt fyra.</p></li><li><p>Exakt tre kan ske på \\(\\binom43=4\\) sätt och exakt fyra på ett sätt.</p></li><li><div class=\"facit-matte\">\\[P=(4+1)/16=5/16=0{,}3125\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: \\(5/16\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla utfall med fyra kast</p><p>Det finns \\(2^4=16\\) lika sannolika utfall.</p></li><li><p class=\"facit-rubrik\">Minst tre kronor betyder tre eller fyra kronor</p><p>Tre kronor: klaven kan komma i 4 olika kast, alltså 4 utfall. Fyra kronor: 1 utfall.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P=\\frac{4+1}{16}=\\frac{5}{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{16}\\)</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
@@ -108016,7 +108119,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
-    ]
+    ],
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.408",
@@ -108348,8 +108453,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du kastar två vanliga tärningar. Hur stor är sannolikheten att båda visar en sexa?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kasten påverkar inte varandra, så sannolikheterna för varje steg multipliceras.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[\\frac{\\frac{1}{6}\\cdot 1}{6}=\\frac{1}{36}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{36}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{två sexor})=\\frac16\\cdot\\frac16\\\\&=\\frac{1}{36}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{36}\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -108360,14 +108464,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Är händelserna oberoende? Multiplicera sannolikheterna för de steg som ska inträffa.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur stor är sannolikheten för en sexa på en tärning?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.418",
@@ -108380,9 +108485,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du singlar slant tre gånger. Hur stor är sannolikheten att få krona alla tre gångerna?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kasten påverkar inte varandra, så sannolikheterna för varje steg multipliceras.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[\\frac{\\frac{\\frac{1}{2}\\cdot 1}{2}\\cdot 1}{2}=\\frac{1}{8}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{8}\\)</strong></p></div></div>",
+    "t": "<p>I en frågesport finns tre frågor som besvaras med ja eller nej. Du gissar på alla tre. Hur stor är sannolikheten att du gissar rätt på alla?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Chansen att gissa rätt på en fråga</p><p>Två svar, ja och nej, så \\(P(\\text{rätt})=\\frac12\\).</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{alla rätt})=\\frac12\\cdot\\frac12\\cdot\\frac12\\\\&=\\frac18\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac18\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -108393,14 +108497,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Är händelserna oberoende? Multiplicera sannolikheterna för de steg som ska inträffa.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur stor är chansen att gissa rätt på en ja/nej-fråga?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.419",
@@ -108414,8 +108519,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett lyckohjul har fem lika stora fält numrerade från 1 till 5. Du snurrar på hjulet och singlar slant. Hur stor är sannolikheten att pilen stannar på 5 och myntet visar krona?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Lyckohjulet och myntet påverkar inte varandra, så sannolikheterna multipliceras:</p><div class=\"facit-matte\">\\[\\frac{\\frac{1}{5}\\cdot 1}{2}=\\frac{1}{10}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{10}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[P(5\\text{ och krona})=\\frac15\\cdot\\frac12=\\frac{1}{10}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{10}\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -108426,14 +108530,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Är händelserna oberoende? Multiplicera sannolikheterna för de steg som ska inträffa.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hjulet och myntet påverkar inte varandra. Bestäm sannolikheten för var och en först.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.420",
@@ -108447,8 +108552,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du kastar en vanlig tärning två gånger. Hur stor är sannolikheten att du får en etta i första kastet och ett jämnt tal i det andra?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kasten påverkar inte varandra, så sannolikheterna för varje steg multipliceras.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[\\frac{\\frac{1}{6}\\cdot 3}{6}=\\frac{3}{36}=\\frac{1}{12}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{12}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten i varje kast</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{etta})=\\frac16\\\\&P(\\text{jämnt})=\\frac36=\\frac12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[P=\\frac16\\cdot\\frac12=\\frac{1}{12}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{1}{12}\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -108459,14 +108563,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Är händelserna oberoende? Multiplicera sannolikheterna för de steg som ska inträffa.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur många av tärningens sidor är jämna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.421",
@@ -108480,8 +108585,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du singlar slant två gånger. Hur stor är sannolikheten att få krona exakt en gång?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kasten påverkar inte varandra, så sannolikheterna för varje steg multipliceras.</p></li><li><p>Utfallen KK, KL, LK och LL är lika sannolika.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">KL och LK är gynnsamma:</p><div class=\"facit-matte\">\\[\\frac{2}{4}=\\frac{1}{2}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{1}{2}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla utfall med två kast</p><p>KK, KL, LK och LL är lika sannolika.</p></li><li><p class=\"facit-rubrik\">Exakt en krona</p><p>KL och LK, alltså 2 av 4 utfall.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P=\\frac24=\\frac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac12\\)</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
@@ -108492,14 +108596,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Är händelserna oberoende? Multiplicera sannolikheterna för de steg som ska inträffa.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Skriv upp alla fyra utfallen med K för krona och L för klave.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.422",
@@ -108513,8 +108618,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du kastar en vanlig tärning två gånger. Hur stor är sannolikheten att du får exakt en sexa?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kasten påverkar inte varandra, så sannolikheterna för varje steg multipliceras.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Sexa sedan inte sexa:</p><div class=\"facit-matte\">\\[\\frac{\\frac{1}{6}\\cdot 5}{6}=\\frac{5}{36}\\]</div></div></li><li><p>Inte sexa sedan sexa: 5/36.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Summan är</p><div class=\"facit-matte\">\\[\\frac{10}{36}=\\frac{5}{18}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{5}{18}\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sexan kan komma i första eller i andra kastet</p><p>Sexa–inte sexa eller inte sexa–sexa.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\frac16\\cdot\\frac56=\\frac{5}{36}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för de olika ordningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{exakt en sexa})=2\\cdot\\frac{5}{36}=\\frac{10}{36}\\\\&=\\frac{5}{18}\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{18}\\)</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
@@ -108525,14 +108629,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Är händelserna oberoende? Multiplicera sannolikheterna för de steg som ska inträffa.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Hur stor är sannolikheten att inte få en sexa? Sexan kan komma i båda kasten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.423",
@@ -108545,27 +108650,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du kastar ett mynt tre gånger. Hur stor är sannolikheten att få krona exakt två gånger?</p>",
-    "kgInstruktion": "Svara i bråkform.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kasten påverkar inte varandra, så sannolikheterna för varje steg multipliceras.</p></li><li><p>Det finns 8 lika sannolika utfall.</p></li><li><p>KKL, KLK och LKK är gynnsamma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(\\frac{3}{8}\\)</strong></p></div></div>",
+    "t": "<p>Du kastar ett mynt fem gånger. Hur stor är sannolikheten att få krona exakt en gång?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla utfall med fem kast</p><p>Det finns \\(2^5=32\\) lika sannolika utfall.</p></li><li><p class=\"facit-rubrik\">Exakt en krona</p><p>Kronan kan komma i kast 1, 2, 3, 4 eller 5, alltså 5 utfall.</p></li><li><p class=\"facit-rubrik\">Klassisk sannolikhet: \\(P=\\dfrac{\\text{gynnsamma}}{\\text{möjliga}}\\)</p><div class=\"facit-matte\">\\[P=\\frac{5}{32}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\dfrac{5}{32}\\)</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "bråk",
-    "rättSvar": "3/8",
+    "rättSvar": "5/32",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "bråk",
-    "ledtrad": "<p>Är händelserna oberoende? Multiplicera sannolikheterna för de steg som ska inträffa.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>I hur många av kasten kan den enda kronan komma?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.424",
@@ -108579,7 +108684,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två händelser \\(A\\) och \\(B\\) är oberoende. Sannolikheten för \\(A\\) är 0,3 och för \\(B\\) är den 0,6. Hur stor är sannolikheten att båda inträffar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}3\\cdot0{,}6=0{,}18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,18</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[P(A\\text{ och }B)=0{,}3\\cdot0{,}6=0{,}18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,18</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -108591,13 +108696,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Multiplicera sannolikheterna för varje steg. Om flera ordningar ger samma resultat adderas de.</p>",
+    "ledtrad": "<p>När händelserna är oberoende multiplicerar du deras sannolikheter.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.425",
@@ -108611,7 +108717,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Händelserna \\(A\\) och \\(B\\) är oberoende och har sannolikheterna \\(P(A)=0{,}5\\) och \\(P(B)=0{,}4\\). Beräkna \\(P(A\\text{ och }B)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}5\\cdot0{,}4=0{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[P(A\\text{ och }B)=0{,}5\\cdot0{,}4=0{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,2</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -108622,14 +108728,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplicera sannolikheterna för varje steg. Om flera ordningar ger samma resultat adderas de.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Att multiplicera med 0,5 är detsamma som att ta hälften.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.426",
@@ -108643,7 +108750,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Chansen att det regnar i morgon är 0,2. Sannolikheten att morgonbussen blir sen är 0,1. Hur stor är sannolikheten att det både regnar och blir försening om händelserna är oberoende?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}2\\cdot0{,}1=0{,}02\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,02</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{regn och försening})=0{,}2\\cdot0{,}1\\\\&=0{,}02\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,02</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": false,
@@ -108655,13 +108762,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Multiplicera sannolikheterna för varje steg. Om flera ordningar ger samma resultat adderas de.</p>",
+    "ledtrad": "<p>Båda ska inträffa. Multiplicera 0,2 med 0,1.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.427",
@@ -108675,7 +108783,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En basketspelare sätter ett straffkast med sannolikheten 0,7. Hur stor är sannolikheten att hon sätter alla tre om hon skjuter tre oberoende straffkast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}7\\cdot0{,}7\\cdot0{,}7=0{,}343\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,343</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{alla tre})=0{,}7\\cdot0{,}7\\cdot0{,}7=0{,}7^3\\\\&=0{,}343\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,343</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": true,
@@ -108687,13 +108795,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Multiplicera sannolikheterna för varje steg. Om flera ordningar ger samma resultat adderas de.</p>",
+    "ledtrad": "<p>Samma sannolikhet ska multipliceras tre gånger.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.428",
@@ -108707,7 +108816,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två komponenter kontrolleras. Varje komponent har sannolikheten 0,02 att vara trasig, oberoende av den andra. Hur stor är sannolikheten att båda är hela?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sannolikheten att en komponent är hel är 0,98.</p></li><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[0{,}98\\cdot 0{,}98=0{,}9604\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>0,9604</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{hel})=1-0{,}02\\\\&=0{,}98\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{båda hela})=0{,}98\\cdot0{,}98\\\\&=0{,}9604\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9604</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": true,
@@ -108719,13 +108828,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Multiplicera sannolikheterna för varje steg. Om flera ordningar ger samma resultat adderas de.</p>",
+    "ledtrad": "<p>Bestäm först sannolikheten att en komponent är hel.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.429",
@@ -108739,7 +108849,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du passerar två trafikljus som växlar oberoende av varandra mellan rött och grönt. Vid varje ljus är sannolikheten för rött 0,4. Hur stor är sannolikheten att du får grönt vid båda?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelse: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[P(\\text{grönt})=1-0{,}4=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}6\\cdot0{,}6=0{,}36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,36</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Komplementhändelsen: \\(P(\\text{inte }A)=1-P(A)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{grönt})=1-0{,}4\\\\&=0{,}6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{grönt vid båda})=0{,}6\\cdot0{,}6\\\\&=0{,}36\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,36</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": true,
@@ -108751,13 +108861,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Multiplicera sannolikheterna för varje steg. Om flera ordningar ger samma resultat adderas de.</p>",
+    "ledtrad": "<p>Frågan gäller grönt, men sannolikheten för rött är given.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.430",
@@ -108771,7 +108882,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En basketspelare skjuter två straffkast. Varje kast har träffchansen 0,8 och kasten är oberoende av varandra. Hur stor är sannolikheten att hon träffar exakt en gång?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Träff–miss:</p><div class=\"facit-matte\">\\[0{,}8\\cdot 0{,}2=0{,}16\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Miss–träff:</p><div class=\"facit-matte\">\\[0{,}2\\cdot 0{,}8=0{,}16\\]</div></div></li><li><p>Summa 0,32.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>0,32</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exakt en träff kan komma på två sätt</p><p>Träff–miss eller miss–träff.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}8\\cdot0{,}2=0{,}16\\\\&0{,}2\\cdot0{,}8=0{,}16\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för de olika ordningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{exakt en})=0{,}16+0{,}16\\\\&=0{,}32\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,32</p></div>",
     "familj": "Exakt antal träffar",
     "geogebra": false,
     "miniräknare": true,
@@ -108783,13 +108894,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "sannolikhet",
-    "ledtrad": "<p>Multiplicera sannolikheterna för varje steg. Om flera ordningar ger samma resultat adderas de.</p>",
+    "ledtrad": "<p>Träffen kan komma i första eller i andra kastet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Exakt antal träffar vid oberoende försök"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.431",
@@ -108802,9 +108914,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En maskin startar med sannolikheten 0,9 vid varje försök. Startförsöken är oberoende av varandra. Hur stor är sannolikheten att maskinen startar fyra gånger i rad?</p>",
-    "kgInstruktion": "Svara med fyra decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}9^4=0{,}6561\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,6561</p></div>",
+    "t": "<p>En fotbollsspelare sätter en straff med sannolikheten 0,9. Straffarna påverkar inte varandra. Hur stor är sannolikheten att hon sätter fyra straffar i rad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{fyra mål})=0{,}9^4\\\\&=0{,}6561\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,6561</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": true,
@@ -108815,14 +108926,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "svarFormat": "numeriskt",
-    "ledtrad": "<p>Multiplicera sannolikheterna för varje steg. Om flera ordningar ger samma resultat adderas de.</p>",
+    "svarFormat": "sannolikhet",
+    "ledtrad": "<p>Alla fyra straffar ska bli mål. Multiplicera samma sannolikhet fyra gånger.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.432",
@@ -108837,7 +108949,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vad betyder det att två händelser är oberoende?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Oberoende betyder att sannolikheten för den ena är densamma oavsett hur det går med den andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att den ena händelsen inte påverkar sannolikheten för den andra.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende händelser</p><p>Om den ena händelsen inträffar eller inte ändrar inte sannolikheten för den andra. Till exempel påverkar ett myntkast inte nästa.</p></li><li><p class=\"facit-rubrik\">Skilj från ”utesluter varandra”</p><p>Händelser som inte kan inträffa samtidigt utesluter varandra. Det är något annat än oberoende.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den ena händelsen påverkar inte sannolikheten för den andra.</p></div>",
     "familj": "Multiplikationsprincipen",
     "geogebra": false,
     "miniräknare": true,
@@ -108855,7 +108967,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Multiplikationsprincipen för oberoende händelser"
     ],
-    "alternativ": [{"txt": "Att den ena alltid inträffar före den andra", "ratt": false, "kommentar": "Oberoende har inget med ordningen att göra."}, {"txt": "Att de inte kan inträffa samtidigt", "ratt": false, "kommentar": "Det kallas att händelserna utesluter varandra."}, {"txt": "Att de har samma sannolikhet", "ratt": false, "kommentar": "Oberoende händelser kan ha olika sannolikheter."}, {"txt": "Att den ena händelsen inte påverkar sannolikheten för den andra", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Att den ena alltid inträffar före den andra",
+        "ratt": false,
+        "kommentar": "Oberoende har inget med ordningen att göra."
+      },
+      {
+        "txt": "Att de inte kan inträffa samtidigt",
+        "ratt": false,
+        "kommentar": "Det kallas att händelserna utesluter varandra."
+      },
+      {
+        "txt": "Att de har samma sannolikhet",
+        "ratt": false,
+        "kommentar": "Oberoende händelser kan ha olika sannolikheter."
+      },
+      {
+        "txt": "Att den ena händelsen inte påverkar sannolikheten för den andra",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.573",
@@ -108868,9 +109001,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En basketspelare sätter 70 % av sina straffkast. Hur stor är sannolikheten att spelaren sätter exakt två av tre straffkast? Antag att kasten är oberoende.</p>",
-    "kgInstruktion": "Svara med tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>”Exakt två av tre” kan ske på tre sätt: TTM, TMT och MTT, där T är träff och M är miss.</p></li><li><div class=\"facit-berakning\"><p>Varje sätt har sannolikheten</p><div class=\"facit-matte\">\\[0{,}7\\cdot0{,}7\\cdot0{,}3=0{,}147\\].</div></div></li><li><p>\\[P=3\\cdot0{,}147=0{,}441.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,441</p></div>",
+    "t": "<p>En väderapp spår rätt med sannolikheten 0,7 varje dag, oberoende av de andra dagarna. Hur stor är sannolikheten att appen spår rätt exakt två av tre dagar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den felaktiga dagen kan vara vilken som helst av de tre</p><p>RRF, RFR och FRR, där R är rätt och F fel.</p></li><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[0{,}7\\cdot0{,}7\\cdot0{,}3=0{,}147\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop sannolikheterna för de olika ordningarna</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(\\text{exakt två})=3\\cdot0{,}147\\\\&=0{,}441\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,441</p></div>",
     "familj": "Exakt antal träffar",
     "formaga": [
       "problemlösning",
@@ -108879,14 +109011,15 @@ window.BANKMA1 = [
     "miniräknare": true,
     "geogebra": false,
     "självrättning": true,
-    "ledtrad": "<p>Skriv upp alla ordningar med två träffar och en miss. Har de samma sannolikhet?</p>",
+    "ledtrad": "<p>Vilken av de tre dagarna kan vara fel? Varje ordning har samma sannolikhet.</p>",
     "spel": true,
     "traningsniva": 4,
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 0.441,
-    "tolerans": 1e-9,
-    "svarFormat": "sannolikhet"
+    "tolerans": 1e-09,
+    "svarFormat": "sannolikhet",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.433",
@@ -167398,7 +167531,6 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "två udda tärningskast",
     "t": "<p>Två vanliga tärningar kastas. Hur stor är sannolikheten att båda visar ett udda tal?</p>",
-    "kgInstruktion": "Svara i bråkform.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten för udda på en tärning</p><div class=\"facit-matte\">\\[P(\\text{udda})=\\frac36=\\frac12\\]</div></li><li><p class=\"facit-rubrik\">Tärningarna är oberoende; multiplicera</p><div class=\"facit-matte\">\\[\\frac12\\cdot\\frac12=\\frac14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac14\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "formaga": [
@@ -167412,9 +167544,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Hur stor är sannolikheten för udda på en tärning?</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "1/4",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.644",
@@ -167480,7 +167613,6 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "gissa en kod",
     "t": "<p>Koden till ett cykellås består av tre siffror från 0 till 9. Du väljer varje siffra på måfå. Hur stor är sannolikheten att du gissar rätt kod på första försöket?</p>",
-    "kgInstruktion": "Svara i bråkform.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje siffra ska bli rätt, och siffrorna är oberoende</p><div class=\"facit-matte\">\\[\\frac1{10}\\cdot\\frac1{10}\\cdot\\frac1{10}=\\frac1{1000}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{1000}\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "formaga": [
@@ -167494,9 +167626,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Varje siffra ska bli rätt, och siffrorna väljs oberoende av varandra.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "1/1000",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.646",
@@ -167511,7 +167644,6 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "fyra kronor i rad",
     "t": "<p>Hur stor är sannolikheten att få krona fyra gånger i rad när du singlar slant?</p>",
-    "kgInstruktion": "Svara i bråkform.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra oberoende kast med sannolikheten \\(\\frac12\\) varje gång</p><div class=\"facit-matte\">\\[\\left(\\frac12\\right)^4=\\frac1{16}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{16}\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "formaga": [
@@ -167525,9 +167657,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Multiplicera \\(\\frac12\\) fyra gånger.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "1/16",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.647",
@@ -167572,7 +167705,6 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "lyckohjul två gånger",
     "t": "<p>Ett av de tre lika stora fälten på ett lyckohjul är rött. Du snurrar på hjulet två gånger. Hur stor är sannolikheten att pilen stannar på rött båda gångerna?</p>",
-    "kgInstruktion": "Svara i bråkform.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rött har sannolikheten \\(\\frac13\\) varje gång, och snurrningarna är oberoende</p><div class=\"facit-matte\">\\[\\frac13\\cdot\\frac13=\\frac19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac19\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "formaga": [
@@ -167586,9 +167718,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Sannolikheten för rött är \\(\\frac13\\) varje gång.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "1/9",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.649",
@@ -167603,7 +167736,6 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "minst en låg siffra på två tärningar",
     "t": "<p>Du kastar två vanliga tärningar. Hur stor är sannolikheten att minst en av dem visar en etta eller en tvåa?</p>",
-    "kgInstruktion": "Svara i bråkform.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sannolikheten att en tärning varken visar 1 eller 2</p><div class=\"facit-matte\">\\[\\begin{gathered}P(\\text{varken 1 eller 2 på en tärning})\\\\=\\frac46 =\\frac23\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Ingen av tärningarna visar 1 eller 2</p><div class=\"facit-matte\">\\[P(\\text{ingen av dem})=\\frac23\\cdot\\frac23=\\frac49\\]</div></li><li><p class=\"facit-rubrik\">Minst en är komplementet till ingen</p><div class=\"facit-matte\">\\[1-\\frac49=\\frac59\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac59\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "formaga": [
@@ -167617,9 +167749,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Räkna ut sannolikheten att ingen tärning visar 1 eller 2 och använd komplementhändelsen.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "5/9",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.650",
@@ -167694,7 +167827,6 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "minst en pojke bland tre barn",
     "t": "<p>En familj har tre barn. Antag att sannolikheten för en pojke är \\(\\frac12\\) vid varje födsel och att födslarna är oberoende. Hur stor är sannolikheten att minst ett av barnen är en pojke?</p>",
-    "kgInstruktion": "Svara i bråkform.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motsatsen till minst en pojke är tre flickor</p><div class=\"facit-matte\">\\[P(\\text{tre flickor})=\\left(\\frac12\\right)^3=\\frac18\\]</div></li><li><p class=\"facit-rubrik\">Komplementhändelsen</p><div class=\"facit-matte\">\\[P(\\text{minst en pojke})=1-\\frac18=\\frac78\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac78\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "formaga": [
@@ -167708,9 +167840,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Motsatsen till ”minst en pojke” är ”bara flickor”.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "7/8",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.653",
@@ -167725,7 +167858,6 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "summa ur tärningstabell",
     "t": "<p>Tabellen visar alla summor när två tärningar kastas.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"330\" height=\"320\" viewBox=\"0 0 330 320\" role=\"img\" aria-label=\"Tabell med 6 gånger 6 rutor som visar summan av två tärningar, från 2 till 12.\"><title>Tabell med 6 gånger 6 rutor som visar summan av två tärningar, från 2 till 12.</title><rect x=\"1\" y=\"1\" width=\"328\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><text x=\"190.0\" y=\"26.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#315F91\" font-weight=\"bold\">tärning 2</text><text x=\"22.0\" y=\"184.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#A6432F\" font-weight=\"bold\" transform=\"rotate(-90 22 180)\">tärning 1</text><text x=\"90.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#315F91\" font-weight=\"bold\">1</text><text x=\"130.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#315F91\" font-weight=\"bold\">2</text><text x=\"170.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#315F91\" font-weight=\"bold\">3</text><text x=\"210.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#315F91\" font-weight=\"bold\">4</text><text x=\"250.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#315F91\" font-weight=\"bold\">5</text><text x=\"290.0\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#315F91\" font-weight=\"bold\">6</text><text x=\"58.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#A6432F\" font-weight=\"bold\">1</text><rect x=\"70\" y=\"60\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"90.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">2</text><rect x=\"110\" y=\"60\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"130.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">3</text><rect x=\"150\" y=\"60\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"170.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">4</text><rect x=\"190\" y=\"60\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"210.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">5</text><rect x=\"230\" y=\"60\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"250.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">6</text><rect x=\"270\" y=\"60\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"290.0\" y=\"85.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">7</text><text x=\"58.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#A6432F\" font-weight=\"bold\">2</text><rect x=\"70\" y=\"100\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"90.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">3</text><rect x=\"110\" y=\"100\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"130.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">4</text><rect x=\"150\" y=\"100\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"170.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">5</text><rect x=\"190\" y=\"100\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"210.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">6</text><rect x=\"230\" y=\"100\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"250.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">7</text><rect x=\"270\" y=\"100\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"290.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">8</text><text x=\"58.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#A6432F\" font-weight=\"bold\">3</text><rect x=\"70\" y=\"140\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"90.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">4</text><rect x=\"110\" y=\"140\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"130.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">5</text><rect x=\"150\" y=\"140\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"170.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">6</text><rect x=\"190\" y=\"140\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"210.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">7</text><rect x=\"230\" y=\"140\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"250.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">8</text><rect x=\"270\" y=\"140\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"290.0\" y=\"165.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">9</text><text x=\"58.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#A6432F\" font-weight=\"bold\">4</text><rect x=\"70\" y=\"180\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"90.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">5</text><rect x=\"110\" y=\"180\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"130.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">6</text><rect x=\"150\" y=\"180\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"170.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">7</text><rect x=\"190\" y=\"180\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"210.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">8</text><rect x=\"230\" y=\"180\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"250.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">9</text><rect x=\"270\" y=\"180\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"290.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">10</text><text x=\"58.0\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#A6432F\" font-weight=\"bold\">5</text><rect x=\"70\" y=\"220\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"90.0\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">6</text><rect x=\"110\" y=\"220\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"130.0\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">7</text><rect x=\"150\" y=\"220\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"170.0\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">8</text><rect x=\"190\" y=\"220\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"210.0\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">9</text><rect x=\"230\" y=\"220\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"250.0\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">10</text><rect x=\"270\" y=\"220\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"290.0\" y=\"245.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">11</text><text x=\"58.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#A6432F\" font-weight=\"bold\">6</text><rect x=\"70\" y=\"260\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"90.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">7</text><rect x=\"110\" y=\"260\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"130.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">8</text><rect x=\"150\" y=\"260\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"170.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">9</text><rect x=\"190\" y=\"260\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"210.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">10</text><rect x=\"230\" y=\"260\" width=\"40\" height=\"40\" fill=\"#f3f6fa\" stroke=\"#cfd8e3\"/><text x=\"250.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">11</text><rect x=\"270\" y=\"260\" width=\"40\" height=\"40\" fill=\"#fff\" stroke=\"#cfd8e3\"/><text x=\"290.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#2b3440\">12</text></svg></span><p>Hur stor är sannolikheten att summan blir 11?</p>",
-    "kgInstruktion": "Svara i bråkform.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna rutorna med summan 11 bland 36 lika sannolika</p><p>Summan 11 finns i två rutor av 36: (5, 6) och (6, 5).</p></li><li><p class=\"facit-rubrik\">Förkorta bråket</p><div class=\"facit-matte\">\\[\\frac2{36}=\\frac1{18}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{18}\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "formaga": [
@@ -167739,9 +167871,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Räkna rutorna med summan 11. Alla 36 rutor är lika sannolika.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "1/18",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.654",
@@ -167868,7 +168001,6 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "tre födda på en lördag",
     "t": "<p>Hur stor är sannolikheten att tre syskon alla är födda på en lördag? Antag att veckodagarna är lika sannolika och att födslarna är oberoende.</p>",
-    "kgInstruktion": "Svara i bråkform.",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lördag har sannolikheten \\(\\frac17\\) för varje syskon; multiplicera</p><div class=\"facit-matte\">\\[\\left(\\frac17\\right)^3=\\frac1{343}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac1{343}\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "formaga": [
@@ -167882,9 +168014,10 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "ledtrad": "<p>Sannolikheten för lördag är \\(\\frac17\\) för varje syskon.</p>",
     "svarstyp": "bråk",
-    "svarFormat": "bråk",
+    "svarFormat": "sannolikhet",
     "rättSvar": "1/343",
-    "tolerans": null
+    "tolerans": null,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.658",
@@ -167977,7 +168110,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "P(B) och P(A eller B)",
     "t": "<p>A och B är oberoende. \\(P(A)=0{,}5\\) och \\(P(A\\text{ och }B)=0{,}15\\). Bestäm \\(P(B)\\) och \\(P(A\\text{ eller }B)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oberoende: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><div class=\"facit-matte\">\\[P(B)=\\frac{0{,}15}{0{,}5}=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Additionssatsen: dra bort det som räknas två gånger</p><div class=\"facit-matte\">\\[P(A\\text{ eller }B)=0{,}5+0{,}3-0{,}15=0{,}65\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(B)=0{,}3\\), \\(P(A\\text{ eller }B)=0{,}65\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikationsprincipen för oberoende händelser: \\(P(A\\text{ och }B)=P(A)\\cdot P(B)\\)</p><p>Sätt in de kända värdena och lös ut \\(P(B)\\).</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}5\\cdot P(B)=0{,}15\\\\&P(B)=\\frac{0{,}15}{0{,}5}=0{,}3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Additionssatsen: \\(P(A\\text{ eller }B)=P(A)+P(B)-P(A\\text{ och }B)\\)</p><p>Det som hör till både A och B räknas två gånger när du adderar, så det dras bort en gång.</p><div class=\"facit-matte\">\\[\\begin{aligned}&P(A\\text{ eller }B)\\\\&=0{,}5+0{,}3-0{,}15\\\\&=0{,}65\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(B)=0{,}3\\) och \\(P(A\\text{ eller }B)=0{,}65\\)</p></div>",
     "familj": "Multiplikationsprincipen",
     "formaga": [
       "procedur",
@@ -168010,7 +168143,8 @@ window.BANKMA1 = [
     "svarEtiketter": [
       "P(B)",
       "P(A eller B)"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.661",
@@ -168025,7 +168159,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "antal kast för minst en sexa",
     "t": "<p>Hur många gånger måste man minst kasta en tärning för att sannolikheten att få minst en sexa ska bli större än 0,5?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en sexa är komplementet till ingen sexa på n kast</p><div class=\"facit-matte\">\\[P(\\text{minst en sexa på }n\\text{ kast})=1-\\left(\\frac56\\right)^n\\]</div></li><li><p class=\"facit-rubrik\">Pröva n tills sannolikheten passerar 0,5</p><div class=\"facit-matte\">\\[1-\\left(\\frac56\\right)^3\\approx0{,}42,\\quad 1-\\left(\\frac56\\right)^4\\approx0{,}52\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 kast</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst en: \\(P(\\text{minst en})=1-P(\\text{ingen})\\)</p><p>Ingen sexa på ett kast har sannolikheten \\(\\frac56\\), så ingen sexa på \\(n\\) kast har sannolikheten \\(\\left(\\frac56\\right)^n\\).</p><div class=\"facit-matte\">\\[P(\\text{minst en sexa})=1-\\left(\\frac56\\right)^n\\]</div></li><li><p class=\"facit-rubrik\">Pröva n tills sannolikheten blir större än 0,5</p><div class=\"facit-matte\">\\[\\begin{aligned}&n=3:\\ 1-\\left(\\frac56\\right)^3\\approx0{,}42\\\\&n=4:\\ 1-\\left(\\frac56\\right)^4\\approx0{,}52\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 kast</p></div>",
     "familj": "Multiplikationsprincipen",
     "formaga": [
       "problemlösning"
@@ -168040,7 +168174,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 4,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.662",

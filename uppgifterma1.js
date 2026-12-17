@@ -126661,8 +126661,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>På en färgburk står att åtgången är 7,5 m² per liter. Du har 18 liter färg.</p><p>a) Hur stor yta räcker färgen till enligt tabellvärdet?<br>b) En yta på 160 m² ska målas i två lager. Räcker färgen?<br>c) Vilket påstående beskriver bäst varför tabellvärdet ändå kan behöva justeras i praktiken?</p><p>A. Tabellvärdet gäller bara om färgen förvaras i exakt 20 °C; annars halveras täckningen alltid.<br>B. Sugande/ojämna underlag och förluster i roller, pensel och kärl kan öka åtgången, så en marginal kan behövas.<br>C. Tabellvärdet är alltid exakt så länge samma antal liter används, oavsett underlag och metod.<br>D. Färg åtgång påverkas bara av väggens höjd; underlag och antal lager saknar betydelse.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>18·7,5 = <strong>135 m²</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två lager på 160 m² kräver 320 m² täckning, så <strong>nej</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>B</strong>.</p></li><li><p>Verklig åtgång kan bli större än tabellvärdet på grund av underlag och praktiska förluster.</p></li></ol></div></div></div>",
+    "t": "<p>På en färgburk står att åtgången är 7,5 m² per liter. Du har 18 liter färg.</p><p>a) Hur stor yta räcker färgen till enligt burken?<br>b) En yta på 160 m² ska målas i två lager. Räcker färgen?<br>c) Vilket påstående beskriver bäst varför burkens värde kan behöva justeras i praktiken?</p><p>A. Burkens värde gäller bara om färgen förvaras i exakt 20 °C, annars halveras täckningen alltid.<br>B. Sugande eller ojämna underlag och förluster i roller, pensel och kärl kan öka åtgången, så en marginal kan behövas.<br>C. Burkens värde är alltid exakt så länge samma antal liter används, oavsett underlag och metod.<br>D. Färgåtgången påverkas bara av väggens höjd. Underlag och antal lager saknar betydelse.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yta = antal liter · m² per liter</p><div class=\"facit-matte\">\\[18\\cdot7{,}5=135\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 135 m²</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två lager: hela ytan täcks två gånger</p><div class=\"facit-matte\">\\[2\\cdot160=320\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med det färgen räcker till</p><p>320 m² är mer än 135 m², så färgen räcker inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, det krävs täckning för 320 m².</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tabellvärdet gäller under idealiska förhållanden</p><p>Ett sugande eller ojämnt underlag och förluster i roller, pensel och kärl gör att det går åt mer färg. Därför är B rätt. Påståendena A, C och D stämmer inte med hur färg fungerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div></div></div></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": true,
@@ -126672,7 +126672,11 @@ window.BANKMA1 = [
       "nej",
       "B"
     ],
-    "tolerans": null,
+    "tolerans": [
+      1e-09,
+      null,
+      null
+    ],
     "självrättning": true,
     "formaga": [
       "resonemang"
@@ -126688,7 +126692,7 @@ window.BANKMA1 = [
       "kort_text",
       "kort_text"
     ],
-    "ledtrad": "<p>Skilj mellan tabellens teoretiska täckning och faktisk materialåtgång i en verklig arbetsmiljö.</p>",
+    "ledtrad": "<p>Skilj mellan burkens värde och den färg som faktiskt går åt.</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": true,
@@ -126696,38 +126700,44 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>På en färgburk står att åtgången är 7,5 m² per liter. Du har 18 liter färg.</p><p>Hur stor yta räcker färgen till enligt tabellvärdet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>18·7,5 = <strong>135 m²</strong>.</p></li></ol></div>",
+        "t": "<p>På en färgburk står att åtgången är 7,5 m² per liter. Du har 18 liter färg.</p><p>Hur stor yta räcker färgen till enligt burken?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Yta = antal liter · m² per liter</p><div class=\"facit-matte\">\\[18\\cdot7{,}5=135\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 135 m²</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Skilj mellan tabellens teoretiska täckning och faktisk materialåtgång i en verklig arbetsmiljö.</p>",
+        "ledtrad": "<p>Varje liter räcker till 7,5 m².</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>På en färgburk står att åtgången är 7,5 m² per liter. Du har 18 liter färg.</p><p>En yta på 160 m² ska målas i två lager. Räcker färgen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två lager på 160 m² kräver 320 m² täckning, så <strong>nej</strong>.</p></li></ol></div>",
+        "t": "<p>På en färgburk står att åtgången är 7,5 m² per liter. Du har 18 liter färg.</p><p>En yta på 160 m² ska målas i två lager. Räcker färgen?</p><p><em>Färgen räcker till 135 m².</em></p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två lager: hela ytan täcks två gånger</p><div class=\"facit-matte\">\\[2\\cdot160=320\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med det färgen räcker till</p><p>320 m² är mer än 135 m², så färgen räcker inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, det krävs täckning för 320 m².</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Skilj mellan tabellens teoretiska täckning och faktisk materialåtgång i en verklig arbetsmiljö.</p>",
+        "ledtrad": "<p>Två lager betyder att ytan ska täckas två gånger.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>På en färgburk står att åtgången är 7,5 m² per liter. Du har 18 liter färg.</p><p>Vilket påstående beskriver bäst varför tabellvärdet ändå kan behöva justeras i praktiken?</p><p>A. Tabellvärdet gäller bara om färgen förvaras i exakt 20 °C; annars halveras täckningen alltid.<br>B. Sugande/ojämna underlag och förluster i roller, pensel och kärl kan öka åtgången, så en marginal kan behövas.<br>C. Tabellvärdet är alltid exakt så länge samma antal liter används, oavsett underlag och metod.<br>D. Färg åtgång påverkas bara av väggens höjd; underlag och antal lager saknar betydelse.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>B</strong>.</p></li><li><p>Verklig åtgång kan bli större än tabellvärdet på grund av underlag och praktiska förluster.</p></li></ol></div>",
+        "t": "<p>På en färgburk står att åtgången är 7,5 m² per liter. Du har 18 liter färg.</p><p>Vilket påstående beskriver bäst varför burkens värde kan behöva justeras i praktiken?</p><p>A. Burkens värde gäller bara om färgen förvaras i exakt 20 °C, annars halveras täckningen alltid.<br>B. Sugande eller ojämna underlag och förluster i roller, pensel och kärl kan öka åtgången, så en marginal kan behövas.<br>C. Burkens värde är alltid exakt så länge samma antal liter används, oavsett underlag och metod.<br>D. Färgåtgången påverkas bara av väggens höjd. Underlag och antal lager saknar betydelse.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tabellvärdet gäller under idealiska förhållanden</p><p>Ett sugande eller ojämnt underlag och förluster i roller, pensel och kärl gör att det går åt mer färg. Därför är B rätt. Påståendena A, C och D stämmer inte med hur färg fungerar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Skilj mellan tabellens teoretiska täckning och faktisk materialåtgång i en verklig arbetsmiljö.</p>",
+        "ledtrad": "<p>Vad i verkligheten kan göra att det går åt mer färg än burken anger?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "svarEnhet": [
+      "m²",
+      null,
+      null
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.25",
@@ -127413,13 +127423,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett mätinstrument visar 2,438 kg. I protokollet ska massan anges till närmaste 0,01 kg. Vad ska skrivas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt</p><div class=\"facit-matte\">\\[2{,}43\\underline{8}\\approx2{,}44\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,44 kg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tredje decimalen är 8, så avrunda uppåt</p><div class=\"facit-matte\">\\[2{,}43\\underline{8}\\approx2{,}44\\text{ kg}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,44 kg</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "2.44",
-    "tolerans": 0.01,
+    "rättSvar": 2.44,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -127430,7 +127440,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.35",
@@ -129851,7 +129864,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Varför är en välgjord tabell eller mall ofta bättre än huvudräkning när samma typ av beräkning görs många gånger?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En mall kan standardisera återkommande beräkningar och minska slarv, men indata, enheter och rimlighet måste fortfarande kontrolleras.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En mall gör samma beräkning på samma sätt varje gång</p><p>Det minskar risken för upprepade slarvfel. Men fel indata ger fortfarande fel svar, och enheter och rimlighet måste kontrolleras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kan ge en enhetlig metod och minska risken för upprepade slarvfel.</p></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": false,
@@ -129870,7 +129883,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "Den gör att indata inte längre behöver kontrolleras eftersom alla svar automatiskt blir rätt.", "ratt": false, "kommentar": "Fel indata ger fel svar även i en bra mall."}, {"txt": "Den kan ge en enhetlig metod och minska risken för upprepade slarvfel.", "ratt": true}, {"txt": "Den ersätter behovet av enheter eftersom kolumner alltid betyder samma sak.", "ratt": false, "kommentar": "Enheterna behövs fortfarande."}, {"txt": "Den gör uppskattningar onödiga eftersom rimlighetskontroll aldrig behövs.", "ratt": false, "kommentar": "En rimlighetskontroll behövs fortfarande, till exempel om något är fel inmatat."}]
+    "alternativ": [
+      {
+        "txt": "Den gör att indata inte längre behöver kontrolleras eftersom alla svar automatiskt blir rätt.",
+        "ratt": false,
+        "kommentar": "Fel indata ger fel svar även i en bra mall."
+      },
+      {
+        "txt": "Den kan ge en enhetlig metod och minska risken för upprepade slarvfel.",
+        "ratt": true
+      },
+      {
+        "txt": "Den ersätter behovet av enheter eftersom kolumner alltid betyder samma sak.",
+        "ratt": false,
+        "kommentar": "Enheterna behövs fortfarande."
+      },
+      {
+        "txt": "Den gör uppskattningar onödiga eftersom rimlighetskontroll aldrig behövs.",
+        "ratt": false,
+        "kommentar": "En rimlighetskontroll behövs fortfarande, till exempel om något är fel inmatat."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.92",
@@ -130640,8 +130674,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Du ska kontrollera ungefär 18,4·7,5. En kalkylator visar 1 380. Vilken kontroll visar snabbast att svaret är orimligt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>20·8≈160, så produkten bör ligga i storleksordningen hundratal, inte över tusen.</p></li><li><p>Exakt värde är 138.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 18,4≈20 och 7,5≈8 ger ungefär 160, alltså är 1 380 för stort.</strong></p></div>",
+    "t": "<p>Du ska kontrollera ungefär 18,4·7,5. En kalkylator visar 1 380. Vilken kontroll visar snabbast att svaret är orimligt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda till enkla tal</p><div class=\"facit-matte\">\\[18{,}4\\approx20\\qquad7{,}5\\approx8\\]</div></li><li><p class=\"facit-rubrik\">Överslag</p><div class=\"facit-matte\">\\[20\\cdot8=160\\]</div><p>Svaret ska ligga runt 150, inte över tusen. Exakt är produkten 138, så kalkylatorns 1 380 har ett decimalfel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18,4 ≈ 20 och 7,5 ≈ 8 ger ungefär 160, alltså är 1 380 för stort.</p></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": false,
@@ -130659,7 +130693,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "18,4≈20 och 7,5≈8 ger ungefär 160, alltså är 1 380 för stort.", "ratt": true}, {"txt": "18,4≈180 och 7,5≈8 ger ungefär 1 440, alltså är 1 380 rimligt.", "ratt": false, "kommentar": "18,4 är ungefär 20, inte 180."}, {"txt": "18,4+7,5≈26, alltså ska produkten också vara ungefär 26.", "ratt": false, "kommentar": "Det är en produkt som ska kontrolleras, inte en summa."}, {"txt": "Eftersom båda talen är positiva kan alla positiva kalkylatorsvar vara rimliga.", "ratt": false, "kommentar": "Att talen är positiva räcker inte. Storleken måste också stämma."}]
+    "alternativ": [
+      {
+        "txt": "18,4≈20 och 7,5≈8 ger ungefär 160, alltså är 1 380 för stort.",
+        "ratt": true
+      },
+      {
+        "txt": "18,4≈180 och 7,5≈8 ger ungefär 1 440, alltså är 1 380 rimligt.",
+        "ratt": false,
+        "kommentar": "18,4 är ungefär 20, inte 180."
+      },
+      {
+        "txt": "18,4+7,5≈26, alltså ska produkten också vara ungefär 26.",
+        "ratt": false,
+        "kommentar": "Det är en produkt som ska kontrolleras, inte en summa."
+      },
+      {
+        "txt": "Eftersom båda talen är positiva kan alla positiva kalkylatorsvar vara rimliga.",
+        "ratt": false,
+        "kommentar": "Att talen är positiva räcker inte. Storleken måste också stämma."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.113",
@@ -130670,8 +130725,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Fem mätningar av samma detalj ger 24,9; 25,0; 25,1; 25,0 och 25,2 mm.</p><p>a) Beräkna medelvärdet.<br>b) Bestäm variationsbredden (max−min).<br>c) Vilken slutsats är bäst?</p><p>A. Alla detaljer är exakt 25,04 mm eftersom det är medelvärdet.<br>B. Spridningen är noll eftersom två mätningar är 25,0 mm.<br>C. Mätningarna ligger nära målvärdet men visar en spridning som en enda mätning inte skulle synliggöra.<br>D. Eftersom en mätning är 25,2 mm måste instrumentet alltid visa 0,2 mm för mycket.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Summan är 125,2 mm; 125,2/5 = <strong>25,04 mm</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>25,2−24,9 = <strong>0,3 mm</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>C</strong>.</p></li><li><p>Serien visar både ett centrum nära 25,0 och en faktisk variation mellan mätningarna.</p></li></ol></div></div></div>",
+    "t": "<p>Fem mätningar av samma detalj ger 24,9; 25,0; 25,1; 25,0 och 25,2 mm.</p><p>a) Beräkna medelvärdet.<br>b) Bestäm variationsbredden.<br>c) Vilken slutsats är bäst?</p><p>A. Alla detaljer är exakt 25,04 mm eftersom det är medelvärdet.<br>B. Spridningen är noll eftersom två mätningar är 25,0 mm.<br>C. Mätningarna ligger nära målvärdet men visar en spridning som en enda mätning inte skulle visa.<br>D. Eftersom en mätning är 25,2 mm måste instrumentet alltid visa 0,2 mm för mycket.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärde = summan / antalet</p><div class=\"facit-matte\">\\[24{,}9+25{,}0+25{,}1\\]</div><div class=\"facit-matte\">\\[+25{,}0+25{,}2=125{,}2\\]</div><div class=\"facit-matte\">\\[\\frac{125{,}2}{5}=25{,}04\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25,04 mm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Variationsbredd = största − minsta värdet</p><div class=\"facit-matte\">\\[25{,}2-24{,}9=0{,}3\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,3 mm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärdet visar centrum och variationsbredden spridningen</p><p>Mätningarna ligger nära 25,0 mm men skiljer sig med upp till 0,3 mm. Det skulle en enda mätning inte visa, så C är rätt. Medelvärdet säger inget om varje detalj (A), spridningen är inte noll (B), och en enda hög mätning bevisar inget fel på instrumentet (D).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C</p></div></div></div></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -130682,8 +130737,8 @@ window.BANKMA1 = [
       "C"
     ],
     "tolerans": [
-      0.01,
-      0.01,
+      1e-09,
+      1e-09,
       null
     ],
     "självrättning": true,
@@ -130691,7 +130746,7 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Medelvärde beskriver centrum. Variationsbredd beskriver hur långt det är mellan största och minsta observationen.</p>",
+    "ledtrad": "<p>Medelvärdet beskriver centrum. Variationsbredden beskriver avståndet mellan största och minsta mätvärdet.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarsstruktur": "ordnad",
@@ -130711,31 +130766,31 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Fem mätningar av samma detalj ger 24,9; 25,0; 25,1; 25,0 och 25,2 mm.</p><p>Beräkna medelvärdet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Summan är 125,2 mm; 125,2/5 = <strong>25,04 mm</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärde = summan / antalet</p><div class=\"facit-matte\">\\[24{,}9+25{,}0+25{,}1\\]</div><div class=\"facit-matte\">\\[+25{,}0+25{,}2=125{,}2\\]</div><div class=\"facit-matte\">\\[\\frac{125{,}2}{5}=25{,}04\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25,04 mm</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Medelvärde beskriver centrum. Variationsbredd beskriver hur långt det är mellan största och minsta observationen.</p>",
+        "ledtrad": "<p>Addera mätvärdena och dela med antalet.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Fem mätningar av samma detalj ger 24,9; 25,0; 25,1; 25,0 och 25,2 mm.</p><p>Bestäm variationsbredden (max−min).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>25,2−24,9 = <strong>0,3 mm</strong>.</p></li></ol></div>",
+        "t": "<p>Fem mätningar av samma detalj ger 24,9; 25,0; 25,1; 25,0 och 25,2 mm.</p><p>Bestäm variationsbredden.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Variationsbredd = största − minsta värdet</p><div class=\"facit-matte\">\\[25{,}2-24{,}9=0{,}3\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,3 mm</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Medelvärde beskriver centrum. Variationsbredd beskriver hur långt det är mellan största och minsta observationen.</p>",
+        "ledtrad": "<p>Variationsbredden är största värdet minus minsta.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "miniräknare": false
       },
       {
         "etikett": "c",
-        "t": "<p>Fem mätningar av samma detalj ger 24,9; 25,0; 25,1; 25,0 och 25,2 mm.</p><p>Vilken slutsats är bäst?</p><p>A. Alla detaljer är exakt 25,04 mm eftersom det är medelvärdet.<br>B. Spridningen är noll eftersom två mätningar är 25,0 mm.<br>C. Mätningarna ligger nära målvärdet men visar en spridning som en enda mätning inte skulle synliggöra.<br>D. Eftersom en mätning är 25,2 mm måste instrumentet alltid visa 0,2 mm för mycket.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>C</strong>.</p></li><li><p>Serien visar både ett centrum nära 25,0 och en faktisk variation mellan mätningarna.</p></li></ol></div>",
+        "t": "<p>Fem mätningar av samma detalj ger 24,9; 25,0; 25,1; 25,0 och 25,2 mm.</p><p>Vilken slutsats är bäst?</p><p><em>Medelvärdet är 25,04 mm och variationsbredden 0,3 mm.</em></p><p>A. Alla detaljer är exakt 25,04 mm eftersom det är medelvärdet.<br>B. Spridningen är noll eftersom två mätningar är 25,0 mm.<br>C. Mätningarna ligger nära målvärdet men visar en spridning som en enda mätning inte skulle visa.<br>D. Eftersom en mätning är 25,2 mm måste instrumentet alltid visa 0,2 mm för mycket.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Medelvärdet visar centrum och variationsbredden spridningen</p><p>Mätningarna ligger nära 25,0 mm men skiljer sig med upp till 0,3 mm. Det skulle en enda mätning inte visa, så C är rätt. Medelvärdet säger inget om varje detalj (A), spridningen är inte noll (B), och en enda hög mätning bevisar inget fel på instrumentet (D).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Medelvärde beskriver centrum. Variationsbredd beskriver hur långt det är mellan största och minsta observationen.</p>",
+        "ledtrad": "<p>Vad visar flera mätningar som en enda mätning inte visar?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "miniräknare": false
@@ -130743,7 +130798,13 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "svarEnhet": [
+      "mm",
+      "mm",
+      null
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.114",
@@ -130755,7 +130816,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett mått anges som 25,0 ± 0,2 mm. Vilket intervall är godkänt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervall: mätvärdet minus och plus osäkerheten</p><div class=\"facit-matte\">\\[25{,}0-0{,}2=24{,}8,\\qquad25{,}0+0{,}2=25{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24,8–25,2 mm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minsta godkända mått: målvärdet − 0,2</p><div class=\"facit-matte\">\\[25{,}0-0{,}2=24{,}8\\text{ mm}\\]</div></li><li><p class=\"facit-rubrik\">Största godkända mått: målvärdet + 0,2</p><div class=\"facit-matte\">\\[25{,}0+0{,}2=25{,}2\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24,8–25,2 mm</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -130773,7 +130834,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "24,8–25,0 mm", "ratt": false, "kommentar": "±0,2 betyder att måttet får vara 0,2 mm för stort också."}, {"txt": "24,9–25,1 mm", "ratt": false, "kommentar": "±0,2 betyder att måttet får avvika med 0,2 mm, inte 0,1 mm."}, {"txt": "25,0–25,2 mm", "ratt": false, "kommentar": "±0,2 betyder att måttet får vara 0,2 mm för litet också."}, {"txt": "24,8–25,2 mm", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "24,8–25,0 mm",
+        "ratt": false,
+        "kommentar": "±0,2 betyder att måttet får vara 0,2 mm för stort också."
+      },
+      {
+        "txt": "24,9–25,1 mm",
+        "ratt": false,
+        "kommentar": "±0,2 betyder att måttet får avvika med 0,2 mm, inte 0,1 mm."
+      },
+      {
+        "txt": "25,0–25,2 mm",
+        "ratt": false,
+        "kommentar": "±0,2 betyder att måttet får vara 0,2 mm för litet också."
+      },
+      {
+        "txt": "24,8–25,2 mm",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.115",
@@ -130784,8 +130866,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar 60/8 = 7,5 och sedan 7,5+10 = 17,5 liter.</p><p>a) Vilket beskriver felet bäst?</p><p>A. 10 % har behandlats som 10 liter i stället för som 10 % av 7,5 liter.<br>B. 60 m² borde ha multiplicerats med 8 i stället för dividerats med 8.<br>C. 10 % spill betyder att man ska subtrahera 10 % från 7,5 liter.<br>D. Det enda felet är att 7,5 borde ha avrundats till 8 före påslaget.</p><p>b) Hur många liter ger tabellens beräkning inklusive 10 % spill?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>A</strong>.</p></li><li><p>10 % är en andel, inte 10 liter.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>7,5·1,10 = <strong>8,25 liter</strong>.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett rimlighetsöverslag hjälper också: ett 10 %-påslag ska ge en liten ökning, inte mer än en fördubbling.</p></li></ol></div>",
+    "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar 60/8 = 7,5 och sedan 7,5 + 10 = 17,5 liter.</p><p>a) Vilket beskriver felet bäst?</p><p>A. 10 % har behandlats som 10 liter i stället för som 10 % av 7,5 liter.<br>B. 60 m² borde ha multiplicerats med 8 i stället för dividerats med 8.<br>C. 10 % spill betyder att man ska subtrahera 10 % från 7,5 liter.<br>D. Det enda felet är att 7,5 borde ha avrundats till 8 före påslaget.</p><p>b) Hur många liter ger tabellens beräkning inklusive 10 % spill?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 % är en andel, inte 10 liter</p><p>10 % av 7,5 liter är 0,75 liter. Lärlingen lade till 10 liter, så A beskriver felet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färg utan spill: 60 m² / 8 m² per liter</p><div class=\"facit-matte\">\\[\\frac{60}{8}=7{,}5\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">10 % påslag: förändringsfaktor 1,10</p><div class=\"facit-matte\">\\[7{,}5\\cdot1{,}10=8{,}25\\text{ liter}\\]</div><p>Ett påslag på 10 % ska ge en liten ökning, inte mer än en fördubbling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,25 liter</p></div></div></div></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": true,
@@ -130796,14 +130878,14 @@ window.BANKMA1 = [
     ],
     "tolerans": [
       null,
-      0.01
+      1e-09
     ],
     "självrättning": true,
     "formaga": [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Översätt 10 % till förändringsfaktorn 1,10.</p>",
+    "ledtrad": "<p>10 % är en andel av mängden, inte ett antal liter.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarsstruktur": "ordnad",
@@ -130820,28 +130902,33 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar 60/8 = 7,5 och sedan 7,5+10 = 17,5 liter.</p><p>Vilket beskriver felet bäst?</p><p>A. 10 % har behandlats som 10 liter i stället för som 10 % av 7,5 liter.<br>B. 60 m² borde ha multiplicerats med 8 i stället för dividerats med 8.<br>C. 10 % spill betyder att man ska subtrahera 10 % från 7,5 liter.<br>D. Det enda felet är att 7,5 borde ha avrundats till 8 före påslaget.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>A</strong>.</p></li><li><p>10 % är en andel, inte 10 liter.</p></li></ol></div>",
+        "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar 60/8 = 7,5 och sedan 7,5 + 10 = 17,5 liter.</p><p>Vilket beskriver felet bäst?</p><p>A. 10 % har behandlats som 10 liter i stället för som 10 % av 7,5 liter.<br>B. 60 m² borde ha multiplicerats med 8 i stället för dividerats med 8.<br>C. 10 % spill betyder att man ska subtrahera 10 % från 7,5 liter.<br>D. Det enda felet är att 7,5 borde ha avrundats till 8 före påslaget.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 % är en andel, inte 10 liter</p><p>10 % av 7,5 liter är 0,75 liter. Lärlingen lade till 10 liter, så A beskriver felet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Översätt 10 % till förändringsfaktorn 1,10.</p>",
+        "ledtrad": "<p>Vad är 10 % av 7,5 liter?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar 60/8 = 7,5 och sedan 7,5+10 = 17,5 liter.</p><p>Hur många liter ger tabellens beräkning inklusive 10 % spill?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>7,5·1,10 = <strong>8,25 liter</strong>.</p></li><li><p>Ett rimlighetsöverslag hjälper också: ett 10 %-påslag ska ge en liten ökning, inte mer än en fördubbling.</p></li></ol></div>",
+        "t": "<p>En snabbtabell säger: ”1 liter färg per 8 m². Lägg på 10 % för spill.” En lärling ska måla 60 m² och räknar 60/8 = 7,5 och sedan 7,5 + 10 = 17,5 liter.</p><p>Hur många liter ger tabellens beräkning inklusive 10 % spill?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Färg utan spill: 60 m² / 8 m² per liter</p><div class=\"facit-matte\">\\[\\frac{60}{8}=7{,}5\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">10 % påslag: förändringsfaktor 1,10</p><div class=\"facit-matte\">\\[7{,}5\\cdot1{,}10=8{,}25\\text{ liter}\\]</div><p>Ett påslag på 10 % ska ge en liten ökning, inte mer än en fördubbling.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,25 liter</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Översätt 10 % till förändringsfaktorn 1,10.</p>",
+        "ledtrad": "<p>Översätt 10 % påslag till förändringsfaktorn 1,10.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "svarEnhet": [
+      null,
+      "liter"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.116",
@@ -130853,7 +130940,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tabell anger att 4 enheter kräver 12 skruvar och 7 enheter kräver 21 skruvar. Hur många skruvar går det åt per enhet enligt tabellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först ut värdet för en enhet</p><div class=\"facit-matte\">\\[\\frac{12}{4}=\\frac{21}{7}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 skruvar per enhet</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skruvar per enhet i första raden</p><div class=\"facit-matte\">\\[\\frac{12}{4}=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med andra raden</p><div class=\"facit-matte\">\\[\\frac{21}{7}=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 skruvar per enhet</p></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": false,
@@ -130870,7 +130957,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "svarEnhet": "skruvar",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.117",
@@ -130882,7 +130971,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En detalj ska ligga inom 25,0 ± 0,2 mm. Instrument A har mätosäkerheten ±1,0 mm och instrument B ±0,1 mm. Vilket resonemang är bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Instrument B är lämpligare.</p></li><li><p>Toleransen är bara ±0,2 mm; ett instrument med ±1,0 mm osäkerhet är för grovt för att pålitligt avgöra om detaljen ligger inom gränserna.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför instrumentets osäkerhet med toleransen</p><p>Toleransen är ±0,2 mm. Instrument A har ±1,0 mm, alltså fem gånger mer än toleransen, och kan inte avgöra om detaljen är godkänd. Instrument B har ±0,1 mm, som är mindre än toleransen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Instrument B, eftersom dess osäkerhet är mindre än toleransen.</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -130900,7 +130989,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "Instrument A är bäst, eftersom en större osäkerhet gör det lättare att avgöra om måttet ligger nära 25,0 mm.", "ratt": false, "kommentar": "En större osäkerhet gör det svårare, inte lättare, att avgöra."}, {"txt": "Instrumenten är likvärdiga, eftersom båda mäter i millimeter och därför har samma praktiska noggrannhet.", "ratt": false, "kommentar": "Att båda mäter i millimeter säger inget om hur noggranna de är."}, {"txt": "Instrument B är bäst, eftersom dess osäkerhet är mindre än toleransen och därför ger bättre möjlighet att skilja godkända från underkända detaljer.", "ratt": true}, {"txt": "Instrument A är bäst, eftersom toleransen ±0,2 mm kan avrundas till ±1,0 mm utan att bedömningen påverkas.", "ratt": false, "kommentar": "±1,0 mm är fem gånger större än toleransen. Det går inte att avrunda bort."}]
+    "alternativ": [
+      {
+        "txt": "Instrument A är bäst, eftersom en större osäkerhet gör det lättare att avgöra om måttet ligger nära 25,0 mm.",
+        "ratt": false,
+        "kommentar": "En större osäkerhet gör det svårare, inte lättare, att avgöra."
+      },
+      {
+        "txt": "Instrumenten är likvärdiga, eftersom båda mäter i millimeter och därför har samma praktiska noggrannhet.",
+        "ratt": false,
+        "kommentar": "Att båda mäter i millimeter säger inget om hur noggranna de är."
+      },
+      {
+        "txt": "Instrument B är bäst, eftersom dess osäkerhet är mindre än toleransen och därför ger bättre möjlighet att skilja godkända från underkända detaljer.",
+        "ratt": true
+      },
+      {
+        "txt": "Instrument A är bäst, eftersom toleransen ±0,2 mm kan avrundas till ±1,0 mm utan att bedömningen påverkas.",
+        "ratt": false,
+        "kommentar": "±1,0 mm är fem gånger större än toleransen. Det går inte att avrunda bort."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.118",
@@ -130911,8 +131021,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>Ett kalkylblad ska beräkna materialkostnad inklusive spill och 25 % moms. H1 innehåller spillfaktorn 0,08 och H2 innehåller momssatsen 0,25.</p><span class=\"fig\"><svg width=\"540\" height=\"270\" viewBox=\"0 0 540 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"kalkylblad med materialkostnad, spill och moms\"><rect x=\"1\" y=\"1\" width=\"538\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"20\" y=\"25\" width=\"45\" height=\"32\" fill=\"#EEECEF\" stroke=\"#B8B4BA\"/><text x=\"42.5\" y=\"46\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"16.5\"></text><rect x=\"65\" y=\"25\" width=\"80\" height=\"32\" fill=\"#EEECEF\" stroke=\"#B8B4BA\"/><text font-size=\"21.66\" x=\"105.0\" y=\"46\" text-anchor=\"middle\" font-family=\"monospace\">B</text><rect x=\"145\" y=\"25\" width=\"80\" height=\"32\" fill=\"#EEECEF\" stroke=\"#B8B4BA\"/><text font-size=\"21.66\" x=\"185.0\" y=\"46\" text-anchor=\"middle\" font-family=\"monospace\">C</text><rect x=\"225\" y=\"25\" width=\"105\" height=\"32\" fill=\"#EEECEF\" stroke=\"#B8B4BA\"/><text font-size=\"21.66\" x=\"277.5\" y=\"46\" text-anchor=\"middle\" font-family=\"monospace\">D</text><rect x=\"330\" y=\"25\" width=\"185\" height=\"32\" fill=\"#EEECEF\" stroke=\"#B8B4BA\"/><text font-size=\"21.66\" x=\"422.5\" y=\"46\" text-anchor=\"middle\" font-family=\"monospace\">E</text><rect x=\"20\" y=\"57\" width=\"45\" height=\"45\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"42.5\" y=\"84\" text-anchor=\"middle\" font-family=\"monospace\">1</text><rect x=\"65\" y=\"57\" width=\"80\" height=\"45\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"105.0\" y=\"84\" text-anchor=\"middle\" font-family=\"monospace\">antal</text><rect x=\"145\" y=\"57\" width=\"80\" height=\"45\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"185.0\" y=\"84\" text-anchor=\"middle\" font-family=\"monospace\">pris/st</text><rect x=\"225\" y=\"57\" width=\"105\" height=\"45\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"277.5\" y=\"84\" text-anchor=\"middle\" font-family=\"monospace\">delsumma</text><rect x=\"330\" y=\"57\" width=\"185\" height=\"45\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"422.5\" y=\"84\" text-anchor=\"middle\" font-family=\"monospace\">slutkostnad</text><rect x=\"20\" y=\"102\" width=\"45\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"42.5\" y=\"129\" text-anchor=\"middle\" font-family=\"monospace\">2</text><rect x=\"65\" y=\"102\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"105.0\" y=\"129\" text-anchor=\"middle\" font-family=\"monospace\">12</text><rect x=\"145\" y=\"102\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"185.0\" y=\"129\" text-anchor=\"middle\" font-family=\"monospace\">85</text><rect x=\"225\" y=\"102\" width=\"105\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"277.5\" y=\"129\" text-anchor=\"middle\" font-family=\"monospace\">=B2*C2</text><rect x=\"330\" y=\"102\" width=\"185\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"13.88\" x=\"422.5\" y=\"129\" text-anchor=\"middle\" font-family=\"monospace\">=D2*(1+$H$1)*(1+$H$2)</text><rect x=\"20\" y=\"147\" width=\"45\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"42.5\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\">3</text><rect x=\"65\" y=\"147\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"105.0\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\">8</text><rect x=\"145\" y=\"147\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"185.0\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\">120</text><rect x=\"225\" y=\"147\" width=\"105\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"277.5\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\">=B3*C3</text><rect x=\"330\" y=\"147\" width=\"185\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"13.88\" x=\"422.5\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\">=D3*(1+$H$2)*(1+$H$2)</text><rect x=\"65\" y=\"205\" width=\"180\" height=\"44\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text x=\"78\" y=\"223\" font-family=\"monospace\" font-size=\"15\">H1 = 0,08  (spill)</text><text x=\"78\" y=\"241\" font-family=\"monospace\" font-size=\"15\">H2 = 0,25  (moms)</text></svg></span><p>a) Identifiera felet i rad 3 och skriv rätt formel.<br>b) Beräkna korrekt total slutkostnad för de två raderna.<br>c) Budgeten är 2 700 kr. Antag att samma spillprocent ska användas för båda raderna. Hur stor får spillprocenten högst vara om totalen inklusive moms inte får överstiga budgeten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rad 3 använder H2 (moms) två gånger.</p></li><li><p>Rätt formel är exempelvis <strong>=D3*(1+$H$1)*(1+$H$2)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Delsummorna är 1 020 kr och 960 kr, totalt 1 980 kr.</p></li><li><p>Med 8 % spill och 25 % moms: 1980·1,08·1,25 = <strong>2 673 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om spillandelen är s krävs 1980(1+s)·1,25 ≤ 2700.</p></li><li><p>Det ger 1+s ≤ 2700/2475 ≈ 1,09091, alltså <strong>s ≤ cirka 9,1 %</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>Ett kalkylblad ska beräkna materialkostnad inklusive spill och 25 % moms. H1 innehåller spillfaktorn 0,08 och H2 innehåller momssatsen 0,25.</p><span class=\"fig\"><svg width=\"540\" height=\"270\" viewBox=\"0 0 540 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"kalkylblad med materialkostnad, spill och moms\"><rect x=\"1\" y=\"1\" width=\"538\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"20\" y=\"25\" width=\"45\" height=\"32\" fill=\"#EEECEF\" stroke=\"#B8B4BA\"/><text x=\"42.5\" y=\"46\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"16.5\"></text><rect x=\"65\" y=\"25\" width=\"80\" height=\"32\" fill=\"#EEECEF\" stroke=\"#B8B4BA\"/><text font-size=\"21.66\" x=\"105.0\" y=\"46\" text-anchor=\"middle\" font-family=\"monospace\">B</text><rect x=\"145\" y=\"25\" width=\"80\" height=\"32\" fill=\"#EEECEF\" stroke=\"#B8B4BA\"/><text font-size=\"21.66\" x=\"185.0\" y=\"46\" text-anchor=\"middle\" font-family=\"monospace\">C</text><rect x=\"225\" y=\"25\" width=\"105\" height=\"32\" fill=\"#EEECEF\" stroke=\"#B8B4BA\"/><text font-size=\"21.66\" x=\"277.5\" y=\"46\" text-anchor=\"middle\" font-family=\"monospace\">D</text><rect x=\"330\" y=\"25\" width=\"185\" height=\"32\" fill=\"#EEECEF\" stroke=\"#B8B4BA\"/><text font-size=\"21.66\" x=\"422.5\" y=\"46\" text-anchor=\"middle\" font-family=\"monospace\">E</text><rect x=\"20\" y=\"57\" width=\"45\" height=\"45\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"42.5\" y=\"84\" text-anchor=\"middle\" font-family=\"monospace\">1</text><rect x=\"65\" y=\"57\" width=\"80\" height=\"45\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"105.0\" y=\"84\" text-anchor=\"middle\" font-family=\"monospace\">antal</text><rect x=\"145\" y=\"57\" width=\"80\" height=\"45\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"185.0\" y=\"84\" text-anchor=\"middle\" font-family=\"monospace\">pris/st</text><rect x=\"225\" y=\"57\" width=\"105\" height=\"45\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"277.5\" y=\"84\" text-anchor=\"middle\" font-family=\"monospace\">delsumma</text><rect x=\"330\" y=\"57\" width=\"185\" height=\"45\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"422.5\" y=\"84\" text-anchor=\"middle\" font-family=\"monospace\">slutkostnad</text><rect x=\"20\" y=\"102\" width=\"45\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"42.5\" y=\"129\" text-anchor=\"middle\" font-family=\"monospace\">2</text><rect x=\"65\" y=\"102\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"105.0\" y=\"129\" text-anchor=\"middle\" font-family=\"monospace\">12</text><rect x=\"145\" y=\"102\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"185.0\" y=\"129\" text-anchor=\"middle\" font-family=\"monospace\">85</text><rect x=\"225\" y=\"102\" width=\"105\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"277.5\" y=\"129\" text-anchor=\"middle\" font-family=\"monospace\">=B2*C2</text><rect x=\"330\" y=\"102\" width=\"185\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"13.88\" x=\"422.5\" y=\"129\" text-anchor=\"middle\" font-family=\"monospace\">=D2*(1+$H$1)*(1+$H$2)</text><rect x=\"20\" y=\"147\" width=\"45\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"42.5\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\">3</text><rect x=\"65\" y=\"147\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"105.0\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\">8</text><rect x=\"145\" y=\"147\" width=\"80\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"185.0\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\">120</text><rect x=\"225\" y=\"147\" width=\"105\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"17.72\" x=\"277.5\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\">=B3*C3</text><rect x=\"330\" y=\"147\" width=\"185\" height=\"45\" fill=\"#fff\" stroke=\"#C7C4C9\"/><text font-size=\"13.88\" x=\"422.5\" y=\"174\" text-anchor=\"middle\" font-family=\"monospace\">=D3*(1+$H$2)*(1+$H$2)</text><rect x=\"65\" y=\"205\" width=\"180\" height=\"44\" fill=\"#F8F7F5\" stroke=\"#C7C4C9\"/><text x=\"78\" y=\"223\" font-family=\"monospace\" font-size=\"15\">H1 = 0,08  (spill)</text><text x=\"78\" y=\"241\" font-family=\"monospace\" font-size=\"15\">H2 = 0,25  (moms)</text></svg></span><p>a) Identifiera felet i rad 3 och skriv rätt formel.<br>b) Beräkna korrekt total slutkostnad för de två raderna.<br>c) Budgeten är 2 700 kr. Antag att samma spillprocent ska användas för båda raderna. Hur stor får spillprocenten högst vara om totalen inklusive moms inte får överstiga budgeten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Rad 3 använder momsen två gånger</p><p>Formeln i E3 tar H2 två gånger i stället för H1 och H2. Rätt formel är <code>=D3*(1+$H$1)*(1+$H$2)</code>.</p></li><li><p class=\"facit-rubrik\">b) Summan av delsummorna</p><div class=\"facit-matte\">\\[1\\,020+960=1\\,980\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">b) Lägg på 8 % spill och 25 % moms</p><div class=\"facit-matte\">\\[1\\,980\\cdot1{,}08\\cdot1{,}25=2\\,673\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">c) Totalen med spillandelen s får vara högst 2 700 kr</p><div class=\"facit-matte\">\\[1\\,980(1+s)\\cdot1{,}25\\le2\\,700\\]</div><div class=\"facit-matte\">\\[1+s\\le\\frac{2\\,700}{2\\,475}\\approx1{,}0909\\]</div><div class=\"facit-matte\">\\[s\\le0{,}0909\\approx9{,}1\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) =D3*(1+$H$1)*(1+$H$2)  b) 2 673 kr  c) Högst ungefär 9,1 % spill.</p></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": true,
@@ -130925,13 +131035,14 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Kontrollera först vilken cell som innehåller spill respektive moms. I budgetdelen: skriv totalen som 1980·(1+s)·1,25 och lös olikheten.</p>",
+    "ledtrad": "<p>Kontrollera vilken cell som har spillet och vilken som har momsen. I c) kan du kalla spillandelen s och ställa upp en olikhet.</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": false,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.119",
@@ -130943,7 +131054,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett kalkylblad ska lägga på samma spillfaktor på alla rader. Spillfaktorn 8 % står i H1. Vilken formel är bäst att fylla ned från E2?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Formeln =D2*(1+$H$1) är bäst.</p></li><li><p>D2 ska bli D3, D4 osv., men spillfaktorn finns alltid i H1 och ska därför låsas som $H$1.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">D2 ska följa med raden</p><p>När formeln fylls ned ska D2 bli D3, D4 och så vidare. Därför ska D2 inte låsas.</p></li><li><p class=\"facit-rubrik\">H1 ska stå still: lås med $H$1</p><p>Spillfaktorn finns bara i H1. Utan dollartecken blir den H2, H3 och så vidare, och de cellerna är tomma. 8 % påslag ger faktorn 1 + 0,08.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> =D2*(1+$H$1)</p></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": true,
@@ -130962,7 +131073,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "=D2*(1+H1), eftersom båda referenserna ska flyttas en rad varje gång.", "ratt": false, "kommentar": "H1 blir H2, H3 och så vidare när formeln fylls ned. De cellerna är tomma."}, {"txt": "=D2*(1+$H$1), eftersom D2 ska ändras radvis men H1 ska vara låst.", "ratt": true}, {"txt": "=$D$2*(1+H1), eftersom prisraden alltid ska vara densamma.", "ratt": false, "kommentar": "D2 ska ändras på varje rad, så den får inte vara låst."}, {"txt": "=D2+H1, eftersom 8 % kan adderas direkt som talet 0,08.", "ratt": false, "kommentar": "D2 + 0,08 lägger bara till 0,08, inte 8 % av värdet."}]
+    "alternativ": [
+      {
+        "txt": "=D2*(1+H1), eftersom båda referenserna ska flyttas en rad varje gång.",
+        "ratt": false,
+        "kommentar": "H1 blir H2, H3 och så vidare när formeln fylls ned. De cellerna är tomma."
+      },
+      {
+        "txt": "=D2*(1+$H$1), eftersom D2 ska ändras radvis men H1 ska vara låst.",
+        "ratt": true
+      },
+      {
+        "txt": "=$D$2*(1+H1), eftersom prisraden alltid ska vara densamma.",
+        "ratt": false,
+        "kommentar": "D2 ska ändras på varje rad, så den får inte vara låst."
+      },
+      {
+        "txt": "=D2+H1, eftersom 8 % kan adderas direkt som talet 0,08.",
+        "ratt": false,
+        "kommentar": "D2 + 0,08 lägger bara till 0,08, inte 8 % av värdet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.120",
@@ -130974,7 +131106,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I ett kalkylblad finns antal i cell B2 och pris per styck i C2. Vilken enkel formel ska stå i D2 för att beräkna totalpriset?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck ger totalpriset</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> =B2*C2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Totalpris = antal · pris per styck</p><p>En formel i kalkylbladet börjar med =, och multiplikation skrivs med *. Därför blir formeln =B2*C2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> =B2*C2</p></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": true,
@@ -130991,7 +131123,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.121",
@@ -131003,7 +131136,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>Tre delar ska monteras på rad. Deras mållängder är 420 mm, 365 mm och 215 mm, alltså totalt 1000 mm. Varje del tillverkas inom samma tolerans \\(\\pm t\\) mm.</p><p>Den färdiga längden måste garanterat ligga inom \\(1000\\pm2\\) mm.</p><p>Hur stor får den gemensamma toleransen \\(t\\) högst vara för att kravet ska kunna garanteras i värsta fall?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I värsta fall avviker alla tre delarna åt samma håll, så totalavvikelsen kan bli 3t.</p></li><li><p>För garanti krävs 3t ≤ 2, alltså <strong>t ≤ 2/3 mm ≈ 0,67 mm</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Värsta fallet: alla tre delarna avviker åt samma håll</p><div class=\"facit-matte\">\\[t+t+t=3t\\]</div></li><li><p class=\"facit-rubrik\">Totalavvikelsen får högst vara 2 mm</p><div class=\"facit-matte\">\\[3t\\le2\\]</div><div class=\"facit-matte\">\\[t\\le\\frac{2}{3}\\approx0{,}67\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(t\\le\\frac{2}{3}\\) mm, alltså ungefär 0,67 mm.</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -131021,7 +131154,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.122",
@@ -134501,7 +134635,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du ska mäta diametern på en tunn metalltråd. Vilket verktyg är lämpligast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En mikrometer är avsedd för mycket små dimensioner och kan mäta en tunn tråds diameter med hög noggrannhet.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Mikrometer.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tunn tråd kräver hundradels millimeter</p><p>En mikrometer mäter mycket små mått med hög noggrannhet. Ett mätband är för grovt, och ett litermått mäter volym.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mikrometer.</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -134519,7 +134653,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "Mätband", "ratt": false, "kommentar": "Ett mätband är för grovt för en tunn tråd."}, {"txt": "Mikrometer", "ratt": true}, {"txt": "Litermått", "ratt": false, "kommentar": "Ett litermått mäter volym, inte längd."}]
+    "alternativ": [
+      {
+        "txt": "Mätband",
+        "ratt": false,
+        "kommentar": "Ett mätband är för grovt för en tunn tråd."
+      },
+      {
+        "txt": "Mikrometer",
+        "ratt": true
+      },
+      {
+        "txt": "Litermått",
+        "ratt": false,
+        "kommentar": "Ett litermått mäter volym, inte längd."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.195",
@@ -134531,7 +134681,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du ska mäta längden på ett rum. Vilket verktyg är lämpligast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett måttband eller en lasermätare har ett mätområde som passar längder på flera meter.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Måttband/lasermätare.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett rum är flera meter långt</p><p>Ett måttband eller en lasermätare har ett mätområde på flera meter. Ett skjutmått är till för små föremål.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Måttband eller lasermätare.</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -134549,7 +134699,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "Måttband/lasermätare", "ratt": true}, {"txt": "Skjutmått", "ratt": false, "kommentar": "Ett skjutmått används till små föremål."}, {"txt": "Termometer", "ratt": false, "kommentar": "En termometer mäter temperatur."}]
+    "alternativ": [
+      {
+        "txt": "Måttband/lasermätare",
+        "ratt": true
+      },
+      {
+        "txt": "Skjutmått",
+        "ratt": false,
+        "kommentar": "Ett skjutmått används till små föremål."
+      },
+      {
+        "txt": "Termometer",
+        "ratt": false,
+        "kommentar": "En termometer mäter temperatur."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.196",
@@ -134561,7 +134727,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du ska kontrollera en vätskas temperatur. Vilket verktyg används?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Temperatur mäts med en termometer.</p></li><li><p>Våg mäter massa och vinkelhake används för vinklar.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Termometer.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Temperatur mäts med en termometer</p><p>En våg mäter massa, och en vinkelhake används för vinklar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Termometer.</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -134579,7 +134745,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "Termometer", "ratt": true}, {"txt": "Våg", "ratt": false, "kommentar": "En våg mäter massa."}, {"txt": "Vinkelhake", "ratt": false, "kommentar": "En vinkelhake används för att kontrollera räta vinklar."}]
+    "alternativ": [
+      {
+        "txt": "Termometer",
+        "ratt": true
+      },
+      {
+        "txt": "Våg",
+        "ratt": false,
+        "kommentar": "En våg mäter massa."
+      },
+      {
+        "txt": "Vinkelhake",
+        "ratt": false,
+        "kommentar": "En vinkelhake används för att kontrollera räta vinklar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.197",
@@ -134591,7 +134773,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Du ska mäta en liten metalldels diameter med tiondels millimeters noggrannhet. Vilket verktyg passar bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett skjutmått kan läsa av små dimensioner med ungefär tiondels millimeters noggrannhet, till skillnad från en tumstock.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Skjutmått.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiondels millimeter kräver ett skjutmått</p><p>Ett skjutmått läser av små mått på tiondels millimeter när. En tumstock har bara millimetergradering, och ett stoppur mäter tid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skjutmått.</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -134609,7 +134791,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "Tumstock", "ratt": false, "kommentar": "En tumstock mäter bara på millimetern när."}, {"txt": "Skjutmått", "ratt": true}, {"txt": "Stoppur", "ratt": false, "kommentar": "Ett stoppur mäter tid."}]
+    "alternativ": [
+      {
+        "txt": "Tumstock",
+        "ratt": false,
+        "kommentar": "En tumstock mäter bara på millimetern när."
+      },
+      {
+        "txt": "Skjutmått",
+        "ratt": true
+      },
+      {
+        "txt": "Stoppur",
+        "ratt": false,
+        "kommentar": "Ett stoppur mäter tid."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.198",
@@ -134620,8 +134818,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En tabell anger att en maskin producerar 18 enheter per timme. Hur många enheter producerar den på 7 timmar om takten är konstant?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[18\\cdot7=126\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 126 enheter</p></div>",
+    "t": "<p>Enligt tabellen formar en bagerimaskin 18 limpor per timme. Hur många limpor formar den på 7 timmar om takten är jämn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal = takt · tid</p><div class=\"facit-matte\">\\[18\\cdot7=126\\text{ limpor}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 126 limpor</p></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": true,
@@ -134633,13 +134831,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Takten är konstant, så multiplicera enheter per timme med antal timmar.</p>",
+    "ledtrad": "<p>Hur många limpor blir det på en timme? Och på sju?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "svarEnhet": "limpor",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.199",
@@ -134650,8 +134850,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En maskin producerar 24 enheter per timme. Hur lång tid tar det att producera 120 enheter om takten är konstant?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal delat med takten</p><div class=\"facit-matte\">\\[\\frac{120}{24}=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 timmar</p></div>",
+    "t": "<p>En packmaskin fyller 24 lådor per timme. Hur lång tid tar det att fylla 120 lådor om takten är jämn?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tid = antal / takt</p><div class=\"facit-matte\">\\[\\frac{120}{24}=5\\text{ h}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 timmar</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -134663,13 +134863,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>När total mängd och takt är kända får du tiden genom mängd/takt.</p>",
+    "ledtrad": "<p>Hur många gånger ryms 24 i 120?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "svarEnhet": "h",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.200",
@@ -134680,8 +134882,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En tabell anger 12,5 enheter per timme. Under ett 8-timmarspass visar räknaren att 92 enheter faktiskt producerades. Hur många färre enheter blev det än tabellens teoretiska värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teoretiskt antal</p><div class=\"facit-matte\">\\[12{,}5\\cdot8=100\\]</div></li><li><p class=\"facit-rubrik\">Jämför med det faktiska</p><div class=\"facit-matte\">\\[100-92=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 färre</p></div>",
+    "t": "<p>Enligt en tabell ska en montör hinna 12,5 lampor per timme. Under ett pass på 8 timmar monterades 92 lampor. Hur många färre är det än tabellens värde?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal enligt tabellen = takt · tid</p><div class=\"facit-matte\">\\[12{,}5\\cdot8=100\\text{ lampor}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med det verkliga antalet</p><div class=\"facit-matte\">\\[100-92=8\\text{ lampor}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 lampor färre</p></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": true,
@@ -134693,13 +134895,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna först den teoretiska produktionen och jämför sedan med räknarens faktiska värde.</p>",
+    "ledtrad": "<p>Hur många lampor borde ha monterats enligt tabellen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "svarEnhet": "lampor",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.201",
@@ -134710,8 +134914,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En maskin producerar 36 enheter per timme när den går. Under ett 4-timmarspass står den stilla i 20 minuter. Hur många enheter hinner den teoretiskt producera under den aktiva tiden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">20 min = 1/3 h, så aktiv tid är</p><div class=\"facit-matte\">\\[4-\\frac{1}{3}=\\frac{11}{3}\\, \\mathrm{h}\\]</div></div></li><li><p>Produktionen blir 36·11/3 = <strong>132 enheter</strong>.</p></li></ol></div>",
+    "t": "<p>En CNC-fräs tillverkar 36 detaljer per timme när den går. Under ett pass på 4 timmar står den still i 20 minuter. Hur många detaljer hinner den tillverka?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Aktiv tid: 20 min är 1/3 timme</p><div class=\"facit-matte\">\\[4-\\frac{1}{3}=\\frac{11}{3}\\text{ h}\\]</div></li><li><p class=\"facit-rubrik\">Antal = takt · aktiv tid</p><div class=\"facit-matte\">\\[36\\cdot\\frac{11}{3}=132\\text{ detaljer}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 132 detaljer</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -134723,13 +134927,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gör stopptiden till timmar och subtrahera den från 4 timmar innan du multiplicerar med takten.</p>",
+    "ledtrad": "<p>Hur stor del av en timme är 20 minuter?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "svarEnhet": "detaljer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.202",
@@ -140108,7 +140314,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett skjutmått visar 23,47 mm. Avrunda till närmaste tiondels millimeter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrundning: titta på första siffran som tas bort; 5 eller mer avrundar uppåt, annars nedåt</p><div class=\"facit-matte\">\\[23{,}4\\underline{7}\\approx23{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23,5 mm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra decimalen är 7, så avrunda uppåt</p><div class=\"facit-matte\">\\[23{,}4\\underline{7}\\approx23{,}5\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23,5 mm</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": false,
@@ -140127,7 +140333,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.509",
@@ -140139,7 +140346,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En våg visar 0,4862 kg. Avrunda till hela gram och svara i gram.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av instrumentet och räkna om till den enhet som efterfrågas</p><div class=\"facit-matte\">\\[0{,}4862\\ \\mathrm{kg}=486{,}2\\ \\mathrm g\\approx486\\ \\mathrm g\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 486 g</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 kg = 1 000 g</p><div class=\"facit-matte\">\\[0{,}4862\\cdot1\\,000=486{,}2\\text{ g}\\]</div></li><li><p class=\"facit-rubrik\">Avrunda till hela gram</p><div class=\"facit-matte\">\\[486{,}\\underline{2}\\approx486\\text{ g}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 486 g</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": false,
@@ -140158,7 +140365,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.510",
@@ -140170,7 +140378,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tumstock visar 1 m 34 cm 5 mm. Skriv längden i millimeter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av instrumentet och räkna om till den enhet som efterfrågas</p><div class=\"facit-matte\">\\[1\\,000+340+5=1\\,345\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 345 mm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 1 000 mm och 1 cm = 10 mm</p><div class=\"facit-matte\">\\[1\\text{ m}=1\\,000\\text{ mm}\\]</div><div class=\"facit-matte\">\\[34\\text{ cm}=340\\text{ mm}\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop delarna</p><div class=\"facit-matte\">\\[1\\,000+340+5=1\\,345\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 345 mm</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": false,
@@ -140189,7 +140397,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.511",
@@ -140201,7 +140410,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En termometer visar −4,6 °C på morgonen och 3,8 °C på eftermiddagen. Hur många grader steg temperaturen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan värdena</p><div class=\"facit-matte\">\\[3{,}8-(-4{,}6)=8{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,4 °C</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökning = eftermiddag − morgon</p><div class=\"facit-matte\">\\[3{,}8-(-4{,}6)=3{,}8+4{,}6=8{,}4\\text{ °C}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,4 °C</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": false,
@@ -140219,7 +140428,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "svarEnhet": "°C",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.512",
@@ -140231,7 +140442,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett mätglas visar 0,35 liter. Hur många milliliter är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av instrumentet och räkna om till den enhet som efterfrågas</p><div class=\"facit-matte\">\\[0{,}35\\cdot1\\,000=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 ml</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 liter = 1 000 ml</p><div class=\"facit-matte\">\\[0{,}35\\cdot1\\,000=350\\text{ ml}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 ml</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": false,
@@ -140250,7 +140461,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.513",
@@ -140262,7 +140474,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En multimeter visar 0,0235 A. Hur många milliampere är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av instrumentet och räkna om till den enhet som efterfrågas</p><div class=\"facit-matte\">\\[0{,}0235\\cdot1\\,000=23{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23,5 mA</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 A = 1 000 mA</p><div class=\"facit-matte\">\\[0{,}0235\\cdot1\\,000=23{,}5\\text{ mA}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 23,5 mA</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": false,
@@ -140281,7 +140493,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.514",
@@ -140311,7 +140524,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.515",
@@ -140322,8 +140536,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En elmätare visade 18 452 kWh vid årets början och 22 917 kWh vid årets slut. Hur många kWh har förbrukats?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förbrukningen är skillnaden mellan avläsningarna</p><div class=\"facit-matte\">\\[22\\,917-18\\,452=4\\,465\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 465 kWh</p></div>",
+    "t": "<p>En elmätare visade 18 452 kWh vid årets början och 22 917 kWh vid årets slut. Hur många kWh har förbrukats?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förbrukning = slutvärde − startvärde</p><div class=\"facit-matte\">\\[22\\,917-18\\,452=4\\,465\\text{ kWh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 465 kWh</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -140342,7 +140556,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.516",
@@ -140354,7 +140569,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En vattenmätare visar 312,48 m³ och en månad senare 318,93 m³. Hur många liter vatten har använts?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förbrukningen är skillnaden mellan avläsningarna</p><div class=\"facit-matte\">\\[318{,}93-312{,}48=6{,}45\\ \\mathrm{m^3}=6\\,450\\ \\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 450 liter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förbrukning = slutvärde − startvärde</p><div class=\"facit-matte\">\\[318{,}93-312{,}48=6{,}45\\text{ m}^3\\]</div></li><li><p class=\"facit-rubrik\">1 m³ = 1 000 liter</p><div class=\"facit-matte\">\\[6{,}45\\cdot1\\,000=6\\,450\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 450 liter</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -140373,7 +140588,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.517",
@@ -140384,8 +140600,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett vattenpass har en lutning på 2 mm per meter. Hur stor blir höjdskillnaden över 4,5 m? Svara i mm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal gånger pris per styck</p><div class=\"facit-matte\">\\[2\\cdot4{,}5=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 mm</p></div>",
+    "t": "<p>Ett vattenpass visar att en bänk lutar 2 mm per meter. Hur stor blir höjdskillnaden över 4,5 m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2 mm för varje meter</p><div class=\"facit-matte\">\\[2\\cdot4{,}5=9\\text{ mm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 mm</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -140404,7 +140620,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.518",
@@ -140415,14 +140632,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En laseravståndsmätare mäter ett rum till 4,236 m och 3,118 m. Beräkna golvarean med två decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Area: längd gånger bredd</p><div class=\"facit-matte\">\\[4{,}236\\cdot3{,}118\\approx13{,}21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,21 m²</p></div>",
+    "t": "<p>En laseravståndsmätare mäter ett rum till 4,236 m och 3,118 m. Hur stor är golvarean?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Area = längd · bredd</p><div class=\"facit-matte\">\\[4{,}236\\cdot3{,}118\\approx13{,}21\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 13,21 m²</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 13.21,
-    "tolerans": 0.006,
+    "rättSvar": 13.207847999999998,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -140435,7 +140652,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.519",
@@ -140446,8 +140664,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilket verktyg passar bäst för att mäta diametern på en skruv med tiondels millimeters noggrannhet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett skjutmått mäter små längder med tiondels (eller hundradels) millimeters noggrannhet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skjutmått.</p></div></div>",
+    "t": "<p>En snickare ska kontrollera att två väggar i ett hörn möts i rät vinkel. Vilket verktyg passar bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En vinkelhake har en fast rät vinkel</p><p>Man lägger vinkelhaken i hörnet och ser om båda skänklarna ligger an mot väggarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vinkelhake.</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -140458,14 +140676,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilket instrument har rätt mätområde och tillräcklig noggrannhet för uppgiften?</p>",
+    "ledtrad": "<p>Vilket verktyg har en rät vinkel inbyggd?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "Vattenpass", "ratt": false, "kommentar": "Ett vattenpass visar om något är vågrätt."}, {"txt": "Skjutmått", "ratt": true}, {"txt": "Måttband", "ratt": false, "kommentar": "Ett måttband är för grovt för tiondels millimeter."}, {"txt": "Tumstock", "ratt": false, "kommentar": "En tumstock mäter bara på millimetern när."}]
+    "alternativ": [
+      {
+        "txt": "Måttband",
+        "ratt": false,
+        "kommentar": "Ett måttband mäter längder, inte vinklar."
+      },
+      {
+        "txt": "Vinkelhake",
+        "ratt": true
+      },
+      {
+        "txt": "Termometer",
+        "ratt": false,
+        "kommentar": "En termometer mäter temperatur."
+      },
+      {
+        "txt": "Multimeter",
+        "ratt": false,
+        "kommentar": "En multimeter mäter till exempel spänning och ström."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.520",
@@ -140477,7 +140716,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket instrument används för att kontrollera att en hylla är vågrät?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett vattenpass visar om en yta är vågrät eller lodrät</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattenpass</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett vattenpass visar om en yta är vågrät eller lodrät</p><p>Luftbubblan hamnar mitt emellan strecken när hyllan är vågrät.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vattenpass.</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -140488,14 +140727,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilket instrument har rätt mätområde och tillräcklig noggrannhet för uppgiften?</p>",
+    "ledtrad": "<p>Vilket verktyg har en luftbubbla som visar lutning?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "Skjutmått", "ratt": false, "kommentar": "Ett skjutmått mäter små längder."}, {"txt": "Termometer", "ratt": false, "kommentar": "En termometer mäter temperatur."}, {"txt": "Multimeter", "ratt": false, "kommentar": "En multimeter mäter till exempel spänning och ström."}, {"txt": "Vattenpass", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Skjutmått",
+        "ratt": false,
+        "kommentar": "Ett skjutmått mäter små längder."
+      },
+      {
+        "txt": "Termometer",
+        "ratt": false,
+        "kommentar": "En termometer mäter temperatur."
+      },
+      {
+        "txt": "Multimeter",
+        "ratt": false,
+        "kommentar": "En multimeter mäter till exempel spänning och ström."
+      },
+      {
+        "txt": "Vattenpass",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.521",
@@ -140507,7 +140767,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En multimeter är inställd på mätområdet 0–2 V. Vad händer om man försöker mäta 230 V?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Värdet ligger långt utanför mätområdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mätningen blir fel och instrumentet kan skadas.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">230 V ligger långt utanför mätområdet 0–2 V</p><p>Mätaren kan inte visa ett rätt värde, och den höga spänningen kan skada instrumentet. Välj alltid ett mätområde som är större än det du väntar dig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mätningen blir fel och instrumentet kan skadas.</p></div>",
     "familj": "Mätinstrument och avläsning",
     "geogebra": false,
     "miniräknare": true,
@@ -140518,14 +140778,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilket instrument har rätt mätområde och tillräcklig noggrannhet för uppgiften?</p>",
+    "ledtrad": "<p>Jämför 230 V med det största värdet mätaren är inställd på.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "Mätningen blir fel och instrumentet kan skadas", "ratt": true}, {"txt": "Mätaren visar 2 V och det är korrekt", "ratt": false, "kommentar": "Mätaren kan inte visa mer än 2 V, så värdet blir fel."}, {"txt": "Man får ett exakt värde", "ratt": false, "kommentar": "230 V ligger långt utanför mätområdet, så värdet blir inte exakt."}, {"txt": "Inget händer", "ratt": false, "kommentar": "Spänningen ligger långt utanför mätområdet, och instrumentet kan skadas."}]
+    "alternativ": [
+      {
+        "txt": "Mätningen blir fel och instrumentet kan skadas",
+        "ratt": true
+      },
+      {
+        "txt": "Mätaren visar 2 V och det är korrekt",
+        "ratt": false,
+        "kommentar": "Mätaren kan inte visa mer än 2 V, så värdet blir fel."
+      },
+      {
+        "txt": "Man får ett exakt värde",
+        "ratt": false,
+        "kommentar": "230 V ligger långt utanför mätområdet, så värdet blir inte exakt."
+      },
+      {
+        "txt": "Inget händer",
+        "ratt": false,
+        "kommentar": "Spänningen ligger långt utanför mätområdet, och instrumentet kan skadas."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.522",
@@ -140536,8 +140817,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kalkylformel ger att en golvyta är 1 420 m² för ett vanligt sovrum. Vad är rimligast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett sovrum är ofta 8–15 m².</p></li><li><p>Troligen har cm blandats med m eller liknande.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Formeln eller indata innehåller troligen ett enhetsfel.</p></div></div>",
+    "t": "<p>En kalkylformel ger att en golvyta är 1 420 m² för ett vanligt sovrum. Vad är rimligast?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med ett vanligt sovrum</p><p>Ett sovrum är ofta 8–15 m². 1 420 m² är ungefär hundra gånger för mycket.</p></li><li><p class=\"facit-rubrik\">Leta efter enhetsfel</p><p>Troligen har cm och m blandats i formeln eller i indata.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Formeln eller indata innehåller troligen ett enhetsfel.</p></div>",
     "familj": "Tabeller och kalkylblad",
     "geogebra": false,
     "miniräknare": true,
@@ -140548,14 +140829,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilket instrument har rätt mätområde och tillräcklig noggrannhet för uppgiften?</p>",
+    "ledtrad": "<p>Hur stort är ett vanligt sovrum ungefär?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Yrkesverktyg, mätinstrument och rimlighetskontroll"
     ],
-    "alternativ": [{"txt": "Arean ska alltid vara större än 1 000 m²", "ratt": false, "kommentar": "Ett sovrum är oftast runt 10 m²."}, {"txt": "Formeln eller indata innehåller troligen ett enhetsfel", "ratt": true}, {"txt": "Rummet är ovanligt stort men värdet är rimligt", "ratt": false, "kommentar": "1 420 m² är större än en fotbollsplan på mindre än halva ytan. Det är inte rimligt för ett sovrum."}, {"txt": "Alla sovrum är ungefär så stora", "ratt": false, "kommentar": "Ett sovrum är oftast runt 10 m²."}]
+    "alternativ": [
+      {
+        "txt": "Arean ska alltid vara större än 1 000 m²",
+        "ratt": false,
+        "kommentar": "Det finns ingen sådan regel, och ett sovrum är oftast runt 10 m²."
+      },
+      {
+        "txt": "Formeln eller indata innehåller troligen ett enhetsfel",
+        "ratt": true
+      },
+      {
+        "txt": "Rummet är ovanligt stort men värdet är rimligt",
+        "ratt": false,
+        "kommentar": "1 420 m² är ungefär en femtedel av en fotbollsplan. Det är inte rimligt för ett sovrum."
+      },
+      {
+        "txt": "Alla sovrum är ungefär så stora",
+        "ratt": false,
+        "kommentar": "Sovrum är ungefär 8–15 m², alltså omkring hundra gånger mindre."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.530",
@@ -140567,7 +140869,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>I ett lönekalkylblad står antalet arbetade timmar i cell B2 och timlönen i cell C2. Veckolönen beräknas med formeln</p><p><code>=OM(B2&gt;40; 40*C2+(B2-40)*C2*1,5; B2*C2)</code></p><p>En vecka arbetar en person 46 timmar med timlönen 180 kr. Vilken veckolön räknar kalkylbladet fram?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Formeln betyder: om man har arbetat mer än 40 timmar får man vanlig lön för 40 timmar och 1,5 gånger timlönen för timmarna därutöver.</p></li><li><p>Annars får man bara timmar gånger timlön.</p></li><li><p>\\(B2=46&gt;40\\), så \\(40\\cdot180+6\\cdot180\\cdot1{,}5=7\\,200+1\\,620=8\\,820\\) kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 820 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs OM-formeln</p><p>Om B2 är större än 40 betalas vanlig lön för 40 timmar och 1,5 gånger timlönen för resten. Annars betalas timmar gånger timlön.</p></li><li><p class=\"facit-rubrik\">B2 = 46 är större än 40, så det första uttrycket gäller</p><div class=\"facit-matte\">\\[40\\cdot180+6\\cdot180\\cdot1{,}5\\]</div><div class=\"facit-matte\">\\[=7\\,200+1\\,620=8\\,820\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 820 kr</p></div>",
     "familj": "Tabeller och kalkylblad",
     "formaga": [
       "begrepp",
@@ -140582,8 +140884,10 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 8820,
-    "tolerans": null,
-    "svarEnhet": "kr"
+    "tolerans": 1e-09,
+    "svarEnhet": "kr",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.542",
@@ -140595,7 +140899,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En manometer på en gasflaska visar övertrycket 2,4 bar, alltså trycket över atmosfärstrycket. Atmosfärstrycket är 1,01 bar.</p><p>Vad är det absoluta trycket i flaskan i kilopascal? 1 bar = 100 kPa.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Absolut tryck = övertryck + atmosfärstryck: \\(2{,}4+1{,}01=3{,}41\\) bar.</p></li><li><p>\\(3{,}41\\cdot100=341\\) kPa.</p></li><li><p>Det är lätt att glömma att manometern visar trycket <em>över</em> omgivningen, inte det totala trycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 341 kPa</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Absolut tryck = övertryck + atmosfärstryck</p><div class=\"facit-matte\">\\[2{,}4+1{,}01=3{,}41\\text{ bar}\\]</div><p>Manometern visar trycket över luften runtomkring, inte hela trycket.</p></li><li><p class=\"facit-rubrik\">1 bar = 100 kPa</p><div class=\"facit-matte\">\\[3{,}41\\cdot100=341\\text{ kPa}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 341 kPa</p></div>",
     "familj": "Mätinstrument och avläsning",
     "formaga": [
       "begrepp",
@@ -140610,8 +140914,10 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 341,
-    "tolerans": 0.5,
-    "svarEnhet": "kPa"
+    "tolerans": 1e-09,
+    "svarEnhet": "kPa",
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.806",

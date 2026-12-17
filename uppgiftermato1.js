@@ -186614,7 +186614,7 @@ window.BANKMATO1 = [
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Utveckla kvadraten först. Kedjeregeln behövs inte.</p>",
+    "ledtrad": "<p>Utveckla kvadraten med kvadreringsregeln. Derivera sedan term för term.</p>",
     "tillagd": "ma3 deriveringsregler 2 2026-12-10"
   },
   {

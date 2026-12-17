@@ -97868,7 +97868,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beskriv den mest sannolika felkällan i respektive situation.</p><p>a) En enkät om kostvanor skickas bara ut via en app som mest används av hälsomedvetna personer.<br>b) I en undersökning om rökvanor får deltagarna svara muntligt inför en sjuksköterska.<br>c) En temperaturmätning görs med en termometer som visar 1 grad för högt jämfört med en kalibrerad termometer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Urvalet är inte representativt</strong> — hälsomedvetna personer är överrepresenterade, vilket snedvrider resultatet</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Social önskvärdhet.</strong> Deltagare kan svara det som anses mer accepterat snarare än sanningen, eftersom svaret inte är anonymt</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Systematiskt mätfel (kalibreringsfel).</strong> Alla mätningar blir för höga med samma belopp, vilket skiljer sig från slumpmässig mätosäkerhet</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara appens användare kan svara</p><p>Appen används mest av hälsomedvetna personer, så de blir för många i urvalet.</p></li><li><p class=\"facit-rubrik\">Kostvanorna ser bättre ut än de är</p><p>Resultatet gäller inte befolkningen i stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalsfel: urvalet är inte representativt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Svaret ges muntligt till en sjuksköterska</p><p>Svaret är inte anonymt, och många vill inte framstå som storrökare inför vårdpersonal.</p></li><li><p class=\"facit-rubrik\">Social önskvärdhet: man svarar det som anses bra</p><p>Andelen rökare och antalet cigaretter blir troligen för lågt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Social önskvärdhet.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Termometern visar 1 grad för mycket varje gång</p><p>Alla mätvärden förskjuts lika mycket åt samma håll.</p></li><li><p class=\"facit-rubrik\">Systematiskt mätfel (kalibreringsfel)</p><p>Felet försvinner inte om man mäter fler gånger. Det försvinner först när termometern kalibreras eller man drar bort 1 grad.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systematiskt mätfel.</p></div></div></div></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -97886,7 +97886,8 @@ window.BANKMA1 = [
     "omrTidigare": "felkallor",
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.11",
@@ -97899,8 +97900,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två undersökningar jämför andelen som föredrar produkt A framför B.</p><table class='data'><tr><th></th><th>Grupp 1</th><th>Grupp 2</th><th>Antal personer per grupp</th></tr><tr><th>Studie X</th><td>55 %</td><td>50 %</td><td>20</td></tr><tr><th>Studie Y</th><td>55 %</td><td>50 %</td><td>2 000</td></tr></table><p>Skillnaden i procentenheter är densamma. Förklara varför studierna ändå inte ger lika starkt statistiskt underlag.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda studierna visar 5 procentenheters skillnad, men i studie X motsvarar några få personer en stor del av varje grupp.</p></li><li><p>Slumpvariation får därför mycket större betydelse där.</p></li><li><p>Med 2 000 personer per grupp blir andelarna normalt stabilare, så samma observerade skillnad ger starkare statistiskt underlag.</p></li></ol></div>",
+    "t": "<p>Två undersökningar jämför andelen som föredrar produkt A framför B.</p><table class='data'><tr><th></th><th>Studie X</th><th>Studie Y</th></tr><tr><th>Grupp 1</th><td>55 %</td><td>55 %</td></tr><tr><th>Grupp 2</th><td>50 %</td><td>50 %</td></tr><tr><th>Personer per grupp</th><td>20</td><td>2 000</td></tr></table><p>Skillnaden i procentenheter är densamma. Förklara varför studierna ändå inte ger lika starkt statistiskt underlag.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma skillnad: 55 % mot 50 %, alltså 5 procentenheter</p><p>Skillnaden i sig säger inte hur säker den är.</p></li><li><p class=\"facit-rubrik\">I studie X är skillnaden bara en person</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}55\\cdot20=11\\\\&0{,}50\\cdot20=10\\end{aligned}\\]</div><p>Om en enda person hade svarat annorlunda hade skillnaden försvunnit.</p></li><li><p class=\"facit-rubrik\">Större stickprov: mindre slumpvariation</p><p>Med 2 000 personer per grupp är skillnaden 100 personer. Den är mycket svårare att förklara med slumpen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Studie Y ger starkare underlag eftersom slumpvariationen är mycket mindre med 2 000 personer per grupp än med 20.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -97917,7 +97918,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.12",
@@ -98543,7 +98545,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Är en statistiskt signifikant skillnad automatiskt stor eller viktig i praktiken? Motivera ditt svar.</p>",
     "kgInstruktion": "Börja svaret med ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nej.</strong> En mycket liten skillnad kan vara statistiskt signifikant, särskilt i en stor undersökning.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Statistiskt signifikant: skillnaden är svår att förklara med enbart slumpen</p><p>Det säger hur säker skillnaden är, inte hur stor den är.</p></li><li><p class=\"facit-rubrik\">I en stor undersökning kan en liten skillnad bli signifikant</p><p>Till exempel 0,5 procentenheter bland 100 000 personer. Skillnaden är säker men kan vara för liten för att spela någon roll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. En statistiskt signifikant skillnad kan vara liten och oviktig i praktiken.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -98561,7 +98563,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.28",
@@ -98660,7 +98663,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En enkätfråga lyder: ”Tycker du inte också att kommunen bör satsa mer pengar på parker?”</p><p>a) Vilken typ av felkälla är det här ett exempel på?<br>b) Förklara hur frågan påverkar svaren.<br>c) Skriv om frågan så att den blir neutral.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>En ledande fråga.</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Frasen \"tycker du inte också\" antyder att det förväntade svaret är ja, vilket kan få fler att svara ja än vad de egentligen tycker — <strong>svaren blir snedvridna åt det håll frågan pekar</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Till exempel: <strong>\"Anser du att kommunen bör satsa mer, mindre eller lika mycket pengar på parker som i dag?\"</strong></p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ledande fråga: formuleringen visar vilket svar som väntas</p><p>Frågan säger redan vad frågeställaren tycker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En ledande fråga.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”Tycker du inte också …” antyder att svaret ska vara ja</p><p>Den som svarar nej går emot frågeställaren. Fler svarar därför ja än vad de egentligen tycker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andelen som svarar ja blir för hög.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En neutral fråga värderar inget svar</p><p>Ta bort ”inte också” och ge lika många alternativ åt båda hållen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> ”Anser du att kommunen bör satsa mer, lika mycket eller mindre pengar på parker än i dag?”</p></div></div></div></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -98679,7 +98682,8 @@ window.BANKMA1 = [
     "omrTidigare": "felkallor",
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.31",
@@ -99907,7 +99911,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Ett nytt läkemedel testas mot ett gammalt. 60 patienter får det nya läkemedlet och 45 av dem blir bättre. 80 patienter får det gamla läkemedlet och 52 av dem blir bättre.</p><p>a) Bestäm andelen som blev bättre i respektive grupp.<br>b) Vilken grupp hade högst andel som blev bättre?<br>c) Räcker resultatet i b) för att dra slutsatsen att det nya läkemedlet är bättre? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nytt läkemedel: \\(\\frac{45}{60}=0{,}75=\\)<strong>75 %</strong>.</p></li><li><p>Gammalt läkemedel: \\(\\frac{52}{80}=0{,}65=\\)<strong>65 %</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Det nya läkemedlet</strong>, 75 % mot 65 %</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nej, inte utan vidare.</strong> Skillnaden kan bero på slumpen, särskilt eftersom grupperna är förhållandevis små.</p></li><li><p>För att avgöra om skillnaden är statistiskt signifikant krävs en statistisk analys som tar hänsyn till gruppstorlekarna, inte bara en jämförelse av andelarna</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel = antal som blev bättre / antal i gruppen</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Nytt: }\\frac{45}{60}=0{,}75=75\\,\\%\\\\&\\text{Gammalt: }\\frac{52}{80}=0{,}65=65\\,\\%\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nytt läkemedel 75 %, gammalt läkemedel 65 %.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför andelarna, inte antalen</p><p>52 är fler än 45, men grupperna är olika stora. 75 % är mer än 65 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Gruppen med det nya läkemedlet.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden kan bero på slumpen</p><p>Med 60 och 80 patienter kan andelarna variera en hel del från en studie till en annan, även om läkemedlen är lika bra.</p></li><li><p class=\"facit-rubrik\">Det behövs mer än en jämförelse av andelar</p><p>Man behöver veta om skillnaden på 10 procentenheter är statistiskt signifikant och att patienterna lottades till grupperna, så att grupperna liknar varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, inte säkert. Skillnaden kan bero på slumpen eller på att grupperna skiljer sig åt.</p></div></div></div></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -99925,7 +99929,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.61",
@@ -99938,8 +99943,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två studier visar samma skillnad mellan två grupper. Studie A har 20 deltagare och studie B har 2 000 deltagare. Vilken studie ger normalt bättre möjlighet att skilja en verklig skillnad från slumpvariation, allt annat lika?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Större stickprov ger normalt mindre slumpmässig variation i skattade andelar, allt annat lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Studie B med 2 000 deltagare.</strong></p></div>",
+    "t": "<p>Två studier av ett nytt sömnmedel visar samma skillnad i sömntid mellan dem som fick medlet och dem som inte fick det. Studie A har 20 deltagare och studie B har 2 000 deltagare. Vilken studie ger, om allt annat är lika, bäst möjlighet att skilja en verklig skillnad från slumpvariation?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En deltagare väger tungt i en liten studie</p><p>Bland 20 personer kan några få som råkar sova bra ge hela skillnaden.</p></li><li><p class=\"facit-rubrik\">Större stickprov: mindre slumpvariation</p><p>Med 2 000 deltagare jämnar slumpen ut sig, så samma skillnad är säkrare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Studie B med 2 000 deltagare</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -99950,14 +99955,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Hur mycket påverkar en enskild observation resultatet i ett litet respektive stort stickprov?</p>",
+    "ledtrad": "<p>Hur mycket påverkar en enda deltagare resultatet i en liten respektive stor studie?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Studie A med 20 deltagare", "ratt": false, "kommentar": "Med bara 20 deltagare kan slumpen ensam ge en lika stor skillnad. Fler deltagare ger säkrare underlag."}, {"txt": "Båda ger alltid exakt lika starkt underlag", "ratt": false, "kommentar": "Samma skillnad är inte lika säker i ett litet stickprov, eftersom slumpvariationen är större där."}, {"txt": "Studie B med 2 000 deltagare", "ratt": true}, {"txt": "Det mindre stickprovet ger alltid mindre slumpvariation", "ratt": false, "kommentar": "Det är tvärtom: ju mindre stickprov, desto större slumpvariation."}]
+    "alternativ": [
+      {
+        "txt": "Studie A med 20 deltagare",
+        "ratt": false,
+        "kommentar": "Med bara 20 deltagare kan slumpen ensam ge en lika stor skillnad. Fler deltagare ger säkrare underlag."
+      },
+      {
+        "txt": "Båda ger alltid exakt lika starkt underlag",
+        "ratt": false,
+        "kommentar": "Samma skillnad är inte lika säker i ett litet stickprov, eftersom slumpvariationen är större där."
+      },
+      {
+        "txt": "Studie B med 2 000 deltagare",
+        "ratt": true
+      },
+      {
+        "txt": "Det mindre stickprovet ger alltid mindre slumpvariation",
+        "ratt": false,
+        "kommentar": "Det är tvärtom: ju mindre stickprov, desto större slumpvariation."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.62",
@@ -99970,8 +99996,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Deltagare får uppskatta hur många timmar de tränade varje vecka under förra året. Nämn en rimlig felkälla.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Att uppskatta träningsmängd ett helt år bakåt är känsligt för att deltagarna inte minns exakt.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Minnesfel.</strong></p></div>",
+    "t": "<p>I en undersökning om motionsvanor får deltagarna uppskatta hur många timmar de tränade varje vecka under förra året. Vilken felkälla är mest sannolik?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deltagarna ska minnas ett helt år bakåt</p><p>Få personer minns exakt hur mycket de tränade varje vecka för så länge sedan. Många gissar eller avrundar.</p></li><li><p class=\"facit-rubrik\">Minnesfel</p><p>Ett bättre sätt är att låta deltagarna föra träningsdagbok under året.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minnesfel</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -99990,7 +100016,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Avrundningsfel", "ratt": false, "kommentar": "Avrundningsfel uppstår när man avrundar tal, inte när man ska minnas något."}, {"txt": "Kalibreringsfel", "ratt": false, "kommentar": "Kalibreringsfel gäller mätinstrument som visar fel, men här används inget instrument."}, {"txt": "Urvalsfel", "ratt": false, "kommentar": "Urvalsfel handlar om vilka som får svara, inte om hur väl de minns."}, {"txt": "Minnesfel", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Avrundningsfel",
+        "ratt": false,
+        "kommentar": "Avrundningsfel uppstår när man avrundar tal, inte när man ska minnas något."
+      },
+      {
+        "txt": "Kalibreringsfel",
+        "ratt": false,
+        "kommentar": "Kalibreringsfel gäller mätinstrument som visar fel, men här används inget instrument."
+      },
+      {
+        "txt": "Urvalsfel",
+        "ratt": false,
+        "kommentar": "Urvalsfel handlar om vilka som får svara, inte om hur väl de minns."
+      },
+      {
+        "txt": "Minnesfel",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.63",
@@ -100003,8 +100050,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En kommun vill undersöka hur nöjda invånarna är med kollektivtrafiken. Enkäten delas ut till resenärer på bussar mellan klockan 07 och 09 en vardag.</p><p>Beskriv två olika felkällor i undersökningen, och föreslå en förbättring för var och en.</p>",
-    "s": "<div class=\"facit-v2\"><p><strong>1. Bara morgonresor undersöks.</strong> Resenärer på andra tider kan ha andra erfarenheter. Förbättring: samla in svar under olika tider och veckodagar.</p><p><strong>2. Bara bussresenärer tillfrågas.</strong> Undersökningen gäller alla invånare och missar bland annat dem som har slutat åka kollektivt. Förbättring: slumpa personer ur kommunens invånarregister, så att även de som inte reser med buss kan svara.</p></div>",
+    "t": "<p>En kommun vill veta hur nöjda invånarna är med stadsbiblioteket. Enkäten delas ut till besökarna i biblioteket mellan klockan 10 och 12 en tisdag. Beskriv två olika felkällor i undersökningen och föreslå en förbättring för var och en.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara de som besöker biblioteket kan svara</p><p>Invånare som har slutat gå dit, kanske för att de är missnöjda, kommer aldrig med. Resultatet blir troligen för positivt.</p><p>Förbättring: lotta personer ur kommunens invånarregister och skicka enkäten hem till dem.</p></li><li><p class=\"facit-rubrik\">Bara en förmiddag på en vardag</p><p>Då är det mest pensionärer och föräldrar med små barn i biblioteket. Elever och de som arbetar kommer inte med.</p><p>Förbättring: dela ut enkäten vid olika tider och veckodagar, även kvällar och helger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalet består bara av besökare, och bara av dem som är där en vardagsförmiddag. Lotta ur alla invånare och sprid tiderna.</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -100015,14 +100062,15 @@ window.BANKMA1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Tänk både på <strong>vilka</strong> resenärer som kan bli tillfrågade och <strong>när</strong> de tillfrågas. Föreslå sedan en ändring för respektive problem.</p>",
+    "ledtrad": "<p>Vilka invånare kan aldrig få enkäten? Vilka brukar besöka biblioteket en tisdagsförmiddag?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": false,
     "omrTidigare": "felkallor",
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.64",
@@ -100036,7 +100084,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en enkät om privatekonomi svarar bara 35 % av de tillfrågade. Vilken felkälla kan uppstå?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När många utvalda personer inte svarar kan de svarande skilja sig systematiskt från dem som inte svarar.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Bortfallsfel.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bortfall: utvalda som inte svarar</p><p>65 % av de utvalda har inte svarat. Det är ett stort bortfall.</p></li><li><p class=\"facit-rubrik\">De som svarar kan skilja sig från dem som inte svarar</p><p>Personer med en ansträngd ekonomi kanske inte vill berätta om den. Då ser ekonomin bättre ut i resultatet än den är.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bortfallsfel</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -100055,7 +100103,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Bortfallsfel", "ratt": true}, {"txt": "Kalibreringsfel", "ratt": false, "kommentar": "Kalibreringsfel gäller mätinstrument som visar fel. Här är problemet att många inte svarar."}, {"txt": "Avrundningsfel", "ratt": false, "kommentar": "Avrundningsfel uppstår när tal avrundas, inte när personer låter bli att svara."}, {"txt": "Enhetsfel", "ratt": false, "kommentar": "Enhetsfel betyder att man blandar ihop enheter, och det har inget med svarsfrekvensen att göra."}]
+    "alternativ": [
+      {
+        "txt": "Bortfallsfel",
+        "ratt": true
+      },
+      {
+        "txt": "Kalibreringsfel",
+        "ratt": false,
+        "kommentar": "Kalibreringsfel gäller mätinstrument som visar fel. Här är problemet att många inte svarar."
+      },
+      {
+        "txt": "Avrundningsfel",
+        "ratt": false,
+        "kommentar": "Avrundningsfel uppstår när tal avrundas, inte när personer låter bli att svara."
+      },
+      {
+        "txt": "Enhetsfel",
+        "ratt": false,
+        "kommentar": "Enhetsfel betyder att man blandar ihop enheter, och det har inget med svarsfrekvensen att göra."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.65",
@@ -101113,7 +101182,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Vad innebär statistisk signifikans på en vald signifikansnivå?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför resultatet med nollhypotesen</strong></p><p>Om nollhypotesen och testets modell stämmer beräknas hur sannolikt ett minst lika extremt resultat är. När p-värdet ligger under den valda signifikansnivån kallas resultatet statistiskt signifikant.</p><p>Det garanterar inte att skillnaden är praktiskt viktig eller att urvalet är representativt.</p><p class=\"facit-svar\"><strong>Svar:</strong> Ett minst lika extremt resultat är enligt nollhypotesen och modellen tillräckligt ovanligt på den valda nivån.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollhypotes: anta att det inte finns någon verklig skillnad</p><p>Man frågar hur ovanligt resultatet vore om bara slumpen verkade.</p></li><li><p class=\"facit-rubrik\">p-värdet: sannolikheten för ett minst lika extremt resultat</p><p>Sannolikheten räknas under antagandet att nollhypotesen och testets modell stämmer.</p></li><li><p class=\"facit-rubrik\">Signifikant när p-värdet ligger under signifikansnivån</p><p>Ofta används 5 %. Det säger inte att skillnaden är stor eller viktig eller att urvalet är representativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Om nollhypotesen och testets modell stämmer är ett minst lika extremt resultat så ovanligt att p-värdet ligger under den valda signifikansnivån.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -101131,7 +101200,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Skillnaden är så stor att den måste vara viktig i praktiken.", "ratt": false, "kommentar": "En statistiskt signifikant skillnad kan vara så liten att den har liten praktisk betydelse."}, {"txt": "Undersökningen är automatiskt representativ för hela befolkningen.", "ratt": false, "kommentar": "Signifikans garanterar inte att urvalet är representativt."}, {"txt": "De två grupperna är garanterat olika i varje tänkbar population.", "ratt": false, "kommentar": "Signifikans ger ingen sådan garanti för alla populationer."}, {"txt": "Om nollhypotesen och testets modell stämmer är ett minst lika extremt resultat så ovanligt att p-värdet ligger under den valda signifikansnivån.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Skillnaden är så stor att den måste vara viktig i praktiken.",
+        "ratt": false,
+        "kommentar": "En statistiskt signifikant skillnad kan vara så liten att den har liten praktisk betydelse."
+      },
+      {
+        "txt": "Undersökningen är automatiskt representativ för hela befolkningen.",
+        "ratt": false,
+        "kommentar": "Signifikans garanterar inte att urvalet är representativt."
+      },
+      {
+        "txt": "De två grupperna är garanterat olika i varje tänkbar population.",
+        "ratt": false,
+        "kommentar": "Signifikans ger ingen sådan garanti för alla populationer."
+      },
+      {
+        "txt": "Om nollhypotesen och testets modell stämmer är ett minst lika extremt resultat så ovanligt att p-värdet ligger under den valda signifikansnivån.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.91",
@@ -101145,7 +101235,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "2/1/0",
     "t": "<p>Ta ställning till påståendena om statistisk signifikans.</p><p>a) En liten skillnad mellan två stora undersökningsgrupper kan vara statistiskt signifikant. Sant eller falskt?<br>b) En stor skillnad mellan två mycket små undersökningsgrupper är alltid statistiskt signifikant. Sant eller falskt?<br>c) Förklara kort varför gruppstorleken spelar roll för om en skillnad räknas som signifikant.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Sant.</strong> Med tillräckligt stora grupper kan även små skillnader vara systematiska snarare än slumpmässiga</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Falskt.</strong> I små grupper kan även en stor skillnad bero på slumpen, eftersom det finns få observationer att bygga slutsatsen på</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Allt annat lika blir slumpvariationen i beräknade medelvärden mindre när fler oberoende observationer ingår. Då blir det lättare att upptäcka en verklig skillnad.</p></li></ol><p class=\"facit-svar\"><strong>Stora grupper gör det lättare att skilja ett verkligt samband från en tillfällighet</strong></p></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Större stickprov: mindre slumpvariation</p><p>Då kan även en liten skillnad vara svår att förklara med slumpen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sant.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Små grupper: stor slumpvariation</p><p>Med några få personer i varje grupp kan slumpen ge stora skillnader. Ordet ”alltid” gör påståendet fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Falskt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler observationer ger stabilare medelvärden och andelar</p><p>Enskilda avvikande värden väger lätt när gruppen är stor.</p></li><li><p class=\"facit-rubrik\">Mindre slump gör en skillnad lättare att säkerställa</p><p>Därför kan samma skillnad vara signifikant i stora grupper men inte i små.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> I större grupper varierar resultaten mindre av slumpen, så en skillnad blir lättare att säkerställa.</p></div></div></div></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -101163,7 +101253,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.92",
@@ -101177,7 +101268,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Två grupper får något olika medelvärden i en undersökning. Förklara varför en liten skillnad inte automatiskt betyder att det finns en verklig skillnad mellan grupperna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två stickprov från samma population får sällan exakt samma medelvärde.</p></li><li><p>En liten observerad skillnad kan därför uppstå genom slumpvariation även om gruppernas bakomliggande populationer inte skiljer sig.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två stickprov får nästan aldrig exakt samma medelvärde</p><p>Även om grupperna egentligen är lika varierar medelvärdet från stickprov till stickprov.</p></li><li><p class=\"facit-rubrik\">En liten skillnad kan därför vara ren slump</p><p>För att tro på en verklig skillnad behöver den vara stor i förhållande till slumpvariationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En liten skillnad kan uppstå av slumpen även om grupperna egentligen inte skiljer sig.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -101194,7 +101285,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.93",
@@ -101208,7 +101300,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En webbenkät med 25 000 svar visar en skillnad på 2 procentenheter mellan två grupper, och analysen anger att skillnaden är statistiskt signifikant. Enkäten spreds endast via ett forum som främst används av personer med starkt intresse för ämnet.</p><p>Bedöm vad signifikansen säger och vad den inte säger om slutsatsen för hela befolkningen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Signifikansen kan säga att skillnaden på 2 procentenheter är svår att förklara med enbart slumpvariation <em>bland de svar som faktiskt samlats in</em>.</p></li><li><p>Den tar däremot inte bort självurvalet.</p></li><li><p>Om forumets användare inte representerar hela befolkningen kan resultatet fortfarande vara systematiskt snedvridet.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vad signifikansen säger</p><p>Med 25 000 svar är slumpvariationen mycket liten. Skillnaden på 2 procentenheter är svår att förklara med slumpen bland just dem som svarade.</p></li><li><p class=\"facit-rubrik\">Vad den inte säger: urvalet är snedvridet</p><p>Bara forumets användare kunde svara, och de har ett starkt intresse för ämnet. Det är ett systematiskt urvalsfel, och det blir inte mindre av fler svar.</p></li><li><p class=\"facit-rubrik\">Slutsatsen gäller inte hela befolkningen</p><p>Skillnaden kan vara en annan, eller saknas, bland dem som inte läser forumet. Dessutom kan 2 procentenheter vara lite i praktiken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Signifikansen visar att skillnaden knappast är slump bland de svarande, men självurvalet gör att resultatet inte kan överföras till hela befolkningen.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -101225,7 +101317,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.94",
@@ -101239,7 +101332,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>I en mycket stor undersökning skiljer sig två grupper med 0,4 procentenheter, och skillnaden rapporteras som statistiskt signifikant. En tidningsrubrik säger: ”Enorm skillnad mellan grupperna.”</p><p>Vad är problematiskt med rubriken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>”Statistiskt signifikant” betyder inte ”stor”.</p></li><li><p>Med ett mycket stort stickprov kan även 0,4 procentenheters skillnad bli statistiskt tydlig, men den praktiska betydelsen kan ändå vara liten.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Statistiskt signifikant: skillnaden är svår att förklara med enbart slumpen</p><p>I en mycket stor undersökning är slumpvariationen liten, så även 0,4 procentenheter kan bli signifikant.</p></li><li><p class=\"facit-rubrik\">Signifikant betyder inte stor</p><p>0,4 procentenheter är en liten skillnad. Rubriken blandar ihop hur säker skillnaden är med hur stor den är.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rubriken gör en säker men liten skillnad till en enorm skillnad. Signifikant betyder inte stor.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -101256,7 +101349,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.95",
@@ -101269,8 +101363,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två mycket små grupper får olika medelvärden. Vilken är den viktigaste anledningen att vara försiktig med tolkningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I små stickprov får enskilda observationer stor påverkan och slumpvariation blir större.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Små grupper kan ha stor slumpvariation, så skillnaden kan ändras mycket om några observationer byts ut.</strong></p></div>",
+    "t": "<p>Fem elever i grupp A och fem elever i grupp B gör samma prov. Grupp A får medelvärdet 14 poäng och grupp B 11 poäng. Vilken är den viktigaste anledningen att vara försiktig när man tolkar skillnaden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I en liten grupp väger varje person tungt</p><p>En elev med ovanligt många eller få poäng flyttar medelvärdet för fem elever mycket.</p></li><li><p class=\"facit-rubrik\">Skillnaden kan försvinna med några andra elever</p><p>Därför är det svårt att veta om skillnaden är verklig eller slump.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Små grupper kan ha stor slumpvariation, så skillnaden kan ändras mycket om några observationer byts ut.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -101288,7 +101382,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Skillnader mellan små grupper är alltid statistiskt signifikanta.", "ratt": false, "kommentar": "Det är tvärtom: i små grupper är det svårare att visa att en skillnad är signifikant."}, {"txt": "Små grupper gör att medelvärden aldrig kan beräknas.", "ratt": false, "kommentar": "Medelvärden kan beräknas även för små grupper. Problemet är att de är osäkra."}, {"txt": "Små grupper kan ha stor slumpvariation, så skillnaden kan ändras mycket om några observationer byts ut.", "ratt": true}, {"txt": "Stickprovsstorleken påverkar bara enheter och avrundning.", "ratt": false, "kommentar": "Stickprovets storlek påverkar hur säker slutsatsen är, inte vilken enhet eller avrundning som används."}]
+    "alternativ": [
+      {
+        "txt": "Skillnader mellan små grupper är alltid statistiskt signifikanta.",
+        "ratt": false,
+        "kommentar": "Det är tvärtom: i små grupper är det svårare att visa att en skillnad är signifikant."
+      },
+      {
+        "txt": "Små grupper gör att medelvärden aldrig kan beräknas.",
+        "ratt": false,
+        "kommentar": "Medelvärden kan beräknas även för små grupper. Problemet är att de är osäkra."
+      },
+      {
+        "txt": "Små grupper kan ha stor slumpvariation, så skillnaden kan ändras mycket om några observationer byts ut.",
+        "ratt": true
+      },
+      {
+        "txt": "Stickprovsstorleken påverkar bara enheter och avrundning.",
+        "ratt": false,
+        "kommentar": "Stickprovets storlek påverkar hur säker slutsatsen är, inte vilken enhet eller avrundning som används."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.96",
@@ -101302,7 +101417,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En studie med 24 personer hittar en ganska stor skillnad mellan två grupper, men resultatet bedöms inte som statistiskt signifikant. Ge en rimlig förklaring utan att säga att skillnaden måste vara ”falsk”.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Med få deltagare kan variationen inom grupperna vara stor i förhållande till antalet observationer.</p></li><li><p>Då blir osäkerheten stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Studien kan helt enkelt ha för svagt underlag för att skilja en verklig skillnad från slumpvariation.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få deltagare: stor slumpvariation</p><p>Med bara 24 personer, kanske 12 i varje grupp, kan några ovanliga värden skapa eller dölja en skillnad.</p></li><li><p class=\"facit-rubrik\">Stor spridning inom grupperna</p><p>Om resultaten varierar mycket inom grupperna är det svårt att skilja en verklig skillnad från slumpen.</p></li><li><p class=\"facit-rubrik\">”Inte signifikant” betyder ”inte säkerställd”</p><p>Skillnaden kan mycket väl vara verklig. Undersökningen räcker bara inte för att visa det. En större studie kan ge besked.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Underlaget är för litet: med 24 personer kan även en ganska stor skillnad bero på slumpen, så den går inte att säkerställa.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -101319,7 +101434,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.97",
@@ -101333,7 +101449,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Avgör om påståendena är sanna eller falska.</p><p>a) ”Inte statistiskt signifikant” betyder alltid att grupperna är exakt lika.<br>b) En statistiskt signifikant skillnad kan ändå vara liten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a) Falskt.</strong> Inte signifikant betyder inte att grupperna måste vara exakt lika; undersökningen kan vara för osäker för att påvisa en verklig skillnad.</p><p><strong>b) Sant.</strong> En skillnad kan vara liten men ändå statistiskt signifikant om den statistiska osäkerheten är tillräckligt liten.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”Inte signifikant” betyder att skillnaden inte kunde säkerställas</p><p>En verklig skillnad kan finnas fast undersökningen är för liten för att visa den.</p></li><li><p class=\"facit-rubrik\">Ordet ”alltid” gör påståendet fel</p><p>Grupperna behöver inte vara exakt lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Falskt</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Signifikans gäller hur säker skillnaden är, inte hur stor den är</p><p>I en stor undersökning kan även en mycket liten skillnad säkerställas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sant</p></div></div></div></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -101357,7 +101473,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Är påståendet sant eller falskt?</p><p>”Inte statistiskt signifikant” betyder alltid att grupperna är exakt lika.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>Inte signifikant betyder inte att grupperna måste vara exakt lika; undersökningen kan vara för osäker för att påvisa en verklig skillnad.</p><p class=\"facit-svar\"><strong>Svar:</strong> Falskt.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">”Inte signifikant” betyder att skillnaden inte kunde säkerställas</p><p>En verklig skillnad kan finnas fast undersökningen är för liten för att visa den.</p></li><li><p class=\"facit-rubrik\">Ordet ”alltid” gör påståendet fel</p><p>Grupperna behöver inte vara exakt lika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Falskt</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Kan en undersökning med få deltagare missa en skillnad som faktiskt finns?</p>",
@@ -101379,7 +101495,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Är påståendet sant eller falskt?</p><p>En statistiskt signifikant skillnad kan ändå vara liten.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p>En skillnad kan vara liten men ändå statistiskt signifikant om den statistiska osäkerheten är tillräckligt liten.</p><p class=\"facit-svar\"><strong>Svar:</strong> Sant.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Signifikans gäller hur säker skillnaden är, inte hur stor den är</p><p>I en stor undersökning kan även en mycket liten skillnad säkerställas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sant</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Skilj på hur stor skillnaden är och hur tydligt stöd undersökningen ger för den.</p>",
@@ -101401,7 +101517,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.98",
@@ -101415,7 +101532,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Två skolor testar samma nya undervisningsmetod.</p>\n<p>Skola A: 18 elever, medelresultatet ökar från 62 till 70.<br>\nSkola B: 600 elever, medelresultatet ökar från 62 till 65.</p>\n<p>Hugo säger: ”Resultatet från skola B måste vara mer statistiskt signifikant eftersom gruppen är större.” Wilma säger: ”Skola A måste vara mer signifikant eftersom ökningen är större.”</p>\n<p>Kan man avgöra vem som har rätt enbart från uppgifterna ovan? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Nej, informationen räcker inte.</strong></p>\n<ol class=\"facit-steglista\" role=\"list\"><li><p>Skola A har en större observerad effekt (8 poäng), medan skola B har mycket fler observationer.</p></li><li><p>Båda sakerna kan påverka den statistiska säkerheten.</p></li><li><p>För att bedöma signifikansen behövs också information om exempelvis <strong>spridningen i resultaten</strong> och hur undersökningen genomfördes.</p></li><li><p>Man kan därför inte avgöra signifikansen enbart från medelvärdesförändringen och antalet elever.</p></li></ol>\n</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skola A: stor ökning men få elever</p><p>8 poäng är mycket, men med 18 elever kan några få elevers resultat påverka medelvärdet kraftigt.</p></li><li><p class=\"facit-rubrik\">Skola B: liten ökning men många elever</p><p>3 poäng är mindre, men med 600 elever är medelvärdet mycket stabilare.</p></li><li><p class=\"facit-rubrik\">Det som saknas: spridningen och hur jämförelsen gjordes</p><p>Om resultaten i skola A varierar lite kan ökningen vara säker trots få elever. Det går inte att avgöra utan spridningen. Dessutom kan annat än metoden ha ändrats, till exempel provet eller lärarna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, ingen av dem kan avgöra det. Både ökningens storlek och antalet elever spelar roll, och spridningen saknas.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -101432,7 +101549,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.99",
@@ -101950,7 +102068,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En restaurang vill mäta kundnöjdheten och placerar en QR-kod på kvittot. Kunder som svarar deltar i utlottningen av en gratis middag.</p><p>Beskriv två felkällor eller snedvridningar som kan uppstå.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Exempel:</p></li><li><p>• <strong>Vilka som väljer att svara:</strong> personer som väljer att svara kan ha särskilt starka åsikter.<br>• <strong>Utlottningen</strong> kan göra att vissa personer svarar främst för tävlingen och kanske inte lika noggrant.</p></li><li><p>QR-koden når dessutom bara personer som faktiskt handlar och får kvitto.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Självurval: deltagarna väljer själva att svara</p><p>Kunder som är mycket nöjda eller mycket missnöjda har störst anledning att skanna koden. Kunder med en vanlig upplevelse svarar mer sällan.</p></li><li><p class=\"facit-rubrik\">Utlottningen lockar svar av fel skäl</p><p>Vissa svarar bara för att vara med i utlottningen och klickar snabbt i svaren, eller ger snällare svar än de egentligen tycker.</p></li><li><p class=\"facit-rubrik\">Bara kunder med kvitto når enkäten</p><p>Den som läste menyn och valde en annan restaurang kommer aldrig med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel självurval, och att utlottningen lockar slarviga eller för positiva svar.</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -101968,7 +102086,8 @@ window.BANKMA1 = [
     "omrTidigare": "felkallor",
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.110",
@@ -101982,7 +102101,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En enkät frågar: ”Hur mycket uppskattar du vår utmärkta kundservice?” Vilken felkälla finns i frågan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ordet ”utmärkta” värderar kundservicen redan i frågan och kan påverka svaren.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Frågan är ledande genom ordet ”utmärkta”.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ledande fråga: formuleringen visar vilket svar som väntas</p><p>Ordet ”utmärkta” säger redan att kundservicen är bra.</p></li><li><p class=\"facit-rubrik\">Svaren drar åt det positiva hållet</p><p>En neutral fråga: ”Hur nöjd är du med vår kundservice?”</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frågan är ledande genom ordet ”utmärkta”.</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -102001,7 +102120,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Frågan är ledande genom ordet ”utmärkta”.", "ratt": true}, {"txt": "Frågan har ett kalibreringsfel i en mätapparat.", "ratt": false, "kommentar": "Ingen mätapparat används här. Felet ligger i hur frågan är formulerad."}, {"txt": "Frågan skapar bortfall eftersom ingen får svara.", "ratt": false, "kommentar": "Alla får svara. Problemet är att ordet ”utmärkta” styr svaren."}, {"txt": "Frågan använder fel fysisk enhet.", "ratt": false, "kommentar": "Frågan innehåller ingen fysisk enhet. Felet är att formuleringen är ledande."}]
+    "alternativ": [
+      {
+        "txt": "Frågan är ledande genom ordet ”utmärkta”.",
+        "ratt": true
+      },
+      {
+        "txt": "Frågan har ett kalibreringsfel i en mätapparat.",
+        "ratt": false,
+        "kommentar": "Ingen mätapparat används här. Felet ligger i hur frågan är formulerad."
+      },
+      {
+        "txt": "Frågan skapar bortfall eftersom ingen får svara.",
+        "ratt": false,
+        "kommentar": "Alla får svara. Problemet är att ordet ”utmärkta” styr svaren."
+      },
+      {
+        "txt": "Frågan använder fel fysisk enhet.",
+        "ratt": false,
+        "kommentar": "Frågan innehåller ingen fysisk enhet. Felet är att formuleringen är ledande."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.111",
@@ -102014,8 +102154,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En enkät frågar: ”Tycker du också att skolans fantastiska nya matsal bör behållas?” Beskriv en felkälla.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ledande fråga antyder vilket svar som förväntas</p><p>Orden ”också” och ”fantastiska” styr svaret.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ledande formulering</p></div>",
+    "t": "<p>En enkät frågar: ”Tycker du också att stadens fantastiska nya bibliotek ska ha öppet på söndagar?” Vilken felkälla finns i frågan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ledande fråga: formuleringen visar vilket svar som väntas</p><p>Orden ”också” och ”fantastiska” visar vad frågeställaren tycker och vilket svar som väntas.</p></li><li><p class=\"facit-rubrik\">Fler svarar ja än de som egentligen tycker så</p><p>En neutral fråga: ”Vad tycker du om att biblioteket har öppet på söndagar?”</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ledande formulering</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -102026,7 +102166,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Vilka ord gör det svårare för respondenten att möta frågan neutralt?</p>",
+    "ledtrad": "<p>Vilka ord i frågan visar vad frågeställaren själv tycker?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -102034,7 +102174,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Slumpmässigt mätfel", "ratt": false, "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här styr ordet ”fantastiska” svaren åt ett håll."}, {"txt": "För stor stickprovsstorlek", "ratt": false, "kommentar": "Ett stort stickprov är inget problem. Felet ligger i frågans formulering."}, {"txt": "Enhetsfel", "ratt": false, "kommentar": "Frågan innehåller ingen enhet. Felet är att formuleringen är ledande."}, {"txt": "Ledande formulering", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Slumpmässigt mätfel",
+        "ratt": false,
+        "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här styr orden ”också” och ”fantastiska” svaren åt ett håll."
+      },
+      {
+        "txt": "För stor stickprovsstorlek",
+        "ratt": false,
+        "kommentar": "Ett stort stickprov är inget problem. Felet ligger i frågans formulering."
+      },
+      {
+        "txt": "Enhetsfel",
+        "ratt": false,
+        "kommentar": "Frågan innehåller ingen enhet. Felet är att formuleringen är ledande."
+      },
+      {
+        "txt": "Ledande formulering",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.112",
@@ -102047,8 +102208,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I en nätomröstning kan samma person rösta flera gånger. Vilket problem skapar detta främst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om en person kan skicka in flera röster får deltagarna olika stor påverkan och resultatet speglar inte längre en röst per person.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Vissa personers åsikter kan räknas flera gånger och få för stor vikt.</strong></p></div>",
+    "t": "<p>En förening räknar besökarna på en julmarknad. Vid ingången räknas alla som går in, men många går ut och in flera gånger under dagen. Föreningen rapporterar summan som antalet besökare. Vilket problem skapar det främst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje inpassering räknas, inte varje person</p><p>En besökare som går in tre gånger räknas tre gånger.</p></li><li><p class=\"facit-rubrik\">Antalet blir systematiskt för högt</p><p>Föreningen kan i stället ge besökarna en stämpel vid första besöket och bara räkna dem utan stämpel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Samma person kan räknas flera gånger, så antalet besökare blir för högt</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -102059,7 +102220,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Jämför hur mycket inflytande en person som röstar en gång respektive många gånger får.</p>",
+    "ledtrad": "<p>Hur många gånger räknas en besökare som går in tre gånger?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -102067,7 +102228,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Mätinstrumentet visar alltid ett konstant fel.", "ratt": false, "kommentar": "Ingen mätapparat används. Problemet är att samma person kan räknas flera gånger."}, {"txt": "Alla svar blir automatiskt slumpmässiga.", "ratt": false, "kommentar": "Svaren blir inte slumpmässiga. De blir snedvridna mot dem som röstar många gånger."}, {"txt": "Vissa personers åsikter kan räknas flera gånger och få för stor vikt.", "ratt": true}, {"txt": "Populationen blir större för varje röst.", "ratt": false, "kommentar": "Populationen är densamma. Det är antalet röster som ökar, inte antalet personer."}]
+    "alternativ": [
+      {
+        "txt": "Räknaren visar alltid ett konstant fel",
+        "ratt": false,
+        "kommentar": "Ingen räknare visar fel. Problemet är att samma person räknas flera gånger."
+      },
+      {
+        "txt": "Antalet besökare blir för lågt",
+        "ratt": false,
+        "kommentar": "Det blir tvärtom: varje gång samma person går in igen räknas personen en gång till."
+      },
+      {
+        "txt": "Samma person kan räknas flera gånger, så antalet besökare blir för högt",
+        "ratt": true
+      },
+      {
+        "txt": "Det blir bortfall eftersom inte alla svarar",
+        "ratt": false,
+        "kommentar": "Ingen enkät används. Besökarna räknas när de går in."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.113",
@@ -102081,7 +102263,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En kommun mäter buller vid en väg under 20 minuter en söndag morgon och använder resultatet som ”typisk bullernivå under veckan”.</p><p>Identifiera den viktigaste felkällan och föreslå en bättre mätplan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Mättiden är sannolikt inte representativ för hela veckan.</p></li><li><p>Trafiken kan vara mycket lägre en söndag morgon.</p></li><li><p>En bättre plan är att <strong>mäta vid flera tider, veckodagar och gärna under flera veckor</strong>.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Söndag morgon är ingen typisk tid</p><p>Trafiken är då mycket lägre än på vardagar, särskilt vid rusningstid.</p></li><li><p class=\"facit-rubrik\">Bullret blir underskattat</p><p>20 minuter en söndagsmorgon ger troligen en lägre nivå än veckans genomsnitt.</p></li><li><p class=\"facit-rubrik\">Bättre plan: mät vid många tider</p><p>Mät vid olika tider på dygnet och alla veckodagar, gärna under flera veckor, och beräkna medelvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mättiden är inte representativ för veckan. Mät vid olika tider och dagar under en längre period.</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -102099,7 +102281,8 @@ window.BANKMA1 = [
     "omrTidigare": "felkallor",
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.114",
@@ -102113,7 +102296,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En kommun vill uppskatta hur stor andel av invånarna som cyklar till jobbet. En QR-kod till en enkät sätts upp på cykelparkeringar vid centrum. 2 400 personer svarar, och 78 % uppger att de cyklar till jobbet.</p><p>Bedöm varför det stora antalet svar inte räcker för en tillförlitlig slutsats om hela kommunen. Skissa ett bättre upplägg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Urvalet är starkt snedvridet: personer som befinner sig vid cykelparkeringar är mycket mer benägna att vara cyklister än kommuninvånare i allmänhet.</p></li></ol><p class=\"facit-svar\"><strong>Ett stort antal svar minskar inte ett systematiskt urvalsfel.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett bättre upplägg är att slumpa personer från hela målpopulationen, använda flera kontaktvägar och följa upp bortfall.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cykelparkeringar når nästan bara cyklister</p><p>De som går, åker buss eller kör bil till jobbet passerar sällan cykelparkeringarna.</p></li><li><p class=\"facit-rubrik\">Många svar tar inte bort ett systematiskt fel</p><p>2 400 svar ger liten slumpvariation, men alla kommer från samma snedvridna grupp. 78 % är troligen alldeles för högt.</p></li><li><p class=\"facit-rubrik\">Bättre upplägg: lotta ur hela befolkningen</p><p>Lotta personer ur kommunens invånarregister, kontakta dem på flera sätt (brev, sms, telefon) och påminn dem som inte svarar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalet består nästan bara av cyklister, och fler svar rättar inte det. Lotta ur hela befolkningen och följ upp bortfallet.</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -102131,7 +102314,8 @@ window.BANKMA1 = [
     "omrTidigare": "felkallor",
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.115",
@@ -102145,7 +102329,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>I en nätomröstning kan en person skicka in flera svar.</p><p>a) Varför är det ett problem?<br>b) Nämn en enkel åtgärd som kan minska problemet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vissa personer kan få större påverkan än andra, så svaren blir inte oberoende bidrag från olika personer.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exempelvis <strong>unika inloggningar eller engångskoder</strong>.</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En person kan rösta många gånger</p><p>Den som röstar 20 gånger får 20 gånger så stor vikt som den som röstar en gång. Resultatet visar då inte vad de flesta tycker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Några personer kan få mycket större påverkan än andra.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör varje deltagare unik</p><p>Till exempel inloggning med e-post eller BankID, eller en engångskod per person.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel inloggning eller engångskoder, så att varje person bara kan rösta en gång.</p></div></div></div></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -102163,7 +102347,8 @@ window.BANKMA1 = [
     "omrTidigare": "felkallor",
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.116",
@@ -102177,7 +102362,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En lärare jämför resultatet på årets prov med förra årets prov. Årets prov skrevs digitalt medan förra årets prov skrevs på papper och hade andra frågor.</p><p>Varför är det svårt att tolka en skillnad i medelresultat?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Flera saker har ändrats samtidigt: elevgrupperna kan skilja sig, frågorna är andra och provformatet är annat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Skillnaden kan därför inte säkert kopplas till en enda förklaring.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Eleverna är andra</p><p>Årets elever kan vara starkare eller svagare än förra årets.</p></li><li><p class=\"facit-rubrik\">Frågorna är andra</p><p>Det ena provet kan vara lättare än det andra.</p></li><li><p class=\"facit-rubrik\">Provformatet är annat</p><p>Att skriva digitalt kan i sig påverka resultatet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Flera saker har ändrats samtidigt, så skillnaden kan inte kopplas till en enda orsak.</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -102196,7 +102381,8 @@ window.BANKMA1 = [
     "omrTidigare": "felkallor",
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.117",
@@ -102209,8 +102395,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En våg visar alltid 0,8 kg för mycket. Vilken typ av felkälla är detta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vågen förskjuter alla mätningar åt samma håll med samma belopp.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Systematiskt mätfel.</strong></p></div>",
+    "t": "<p>En löparklocka mäter alltid sträckan 3 % för kort. Vilken typ av felkälla är det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systematiskt fel: felet går åt samma håll varje gång</p><p>Varje sträcka blir 3 % för kort.</p></li><li><p class=\"facit-rubrik\">Felet försvinner inte med fler mätningar</p><p>Medelvärdet av många löprundor blir också 3 % för kort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systematiskt mätfel</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -102229,7 +102415,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Slumpmässigt mätfel", "ratt": false, "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här är felet alltid 0,8 kg åt samma håll."}, {"txt": "Bortfallsfel", "ratt": false, "kommentar": "Bortfall handlar om personer som inte svarar, inte om en våg som visar fel."}, {"txt": "Urvalsfel", "ratt": false, "kommentar": "Urvalsfel handlar om vilka som undersöks, inte om ett mätinstrument."}, {"txt": "Systematiskt mätfel", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Slumpmässigt mätfel",
+        "ratt": false,
+        "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här blir sträckan för kort varje gång."
+      },
+      {
+        "txt": "Bortfallsfel",
+        "ratt": false,
+        "kommentar": "Bortfall handlar om personer som inte svarar, inte om en våg som visar fel."
+      },
+      {
+        "txt": "Urvalsfel",
+        "ratt": false,
+        "kommentar": "Urvalsfel handlar om vilka som undersöks, inte om ett mätinstrument."
+      },
+      {
+        "txt": "Systematiskt mätfel",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.118",
@@ -102243,7 +102450,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ett företag vill veta hur lång tid kunder i genomsnitt väntar på support. De analyserar bara avslutade supportärenden. Ärenden som fortfarande är öppna efter en vecka tas inte med. Företaget rapporterar sedan den beräknade väntetiden som ”genomsnittlig väntetid för alla kunder”.</p><p>Förklara hur metoden kan snedvrida resultatet och åt vilket håll felet sannolikt går.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> De ärenden som tar längst tid har större risk att fortfarande vara öppna och därmed uteslutas.</p></li><li><p>Urvalet av endast avslutade ärenden <strong>överrepresenterar snabbare ärenden</strong>.</p></li><li><p>Den beräknade genomsnittstiden blir därför sannolikt <strong>för låg</strong> jämfört med alla kunder.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De långsamma ärendena saknas</p><p>Ärenden som tar mer än en vecka är fortfarande öppna och tas inte med.</p></li><li><p class=\"facit-rubrik\">Urvalet består av de snabbare ärendena</p><p>Felet är systematiskt: det beror på hur ärendena valdes, inte på slumpen.</p></li><li><p class=\"facit-rubrik\">Väntetiden blir för kort</p><p>Den verkliga genomsnittliga väntetiden för alla kunder är troligen längre än den rapporterade.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Metoden utesluter de långsammaste ärendena, så den genomsnittliga väntetiden blir sannolikt för låg.</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -102262,7 +102469,8 @@ window.BANKMA1 = [
     "omrTidigare": "felkallor",
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.119",
@@ -104724,8 +104932,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En webbenkät om skolmat besvaras främst av elever som är mycket missnöjda. Vilket begrepp beskriver situationen bäst?</p>",
-    "s": "<div class=\"facit-v2\"><p>Eleverna väljer själva om de vill svara. När främst mycket missnöjda elever deltar kan deras åsikter få för stor vikt i resultatet.</p><p><strong>Svar: Självurval.</strong></p></div>",
+    "t": "<p>En lokaltidning frågar på sin webbplats vad läsarna tycker om ett nytt bostadsområde. Nästan alla som svarar är starkt emot bygget. Vilket begrepp beskriver situationen bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Självurval: deltagarna väljer själva att svara</p><p>Läsarna väljer själva om de vill svara.</p></li><li><p class=\"facit-rubrik\">De som är starkt emot har mest anledning att svara</p><p>De som inte bryr sig eller är positiva svarar sällan. Motståndet ser därför större ut än det är.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Självurval</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -104736,7 +104944,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>De som väljer att svara kan skilja sig från resten, särskilt om starkt missnöjda är mer motiverade.</p>",
+    "ledtrad": "<p>Vem bestämmer vilka som svarar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -104744,7 +104952,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Avrundningsfel", "ratt": false, "kommentar": "Avrundningsfel uppstår när tal avrundas. Här är problemet vilka som väljer att svara."}, {"txt": "Självurval", "ratt": true}, {"txt": "Enhetsfel", "ratt": false, "kommentar": "Enhetsfel betyder att enheter blandas ihop. Här är problemet att de missnöjda svarar mest."}]
+    "alternativ": [
+      {
+        "txt": "Avrundningsfel",
+        "ratt": false,
+        "kommentar": "Avrundningsfel uppstår när tal avrundas. Här är problemet vilka som väljer att svara."
+      },
+      {
+        "txt": "Självurval",
+        "ratt": true
+      },
+      {
+        "txt": "Enhetsfel",
+        "ratt": false,
+        "kommentar": "Enhetsfel betyder att enheter blandas ihop. Här är problemet att de som är emot bygget svarar mest."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.175",
@@ -104757,8 +104981,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En våg visar alltid 0,4 kg för mycket. Vilket begrepp beskriver situationen bäst?</p>",
-    "s": "<div class=\"facit-v2\"><p>Vågen visar lika mycket för högt vid varje mätning. Felet är åt samma håll varje gång och är därför systematiskt, inte en slumpmässig variation.</p><p><strong>Svar: Systematiskt mätfel.</strong></p></div>",
+    "t": "<p>Ett måttband har slitits så att den första centimetern saknas. Varje längd man mäter blir därför 1 cm för lång. Vilket begrepp beskriver situationen bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systematiskt fel: felet går åt samma håll varje gång</p><p>Varje längd blir 1 cm för lång.</p></li><li><p class=\"facit-rubrik\">Felet går att rätta</p><p>Dra bort 1 cm från varje mätvärde, eller byt måttband.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systematiskt mätfel</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -104769,7 +104993,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Felet är lika stort och åt samma håll varje gång.</p>",
+    "ledtrad": "<p>Blir felet olika stort från gång till gång?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -104777,7 +105001,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Slumpmässigt mätfel", "ratt": false, "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här är felet alltid 0,4 kg åt samma håll."}, {"txt": "Urvalsfel", "ratt": false, "kommentar": "Urvalsfel handlar om vilka som undersöks, inte om ett mätinstrument som visar fel."}, {"txt": "Systematiskt mätfel", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Slumpmässigt mätfel",
+        "ratt": false,
+        "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här blir varje längd 1 cm för lång."
+      },
+      {
+        "txt": "Urvalsfel",
+        "ratt": false,
+        "kommentar": "Urvalsfel handlar om vilka som undersöks, inte om ett mätinstrument som visar fel."
+      },
+      {
+        "txt": "Systematiskt mätfel",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.176",
@@ -104791,7 +105031,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en enkät om skolmaten står frågan ”Visst borde skolan servera bättre mat?”. Vilket problem har frågan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ordet ”visst” signalerar vilket svar frågeställaren väntar sig, så fler svarar ja än om frågan varit neutral, t.ex. ”Vad tycker du om skolmaten?”.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ledande fråga</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ledande fråga: formuleringen visar vilket svar som väntas</p><p>Ordet ”visst” visar att frågeställaren väntar sig ja.</p></li><li><p class=\"facit-rubrik\">En neutral fråga</p><p>”Vad tycker du om skolmaten?” med svarsalternativ från mycket dålig till mycket bra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ledande fråga – formuleringen påverkar vad de svarande tycker att de ska svara.</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -104810,7 +105050,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Bortfallsfel – många av de tillfrågade svarar inte på enkäten.", "ratt": false, "kommentar": "Bortfall betyder att personer inte svarar. Här är det själva frågan som är problemet."}, {"txt": "Ledande fråga – formuleringen påverkar vad de svarande tycker att de ska svara.", "ratt": true}, {"txt": "Mätfel – ett mätinstrument visar fel värde.", "ratt": false, "kommentar": "Ingen mätapparat används. Felet ligger i formuleringen ”Visst borde …”."}]
+    "alternativ": [
+      {
+        "txt": "Bortfallsfel – många av de tillfrågade svarar inte på enkäten.",
+        "ratt": false,
+        "kommentar": "Bortfall betyder att personer inte svarar. Här är det själva frågan som är problemet."
+      },
+      {
+        "txt": "Ledande fråga – formuleringen påverkar vad de svarande tycker att de ska svara.",
+        "ratt": true
+      },
+      {
+        "txt": "Mätfel – ett mätinstrument visar fel värde.",
+        "ratt": false,
+        "kommentar": "Ingen mätapparat används. Felet ligger i formuleringen ”Visst borde …”."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.177",
@@ -104824,7 +105080,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En skola vill veta hur mycket skolans elever tränar. Bara elever i skolans idrottsklasser får svara på enkäten. Vilket problem har undersökningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Elever i idrottsklasser tränar troligen mer än andra elever.</p></li><li><p>Resultatet blir därför för högt om det ska gälla hela skolan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalsfel</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bara idrottsklasserna får svara</p><p>Där går elever som valt idrott och troligen tränar mer än andra.</p></li><li><p class=\"facit-rubrik\">Resultatet blir för högt</p><p>Ett bättre urval: lotta elever ur alla klasser på skolan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalsfel – de som svarar är inte representativa för alla elever på skolan.</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -104843,7 +105099,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Urvalsfel – de som svarar är inte representativa för alla elever på skolan.", "ratt": true}, {"txt": "Inget problem – urvalet är representativt för skolan.", "ratt": false, "kommentar": "Idrottselever tränar troligen mer än andra elever, så de representerar inte hela skolan."}, {"txt": "Avrundningsfel – svaren avrundas till hela timmar.", "ratt": false, "kommentar": "Avrundning är inte huvudproblemet. Problemet är att bara idrottsklasserna får svara."}]
+    "alternativ": [
+      {
+        "txt": "Urvalsfel – de som svarar är inte representativa för alla elever på skolan.",
+        "ratt": true
+      },
+      {
+        "txt": "Inget problem – urvalet är representativt för skolan.",
+        "ratt": false,
+        "kommentar": "Idrottselever tränar troligen mer än andra elever, så de representerar inte hela skolan."
+      },
+      {
+        "txt": "Avrundningsfel – svaren avrundas till hela timmar.",
+        "ratt": false,
+        "kommentar": "Avrundning är inte huvudproblemet. Problemet är att bara idrottsklasserna får svara."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.178",
@@ -104856,8 +105128,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Deltagare ska minnas exakt vad de åt för sex månader sedan. Vilket begrepp beskriver situationen bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Att minnas exakt vad man åt för sex månader sedan är svårt och kan ge <strong>minnesfel</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Minnesfel.</strong></p></div>",
+    "t": "<p>I en undersökning om kostvanor ska deltagarna skriva vad de åt till lunch varje dag för sex månader sedan. Vilket begrepp beskriver situationen bäst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Få minns vad de åt för ett halvår sedan</p><p>Deltagarna gissar eller skriver vad de brukar äta.</p></li><li><p class=\"facit-rubrik\">Minnesfel</p><p>Ett bättre sätt är att låta deltagarna skriva ner maten samma dag i en matdagbok.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minnesfel</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -104876,7 +105148,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Enhetsfel", "ratt": false, "kommentar": "Enhetsfel betyder att enheter blandas ihop. Här är problemet att det är svårt att minnas."}, {"txt": "Kalibreringsfel", "ratt": false, "kommentar": "Kalibreringsfel gäller mätinstrument. Här ska deltagarna minnas något."}, {"txt": "Minnesfel", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Enhetsfel",
+        "ratt": false,
+        "kommentar": "Enhetsfel betyder att enheter blandas ihop. Här är problemet att det är svårt att minnas."
+      },
+      {
+        "txt": "Kalibreringsfel",
+        "ratt": false,
+        "kommentar": "Kalibreringsfel gäller mätinstrument. Här ska deltagarna minnas något."
+      },
+      {
+        "txt": "Minnesfel",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.179",
@@ -104890,7 +105178,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En termometer avläses olika beroende på vem som läser skalan. Vilket begrepp beskriver situationen bäst?</p>",
-    "s": "<div class=\"facit-v2\"><p>Olika personer kan läsa av samma skala lite olika. Därför är det avlästa värdet osäkert; det handlar om själva mätningen, inte om vilka personer som valts till en undersökning.</p><p><strong>Svar: Mätosäkerhet.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma skala, olika avläsningar</p><p>En person läser 21,5 °C och en annan 22 °C.</p></li><li><p class=\"facit-rubrik\">Mätosäkerhet</p><p>Avläsningarna varierar lite åt båda hållen. Medelvärdet av flera avläsningar blir säkrare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mätosäkerhet</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -104909,7 +105197,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Kausalitet", "ratt": false, "kommentar": "Kausalitet betyder orsakssamband och har inget med avläsning av en skala att göra."}, {"txt": "Urvalsfel", "ratt": false, "kommentar": "Urvalsfel handlar om vilka som undersöks, inte om hur en skala läses av."}, {"txt": "Mätosäkerhet", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Kausalitet",
+        "ratt": false,
+        "kommentar": "Kausalitet betyder orsakssamband och har inget med avläsning av en skala att göra."
+      },
+      {
+        "txt": "Urvalsfel",
+        "ratt": false,
+        "kommentar": "Urvalsfel handlar om vilka som undersöks, inte om hur en skala läses av."
+      },
+      {
+        "txt": "Mätosäkerhet",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.180",
@@ -104922,8 +105226,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>40 % av de utvalda personerna svarar inte på en enkät. Vilket begrepp beskriver situationen bäst?</p>",
-    "s": "<div class=\"facit-v2\"><p>De utvalda personer som inte svarar utgör bortfallet. Det kan snedvrida resultatet om deras åsikter skiljer sig från de svarandes.</p><p><strong>Svar: Bortfall.</strong></p></div>",
+    "t": "<p>En idrottsförening skickar en enkät om nya träningstider till 250 slumpvis valda medlemmar. 100 av dem svarar aldrig. Vilket begrepp beskriver de 100 som inte svarar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bortfall: utvalda som inte svarar</p><div class=\"facit-matte\">\\[\\frac{100}{250}=0{,}40=40\\,\\%\\]</div><p>De 100 valdes ut men lämnade inget svar.</p></li><li><p class=\"facit-rubrik\">Bortfallet kan snedvrida resultatet</p><p>Medlemmar som sällan tränar kanske inte bryr sig om tiderna och låter bli att svara.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bortfall</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -104934,7 +105238,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Personerna är redan utvalda; problemet är att många av dem inte svarar.</p>",
+    "ledtrad": "<p>De 100 valdes ut. Vad gjorde de inte?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -104942,7 +105246,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Bortfall", "ratt": true}, {"txt": "Skalfel", "ratt": false, "kommentar": "Skalfel gäller mätskalor. Här är problemet att personer inte svarar."}, {"txt": "Räknefel", "ratt": false, "kommentar": "Ingen räknar fel. Problemet är att 40 % inte svarar."}]
+    "alternativ": [
+      {
+        "txt": "Bortfall",
+        "ratt": true
+      },
+      {
+        "txt": "Skalfel",
+        "ratt": false,
+        "kommentar": "Skalfel gäller mätskalor. Här är problemet att personer inte svarar."
+      },
+      {
+        "txt": "Räknefel",
+        "ratt": false,
+        "kommentar": "Ingen räknar fel. Problemet är att 100 av de utvalda inte svarar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.181",
@@ -104956,7 +105276,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En mätsticka har markeringar endast varje centimeter men resultatet anges med fyra decimaler. Vilket begrepp beskriver situationen bäst?</p>",
-    "s": "<div class=\"facit-v2\"><p>En skala med centimetermarkeringar ger inte stöd för att ange fyra decimaler. Fler skrivna decimaler gör inte mätningen mer noggrann.</p><p><strong>Svar: Orimlig precision.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skalan har bara hela centimeter</p><p>Man kan som bäst läsa av ungefär halva centimetrar.</p></li><li><p class=\"facit-rubrik\">Fyra decimaler är orimlig precision</p><p>Till exempel 23,4172 cm låtsas vara noggrant på en tiotusendels centimeter. Rimligt är 23 cm eller möjligen 23,5 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Orimlig precision</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -104975,7 +105295,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Korrelation", "ratt": false, "kommentar": "Korrelation beskriver samband mellan två variabler, inte hur noggrant något mäts."}, {"txt": "Orimlig precision", "ratt": true}, {"txt": "Slumpmässigt urval", "ratt": false, "kommentar": "Ingen urvalsmetod beskrivs. Problemet är att svaret anges noggrannare än mätstickan klarar."}]
+    "alternativ": [
+      {
+        "txt": "Korrelation",
+        "ratt": false,
+        "kommentar": "Korrelation beskriver samband mellan två variabler, inte hur noggrant något mäts."
+      },
+      {
+        "txt": "Orimlig precision",
+        "ratt": true
+      },
+      {
+        "txt": "Slumpmässigt urval",
+        "ratt": false,
+        "kommentar": "Ingen urvalsmetod beskrivs. Problemet är att svaret anges noggrannare än mätstickan klarar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.182",
@@ -104988,8 +105324,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kommun vill veta vad alla invånare tycker om kollektivtrafiken, men frågar bara personer som sitter på bussen.</p><p>Vilken typ av fel riskerar undersökningen?</p>",
-    "s": "<div class=\"facit-v2\"><p>Den som inte åker buss kommer inte med. Bussresenärer kan ha andra åsikter än kommunens övriga invånare.</p><p><strong>Svar: Urvalsfel.</strong></p></div>",
+    "t": "<p>En kommun vill veta vad invånarna tycker om att bygga ett nytt badhus. Kommunen frågar bara personer som simmar i det gamla badhuset. Vilken typ av fel riskerar undersökningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Urvalsfel: urvalet liknar inte populationen</p><p>Bara de som redan simmar i badhuset kan svara. De är troligen mer positiva till ett nytt badhus än övriga invånare.</p></li><li><p class=\"facit-rubrik\">Resultatet blir troligen för positivt</p><p>Ett bättre urval: lotta personer ur hela kommunens invånarregister.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalsfel</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -105000,7 +105336,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>De som redan åker buss är inte nödvändigtvis representativa för alla som undersökningen vill säga något om.</p>",
+    "ledtrad": "<p>Vilka invånare kan aldrig bli tillfrågade?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -105008,7 +105344,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Urvalsfel", "ratt": true}, {"txt": "Potensfel", "ratt": false, "kommentar": "Potensfel har med räkning med potenser att göra, inte med vilka som tillfrågas."}, {"txt": "Avrundningsfel", "ratt": false, "kommentar": "Avrundning är inte problemet. De som inte åker buss kommer inte med i undersökningen."}]
+    "alternativ": [
+      {
+        "txt": "Urvalsfel",
+        "ratt": true
+      },
+      {
+        "txt": "Potensfel",
+        "ratt": false,
+        "kommentar": "Potensfel har med räkning med potenser att göra, inte med vilka som tillfrågas."
+      },
+      {
+        "txt": "Avrundningsfel",
+        "ratt": false,
+        "kommentar": "Avrundning är inte problemet. De som inte badar kommer inte med i undersökningen."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.183",
@@ -105022,7 +105374,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två grupper får olika instruktioner innan samma test. Vilket begrepp beskriver situationen bäst?</p>",
-    "s": "<div class=\"facit-v2\"><p>Instruktionerna kan påverka hur grupperna löser testet. En skillnad i resultat kan därför bero på instruktionerna, inte bara på det man vill jämföra.</p><p><strong>Svar: Påverkande felkälla.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grupperna behandlas olika på mer än ett sätt</p><p>En skillnad i resultat kan bero på instruktionerna, inte bara på det man vill jämföra.</p></li><li><p class=\"facit-rubrik\">Påverkande felkälla</p><p>Ge båda grupperna exakt samma instruktioner, så att bara det man vill jämföra skiljer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påverkande felkälla</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -105041,7 +105393,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Kontrollerad jämförelse", "ratt": false, "kommentar": "En kontrollerad jämförelse kräver att grupperna behandlas lika, men här får de olika instruktioner."}, {"txt": "Påverkande felkälla", "ratt": true}, {"txt": "Totalundersökning", "ratt": false, "kommentar": "En totalundersökning betyder att alla i populationen undersöks, och det har inget med instruktionerna att göra."}]
+    "alternativ": [
+      {
+        "txt": "Kontrollerad jämförelse",
+        "ratt": false,
+        "kommentar": "En kontrollerad jämförelse kräver att grupperna behandlas lika, men här får de olika instruktioner."
+      },
+      {
+        "txt": "Påverkande felkälla",
+        "ratt": true
+      },
+      {
+        "txt": "Totalundersökning",
+        "ratt": false,
+        "kommentar": "En totalundersökning betyder att alla i populationen undersöks, och det har inget med instruktionerna att göra."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.184",
@@ -106138,8 +106506,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Två studier visar samma procentuella skillnad. Vilken ger normalt starkare statistiskt underlag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Allt annat lika ger 2 000 deltagare mindre slumpmässig osäkerhet än 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Studien med 2 000 deltagare.</strong></p></div>",
+    "t": "<p>Ett bageri låter kunderna smaka ett nytt bakverk två olika veckor. Första veckan frågar de 15 kunder och andra veckan 600 kunder. Båda veckorna tycker 60 % att bakverket är gott. Vilken veckas resultat ger säkrast bild av vad bageriets kunder tycker?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">15 kunder: en kund är nästan 7 procentenheter</p><div class=\"facit-matte\">\\[\\frac{1}{15}\\approx0{,}067=6{,}7\\,\\%\\]</div><p>Några få svar åt andra hållet hade ändrat resultatet mycket.</p></li><li><p class=\"facit-rubrik\">Större stickprov: mindre slumpvariation</p><p>Bland 600 kunder väger varje svar lätt, så 60 % är en mycket säkrare uppskattning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andra veckans, med 600 kunder</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106150,14 +106518,30 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Större stickprov ger normalt mindre slumpmässig osäkerhet när allt annat är lika.</p>",
+    "ledtrad": "<p>Hur mycket ändras andelen om en enda kund svarar annorlunda?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Studien med 20 deltagare", "ratt": false, "kommentar": "Med bara 20 deltagare kan slumpen ensam ge samma skillnad. Det större stickprovet ger säkrare underlag."}, {"txt": "Studien med 2 000 deltagare", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Första veckans, med 15 kunder",
+        "ratt": false,
+        "kommentar": "Bland 15 kunder motsvarar en kund nästan 7 procentenheter. Några få svar åt andra hållet hade ändrat resultatet mycket."
+      },
+      {
+        "txt": "Andra veckans, med 600 kunder",
+        "ratt": true
+      },
+      {
+        "txt": "Båda är lika säkra, eftersom andelen är densamma",
+        "ratt": false,
+        "kommentar": "Andelen är densamma, men med 15 kunder kan slumpen lätt ge 60 % även om den verkliga andelen är en annan."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.207",
@@ -106170,8 +106554,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En statistiskt signifikant skillnad måste vara stor i praktiken.</p><p>Stämmer påståendet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Statistisk signifikans säger något om hur starkt stödet är mot att resultatet bara beror på slumpvariation.</p></li><li><p>Den säger inte att skillnaden måste vara stor eller viktig i praktiken.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Falskt.</strong></p></div></div>",
+    "t": "<p>Ett företag testar två versioner av sin webbshop på 200 000 besökare. Med version B handlar 0,1 procentenheter fler, och skillnaden är statistiskt signifikant. Stämmer påståendet ”Skillnaden måste vara stor i praktiken”?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Många besökare: liten slumpvariation</p><p>Med 200 000 besökare kan även 0,1 procentenheter vara svår att förklara med slumpen.</p></li><li><p class=\"facit-rubrik\">Signifikant betyder inte stor</p><p>0,1 procentenheter är en liten skillnad. Om den är värd något beror på hur mycket försäljningen ökar i kronor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Falskt</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106182,14 +106566,25 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Skilj på statistiskt stöd och praktisk effektstorlek.</p>",
+    "ledtrad": "<p>Hur stor är skillnaden, och hur många besökare ingår?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Sant", "ratt": false, "kommentar": "Även en mycket liten skillnad kan bli signifikant om stickprovet är stort."}, {"txt": "Falskt", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Sant",
+        "ratt": false,
+        "kommentar": "Med 200 000 besökare kan även 0,1 procentenheter bli signifikant. Signifikant betyder inte stor."
+      },
+      {
+        "txt": "Falskt",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.208",
@@ -106203,7 +106598,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett mycket stort stickprov kan göra även en liten skillnad statistiskt signifikant.</p><p>Stämmer påståendet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med ett mycket stort stickprov blir den slumpmässiga osäkerheten mindre.</p></li><li><p>Då kan även en liten skillnad bli statistiskt tydlig.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Sant.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Större stickprov: mindre slumpvariation</p><p>Med många svar varierar resultatet lite från ett stickprov till ett annat.</p></li><li><p class=\"facit-rubrik\">Då kan även en liten skillnad säkerställas</p><p>Till exempel 1 procentenhet bland 50 000 personer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sant</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106221,7 +106616,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Sant", "ratt": true}, {"txt": "Falskt", "ratt": false, "kommentar": "Med ett stort stickprov blir slumpvariationen liten, så även små skillnader kan säkerställas."}]
+    "alternativ": [
+      {
+        "txt": "Sant",
+        "ratt": true
+      },
+      {
+        "txt": "Falskt",
+        "ratt": false,
+        "kommentar": "Med ett stort stickprov blir slumpvariationen liten, så även små skillnader kan säkerställas."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.209",
@@ -106234,8 +106640,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vad minskar normalt den relativa betydelsen av slumpvariation?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När fler observationer ingår tenderar slumpmässiga variationer att jämna ut sig bättre.</p></li><li><p>Ett större stickprov minskar därför normalt den relativa slumpmässiga osäkerheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Större stickprov.</strong></p></div></div>",
+    "t": "<p>Några elever ska uppskatta medellängden hos maskrosorna på skolgården. Vad gör normalt att slumpen påverkar medelvärdet mindre?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler maskrosor: ovanliga blommor väger lättare</p><p>Ett ovanligt långt eller kort exemplar påverkar medelvärdet mindre när många blommor ingår.</p></li><li><p class=\"facit-rubrik\">Större stickprov: mindre slumpvariation</p><p>Fler decimaler ändrar inte vilka blommor som råkade mätas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att mäta fler maskrosor</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106246,14 +106652,30 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fler observationer gör normalt att slumpvariation får mindre relativ betydelse.</p>",
+    "ledtrad": "<p>Hur mycket flyttar en ovanligt lång maskros medelvärdet om man mäter 5 blommor, och om man mäter 200?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Färre mätningar", "ratt": false, "kommentar": "Färre mätningar ger större slumpvariation, inte mindre."}, {"txt": "Mindre stickprov", "ratt": false, "kommentar": "Ett mindre stickprov gör slumpvariationen viktigare, inte mindre viktig."}, {"txt": "Större stickprov", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Att mäta färre maskrosor",
+        "ratt": false,
+        "kommentar": "Med färre maskrosor väger varje ovanligt lång eller kort blomma tyngre, så slumpen påverkar mer."
+      },
+      {
+        "txt": "Att ange längderna med fler decimaler",
+        "ratt": false,
+        "kommentar": "Fler decimaler gör inte medelvärdet säkrare. Slumpen i vilka blommor som mäts finns kvar."
+      },
+      {
+        "txt": "Att mäta fler maskrosor",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.210",
@@ -106267,7 +106689,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Om två små grupper skiljer sig med 1 procentenhet är det säkert att skillnaden är verklig.</p><p>Stämmer påståendet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med små grupper kan en skillnad på 1 procentenhet mycket väl bero på slumpvariation.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Nej.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Små grupper: stor slumpvariation</p><p>I en grupp med 20 personer motsvarar en enda person 5 procentenheter.</p></li><li><p class=\"facit-rubrik\">1 procentenhet är mindre än en persons påverkan</p><p>Skillnaden kan lätt bero på slumpen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106285,7 +106707,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Ja", "ratt": false, "kommentar": "I små grupper kan slumpen lätt ge en skillnad på 1 procentenhet, så den är inte säker."}, {"txt": "Nej", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Ja",
+        "ratt": false,
+        "kommentar": "I små grupper kan slumpen lätt ge en skillnad på 1 procentenhet, så den är inte säker."
+      },
+      {
+        "txt": "Nej",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.211",
@@ -106299,7 +106732,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Statistisk signifikans handlar främst om huruvida en observerad skillnad rimligen kan förklaras av slumpvariation.</p><p>Stämmer påståendet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Statistisk signifikans används för att bedöma om ett observerat resultat är svårt att förklara enbart med slumpvariation under en given nollhypotes.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Sant.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Signifikans handlar om slumpvariation</p><p>Frågan är om skillnaden är svår att förklara med enbart slumpen, om det egentligen inte finns någon skillnad.</p></li><li><p class=\"facit-rubrik\">Nollhypotes</p><p>Antagandet att det inte finns någon verklig skillnad kallas nollhypotes.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sant</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106317,7 +106750,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Sant", "ratt": true}, {"txt": "Falskt", "ratt": false, "kommentar": "Påståendet stämmer: signifikans handlar om hur troligt det är att skillnaden bara beror på slumpen."}]
+    "alternativ": [
+      {
+        "txt": "Sant",
+        "ratt": true
+      },
+      {
+        "txt": "Falskt",
+        "ratt": false,
+        "kommentar": "Påståendet stämmer. Signifikans handlar om huruvida skillnaden är svår att förklara med enbart slumpvariation."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.212",
@@ -106330,9 +106774,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilket påstående om statistisk signifikans och praktisk betydelse är bäst?</p>",
+    "t": "<p>En studie med 80 000 personer visar att en ny tandkräm i genomsnitt ger 0,02 färre hål i tänderna per person och år. Skillnaden är statistiskt signifikant. Vilket påstående stämmer bäst?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En skillnad kan vara statistiskt tydlig men ändå så liten att den har liten praktisk betydelse.</p></li><li><p>Begreppen är alltså inte samma sak.</p></li></ol><p class=\"facit-svar\"><strong>Svar: En signifikant skillnad kan ändå vara liten i praktiken.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">80 000 personer: liten slumpvariation</p><p>Därför kan även en mycket liten skillnad bli signifikant.</p></li><li><p class=\"facit-rubrik\">Signifikant betyder inte stor</p><p>0,02 hål per person och år är ett hål på 50 personer och år. Det är en mycket liten förbättring.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden är säkerställd, men den kan ändå vara liten i praktiken</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106343,14 +106787,30 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>En effekt kan vara statistiskt tydlig men ändå liten i praktiken.</p>",
+    "ledtrad": "<p>Hur stor är skillnaden för en enskild person?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "En signifikant skillnad kan ändå vara liten i praktiken", "ratt": true}, {"txt": "Signifikans och praktisk betydelse är samma sak", "ratt": false, "kommentar": "Statistisk signifikans och hur stor effekten är i praktiken är olika saker."}]
+    "alternativ": [
+      {
+        "txt": "Skillnaden är säkerställd, men den kan ändå vara liten i praktiken",
+        "ratt": true
+      },
+      {
+        "txt": "Eftersom skillnaden är signifikant måste tandkrämen vara mycket bättre",
+        "ratt": false,
+        "kommentar": "Signifikant betyder att skillnaden knappast är slump. 0,02 hål per person och år är ändå en mycket liten skillnad."
+      },
+      {
+        "txt": "Skillnaden är så liten att den måste bero på slumpen",
+        "ratt": false,
+        "kommentar": "Med 80 000 personer är slumpvariationen liten. Att skillnaden är signifikant betyder att den knappast är slump."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.213",
@@ -106364,7 +106824,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två lika stora grupper har mycket varierande resultat. Gör stor variation det normalt svårare att upptäcka en liten verklig skillnad?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Stor spridning inom grupperna gör det svårare att skilja en liten skillnad mellan grupperna från den variation som redan finns i data.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Ja.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stor spridning inom grupperna</p><p>Resultaten skiljer sig mycket redan mellan personer i samma grupp.</p></li><li><p class=\"facit-rubrik\">En liten skillnad mellan grupperna drunknar i variationen</p><p>Det blir svårt att avgöra om skillnaden är verklig eller slump.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106382,7 +106842,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Nej", "ratt": false, "kommentar": "Stor variation gör det svårare att se om en liten skillnad beror på slumpen eller är verklig."}, {"txt": "Ja", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Nej",
+        "ratt": false,
+        "kommentar": "Stor variation gör det svårare att se om en liten skillnad beror på slumpen eller är verklig."
+      },
+      {
+        "txt": "Ja",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.214",
@@ -106396,7 +106867,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett större stickprov gör automatiskt en dåligt vald urvalsmetod representativ.</p><p>Stämmer påståendet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett större stickprov kan minska slumpfelet, men det tar inte bort ett systematiskt fel i hur deltagarna valdes.</p></li><li><p>Ett stort snedvridet urval kan fortfarande vara icke-representativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Falskt.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Större stickprov: mindre slumpvariation</p><p>Slumpfelet blir mindre med fler svar.</p></li><li><p class=\"facit-rubrik\">Ett snedvridet urval förblir snedvridet</p><p>Om metoden bara når en viss sorts personer, når ett större stickprov bara fler av samma sort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Falskt</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106414,7 +106885,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Sant", "ratt": false, "kommentar": "Ett större stickprov minskar slumpvariationen, men en snedvriden urvalsmetod blir lika snedvriden."}, {"txt": "Falskt", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Sant",
+        "ratt": false,
+        "kommentar": "Ett större stickprov minskar slumpvariationen, men en snedvriden urvalsmetod blir lika snedvriden."
+      },
+      {
+        "txt": "Falskt",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.215",
@@ -106428,7 +106910,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I ett slumpmässigt urval på 40 personer föredrar 21 alternativ A och 19 alternativ B. Vilken slutsats är mest rimlig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Stickprovet visar en liten ledning för A, 21 mot 19.</p></li><li><p>Med bara 40 personer kan en sådan skillnad lätt uppstå genom slumpvariation, så den räcker inte för att slå fast en säker majoritet i populationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar: A leder i stickprovet, men skillnaden är så liten att ett så litet stickprov inte ger en säker slutsats om hela populationen.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stickprovet: 21 mot 19</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{21}{40}=52{,}5\\,\\%\\\\&\\frac{19}{40}=47{,}5\\,\\%\\end{aligned}\\]</div><p>A leder med 2 personer, alltså 5 procentenheter.</p></li><li><p class=\"facit-rubrik\">Två personer kan lätt bero på slumpen</p><p>Om en enda person hade valt B i stället för A hade det blivit 20 mot 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A leder i stickprovet, men skillnaden är så liten att ett så litet stickprov inte ger en säker slutsats om hela populationen.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -106446,7 +106928,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "A har säkert majoritet i hela populationen, eftersom 21 är fler än 19.", "ratt": false, "kommentar": "Skillnaden 21 mot 19 är så liten att slumpen kan förklara den i ett stickprov med 40 personer."}, {"txt": "Undersökningen är ogiltig eftersom ett slumpmässigt urval måste ge exakt 20–20.", "ratt": false, "kommentar": "Ett slumpmässigt urval behöver inte ge exakt 20–20. Små avvikelser är helt normala."}, {"txt": "B har säkert majoritet i populationen, eftersom små stickprov alltid underskattar B.", "ratt": false, "kommentar": "Små stickprov underskattar inte B systematiskt. Stickprovet visar dessutom fler för A."}, {"txt": "A leder i stickprovet, men skillnaden är så liten att ett så litet stickprov inte ger en säker slutsats om hela populationen.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "A har säkert majoritet i hela populationen, eftersom 21 är fler än 19.",
+        "ratt": false,
+        "kommentar": "Skillnaden 21 mot 19 är så liten att slumpen kan förklara den i ett stickprov med 40 personer."
+      },
+      {
+        "txt": "Undersökningen är ogiltig eftersom ett slumpmässigt urval måste ge exakt 20–20.",
+        "ratt": false,
+        "kommentar": "Ett slumpmässigt urval behöver inte ge exakt 20–20. Små avvikelser är helt normala."
+      },
+      {
+        "txt": "B har säkert majoritet i populationen, eftersom små stickprov alltid underskattar B.",
+        "ratt": false,
+        "kommentar": "Små stickprov underskattar inte B systematiskt. Stickprovet visar dessutom fler för A."
+      },
+      {
+        "txt": "A leder i stickprovet, men skillnaden är så liten att ett så litet stickprov inte ger en säker slutsats om hela populationen.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.216",
@@ -109202,7 +109705,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två slumpmässiga stickprov från samma population ger 48 % respektive 54 % för samma fråga. Vilken förklaring är mest rimlig?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Olika slumpmässiga stickprov innehåller normalt inte exakt samma individer och kan därför ge olika skattningar.</p></li><li><p>Skillnaden 48 % mot 54 % kan alltså bero på slumpvariation.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Slumpmässiga stickprov kan ge något olika resultat även när de kommer från samma population.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Olika stickprov innehåller olika personer</p><p>Därför blir andelarna nästan aldrig exakt lika.</p></li><li><p class=\"facit-rubrik\">Skillnaden på 6 procentenheter kan vara slump</p><p>Ju mindre stickproven är, desto större skillnader kan slumpen ge.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slumpmässiga stickprov kan ge något olika resultat även när de kommer från samma population.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -109220,7 +109723,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Minst ett av stickproven måste vara felräknat.", "ratt": false, "kommentar": "Olika resultat behöver inte bero på räknefel. Slumpen gör att stickprov skiljer sig åt."}, {"txt": "Två slumpmässiga stickprov måste alltid ge exakt samma procenttal.", "ratt": false, "kommentar": "Två slumpmässiga stickprov ger nästan alltid lite olika resultat."}, {"txt": "Populationens sanna andel måste ha ändrats mellan mätningarna.", "ratt": false, "kommentar": "Skillnaden kan bero på slumpen i urvalen även om den sanna andelen är densamma."}, {"txt": "Slumpmässiga stickprov kan ge något olika resultat även när de kommer från samma population.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Minst ett av stickproven måste vara felräknat.",
+        "ratt": false,
+        "kommentar": "Olika resultat behöver inte bero på räknefel. Slumpen gör att stickprov skiljer sig åt."
+      },
+      {
+        "txt": "Två slumpmässiga stickprov måste alltid ge exakt samma procenttal.",
+        "ratt": false,
+        "kommentar": "Två slumpmässiga stickprov ger nästan alltid lite olika resultat."
+      },
+      {
+        "txt": "Populationens sanna andel måste ha ändrats mellan mätningarna.",
+        "ratt": false,
+        "kommentar": "Skillnaden kan bero på slumpen i urvalen även om den sanna andelen är densamma."
+      },
+      {
+        "txt": "Slumpmässiga stickprov kan ge något olika resultat även när de kommer från samma population.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.281",
@@ -109234,7 +109758,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En frivillig webbenkät är snedvriden eftersom personer med starka åsikter svarar oftare. Antalet svar ökar från 100 till 2 000. Vilken slutsats är bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fler svar kan ge mindre slumpvariation, men om de som väljer att svara skiljer sig systematiskt från resten av populationen finns självurvalsfelet kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Det större antalet svar kan minska slumpvariationen, men självurvalets systematiska snedvridning kan finnas kvar.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler svar minskar slumpvariationen</p><p>2 000 svar ger stabilare andelar än 100.</p></li><li><p class=\"facit-rubrik\">Självurvalet finns kvar</p><p>De som har starka åsikter svarar fortfarande oftare, så felet är lika systematiskt med 2 000 svar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det större antalet svar kan minska slumpvariationen, men självurvalets systematiska snedvridning kan finnas kvar.</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -109252,7 +109776,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Med 2 000 svar försvinner självurvalet automatiskt och resultatet blir representativt.", "ratt": false, "kommentar": "Fler svar tar inte bort självurvalet. De som har starka åsikter svarar fortfarande oftare."}, {"txt": "Det större antalet svar kan minska slumpvariationen, men självurvalets systematiska snedvridning kan finnas kvar.", "ratt": true}, {"txt": "Fler svar ökar alltid den systematiska snedvridningen lika mycket som stickprovet ökar.", "ratt": false, "kommentar": "Snedvridningen beror på vilka som svarar, inte på hur många svaren är."}, {"txt": "Urvalsmetoden spelar ingen roll när fler än 1 000 personer svarar.", "ratt": false, "kommentar": "Urvalsmetoden spelar alltid roll. Många svar kan inte rätta till ett snedvridet urval."}]
+    "alternativ": [
+      {
+        "txt": "Med 2 000 svar försvinner självurvalet automatiskt och resultatet blir representativt.",
+        "ratt": false,
+        "kommentar": "Fler svar tar inte bort självurvalet. De som har starka åsikter svarar fortfarande oftare."
+      },
+      {
+        "txt": "Det större antalet svar kan minska slumpvariationen, men självurvalets systematiska snedvridning kan finnas kvar.",
+        "ratt": true
+      },
+      {
+        "txt": "Fler svar ökar alltid den systematiska snedvridningen lika mycket som stickprovet ökar.",
+        "ratt": false,
+        "kommentar": "Snedvridningen beror på vilka som svarar, inte på hur många svaren är."
+      },
+      {
+        "txt": "Urvalsmetoden spelar ingen roll när fler än 1 000 personer svarar.",
+        "ratt": false,
+        "kommentar": "Urvalsmetoden spelar alltid roll. Många svar kan inte rätta till ett snedvridet urval."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.282",
@@ -109265,27 +109810,29 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>En undersökning vill halvera den slumpmässiga osäkerheten. Som tumregel minskar osäkerheten ungefär som \\(1/\\sqrt n\\). Hur många gånger större stickprov behövs ungefär?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För att \\(1/\\sqrt n\\) ska halveras måste \\(\\sqrt n\\) fördubblas.</p></li><li><p>Då måste \\(n\\) bli fyra gånger så stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>4 gånger</strong>.</p></div></div>",
+    "t": "<p>En undersökning med 400 personer har felmarginalen ±5 procentenheter. Felmarginalen är ungefär proportionell mot \\(\\frac{1}{\\sqrt n}\\), där \\(n\\) är antalet personer. Ungefär hur många personer behövs för att felmarginalen ska bli ±2,5 procentenheter?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Felmarginalen är ungefär proportionell mot \\(\\frac{1}{\\sqrt n}\\)</p><p>Felmarginalen ska halveras från 5 till 2,5. Då måste \\(\\sqrt n\\) bli dubbelt så stort.</p></li><li><p class=\"facit-rubrik\">\\(\\sqrt n\\) dubbelt så stort betyder \\(n\\) fyra gånger så stort</p><div class=\"facit-matte\">\\[4\\cdot400=1\\,600\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\sqrt{400}=20\\\\&\\sqrt{1\\,600}=40=2\\cdot20\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 600 personer</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 4,
-    "tolerans": null,
+    "rättSvar": 1600,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "begrepp",
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Om osäkerheten är proportionell mot \\(1/\\sqrt n\\), måste \\(\\sqrt n\\) fördubblas för att osäkerheten ska halveras.</p>",
+    "ledtrad": "<p>Felmarginalen ska halveras. Hur mycket måste då \\(\\sqrt n\\) öka, och hur mycket måste \\(n\\) öka?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "svarEnhet": "personer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.283",
@@ -109298,8 +109845,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En enkät har 50 svar och en annan 5 000 svar. Kan man enbart av stickprovsstorleken avgöra att den större enkäten är representativ?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett stort stickprov minskar slumpmässig osäkerhet, men ett snedvridet urval kan fortfarande ge systematiska fel.</p></li><li><p>Storlek ensam garanterar inte representativitet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div></div>",
+    "t": "<p>En klädbutik vill veta vad stadens unga tycker om ett nytt märke. Enkät A har 50 svar från slumpvis valda unga i staden. Enkät B har 5 000 svar från butikens följare på Instagram. Kan man enbart av antalet svar avgöra att enkät B är mer representativ?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet svar påverkar slumpvariationen</p><p>Enkät B har mindre slumpvariation än enkät A.</p></li><li><p class=\"facit-rubrik\">Hur deltagarna valdes avgör om urvalet är representativt</p><p>Enkät B når bara butikens följare, som redan gillar butiken. Enkät A är liten men slumpvis vald.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -109310,14 +109857,25 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Representativitet beror på hur deltagarna valts, inte bara på hur många de är.</p>",
+    "ledtrad": "<p>Vilka kan svara på enkät B?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Nej", "ratt": true}, {"txt": "Ja", "ratt": false, "kommentar": "Ett stort stickprov minskar slumpvariationen, men urvalet kan ändå vara snedvridet."}]
+    "alternativ": [
+      {
+        "txt": "Nej",
+        "ratt": true
+      },
+      {
+        "txt": "Ja",
+        "ratt": false,
+        "kommentar": "Enkät B har många fler svar, men bara butikens följare kan svara. Det systematiska urvalsfelet försvinner inte med fler svar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.284",
@@ -109330,8 +109888,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilken förändring minskar normalt den slumpmässiga osäkerheten mest?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Större stickprov ger mer information och minskar normalt slumpvariationen.</p></li><li><p>De andra alternativen skapar inte mer data.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Öka stickprovet från 100 till 400.</p></div></div>",
+    "t": "<p>En elevkår gör en enkät om bibliotekets öppettider och får 100 svar från slumpvis valda elever. Vilken förändring minskar normalt den slumpmässiga osäkerheten mest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra gånger så många svar</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\frac{1}{\\sqrt{100}}=\\frac{1}{10}\\\\&\\frac{1}{\\sqrt{400}}=\\frac{1}{20}\\end{aligned}\\]</div><p>Osäkerheten halveras ungefär.</p></li><li><p class=\"facit-rubrik\">Rubrik och decimaler ger ingen ny information</p><p>Bara fler svar minskar slumpvariationen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Öka stickprovet från 100 till 400</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -109349,7 +109907,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Öka stickprovet från 100 till 400", "ratt": true}, {"txt": "Byt rubrik på enkäten", "ratt": false, "kommentar": "En ny rubrik ändrar inte hur många som svarar, så osäkerheten blir densamma."}, {"txt": "Avrunda resultatet till fler decimaler", "ratt": false, "kommentar": "Fler decimaler gör inte resultatet säkrare. Det ger bara en sken av noggrannhet."}]
+    "alternativ": [
+      {
+        "txt": "Öka stickprovet från 100 till 400",
+        "ratt": true
+      },
+      {
+        "txt": "Byt rubrik på enkäten",
+        "ratt": false,
+        "kommentar": "En ny rubrik ändrar inte hur många som svarar, så osäkerheten blir densamma."
+      },
+      {
+        "txt": "Avrunda resultatet till fler decimaler",
+        "ratt": false,
+        "kommentar": "Fler decimaler gör inte resultatet säkrare. Det ger bara en sken av noggrannhet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.401",
@@ -114698,8 +115272,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En enkätfråga lyder: ”Håller du inte med om att skolmaten borde bli bättre?” Vilken felkälla finns?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ledande fråga antyder vilket svar som förväntas</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ledande fråga</p></div>",
+    "t": "<p>En enkätfråga till gymmets medlemmar lyder: ”Håller du inte med om att gymmet borde ha längre öppettider?” Vilken felkälla finns?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ledande fråga: formuleringen visar vilket svar som väntas</p><p>”Håller du inte med om …” gör det svårt att svara nej.</p></li><li><p class=\"facit-rubrik\">Fler svarar ja än de som egentligen tycker så</p><p>En neutral fråga: ”Vad tycker du om gymmets öppettider?”</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ledande fråga</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -114710,7 +115284,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Hur lätt är det att svara nej på frågan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -114718,7 +115292,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "För stort stickprov", "ratt": false, "kommentar": "Ett stort stickprov är inget problem. Felet ligger i formuleringen ”Håller du inte med om …”."}, {"txt": "Ledande fråga", "ratt": true}, {"txt": "Avrundningsfel", "ratt": false, "kommentar": "Avrundningsfel uppstår när tal avrundas. Här är det frågans formulering som styr svaren."}, {"txt": "Bortfall", "ratt": false, "kommentar": "Bortfall betyder att personer inte svarar. Här är det själva frågan som är problemet."}]
+    "alternativ": [
+      {
+        "txt": "För stort stickprov",
+        "ratt": false,
+        "kommentar": "Ett stort stickprov är inget problem. Felet ligger i formuleringen ”Håller du inte med om …”."
+      },
+      {
+        "txt": "Ledande fråga",
+        "ratt": true
+      },
+      {
+        "txt": "Avrundningsfel",
+        "ratt": false,
+        "kommentar": "Avrundningsfel uppstår när tal avrundas. Här är det frågans formulering som styr svaren."
+      },
+      {
+        "txt": "Bortfall",
+        "ratt": false,
+        "kommentar": "Bortfall betyder att personer inte svarar. Här är det själva frågan som är problemet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.531",
@@ -114732,7 +115327,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En våg visar alltid 0,2 kg för mycket. Vilken typ av fel är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systematiskt fel: lika stort och åt samma håll varje gång</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systematiskt fel</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systematiskt fel: felet går åt samma håll varje gång</p><p>Vågen visar 0,2 kg för mycket vid varje vägning.</p></li><li><p class=\"facit-rubrik\">Felet kan rättas</p><p>Dra bort 0,2 kg från varje värde eller nollställ vågen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systematiskt fel</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -114743,7 +115338,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Blir felet olika stort varje gång, eller är det alltid lika?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -114751,7 +115346,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Avläsningsfel som varierar", "ratt": false, "kommentar": "Felet varierar inte. Vågen visar alltid 0,2 kg för mycket."}, {"txt": "Inget fel", "ratt": false, "kommentar": "Vågen visar fel värde, så det finns ett fel."}, {"txt": "Systematiskt fel", "ratt": true}, {"txt": "Slumpmässigt fel", "ratt": false, "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här är felet alltid lika stort åt samma håll."}]
+    "alternativ": [
+      {
+        "txt": "Avläsningsfel som varierar",
+        "ratt": false,
+        "kommentar": "Felet varierar inte. Vågen visar alltid 0,2 kg för mycket."
+      },
+      {
+        "txt": "Inget fel",
+        "ratt": false,
+        "kommentar": "Vågen visar fel värde, så det finns ett fel."
+      },
+      {
+        "txt": "Systematiskt fel",
+        "ratt": true
+      },
+      {
+        "txt": "Slumpmässigt fel",
+        "ratt": false,
+        "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här är felet alltid lika stort åt samma håll."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.532",
@@ -114765,7 +115381,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vid upprepade tidtagningar med stoppur varierar resultaten lite åt båda hållen. Vilken typ av fel är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slumpmässigt fel: varierar åt båda hållen</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slumpmässigt fel</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slumpmässigt fel: felet varierar åt båda hållen</p><p>Ibland trycker man lite för tidigt och ibland lite för sent.</p></li><li><p class=\"facit-rubrik\">Medelvärdet blir säkrare</p><p>Gör flera tidtagningar och beräkna medelvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Slumpmässigt fel</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -114776,7 +115392,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Blir tiderna för långa varje gång, eller ibland för korta och ibland för långa?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -114784,7 +115400,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Slumpmässigt fel", "ratt": true}, {"txt": "Urvalsfel", "ratt": false, "kommentar": "Urvalsfel handlar om vilka som undersöks, inte om tidtagning."}, {"txt": "Bortfall", "ratt": false, "kommentar": "Bortfall betyder att personer inte svarar, och det har inget med tidtagning att göra."}, {"txt": "Systematiskt fel", "ratt": false, "kommentar": "Ett systematiskt fel är alltid åt samma håll. Här varierar resultaten åt båda hållen."}]
+    "alternativ": [
+      {
+        "txt": "Slumpmässigt fel",
+        "ratt": true
+      },
+      {
+        "txt": "Urvalsfel",
+        "ratt": false,
+        "kommentar": "Urvalsfel handlar om vilka som undersöks, inte om tidtagning."
+      },
+      {
+        "txt": "Bortfall",
+        "ratt": false,
+        "kommentar": "Bortfall betyder att personer inte svarar, och det har inget med tidtagning att göra."
+      },
+      {
+        "txt": "Systematiskt fel",
+        "ratt": false,
+        "kommentar": "Ett systematiskt fel är alltid åt samma håll. Här varierar resultaten åt båda hållen."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.533",
@@ -114797,8 +115434,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hälften av de tillfrågade svarar inte på en enkät. Vad kallas det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bortfall: de som valts ut men inte svarar</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bortfall</p></div>",
+    "t": "<p>Ett företag ringer upp 500 slumpvis valda kunder för en kundundersökning, men hälften svarar inte i telefon. Vad kallas det?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bortfall: utvalda som inte svarar</p><div class=\"facit-matte\">\\[\\frac{500}{2}=250\\text{ kunder}\\]</div><p>250 kunder valdes ut men svarade inte.</p></li><li><p class=\"facit-rubrik\">Ett stort bortfall kan snedvrida resultatet</p><p>Kunder som har tid att svara i telefon kan tycka annorlunda än de som inte svarar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bortfall</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -114809,7 +115446,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Kunderna valdes ut. Vad hände sedan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -114817,7 +115454,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Korrelation", "ratt": false, "kommentar": "Korrelation beskriver samband mellan två variabler, inte personer som inte svarar."}, {"txt": "Kausalitet", "ratt": false, "kommentar": "Kausalitet betyder orsakssamband och beskriver inte att personer låter bli att svara."}, {"txt": "Mätfel", "ratt": false, "kommentar": "Mätfel betyder att ett värde blir fel, men här saknas svaren helt."}, {"txt": "Bortfall", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Korrelation",
+        "ratt": false,
+        "kommentar": "Korrelation beskriver samband mellan två variabler, inte personer som inte svarar."
+      },
+      {
+        "txt": "Kausalitet",
+        "ratt": false,
+        "kommentar": "Kausalitet betyder orsakssamband och beskriver inte att personer låter bli att svara."
+      },
+      {
+        "txt": "Mätfel",
+        "ratt": false,
+        "kommentar": "Mätfel betyder att ett värde blir fel, men här saknas svaren helt."
+      },
+      {
+        "txt": "Bortfall",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.534",
@@ -114831,7 +115489,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad är ett sätt att minska slumpmässiga fel i en mätning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Slumpmässiga fel tar delvis ut varandra när man beräknar medelvärdet av många mätningar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Göra flera mätningar och beräkna medelvärdet.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Slumpmässigt fel: felet varierar åt båda hållen</p><p>Vissa mätvärden blir lite för höga och andra lite för låga.</p></li><li><p class=\"facit-rubrik\">I medelvärdet tar felen delvis ut varandra</p><p>Ju fler mätningar, desto mindre påverkar slumpen medelvärdet. Ett systematiskt fel försvinner däremot inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Göra flera mätningar och beräkna medelvärdet</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -114842,7 +115500,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Ett slumpmässigt fel ger ibland för höga och ibland för låga värden. Vad händer då i ett medelvärde?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -114850,7 +115508,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Mäta en gång mycket noggrant", "ratt": false, "kommentar": "En enda mätning kan ändå råka bli för hög eller för låg. Flera mätningar jämnar ut slumpen."}, {"txt": "Avrunda resultatet", "ratt": false, "kommentar": "Avrundning gör inte mätningen säkrare."}, {"txt": "Byta enhet", "ratt": false, "kommentar": "Att byta enhet ändrar inte storleken på de slumpmässiga felen."}, {"txt": "Göra flera mätningar och beräkna medelvärdet", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Mäta en gång mycket noggrant",
+        "ratt": false,
+        "kommentar": "En enda mätning kan ändå råka bli för hög eller för låg. Flera mätningar jämnar ut slumpen."
+      },
+      {
+        "txt": "Avrunda resultatet",
+        "ratt": false,
+        "kommentar": "Avrundning gör inte mätningen säkrare."
+      },
+      {
+        "txt": "Byta enhet",
+        "ratt": false,
+        "kommentar": "Att byta enhet ändrar inte storleken på de slumpmässiga felen."
+      },
+      {
+        "txt": "Göra flera mätningar och beräkna medelvärdet",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.535",
@@ -114864,7 +115543,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kommun vill veta vad alla invånare tycker om kollektivtrafiken. Enkäten skickas bara ut via en app för resenärer. Vilken felkälla finns?</p>",
-    "s": "<div class=\"facit-v2\"><p>Undersökningen missar bland annat personer som inte använder appen. Deras åsikter kan skilja sig från appanvändarnas.</p><p><strong>Svar: Urvalet saknar de som inte reser kollektivt eller saknar appen.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enkäten når bara appens användare</p><p>Det är främst de som reser kollektivt ofta.</p></li><li><p class=\"facit-rubrik\">Övriga invånare kommer aldrig med</p><p>Invånare som har slutat åka kollektivt, kanske för att de är missnöjda, kan inte svara. Resultatet blir troligen för positivt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Urvalet saknar de som inte reser kollektivt eller saknar appen</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -114875,7 +115554,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Vilka invånare har inte appen?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -114883,7 +115562,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Urvalet saknar de som inte reser kollektivt eller saknar appen", "ratt": true}, {"txt": "Frågorna är ledande", "ratt": false, "kommentar": "Uppgiften säger inget om frågornas formulering. Problemet är vilka som får enkäten."}, {"txt": "Stickprovet är för slumpmässigt", "ratt": false, "kommentar": "Ett slumpmässigt urval är bra. Problemet är att bara appens användare får frågan."}, {"txt": "Mätinstrumentet är felkalibrerat", "ratt": false, "kommentar": "Ingen mätapparat används. Problemet är vilka som får enkäten."}]
+    "alternativ": [
+      {
+        "txt": "Urvalet saknar de som inte reser kollektivt eller saknar appen",
+        "ratt": true
+      },
+      {
+        "txt": "Frågorna är ledande",
+        "ratt": false,
+        "kommentar": "Uppgiften säger inget om frågornas formulering. Problemet är vilka som får enkäten."
+      },
+      {
+        "txt": "Stickprovet är för slumpmässigt",
+        "ratt": false,
+        "kommentar": "Ett slumpmässigt urval är bra. Problemet är att bara appens användare får frågan."
+      },
+      {
+        "txt": "Mätinstrumentet är felkalibrerat",
+        "ratt": false,
+        "kommentar": "Ingen mätapparat används. Problemet är vilka som får enkäten."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.536",
@@ -114897,7 +115597,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Varför kan ett stort bortfall göra resultatet missvisande?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om t.ex. missnöjda svarar oftare än nöjda blir resultatet skevt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De som inte svarar kan skilja sig systematiskt från dem som svarar.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De som svarar är ingen slumpmässig del</p><p>Det är ofta de som bryr sig mest om ämnet som svarar.</p></li><li><p class=\"facit-rubrik\">Resultatet blir skevt</p><p>Om missnöjda svarar oftare än nöjda ser missnöjet större ut än det är.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> De som inte svarar kan skilja sig systematiskt från dem som svarar</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -114909,7 +115609,7 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Är de som inte svarar en slumpmässig grupp?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -114917,7 +115617,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Bortfall påverkar aldrig resultatet", "ratt": false, "kommentar": "Bortfall kan påverka resultatet om de som inte svarar tycker annorlunda."}, {"txt": "De som inte svarar kan skilja sig systematiskt från dem som svarar", "ratt": true}, {"txt": "Stickprovet blir för stort", "ratt": false, "kommentar": "Bortfall gör stickprovet mindre, inte större."}, {"txt": "Medelvärdet kan inte beräknas", "ratt": false, "kommentar": "Medelvärdet kan beräknas av de svar som finns. Frågan är om det är representativt."}]
+    "alternativ": [
+      {
+        "txt": "Bortfall påverkar aldrig resultatet",
+        "ratt": false,
+        "kommentar": "Bortfall kan påverka resultatet om de som inte svarar tycker annorlunda."
+      },
+      {
+        "txt": "De som inte svarar kan skilja sig systematiskt från dem som svarar",
+        "ratt": true
+      },
+      {
+        "txt": "Stickprovet blir för stort",
+        "ratt": false,
+        "kommentar": "Bortfall gör stickprovet mindre, inte större."
+      },
+      {
+        "txt": "Medelvärdet kan inte beräknas",
+        "ratt": false,
+        "kommentar": "Medelvärdet kan beräknas av de svar som finns. Frågan är om det är representativt."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.537",
@@ -114931,7 +115652,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en intervju om alkoholvanor svarar många att de dricker mindre än de gör. Vad kallas denna felkälla?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Man svarar som man tror är socialt accepterat</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Social önskvärdhet</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alkoholvanor är ett känsligt ämne</p><p>I en intervju vill många ge en bra bild av sig själva.</p></li><li><p class=\"facit-rubrik\">Social önskvärdhet</p><p>Man svarar det som ser bra ut, så alkoholkonsumtionen blir för låg. En anonym enkät minskar problemet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Social önskvärdhet</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -114942,7 +115663,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Varför skulle man svara att man dricker mindre än man gör?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -114950,7 +115671,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Avrundning", "ratt": false, "kommentar": "Avrundning ger små fel åt båda hållen. Här underskattar många systematiskt."}, {"txt": "Slumpmässigt mätfel", "ratt": false, "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här svarar många för lågt med flit."}, {"txt": "Social önskvärdhet", "ratt": true}, {"txt": "Systematiskt urval", "ratt": false, "kommentar": "Systematiskt urval är en urvalsmetod. Här är problemet hur personerna svarar."}]
+    "alternativ": [
+      {
+        "txt": "Avrundning",
+        "ratt": false,
+        "kommentar": "Avrundning ger små fel åt båda hållen. Här underskattar många systematiskt."
+      },
+      {
+        "txt": "Slumpmässigt mätfel",
+        "ratt": false,
+        "kommentar": "Ett slumpmässigt fel varierar åt båda hållen. Här svarar många för lågt med flit."
+      },
+      {
+        "txt": "Social önskvärdhet",
+        "ratt": true
+      },
+      {
+        "txt": "Systematiskt urval",
+        "ratt": false,
+        "kommentar": "Systematiskt urval är en urvalsmetod. Här är problemet hur personerna svarar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.538",
@@ -114964,7 +115706,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En termometer har inte kalibrerats och visar 1,5 °C för lågt. Vad händer med medelvärdet av 20 mätningar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett systematiskt fel försvinner inte när man tar medelvärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det blir cirka 1,5 °C för lågt.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Systematiskt fel: felet går åt samma håll varje gång</p><p>Varje mätning blir 1,5 °C för låg.</p></li><li><p class=\"facit-rubrik\">Medelvärdet blir också 1,5 °C för lågt</p><p>Om alla värden är 1,5 °C för låga är medelvärdet lika mycket för lågt. Det hjälper inte att mäta fler gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det blir cirka 1,5 °C för lågt</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -114975,7 +115717,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Om alla 20 värden är 1,5 °C för låga, vad händer med medelvärdet?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -114983,7 +115725,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Det blir för högt", "ratt": false, "kommentar": "Termometern visar för lågt, så medelvärdet blir också för lågt."}, {"txt": "Det blir 30 °C för lågt", "ratt": false, "kommentar": "Felet adderas inte 20 gånger. Varje mätning är 1,5 °C för låg, och det blir även medelvärdet."}, {"txt": "Felet försvinner vid medelvärdesbildning", "ratt": false, "kommentar": "Ett systematiskt fel försvinner inte när man tar medelvärdet, eftersom alla mätningar är fel åt samma håll."}, {"txt": "Det blir cirka 1,5 °C för lågt", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Det blir för högt",
+        "ratt": false,
+        "kommentar": "Termometern visar för lågt, så medelvärdet blir också för lågt."
+      },
+      {
+        "txt": "Det blir 30 °C för lågt",
+        "ratt": false,
+        "kommentar": "Felet adderas inte 20 gånger. Varje mätning är 1,5 °C för låg, och det blir även medelvärdet."
+      },
+      {
+        "txt": "Felet försvinner vid medelvärdesbildning",
+        "ratt": false,
+        "kommentar": "Ett systematiskt fel försvinner inte när man tar medelvärdet, eftersom alla mätningar är fel åt samma håll."
+      },
+      {
+        "txt": "Det blir cirka 1,5 °C för lågt",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.539",
@@ -114998,7 +115761,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket av följande är ett exempel på ett avläsningsfel?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Avläsningsfel uppstår när mätvärdet läses av felaktigt, t.ex. när man ser skalan snett.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man läser av en skala snett och får fel värde.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avläsningsfel: värdet läses av fel</p><p>Om man tittar snett på skalan hamnar visaren mot fel streck.</p></li><li><p class=\"facit-rubrik\">De andra alternativen gäller enkäter</p><p>Bortfall, för litet urval och ledande frågor handlar om vilka som svarar och hur frågan ställs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Man läser av en skala snett och får fel värde</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -115009,7 +115772,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Vilket alternativ handlar om att läsa av ett mätinstrument?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -115017,7 +115780,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Man läser av en skala snett och får fel värde", "ratt": true}, {"txt": "Hälften av de tillfrågade svarar inte", "ratt": false, "kommentar": "Detta är bortfall i en undersökning, inte felavläsning av en skala."}, {"txt": "Urvalet är för litet", "ratt": false, "kommentar": "Ett för litet urval gäller vilka som undersöks, inte avläsningen."}, {"txt": "Frågan är ledande", "ratt": false, "kommentar": "En ledande fråga kan påverka svaren, men är inte ett avläsningsfel."}]
+    "alternativ": [
+      {
+        "txt": "Man läser av en skala snett och får fel värde",
+        "ratt": true
+      },
+      {
+        "txt": "Hälften av de tillfrågade svarar inte",
+        "ratt": false,
+        "kommentar": "Detta är bortfall i en undersökning, inte felavläsning av en skala."
+      },
+      {
+        "txt": "Urvalet är för litet",
+        "ratt": false,
+        "kommentar": "Ett för litet urval gäller vilka som undersöks, inte avläsningen."
+      },
+      {
+        "txt": "Frågan är ledande",
+        "ratt": false,
+        "kommentar": "En ledande fråga kan påverka svaren, men är inte ett avläsningsfel."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.540",
@@ -115031,7 +115815,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En undersökning om skärmtid görs i januari. Vilken felkälla kan finnas om man drar slutsatser om hela året?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vanor kan skilja sig mellan årstider</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tidpunkten är kanske inte representativ för hela året.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Januari är ingen typisk månad</p><p>På vintern är man mer inomhus, och under jullovet kan skärmtiden vara annorlunda.</p></li><li><p class=\"facit-rubrik\">Tidpunkten är inte representativ för hela året</p><p>Mät under flera månader och årstider.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Tidpunkten kanske inte är representativ</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -115042,7 +115826,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Är skärmtiden likadan i januari som i juli?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -115050,7 +115834,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Frågan är ledande", "ratt": false, "kommentar": "Uppgiften säger inget om hur frågorna är formulerade. Problemet är när undersökningen görs."}, {"txt": "Tidpunkten kanske inte är representativ", "ratt": true}, {"txt": "Det finns ingen felkälla", "ratt": false, "kommentar": "Skärmtiden kan skilja sig mellan årstiderna, så januari behöver inte vara representativ."}, {"txt": "Mätinstrumentet är felaktigt", "ratt": false, "kommentar": "Inget mätinstrument nämns. Problemet är att bara en månad undersöks."}]
+    "alternativ": [
+      {
+        "txt": "Frågan är ledande",
+        "ratt": false,
+        "kommentar": "Uppgiften säger inget om hur frågorna är formulerade. Problemet är när undersökningen görs."
+      },
+      {
+        "txt": "Tidpunkten kanske inte är representativ",
+        "ratt": true
+      },
+      {
+        "txt": "Det finns ingen felkälla",
+        "ratt": false,
+        "kommentar": "Skärmtiden kan skilja sig mellan årstiderna, så januari behöver inte vara representativ."
+      },
+      {
+        "txt": "Mätinstrumentet är felaktigt",
+        "ratt": false,
+        "kommentar": "Inget mätinstrument nämns. Problemet är att bara en månad undersöks."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.541",
@@ -115064,7 +115869,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två frågor i en enkät ger olika svar beroende på i vilken ordning de ställs. Vad visar det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tidigare frågor kan påverka hur man svarar på senare frågor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frågornas ordning kan vara en felkälla.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tidigare frågor påverkar senare svar</p><p>Om man först får frågor om höga matpriser svarar man kanske annorlunda på frågan om man är nöjd med sin ekonomi.</p></li><li><p class=\"facit-rubrik\">Frågornas ordning är en felkälla</p><p>Man kan ge frågorna i olika ordning till olika svarare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Frågornas ordning kan vara en felkälla</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -115075,7 +115880,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Kan en fråga få dig att tänka på ett visst sätt när du svarar på nästa?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -115083,7 +115888,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Enkäten har inget bortfall", "ratt": false, "kommentar": "Bortfall gäller personer som inte svarar, inte frågornas ordning."}, {"txt": "Stickprovet är representativt", "ratt": false, "kommentar": "Ett representativt stickprov hindrar inte att frågornas ordning påverkar svaren."}, {"txt": "Frågornas ordning kan vara en felkälla", "ratt": true}, {"txt": "Resultatet är säkert", "ratt": false, "kommentar": "När ordningen påverkar svaren är resultatet tvärtom osäkrare."}]
+    "alternativ": [
+      {
+        "txt": "Enkäten har inget bortfall",
+        "ratt": false,
+        "kommentar": "Bortfall gäller personer som inte svarar, inte frågornas ordning."
+      },
+      {
+        "txt": "Stickprovet är representativt",
+        "ratt": false,
+        "kommentar": "Ett representativt stickprov hindrar inte att frågornas ordning påverkar svaren."
+      },
+      {
+        "txt": "Frågornas ordning kan vara en felkälla",
+        "ratt": true
+      },
+      {
+        "txt": "Resultatet är säkert",
+        "ratt": false,
+        "kommentar": "När ordningen påverkar svaren är resultatet tvärtom osäkrare."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.542",
@@ -115097,7 +115923,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Varför är det viktigt att redovisa felkällor i en undersökning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kända felkällor hjälper läsaren att tolka resultatet rätt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Så att läsaren kan bedöma hur säkra slutsatserna är.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ingen undersökning är helt fri från fel</p><p>Bortfall, urvalsfel och mätfel finns nästan alltid i någon mån.</p></li><li><p class=\"facit-rubrik\">Läsaren kan bedöma hur säkra slutsatserna är</p><p>Ett resultat med kända och små felkällor går att lita mer på än ett där felkällorna är okända.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Så att läsaren kan bedöma hur säkra slutsatserna är</p></div>",
     "familj": "Felkällor i undersökningar",
     "geogebra": false,
     "miniräknare": true,
@@ -115109,7 +115935,7 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Fundera på om felet drar resultatet åt ett bestämt håll (systematiskt) eller varierar slumpmässigt.</p>",
+    "ledtrad": "<p>Vem har nytta av att veta vad som kan ha gått fel i undersökningen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -115117,7 +115943,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Felkällor i undersökningar och mätningar"
     ],
-    "alternativ": [{"txt": "Så att läsaren kan bedöma hur säkra slutsatserna är", "ratt": true}, {"txt": "Eftersom felkällor alltid gör resultatet oanvändbart", "ratt": false, "kommentar": "Felkällor gör inte resultatet oanvändbart. De visar hur försiktigt det ska tolkas."}, {"txt": "För att göra rapporten längre", "ratt": false, "kommentar": "Syftet är inte en längre rapport, utan att läsaren ska kunna bedöma hur säkra slutsatserna är."}, {"txt": "För att dölja svaga resultat", "ratt": false, "kommentar": "Att redovisa felkällor är att vara öppen, inte att dölja något."}]
+    "alternativ": [
+      {
+        "txt": "Så att läsaren kan bedöma hur säkra slutsatserna är",
+        "ratt": true
+      },
+      {
+        "txt": "Eftersom felkällor alltid gör resultatet oanvändbart",
+        "ratt": false,
+        "kommentar": "Felkällor gör inte resultatet oanvändbart. De visar hur försiktigt det ska tolkas."
+      },
+      {
+        "txt": "För att göra rapporten längre",
+        "ratt": false,
+        "kommentar": "Syftet är inte en längre rapport, utan att läsaren ska kunna bedöma hur säkra slutsatserna är."
+      },
+      {
+        "txt": "För att dölja svaga resultat",
+        "ratt": false,
+        "kommentar": "Att redovisa felkällor är att vara öppen, inte att dölja något."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.543",
@@ -115131,7 +115978,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad händer normalt med felmarginalen om stickprovet görs större?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett större stickprov ger säkrare skattningar och därmed mindre felmarginal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den blir mindre.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Större stickprov: mindre slumpvariation</p><p>Med fler svar varierar resultatet mindre från ett urval till ett annat.</p></li><li><p class=\"facit-rubrik\">Felmarginalen blir mindre men försvinner inte</p><p>Så länge bara ett urval undersöks finns en viss osäkerhet kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den blir mindre</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -115142,14 +115989,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Felmarginalen anger hur mycket resultatet kan skilja sig från det verkliga värdet på grund av slumpen i urvalet.</p>",
+    "ledtrad": "<p>Felmarginalen beror på slumpen i urvalet. Hur påverkas den av fler svar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Den blir större", "ratt": false, "kommentar": "Ett större stickprov ger mindre slumpvariation och därmed mindre felmarginal."}, {"txt": "Den blir oförändrad", "ratt": false, "kommentar": "Felmarginalen beror på stickprovets storlek, så den ändras när stickprovet blir större."}, {"txt": "Den blir mindre", "ratt": true}, {"txt": "Den försvinner helt", "ratt": false, "kommentar": "Felmarginalen blir mindre men försvinner inte, så länge man inte undersöker alla."}]
+    "alternativ": [
+      {
+        "txt": "Den blir större",
+        "ratt": false,
+        "kommentar": "Ett större stickprov ger mindre slumpvariation och därmed mindre felmarginal."
+      },
+      {
+        "txt": "Den blir oförändrad",
+        "ratt": false,
+        "kommentar": "Felmarginalen beror på stickprovets storlek, så den ändras när stickprovet blir större."
+      },
+      {
+        "txt": "Den blir mindre",
+        "ratt": true
+      },
+      {
+        "txt": "Den försvinner helt",
+        "ratt": false,
+        "kommentar": "Felmarginalen blir mindre men försvinner inte, så länge man inte undersöker alla."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.544",
@@ -115163,7 +116031,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två oberoende opinionsundersökningar med slumpmässiga urval visar 5,2 % respektive 4,8 % stöd för ett parti. Felmarginalen är ±1 procentenhet i båda. Vilken slutsats är rimlig?</p>",
-    "s": "<div class=\"facit-v2\"><p>Skillnaden är 0,4 procentenheter, vilket är litet i förhållande till undersökningarnas osäkerhet. Resultaten ger därför inte tillräckligt stöd för att partiets stöd har minskat.</p><p><strong>Svar: Förändringen är inte statistiskt säkerställd.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden är 0,4 procentenheter</p><div class=\"facit-matte\">\\[5{,}2-4{,}8=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Osäkerhetsintervall: resultatet ± felmarginalen</p><div class=\"facit-matte\">\\[\\begin{aligned}&5{,}2\\pm1:\\;4{,}2\\text{ till }6{,}2\\,\\%\\\\&4{,}8\\pm1:\\;3{,}8\\text{ till }5{,}8\\,\\%\\end{aligned}\\]</div><p>Intervallen överlappar nästan helt. Skillnaden är mycket mindre än felmarginalen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringen är inte statistiskt säkerställd</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -115174,14 +116042,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Felmarginalen anger hur mycket resultatet kan skilja sig från det verkliga värdet på grund av slumpen i urvalet.</p>",
+    "ledtrad": "<p>Hur stor är förändringen jämfört med felmarginalen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Undersökningarna är felaktiga", "ratt": false, "kommentar": "Båda resultaten kan stämma. Skillnaden ryms inom felmarginalerna."}, {"txt": "Förändringen är inte statistiskt säkerställd", "ratt": true}, {"txt": "Partiet har säkert tappat stöd", "ratt": false, "kommentar": "Skillnaden 0,4 procentenheter är mindre än felmarginalen, så den kan bero på slumpen."}, {"txt": "Partiet har tappat 0,4 % av väljarna", "ratt": false, "kommentar": "Skillnaden är 0,4 procentenheter, inte 0,4 %, och den kan dessutom bero på slumpen."}]
+    "alternativ": [
+      {
+        "txt": "Undersökningarna är felaktiga",
+        "ratt": false,
+        "kommentar": "Båda resultaten kan stämma. Skillnaden ryms inom felmarginalerna."
+      },
+      {
+        "txt": "Förändringen är inte statistiskt säkerställd",
+        "ratt": true
+      },
+      {
+        "txt": "Partiet har säkert tappat stöd",
+        "ratt": false,
+        "kommentar": "Skillnaden 0,4 procentenheter är mindre än felmarginalen, så den kan bero på slumpen."
+      },
+      {
+        "txt": "Partiet har tappat 0,4 % av väljarna",
+        "ratt": false,
+        "kommentar": "Skillnaden är 0,4 procentenheter, inte 0,4 %, och den kan dessutom bero på slumpen."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.545",
@@ -115195,7 +116084,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vad betyder det att en skillnad är statistiskt signifikant?</p>",
-    "s": "<div class=\"facit-v2\"><p>Om grupperna egentligen inte skiljer sig kan slumpen ändå ge olika resultat i ett urval. En statistiskt signifikant skillnad är tillräckligt svår att förklara på det sättet enligt den valda testnivån.</p><p>Det betyder inte automatiskt att skillnaden är stor eller viktig i praktiken.</p><p><strong>Svar: Att skillnaden är svår att förklara med enbart slumpvariation om grupperna egentligen inte skiljer sig.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utgå från att grupperna egentligen inte skiljer sig</p><p>Även då ger två urval nästan aldrig exakt samma resultat.</p></li><li><p class=\"facit-rubrik\">Statistiskt signifikant: skillnaden är svår att förklara med enbart slumpen</p><p>Gränsen bestäms av den valda signifikansnivån, ofta 5 %.</p></li><li><p class=\"facit-rubrik\">Signifikant betyder inte stor</p><p>En signifikant skillnad kan vara liten och oviktig i praktiken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att skillnaden är svår att förklara med enbart slumpvariation om grupperna egentligen inte skiljer sig</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -115206,14 +116095,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Felmarginalen anger hur mycket resultatet kan skilja sig från det verkliga värdet på grund av slumpen i urvalet.</p>",
+    "ledtrad": "<p>Tänk dig att grupperna egentligen är lika. Vilka skillnader kan slumpen då ge?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Att alla i populationen har undersökts", "ratt": false, "kommentar": "Signifikans gäller undersökningar med urval. Det betyder inte att alla har undersökts."}, {"txt": "Att den är exakt uppmätt", "ratt": false, "kommentar": "Signifikans betyder inte att något är exakt uppmätt, bara att slumpen knappast förklarar skillnaden."}, {"txt": "Att den är stor och viktig", "ratt": false, "kommentar": "En signifikant skillnad kan vara mycket liten. Signifikans säger inget om hur viktig den är."}, {"txt": "Att skillnaden är svår att förklara med enbart slumpvariation om grupperna egentligen inte skiljer sig", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Att alla i populationen har undersökts",
+        "ratt": false,
+        "kommentar": "Signifikans gäller undersökningar med urval. Det betyder inte att alla har undersökts."
+      },
+      {
+        "txt": "Att den är exakt uppmätt",
+        "ratt": false,
+        "kommentar": "Signifikans betyder inte att något är exakt uppmätt, bara att slumpen knappast förklarar skillnaden."
+      },
+      {
+        "txt": "Att den är stor och viktig",
+        "ratt": false,
+        "kommentar": "En signifikant skillnad kan vara mycket liten. Signifikans säger inget om hur viktig den är."
+      },
+      {
+        "txt": "Att skillnaden är svår att förklara med enbart slumpvariation om grupperna egentligen inte skiljer sig",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.546",
@@ -115227,7 +116137,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En undersökning anger en felmarginal. Vad beskriver den främst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Felmarginalen beskriver slumpmässig osäkerhet i urvalet, inte alla typer av fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Osäkerhet på grund av att bara ett urval har undersökts.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Felmarginalen gäller slumpen i urvalet</p><p>Ett annat slumpvis urval hade gett ett något annat resultat.</p></li><li><p class=\"facit-rubrik\">Andra fel ingår inte</p><p>Ledande frågor, bortfall och snedvridna urval syns inte i felmarginalen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Osäkerhet på grund av att bara ett urval har undersökts</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -115238,14 +116148,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Felmarginalen anger hur mycket resultatet kan skilja sig från det verkliga värdet på grund av slumpen i urvalet.</p>",
+    "ledtrad": "<p>Vilken osäkerhet uppstår bara för att man inte frågar alla?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Hur ledande frågorna var", "ratt": false, "kommentar": "Ledande frågor ger systematiska fel, och dem fångar felmarginalen inte."}, {"txt": "Hur gammal undersökningen är", "ratt": false, "kommentar": "Felmarginalen har inget med undersökningens ålder att göra."}, {"txt": "Osäkerhet på grund av att bara ett urval har undersökts", "ratt": true}, {"txt": "Hur många som vägrade svara", "ratt": false, "kommentar": "Bortfall ingår inte i felmarginalen. Den beskriver slumpen i urvalet."}]
+    "alternativ": [
+      {
+        "txt": "Hur ledande frågorna var",
+        "ratt": false,
+        "kommentar": "Ledande frågor ger systematiska fel, och dem fångar felmarginalen inte."
+      },
+      {
+        "txt": "Hur gammal undersökningen är",
+        "ratt": false,
+        "kommentar": "Felmarginalen har inget med undersökningens ålder att göra."
+      },
+      {
+        "txt": "Osäkerhet på grund av att bara ett urval har undersökts",
+        "ratt": true
+      },
+      {
+        "txt": "Hur många som vägrade svara",
+        "ratt": false,
+        "kommentar": "Bortfall ingår inte i felmarginalen. Den beskriver slumpen i urvalet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.547",
@@ -115259,7 +116190,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två oberoende undersökningar med slumpmässiga urval ur samma målgrupp visar 42 % respektive 49 % stöd för ett förslag. Felmarginalen är ±2 procentenheter i båda. Vilken slutsats är rimligast?</p>",
-    "s": "<div class=\"facit-v2\"><p>Osäkerhetsintervallen är 40–44 % och 47–51 %. Skillnaden är stor i förhållande till felmarginalerna och ger stöd för att andelarna skiljer sig. Det är ingen garanti: urvals- och mätfel kan fortfarande påverka resultatet.</p><p><strong>Svar: Skillnaden är troligen verklig.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Osäkerhetsintervall: resultatet ± felmarginalen</p><div class=\"facit-matte\">\\[\\begin{aligned}&42\\pm2:\\;40\\text{ till }44\\,\\%\\\\&49\\pm2:\\;47\\text{ till }51\\,\\%\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Intervallen överlappar inte</p><p>Skillnaden på 7 procentenheter är mycket större än felmarginalerna.</p></li><li><p class=\"facit-rubrik\">Troligen verklig, men inte garanterat</p><p>Felmarginalen tar inte med bortfall eller ledande frågor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden är troligen verklig</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -115270,14 +116201,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Felmarginalen anger hur mycket resultatet kan skilja sig från det verkliga värdet på grund av slumpen i urvalet.</p>",
+    "ledtrad": "<p>Skriv upp osäkerhetsintervallet för varje undersökning. Överlappar de?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Skillnaden beror säkert på slumpen", "ratt": false, "kommentar": "Skillnaden 7 procentenheter är mycket större än felmarginalerna, så den beror knappast på slumpen."}, {"txt": "Det går aldrig att jämföra undersökningar", "ratt": false, "kommentar": "Undersökningar med kända felmarginaler går att jämföra, och det är just det man gör här."}, {"txt": "Båda resultaten är felaktiga", "ratt": false, "kommentar": "Det finns inget som tyder på att resultaten är felaktiga. De skiljer sig bara åt."}, {"txt": "Skillnaden är troligen verklig", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Skillnaden beror säkert på slumpen",
+        "ratt": false,
+        "kommentar": "Skillnaden 7 procentenheter är mycket större än felmarginalerna, så den beror knappast på slumpen."
+      },
+      {
+        "txt": "Det går aldrig att jämföra undersökningar",
+        "ratt": false,
+        "kommentar": "Undersökningar med kända felmarginaler går att jämföra, och det är just det man gör här."
+      },
+      {
+        "txt": "Båda resultaten är felaktiga",
+        "ratt": false,
+        "kommentar": "Det finns inget som tyder på att resultaten är felaktiga. De skiljer sig bara åt."
+      },
+      {
+        "txt": "Skillnaden är troligen verklig",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.548",
@@ -115290,8 +116242,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Varför kan en statistiskt signifikant skillnad ändå vara oviktig i praktiken?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Med mycket stora stickprov kan även små skillnader bli signifikanta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden kan vara mycket liten, även om den är säkerställd.</p></div></div>",
+    "t": "<p>En undersökning med 40 000 elever visar att de som äter frukost i genomsnitt får 0,3 poäng mer på ett prov med 100 poäng. Skillnaden är statistiskt signifikant. Varför kan den ändå vara oviktig i praktiken?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">40 000 elever: liten slumpvariation</p><p>Därför kan även en mycket liten skillnad bli signifikant.</p></li><li><p class=\"facit-rubrik\">Signifikant betyder inte stor</p><p>0,3 poäng på ett prov med 100 poäng är en mycket liten skillnad. Den ändrar sällan ett betyg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skillnaden kan vara mycket liten, även om den är säkerställd</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -115303,14 +116255,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Felmarginalen anger hur mycket resultatet kan skilja sig från det verkliga värdet på grund av slumpen i urvalet.</p>",
+    "ledtrad": "<p>Hur stor är skillnaden, och vad betyder 0,3 poäng på ett prov?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
     ],
-    "alternativ": [{"txt": "Skillnaden kan vara mycket liten, även om den är säkerställd", "ratt": true}, {"txt": "Den kan inte vara oviktig", "ratt": false, "kommentar": "En signifikant skillnad kan vara oviktig om den är mycket liten."}, {"txt": "Signifikanta skillnader är alltid stora", "ratt": false, "kommentar": "Signifikans säger inte att skillnaden är stor. Med stort stickprov kan även små skillnader bli signifikanta."}, {"txt": "Signifikans betyder att resultatet är fel", "ratt": false, "kommentar": "Signifikans betyder inte att resultatet är fel, bara att slumpen knappast förklarar skillnaden."}]
+    "alternativ": [
+      {
+        "txt": "Skillnaden kan vara mycket liten, även om den är säkerställd",
+        "ratt": true
+      },
+      {
+        "txt": "Den kan inte vara oviktig",
+        "ratt": false,
+        "kommentar": "En signifikant skillnad kan vara oviktig om den är mycket liten."
+      },
+      {
+        "txt": "Signifikanta skillnader är alltid stora",
+        "ratt": false,
+        "kommentar": "Signifikans säger inte att skillnaden är stor. Med stort stickprov kan även små skillnader bli signifikanta."
+      },
+      {
+        "txt": "Signifikans betyder att resultatet är fel",
+        "ratt": false,
+        "kommentar": "Signifikans betyder inte att resultatet är fel, bara att slumpen knappast förklarar skillnaden."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.549",
@@ -115324,7 +116297,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En opinionsundersökning ger ett parti 34 % med felmarginalen ±2,5 procentenheter. Vilket är det lägsta värdet i osäkerhetsintervallet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Osäkerhetsintervall: resultatet ± felmarginalen</p><div class=\"facit-matte\">\\[34-2{,}5=31{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31,5 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägsta värdet: resultatet minus felmarginalen</p><div class=\"facit-matte\">\\[34-2{,}5=31{,}5\\]</div></li><li><p class=\"facit-rubrik\">Partiets stöd ligger troligen inom intervallet</p><p>Det lägsta rimliga värdet är 31,5 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31,5 %</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": false,
@@ -115337,13 +116310,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Osäkerhetsintervallet är resultatet minus felmarginalen till resultatet plus felmarginalen.</p>",
+    "ledtrad": "<p>Felmarginalen ±2,5 procentenheter betyder att det verkliga värdet troligen ligger högst 2,5 procentenheter från resultatet. Åt vilket håll ligger det lägsta värdet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.550",
@@ -115356,13 +116331,13 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En opinionsundersökning ger ett parti 34 % med felmarginalen ±2,5 procentenheter. Vilket är det högsta värdet i osäkerhetsintervallet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Osäkerhetsintervall: resultatet ± felmarginalen</p><div class=\"facit-matte\">\\[34+2{,}5=36{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36,5 %</p></div>",
+    "t": "<p>I en undersökning svarar 62 % av eleverna att de äter frukost varje dag. Felmarginalen är ±4 procentenheter. Vilket är det högsta värdet i osäkerhetsintervallet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högsta värdet: resultatet plus felmarginalen</p><div class=\"facit-matte\">\\[62+4=66\\]</div></li><li><p class=\"facit-rubrik\">Hela intervallet</p><p>Andelen ligger troligen mellan 58 % och 66 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 66 %</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 36.5,
+    "rättSvar": 66,
     "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
@@ -115370,13 +116345,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Osäkerhetsintervallet är resultatet minus felmarginalen till resultatet plus felmarginalen.</p>",
+    "ledtrad": "<p>Ska felmarginalen läggas till eller dras ifrån för att få det högsta värdet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.551",
@@ -115390,7 +116367,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en undersökning svarar 58 % ja, med felmarginalen ±3 procentenheter. Hur brett är osäkerhetsintervallet i procentenheter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Osäkerhetsintervall: resultatet ± felmarginalen</p><div class=\"facit-matte\">\\[(58+3)-(58-3)=61-55=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 procentenheter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Osäkerhetsintervall: resultatet ± felmarginalen</p><div class=\"facit-matte\">\\[\\begin{aligned}&58-3=55\\\\&58+3=61\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bredden: högsta minus lägsta värdet</p><div class=\"facit-matte\">\\[61-55=6\\]</div><p>Bredden är alltid två gånger felmarginalen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 procentenheter</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": false,
@@ -115403,13 +116380,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Osäkerhetsintervallet är resultatet minus felmarginalen till resultatet plus felmarginalen.</p>",
+    "ledtrad": "<p>Bestäm först intervallets lägsta och högsta värde.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "svarEnhet": "procentenheter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.552",
@@ -115423,7 +116402,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett resultat är 12 % med ett osäkerhetsintervall från 10,4 % till 13,6 %. Hur stor är felmarginalen i procentenheter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Osäkerhetsintervall: resultatet ± felmarginalen</p><div class=\"facit-matte\">\\[13{,}6-12=12-10{,}4=1{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,6 procentenheter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Felmarginalen: avståndet från resultatet till en gräns</p><div class=\"facit-matte\">\\[\\begin{aligned}&13{,}6-12=1{,}6\\\\&12-10{,}4=1{,}6\\end{aligned}\\]</div><p>Avståndet är lika stort åt båda hållen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,6 procentenheter</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": false,
@@ -115436,13 +116415,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Osäkerhetsintervallet är resultatet minus felmarginalen till resultatet plus felmarginalen.</p>",
+    "ledtrad": "<p>Hur långt är det från 12 % upp till 13,6 %?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "svarEnhet": "procentenheter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.553",
@@ -115456,7 +116437,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Felmarginalen är ungefär proportionell mot 1 delat med roten ur stickprovets storlek. Hur många gånger större måste stickprovet bli för att felmarginalen ska halveras?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Felmarginalen är proportionell mot \\(\\frac1{\\sqrt n}\\)</p><p>För att halvera \\(\\frac1{\\sqrt n}\\) måste \\(\\sqrt n\\) fördubblas.</p></li><li><p class=\"facit-rubrik\">\\(\\sqrt n\\) fördubblas när \\(n\\) blir fyra gånger större</p><div class=\"facit-matte\">\\[\\sqrt{4n}=2\\sqrt n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Felmarginalen är ungefär proportionell mot \\(\\frac{1}{\\sqrt n}\\)</p><p>För att felmarginalen ska halveras måste \\(\\sqrt n\\) bli dubbelt så stort.</p></li><li><p class=\"facit-rubrik\">\\(\\sqrt n\\) fördubblas när \\(n\\) blir fyra gånger så stort</p><div class=\"facit-matte\">\\[\\sqrt{4n}=\\sqrt4\\cdot\\sqrt n=2\\sqrt n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 gånger</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -115469,13 +116450,15 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Osäkerhetsintervallet är resultatet minus felmarginalen till resultatet plus felmarginalen.</p>",
+    "ledtrad": "<p>Vad måste hända med \\(\\sqrt n\\) för att \\(\\frac{1}{\\sqrt n}\\) ska halveras?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "svarEnhet": "gånger",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.554",
@@ -115490,7 +116473,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En undersökning med 1 000 personer har felmarginalen ±3 procentenheter. Felmarginalen är ungefär proportionell mot 1 delat med roten ur stickprovets storlek. Ungefär hur stor blir felmarginalen med 4 000 personer?</p>",
     "kgInstruktion": "Svara i procentenheter.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Jämför stickprovens storlek</strong></p><p>4 000 är fyra gånger så många som 1 000. Roten ur 4 är 2, så felmarginalen halveras.</p><div class=\"facit-matte\">\\[3/2=1{,}5\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 procentenheter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stickprovet blir fyra gånger så stort</p><div class=\"facit-matte\">\\[\\frac{4\\,000}{1\\,000}=4\\]</div></li><li><p class=\"facit-rubrik\">Felmarginalen är ungefär proportionell mot \\(\\frac{1}{\\sqrt n}\\)</p><p>\\(\\sqrt n\\) blir \\(\\sqrt4=2\\) gånger så stort, så felmarginalen halveras.</p></li><li><p class=\"facit-rubrik\">Halva felmarginalen</p><div class=\"facit-matte\">\\[\\frac{3}{2}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,5 procentenheter</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -115509,7 +116492,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "svarEnhet": "procentenheter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.555",
@@ -115524,7 +116509,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En undersökning visar 47 % med felmarginalen ±4 procentenheter. Kan man med säkerhet säga att mindre än hälften stöder förslaget?</p>",
     "kgInstruktion": "Svara ja eller nej.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Intervallet 43–51 % innehåller 50 %, så det är inte säkerställt att andelen är under hälften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Nej</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Osäkerhetsintervall: resultatet ± felmarginalen</p><div class=\"facit-matte\">\\[\\begin{aligned}&47-4=43\\\\&47+4=51\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Intervallet innehåller 50 %</p><p>Andelen kan alltså vara något över hälften. Det är inte säkert att mindre än hälften stöder förslaget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "geogebra": false,
     "miniräknare": true,
@@ -115537,13 +116522,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "kort_text",
-    "ledtrad": "<p>Osäkerhetsintervallet är resultatet minus felmarginalen till resultatet plus felmarginalen.</p>",
+    "ledtrad": "<p>Bestäm osäkerhetsintervallet. Ligger hela intervallet under 50 %?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Statistisk osäkerhet och signifikans"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "5.556",

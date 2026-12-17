@@ -17963,8 +17963,8 @@ window.BANK2 = [
     "niva": "E",
     "typ": "beräkna magnetfält kring rak strömledare",
     "poang": "(2/0/0)",
-    "t": "<p>En lång rak ledare leder strömmen 8 A. Bestäm magnetfältets storlek på avståndet 4 cm från ledaren.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För en lång rak ledare gäller</p><div class=\"facit-matte\">\\[B=\\mu_0 I/(2\\pi r)\\].</div></div></li><li><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot8}{2\\pi\\cdot0{,}04}=4\\cdot10^{-5}\\ \\mathrm T=40{,}00\\ \\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältet är cirka \\(40\\ \\mu\\mathrm T\\).</p></div>",
+    "t": "<p>Maja placerar en givare 4,0 cm från en lång rak ledare. Hur stort magnetfält ger ledaren vid givaren när strömmen är 8,0 A?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avståndet från ledaren</p><div class=\"facit-matte\">\\[r=4{,}0\\,\\mathrm{cm}=0{,}040\\,\\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Fältet från en lång rak ledare \\(B=\\frac{\\mu_0 I}{2\\pi r}\\)</p><div class=\"facit-matte\">\\[B=\\frac{2\\cdot10^{-7}\\cdot8{,}0}{0{,}040}\\,\\mathrm T\\]</div><div class=\"facit-matte\">\\[B=4{,}0\\cdot10^{-5}\\,\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 µT.</p></div>",
     "familj": "Magnetfält kring raka ledare",
     "familjNyckel": "magnetism__magnetfalt_kring_stromledare",
     "formaga": [
@@ -17976,14 +17976,16 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "µT",
-    "ledtrad": "<p>För en lång rak ledare gäller \\(B=\\mu_0 I/(2\\pi r)\\). Använd högerhandsregeln: tummen följer strömriktningen och de böjda fingrarna visar magnetfältets riktning runt ledaren.</p>",
+    "ledtrad": "<p>Mät avståndet från ledarens mitt och räkna om det till meter innan du sätter in värdena.</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Magnetfält kring strömledare"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "svarVardesiffror": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -17992,10 +17994,10 @@ window.BANK2 = [
     "kap": 3,
     "omr": "orsted",
     "niva": "E",
-    "typ": "beräkna magnetfält kring rak strömledare",
+    "typ": "jämföra magnetfält på två avstånd från samma ledare",
     "poang": "(2/0/0)",
-    "t": "<p>En lång rak ledare leder strömmen 25 A. Bestäm magnetfältets storlek på avståndet 10 cm från ledaren.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För en lång rak ledare gäller</p><div class=\"facit-matte\">\\[B=\\mu_0 I/(2\\pi r)\\].</div></div></li><li><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot25}{2\\pi\\cdot0{,}1}=5\\cdot10^{-5}\\ \\mathrm T=50{,}00\\ \\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältet är cirka \\(50\\ \\mu\\mathrm T\\).</p></div>",
+    "t": "<p>På avståndet 5,0 cm från en lång rak ledare är ledarens magnetfält 100 µT. Hur stort är det 10 cm från ledaren om strömmen är oförändrad?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet avtar med avståndet \\(B=\\frac{\\mu_0 I}{2\\pi r}\\)</p><p>Strömmen är konstant. När avståndet fördubblas halveras fältet.</p></li><li><p class=\"facit-rubrik\">Givaren flyttas från 5,0 cm till 10 cm</p><div class=\"facit-matte\">\\[B_2=100\\cdot\\frac{5{,}0}{10}\\,\\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50 µT.</p></div>",
     "familj": "Magnetfält kring raka ledare",
     "familjNyckel": "magnetism__magnetfalt_kring_stromledare",
     "formaga": [
@@ -18007,14 +18009,16 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "µT",
-    "ledtrad": "<p>För en lång rak ledare gäller \\(B=\\mu_0 I/(2\\pi r)\\). Använd högerhandsregeln: tummen följer strömriktningen och de böjda fingrarna visar magnetfältets riktning runt ledaren.</p>",
+    "ledtrad": "<p>Vilken storhet i uttrycket för magnetfältet ändras när du flyttar givaren?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Magnetfält kring strömledare"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "svarVardesiffror": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -18023,10 +18027,10 @@ window.BANK2 = [
     "kap": 3,
     "omr": "orsted",
     "niva": "E",
-    "typ": "beräkna magnetfält kring rak strömledare",
+    "typ": "beräkna magnetfält när strömmen ändras",
     "poang": "(2/0/0)",
-    "t": "<p>En lång rak ledare leder strömmen 15 A. Bestäm magnetfältets storlek på avståndet 3 cm från ledaren.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>För en lång rak ledare gäller</p><div class=\"facit-matte\">\\[B=\\mu_0 I/(2\\pi r)\\].</div></div></li><li><div class=\"facit-matte\">\\[B=\\frac{4\\pi\\cdot10^{-7}\\cdot15}{2\\pi\\cdot0{,}03}=0{,}0001\\ \\mathrm T=100{,}00\\ \\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fältet är cirka \\(100\\ \\mu\\mathrm T\\).</p></div>",
+    "t": "<p>En lång rak ledare ger ett magnetfält på 40 µT vid en givare när strömmen är 6,0 A. Strömmen ökas till 15 A. Hur stort blir ledarens magnetfält vid givaren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fältet är proportionellt mot strömmen \\(B=\\frac{\\mu_0 I}{2\\pi r}\\)</p><p>Givaren står kvar. Både strömmen och fältet ökar med samma faktor.</p></li><li><p class=\"facit-rubrik\">Strömmen ökar från 6,0 A till 15 A</p><div class=\"facit-matte\">\\[B_2=40\\cdot\\frac{15}{6{,}0}\\,\\mu\\mathrm T\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 µT.</p></div>",
     "familj": "Magnetfält kring raka ledare",
     "familjNyckel": "magnetism__magnetfalt_kring_stromledare",
     "formaga": [
@@ -18038,14 +18042,16 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "µT",
-    "ledtrad": "<p>För en lång rak ledare gäller \\(B=\\mu_0 I/(2\\pi r)\\). Använd högerhandsregeln: tummen följer strömriktningen och de böjda fingrarna visar magnetfältets riktning runt ledaren.</p>",
+    "ledtrad": "<p>Avståndet är konstant. Hur många gånger så stor blir strömmen?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Magnetfält kring strömledare"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "svarVardesiffror": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -18056,8 +18062,8 @@ window.BANK2 = [
     "niva": "C",
     "typ": "bestäm ström från magnetfält kring rak ledare",
     "poang": "(1/2/0)",
-    "t": "<p>Magnetfältet 5,0 cm från en lång rak ledare är 60 μT.</p><p>Bestäm strömmen i ledaren.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Lös ut strömmen ur</p><div class=\"facit-matte\">\\[B=\\mu_0I/(2\\pi r)\\].</div></div></li><li><div class=\"facit-matte\">\\[I=\\frac{2\\pi rB}{\\mu_0}=\\frac{2\\pi\\cdot0{,}050\\cdot60\\cdot10^{-6}}{4\\pi\\cdot10^{-7}}=15{,}00\\ \\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Strömmen är cirka \\(15\\ \\mathrm A\\).</p></div>",
+    "t": "<p>En tekniker mäter magnetfältet 5,0 cm från en lång rak ledare. Ledarens bidrag till fältet är 60 µT. Hur stor ström går genom ledaren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut strömmen ur \\(B=\\frac{\\mu_0 I}{2\\pi r}\\)</p><div class=\"facit-matte\">\\[I=\\frac{2\\pi rB}{\\mu_0}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in avståndet i meter och fältet i tesla</p><div class=\"facit-matte\">\\[I=\\frac{0{,}050\\cdot60\\cdot10^{-6}}{2\\cdot10^{-7}}\\,\\mathrm A\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 A.</p></div>",
     "familj": "Magnetfält kring raka ledare",
     "familjNyckel": "magnetism__magnetfalt_kring_stromledare",
     "formaga": [
@@ -18069,14 +18075,16 @@ window.BANK2 = [
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "A",
-    "ledtrad": "<p>Lös ut strömmen ur \\(B=\\mu_0I/(2\\pi r)\\). Använd högerhandsregeln: tummen följer strömriktningen och de böjda fingrarna visar magnetfältets riktning runt ledaren.</p>",
+    "ledtrad": "<p>Utgå från fältet kring en lång rak ledare. Vilken ström behövs för att skapa det uppmätta fältet?</p>",
     "omrTidigare": [
       "magnetism"
     ],
     "familjTidigare": [
       "Magnetfält kring strömledare"
     ],
-    "traningsniva": 2
+    "traningsniva": 2,
+    "svarVardesiffror": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,

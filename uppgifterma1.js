@@ -80814,13 +80814,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En 15 m lång stege når 12 m upp på en vägg. Hur långt från väggen står stegens fot?</p><span class=\"fig\"><svg width=\"380\" height=\"235\" viewBox=\"0 0 380 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"15 meter lång stege mot vägg, höjd 12 meter\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"45\" y1=\"185\" x2=\"335\" y2=\"185\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"300\" y1=\"45\" x2=\"300\" y2=\"185\" stroke=\"#2B2527\" stroke-width=\"3\"/><line x1=\"210.0\" y1=\"185\" x2=\"300\" y2=\"65.0\" stroke=\"#B43123\" stroke-width=\"4\"/><rect x=\"285\" y=\"170\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#2B2527\"/><text x=\"310\" y=\"125.0\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\">12 m</text><text x=\"227.2\" y=\"97.4\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\">15 m</text><text x=\"255.0\" y=\"208\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12\">x</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Välj hypotenusa och kateter</p><p>Väggen och marken bildar en rät vinkel. Stegen är hypotenusan, 15 m. Höjden 12 m och det sökta avståndet \\(x\\) är kateterna.</p></li><li><p class=\"facit-rubrik\">Använd Pythagoras sats</p><div class=\"facit-matte\">\\[x^2+12^2=15^2.\\]</div><div class=\"facit-matte\">\\[x^2=225-144=81.\\]</div></li><li><p class=\"facit-rubrik\">Ta den positiva roten</p><p>Avståndet är positivt:</p><div class=\"facit-matte\">\\[x=\\sqrt{81}=9\\,\\text{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stegens fot står \\(9\\,\\text{m}\\) från väggen.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen är hypotenusan</p><p>Väggen och marken bildar en rät vinkel. Höjden 12 m och avståndet x är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(x^2+12^2=15^2\\)</p><div class=\"facit-matte\">\\[x^2=225-144=81\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{81}=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9 m</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "9",
-    "tolerans": null,
+    "rättSvar": 9,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -80831,7 +80831,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.02",
@@ -81128,13 +81130,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En likbent triangel har sidlängderna 13 cm, 13 cm och 10 cm. Hur stor är triangelns area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Höjden delar basen i två delar på 5 cm.</p></li><li><p>\\(h=\\sqrt{13^2-5^2}=12\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Arean är 60 cm².</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Höjden delar basen mitt itu</p><p>Höjden från toppen delar triangeln i två rätvinkliga trianglar med hypotenusan 13 cm och kateten 5 cm.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(h^2+5^2=13^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&h^2=169-25=144\\\\&h=12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{10\\cdot12}{2}=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 cm²</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "60",
-    "tolerans": null,
+    "rättSvar": 60,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -81143,7 +81145,9 @@ window.BANKMA1 = [
     "ledtrad": "<p>Höjden från topphörnet delar basen 10 cm i två lika delar. Börja med att bestämma höjden i en av de rätvinkliga trianglarna.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.11",
@@ -81156,13 +81160,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rätvinklig triangel har hypotenusan 13 cm och ena kateten 5 cm. Hur lång är den andra kateten?</p><span class=\"fig\"><svg width=\"370\" height=\"230\" viewBox=\"0 0 370 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"368\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><path d=\"M65.0 185.0 L285.0 185.0 L285.0 93.3 Z\" fill=\"#F7F5F2\" stroke=\"#2B2527\" stroke-width=\"2\"/><rect x=\"270.0\" y=\"170.0\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#2B2527\"/><text x=\"175.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">x</text><text x=\"297.0\" y=\"139.2\" font-family=\"monospace\" font-size=\"12\">5 cm</text><text x=\"162.0\" y=\"115.2\" font-family=\"monospace\" font-size=\"12\">13 cm</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats för en katet: \\(a=\\sqrt{c^2-b^2}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{13^2-5^2}=\\sqrt{144}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan är känd: \\(x^2+5^2=13^2\\)</p><div class=\"facit-matte\">\\[x^2=169-25=144\\]</div></li><li><p class=\"facit-rubrik\">Kateten är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{144}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 cm</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "12",
-    "tolerans": null,
+    "rättSvar": 12,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -81173,7 +81177,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.12",
@@ -81186,13 +81192,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Kim går 30 m österut och sedan 40 m norrut. Hur mycket kortare hade vägen varit om Kim hade gått rakt från startpunkten till slutpunkten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den raka vägen blir hypotenusan i en rätvinklig triangel:</p></li><li><p>\\(d=\\sqrt{30^2+40^2}=50\\) m.</p></li><li><p>Den gångna vägen är \\(30+40=70\\) m, alltså är den raka vägen <strong>20 m kortare</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den raka vägen är hypotenusan</p><p>Österut och norrut bildar en rät vinkel.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=30^2+40^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d^2=900+1\\,600=2\\,500\\\\&d=50\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med den gångna vägen</p><div class=\"facit-matte\">\\[(30+40)-50=70-50=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den raka vägen är 20 m kortare.</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "20",
-    "tolerans": null,
+    "rättSvar": 20,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -81200,7 +81206,9 @@ window.BANKMA1 = [
     "ledtrad": "<p>Jämför två längder: den gångna vägen \\(30+40\\) och den direkta sträckan mellan start och mål.</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.13",
@@ -83359,13 +83367,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rätvinklig triangel har kateterna 8 cm och 15 cm. Bestäm hypotenusan.</p><span class=\"fig\"><svg width=\"370\" height=\"230\" viewBox=\"0 0 370 230\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"368\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><path d=\"M65.0 185.0 L129.0 185.0 L129.0 65.0 Z\" fill=\"#F7F5F2\" stroke=\"#2B2527\" stroke-width=\"2\"/><rect x=\"114.0\" y=\"170.0\" width=\"15\" height=\"15\" fill=\"none\" stroke=\"#2B2527\"/><text x=\"97.0\" y=\"207.0\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">8 cm</text><text x=\"141.0\" y=\"125.0\" font-family=\"monospace\" font-size=\"12\">15 cm</text><text x=\"89.0\" y=\"113.0\" font-family=\"monospace\" font-size=\"12\">c</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{8^2+15^2}=\\sqrt{289}=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kateterna är kända: \\(c^2=8^2+15^2\\)</p><div class=\"facit-matte\">\\[c^2=64+225=289\\]</div></li><li><p class=\"facit-rubrik\">Hypotenusan är den positiva roten</p><div class=\"facit-matte\">\\[c=\\sqrt{289}=17\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 cm</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "17",
-    "tolerans": null,
+    "rättSvar": 17,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -83376,7 +83384,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.72",
@@ -83389,13 +83399,13 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En låda har innermåtten 30 cm × 40 cm × 120 cm. Hur lång är den längsta raka stav som ryms i lådan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först är diagonalen i bottenytan \\(\\sqrt{30^2+40^2}=50\\) cm.</p></li><li><p>Den diagonalen och höjden 120 cm bildar en ny rätvinklig triangel: \\(\\sqrt{50^2+120^2}=130\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 130 cm.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen i botten: \\(d^2=30^2+40^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d^2=900+1\\,600=2\\,500\\\\&d=50\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bottendiagonalen och höjden är kateter</p><p>Den längsta staven går från ett bottenhörn till det motsatta takhörnet.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats igen: \\(D^2=50^2+120^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&D^2=2\\,500+14\\,400=16\\,900\\\\&D=130\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 130 cm</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 130,
-    "tolerans": 0,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -83404,7 +83414,9 @@ window.BANKMA1 = [
     "ledtrad": "<p>Bestäm först diagonalen i rektangeln 30×40. Den blir sedan en katet i en ny rätvinklig triangel.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.73",
@@ -83416,25 +83428,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rätvinklig triangel har kateterna 5 cm och 12 cm. Bestäm hypotenusan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{5^2+12^2}=\\sqrt{169}=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 cm</p></div>",
+    "t": "<p>En rätvinklig triangel har kateterna 12 cm och 35 cm. Bestäm hypotenusan.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kateterna är kända: \\(c^2=12^2+35^2\\)</p><div class=\"facit-matte\">\\[c^2=144+1\\,225=1\\,369\\]</div></li><li><p class=\"facit-rubrik\">Hypotenusan är den positiva roten</p><div class=\"facit-matte\">\\[c=\\sqrt{1\\,369}=37\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37 cm</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "13",
-    "tolerans": null,
+    "rättSvar": 37,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Här är båda kateterna kända. Skriv \\(c^2=5^2+12^2\\).</p>",
+    "ledtrad": "<p>Båda sidorna är kateter. Kvadrera dem och addera.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.74",
@@ -83446,7 +83460,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/2/2",
     "t": "<p>Den lilla cirkeln har medelpunkt \\(m\\) och radie \\(r\\). Punkten \\(M\\) ligger på den lilla cirkeln, och \\(P\\) är en annan punkt på den lilla cirkeln. Vinkeln \\(PmM\\) är rät. Den stora cirkeln har medelpunkt \\(M\\) och går genom \\(P\\).</p><span class=\"fig\"><svg width=\"390\" height=\"300\" viewBox=\"0 0 390 300\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"två cirklar och en rätvinklig triangel med kateter r och r\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"145\" cy=\"135\" r=\"50\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"2.5\"/>\n<circle cx=\"195\" cy=\"135\" r=\"70.71\" fill=\"none\" stroke=\"#B43123\" stroke-width=\"2.5\"/>\n<circle cx=\"145\" cy=\"135\" r=\"4\" fill=\"#2B2527\"/><text font-size=\"11.9\" x=\"128\" y=\"126\" font-family=\"monospace\">m</text>\n<circle cx=\"195\" cy=\"135\" r=\"4\" fill=\"#2B2527\"/><text font-size=\"11.9\" x=\"202\" y=\"126\" font-family=\"monospace\">M</text>\n<circle cx=\"145\" cy=\"185\" r=\"4\" fill=\"#2B2527\"/><text font-size=\"11.9\" x=\"128\" y=\"201\" font-family=\"monospace\">P</text>\n<line x1=\"145\" y1=\"135\" x2=\"195\" y2=\"135\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"145\" y1=\"135\" x2=\"145\" y2=\"185\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<line x1=\"145\" y1=\"185\" x2=\"195\" y2=\"135\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<rect x=\"145\" y=\"135\" width=\"14\" height=\"14\" fill=\"none\" stroke=\"#777\"/>\n<text font-size=\"11.9\" x=\"170.0\" y=\"125\" font-family=\"monospace\">r</text>\n<text font-size=\"11.9\" x=\"125\" y=\"160.0\" font-family=\"monospace\">r</text>\n</svg></span><p>Visa att den stora cirkelns area är dubbelt så stor som den lilla.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> \\(mM=r\\) och \\(mP=r\\).</p></li><li><div class=\"facit-berakning\"><p>I den rätvinkliga triangeln gäller därför</p><div class=\"facit-matte\">\\[MP=\\sqrt{r^2+r^2}=r\\sqrt2\\].</div></div></li><li><p>Den stora radien är alltså \\(r\\sqrt2\\).</p></li><li><p>Stor area: \\(\\pi(r\\sqrt2)^2=2\\pi r^2\\), medan den lilla är \\(\\pi r^2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Den stora arean är dubbelt så stor.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangeln \\(mPM\\) är rätvinklig med två kateter \\(r\\)</p><p>Både \\(mM\\) och \\(mP\\) är radier i den lilla cirkeln.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(MP^2=r^2+r^2\\)</p><div class=\"facit-matte\">\\[MP^2=2r^2\\]</div><p>\\(MP\\) är den stora cirkelns radie.</p></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi\\cdot\\text{radie}^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A_{\\text{stor}}=\\pi\\cdot MP^2=2\\pi r^2\\\\&A_{\\text{liten}}=\\pi r^2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den stora cirkelns area är \\(2\\pi r^2\\), dubbelt så stor som \\(\\pi r^2\\).</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -83461,7 +83475,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Triangeln \\(mPM\\) har två kateter som båda är \\(r\\). Vad blir \\(MP\\), som samtidigt är den stora cirkelns radie?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "spel": false
+    "spel": false,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.75",
@@ -83473,25 +83488,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En rätvinklig triangel har kateterna 9 cm och 12 cm. Bestäm hypotenusan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{9^2+12^2}=\\sqrt{225}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm</p></div>",
+    "t": "<p>Ett trekantigt segel har en rät vinkel. Sidorna vid den räta vinkeln är 9 dm och 12 dm. Hur lång är seglets tredje sida?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidorna vid den räta vinkeln är kateter: \\(c^2=9^2+12^2\\)</p><div class=\"facit-matte\">\\[c^2=81+144=225\\]</div></li><li><p class=\"facit-rubrik\">Hypotenusan är den positiva roten</p><div class=\"facit-matte\">\\[c=\\sqrt{225}=15\\]</div><p>Det är triangeln 3–4–5 förstorad tre gånger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 dm</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 15,
-    "tolerans": null,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Båda givna sidorna är kateter, så du söker hypotenusan.</p>",
+    "ledtrad": "<p>Sidorna vid den räta vinkeln är kateter. Den sökta sidan står mitt emot den räta vinkeln.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "dm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.76",
@@ -83504,13 +83521,13 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>En rätvinklig triangel har arean 84 cm². Den ena kateten är 12 cm lång. Hur lång är hypotenusan?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> \\[84=\\frac{12\\cdot b}{2}=6b\\Rightarrow b=14\\]</p></li><li><p>Kateterna är alltså 12 cm och 14 cm:</p></li><li><p>\\[c=\\sqrt{12^2+14^2}=\\sqrt{340}\\approx18{,}4\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar: hypotenusan är cirka 18,4 cm.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{a\\cdot b}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&84=\\frac{12\\cdot b}{2}=6b\\\\&b=14\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=12^2+14^2\\)</p><div class=\"facit-matte\">\\[c^2=144+196=340\\]</div></li><li><p class=\"facit-rubrik\">Hypotenusan är den positiva roten</p><div class=\"facit-matte\">\\[c=\\sqrt{340}\\approx18{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 18,4 cm</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "18.4",
-    "tolerans": 0.1,
+    "rättSvar": 18.439088914585774,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
@@ -83522,7 +83539,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.77",
@@ -83535,7 +83554,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "2/1/0",
     "t": "<p>a) En rätvinklig triangel har kateterna 7 cm och 24 cm. Hur lång är hypotenusan?<br>b) En rätvinklig triangel har hypotenusan 26 cm och en katet 10 cm. Hur lång är den andra kateten?<br>c) Kan en rätvinklig triangel ha sidorna 6 cm, 8 cm och 11 cm? Motivera ditt svar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sqrt{7^2+24^2}=\\sqrt{49+576}=\\sqrt{625}=\\)<strong>25 cm</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sqrt{26^2-10^2}=\\sqrt{676-100}=\\sqrt{576}=\\)<strong>24 cm</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nej.</strong> Om triangeln vore rätvinklig skulle \\(6^2+8^2=11^2\\) gälla, men \\(36+64=100\\) medan \\(11^2=121\\).</p></li><li><p>Eftersom \\(100\\ne121\\) är triangeln inte rätvinklig</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kateterna är kända: \\(c^2=7^2+24^2\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{49+576}=\\sqrt{625}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan är känd: \\(x^2+10^2=26^2\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{676-100}=\\sqrt{576}=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den längsta sidan, 11 cm, måste vara hypotenusan</p><div class=\"facit-matte\">\\[6^2+8^2=36+64=100\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(11^2\\)</p><div class=\"facit-matte\">\\[11^2=121\\ne100\\]</div><p>Pythagoras sats gäller inte, så triangeln är inte rätvinklig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div></div></div></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
@@ -83575,7 +83594,7 @@ window.BANKMA1 = [
       false,
       true
     ],
-    "ledtrad": "<p>I c ska den längsta sidan testas som möjlig hypotenusa. Jämför dess kvadrat med summan av de två andra sidornas kvadrater.</p>",
+    "ledtrad": "<p>Bestäm i varje del vilken sida som är hypotenusan, den längsta sidan.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -83584,20 +83603,20 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En rätvinklig triangel har kateterna 7 cm och 24 cm. Hur lång är hypotenusan?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sqrt{7^2+24^2}=\\sqrt{49+576}=\\sqrt{625}=\\)<strong>25 cm</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kateterna är kända: \\(c^2=7^2+24^2\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{49+576}=\\sqrt{625}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 cm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I c ska den längsta sidan testas som möjlig hypotenusa. Jämför dess kvadrat med summan av de två andra sidornas kvadrater.</p>",
+        "ledtrad": "<p>Båda sidorna är kateter. Kvadrera och addera.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En rätvinklig triangel har hypotenusan 26 cm och en katet 10 cm. Hur lång är den andra kateten?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sqrt{26^2-10^2}=\\sqrt{676-100}=\\sqrt{576}=\\)<strong>24 cm</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan är känd: \\(x^2+10^2=26^2\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{676-100}=\\sqrt{576}=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 cm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I c ska den längsta sidan testas som möjlig hypotenusa. Jämför dess kvadrat med summan av de två andra sidornas kvadrater.</p>",
+        "ledtrad": "<p>Vilken sida är hypotenusan? Subtrahera den kända katetens kvadrat.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
@@ -83605,17 +83624,18 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Kan en rätvinklig triangel ha sidorna 6 cm, 8 cm och 11 cm? Motivera ditt svar.</p>",
         "kgInstruktion": "Skriv ja eller nej i svarsrutan.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nej.</strong> Om triangeln vore rätvinklig skulle \\(6^2+8^2=11^2\\) gälla, men \\(36+64=100\\) medan \\(11^2=121\\).</p></li><li><p>Eftersom \\(100\\ne121\\) är triangeln inte rätvinklig</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den längsta sidan, 11 cm, måste vara hypotenusan</p><div class=\"facit-matte\">\\[6^2+8^2=36+64=100\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(11^2\\)</p><div class=\"facit-matte\">\\[11^2=121\\ne100\\]</div><p>Pythagoras sats gäller inte, så triangeln är inte rätvinklig.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I c ska den längsta sidan testas som möjlig hypotenusa. Jämför dess kvadrat med summan av de två andra sidornas kvadrater.</p>",
+        "ledtrad": "<p>Testa den längsta sidan som hypotenusa. Stämmer \\(a^2+b^2=c^2\\)?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.78",
@@ -83627,7 +83647,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En kub har kantlängden 4 cm. Bestäm kubens rymddiagonal exakt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Steg 1 – diagonalen i bottenytan.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Bottenytan är en kvadrat med sidan 4 cm.</p></li><li><p>Dess diagonal \\(d\\) uppfyller</p></li><li><p>\\[d=\\sqrt{4^2+4^2}=\\sqrt{32}.\\]</p></li></ol><p class=\"facit-svar\"><strong>Steg 2 – rymddiagonalen.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Bottendiagonalen, den lodräta kanten 4 cm och rymddiagonalen \\(D\\) bildar en ny rätvinklig triangel.</p></li><li><p>Den räta vinkeln sitter där bottendiagonalen möter den lodräta kanten.</p></li><li><p>\\[D=\\sqrt{d^2+4^2}=\\sqrt{32+16}=\\sqrt{48}.\\]</p></li><li><div class=\"facit-berakning\"><p>Förenkling:</p><div class=\"facit-matte\">\\[\\sqrt{48}=\\sqrt{16\\cdot3}=4\\sqrt3\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Rymddiagonalen är \\(4\\sqrt3\\) cm, alltså ungefär 6,9 cm.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontroll: \\((4\\sqrt3)^2=16\\cdot3=48\\) ✓</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen i bottenytan: \\(d^2=4^2+4^2\\)</p><div class=\"facit-matte\">\\[d^2=32\\]</div></li><li><p class=\"facit-rubrik\">Bottendiagonalen och en lodrät kant är kateter</p><p>Den räta vinkeln sitter där bottendiagonalen möter den lodräta kanten.</p></li><li><p class=\"facit-rubrik\">Rymddiagonalen: \\(D^2=d^2+4^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&D^2=32+16=48\\\\&D=\\sqrt{48}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Förenkla roten: \\(\\sqrt{48}=\\sqrt{16\\cdot3}\\)</p><div class=\"facit-matte\">\\[D=4\\sqrt3\\approx6{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\sqrt3\\) cm</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -83641,7 +83661,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Bestäm först diagonalen i en kvadratisk sidoyta. Använd sedan den diagonalen och en kubkant i en ny rätvinklig triangel.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.79",
@@ -83653,25 +83674,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En 10 m lång stege når 8 m upp på en vägg. Hur långt från väggen står stegens fot?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats för en katet: \\(a=\\sqrt{c^2-b^2}\\)</p><p>Stegen är hypotenusa.</p><div class=\"facit-matte\">\\[x=\\sqrt{10^2-8^2}=\\sqrt{36}=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 m</p></div>",
+    "t": "<p>En drake flyger i ett spänt snöre som är 65 m långt. Draken är rakt ovanför en punkt på marken 25 m från den som håller i snöret. Hur högt flyger draken? Räkna som om snöret hålls vid marken.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snöret är hypotenusan</p><p>Höjden och avståndet längs marken är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(h^2+25^2=65^2\\)</p><div class=\"facit-matte\">\\[h^2=4\\,225-625=3\\,600\\]</div></li><li><p class=\"facit-rubrik\">Höjden är den positiva roten</p><div class=\"facit-matte\">\\[h=\\sqrt{3\\,600}=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 m</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
-    "miniräknare": false,
+    "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "6",
-    "tolerans": null,
+    "rättSvar": 60,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Identifiera hypotenusan – sidan mitt emot den räta vinkeln. Använd sedan \\(a^2+b^2=c^2\\) och lös ut den sida som saknas.</p>",
+    "ledtrad": "<p>Det spända snöret är den längsta sidan. Vilka sidor är då kateter?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.80",
@@ -83684,7 +83707,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En rektangulär öppning är 82 cm bred och 46 cm hög. En tunn rak list är 93 cm lång. Ryms hela listen i öppningen om den läggs på snedden i öppningens plan? Motivera ditt svar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den största raka sträckan i öppningens plan är diagonalen: \\(\\sqrt{82^2+46^2}=\\sqrt{8840}\\approx94{,}0\\) cm.</p></li><li><p>Eftersom 93 cm &lt; 94,0 cm kan listen passera.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Ja, eftersom öppningens diagonal är längre än 93 cm.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den längsta raka sträckan i öppningen är diagonalen</p><p>Bredden och höjden är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=82^2+46^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d^2=6\\,724+2\\,116=8\\,840\\\\&d=\\sqrt{8\\,840}\\approx94{,}0\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med listen</p><p>93 cm är kortare än 94,0 cm, så listen ryms på snedden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, eftersom öppningens diagonal är cirka 94 cm, längre än 93 cm.</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -83700,7 +83723,28 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Ja, eftersom öppningens diagonal är längre än 93 cm.", "ratt": true}, {"txt": "Ja, eftersom 82+46 är större än 93.", "ratt": false, "kommentar": "Listen ligger längs diagonalen, inte längs två sidor."}, {"txt": "Nej, eftersom öppningens bredd är mindre än 93 cm.", "ratt": false, "kommentar": "Listen ligger på snedden, så det är diagonalen som avgör."}, {"txt": "Nej, eftersom öppningens diagonal är kortare än 93 cm.", "ratt": false, "kommentar": "Diagonalen är \\(\\sqrt{82^2+46^2}\\approx94{,}0\\) cm, alltså längre än 93 cm."}]
+    "alternativ": [
+      {
+        "txt": "Ja, eftersom öppningens diagonal är längre än 93 cm.",
+        "ratt": true
+      },
+      {
+        "txt": "Ja, eftersom 82+46 är större än 93.",
+        "ratt": false,
+        "kommentar": "Listen ligger längs diagonalen, inte längs två sidor."
+      },
+      {
+        "txt": "Nej, eftersom öppningens bredd är mindre än 93 cm.",
+        "ratt": false,
+        "kommentar": "Listen ligger på snedden, så det är diagonalen som avgör."
+      },
+      {
+        "txt": "Nej, eftersom öppningens diagonal är kortare än 93 cm.",
+        "ratt": false,
+        "kommentar": "Diagonalen är \\(\\sqrt{82^2+46^2}\\approx94{,}0\\) cm, alltså längre än 93 cm."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.81",
@@ -85352,13 +85396,13 @@ window.BANKMA1 = [
     "poang": "2/0/0",
     "t": "<p>En skärm är 48 cm bred och 27 cm hög. Hur lång är diagonalen?</p><span class=\"fig\"><svg width=\"380\" height=\"235\" viewBox=\"0 0 380 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"rektangel med diagonal\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"65\" y=\"55\" width=\"235\" height=\"125\" fill=\"#F7F5F2\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"65\" y1=\"180\" x2=\"300\" y2=\"55\" stroke=\"#B43123\" stroke-width=\"2.5\"/><text x=\"182\" y=\"202\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">48 cm</text><text x=\"315\" y=\"120\" font-family=\"monospace\" font-size=\"12\">27 cm</text><text x=\"173\" y=\"108\" font-family=\"monospace\" font-size=\"12\" fill=\"#B43123\">d</text></svg></span>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skärmens bredd och höjd är kateter i en rätvinklig triangel.</p></li><li><p>Diagonalen är hypotenusan:</p></li><li><p>\\(d=\\sqrt{48^2+27^2}=\\sqrt{3033}\\approx55{,}1\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 55,1 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan</p><p>Skärmens bredd och höjd är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=48^2+27^2\\)</p><div class=\"facit-matte\">\\[d^2=2\\,304+729=3\\,033\\]</div></li><li><p class=\"facit-rubrik\">Diagonalen är den positiva roten</p><div class=\"facit-matte\">\\[d=\\sqrt{3\\,033}\\approx55{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 55,1 cm</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "55.1",
-    "tolerans": 0.1,
+    "rättSvar": 55.072679252057455,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -85369,7 +85413,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.119",
@@ -85381,7 +85428,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En cirkel med radie \\(r\\) är inskriven i en kvadrat, och kvadraten är inskriven i en större cirkel.</p><span class=\"fig\"><svg width=\"360\" height=\"320\" viewBox=\"0 0 360 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"mindre cirkel i kvadrat som är inskriven i större cirkel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<circle cx=\"180\" cy=\"160\" r=\"110\" fill=\"#E9F1F7\" stroke=\"#315F91\" stroke-width=\"2\"/>\n<rect x=\"102.2\" y=\"82.2\" width=\"155.6\" height=\"155.6\" fill=\"none\" stroke=\"#777\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/>\n<circle cx=\"180\" cy=\"160\" r=\"77.8\" fill=\"#fff\" stroke=\"#B43123\" stroke-width=\"2\"/>\n<line x1=\"180\" y1=\"160\" x2=\"257.8\" y2=\"160\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<text x=\"218.9\" y=\"150\" font-family=\"monospace\" font-size=\"12\">r</text>\n</svg></span><p>Bestäm ett exakt uttryck för arean mellan den stora och den lilla cirkeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Kvadratens sida är \\(2r\\).</p></li><li><p>Diagonalen är \\(2r\\sqrt2\\), vilket är stora cirkelns diameter.</p></li><li><p>Stora radien är \\(r\\sqrt2\\).</p></li><li><p>Skillnaden är \\(\\pi( r\\sqrt2)^2-\\pi r^2=\\)<strong>\\(\\pi r^2\\)</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den lilla cirkelns diameter är kvadratens sida</p><div class=\"facit-matte\">\\[s=2r\\]</div></li><li><p class=\"facit-rubrik\">Kvadratens diagonal: \\(D^2=(2r)^2+(2r)^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&D^2=8r^2\\\\&D=2r\\sqrt2\\end{aligned}\\]</div><p>Diagonalen är den stora cirkelns diameter, så den stora radien är \\(r\\sqrt2\\).</p></li><li><p class=\"facit-rubrik\">Skillnaden mellan areorna: \\(\\pi R^2-\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\pi(r\\sqrt2)^2-\\pi r^2\\\\&=2\\pi r^2-\\pi r^2\\\\&=\\pi r^2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\pi r^2\\)</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
@@ -85396,7 +85443,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Den lilla cirkelns diameter är kvadratens sida. Kvadratens diagonal är samtidigt den stora cirkelns diameter.</p>",
     "traningsniva": 4,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.120",
@@ -85408,25 +85456,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En rektangel är 9 m lång och 12 m bred. Hur lång är diagonalen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rektangelns sidor är kateter i en rätvinklig triangel:</p></li><li><p>\\(d=\\sqrt{9^2+12^2}=\\sqrt{225}=15\\) m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 m.</p></div>",
+    "t": "<p>En rektangulär sporthall är 20 m bred och 48 m lång. Hur lång är diagonalen från ett hörn till det motsatta hörnet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen delar rektangeln i två rätvinkliga trianglar</p><p>Sidorna är kateter och diagonalen är hypotenusan.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=20^2+48^2\\)</p><div class=\"facit-matte\">\\[d^2=400+2\\,304=2\\,704\\]</div></li><li><p class=\"facit-rubrik\">Diagonalen är den positiva roten</p><div class=\"facit-matte\">\\[d=\\sqrt{2\\,704}=52\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52 m</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "15",
-    "tolerans": null,
+    "rättSvar": 52,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Rektangelns sidor 9 m och 12 m är kateter och diagonalen är hypotenusan.</p>",
+    "ledtrad": "<p>Hallens bredd och längd är kateter. Vilken sida är hypotenusan?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.121",
@@ -87479,17 +87529,17 @@ window.BANKMA1 = [
     "poang": "0/3/0",
     "t": "<p>En garderob är 232 cm hög och 60 cm djup. Den monteras liggande på rygg i ett rum med takhöjden 240 cm.</p><p>Hur lång är diagonalen på garderobens sidostycke? Går det att resa garderoben utan att den tar i taket?</p>",
     "kgInstruktion": "Avrunda diagonalens längd till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den största höjd som ett hörn behöver nå under uppresningen motsvarar garderobens diagonal:</p></li><li><p>\\(d=\\sqrt{232^2+60^2}\\approx239{,}6\\) cm.</p></li><li><p>Eftersom 239,6 cm är mindre än takhöjden 240 cm är uppresningen geometriskt möjlig, med mycket liten marginal.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Garderoben vrids runt ett hörn</p><p>Under uppresningen är det sidostyckets diagonal som når högst.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=232^2+60^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d^2=53\\,824+3\\,600=57\\,424\\\\&d\\approx239{,}6\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med takhöjden</p><p>239,6 cm är mindre än 240 cm, så garderoben går att resa. Marginalen är bara några millimeter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Diagonalen är cirka 239,6 cm. Ja, garderoben går att resa.</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      239.6,
+      239.63305281200255,
       "ja"
     ],
     "tolerans": [
-      0.1,
+      1e-09,
       null
     ],
     "självrättning": true,
@@ -87507,7 +87557,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Pythagoras sats i praktiska problem"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.166",
@@ -87939,7 +87990,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/3/0",
     "t": "<p>En kvadrat har diagonalen \\(d\\). Hur kan du uttrycka kvadratens area med hjälp av \\(d\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt kvadratens sida vara \\(s\\).</p></li><li><div class=\"facit-berakning\"><p>Pythagoras sats ger</p><div class=\"facit-matte\">\\[d^2=s^2+s^2=2s^2\\].</div></div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[s^2=d^2/2\\].</div></div></li><li><p>Eftersom kvadratens area är \\(s^2\\) får vi</p></li></ol><p class=\"facit-svar\"><strong>\\(A=\\frac{d^2}{2}\\).</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan, kateterna är sidan \\(s\\)</p><div class=\"facit-matte\">\\[d^2=s^2+s^2=2s^2\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(s^2\\)</p><div class=\"facit-matte\">\\[s^2=\\frac{d^2}{2}\\]</div></li><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\)</p><div class=\"facit-matte\">\\[A=\\frac{d^2}{2}\\]</div><p>Kontroll med sidan 1: \\(d^2=2\\), så \\(A=\\frac22=1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A=\\frac{d^2}{2}\\)</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
@@ -87957,7 +88008,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.176",
@@ -87970,13 +88022,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangulär gräsmatta är 18 m × 24 m. Hur lång är diagonalen?</p><span class=\"fig\"><svg width=\"380\" height=\"235\" viewBox=\"0 0 380 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"rektangel med diagonal\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><rect x=\"65\" y=\"55\" width=\"235\" height=\"125\" fill=\"#F7F5F2\" stroke=\"#2B2527\" stroke-width=\"2\"/><line x1=\"65\" y1=\"180\" x2=\"300\" y2=\"55\" stroke=\"#B43123\" stroke-width=\"2.5\"/><text x=\"182\" y=\"202\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"12\">24 m</text><text x=\"315\" y=\"120\" font-family=\"monospace\" font-size=\"12\">18 m</text><text x=\"173\" y=\"108\" font-family=\"monospace\" font-size=\"12\" fill=\"#B43123\">d</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{18^2+24^2}=\\sqrt{900}=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan</p><p>Gräsmattans sidor är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=18^2+24^2\\)</p><div class=\"facit-matte\">\\[d^2=324+576=900\\]</div></li><li><p class=\"facit-rubrik\">Diagonalen är den positiva roten</p><div class=\"facit-matte\">\\[d=\\sqrt{900}=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 m</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "30",
-    "tolerans": null,
+    "rättSvar": 30,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -87987,7 +88039,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.177",
@@ -88180,7 +88234,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>a) En kvadrat har sidan 5 cm. Hur lång är diagonalen? Ange det exakta värdet.<br>b) En likbent rätvinklig triangel har kateterna 6 cm. Hur lång är hypotenusan? Ange det exakta värdet.<br>c) Visa allmänt att diagonalen i en kvadrat med sidan \\(s\\) är \\(s\\sqrt2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sqrt{5^2+5^2}=\\sqrt{50}=\\)<strong>\\(5\\sqrt2\\) cm</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sqrt{6^2+6^2}=\\sqrt{72}=\\)<strong>\\(6\\sqrt2\\) cm</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Diagonalen delar kvadraten i två rätvinkliga trianglar med kateterna \\(s\\) och \\(s\\).<br>\\(d=\\sqrt{s^2+s^2}=\\sqrt{2s^2}=\\sqrt{s^2}\\cdot\\sqrt2=\\)<strong>\\(s\\sqrt2\\)</strong> (eftersom \\(s&gt;0\\))</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan: \\(d^2=5^2+5^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{50}=\\sqrt{25\\cdot2}=5\\sqrt2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\sqrt2\\) cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kateterna är 6 cm: \\(c^2=6^2+6^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&c=\\sqrt{72}=\\sqrt{36\\cdot2}=6\\sqrt2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\sqrt2\\) cm</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kateterna är \\(s\\) och \\(s\\): \\(d^2=s^2+s^2\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{2s^2}=\\sqrt{s^2}\\cdot\\sqrt2=s\\sqrt2\\]</div><p>\\(\\sqrt{s^2}=s\\) eftersom sidan \\(s\\) är positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d=s\\sqrt2\\)</p></div></div></div></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
@@ -88211,7 +88265,7 @@ window.BANKMA1 = [
       "uttryck",
       null
     ],
-    "ledtrad": "<p>I c gör du samma beräkning som i a och b, men med sidan \\(s\\) i stället för ett tal.</p>",
+    "ledtrad": "<p>Diagonalen i en kvadrat är hypotenusan i en likbent rätvinklig triangel.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -88220,37 +88274,38 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En kvadrat har sidan 5 cm. Hur lång är diagonalen? Ange det exakta värdet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sqrt{5^2+5^2}=\\sqrt{50}=\\)<strong>\\(5\\sqrt2\\) cm</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan: \\(d^2=5^2+5^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d=\\sqrt{50}=\\sqrt{25\\cdot2}=5\\sqrt2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\sqrt2\\) cm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I c gör du samma beräkning som i a och b, men med sidan \\(s\\) i stället för ett tal.</p>",
+        "ledtrad": "<p>Skriv 50 som en kvadrat gånger 2.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En likbent rätvinklig triangel har kateterna 6 cm. Hur lång är hypotenusan? Ange det exakta värdet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(\\sqrt{6^2+6^2}=\\sqrt{72}=\\)<strong>\\(6\\sqrt2\\) cm</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kateterna är 6 cm: \\(c^2=6^2+6^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&c=\\sqrt{72}=\\sqrt{36\\cdot2}=6\\sqrt2\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6\\sqrt2\\) cm</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I c gör du samma beräkning som i a och b, men med sidan \\(s\\) i stället för ett tal.</p>",
+        "ledtrad": "<p>Båda kateterna är lika långa. Skriv 72 som en kvadrat gånger 2.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Visa allmänt att diagonalen i en kvadrat med sidan \\(s\\) är \\(s\\sqrt2\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Diagonalen delar kvadraten i två rätvinkliga trianglar med kateterna \\(s\\) och \\(s\\).<br>\\(d=\\sqrt{s^2+s^2}=\\sqrt{2s^2}=\\sqrt{s^2}\\cdot\\sqrt2=\\)<strong>\\(s\\sqrt2\\)</strong> (eftersom \\(s&gt;0\\))</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kateterna är \\(s\\) och \\(s\\): \\(d^2=s^2+s^2\\)</p><div class=\"facit-matte\">\\[d=\\sqrt{2s^2}=\\sqrt{s^2}\\cdot\\sqrt2=s\\sqrt2\\]</div><p>\\(\\sqrt{s^2}=s\\) eftersom sidan \\(s\\) är positiv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d=s\\sqrt2\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I c gör du samma beräkning som i a och b, men med sidan \\(s\\) i stället för ett tal.</p>",
+        "ledtrad": "<p>Gör samma beräkning som i a och b, men med sidan \\(s\\).</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.184",
@@ -88760,27 +88815,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rätvinklig triangel har kateterna 6 cm och 8 cm. Bestäm hypotenusan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Pythagoras sats ger</p><div class=\"facit-matte\">\\[c^2=6^2+8^2=36+64=100\\].</div></div></li><li><div class=\"facit-berakning\"><p>Därför är</p><div class=\"facit-matte\">\\[c=\\sqrt{100}=10\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 cm.</p></div>",
+    "t": "<p>En rätvinklig triangel har kateterna 15 cm och 20 cm. Bestäm hypotenusan.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda kateterna är kända: \\(c^2=15^2+20^2\\)</p><div class=\"facit-matte\">\\[c^2=225+400=625\\]</div></li><li><p class=\"facit-rubrik\">Hypotenusan är den positiva roten</p><div class=\"facit-matte\">\\[c=\\sqrt{625}=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 cm</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 10,
-    "tolerans": null,
+    "rättSvar": 25,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>6 cm och 8 cm är kateterna. Sätt in dem i \\(c^2=6^2+8^2\\).</p>",
+    "ledtrad": "<p>15 cm och 20 cm är kateterna. Sätt in dem i \\(c^2=a^2+b^2\\).</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.198",
@@ -88792,27 +88848,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rätvinklig triangel har kateterna 20 cm och 21 cm. Bestäm hypotenusan.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Pythagoras sats ger</p><div class=\"facit-matte\">\\[c^2=20^2+21^2=400+441=841\\].</div></div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[c=\\sqrt{841}=29\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29 cm.</p></div>",
+    "t": "<p>En hyllkonsol är en rätvinklig triangel. Benet längs väggen är 20 cm och benet under hyllan är 21 cm. Hur lång är den sneda stöttan mellan benens ändar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Benen är kateter och stöttan hypotenusa: \\(c^2=20^2+21^2\\)</p><div class=\"facit-matte\">\\[c^2=400+441=841\\]</div></li><li><p class=\"facit-rubrik\">Hypotenusan är den positiva roten</p><div class=\"facit-matte\">\\[c=\\sqrt{841}=29\\]</div><p>Stöttan är längre än båda benen, som den ska vara.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29 cm</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 29,
-    "tolerans": null,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>20 cm och 21 cm är kateterna. Beräkna \\(\\sqrt{20^2+21^2}\\).</p>",
+    "ledtrad": "<p>Stöttan går mitt emot den räta vinkeln. Är den en katet eller hypotenusan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.199",
@@ -88824,8 +88881,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Har en triangel med sidlängderna 8 cm, 15 cm och 17 cm en rät vinkel?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den längsta sidan är 17.</p></li><li><p>\\(8^2+15^2=64+225=289=17^2\\), så omvändningen av Pythagoras sats visar att triangeln är rätvinklig.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Ja, eftersom \\(8^2+15^2=17^2\\).</strong></p></div>",
+    "t": "<p>Har en triangel med sidlängderna 16 cm, 30 cm och 34 cm en rät vinkel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den längsta sidan, 34 cm, testas som hypotenusa</p><div class=\"facit-matte\">\\[16^2+30^2=256+900=1\\,156\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(34^2\\)</p><div class=\"facit-matte\">\\[34^2=1\\,156\\]</div></li><li><p class=\"facit-rubrik\">Omvändningen av Pythagoras sats: \\(a^2+b^2=c^2\\) ger en rät vinkel</p><p>Summan av de korta sidornas kvadrater är lika med den längsta sidans kvadrat.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, eftersom \\(16^2+30^2=34^2\\).</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
@@ -88844,7 +88901,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
     ],
-    "alternativ": [{"txt": "Ja, eftersom \\(8+15=17\\).", "ratt": false, "kommentar": "Pythagoras sats gäller kvadraterna, inte sidorna."}, {"txt": "Ja, eftersom \\(8^2+15^2=17^2\\).", "ratt": true}, {"txt": "Nej, eftersom alla tre sidor är olika långa.", "ratt": false, "kommentar": "En rätvinklig triangel kan ha tre olika långa sidor."}, {"txt": "Nej, eftersom \\(8^2+15^2&gt;17^2\\).", "ratt": false, "kommentar": "8² + 15² = 64 + 225 = 289 = 17²."}]
+    "alternativ": [
+      {
+        "txt": "Ja, eftersom \\(16+30\\gt34\\).",
+        "ratt": false,
+        "kommentar": "Det visar bara att sidorna kan bilda en triangel. Pythagoras sats gäller kvadraterna."
+      },
+      {
+        "txt": "Ja, eftersom \\(16^2+30^2=34^2\\).",
+        "ratt": true
+      },
+      {
+        "txt": "Nej, eftersom alla tre sidor är olika långa.",
+        "ratt": false,
+        "kommentar": "En rätvinklig triangel kan ha tre olika långa sidor."
+      },
+      {
+        "txt": "Nej, eftersom \\(16^2+30^2\\gt34^2\\).",
+        "ratt": false,
+        "kommentar": "16² + 30² = 256 + 900 = 1 156 = 34²."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.200",
@@ -88856,27 +88934,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rätvinklig triangel har hypotenusan 20 cm och en katet 12 cm. Bestäm den andra kateten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats för en katet: \\(a=\\sqrt{c^2-b^2}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{20^2-12^2}=\\sqrt{256}=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 cm</p></div>",
+    "t": "<p>En rektangulär grind är 12 dm hög. En diagonal ribba från ett hörn till det motsatta hörnet är 20 dm. Hur bred är grinden?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ribban är hypotenusan: \\(x^2+12^2=20^2\\)</p><div class=\"facit-matte\">\\[x^2=400-144=256\\]</div></li><li><p class=\"facit-rubrik\">Bredden är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{256}=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 dm</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 16,
-    "tolerans": null,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm",
-    "ledtrad": "<p>20 cm är hypotenusan, så den ska stå ensam på höger sida i \\(a^2+b^2=c^2\\).</p>",
+    "svarEnhet": "dm",
+    "ledtrad": "<p>Den diagonala ribban är hypotenusan, och höjden är en katet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.201",
@@ -88889,26 +88968,27 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En rektangels diagonal är 13 cm och en av sidorna är 5 cm. Hur stor är rektangelns area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den andra sidan är \\(\\sqrt{13^2-5^2}=12\\) cm.</p></li><li><p>Arean blir \\(5\\cdot12=60\\) cm².</p></li></ol><p class=\"facit-svar\"><strong>Svar: 60 cm².</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan: \\(x^2+5^2=13^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2=169-25=144\\\\&x=12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[A=5\\cdot12=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 cm²</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 60,
-    "tolerans": null,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm",
+    "svarEnhet": "cm²",
     "ledtrad": "<p>Bestäm först den saknade sidan med Pythagoras sats. Arean kräver sedan ytterligare ett steg.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.202",
@@ -88921,7 +89001,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En rätvinklig triangel har hypotenusan 17 cm och en katet som är 8 cm lång. Ali vill räkna ut den andra katetens längd och skriver \\(x=\\sqrt{17^2+8^2}\\). Vad är fel i hans beräkning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Pythagoras ger \\(x^2+8^2=17^2\\), alltså \\(x^2=17^2-8^2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar: När en katet söks ska den kända katetens kvadrat subtraheras från hypotenusans kvadrat.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv Pythagoras sats med hypotenusan 17 cm ensam: \\(x^2+8^2=17^2\\)</p><div class=\"facit-matte\">\\[x^2=17^2-8^2=289-64=225\\]</div></li><li><p class=\"facit-rubrik\">Alis fel</p><p>Ali adderade kvadraterna. Då blir \\(x=\\sqrt{353}\\approx18{,}8\\) cm, längre än hypotenusan, och det går inte. Rätt är \\(x=\\sqrt{225}=15\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den kända katetens kvadrat ska subtraheras från hypotenusans kvadrat.</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
@@ -88940,7 +89020,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
     ],
-    "alternativ": [{"txt": "17 cm kan inte vara hypotenusa eftersom 17 är större än 8.", "ratt": false, "kommentar": "Hypotenusan är den längsta sidan, så 17 cm kan vara hypotenusa."}, {"txt": "Kvadratroten får inte användas i Pythagoras sats.", "ratt": false, "kommentar": "Kvadratroten behövs för att få längden."}, {"txt": "När en katet söks ska den kända katetens kvadrat subtraheras från hypotenusans kvadrat.", "ratt": true}, {"txt": "Det finns inget fel i elevens uppställning.", "ratt": false, "kommentar": "Med plus blir kateten längre än hypotenusan, och det går inte."}]
+    "alternativ": [
+      {
+        "txt": "17 cm kan inte vara hypotenusa eftersom 17 är större än 8.",
+        "ratt": false,
+        "kommentar": "Hypotenusan är den längsta sidan, så 17 cm kan vara hypotenusa."
+      },
+      {
+        "txt": "Kvadratroten får inte användas i Pythagoras sats.",
+        "ratt": false,
+        "kommentar": "Kvadratroten behövs för att få längden."
+      },
+      {
+        "txt": "När en katet söks ska den kända katetens kvadrat subtraheras från hypotenusans kvadrat.",
+        "ratt": true
+      },
+      {
+        "txt": "Det finns inget fel i elevens uppställning.",
+        "ratt": false,
+        "kommentar": "Med plus blir kateten längre än hypotenusan, och det går inte."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.203",
@@ -88952,27 +89053,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rätvinklig triangel har hypotenusan 25 cm och en katet 7 cm. Bestäm den andra kateten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt den okända kateten vara \\(x\\).</p></li><li><p>Då \\(x^2+7^2=25^2\\), så \\(x^2=625-49=576\\) och \\(x=24\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 cm.</p></div>",
+    "t": "<p>En rätvinklig triangel har hypotenusan 50 cm och en katet 14 cm. Bestäm den andra kateten.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan är känd: \\(x^2+14^2=50^2\\)</p><div class=\"facit-matte\">\\[x^2=2\\,500-196=2\\,304\\]</div></li><li><p class=\"facit-rubrik\">Kateten är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{2\\,304}=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 cm</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 24,
-    "tolerans": null,
+    "rättSvar": 48,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "cm",
-    "ledtrad": "<p>25 cm är hypotenusan. Börja med \\(x^2+7^2=25^2\\).</p>",
+    "ledtrad": "<p>50 cm är hypotenusan. Börja med \\(x^2+14^2=50^2\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.204",
@@ -88984,27 +89086,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rätvinklig triangel har hypotenusan 10 cm och en katet 6 cm. Bestäm den andra kateten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt den okända kateten vara \\(x\\).</p></li><li><p>Då \\(x^2+6^2=10^2\\), så \\(x^2=64\\) och \\(x=8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 cm.</p></div>",
+    "t": "<p>En 10 m lång lina går från toppen av en 6 m hög lodrät stolpe till ett fäste i marken. Hur långt från stolpens fot sitter fästet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linan är hypotenusan: \\(x^2+6^2=10^2\\)</p><div class=\"facit-matte\">\\[x^2=100-36=64\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{64}=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 m</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
     "rättSvar": 8,
-    "tolerans": null,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "svarEnhet": "cm",
-    "ledtrad": "<p>10 cm är hypotenusan. Börja med \\(x^2+6^2=10^2\\).</p>",
+    "svarEnhet": "m",
+    "ledtrad": "<p>Linan är hypotenusan. Stolpen och marken är kateter.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.205",
@@ -89017,13 +89120,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En rektangels diagonal är 15 cm och en av sidorna är 9 cm. Hur stor är rektangelns omkrets?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den andra sidan är \\(\\sqrt{15^2-9^2}=12\\) cm.</p></li><li><p>Omkretsen blir \\(2(9+12)=42\\) cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 42 cm.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan: \\(x^2+9^2=15^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2=225-81=144\\\\&x=12\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Rektangelns omkrets: \\(O=2b+2h\\)</p><div class=\"facit-matte\">\\[O=2\\cdot9+2\\cdot12=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 42 cm</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 42,
-    "tolerans": 0.06,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -89033,7 +89136,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Diagonalen och en sida ger den andra sidan med Pythagoras sats. Glöm sedan inte att en rektangel har två av varje sida.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.206",
@@ -89046,13 +89150,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En stege lutar mot en vägg och når 3,2 m upp. Stegens fot står 2,4 m från väggen. Hur lång är stegen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Stegen är hypotenusan.</p></li><li><p>Med Pythagoras sats:</p><div class=\"facit-matte\">\\[L=\\sqrt{2{,}4^2+3{,}2^2}=\\sqrt{16}=4\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen är hypotenusan</p><p>Avståndet från väggen och höjden är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(L^2=2{,}4^2+3{,}2^2\\)</p><div class=\"facit-matte\">\\[L^2=5{,}76+10{,}24=16\\]</div></li><li><p class=\"facit-rubrik\">Längden är den positiva roten</p><div class=\"facit-matte\">\\[L=\\sqrt{16}=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 m</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 4,
-    "tolerans": 0.06,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -89062,7 +89166,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Avståndet från väggen och höjden är kateter; stegen är hypotenusan.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.207",
@@ -89076,13 +89181,13 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En kvadrat har sidan 7 cm. Hur lång är diagonalen?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kvadratens diagonal är hypotenusan i en rätvinklig triangel med kateter 7 cm:</p><div class=\"facit-matte\">\\[d=\\sqrt{7^2+7^2}=7\\sqrt2\\approx9{,}9\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,9 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen delar kvadraten i två rätvinkliga trianglar</p><p>Båda kateterna är 7 cm.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=7^2+7^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&d^2=98\\\\&d=\\sqrt{98}=7\\sqrt2\\approx9{,}9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 9,9 cm</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 9.9,
-    "tolerans": 0.06,
+    "rättSvar": 9.899494936611665,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -89092,7 +89197,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Diagonalen delar kvadraten i två rätvinkliga trianglar med kateter 7 cm och 7 cm.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.208",
@@ -89106,13 +89212,13 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En rätvinklig triangel har hypotenusan 14 cm och en katet som är 9 cm lång. Hur lång är den andra kateten?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den okända kateten \\(x\\) uppfyller \\(x^2+9^2=14^2\\).</p></li><li><div class=\"facit-berakning\"><p>Därför</p><div class=\"facit-matte\">\\[x=\\sqrt{196-81}=\\sqrt{115}\\approx10{,}7\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,7 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan är känd: \\(x^2+9^2=14^2\\)</p><div class=\"facit-matte\">\\[x^2=196-81=115\\]</div></li><li><p class=\"facit-rubrik\">Kateten är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{115}\\approx10{,}7\\]</div><p>Rimlighet: kateten är kortare än hypotenusan 14 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 10,7 cm</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 10.7,
-    "tolerans": 0.06,
+    "rättSvar": 10.723805294763608,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -89122,7 +89228,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>14 cm är hypotenusan. Subtrahera \\(9^2\\) från \\(14^2\\) innan du tar kvadratroten.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.209",
@@ -90128,7 +90235,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Plåt A är 9 dm bred och 12 dm lång. Plåt B är 10 dm bred och 11 dm lång. Båda är rektangulära.</p><p>a) Vilken plåt har längst diagonal?<br>b) Hur stor är skillnaden mellan diagonalernas längder?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A-plåtens diagonal är \\(\\sqrt{9^2+12^2}=15\\) dm.</p></li><li><p>B-plåtens diagonal är \\(\\sqrt{10^2+11^2}=\\sqrt{221}\\approx14{,}9\\) dm.</p></li><li><p>Skillnaden är cirka \\(15-14{,}866\\approx0{,}1\\) dm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) A &nbsp; b) 0,1 dm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plåt A: \\(d_A^2=9^2+12^2\\)</p><div class=\"facit-matte\">\\[d_A=\\sqrt{81+144}=\\sqrt{225}=15\\]</div></li><li><p class=\"facit-rubrik\">Plåt B: \\(d_B^2=10^2+11^2\\)</p><div class=\"facit-matte\">\\[d_B=\\sqrt{100+121}=\\sqrt{221}\\approx14{,}87\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>15 dm är längre än 14,87 dm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Plåt A</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda diagonalerna med Pythagoras sats</p><div class=\"facit-matte\">\\[\\begin{aligned}&d_A=\\sqrt{9^2+12^2}=15\\\\&d_B=\\sqrt{10^2+11^2}\\approx14{,}87\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[15-14{,}87\\approx0{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,1 dm</p></div></div></div></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
@@ -90164,10 +90271,10 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Plåt A är 9 dm bred och 12 dm lång. Plåt B är 10 dm bred och 11 dm lång. Båda är rektangulära.</p><p>Vilken plåt har längst diagonal?</p>",
         "kgInstruktion": "Skriv A eller B.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A &nbsp;</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plåt A: \\(d_A^2=9^2+12^2\\)</p><div class=\"facit-matte\">\\[d_A=\\sqrt{81+144}=\\sqrt{225}=15\\]</div></li><li><p class=\"facit-rubrik\">Plåt B: \\(d_B^2=10^2+11^2\\)</p><div class=\"facit-matte\">\\[d_B=\\sqrt{100+121}=\\sqrt{221}\\approx14{,}87\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>15 dm är längre än 14,87 dm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Plåt A</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna båda diagonalerna med samma metod innan du jämför.</p>",
+        "ledtrad": "<p>Beräkna båda diagonalerna med Pythagoras sats innan du jämför.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
@@ -90175,17 +90282,18 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Plåt A är 9 dm bred och 12 dm lång. Plåt B är 10 dm bred och 11 dm lång. Båda är rektangulära.</p><p>Hur stor är skillnaden mellan diagonalernas längder?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,1 dm.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda diagonalerna med Pythagoras sats</p><div class=\"facit-matte\">\\[\\begin{aligned}&d_A=\\sqrt{9^2+12^2}=15\\\\&d_B=\\sqrt{10^2+11^2}\\approx14{,}87\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden</p><div class=\"facit-matte\">\\[15-14{,}87\\approx0{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 0,1 dm</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Beräkna båda diagonalerna med samma metod innan du jämför.</p>",
+        "ledtrad": "<p>Beräkna båda diagonalerna och subtrahera.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.402",
@@ -90199,7 +90307,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket påstående visar att en triangel med sidorna 7 cm, 24 cm och 25 cm är rätvinklig?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats omvänd: om \\(a^2+b^2=c^2\\) är triangeln rätvinklig</p><div class=\"facit-matte\">\\[7^2+24^2=49+576=625=25^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7^2+24^2=25^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den längsta sidan, 25 cm, testas som hypotenusa</p><div class=\"facit-matte\">\\[7^2+24^2=49+576=625\\]</div></li><li><p class=\"facit-rubrik\">Omvändningen av Pythagoras sats: \\(a^2+b^2=c^2\\) ger en rät vinkel</p><div class=\"facit-matte\">\\[25^2=625\\]</div><p>Summan av 7 och 24 eller skillnaden mellan sidorna säger inget om vinkeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7^2+24^2=25^2\\)</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
@@ -90217,7 +90325,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
     ],
-    "alternativ": [{"txt": "\\(7+24&gt;25\\)", "ratt": false, "kommentar": "Olikheten visar bara att sidorna kan bilda en triangel, inte att den är rätvinklig."}, {"txt": "\\(7^2+24^2=25^2\\)", "ratt": true}, {"txt": "\\(7+24=31\\)", "ratt": false, "kommentar": "Summan 31 visar inte att Pythagoras sats gäller."}, {"txt": "\\(25-24=1\\)", "ratt": false, "kommentar": "Skillnaden 1 mellan två sidor visar inte att Pythagoras sats gäller."}]
+    "alternativ": [
+      {
+        "txt": "\\(7+24&gt;25\\)",
+        "ratt": false,
+        "kommentar": "Olikheten visar bara att sidorna kan bilda en triangel, inte att den är rätvinklig."
+      },
+      {
+        "txt": "\\(7^2+24^2=25^2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(7+24=31\\)",
+        "ratt": false,
+        "kommentar": "Summan 31 visar inte att Pythagoras sats gäller."
+      },
+      {
+        "txt": "\\(25-24=1\\)",
+        "ratt": false,
+        "kommentar": "Skillnaden 1 mellan två sidor visar inte att Pythagoras sats gäller."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.403",
@@ -90229,26 +90358,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En rätvinklig triangel har hypotenusan 17 cm och en katet 8 cm. Bestäm triangelns area.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den andra kateten är \\(\\sqrt{17^2-8^2}=15\\) cm.</p></li><li><p>Arean blir</p></li><li><div class=\"facit-matte\">\\[A=\\frac12\\cdot8\\cdot15=60\\text{ cm}^2\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 cm².</p></div>",
+    "t": "<p>En rätvinklig triangel har hypotenusan 61 cm och en katet 11 cm. Bestäm triangelns area.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den andra kateten: \\(x^2+11^2=61^2\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&x^2=3\\,721-121=3\\,600\\\\&x=60\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{a\\cdot b}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{11\\cdot60}{2}=330\\]</div><p>Kateterna står vinkelräta mot varandra, så de är bas och höjd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 330 cm²</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 60,
-    "tolerans": 0,
+    "rättSvar": 330,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Du behöver båda kateterna för arean. Bestäm den saknade först.</p>",
+    "ledtrad": "<p>Arean kräver båda kateterna. Bestäm den saknade först.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.404",
@@ -90260,23 +90391,25 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Diagonalen i en rektangel är 13 m. En av sidorna är 5 m lång. Hur lång är den andra sidan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats för en katet: \\(a=\\sqrt{c^2-b^2}\\)</p><p>Diagonalen är hypotenusa.</p><div class=\"facit-matte\">\\[x=\\sqrt{13^2-5^2}=\\sqrt{144}=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 m</p></div>",
+    "t": "<p>En rektangulär parkering har diagonalen 41 m. Den kortare sidan är 9 m. Hur lång är den längre sidan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan</p><p>Parkeringens sidor är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(x^2+9^2=41^2\\)</p><div class=\"facit-matte\">\\[x^2=1\\,681-81=1\\,600\\]</div></li><li><p class=\"facit-rubrik\">Sidan är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{1\\,600}=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 m</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 12,
-    "tolerans": 0,
+    "rättSvar": 40,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Rektangelns diagonal är hypotenusan. Du känner till hypotenusan och en katet.</p>",
+    "ledtrad": "<p>Diagonalen är hypotenusan, och du känner en av kateterna.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.405",
@@ -90316,26 +90449,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En rektangulär skärm är 39 cm hög och har diagonalen 65 cm. Hur bred är skärmen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Diagonalen är hypotenusa.</p></li><li><p>Använd Pythagoras sats och lös ut den okända kateten.</p></li><li><p>\\[b=\\sqrt{65^2-39^2}=52\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52 cm.</p></div>",
+    "t": "<p>En rektangulär skylt är 39 cm hög och har diagonalen 65 cm. Hur bred är skylten?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen är hypotenusan</p><p>Höjden och bredden är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(b^2+39^2=65^2\\)</p><div class=\"facit-matte\">\\[b^2=4\\,225-1\\,521=2\\,704\\]</div></li><li><p class=\"facit-rubrik\">Bredden är den positiva roten</p><div class=\"facit-matte\">\\[b=\\sqrt{2\\,704}=52\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 52 cm</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 52,
-    "tolerans": 0.5,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Skärmens diagonal är hypotenusan; höjden är en av kateterna.</p>",
+    "ledtrad": "<p>Skyltens diagonal är hypotenusan, och höjden är en katet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.407",
@@ -90348,7 +90483,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En 10,0 m lång stege lutar mot en vägg och når 8,0 m upp. Enligt säkerhetsregeln i uppgiften får stegens fot stå högst 5,0 m från väggen.</p><p>Hur långt från väggen står stegens fot? Uppfyller stegen regeln?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fotens avstånd från väggen är \\(\\sqrt{10^2-8^2}=6,0\\) m.</p></li><li><p>Säkerhetsgränsen är högst 5,0 m, så regeln är inte uppfylld.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 m; nej.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stegen är hypotenusan: \\(x^2+8{,}0^2=10{,}0^2\\)</p><div class=\"facit-matte\">\\[x^2=100-64=36\\]</div></li><li><p class=\"facit-rubrik\">Avståndet är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{36}=6{,}0\\]</div></li><li><p class=\"facit-rubrik\">Jämför med säkerhetsregeln</p><p>6,0 m är mer än 5,0 m, så regeln är inte uppfylld.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,0 m. Nej, foten står för långt ut.</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
@@ -90358,7 +90493,7 @@ window.BANKMA1 = [
       "nej"
     ],
     "tolerans": [
-      0.1,
+      1e-09,
       null
     ],
     "självrättning": true,
@@ -90380,7 +90515,8 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.408",
@@ -90392,26 +90528,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En rektangulär gård är 24 m lång och 18 m bred. Hur långt är det från ett hörn snett över gården till motsatt hörn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Gårdens sidor är kateter och diagonalen är hypotenusan:</p><div class=\"facit-matte\">\\[d=\\sqrt{24^2+18^2}=\\sqrt{900}=30\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 m.</p></div>",
+    "t": "<p>En rektangulär skolgård är 28 m lång och 21 m bred. Hur långt är det att gå rakt snett över gården från ett hörn till det motsatta hörnet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan snett över gården är hypotenusan</p><p>Gårdens sidor är kateter.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(d^2=28^2+21^2\\)</p><div class=\"facit-matte\">\\[d^2=784+441=1\\,225\\]</div></li><li><p class=\"facit-rubrik\">Sträckan är den positiva roten</p><div class=\"facit-matte\">\\[d=\\sqrt{1\\,225}=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 m</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 30,
-    "tolerans": 0.5,
+    "rättSvar": 35,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Gårdens två sidlängder är kateter i den triangel vars hypotenusa är diagonalen.</p>",
+    "ledtrad": "<p>Gårdens längd och bredd är kateter. Sträckan snett över är hypotenusan.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.409",
@@ -90424,13 +90562,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En vajer går från marken till toppen av en 12 m hög mast. Vajerns markfäste ligger 5,0 m från mastens fot.</p><p>Hur lång är vajern?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Masten och marksträckan är kateter och vajern är hypotenusan:</p><div class=\"facit-matte\">\\[L=\\sqrt{12^2+5^2}=\\sqrt{169}=13\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vajern är hypotenusan</p><p>Masten står lodrätt, så den bildar en rät vinkel med marken.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(L^2=12^2+5^2\\)</p><div class=\"facit-matte\">\\[L^2=144+25=169\\]</div></li><li><p class=\"facit-rubrik\">Längden är den positiva roten</p><div class=\"facit-matte\">\\[L=\\sqrt{169}=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 m</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
     "rättSvar": 13,
-    "tolerans": 0.2,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -90442,7 +90580,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.410",
@@ -90687,7 +90827,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rätvinklig triangel har kateterna 6 cm och 8 cm. Hur lång är hypotenusan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\"></text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">8 cm</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">6 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">c</text></svg></span><p>Figuren är inte skalenlig.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{6^2+8^2}=\\sqrt{100}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kateterna i figuren: \\(c^2=6^2+8^2\\)</p><div class=\"facit-matte\">\\[c^2=36+64=100\\]</div></li><li><p class=\"facit-rubrik\">Hypotenusan är den positiva roten</p><div class=\"facit-matte\">\\[c=\\sqrt{100}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 cm</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": false,
@@ -90706,7 +90846,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.417",
@@ -90719,7 +90860,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rätvinklig triangel har kateterna 5 cm och 12 cm. Hur lång är hypotenusan?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\"></text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">12 cm</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">5 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">c</text></svg></span><p>Figuren är inte skalenlig.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{5^2+12^2}=\\sqrt{169}=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kateterna i figuren: \\(c^2=5^2+12^2\\)</p><div class=\"facit-matte\">\\[c^2=25+144=169\\]</div></li><li><p class=\"facit-rubrik\">Hypotenusan är den positiva roten</p><div class=\"facit-matte\">\\[c=\\sqrt{169}=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13 cm</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
@@ -90738,7 +90879,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.418",
@@ -90752,13 +90894,13 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>I den rätvinkliga triangeln är kateterna 4 cm och 7 cm. Beräkna hypotenusans längd.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\"></text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">7 cm</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">4 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">c</text></svg></span><p>Figuren är inte skalenlig.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=a^2+b^2\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{4^2+7^2}=\\sqrt{65}\\approx8{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,1 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kateterna i figuren: \\(c^2=4^2+7^2\\)</p><div class=\"facit-matte\">\\[c^2=16+49=65\\]</div></li><li><p class=\"facit-rubrik\">65 är inget kvadrattal, så roten avrundas</p><div class=\"facit-matte\">\\[c=\\sqrt{65}\\approx8{,}1\\]</div><p>Rimlighet: \\(8^2=64\\), så c är lite större än 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 8,1 cm</p></div>",
     "familj": "Bestämma hypotenusan",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 8.1,
-    "tolerans": 0.06,
+    "rättSvar": 8.06225774829855,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -90771,7 +90913,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma hypotenusan med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.419",
@@ -90784,7 +90927,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en rätvinklig triangel är hypotenusan 17 cm och ena kateten 8 cm. Hur lång är den andra kateten?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\"></text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">x</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">8 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">17 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats för en katet: \\(a=\\sqrt{c^2-b^2}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{17^2-8^2}=\\sqrt{225}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan i figuren är känd: \\(x^2+8^2=17^2\\)</p><div class=\"facit-matte\">\\[x^2=289-64=225\\]</div></li><li><p class=\"facit-rubrik\">Kateten är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{225}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 cm</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
@@ -90803,7 +90946,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.420",
@@ -90817,13 +90961,13 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Hypotenusan i den rätvinkliga triangeln är 10 cm. Den ena kateten är 7 cm lång. Vilken längd har den andra kateten?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\"></text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">x</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">7 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">10 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats för en katet: \\(a=\\sqrt{c^2-b^2}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{10^2-7^2}=\\sqrt{51}\\approx7{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,1 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan i figuren är känd: \\(x^2+7^2=10^2\\)</p><div class=\"facit-matte\">\\[x^2=100-49=51\\]</div></li><li><p class=\"facit-rubrik\">51 är inget kvadrattal, så roten avrundas</p><div class=\"facit-matte\">\\[x=\\sqrt{51}\\approx7{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7,1 cm</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 7.1,
-    "tolerans": 0.06,
+    "rättSvar": 7.14142842854285,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -90836,7 +90980,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.421",
@@ -90849,7 +90994,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en rätvinklig triangel är hypotenusan 25 cm och ena kateten 24 cm. Hur lång är den andra kateten?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rätvinklig triangel\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><polygon points=\"50,190 300,190 300,35.0\" fill=\"#EEF4FB\" stroke=\"#315F91\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polyline points=\"284,190 284,174 300,174\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"1.5\"/><text x=\"106\" y=\"180\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\"></text><text x=\"175\" y=\"216\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">x</text><text x=\"312\" y=\"117.5\" text-anchor=\"start\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">24 cm</text><text x=\"161\" y=\"100.5\" text-anchor=\"end\" font-family=\"sans-serif\" font-size=\"15\" fill=\"#2B2527\">25 cm</text></svg></span><p>Figuren är inte skalenlig.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pythagoras sats för en katet: \\(a=\\sqrt{c^2-b^2}\\)</p><div class=\"facit-matte\">\\[x=\\sqrt{25^2-24^2}=\\sqrt{49}=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hypotenusan i figuren är känd: \\(x^2+24^2=25^2\\)</p><div class=\"facit-matte\">\\[x^2=625-576=49\\]</div></li><li><p class=\"facit-rubrik\">Kateten är den positiva roten</p><div class=\"facit-matte\">\\[x=\\sqrt{49}=7\\]</div><p>En katet kan vara mycket kortare än den andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 cm</p></div>",
     "familj": "Bestämma en katet",
     "geogebra": false,
     "miniräknare": true,
@@ -90868,7 +91013,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma en katet med Pythagoras sats"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.574",
@@ -90882,7 +91028,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Skärmen på en tv har diagonalen 55 tum. Förhållandet mellan skärmens bredd och höjd är 16 : 9. En tum är 2,54 cm.</p><p>Hur många centimeter bred och hög är skärmen?</p>",
     "kgInstruktion": "Avrunda båda svaren till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Diagonalen är \\(55\\cdot2{,}54=139{,}7\\) cm.</p></li><li><p>Skriv bredden \\(16k\\) och höjden \\(9k\\).</p></li><li><p>Pythagoras sats ger</p></li><li><p>\\[(16k)^2+(9k)^2=139{,}7^2\\;\\Leftrightarrow\\;337k^2=139{,}7^2\\;\\Leftrightarrow\\;k=\\frac{139{,}7}{\\sqrt{337}}\\approx7{,}610.\\]</p></li><li><p>Bredd \\(16k\\approx121{,}8\\) cm och höjd \\(9k\\approx68{,}5\\) cm.</p></li><li><p>Kontroll: \\(\\sqrt{121{,}8^2+68{,}5^2}\\approx139{,}7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> bredd cirka 121,8 cm och höjd cirka 68,5 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen i centimeter</p><div class=\"facit-matte\">\\[55\\cdot2{,}54=139{,}7\\]</div></li><li><p class=\"facit-rubrik\">Förhållandet 16 : 9: bredden \\(16k\\) och höjden \\(9k\\)</p><p>Diagonalen är hypotenusan.</p><div class=\"facit-matte\">\\[\\begin{aligned}&(16k)^2+(9k)^2=139{,}7^2\\\\&337k^2=139{,}7^2\\\\&k=\\frac{139{,}7}{\\sqrt{337}}\\approx7{,}610\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Bredd och höjd</p><div class=\"facit-matte\">\\[\\begin{aligned}&16k\\approx121{,}8\\\\&9k\\approx68{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\sqrt{121{,}8^2+68{,}5^2}\\approx139{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Bredd cirka 121,8 cm och höjd cirka 68,5 cm</p></div>",
     "familj": "Pythagoras sats i problemlösning",
     "formaga": [
       "problemlösning",
@@ -90897,12 +91043,12 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      121.8,
-      68.5
+      121.75910253629952,
+      68.48949517666848
     ],
     "tolerans": [
-      0.1,
-      0.1
+      1e-09,
+      1e-09
     ],
     "svarEtiketter": [
       "Bredd",
@@ -90912,7 +91058,8 @@ window.BANKMA1 = [
     "svarEnhet": [
       "cm",
       "cm"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.422",

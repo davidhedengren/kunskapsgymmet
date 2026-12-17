@@ -94887,7 +94887,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangulär rabatt är 4,5 m lång och 2,0 m bred. Hur stor är rabattens area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[4{,}5\\cdot2{,}0=9{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,0 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rabatten är en rektangel: \\(A=l\\cdot b\\)</p><div class=\"facit-matte\">\\[A=4{,}5\\cdot2{,}0=9{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,0 m²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "geogebra": false,
     "miniräknare": false,
@@ -94903,7 +94903,8 @@ window.BANKMA1 = [
     "svarEnhet": "m²",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.526",
@@ -94915,7 +94916,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangulär hage är 12 m lång och 7,5 m bred. Hur många meter staket behövs runt hela hagen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns omkrets: \\(O=2l+2b\\)</p><div class=\"facit-matte\">\\[2\\cdot12+2\\cdot7{,}5=39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Staketet går runt alla fyra sidorna: \\(O=2l+2b\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&O=2\\cdot12+2\\cdot7{,}5\\\\&=24+15=39\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 39 m</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "geogebra": false,
     "miniräknare": false,
@@ -94931,7 +94932,8 @@ window.BANKMA1 = [
     "svarEnhet": "m",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.527",
@@ -94943,7 +94945,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett triangulärt segel har basen 3,2 m och höjden 4,5 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"290\" viewBox=\"0 0 300 290\" role=\"img\" aria-label=\"Triangulärt segel med basen 3,2 m och höjden 4,5 m längs masten.\"><title>Triangulärt segel med basen 3,2 m och höjden 4,5 m längs masten.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"100.0,240.0 230.0,240.0 100.0,40.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"100.0\" y1=\"256.0\" x2=\"230.0\" y2=\"256.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"100.0\" y1=\"251.0\" x2=\"100.0\" y2=\"261.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"230.0\" y1=\"251.0\" x2=\"230.0\" y2=\"261.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"140.7\" y=\"262.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"165.0\" y=\"275.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3,2 m</text><line x1=\"84.0\" y1=\"40.0\" x2=\"84.0\" y2=\"240.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"89.0\" y1=\"40.0\" x2=\"79.0\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"89.0\" y1=\"240.0\" x2=\"79.0\" y2=\"240.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"45.7\" y=\"132.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"70.0\" y=\"145.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4,5 m</text></svg></span><p>Hur stor är seglets area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{3{,}2\\cdot4{,}5}{2}=7{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,2 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Seglet är en triangel: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{3{,}2\\cdot4{,}5}{2}=\\frac{14{,}4}{2}=7{,}2\\]</div><p>Triangeln är halva rektangeln med samma bas och höjd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,2 m²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "geogebra": false,
     "miniräknare": true,
@@ -94959,7 +94961,8 @@ window.BANKMA1 = [
     "svarEnhet": "m²",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.528",
@@ -94971,7 +94974,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En parkeringsruta har formen av ett parallellogram med basen 2,5 m och höjden 5,0 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"300\" viewBox=\"0 0 300 300\" role=\"img\" aria-label=\"Parallellogram med basen 2,5 m och höjden 5,0 m.\"><title>Parallellogram med basen 2,5 m och höjden 5,0 m.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"298\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,250.0 160.0,250.0 230.0,50.0 130.0,50.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"266.0\" x2=\"160.0\" y2=\"266.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"261.0\" x2=\"60.0\" y2=\"271.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"160.0\" y1=\"261.0\" x2=\"160.0\" y2=\"271.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"85.7\" y=\"272.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"110.0\" y=\"285.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">2,5 m</text><line x1=\"130.0\" y1=\"50.0\" x2=\"130.0\" y2=\"250.0\" stroke=\"#c2410c\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><rect x=\"136.0\" y=\"142.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"140.0\" y=\"155.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">5,0 m</text><path d=\"M140.0 250.0 L140.0 240.0 L130.0 240.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"1.3\"/></svg></span><p>Hur stor är rutans area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellogrammets area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[2{,}5\\cdot5{,}0=12{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellogram: \\(A=b\\cdot h\\)</p><p>Höjden 5,0 m mäts vinkelrätt mot basen, inte längs den sneda sidan.</p><div class=\"facit-matte\">\\[A=2{,}5\\cdot5{,}0=12{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5 m²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "geogebra": false,
     "miniräknare": true,
@@ -94987,7 +94990,8 @@ window.BANKMA1 = [
     "svarEnhet": "m²",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.529",
@@ -94999,7 +95003,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett dike har ett tvärsnitt som är en parallelltrapets. De parallella sidorna är 1,8 m och 0,8 m, och höjden är 0,6 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"210\" viewBox=\"0 0 380 210\" role=\"img\" aria-label=\"Tvärsnitt av ett dike: parallelltrapets med 1,8 m överst, 0,8 m i botten och djupet 0,6 m.\"><title>Tvärsnitt av ett dike: parallelltrapets med 1,8 m överst, 0,8 m i botten och djupet 0,6 m.</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"208\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"10.0\" y1=\"60.0\" x2=\"40.0\" y2=\"60.0\" stroke=\"#5c8a3c\" stroke-width=\"3\"/><line x1=\"320.0\" y1=\"60.0\" x2=\"350.0\" y2=\"60.0\" stroke=\"#5c8a3c\" stroke-width=\"3\"/><polygon points=\"40.0,60.0 320.0,60.0 242.0,153.0 118.0,153.0\" fill=\"#cfe6f7\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"46.0\" x2=\"320.0\" y2=\"46.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"40.0\" y1=\"51.0\" x2=\"40.0\" y2=\"41.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"320.0\" y1=\"51.0\" x2=\"320.0\" y2=\"41.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"155.7\" y=\"24.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"180.0\" y=\"37.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">1,8 m</text><line x1=\"118.0\" y1=\"167.0\" x2=\"242.0\" y2=\"167.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"118.0\" y1=\"162.0\" x2=\"118.0\" y2=\"172.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"242.0\" y1=\"162.0\" x2=\"242.0\" y2=\"172.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"155.7\" y=\"173.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"180.0\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">0,8 m</text><line x1=\"242.0\" y1=\"60.0\" x2=\"242.0\" y2=\"153.0\" stroke=\"#c2410c\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\"/><polyline points=\"234.0,60.0 234.0,68.0 242.0,68.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"1.3\"/><rect x=\"180.0\" y=\"99.0\" width=\"54.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"230.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" fill=\"#c2410c\" font-weight=\"bold\">0,6 m</text></svg></span><p>Hur stor är tvärsnittsarean?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallelltrapetsens area: \\(A=\\frac{(a+b)\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{(1{,}8+0{,}8)\\cdot0{,}6}{2}=0{,}78\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,78 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tvärsnittet är en parallelltrapets: \\(A=\\frac{(a+b)\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&A=\\frac{(1{,}8+0{,}8)\\cdot0{,}6}{2}\\\\&=\\frac{2{,}6\\cdot0{,}6}{2}=0{,}78\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,78 m²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "geogebra": false,
     "miniräknare": true,
@@ -95015,7 +95019,8 @@ window.BANKMA1 = [
     "svarEnhet": "m²",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.530",
@@ -95027,7 +95032,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett L-format rum är en rektangel på 6 m × 4 m där ett hörn på 2 m × 1,5 m saknas.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"400\" height=\"275\" viewBox=\"0 0 400 275\" role=\"img\" aria-label=\"L-format rum: en rektangel 6 m gånger 4 m där ett hörn på 2 m gånger 1,5 m saknas.\"><title>L-format rum: en rektangel 6 m gånger 4 m där ett hörn på 2 m gånger 1,5 m saknas.</title><rect x=\"1\" y=\"1\" width=\"398\" height=\"273\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><g transform=\"translate(30,0)\"><rect x=\"220\" y=\"40\" width=\"90\" height=\"67.5\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.3\" stroke-dasharray=\"5 4\"/><polygon points=\"40.0,40.0 220.0,40.0 220.0,107.5 310.0,107.5 310.0,220.0 40.0,220.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"310.0\" y1=\"236.0\" x2=\"40.0\" y2=\"236.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"310.0\" y1=\"231.0\" x2=\"310.0\" y2=\"241.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"40.0\" y1=\"231.0\" x2=\"40.0\" y2=\"241.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"158.8\" y=\"242.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">6 m</text><line x1=\"22.0\" y1=\"220.0\" x2=\"22.0\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"27.0\" y1=\"220.0\" x2=\"17.0\" y2=\"220.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"27.0\" y1=\"40.0\" x2=\"17.0\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"-8.2\" y=\"122.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"8.0\" y=\"135.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">4 m</text><line x1=\"220.0\" y1=\"93.5\" x2=\"310.0\" y2=\"93.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"220.0\" y1=\"98.5\" x2=\"220.0\" y2=\"88.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"310.0\" y1=\"98.5\" x2=\"310.0\" y2=\"88.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"248.8\" y=\"71.5\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"265.0\" y=\"84.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">2 m</text><line x1=\"204.0\" y1=\"40.0\" x2=\"204.0\" y2=\"107.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"209.0\" y1=\"40.0\" x2=\"199.0\" y2=\"40.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"209.0\" y1=\"107.5\" x2=\"199.0\" y2=\"107.5\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"165.7\" y=\"65.8\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"190.0\" y=\"78.8\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">1,5 m</text></g></svg></span><p>Hur stor är golvarean?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela rektangeln minus hörnet som saknas</p><div class=\"facit-matte\">\\[6\\cdot4-2\\cdot1{,}5=24-3=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela rektangeln: \\(A=l\\cdot b\\)</p><div class=\"facit-matte\">\\[6\\cdot4=24\\]</div></li><li><p class=\"facit-rubrik\">Dra bort hörnet som saknas</p><div class=\"facit-matte\">\\[24-2\\cdot1{,}5=24-3=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 m²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "geogebra": false,
     "miniräknare": true,
@@ -95043,7 +95048,8 @@ window.BANKMA1 = [
     "svarEnhet": "m²",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.531",
@@ -95055,7 +95061,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rektangulär skylt har arean 54 dm² och bredden 6 dm. Hur stor är skyltens omkrets?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden ur arean</p><div class=\"facit-matte\">\\[\\frac{54}{6}=9\\]</div></li><li><p class=\"facit-rubrik\">Rektangelns omkrets: \\(O=2l+2b\\)</p><div class=\"facit-matte\">\\[2\\cdot9+2\\cdot6=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 dm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Längden ur arean: \\(A=l\\cdot b\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&54=l\\cdot6\\\\&l=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skyltens omkrets: \\(O=2l+2b\\)</p><div class=\"facit-matte\">\\[O=2\\cdot9+2\\cdot6=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 dm</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "geogebra": false,
     "miniräknare": true,
@@ -95071,7 +95077,8 @@ window.BANKMA1 = [
     "svarEnhet": "dm",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.532",
@@ -95083,7 +95090,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kvadratisk matta görs dubbelt så lång och dubbelt så bred. Vad händer med arean?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om sidan s blir 2s blir arean (2s)² = 4s², alltså fyra gånger så stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den blir fyra gånger så stor.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area: \\(A=s^2\\)</p><p>Med sidan \\(2s\\) blir arean</p><div class=\"facit-matte\">\\[(2s)^2=2s\\cdot2s=4s^2\\]</div></li><li><p class=\"facit-rubrik\">Exempel</p><p>En matta på 1 m · 1 m har arean 1 m². En matta på 2 m · 2 m har arean 4 m².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean blir fyra gånger så stor.</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "geogebra": false,
     "miniräknare": true,
@@ -95098,7 +95105,28 @@ window.BANKMA1 = [
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
-    "alternativ": [{"txt": "Den dubbleras.", "ratt": false, "kommentar": "Både längden och bredden fördubblas, så arean blir 2 · 2 = 4 gånger så stor."}, {"txt": "Den blir tre gånger så stor.", "ratt": false, "kommentar": "Arean blir 2 · 2 = 4 gånger så stor."}, {"txt": "Den är oförändrad.", "ratt": false, "kommentar": "Arean ändras när sidorna ändras."}, {"txt": "Den blir fyra gånger så stor.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Den dubbleras.",
+        "ratt": false,
+        "kommentar": "Både längden och bredden fördubblas, så arean blir 2 · 2 = 4 gånger så stor."
+      },
+      {
+        "txt": "Den blir tre gånger så stor.",
+        "ratt": false,
+        "kommentar": "Arean blir 2 · 2 = 4 gånger så stor."
+      },
+      {
+        "txt": "Den är oförändrad.",
+        "ratt": false,
+        "kommentar": "Arean ändras när sidorna ändras."
+      },
+      {
+        "txt": "Den blir fyra gånger så stor.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.533",
@@ -95109,24 +95137,25 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett runt köksbord har diametern 1,2 m. Hur stor är bordsskivans area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är halva diametern</p><div class=\"facit-matte\">\\[r=0{,}6\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot0{,}6^2\\approx1{,}13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 1,13 m²</p></div>",
+    "t": "<p>En rund matta har diametern 1,6 m. Hur stor är mattans area?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är halva diametern</p><div class=\"facit-matte\">\\[r=\\frac{1{,}6}{2}=0{,}8\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Mattans area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot0{,}8^2=0{,}64\\pi\\approx2{,}0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2,0 m²</p></div>",
     "familj": "Cirkelns omkrets och area",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 1.131,
-    "tolerans": 0.006,
+    "rättSvar": 2.0106192982974678,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Glöm inte att arean räknas med radien, inte diametern.</p>",
-    "svarFormat": "decimalform",
+    "ledtrad": "<p>Arean räknas med radien, inte med diametern.</p>",
+    "svarFormat": "numeriskt",
     "svarEnhet": "m²",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.534",
@@ -95137,24 +95166,25 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett cykelhjul har diametern 66 cm. Hur långt rullar cykeln när hjulet snurrar ett varv?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns omkrets: \\(O=\\pi d\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot66\\approx207\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 207 cm</p></div>",
+    "t": "<p>Ett mäthjul används för att mäta sträckor på marken. Hjulet har diametern 32 cm. Hur långt har man gått när hjulet har snurrat ett varv?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett varv är hjulets omkrets: \\(O=\\pi d\\)</p><div class=\"facit-matte\">\\[O=\\pi\\cdot32\\approx100{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>Hjulet är byggt så att ett varv blir ungefär en meter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 101 cm</p></div>",
     "familj": "Cirkelns omkrets och area",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 207.345,
-    "tolerans": 0.6,
+    "rättSvar": 100.53096491487338,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Ett varv motsvarar hjulets omkrets.</p>",
-    "svarFormat": "decimalform",
+    "ledtrad": "<p>Hur långt rullar hjulet på ett varv? Tänk på hjulets kant.</p>",
+    "svarFormat": "numeriskt",
     "svarEnhet": "cm",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.535",
@@ -95166,23 +95196,24 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En cirkelformad gräsmatta har radien 3,5 m. Hur stor är gräsmattan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot3{,}5^2\\approx38{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 38,5 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gräsmattans area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot3{,}5^2=12{,}25\\pi\\approx38{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 38,5 m²</p></div>",
     "familj": "Cirkelns omkrets och area",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 38.485,
-    "tolerans": 0.06,
+    "rättSvar": 38.48451000647496,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "ledtrad": "<p>Använd formeln för cirkelns area.</p>",
-    "svarFormat": "decimalform",
+    "svarFormat": "numeriskt",
     "svarEnhet": "m²",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.536",
@@ -95194,23 +95225,24 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En rund pizza har diametern 30 cm. Hur stor är pizzans area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är halva diametern</p><div class=\"facit-matte\">\\[r=15\\ \\mathrm{cm}\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot15^2\\approx707\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 707 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Radien är halva diametern</p><div class=\"facit-matte\">\\[r=15\\text{ cm}\\]</div></li><li><p class=\"facit-rubrik\">Pizzans area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot15^2=225\\pi\\approx707\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 707 cm²</p></div>",
     "familj": "Cirkelns omkrets och area",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 706.86,
-    "tolerans": 0.6,
+    "rättSvar": 706.8583470577034,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "ledtrad": "<p>Halvera diametern innan du använder areaformeln.</p>",
-    "svarFormat": "decimalform",
+    "svarFormat": "numeriskt",
     "svarEnhet": "cm²",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.537",
@@ -95222,24 +95254,25 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Längs innerkanten av en löparbana finns två raksträckor på 85 m var och två halvcirklar med diametern 64 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"390\" height=\"215\" viewBox=\"0 0 390 215\" role=\"img\" aria-label=\"Löparbana med två raka sträckor på 85 m och två halvcirklar med diametern 64 m.\"><title>Löparbana med två raka sträckor på 85 m och två halvcirklar med diametern 64 m.</title><rect x=\"1\" y=\"1\" width=\"388\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M110.0 56.0 L280.0 56.0 C315.3 56.0 344.0 84.7 344.0 120.0 C344.0 155.3 315.3 184.0 280.0 184.0 L110.0 184.0 C74.7 184.0 46.0 155.3 46.0 120.0 C46.0 84.7 74.7 56.0 110.0 56.0 Z\" fill=\"#d9efd2\" stroke=\"#c2410c\" stroke-width=\"7\"/><line x1=\"110.0\" y1=\"56.0\" x2=\"110.0\" y2=\"184.0\" stroke=\"#5b6773\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/><rect x=\"114.0\" y=\"112.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"118.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">64 m</text><line x1=\"110.0\" y1=\"38.0\" x2=\"280.0\" y2=\"38.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"110.0\" y1=\"43.0\" x2=\"110.0\" y2=\"33.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"280.0\" y1=\"43.0\" x2=\"280.0\" y2=\"33.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"174.8\" y=\"16.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"195.0\" y=\"29.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">85 m</text></svg></span><p>Hur långt är ett varv längs innerkanten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De två halvcirklarna bildar tillsammans en hel cirkel.</p></li><li><p>\\[2\\cdot85+\\pi\\cdot64\\approx170+201=371\\ \\mathrm m\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 371,06 m</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två halvcirklar blir en hel cirkel</p><p>Deras sammanlagda längd är en cirkels omkrets: \\(O=\\pi d\\).</p><div class=\"facit-matte\">\\[\\pi\\cdot64\\approx201{,}1\\]</div></li><li><p class=\"facit-rubrik\">Lägg till raksträckorna</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\cdot85+64\\pi\\\\&\\approx170+201{,}1=371{,}1\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 371 m</p></div>",
     "familj": "Cirkelns omkrets och area",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": 371.06,
-    "tolerans": 0.6,
+    "rättSvar": 371.06192982974676,
+    "tolerans": 1e-09,
     "självrättning": true,
     "formaga": [
       "procedur",
       "problemlösning"
     ],
     "ledtrad": "<p>Hur stor blir de två halvcirklarna tillsammans?</p>",
-    "svarFormat": "decimalform",
+    "svarFormat": "numeriskt",
     "svarEnhet": "m",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.567",
@@ -95251,7 +95284,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Ett cykelhjul har diametern 70 cm. Ungefär hur många varv snurrar hjulet när cykeln rullar 1 km?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett varv motsvarar hjulets omkrets: \\(\\pi\\cdot0{,}70\\approx2{,}199\\) m.</p></li><li><p>Antal varv: \\(\\frac{1000}{2{,}199}\\approx455\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 455 varv</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett varv är hjulets omkrets: \\(O=\\pi d\\)</p><div class=\"facit-matte\">\\[O=\\pi\\cdot0{,}70\\approx2{,}199\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Antal varv på 1 km = 1 000 m</p><div class=\"facit-matte\">\\[\\frac{1\\,000}{2{,}199}\\approx455\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 455 varv</p></div>",
     "familj": "Cirkelns omkrets och area",
     "formaga": [
       "procedur"
@@ -95265,7 +95298,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 455,
-    "tolerans": 1
+    "tolerans": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.568",
@@ -95278,7 +95312,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Ett 40 m långt rep läggs som en kvadrat på gräset. Kvadraten har arean 100 m².</p><p>Hur stor yta omsluter repet om det i stället läggs som en cirkel? Hur många procent större är cirkelns area än kvadratens?</p>",
     "kgInstruktion": "Avrunda båda svaren till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kvadraten: sidan är 10 m och arean 100 m².</p></li><li><p>Cirkeln: omkretsen är 40 m, så \\(2\\pi r=40\\) och \\(r=\\frac{20}{\\pi}\\approx6{,}366\\) m.</p></li><li><p>\\[A=\\pi r^2=\\pi\\cdot\\left(\\frac{20}{\\pi}\\right)^2=\\frac{400}{\\pi}\\approx127{,}3\\text{ m}^2.\\]</p></li><li><p>\\(\\frac{127{,}3}{100}=1{,}273\\), alltså cirka 27,3 % större.</p></li><li><p>Av alla figurer med samma omkrets har cirkeln störst area.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 127,3 m², alltså cirka 27,3 % större</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns radie ur omkretsen: \\(O=2\\pi r\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\pi r=40\\\\&r=\\frac{20}{\\pi}\\approx6{,}37\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot\\left(\\frac{20}{\\pi}\\right)^2=\\frac{400}{\\pi}\\approx127{,}3\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kvadratens 100 m²</p><div class=\"facit-matte\">\\[\\frac{127{,}3}{100}=1{,}273\\]</div><p>Cirkelns area är cirka 27,3 % större. Av alla figurer med samma omkrets har cirkeln störst area.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 127,3 m², alltså cirka 27,3 % större</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "problemlösning",
@@ -95294,11 +95328,11 @@ window.BANKMA1 = [
     "svarstyp": "flera_delar",
     "rättSvar": [
       127.32395447351627,
-      27.3
+      27.323954473516277
     ],
     "tolerans": [
-      0.1,
-      0.1
+      1e-09,
+      1e-09
     ],
     "svarEtiketter": [
       "Cirkelns area",
@@ -95308,7 +95342,8 @@ window.BANKMA1 = [
     "svarEnhet": [
       "m²",
       "%"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.582",
@@ -95320,7 +95355,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En rabatt har formen av en parallelltrapets. De parallella sidorna är 8 m och 5 m och avståndet mellan dem är 3 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Rabatt formad som en parallelltrapets med de parallella sidorna 8 m och 5 m och avståndet 3 m mellan dem.\"><title>Rabatt formad som en parallelltrapets med de parallella sidorna 8 m och 5 m och avståndet 3 m mellan dem.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40.0,180.0 320.0,180.0 230.0,75.0 125.0,75.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"196.0\" x2=\"320.0\" y2=\"196.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"40.0\" y1=\"191.0\" x2=\"40.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"320.0\" y1=\"191.0\" x2=\"320.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"163.8\" y=\"202.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"180.0\" y=\"215.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">8 m</text><line x1=\"125.0\" y1=\"59.0\" x2=\"230.0\" y2=\"59.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"125.0\" y1=\"64.0\" x2=\"125.0\" y2=\"54.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"230.0\" y1=\"64.0\" x2=\"230.0\" y2=\"54.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"161.3\" y=\"37.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"177.5\" y=\"50.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">5 m</text><line x1=\"125.0\" y1=\"75.0\" x2=\"125.0\" y2=\"180.0\" stroke=\"#c2410c\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><rect x=\"131.0\" y=\"119.5\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"135.0\" y=\"132.5\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">3 m</text><path d=\"M135.0 180.0 L135.0 170.0 L125.0 170.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"1.3\"/></svg></span><p>Hur stor är rabattens area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallelltrapetsens area: \\(A=\\frac{(a+b)\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{(8+5)\\cdot3}{2}=19{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19,5 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rabatten är en parallelltrapets: \\(A=\\frac{(a+b)\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{(8+5)\\cdot3}{2}=\\frac{39}{2}=19{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19,5 m²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "procedur"
@@ -95335,7 +95370,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 19.5,
     "tolerans": 0.01,
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.586",
@@ -95348,7 +95384,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Ett rep ligger sträckt runt jorden längs ekvatorn, en sträcka på ungefär 40 000 km. Repet förlängs med 1 meter och spänns så att det ligger lika högt över marken hela vägen.</p><p>Hur högt över marken ligger repet nu?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Omkretsen är</p><div class=\"facit-matte\">\\[O=2\\pi r\\].</div></div></li><li><p>Om omkretsen ökar med \\(\\Delta O\\) ökar radien med \\(\\Delta r=\\frac{\\Delta O}{2\\pi}\\).</p></li><li><p>\\(\\Delta r=\\frac{1}{2\\pi}\\approx0{,}159\\) m \\(\\approx15{,}9\\) cm.</p></li><li><p>Svaret beror inte på jordens storlek.</p></li><li><p>Samma förlängning runt en fotboll ger samma höjd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 15,9 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omkretsen före och efter: \\(O=2\\pi r\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&O_1=2\\pi r\\\\&O_2=2\\pi(r+h)=2\\pi r+2\\pi h\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är 1 m</p><div class=\"facit-matte\">\\[\\begin{aligned}&2\\pi h=1\\\\&h=\\frac{1}{2\\pi}\\approx0{,}159\\text{ m}\\approx15{,}9\\text{ cm}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tolka</p><p>Radien r tar ut sig, så svaret beror inte på jordens storlek. Samma förlängning runt en fotboll ger samma höjd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 15,9 cm</p></div>",
     "familj": "Cirkelns omkrets och area",
     "formaga": [
       "problemlösning",
@@ -95363,8 +95399,9 @@ window.BANKMA1 = [
     "arbetsinsats": 3,
     "svarstyp": "numeriskt",
     "rättSvar": 15.915494309189533,
-    "tolerans": 0.1,
-    "svarEnhet": "cm"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.538",
@@ -148711,7 +148748,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "golvmaterial med spill",
   "t": "<p>Ett rum ska få nytt laminatgolv. Ritningen visar rummets mått. Ett paket laminat räcker till 2,2 m². Hur många paket behöver du köpa om du lägger till 10 % av golvarean för spill?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 225\" role=\"img\" aria-label=\"Ritning av ett L-format rum: 5,0 m brett och 4,0 m djupt, men i nedre högra hörnet saknas en bit som är 1,5 m bred och 1,0 m hög.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"223\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><g transform=\"translate(30,0)\"><polygon points=\"40,30 240,30 240,150 180,150 180,190 40,190\" fill=\"#f3ede2\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><text x=\"140.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">5,0 m</text><text x=\"32.0\" y=\"115.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"end\">4,0 m</text><text x=\"250.0\" y=\"95.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"start\">3,0 m</text><text x=\"210.0\" y=\"168.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"middle\">1,5 m</text><text x=\"110.0\" y=\"208.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">3,5 m</text><text x=\"174.0\" y=\"176.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" fill=\"#172b3a\" text-anchor=\"end\">1,0 m</text></g></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Hela rektangeln är \\(5{,}0\\cdot4{,}0=20\\) m². Hörnet som saknas är \\(1{,}5\\cdot1{,}0=1{,}5\\) m². Golvarean är \\(18{,}5\\) m².</p><p>Med 10 % spill: \\(18{,}5\\cdot1{,}10\\approx20{,}4\\) m². \\(\\dfrac{20{,}35}{2{,}2}\\approx9{,}25\\), så det behövs 10 paket.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Golvarean: hela rektangeln minus hörnet</p><div class=\"facit-matte\">\\[5{,}0\\cdot4{,}0-1{,}5\\cdot1{,}0=20-1{,}5=18{,}5\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 10 % spill: förändringsfaktorn 1,10</p><div class=\"facit-matte\">\\[18{,}5\\cdot1{,}10=20{,}35\\]</div></li><li><p class=\"facit-rubrik\">Antal paket</p><div class=\"facit-matte\">\\[\\frac{20{,}35}{2{,}2}\\approx9{,}25\\]</div><p>Det går inte att köpa en del av ett paket, så det behövs 10 paket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 paket</p></div>",
   "familj": "Arbetslivsuppgifter med ritningar",
   "formaga": [
     "procedur"
@@ -148727,7 +148764,8 @@ window.BANKMA1 = [
   "rättSvar": 10,
   "tolerans": 0,
   "svarFormat": "heltal",
-  "svarEnhet": "paket"
+  "svarEnhet": "paket",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.589",
@@ -148740,7 +148778,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "kakelplattor på en vägg",
   "t": "<p>En vägg som är 2,40 m bred och 1,50 m hög ska kaklas med kvadratiska plattor med sidan 20 cm. I nedersta raden kapas plattorna. Till varje plats i raden används en ny platta. Hur många plattor går åt?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"En vägg kaklad med kvadratiska plattor: 12 plattor i bredd och 7 hela rader plus en kapad rad nederst, markerad med annan färg.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><g transform=\"translate(30,0)\"><rect x=\"30\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"30\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"30\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"30\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"30\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"30\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"30\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"50\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"50\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"50\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"50\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"50\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"50\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"50\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"70\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"70\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"70\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"70\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"70\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"70\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"70\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"90\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"90\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"90\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"90\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"90\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"90\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"90\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"110\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"110\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"110\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"110\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"110\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"110\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"110\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"130\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"130\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"130\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"130\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"130\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"130\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"130\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"150\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"150\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"150\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"150\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"150\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"150\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"150\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"170\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"170\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"170\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"170\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"170\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"170\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"170\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"190\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"190\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"190\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"190\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"190\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"190\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"190\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"210\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"210\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"210\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"210\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"210\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"210\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"210\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"230\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"230\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"230\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"230\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"230\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"230\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"230\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"250\" y=\"30\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"250\" y=\"50\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"250\" y=\"70\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"250\" y=\"90\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"250\" y=\"110\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"250\" y=\"130\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"250\" y=\"150\" width=\"20\" height=\"20\" fill=\"#eef4fb\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"30\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"50\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"70\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"90\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"110\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"130\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"150\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"170\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"190\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"210\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"230\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"250\" y=\"170\" width=\"20\" height=\"10\" fill=\"#fdeee5\" stroke=\"#9aa7b4\" stroke-width=\"1\"/><rect x=\"30\" y=\"30\" width=\"240\" height=\"150\" fill=\"none\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><text x=\"150.0\" y=\"22.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">2,40 m</text><text x=\"22.0\" y=\"108.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"end\">1,50 m</text></g></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Bredden: \\(240/20=12\\) plattor. Höjden: \\(150/20=7{,}5\\), alltså 7 hela rader och en kapad rad, 8 rader.</p><p>Antal plattor: \\(12\\cdot8=96\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plattor på bredden</p><div class=\"facit-matte\">\\[\\frac{240}{20}=12\\]</div></li><li><p class=\"facit-rubrik\">Rader på höjden</p><div class=\"facit-matte\">\\[\\frac{150}{20}=7{,}5\\]</div><p>Det blir 7 hela rader och en kapad rad, alltså 8 rader.</p></li><li><p class=\"facit-rubrik\">Antal plattor</p><div class=\"facit-matte\">\\[12\\cdot8=96\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 96 plattor</p></div>",
   "familj": "Arbetslivsuppgifter med ritningar",
   "formaga": [
     "procedur"
@@ -148756,7 +148794,8 @@ window.BANKMA1 = [
   "rättSvar": 96,
   "tolerans": 0,
   "svarFormat": "heltal",
-  "svarEnhet": "plattor"
+  "svarEnhet": "plattor",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.590",
@@ -148769,7 +148808,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "area ur skalritning",
   "t": "<p>På en ritning i skala 1 : 50 är ett förråd 9,0 cm långt och 6,0 cm brett. Hur stor är golvarean i verkligheten?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 200\" role=\"img\" aria-label=\"Ritning av ett rektangulärt förråd, 9,0 cm gånger 6,0 cm på ritningen, i skala 1 till 50.\" style=\"width:100%;max-width:360px\"><rect x=\"1\" y=\"1\" width=\"358\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><g transform=\"translate(30,0)\"><rect x=\"60\" y=\"40\" width=\"180\" height=\"120\" fill=\"#f3ede2\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><text x=\"150.0\" y=\"32.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">9,0 cm</text><text x=\"52.0\" y=\"104.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"end\">6,0 cm</text><text x=\"150.0\" y=\"186.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" fill=\"#172b3a\" text-anchor=\"middle\">Skala 1 : 50</text></g></svg></span>",
-  "s": "<div class=\"facit-v2\"><p>Verkliga mått: \\(9{,}0\\cdot50=450\\) cm \\(=4{,}5\\) m och \\(6{,}0\\cdot50=300\\) cm \\(=3{,}0\\) m.</p><p>Arean är \\(4{,}5\\cdot3{,}0=13{,}5\\) m². (Observera att arean inte är 50 utan \\(50^2\\) gånger större än på ritningen.)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Verkliga längder: gånger 50</p><div class=\"facit-matte\">\\[\\begin{aligned}&9{,}0\\cdot50=450\\text{ cm}=4{,}5\\text{ m}\\\\&6{,}0\\cdot50=300\\text{ cm}=3{,}0\\text{ m}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Golvets area: \\(A=l\\cdot b\\)</p><div class=\"facit-matte\">\\[A=4{,}5\\cdot3{,}0=13{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med areaskalan \\(50^2=2\\,500\\)</p><p>På ritningen är arean \\(9{,}0\\cdot6{,}0=54\\) cm². I verkligheten blir den 2 500 gånger så stor:</p><div class=\"facit-matte\">\\[54\\cdot2\\,500=135\\,000\\text{ cm}^2=13{,}5\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 13,5 m²</p></div>",
   "familj": "Arbetslivsuppgifter med ritningar",
   "formaga": [
     "procedur",
@@ -148786,7 +148825,8 @@ window.BANKMA1 = [
   "rättSvar": 13.5,
   "tolerans": 0,
   "svarFormat": "numeriskt",
-  "svarEnhet": "m²"
+  "svarEnhet": "m²",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.591",
@@ -148800,7 +148840,7 @@ window.BANKMA1 = [
   "typ": "staket runt tomt med sned sida",
   "t": "<p>Hur långt staket behövs för att hägna in hela tomten i figuren?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 215\" role=\"img\" aria-label=\"En tomt formad som en parallelltrapets med rät vinkel till höger: nedre sidan 20 m, högra sidan 12 m, övre sidan 14 m och en sned vänstersida markerad med frågetecken.\" style=\"width:100%;max-width:380px\"><rect x=\"1\" y=\"1\" width=\"378\" height=\"213\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><g transform=\"translate(30,0)\"><polygon points=\"40,180 280,180 280,36 112,36\" fill=\"#eaf5ee\" stroke=\"#172b3a\" stroke-width=\"2.5\"/><line x1=\"112\" y1=\"36\" x2=\"112\" y2=\"180\" stroke=\"#9aa7b4\" stroke-dasharray=\"5 4\"/><text x=\"160.0\" y=\"200.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">20 m</text><text x=\"290.0\" y=\"112.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"start\">12 m</text><text x=\"196.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" fill=\"#172b3a\" text-anchor=\"middle\">14 m</text><text x=\"66.0\" y=\"100.0\" font-family=\"Arial,sans-serif\" font-size=\"16\" fill=\"#d9622b\" text-anchor=\"middle\">?</text></g></svg></span>",
   "kgInstruktion": "Avrunda till en decimal.",
-  "s": "<div class=\"facit-v2\"><p>Den sneda sidan är hypotenusan i en rätvinklig triangel med kateterna \\(20-14=6\\) m och 12 m.</p><p>\\(\\sqrt{6^2+12^2}=\\sqrt{180}\\approx13{,}4\\) m. Omkretsen är \\(20+12+14+13{,}4\\approx59{,}4\\) m.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den sneda sidan är en hypotenusa</p><p>Kateterna är \\(20-14=6\\) m och 12 m.</p></li><li><p class=\"facit-rubrik\">Pythagoras sats: \\(c^2=6^2+12^2\\)</p><div class=\"facit-matte\">\\[c=\\sqrt{36+144}=\\sqrt{180}\\approx13{,}4\\]</div></li><li><p class=\"facit-rubrik\">Tomtens omkrets</p><div class=\"facit-matte\">\\[20+12+14+13{,}4\\approx59{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 59,4 m</p></div>",
   "familj": "Arbetslivsuppgifter med ritningar",
   "formaga": [
     "problemlösning",
@@ -148814,10 +148854,11 @@ window.BANKMA1 = [
   "arbetsinsats": 2,
   "ledtrad": "<p>Använd Pythagoras sats för den sneda sidan.</p>",
   "svarstyp": "numeriskt",
-  "rättSvar": 59.4,
-  "tolerans": 0.05,
+  "rättSvar": 59.41640786499874,
+  "tolerans": 1e-09,
   "svarFormat": "numeriskt",
-  "svarEnhet": "m"
+  "svarEnhet": "m",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.592",
@@ -148830,7 +148871,7 @@ window.BANKMA1 = [
   "poang": "1/0/0",
   "typ": "enhetsbyte för area",
   "t": "<p>En skiva har arean 3 500 cm². Hur många m² är det?</p>",
-  "s": "<div class=\"facit-v2\"><p>\\(1\\ \\text{m}^2=100\\cdot100\\ \\text{cm}^2=10\\,000\\ \\text{cm}^2\\). Därför är \\(3\\,500\\ \\text{cm}^2=0{,}35\\ \\text{m}^2\\).</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvadratmeter: \\(1\\text{ m}^2=100\\text{ cm}\\cdot100\\text{ cm}\\)</p><div class=\"facit-matte\">\\[1\\text{ m}^2=10\\,000\\text{ cm}^2\\]</div></li><li><p class=\"facit-rubrik\">Dela med 10 000</p><div class=\"facit-matte\">\\[\\frac{3\\,500}{10\\,000}=0{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,35 m²</p></div>",
   "familj": "Arbetslivsuppgifter med ritningar",
   "formaga": [
     "procedur",
@@ -148847,7 +148888,8 @@ window.BANKMA1 = [
   "rättSvar": 0.35,
   "tolerans": 0,
   "svarFormat": "numeriskt",
-  "svarEnhet": "m²"
+  "svarEnhet": "m²",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "4.593",
@@ -154116,7 +154158,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "rektangelns area",
     "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"324\" height=\"222\" viewBox=\"0 0 324 222\" role=\"img\" aria-label=\"Rektangel 8 cm lång och 5 cm bred.\"><title>Rektangel 8 cm lång och 5 cm bred.</title><rect x=\"1\" y=\"1\" width=\"322\" height=\"220\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 284.0,30.0 284.0,170.0 60.0,170.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"186.0\" x2=\"284.0\" y2=\"186.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"181.0\" x2=\"60.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"284.0\" y1=\"181.0\" x2=\"284.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"151.8\" y=\"192.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"172.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">8 cm</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"170.0\" x2=\"37.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"7.8\" y=\"92.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">5 cm</text></svg></span><p>Hur stor är rektangelns area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[8\\cdot5=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=l\\cdot b\\)</p><div class=\"facit-matte\">\\[A=8\\cdot5=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 cm²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "procedur"
@@ -154132,7 +154174,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 40,
     "tolerans": 0,
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.718",
@@ -154145,7 +154188,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "rektangelns omkrets",
     "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"340\" height=\"133\" viewBox=\"0 0 340 133\" role=\"img\" aria-label=\"Rektangulär matta 14 dm lång och 3 dm bred.\"><title>Rektangulär matta 14 dm lång och 3 dm bred.</title><rect x=\"1\" y=\"1\" width=\"338\" height=\"131\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 300.0,30.0 300.0,81.4 60.0,81.4\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"97.4\" x2=\"300.0\" y2=\"97.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"92.4\" x2=\"60.0\" y2=\"102.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"300.0\" y1=\"92.4\" x2=\"300.0\" y2=\"102.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"155.7\" y=\"103.4\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"180.0\" y=\"116.4\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">14 dm</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"81.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"81.4\" x2=\"37.0\" y2=\"81.4\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"7.8\" y=\"47.7\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"60.7\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3 dm</text></svg></span><p>Hur lång är kanten runt den rektangulära mattan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns omkrets: \\(O=2l+2b\\)</p><div class=\"facit-matte\">\\[2\\cdot14+2\\cdot3=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 dm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kanten runt mattan är omkretsen: \\(O=2l+2b\\)</p><div class=\"facit-matte\">\\[O=2\\cdot14+2\\cdot3=28+6=34\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 34 dm</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "procedur"
@@ -154161,7 +154204,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 34,
     "tolerans": 0,
-    "svarEnhet": "dm"
+    "svarEnhet": "dm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.719",
@@ -154174,7 +154218,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "triangelns area med höjd",
     "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Triangel med basen 10 cm och höjden 7 cm.\"><title>Triangel med basen 10 cm och höjden 7 cm.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40.0,190.0 300.0,190.0 200.0,40.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"206.0\" x2=\"300.0\" y2=\"206.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"40.0\" y1=\"201.0\" x2=\"40.0\" y2=\"211.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"300.0\" y1=\"201.0\" x2=\"300.0\" y2=\"211.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"145.7\" y=\"212.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"170.0\" y=\"225.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">10 cm</text><line x1=\"200.0\" y1=\"40.0\" x2=\"200.0\" y2=\"190.0\" stroke=\"#c2410c\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><rect x=\"206.0\" y=\"107.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"210.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">7 cm</text><path d=\"M210.0 190.0 L210.0 180.0 L200.0 180.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"1.3\"/></svg></span><p>Hur stor är triangelns area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{10\\cdot7}{2}=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{10\\cdot7}{2}=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 cm²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "procedur"
@@ -154190,7 +154234,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 35,
     "tolerans": 0,
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.720",
@@ -154203,7 +154248,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "area genom att räkna rutor",
     "t": "<p>Varje ruta i rutnätet har arean 1 cm².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"284\" height=\"252\" viewBox=\"0 0 284 252\" role=\"img\" aria-label=\"Figur av 14 rutor på ett rutnät.\"><title>Figur av 14 rutor på ett rutnät.</title><rect x=\"1\" y=\"1\" width=\"282\" height=\"250\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"30.0\" y1=\"30.0\" x2=\"30.0\" y2=\"198.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"58.0\" y1=\"30.0\" x2=\"58.0\" y2=\"198.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"86.0\" y1=\"30.0\" x2=\"86.0\" y2=\"198.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"114.0\" y1=\"30.0\" x2=\"114.0\" y2=\"198.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"142.0\" y1=\"30.0\" x2=\"142.0\" y2=\"198.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"170.0\" y1=\"30.0\" x2=\"170.0\" y2=\"198.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"198.0\" y1=\"30.0\" x2=\"198.0\" y2=\"198.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"226.0\" y1=\"30.0\" x2=\"226.0\" y2=\"198.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"254.0\" y1=\"30.0\" x2=\"254.0\" y2=\"198.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"30.0\" x2=\"254.0\" y2=\"30.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"58.0\" x2=\"254.0\" y2=\"58.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"86.0\" x2=\"254.0\" y2=\"86.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"114.0\" x2=\"254.0\" y2=\"114.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"142.0\" x2=\"254.0\" y2=\"142.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"170.0\" x2=\"254.0\" y2=\"170.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><line x1=\"30.0\" y1=\"198.0\" x2=\"254.0\" y2=\"198.0\" stroke=\"#d7dee6\" stroke-width=\"1\"/><rect x=\"59\" y=\"59\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"87\" y=\"59\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"115\" y=\"59\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"59\" y=\"87\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"87\" y=\"87\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"115\" y=\"87\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"59\" y=\"115\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"87\" y=\"115\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"59\" y=\"143\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"87\" y=\"143\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"115\" y=\"143\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"143\" y=\"143\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"171\" y=\"143\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"199\" y=\"143\" width=\"26\" height=\"26\" fill=\"#fbe3d6\" stroke=\"#c2410c\" stroke-width=\"1\"/><rect x=\"30\" y=\"210\" width=\"28\" height=\"28\" fill=\"#fbe3d6\" stroke=\"#c2410c\"/><text x=\"66.0\" y=\"229.6\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" fill=\"#5b6773\">= 1 cm²</text></svg></span><p>Hur stor är den färgade ytan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de färgade rutorna</p><p>14 rutor på 1 cm² vardera.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna de färgade rutorna rad för rad</p><p>Det blir 14 rutor.</p></li><li><p class=\"facit-rubrik\">Varje ruta är 1 cm²</p><div class=\"facit-matte\">\\[14\\cdot1=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 cm²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "begrepp"
@@ -154219,7 +154264,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 14,
     "tolerans": 0,
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.721",
@@ -154232,7 +154278,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "cirkelns area",
     "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"250\" viewBox=\"0 0 300 250\" role=\"img\" aria-label=\"Cirkel med radien 5 cm.\"><title>Cirkel med radien 5 cm.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"150\" cy=\"130\" r=\"90\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"240.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"158.5\" y=\"107.0\" width=\"73.0\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"195.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">r = 5 cm</text><circle cx=\"150\" cy=\"130\" r=\"3\" fill=\"#172b3a\"/></svg></span><p>Beräkna cirkelns area.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot5^2\\approx78{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 78,5 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns area: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[A=\\pi\\cdot5^2=25\\pi\\approx78{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 78,5 cm²</p></div>",
     "familj": "Cirkelns omkrets och area",
     "formaga": [
       "procedur"
@@ -154247,8 +154293,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 78.53981633974483,
-    "tolerans": 0.1,
-    "svarEnhet": "cm²"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.722",
@@ -154261,7 +154308,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "cirkelns omkrets ur diameter",
     "t": "<p>En rund tallrik har diametern 26 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"250\" viewBox=\"0 0 300 250\" role=\"img\" aria-label=\"Cirkel med diametern 26 cm.\"><title>Cirkel med diametern 26 cm.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"248\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><circle cx=\"150\" cy=\"130\" r=\"90\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"60.0\" y1=\"130.0\" x2=\"240.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"109.5\" y=\"107.0\" width=\"81.1\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"150.0\" y=\"120.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">d = 26 cm</text><circle cx=\"150\" cy=\"130\" r=\"3\" fill=\"#172b3a\"/></svg></span><p>Hur stor är tallrikens omkrets?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Cirkelns omkrets: \\(O=\\pi d\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot26\\approx81{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 82 cm</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tallrikens omkrets: \\(O=\\pi d\\)</p><div class=\"facit-matte\">\\[O=\\pi\\cdot26\\approx81{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 82 cm</p></div>",
     "familj": "Cirkelns omkrets och area",
     "formaga": [
       "procedur"
@@ -154276,8 +154323,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 81.68140899333463,
-    "tolerans": 0.3,
-    "svarEnhet": "cm"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.723",
@@ -154290,7 +154338,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "parallellogrammets area",
     "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Parallellogram med basen 7 cm och höjden 4 cm.\"><title>Parallellogram med basen 7 cm och höjden 4 cm.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40.0,180.0 240.0,180.0 320.0,60.0 120.0,60.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"196.0\" x2=\"240.0\" y2=\"196.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"40.0\" y1=\"191.0\" x2=\"40.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"240.0\" y1=\"191.0\" x2=\"240.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"119.8\" y=\"202.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"140.0\" y=\"215.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">7 cm</text><line x1=\"120.0\" y1=\"60.0\" x2=\"120.0\" y2=\"180.0\" stroke=\"#c2410c\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><rect x=\"126.0\" y=\"112.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"130.0\" y=\"125.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">4 cm</text><path d=\"M130.0 180.0 L130.0 170.0 L120.0 170.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"1.3\"/></svg></span><p>Vilken area har parallellogrammen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellogrammets area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[7\\cdot4=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallellogram: \\(A=b\\cdot h\\)</p><p>Höjden 4 cm står vinkelrätt mot basen. Den sneda sidan används inte.</p><div class=\"facit-matte\">\\[A=7\\cdot4=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 28 cm²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "procedur"
@@ -154306,7 +154354,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 28,
     "tolerans": 0,
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.724",
@@ -154319,7 +154368,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "kvadrat ur omkrets",
     "t": "<p>En kvadratisk tavla har omkretsen 36 cm. Hur stor är tavlans area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidan ur omkretsen</p><div class=\"facit-matte\">\\[\\frac{36}{4}=9\\]</div></li><li><p class=\"facit-rubrik\">Kvadratens area</p><div class=\"facit-matte\">\\[9\\cdot9=81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 81 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sidan ur omkretsen: \\(O=4s\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&36=4s\\\\&s=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Tavlans area: \\(A=s^2\\)</p><div class=\"facit-matte\">\\[A=9^2=81\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 81 cm²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "procedur"
@@ -154335,7 +154384,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 81,
     "tolerans": 0,
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.725",
@@ -154348,7 +154398,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "husgavel",
     "t": "<p>Husgaveln i figuren ska målas.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"380\" height=\"290\" viewBox=\"0 0 380 290\" role=\"img\" aria-label=\"Husgavel: en rektangel 6 m bred och 3 m hög med en triangel ovanpå. Triangelns höjd är 2 m.\"><title>Husgavel: en rektangel 6 m bred och 3 m hög med en triangel ovanpå. Triangelns höjd är 2 m.</title><rect x=\"1\" y=\"1\" width=\"378\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,230.0 300.0,230.0 300.0,110.0 180.0,30.0 60.0,110.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"246.0\" x2=\"300.0\" y2=\"246.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"241.0\" x2=\"60.0\" y2=\"251.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"300.0\" y1=\"241.0\" x2=\"300.0\" y2=\"251.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"163.8\" y=\"252.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"180.0\" y=\"265.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">6 m</text><line x1=\"316.0\" y1=\"230.0\" x2=\"316.0\" y2=\"110.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"311.0\" y1=\"230.0\" x2=\"321.0\" y2=\"230.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"311.0\" y1=\"110.0\" x2=\"321.0\" y2=\"110.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"313.8\" y=\"162.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"330.0\" y=\"175.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">3 m</text><line x1=\"180.0\" y1=\"30.0\" x2=\"180.0\" y2=\"110.0\" stroke=\"#c2410c\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><rect x=\"186.0\" y=\"62.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"190.0\" y=\"75.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">2 m</text><path d=\"M190.0 110.0 L190.0 100.0 L180.0 100.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"1.3\"/></svg></span><p>Hur stor yta ska målas?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Rektangeln och triangeln var för sig:</p></li><li><div class=\"facit-matte\">\\[6\\cdot3=18\\ \\mathrm{m^2}\\]</div></li><li><div class=\"facit-matte\">\\[\\frac{6\\cdot2}{2}=6\\ \\mathrm{m^2}\\]</div></li><li><div class=\"facit-matte\">\\[18+6=24\\ \\mathrm{m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 m².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den nedre delen är en rektangel: \\(A=l\\cdot b\\)</p><div class=\"facit-matte\">\\[6\\cdot3=18\\]</div></li><li><p class=\"facit-rubrik\">Taket är en triangel: \\(A=\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{6\\cdot2}{2}=6\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop delarna</p><div class=\"facit-matte\">\\[18+6=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24 m²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "problemlösning",
@@ -154365,7 +154415,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 24,
     "tolerans": 0,
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.726",
@@ -154378,7 +154429,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "halvcirkelns area",
     "t": "<p>En scen har formen av en halvcirkel med radien 4 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"170\" viewBox=\"0 0 300 170\" role=\"img\" aria-label=\"Halvcirkel med radien 4 m.\"><title>Halvcirkel med radien 4 m.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"168\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M60.0 130.0 C60.0 80.3 100.3 40.0 150.0 40.0 C199.7 40.0 240.0 80.3 240.0 130.0 Z\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"150.0\" y1=\"130.0\" x2=\"240.0\" y2=\"130.0\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"162.6\" y=\"139.0\" width=\"64.8\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"195.0\" y=\"152.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">r = 4 m</text><circle cx=\"150\" cy=\"130\" r=\"3\" fill=\"#172b3a\"/></svg></span><p>Hur stor är scenens area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[A=\\frac{\\pi r^2}{2}=\\frac{\\pi\\cdot4^2}{2}\\approx25{,}1\\ \\mathrm{m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 25 m².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halva cirkelns area: \\(A=\\frac{\\pi r^2}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{\\pi\\cdot4^2}{2}=8\\pi\\approx25{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 25 m²</p></div>",
     "familj": "Cirkelns omkrets och area",
     "formaga": [
       "procedur"
@@ -154393,8 +154444,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 25.132741228718345,
-    "tolerans": 0.1,
-    "svarEnhet": "m²"
+    "tolerans": 1e-09,
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.727",
@@ -154407,7 +154459,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "parallelltrapets",
     "t": "<span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"360\" height=\"230\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Parallelltrapets med de parallella sidorna 10 cm och 6 cm och höjden 4 cm.\"><title>Parallelltrapets med de parallella sidorna 10 cm och 6 cm och höjden 4 cm.</title><rect x=\"1\" y=\"1\" width=\"358\" height=\"228\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"40.0,180.0 320.0,180.0 240.0,70.0 110.0,70.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"40.0\" y1=\"196.0\" x2=\"320.0\" y2=\"196.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"40.0\" y1=\"191.0\" x2=\"40.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"320.0\" y1=\"191.0\" x2=\"320.0\" y2=\"201.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"155.7\" y=\"202.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"180.0\" y=\"215.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">10 cm</text><line x1=\"110.0\" y1=\"54.0\" x2=\"240.0\" y2=\"54.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"110.0\" y1=\"59.0\" x2=\"110.0\" y2=\"49.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"240.0\" y1=\"59.0\" x2=\"240.0\" y2=\"49.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"154.8\" y=\"32.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"175.0\" y=\"45.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">6 cm</text><line x1=\"110.0\" y1=\"70.0\" x2=\"110.0\" y2=\"180.0\" stroke=\"#c2410c\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\"/><rect x=\"116.0\" y=\"117.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"120.0\" y=\"130.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#c2410c\" font-weight=\"bold\">4 cm</text><path d=\"M120.0 180.0 L120.0 170.0 L110.0 170.0\" fill=\"none\" stroke=\"#c2410c\" stroke-width=\"1.3\"/></svg></span><p>Beräkna parallelltrapetsens area.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallelltrapetsens area: \\(A=\\frac{(a+b)\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{(10+6)\\cdot4}{2}=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallelltrapets: \\(A=\\frac{(a+b)\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\frac{(10+6)\\cdot4}{2}=\\frac{64}{2}=32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 32 cm²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "procedur"
@@ -154423,7 +154475,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 32,
     "tolerans": 0,
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.728",
@@ -154436,7 +154489,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "skylt med cirkulärt hål",
     "t": "<p>En skylt är 60 cm lång och 40 cm bred. Mitt i skylten sågas ett runt hål med radien 10 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"310\" height=\"222\" viewBox=\"0 0 310 222\" role=\"img\" aria-label=\"Rektangel 60 cm gånger 40 cm med ett cirkulärt hål med radien 10 cm i mitten.\"><title>Rektangel 60 cm gånger 40 cm med ett cirkulärt hål med radien 10 cm i mitten.</title><rect x=\"1\" y=\"1\" width=\"308\" height=\"220\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 270.0,30.0 270.0,170.0 60.0,170.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"186.0\" x2=\"270.0\" y2=\"186.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"181.0\" x2=\"60.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"270.0\" y1=\"181.0\" x2=\"270.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"140.7\" y=\"192.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"165.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">60 cm</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"170.0\" x2=\"37.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"3.7\" y=\"92.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">40 cm</text><circle cx=\"165.0\" cy=\"100.0\" r=\"35.0\" fill=\"#fff\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"165.0\" y1=\"100.0\" x2=\"200.0\" y2=\"100.0\" stroke=\"#c2410c\" stroke-width=\"2\"/><rect x=\"159.7\" y=\"80.0\" width=\"45.7\" height=\"17\" rx=\"3\" fill=\"#fff\"/><text x=\"182.5\" y=\"92.0\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" fill=\"#c2410c\" font-weight=\"bold\">10 cm</text></svg></span><p>Hur stor area har den del av skylten som finns kvar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[60\\cdot40=2\\,400\\ \\mathrm{cm^2}\\]</div></li><li><div class=\"facit-matte\">\\[\\pi\\cdot10^2\\approx314\\ \\mathrm{cm^2}\\]</div></li><li><div class=\"facit-matte\">\\[2\\,400-314\\approx2\\,086\\ \\mathrm{cm^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 090 cm².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela skylten: \\(A=l\\cdot b\\)</p><div class=\"facit-matte\">\\[60\\cdot40=2\\,400\\]</div></li><li><p class=\"facit-rubrik\">Hålet: \\(A=\\pi r^2\\)</p><div class=\"facit-matte\">\\[\\pi\\cdot10^2=100\\pi\\approx314\\]</div></li><li><p class=\"facit-rubrik\">Dra bort hålet</p><div class=\"facit-matte\">\\[2\\,400-314\\approx2\\,086\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 2 090 cm²</p></div>",
     "familj": "Arbetslivsuppgifter med ritningar",
     "formaga": [
       "procedur"
@@ -154451,8 +154504,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 2085.840734641021,
-    "tolerans": 1,
-    "svarEnhet": "cm²"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.729",
@@ -154465,7 +154519,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "jämföra areor på rutnät",
     "t": "<p>Figurerna A–D är ritade på ett rutnät där varje ruta är 1 cm².</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"420\" height=\"200\" viewBox=\"0 0 420 200\" role=\"img\" aria-label=\"Fyra figurer på rutnät: rektangel A, triangel B, smal rektangel C och L-form D.\"><title>Fyra figurer på rutnät: rektangel A, triangel B, smal rektangel C och L-form D.</title><rect x=\"1\" y=\"1\" width=\"418\" height=\"198\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"20.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"40.0\" y1=\"40.0\" x2=\"40.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"60.0\" y1=\"40.0\" x2=\"60.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"80.0\" y1=\"40.0\" x2=\"80.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"100.0\" y1=\"40.0\" x2=\"100.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"120.0\" y1=\"40.0\" x2=\"120.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"140.0\" y1=\"40.0\" x2=\"140.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"160.0\" y1=\"40.0\" x2=\"160.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"180.0\" y1=\"40.0\" x2=\"180.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"200.0\" y1=\"40.0\" x2=\"200.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"220.0\" y1=\"40.0\" x2=\"220.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"240.0\" y1=\"40.0\" x2=\"240.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"260.0\" y1=\"40.0\" x2=\"260.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"280.0\" y1=\"40.0\" x2=\"280.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"300.0\" y1=\"40.0\" x2=\"300.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"320.0\" y1=\"40.0\" x2=\"320.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"340.0\" y1=\"40.0\" x2=\"340.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"360.0\" y1=\"40.0\" x2=\"360.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"380.0\" y1=\"40.0\" x2=\"380.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"400.0\" y1=\"40.0\" x2=\"400.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"40.0\" x2=\"400.0\" y2=\"40.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"60.0\" x2=\"400.0\" y2=\"60.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"80.0\" x2=\"400.0\" y2=\"80.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"100.0\" x2=\"400.0\" y2=\"100.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"120.0\" x2=\"400.0\" y2=\"120.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"140.0\" x2=\"400.0\" y2=\"140.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"160.0\" x2=\"400.0\" y2=\"160.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><line x1=\"20.0\" y1=\"180.0\" x2=\"400.0\" y2=\"180.0\" stroke=\"#e3e8ee\" stroke-width=\"1\"/><polygon points=\"40.0,60.0 120.0,60.0 120.0,120.0 40.0,120.0\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"71.7\" y=\"22.0\" width=\"16.7\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"80.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">A</text><polygon points=\"140.0,160.0 240.0,160.0 180.0,60.0\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"171.7\" y=\"22.0\" width=\"16.7\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"180.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">B</text><polygon points=\"260.0,60.0 300.0,60.0 300.0,160.0 260.0,160.0\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"271.6\" y=\"22.0\" width=\"16.7\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"280.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">C</text><polygon points=\"320.0,160.0 380.0,160.0 380.0,100.0 340.0,100.0 340.0,60.0 320.0,60.0\" fill=\"#e7f1fb\" stroke=\"#2f6fca\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"341.6\" y=\"22.0\" width=\"16.7\" height=\"19\" rx=\"3\" fill=\"#fff\"/><text x=\"350.0\" y=\"36.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#172b3a\" font-weight=\"bold\">D</text></svg></span><p>Vilken figur har störst area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A: \\(4\\cdot3=12\\). B: \\(\\frac{5\\cdot5}{2}=12{,}5\\). C: \\(2\\cdot5=10\\). D: \\(3\\cdot3+1\\cdot2=11\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangeln A och parallellogrammet C: bas · höjd</p><div class=\"facit-matte\">\\[\\begin{aligned}&A:\\ 4\\cdot3=12\\\\&C:\\ 2\\cdot5=10\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Triangeln B: \\(\\frac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{5\\cdot5}{2}=12{,}5\\]</div></li><li><p class=\"facit-rubrik\">Figur D delas i en kvadrat och en rektangel</p><div class=\"facit-matte\">\\[3\\cdot3+1\\cdot2=11\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>12,5 cm² är störst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "begrepp",
@@ -154502,7 +154556,8 @@ window.BANKMA1 = [
         "ratt": false,
         "kommentar": "D har 11 cm²."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.730",
@@ -154515,7 +154570,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "kvartscirkel",
     "t": "<p>En gräsmatta har formen av en kvartscirkel med radien 8 m.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"240\" viewBox=\"0 0 300 240\" role=\"img\" aria-label=\"Kvartscirkel med radien 8 m.\"><title>Kvartscirkel med radien 8 m.</title><rect x=\"1\" y=\"1\" width=\"298\" height=\"238\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><path d=\"M90.0 170.0 L216.0 170.0 C216.0 100.4 159.6 44.0 90.0 44.0 Z\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"186.0\" x2=\"216.0\" y2=\"186.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"90.0\" y1=\"181.0\" x2=\"90.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"216.0\" y1=\"181.0\" x2=\"216.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"136.8\" y=\"192.0\" width=\"32.4\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"153.0\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">8 m</text></svg></span><p>Hur stor är gräsmattans area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kvartscirkel är en fjärdedel av cirkeln</p><div class=\"facit-matte\">\\[\\frac{\\pi\\cdot8^2}{4}\\approx50{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 50 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En fjärdedel av cirkelns area: \\(A=\\frac{\\pi r^2}{4}\\)</p><div class=\"facit-matte\">\\[A=\\frac{\\pi\\cdot8^2}{4}=16\\pi\\approx50{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 50 m²</p></div>",
     "familj": "Cirkelns omkrets och area",
     "formaga": [
       "procedur"
@@ -154530,8 +154585,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 50.26548245743669,
-    "tolerans": 0.1,
-    "svarEnhet": "m²"
+    "tolerans": 1e-09,
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.731",
@@ -154544,7 +154600,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "fotbollsplan",
     "t": "<p>En fotbollsplan är 105 m lång och 68 m bred.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"316\" height=\"222\" viewBox=\"0 0 316 222\" role=\"img\" aria-label=\"Fotbollsplan 105 m lång och 68 m bred.\"><title>Fotbollsplan 105 m lång och 68 m bred.</title><rect x=\"1\" y=\"1\" width=\"314\" height=\"220\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"60.0,30.0 276.2,30.0 276.2,170.0 60.0,170.0\" fill=\"#d9efd2\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"60.0\" y1=\"186.0\" x2=\"276.2\" y2=\"186.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"60.0\" y1=\"181.0\" x2=\"60.0\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"276.2\" y1=\"181.0\" x2=\"276.2\" y2=\"191.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"143.8\" y=\"192.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"168.1\" y=\"205.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">105 m</text><line x1=\"42.0\" y1=\"30.0\" x2=\"42.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"30.0\" x2=\"37.0\" y2=\"30.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"47.0\" y1=\"170.0\" x2=\"37.0\" y2=\"170.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"7.8\" y=\"92.0\" width=\"40.5\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"28.0\" y=\"105.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">68 m</text><line x1=\"168.1\" y1=\"30.0\" x2=\"168.1\" y2=\"170.0\" stroke=\"#fff\" stroke-width=\"2\"/><circle cx=\"168.1\" cy=\"100.0\" r=\"18.8\" fill=\"none\" stroke=\"#fff\" stroke-width=\"2\"/></svg></span><p>Hur stor är planens area?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[105\\cdot68=7\\,140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 140 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Planen är en rektangel: \\(A=l\\cdot b\\)</p><div class=\"facit-matte\">\\[A=105\\cdot68=7\\,140\\]</div><p>Det är ungefär 0,7 hektar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 140 m²</p></div>",
     "familj": "Arbetslivsuppgifter med ritningar",
     "formaga": [
       "procedur"
@@ -154560,7 +154616,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 7140,
     "tolerans": 0,
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.732",
@@ -154573,7 +154630,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "typ": "area i blandade enheter",
     "t": "<p>En altan är 3 m lång och 250 cm bred. Hur många kvadratmeter är altanen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[250\\ \\mathrm{cm}=2{,}5\\ \\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Rektangelns area: \\(A=b\\cdot h\\)</p><div class=\"facit-matte\">\\[3\\cdot2{,}5=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör om bredden till meter</p><div class=\"facit-matte\">\\[250\\text{ cm}=2{,}5\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Altanens area: \\(A=l\\cdot b\\)</p><div class=\"facit-matte\">\\[A=3\\cdot2{,}5=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 m²</p></div>",
     "familj": "Omkrets och area av månghörningar",
     "formaga": [
       "procedur"
@@ -154589,7 +154646,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 7.5,
     "tolerans": 0.01,
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "4.733",
@@ -154602,7 +154660,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "fönster med halvcirkel",
     "t": "<p>Den nedre delen av ett fönster är en rektangel som är 80 cm bred och 100 cm hög. Upptill avslutas fönstret med en halvcirkel med diametern 80 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"290\" height=\"270\" viewBox=\"0 0 290 270\" role=\"img\" aria-label=\"Fönster: rektangel 80 cm bred och 100 cm hög med en halvcirkel ovanpå.\"><title>Fönster: rektangel 80 cm bred och 100 cm hög med en halvcirkel ovanpå.</title><rect x=\"1\" y=\"1\" width=\"288\" height=\"268\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"90.0,220.0 210.0,220.0 210.0,70.0 90.0,70.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M90.0 70.0 C90.0 36.9 116.9 10.0 150.0 10.0 C183.1 10.0 210.0 36.9 210.0 70.0\" fill=\"#e7f1fb\" stroke=\"#172b3a\" stroke-width=\"2\"/><line x1=\"90.0\" y1=\"236.0\" x2=\"210.0\" y2=\"236.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"90.0\" y1=\"231.0\" x2=\"90.0\" y2=\"241.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"210.0\" y1=\"231.0\" x2=\"210.0\" y2=\"241.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"125.7\" y=\"242.0\" width=\"48.6\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"150.0\" y=\"255.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">80 cm</text><line x1=\"72.0\" y1=\"70.0\" x2=\"72.0\" y2=\"220.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"77.0\" y1=\"70.0\" x2=\"67.0\" y2=\"70.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><line x1=\"77.0\" y1=\"220.0\" x2=\"67.0\" y2=\"220.0\" stroke=\"#5b6773\" stroke-width=\"1.3\"/><rect x=\"29.6\" y=\"137.0\" width=\"56.7\" height=\"18\" rx=\"3\" fill=\"#fff\"/><text x=\"58.0\" y=\"150.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\" font-weight=\"bold\">100 cm</text></svg></span><p>Hur lång är fönstrets ytterkant?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Raka delar: \\(100+80+100=280\\) cm.</p></li><li><div class=\"facit-matte\">\\[\\text{halvcirkel: }\\frac{\\pi\\cdot80}{2}\\approx125{,}7\\ \\mathrm{cm}\\]</div></li><li><div class=\"facit-matte\">\\[O\\approx280+125{,}7\\approx406\\ \\mathrm{cm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 406 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De raka delarna</p><p>Rektangelns översida ingår inte, eftersom halvcirkeln sitter där.</p><div class=\"facit-matte\">\\[100+80+100=280\\]</div></li><li><p class=\"facit-rubrik\">Halva cirkelns omkrets: \\(\\frac{\\pi d}{2}\\)</p><div class=\"facit-matte\">\\[\\frac{\\pi\\cdot80}{2}=40\\pi\\approx125{,}7\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[280+125{,}7\\approx406\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 406 cm</p></div>",
     "familj": "Arbetslivsuppgifter med ritningar",
     "formaga": [
       "problemlösning",
@@ -154618,8 +154676,9 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 405.66370614359175,
-    "tolerans": 1,
-    "svarEnhet": "cm"
+    "tolerans": 1e-09,
+    "svarEnhet": "cm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1500",

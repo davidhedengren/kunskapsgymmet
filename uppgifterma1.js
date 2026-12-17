@@ -125700,7 +125700,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag för \\(\\frac{5980}{31}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[\\frac{5\\,980}{31}\\approx\\frac{6\\,000}{30}=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 980 är nära 6 000 och 31 är nära 30</p><div class=\"facit-matte\">\\[\\frac{5\\,980}{31}\\approx\\frac{6\\,000}{30}=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 200.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
@@ -125717,7 +125717,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.05",
@@ -126173,7 +126174,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En vägg är 7,8 m bred och 2,4 m hög. Färgen räcker till 9 m² per liter och säljs i 2,5-litersburkar. Vilket alternativ ger både ett rimligt överslag och korrekt kontroll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>8·2,5 ≈ 20 m² är ett rimligt överslag.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">En burk täcker</p><div class=\"facit-matte\">\\[2{,}5\\cdot 9=22{,}5\\, \\mathrm{m^2}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Exakt väggarea är</p><div class=\"facit-matte\">\\[7{,}8\\cdot 2{,}4=18{,}72\\, \\mathrm{m^2}\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar: En burk räcker enligt uppgiften.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag av väggens area</p><div class=\"facit-matte\">\\[7{,}8\\cdot2{,}4\\approx8\\cdot2{,}5=20\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">En burk räcker till</p><div class=\"facit-matte\">\\[2{,}5\\cdot9=22{,}5\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med exakta mått</p><div class=\"facit-matte\">\\[7{,}8\\cdot2{,}4=18{,}72\\text{ m}^2\\]</div><p>18,72 m² är mindre än 22,5 m², så en burk räcker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Väggen är ungefär 20 m², en burk täcker 22,5 m², exakt area är 18,72 m², så en burk räcker.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -126192,7 +126193,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Väggen är ungefär 2 m²; en burk täcker 9 m²; exakt area är 1,872 m², så en burk räcker.", "ratt": false, "kommentar": "Arean är ungefär 8 · 2,5 = 20 m², inte 2 m²."}, {"txt": "Väggen är ungefär 20 m²; en burk täcker 22,5 m²; exakt area är 18,72 m², så en burk räcker.", "ratt": true}, {"txt": "Väggen är ungefär 20 m²; en burk täcker 2,5 m²; exakt area är 18,72 m², så en burk räcker inte.", "ratt": false, "kommentar": "En burk innehåller 2,5 liter och räcker därför till 2,5 · 9 = 22,5 m²."}, {"txt": "Väggen är ungefär 80 m²; en burk täcker 22,5 m²; exakt area är 78,24 m², så en burk räcker inte.", "ratt": false, "kommentar": "Arean är ungefär 8 · 2,5 = 20 m², inte 80 m²."}]
+    "alternativ": [
+      {
+        "txt": "Väggen är ungefär 2 m²; en burk täcker 9 m²; exakt area är 1,872 m², så en burk räcker.",
+        "ratt": false,
+        "kommentar": "Arean är ungefär 8 · 2,5 = 20 m², inte 2 m²."
+      },
+      {
+        "txt": "Väggen är ungefär 20 m²; en burk täcker 22,5 m²; exakt area är 18,72 m², så en burk räcker.",
+        "ratt": true
+      },
+      {
+        "txt": "Väggen är ungefär 20 m²; en burk täcker 2,5 m²; exakt area är 18,72 m², så en burk räcker inte.",
+        "ratt": false,
+        "kommentar": "En burk innehåller 2,5 liter och räcker därför till 2,5 · 9 = 22,5 m²."
+      },
+      {
+        "txt": "Väggen är ungefär 80 m²; en burk täcker 22,5 m²; exakt area är 78,24 m², så en burk räcker inte.",
+        "ratt": false,
+        "kommentar": "Arean är ungefär 8 · 2,5 = 20 m², inte 80 m²."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.16",
@@ -126204,13 +126226,13 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>47 delar kostar 198 kr styck. Gör ett rimligt överslag av totalkostnaden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[47\\cdot198\\approx50\\cdot200=10\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 000 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">47 är nära 50 och 198 är nära 200</p><div class=\"facit-matte\">\\[47\\cdot198\\approx50\\cdot200=10\\,000\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Andra rimliga överslag</p><p>47 · 200 = 9 400 kr är också ett bra överslag. Det exakta värdet är 9 306 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 10 000 kr.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
     "rättSvar": 10000,
-    "tolerans": null,
+    "tolerans": 1000,
     "självrättning": true,
     "formaga": [
       "procedur"
@@ -126221,7 +126243,10 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.17",
@@ -126861,7 +126886,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Längden 12,4 m och bredden 6,8 m är avrundade till närmaste tiondels meter. Vilket intervall måste rektangelns verkliga omkrets ligga i?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Verklig längd ligger i intervallet 12,35 ≤ L &lt; 12,45 och bredden i 6,75 ≤ B &lt; 6,85.</p></li><li><p>P=2(L+B), så <strong>38,2 ≤ P &lt; 38,6 m</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 38,2 m ≤ P &lt; 38,6 m.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervallen för de verkliga måtten</p><div class=\"facit-matte\">\\[12{,}35\\le L\\lt12{,}45\\]</div><div class=\"facit-matte\">\\[6{,}75\\le B\\lt6{,}85\\]</div></li><li><p class=\"facit-rubrik\">Omkretsen P = 2(L + B) i båda ändarna</p><div class=\"facit-matte\">\\[2(12{,}35+6{,}75)=38{,}2\\]</div><div class=\"facit-matte\">\\[2(12{,}45+6{,}85)=38{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 38,2 m ≤ P &lt; 38,6 m.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -126879,7 +126904,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "38,2 m ≤ P &lt; 38,6 m", "ratt": true}, {"txt": "38,2 m &lt; P ≤ 38,6 m", "ratt": false, "kommentar": "Det undre gränsvärdet ingår, eftersom 12,35 avrundas till 12,4. Det övre ingår inte."}, {"txt": "38,4 m ≤ P &lt; 38,8 m", "ratt": false, "kommentar": "Omkretsen med de avrundade måtten är 38,4 m. Varje mått kan vara högst 0,05 m fel, så omkretsen ligger mellan 38,2 och 38,6 m."}, {"txt": "38,0 m ≤ P &lt; 38,4 m", "ratt": false, "kommentar": "Omkretsen med de avrundade måtten är 38,4 m. Varje mått kan vara högst 0,05 m fel, så omkretsen ligger mellan 38,2 och 38,6 m."}]
+    "alternativ": [
+      {
+        "txt": "38,2 m ≤ P &lt; 38,6 m",
+        "ratt": true
+      },
+      {
+        "txt": "38,2 m &lt; P ≤ 38,6 m",
+        "ratt": false,
+        "kommentar": "Det undre gränsvärdet ingår, eftersom 12,35 avrundas till 12,4. Det övre ingår inte."
+      },
+      {
+        "txt": "38,4 m ≤ P &lt; 38,8 m",
+        "ratt": false,
+        "kommentar": "Omkretsen med de avrundade måtten är 38,4 m. Varje mått kan vara högst 0,05 m fel, så omkretsen ligger mellan 38,2 och 38,6 m."
+      },
+      {
+        "txt": "38,0 m ≤ P &lt; 38,4 m",
+        "ratt": false,
+        "kommentar": "Omkretsen med de avrundade måtten är 38,4 m. Varje mått kan vara högst 0,05 m fel, så omkretsen ligger mellan 38,2 och 38,6 m."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.29",
@@ -129946,7 +129992,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Uppskatta 19 % av 510 utan exakt beräkning. Ange ett rimligt överslag.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[0{,}19\\cdot510\\approx0{,}20\\cdot500=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">19 % är nära 20 % och 510 är nära 500</p><div class=\"facit-matte\">\\[0{,}20\\cdot500=100\\]</div></li><li><p class=\"facit-rubrik\">20 % är en femtedel</p><div class=\"facit-matte\">\\[\\frac{500}{5}=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 100.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -129963,7 +130009,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.103",
@@ -129975,7 +130022,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Ett rum uppmäts till 7,8 m × 4,6 m, där båda måtten är avrundade till närmaste 0,1 m. Golvplattor täcker 0,42 m² per paket. Du vill dessutom ha 5 % extra material för spill.</p><p>Hur många paket måste beställas för att vara säker på att materialet räcker, oavsett hur avrundningen av rummets mått slog?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För att vara säker måste de största möjliga måtten användas: L&lt;7,85 m och B&lt;4,65 m.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">En säker övre area är därför strax under</p><div class=\"facit-matte\">\\[7{,}85\\cdot 4{,}65=36{,}5025\\, \\mathrm{m^2}\\]</div></div></li><li><p>Med 5 % spill behövs strax under 38,328 m².</p></li><li><p>91 paket täcker bara 38,22 m², medan 92 paket täcker 38,64 m².</p></li><li><p>Man måste alltså beställa <strong>92 paket</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största möjliga mått</p><p>7,8 m kan vara nästan 7,85 m och 4,6 m nästan 4,65 m.</p></li><li><p class=\"facit-rubrik\">Största möjliga area</p><div class=\"facit-matte\">\\[7{,}85\\cdot4{,}65=36{,}5025\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">5 % extra för spill</p><div class=\"facit-matte\">\\[36{,}5025\\cdot1{,}05\\approx38{,}33\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal paket, avrundat uppåt</p><div class=\"facit-matte\">\\[\\frac{38{,}33}{0{,}42}\\approx91{,}3\\]</div><p>91 paket räcker till 38,22 m², vilket inte räcker. 92 paket räcker till 38,64 m².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 92 paket.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": true,
@@ -129992,7 +130039,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarEnhet": "paket",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.104",
@@ -130004,7 +130053,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "2/1/0",
     "t": "<p>Gör överslagsräkning genom att avrunda till lämpliga tal.</p><p>a) \\(612\\cdot0{,}48\\)<br>b) \\(1\\,970+3\\,120+4\\,050\\)<br>c) Jämför ditt överslag i a) med det exakta värdet. Blev överslaget för högt eller för lågt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett möjligt överslag är:</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>600·0,5 ≈ <strong>300</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2 000+3 000+4 000 ≈ <strong>9 000</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det exakta värdet i a är 612·0,48 = 293,76, så överslaget 300 blev <strong>något för högt</strong>.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Andra välmotiverade avrundningar kan ge andra rimliga överslag.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) 612 är nära 600 och 0,48 är nära 0,5</p><div class=\"facit-matte\">\\[600\\cdot0{,}5=300\\]</div></li><li><p class=\"facit-rubrik\">b) Avrunda varje term till närmaste tusental</p><div class=\"facit-matte\">\\[2\\,000+3\\,000+4\\,000=9\\,000\\]</div></li><li><p class=\"facit-rubrik\">c) Jämför med det exakta värdet</p><div class=\"facit-matte\">\\[612\\cdot0{,}48=293{,}76\\]</div><p>Överslaget 300 blev lite för högt. Andra välmotiverade avrundningar kan ge andra rimliga överslag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) ungefär 300  b) ungefär 9 000  c) för högt (exakt 293,76)</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": true,
@@ -130022,7 +130071,8 @@ window.BANKMA1 = [
     "spel": false,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.105",
@@ -130035,7 +130085,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>Tre personer uppskattar \\(398\\cdot51\\):</p><p>Vilket överslag bör ligga närmast det exakta värdet? Svara utan att först multiplicera exakt.</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Det exakta värdet ligger lite under 400·51 = 20 400, eftersom 398 är 2 mindre än 400.</p></li><li><p>Därför bör \\(400\\cdot51=20\\,400\\) ligga närmast.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Kontroll:</p><div class=\"facit-matte\">\\[398\\cdot 51=20\\,298\\]</div></div></li><li><p>Felen blir 298 för \\(400\\cdot50\\), 102 för \\(400\\cdot51\\) och 398 för \\(398\\cdot50\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hur mycket ändras varje faktor?</p><p>398 till 400 är en ändring på ungefär 0,5 %, men 51 till 50 är ungefär 2 %.</p></li><li><p class=\"facit-rubrik\">Ändra bara den faktor som ändras minst</p><p>Därför bör \\(400\\cdot51=20\\,400\\) ligga närmast.</p></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[398\\cdot51=20\\,298\\]</div><p>Felen blir 298, 102 och 398.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(400\\cdot51=20\\,400\\)</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": true,
@@ -130054,7 +130104,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "\\(400\\cdot50=20\\,000\\)", "ratt": false, "kommentar": "Här avrundas båda talen. Att ändra 51 till 50 är en relativt stor ändring."}, {"txt": "\\(400\\cdot51=20\\,400\\)", "ratt": true}, {"txt": "\\(398\\cdot50=19\\,900\\)", "ratt": false, "kommentar": "Att ändra 51 till 50 är en ändring på ungefär 2 %, men att ändra 398 till 400 bara 0,5 %."}]
+    "alternativ": [
+      {
+        "txt": "\\(400\\cdot50=20\\,000\\)",
+        "ratt": false,
+        "kommentar": "Här avrundas båda talen. Att ändra 51 till 50 är en relativt stor ändring."
+      },
+      {
+        "txt": "\\(400\\cdot51=20\\,400\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(398\\cdot50=19\\,900\\)",
+        "ratt": false,
+        "kommentar": "Att ändra 51 till 50 är en ändring på ungefär 2 %, men att ändra 398 till 400 bara 0,5 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.106",
@@ -130065,8 +130131,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Gör ett överslag för \\(398\\cdot21\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[398\\cdot21\\approx400\\cdot20=8\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 000</p></div>",
+    "t": "<p>Ett café säljer 398 koppar kaffe för 21 kr styck under en vecka. Gör ett överslag av vad kaffet ger i intäkt.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">398 är nära 400 och 21 kr är nära 20 kr</p><div class=\"facit-matte\">\\[398\\cdot21\\approx400\\cdot20=8\\,000\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 8 000 kr.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
@@ -130083,7 +130149,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.107",
@@ -130095,7 +130163,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En kartong är märkt 12,5 kg. Märkningen är avrundad till närmaste 0,1 kg. En pall får belastas med högst 1050 kg.</p><p>a) Kan man garantera att 84 sådana kartonger håller sig under gränsen?<br>b) Hur många kartonger kan man högst lasta om man vill vara säker enbart utifrån den avrundade märkningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>12,5 kg avrundat till närmaste 0,1 kg innebär att varje kartong kan väga nästan 12,55 kg.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>84·12,55 = 1 054,2 kg, så <strong>nej</strong>, 84 kan inte garanteras ligga under 1 050 kg.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[83\\cdot 12{,}55=1\\,041{,}65\\, \\mathrm{kg}\\]</div></div></li><li><p>Därför är <strong>83 kartonger</strong> högsta antal som säkert håller sig under gränsen utifrån märkningen.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största möjliga massa per kartong</p><p>12,5 kg avrundat till närmaste 0,1 kg kan vara nästan 12,55 kg.</p></li><li><p class=\"facit-rubrik\">84 kartonger i värsta fall</p><div class=\"facit-matte\">\\[84\\cdot12{,}55=1\\,054{,}2\\text{ kg}\\]</div><p>Det är mer än 1 050 kg, så det går inte att garantera.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal kartonger med den största massan</p><div class=\"facit-matte\">\\[\\frac{1\\,050}{12{,}55}\\approx83{,}7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[83\\cdot12{,}55=1\\,041{,}65\\text{ kg}\\]</div><p>83 kartonger ryms alltid under gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 83 kartonger.</p></div></div></div></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": true,
@@ -130127,27 +130195,28 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En kartong är märkt 12,5 kg. Märkningen är avrundad till närmaste 0,1 kg. En pall får belastas med högst 1050 kg.</p><p>Kan man garantera att 84 sådana kartonger håller sig under gränsen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>84·12,55 = 1 054,2 kg, så <strong>nej</strong>, 84 kan inte garanteras ligga under 1 050 kg.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största möjliga massa per kartong</p><p>12,5 kg avrundat till närmaste 0,1 kg kan vara nästan 12,55 kg.</p></li><li><p class=\"facit-rubrik\">84 kartonger i värsta fall</p><div class=\"facit-matte\">\\[84\\cdot12{,}55=1\\,054{,}2\\text{ kg}\\]</div><p>Det är mer än 1 050 kg, så det går inte att garantera.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Använd den största verkliga massa som fortfarande kan avrundas till 12,5 kg. Säkerhetsfrågan kräver ett värsta-fall-resonemang.</p>",
+        "ledtrad": "<p>Hur mycket kan en kartong väga som mest, om 12,5 kg är avrundat?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En kartong är märkt 12,5 kg. Märkningen är avrundad till närmaste 0,1 kg. En pall får belastas med högst 1050 kg.</p><p>Hur många kartonger kan man högst lasta om man vill vara säker enbart utifrån den avrundade märkningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[83\\cdot 12{,}55=1\\,041{,}65\\, \\mathrm{kg}\\]</div></div></li><li><p>Därför är <strong>83 kartonger</strong> högsta antal som säkert håller sig under gränsen utifrån märkningen.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal kartonger med den största massan</p><div class=\"facit-matte\">\\[\\frac{1\\,050}{12{,}55}\\approx83{,}7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[83\\cdot12{,}55=1\\,041{,}65\\text{ kg}\\]</div><p>83 kartonger ryms alltid under gränsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 83 kartonger.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Använd den största verkliga massa som fortfarande kan avrundas till 12,5 kg. Säkerhetsfrågan kräver ett värsta-fall-resonemang.</p>",
+        "ledtrad": "<p>Dela gränsen med den största möjliga massan per kartong.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.108",
@@ -130158,25 +130227,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En faktura är 9 847 kr. Vilket av 9 000 kr, 10 000 kr och 12 000 kr är bäst som snabbt överslag?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>9 847 ligger bara 153 kr från 10 000 men 847 kr från 9 000 och 2 153 kr från 12 000.</p></li></ol><p class=\"facit-svar\"><strong>Bästa snabba överslaget är 10 000 kr.</strong></p></div>",
+    "t": "<p>En faktura är på 4 847 kr. Vilket av 4 000 kr, 5 000 kr och 6 000 kr är bäst som snabbt överslag?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför avståndet till varje alternativ</p><div class=\"facit-matte\">\\[5\\,000-4\\,847=153\\]</div><div class=\"facit-matte\">\\[4\\,847-4\\,000=847\\]</div><div class=\"facit-matte\">\\[6\\,000-4\\,847=1\\,153\\]</div></li><li><p class=\"facit-rubrik\">Närmast är bäst</p><p>4 847 kr ligger närmast 5 000 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 000 kr.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": "10000",
-    "tolerans": null,
+    "rättSvar": 5000,
+    "tolerans": 0,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>9 847 ligger mycket närmare 10 000 än 9 000 eller 12 000.</p>",
+    "ledtrad": "<p>4 847 ligger mellan 4 000 och 5 000. Vilket av dem är närmast?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.109",
@@ -130187,25 +130259,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Gör ett snabbt överslag för \\(203\\cdot49\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[203\\cdot49\\approx200\\cdot50=10\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 000</p></div>",
+    "t": "<p>Gör ett snabbt överslag för \\(6{,}9\\cdot51\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6,9 är nära 7 och 51 är nära 50</p><div class=\"facit-matte\">\\[6{,}9\\cdot51\\approx7\\cdot50=350\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 350.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 10000,
-    "tolerans": 500,
+    "rättSvar": 350,
+    "tolerans": 30,
     "självrättning": true,
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Runda en faktor lite nedåt och den andra lite uppåt till enkla hundratal/tiotal.</p>",
+    "ledtrad": "<p>Avrunda 6,9 till ett heltal och 51 till ett jämnt tiotal.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.110",
@@ -130217,7 +130291,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett golv är ungefär 3,8 m × 2,1 m. En kalkylator visar arean 79,8 m². Vilket resonemang avslöjar snabbast att svaret är orimligt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>3,8≈4 och 2,1≈2, så arean bör ligga nära 4·2 = <strong>8 m²</strong>.</p></li><li><p>79,8 m² har fel storleksordning.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 4·2≈8 m², så 79,8 m² är ungefär tio gånger för stort.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3,8 är nära 4 och 2,1 är nära 2</p><div class=\"facit-matte\">\\[4\\cdot2=8\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kalkylatorns svar</p><p>79,8 m² är ungefär tio gånger för stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 · 2 ≈ 8 m², så 79,8 m² är ungefär tio gånger för stort.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -130235,7 +130309,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "4·20≈80 m², så 79,8 m² är rimligt.", "ratt": false, "kommentar": "2,1 är ungefär 2, inte 20."}, {"txt": "4+2≈6 m², så 79,8 m² är ungefär tretton gånger för stort.", "ratt": false, "kommentar": "Arean är längd gånger bredd, inte längd plus bredd."}, {"txt": "4·2≈8 m², så 79,8 m² är ungefär tio gånger för stort.", "ratt": true}, {"txt": "38·21≈800 m², så 79,8 m² är för litet.", "ratt": false, "kommentar": "3,8 och 2,1 är ungefär 4 och 2, inte 38 och 21."}]
+    "alternativ": [
+      {
+        "txt": "4·20≈80 m², så 79,8 m² är rimligt.",
+        "ratt": false,
+        "kommentar": "2,1 är ungefär 2, inte 20."
+      },
+      {
+        "txt": "4+2≈6 m², så 79,8 m² är ungefär tretton gånger för stort.",
+        "ratt": false,
+        "kommentar": "Arean är längd gånger bredd, inte längd plus bredd."
+      },
+      {
+        "txt": "4·2≈8 m², så 79,8 m² är ungefär tio gånger för stort.",
+        "ratt": true
+      },
+      {
+        "txt": "38·21≈800 m², så 79,8 m² är för litet.",
+        "ratt": false,
+        "kommentar": "3,8 och 2,1 är ungefär 4 och 2, inte 38 och 21."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.111",
@@ -130246,25 +130341,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Gör ett överslag för \\(198\\cdot49\\) genom att avrunda till lämpliga tal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[198\\cdot49\\approx200\\cdot50=10\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 000</p></div>",
+    "t": "<p>Gör ett överslag för \\(389+612+197\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Avrunda varje term till närmaste hundratal</p><div class=\"facit-matte\">\\[389+612+197\\approx400+600+200\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop</p><div class=\"facit-matte\">\\[400+600+200=1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 1 200.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 10000,
-    "tolerans": 500,
+    "rättSvar": 1200,
+    "tolerans": 100,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Runda till 200 och 50.</p>",
+    "ledtrad": "<p>Avrunda varje tal till närmaste hundratal.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.112",
@@ -133241,26 +133338,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En butik köper 48 varor för 197 kr styck. Gör ett rimligt överslag av kostnaden. Välj själv lämpliga tal att avrunda till.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Vid överslagsräkning väljer du närliggande tal som är enkla att räkna med.</p></li><li><p>Här kan du till exempel avrunda \\(48\\approx50\\) och \\(197\\approx200\\).</p></li><li><p>\\[48\\cdot197\\approx50\\cdot200=10\\,000\\]</p></li><li><p>Det exakta värdet behöver inte beräknas för att göra överslaget.</p></li><li><p>Andra närliggande avrundningar kan ge ett något annat men fortfarande rimligt värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(10\\,000\\) kr.</p></div>",
+    "t": "<p>En skola köper 28 miniräknare för 149 kr styck. Gör ett rimligt överslag av kostnaden.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">28 är nära 30 och 149 är nära 150</p><div class=\"facit-matte\">\\[28\\cdot149\\approx30\\cdot150=4\\,500\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Andra rimliga överslag</p><p>28 · 150 = 4 200 kr går också bra. Det exakta värdet är 4 172 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 4 500 kr.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 10000,
-    "tolerans": 1000,
+    "rättSvar": 4500,
+    "tolerans": 500,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>48≈50 och 197≈200.</p>",
+    "ledtrad": "<p>Avrunda 149 kr till 150 kr. Ett antal nära 30 är lätt att räkna med.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarEnhet": "kr",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.175",
@@ -133272,7 +133371,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En yrkesarbetare använder 19,6 m kabel per bostad i 31 bostäder. Vilken beräkning ger ett lämpligt snabbt överslag av den totala kabellängden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>19,6 ligger nära 20 och 31 ligger nära 30.</p></li><li><p>Därför är <strong>20·30 ≈ 600 m</strong> ett rimligt överslag.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 20·30 ≈ 600 m.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">19,6 är nära 20 och 31 är nära 30</p><div class=\"facit-matte\">\\[20\\cdot30=600\\text{ m}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 · 30 ≈ 600 m.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
@@ -133291,7 +133390,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "200·30 ≈ 6 000 m", "ratt": false, "kommentar": "19,6 är ungefär 20, inte 200."}, {"txt": "2·30 ≈ 60 m", "ratt": false, "kommentar": "19,6 är ungefär 20, inte 2."}, {"txt": "20·300 ≈ 6 000 m", "ratt": false, "kommentar": "31 är ungefär 30, inte 300."}, {"txt": "20·30 ≈ 600 m", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "200·30 ≈ 6 000 m",
+        "ratt": false,
+        "kommentar": "19,6 är ungefär 20, inte 200."
+      },
+      {
+        "txt": "2·30 ≈ 60 m",
+        "ratt": false,
+        "kommentar": "19,6 är ungefär 20, inte 2."
+      },
+      {
+        "txt": "20·300 ≈ 6 000 m",
+        "ratt": false,
+        "kommentar": "31 är ungefär 30, inte 300."
+      },
+      {
+        "txt": "20·30 ≈ 600 m",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.176",
@@ -133303,7 +133423,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tank rymmer 1 980 liter och fylls med cirka 49 liter per minut. Gör ett rimligt överslag av fyllnadstiden i minuter. Välj själv lämpliga tal att avrunda till.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Fyllnadstid är volym delat med flöde.</p></li><li><p>Välj närliggande tal som gör divisionen enkel, till exempel \\(1\\,980\\approx2\\,000\\) och \\(49\\approx50\\).</p></li><li><p>\\[t\\approx\\frac{2\\,000}{50}=40\\text{ min}\\]</p></li><li><p>Andra närliggande avrundningar kan ge ett något annat men fortfarande rimligt överslag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(40\\) minuter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyllnadstid = volym / flöde</p><p>1 980 är nära 2 000 och 49 är nära 50.</p></li><li><p class=\"facit-rubrik\">Dela de avrundade talen</p><div class=\"facit-matte\">\\[t\\approx\\frac{2\\,000}{50}=40\\text{ min}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 40 minuter.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -133321,7 +133441,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.177",
@@ -133333,7 +133455,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett material kostar 82 kr/kg och det behövs 24,5 kg. Utan att räkna exakt: inom vilket intervall bör kostnaden ligga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">82 ≈ 80 och 24,5 ≈ 25, så kostnaden är ungefär</p><div class=\"facit-matte\">\\[80\\cdot 25=2\\,000 k r\\]</div></div></li><li><p>Det ligger i intervallet <strong>1 500–2 500 kr</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: 1 500–2 500 kr.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">82 är nära 80 och 24,5 är nära 25</p><div class=\"facit-matte\">\\[80\\cdot25=2\\,000\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Välj intervallet runt 2 000 kr</p><p>2 000 kr ligger i intervallet 1 500–2 500 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 500–2 500 kr.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
@@ -133352,7 +133474,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "1 500–2 500 kr", "ratt": true}, {"txt": "150–250 kr", "ratt": false, "kommentar": "Det blir ungefär 80 · 25 = 2 000 kr, alltså tio gånger mer."}, {"txt": "15 000–25 000 kr", "ratt": false, "kommentar": "Det blir ungefär 80 · 25 = 2 000 kr, alltså tio gånger mindre."}, {"txt": "150 000–250 000 kr", "ratt": false, "kommentar": "Det blir ungefär 80 · 25 = 2 000 kr, alltså hundra gånger mindre."}]
+    "alternativ": [
+      {
+        "txt": "1 500–2 500 kr",
+        "ratt": true
+      },
+      {
+        "txt": "150–250 kr",
+        "ratt": false,
+        "kommentar": "Det blir ungefär 80 · 25 = 2 000 kr, alltså tio gånger mer."
+      },
+      {
+        "txt": "15 000–25 000 kr",
+        "ratt": false,
+        "kommentar": "Det blir ungefär 80 · 25 = 2 000 kr, alltså tio gånger mindre."
+      },
+      {
+        "txt": "150 000–250 000 kr",
+        "ratt": false,
+        "kommentar": "Det blir ungefär 80 · 25 = 2 000 kr, alltså hundra gånger mindre."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.178",
@@ -133364,7 +133507,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En resa är 398 km och bilen drar ungefär 0,61 liter per mil. Gör ett rimligt överslag av bränsleåtgången i liter. Välj själv lämpliga tal att avrunda till.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-rubrik\"><strong>Omvandla och avrunda</strong></p><p>398 km är 39,8 mil. Avrunda exempelvis till 40 mil och 0,6 liter per mil.</p><div class=\"facit-matte\">\\[40\\cdot0{,}6=24\\ \\text{liter}.\\]</div><p>Andra rimliga avrundningar kan ge andra närliggande svar. Som överslag godtas värden från 20 till 30 liter.</p><p class=\"facit-svar\"><strong>Exempel på svar:</strong> cirka 24 liter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gör sträckan till mil: 1 mil = 10 km</p><div class=\"facit-matte\">\\[398\\text{ km}=39{,}8\\text{ mil}\\approx40\\text{ mil}\\]</div></li><li><p class=\"facit-rubrik\">0,61 är nära 0,6</p><div class=\"facit-matte\">\\[40\\cdot0{,}6=24\\text{ liter}\\]</div></li><li><p class=\"facit-rubrik\">Andra rimliga överslag</p><p>Överslag mellan 20 och 30 liter godtas.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 24 liter.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -133382,7 +133525,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.179",
@@ -133394,7 +133539,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett lager har 2 970 artiklar. 9,8 % behöver kontrolleras. Gör ett rimligt överslag av antalet artiklar. Välj själv lämpliga tal att avrunda till.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Tänk på att \\(9{,}8\\,\\%\\) ligger nära \\(10\\,\\%\\), och \\(2\\,970\\) ligger nära \\(3\\,000\\).</p></li><li><p>\\[2\\,970\\cdot0{,}098\\approx3\\,000\\cdot0{,}10=300\\]</p></li><li><p>Det är också rimligt eftersom 10 % av 3 000 är 300.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(300\\) artiklar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">9,8 % är nära 10 % och 2 970 är nära 3 000</p><div class=\"facit-matte\">\\[2\\,970\\cdot0{,}098\\approx3\\,000\\cdot0{,}10\\]</div></li><li><p class=\"facit-rubrik\">10 % är en tiondel</p><div class=\"facit-matte\">\\[\\frac{3\\,000}{10}=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 300 artiklar.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -133412,7 +133557,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarEnhet": "artiklar",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.180",
@@ -133424,7 +133571,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En yta är 7,9 m lång och 5,1 m bred. Selma avrundar till 8 m och 5 m och skriver sedan 8+5≈13 m². Vad är felet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För en rektangel är arean längd·bredd, inte längd+bredd.</p></li><li><p>Med de avrundade måtten blir överslaget 8·5 = <strong>40 m²</strong>.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Arean ska beräknas med längd·bredd, så överslaget blir cirka 40 m².</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rektangelns area = längd · bredd</p><p>Selma adderade längderna. Det ger halva omkretsen, inte arean.</p></li><li><p class=\"facit-rubrik\">Överslag med de avrundade måtten</p><div class=\"facit-matte\">\\[8\\cdot5=40\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Arean ska beräknas med längd · bredd, så överslaget blir cirka 40 m².</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -133443,7 +133590,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "En area kan inte uppskattas med avrundade längder, så exakt räkning krävs.", "ratt": false, "kommentar": "En area kan mycket väl uppskattas med avrundade mått."}, {"txt": "Båda längderna måste alltid avrundas uppåt, så överslaget blir cirka 48 m².", "ratt": false, "kommentar": "Talen ska avrundas till närmaste heltal. 8 · 5 = 40 m²."}, {"txt": "Arean ska beräknas med längd·bredd, så överslaget blir cirka 40 m².", "ratt": true}, {"txt": "Enheten m² betyder att båda längderna ska kvadreras före addition.", "ratt": false, "kommentar": "Arean är längd gånger bredd. Längderna ska inte kvadreras."}]
+    "alternativ": [
+      {
+        "txt": "En area kan inte uppskattas med avrundade längder, så exakt räkning krävs.",
+        "ratt": false,
+        "kommentar": "En area kan mycket väl uppskattas med avrundade mått."
+      },
+      {
+        "txt": "Båda längderna måste alltid avrundas uppåt, så överslaget blir cirka 48 m².",
+        "ratt": false,
+        "kommentar": "Talen ska avrundas till närmaste heltal. 8 · 5 = 40 m²."
+      },
+      {
+        "txt": "Arean ska beräknas med längd·bredd, så överslaget blir cirka 40 m².",
+        "ratt": true
+      },
+      {
+        "txt": "Enheten m² betyder att båda längderna ska kvadreras före addition.",
+        "ratt": false,
+        "kommentar": "Arean är längd gånger bredd. Längderna ska inte kvadreras."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.181",
@@ -133454,26 +133622,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En leverans består av 198 lådor med 51 produkter i varje. Gör ett rimligt överslag av antalet produkter. Välj själv lämpliga tal att avrunda till.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Ett enkelt val är \\(198\\approx200\\) och \\(51\\approx50\\).</p></li><li><p>\\[198\\cdot51\\approx200\\cdot50=10\\,000\\]</p></li><li><p>Överslaget visar att det totala antalet produkter bör vara omkring tiotusen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(10\\,000\\) produkter.</p></div>",
+    "t": "<p>En leverans består av 296 lådor med 12 produkter i varje. Gör ett rimligt överslag av antalet produkter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">296 är nära 300</p><div class=\"facit-matte\">\\[296\\cdot12\\approx300\\cdot12=3\\,600\\]</div></li><li><p class=\"facit-rubrik\">Rimligt?</p><p>Det exakta värdet är 3 552, så överslaget är bara lite för stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 3 600 produkter.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
     "svarstyp": "numeriskt",
-    "rättSvar": 10000,
-    "tolerans": 1000,
+    "rättSvar": 3600,
+    "tolerans": 400,
     "självrättning": true,
     "formaga": [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>198≈200 och 51≈50.</p>",
+    "ledtrad": "<p>Avrunda antalet lådor till ett jämnt hundratal.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarEnhet": "produkter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.182",
@@ -133485,7 +133655,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En maskin producerar 149 delar per timme i 8,1 timmar. En kollega uppskattar produktionen till ungefär 12 000 delar. Vilken bedömning är bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">149≈150 och</p><div class=\"facit-matte\">\\[8{,}1\\approx 8\\]</div></div></li><li><p>Då blir 150·8 = <strong>1 200</strong>.</p></li><li><p>Uppskattningen 12 000 är därför en tiopotens för stor.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Orimligt, eftersom 150·8≈1 200, alltså ungefär en tiondel så mycket.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">149 är nära 150 och 8,1 är nära 8</p><div class=\"facit-matte\">\\[150\\cdot8=1\\,200\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kollegans uppskattning</p><p>12 000 är ungefär tio gånger för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Orimligt, eftersom 150 · 8 ≈ 1 200, alltså ungefär en tiondel så mycket.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -133504,7 +133674,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Rimligt, eftersom 149≈150 och 8,1≈80.", "ratt": false, "kommentar": "8,1 är ungefär 8, inte 80."}, {"txt": "Orimligt, eftersom produktionen måste vara mindre än 149 delar.", "ratt": false, "kommentar": "Maskinen arbetar i över 8 timmar, så produktionen blir mer än 149 delar."}, {"txt": "Rimligt, eftersom båda talen ska avrundas uppåt före multiplikation.", "ratt": false, "kommentar": "Även om båda talen avrundas uppåt blir det bara 150 · 9 = 1 350."}, {"txt": "Orimligt, eftersom 150·8≈1 200, alltså ungefär en tiondel så mycket.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Rimligt, eftersom 149≈150 och 8,1≈80.",
+        "ratt": false,
+        "kommentar": "8,1 är ungefär 8, inte 80."
+      },
+      {
+        "txt": "Orimligt, eftersom produktionen måste vara mindre än 149 delar.",
+        "ratt": false,
+        "kommentar": "Maskinen arbetar i över 8 timmar, så produktionen blir mer än 149 delar."
+      },
+      {
+        "txt": "Rimligt, eftersom båda talen ska avrundas uppåt före multiplikation.",
+        "ratt": false,
+        "kommentar": "Även om båda talen avrundas uppåt blir det bara 150 · 9 = 1 350."
+      },
+      {
+        "txt": "Orimligt, eftersom 150·8≈1 200, alltså ungefär en tiondel så mycket.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.183",
@@ -133516,7 +133707,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett företag har 4 980 kunder och 2,1 % väntas säga upp tjänsten. Gör ett rimligt överslag av antalet kunder. Välj själv lämpliga tal att avrunda till.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> \\(4\\,980\\) ligger nära \\(5\\,000\\) och \\(2{,}1\\,\\%\\) ligger nära \\(2\\,\\%\\).</p></li><li><p>\\[4\\,980\\cdot0{,}021\\approx5\\,000\\cdot0{,}02=100\\]</p></li><li><p>Det är rimligt eftersom 1 % av 5 000 är 50, så 2 % är 100.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(100\\) kunder.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">2,1 % är nära 2 % och 4 980 är nära 5 000</p><div class=\"facit-matte\">\\[4\\,980\\cdot0{,}021\\approx5\\,000\\cdot0{,}02\\]</div></li><li><p class=\"facit-rubrik\">1 % av 5 000 är 50, så 2 % är dubbelt så mycket</p><div class=\"facit-matte\">\\[2\\cdot50=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 100 kunder.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -133534,7 +133725,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "svarEnhet": "kunder",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.184",
@@ -136272,7 +136465,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag: 19 plattor för 98 kr styck. Ungefär vad kostar de?</p>",
     "kgInstruktion": "Avrunda till 20 plattor och 100 kr.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[20\\cdot100=2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 000 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">19 är nära 20 och 98 kr är nära 100 kr</p><div class=\"facit-matte\">\\[20\\cdot100=2\\,000\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 2 000 kr.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
@@ -136285,13 +136478,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Avrunda till jämna tal som är lätta att räkna med i huvudet.</p>",
+    "ledtrad": "<p>Vilket jämnt tiotal ligger nära 19? Vilket jämnt hundratal ligger nära 98?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.431",
@@ -136304,7 +136498,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag: ett rum är 3,9 m × 5,1 m. Ungefär hur stor är golvarean?</p>",
     "kgInstruktion": "Avrunda till 4 m och 5 m.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[4\\cdot5=20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3,9 är nära 4 och 5,1 är nära 5</p><div class=\"facit-matte\">\\[4\\cdot5=20\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 20 m².</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
@@ -136317,13 +136511,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "m²",
-    "ledtrad": "<p>Avrunda till jämna tal som är lätta att räkna med i huvudet.</p>",
+    "ledtrad": "<p>Arean är längd gånger bredd. Avrunda båda måtten till heltal.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.432",
@@ -136336,7 +136531,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag: 312 liter fördelas på 29 dunkar. Ungefär hur mycket blir det per dunk?</p>",
     "kgInstruktion": "Avrunda till 300 och 30.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[\\frac{300}{30}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 liter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">312 är nära 300 och 29 är nära 30</p><div class=\"facit-matte\">\\[\\frac{300}{30}=10\\text{ liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 10 liter.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
@@ -136349,13 +136544,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "liter",
-    "ledtrad": "<p>Avrunda till jämna tal som är lätta att räkna med i huvudet.</p>",
+    "ledtrad": "<p>Välj tal som går jämnt upp när du delar.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.433",
@@ -136368,7 +136564,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag: en arbetare tjänar 207 kr i timmen och arbetar 41 timmar. Ungefär hur mycket tjänar hen?</p>",
     "kgInstruktion": "Avrunda till 200 kr och 40 timmar.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[200\\cdot40=8\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 000 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">207 kr är nära 200 kr och 41 är nära 40</p><div class=\"facit-matte\">\\[200\\cdot40=8\\,000\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 8 000 kr.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
@@ -136381,13 +136577,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Avrunda till jämna tal som är lätta att räkna med i huvudet.</p>",
+    "ledtrad": "<p>Lönen är timlön gånger antal timmar.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.434",
@@ -136400,7 +136597,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag: 0,48 kg ost à 189 kr/kg. Ungefär vad kostar osten?</p>",
     "kgInstruktion": "Avrunda till 0,5 kg och 200 kr/kg.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: avrunda talen så att räkningen går att göra i huvudet</p><div class=\"facit-matte\">\\[0{,}5\\cdot200=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,48 kg är nära ett halvt kilo och 189 kr är nära 200 kr</p><div class=\"facit-matte\">\\[0{,}5\\cdot200=100\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 100 kr.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
@@ -136413,13 +136610,14 @@ window.BANKMA1 = [
     ],
     "svarFormat": "numeriskt",
     "svarEnhet": "kr",
-    "ledtrad": "<p>Avrunda till jämna tal som är lätta att räkna med i huvudet.</p>",
+    "ledtrad": "<p>Ett halvt kilo kostar hälften av kilopriset.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.435",
@@ -136432,7 +136630,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Gör ett överslag: 6 070 kr ska delas lika på 11 personer. Ungefär hur mycket får var och en?</p>",
     "kgInstruktion": "Avrunda till 6 000 kr och 10 personer.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Avrunda 6 070 kr till 6 000 kr och 11 personer till 10 personer:</p><div class=\"facit-matte\">\\[6\\,000/10=600\\ \\text{kr}.\\]</div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 600 kr per person.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 070 kr är nära 6 000 kr och 11 är nära 10</p><div class=\"facit-matte\">\\[\\frac{6\\,000}{10}=600\\text{ kr}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 600 kr per person.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "geogebra": false,
     "miniräknare": false,
@@ -136451,7 +136649,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.436",
@@ -136463,7 +136662,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Theo räknar ut att 12 lister à 2,4 m blir 288 m. Vilket påstående stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[12\\cdot 2{,}4\\approx 12\\cdot 2{,}5=30\\, \\mathrm{m}\\]</div></div></li><li><p>Rätt svar är 28,8 m, så kommat har hamnat fel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är orimligt, det ska vara ungefär 30 m.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">12 är nära 10 och 2,4 är nära 3</p><div class=\"facit-matte\">\\[10\\cdot3=30\\text{ m}\\]</div></li><li><p class=\"facit-rubrik\">Var hamnade felet?</p><p>Det exakta värdet är 12 · 2,4 = 28,8 m. Theo har tappat decimaltecknet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är orimligt, det ska vara ungefär 30 m.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -136475,14 +136674,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Gör ett snabbt överslag med avrundade tal och jämför med svaret.</p>",
+    "ledtrad": "<p>Är 12 lister på drygt 2 m vardera närmare 30 m eller 300 m?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Svaret är orimligt, det ska vara ungefär 3 m", "ratt": false, "kommentar": "12 · 2,4 är ungefär 10 · 3 = 30 m, inte 3 m."}, {"txt": "Svaret är orimligt, det ska vara ungefär 2 880 m", "ratt": false, "kommentar": "12 · 2,4 är ungefär 10 · 3 = 30 m, inte 2 880 m."}, {"txt": "Svaret är rimligt", "ratt": false, "kommentar": "12 · 2,4 är ungefär 10 · 3 = 30 m. 288 m är tio gånger för mycket."}, {"txt": "Svaret är orimligt, det ska vara ungefär 30 m", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Svaret är orimligt, det ska vara ungefär 3 m",
+        "ratt": false,
+        "kommentar": "12 · 2,4 är ungefär 10 · 3 = 30 m, inte 3 m."
+      },
+      {
+        "txt": "Svaret är orimligt, det ska vara ungefär 2 880 m",
+        "ratt": false,
+        "kommentar": "12 · 2,4 är ungefär 10 · 3 = 30 m, inte 2 880 m."
+      },
+      {
+        "txt": "Svaret är rimligt",
+        "ratt": false,
+        "kommentar": "12 · 2,4 är ungefär 10 · 3 = 30 m. 288 m är tio gånger för mycket."
+      },
+      {
+        "txt": "Svaret är orimligt, det ska vara ungefär 30 m",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
   "id": "7.437",
@@ -136545,7 +136765,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken är en rimlig takhöjd i ett vanligt bostadsrum?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med något du känner till</p><p>En vanlig takhöjd är 2,4–2,7 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 m</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med något du känner till</p><p>En vuxen person är ungefär 1,8 m lång, och en vanlig takhöjd är 2,4–2,7 m.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,5 m.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -136556,14 +136776,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Gör ett snabbt överslag med avrundade tal och jämför med svaret.</p>",
+    "ledtrad": "<p>Hur långt över huvudet på en vuxen är taket hemma?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "2,5 m", "ratt": true}, {"txt": "25 cm", "ratt": false, "kommentar": "25 cm är ungefär en linjals längd."}, {"txt": "25 m", "ratt": false, "kommentar": "25 m är som ett åttavåningshus."}, {"txt": "0,25 km", "ratt": false, "kommentar": "0,25 km = 250 m."}]
+    "alternativ": [
+      {
+        "txt": "2,5 m",
+        "ratt": true
+      },
+      {
+        "txt": "25 cm",
+        "ratt": false,
+        "kommentar": "25 cm är ungefär en linjals längd."
+      },
+      {
+        "txt": "25 m",
+        "ratt": false,
+        "kommentar": "25 m är som ett åttavåningshus."
+      },
+      {
+        "txt": "0,25 km",
+        "ratt": false,
+        "kommentar": "0,25 km = 250 m."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.439",
@@ -136575,7 +136816,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En kund ska betala för 3,2 kg färs à 89,50 kr/kg. Kassan visar 2 864 kr. Vilket påstående stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[3\\cdot 90=270 k r\\]</div></div></li><li><p>Rätt belopp är 286,40 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Beloppet är orimligt; det borde vara knappt 300 kr.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3,2 är nära 3 och 89,50 är nära 90</p><div class=\"facit-matte\">\\[3\\cdot90=270\\text{ kr}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med kassan</p><p>Rätt belopp är 286,40 kr. Kassan visar ungefär tio gånger för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Beloppet är orimligt, det borde vara knappt 300 kr.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -136587,14 +136828,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Gör ett snabbt överslag med avrundade tal och jämför med svaret.</p>",
+    "ledtrad": "<p>Ungefär 3 kg för ungefär 90 kr per kg. Vad blir det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Beloppet borde vara ungefär 900 kr", "ratt": false, "kommentar": "3 · 90 = 270, så det blir knappt 300 kr, inte 900 kr."}, {"txt": "Beloppet är rimligt", "ratt": false, "kommentar": "3 · 90 = 270, så 2 864 kr är ungefär tio gånger för mycket."}, {"txt": "Beloppet borde vara ungefär 30 kr", "ratt": false, "kommentar": "3 · 90 = 270, så det blir knappt 300 kr, inte 30 kr."}, {"txt": "Beloppet är orimligt; det borde vara knappt 300 kr", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Beloppet borde vara ungefär 900 kr",
+        "ratt": false,
+        "kommentar": "3 · 90 = 270, så det blir knappt 300 kr, inte 900 kr."
+      },
+      {
+        "txt": "Beloppet är rimligt",
+        "ratt": false,
+        "kommentar": "3 · 90 = 270, så 2 864 kr är ungefär tio gånger för mycket."
+      },
+      {
+        "txt": "Beloppet borde vara ungefär 30 kr",
+        "ratt": false,
+        "kommentar": "3 · 90 = 270, så det blir knappt 300 kr, inte 30 kr."
+      },
+      {
+        "txt": "Beloppet är orimligt; det borde vara knappt 300 kr",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.440",
@@ -136606,7 +136868,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En elektriker beräknar att en 60 m lång kabel väger 450 kg. Kabeln väger 0,075 kg/m. Vilket påstående stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[60\\cdot 0{,}075=4{,}5\\, \\mathrm{kg}\\]</div></div></li><li><p>Svaret 450 kg är 100 gånger för stort.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är orimligt; kabeln väger ungefär 4,5 kg.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vikt = längd · vikt per meter</p><div class=\"facit-matte\">\\[60\\cdot0{,}075=4{,}5\\text{ kg}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med elektrikerns svar</p><p>450 kg är hundra gånger för mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är orimligt, kabeln väger ungefär 4,5 kg.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -136618,14 +136880,35 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Gör ett snabbt överslag med avrundade tal och jämför med svaret.</p>",
+    "ledtrad": "<p>0,075 kg är 75 gram. Hur mycket väger då 60 meter?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "Kabeln väger ungefär 45 kg", "ratt": false, "kommentar": "60 · 0,075 = 4,5 kg, inte 45 kg."}, {"txt": "Svaret är orimligt; kabeln väger ungefär 4,5 kg", "ratt": true}, {"txt": "Kabeln väger ungefär 0,45 kg", "ratt": false, "kommentar": "60 · 0,075 = 4,5 kg, inte 0,45 kg."}, {"txt": "Svaret är rimligt", "ratt": false, "kommentar": "60 · 0,075 = 4,5 kg. 450 kg är hundra gånger för mycket."}]
+    "alternativ": [
+      {
+        "txt": "Kabeln väger ungefär 45 kg",
+        "ratt": false,
+        "kommentar": "60 · 0,075 = 4,5 kg, inte 45 kg."
+      },
+      {
+        "txt": "Svaret är orimligt; kabeln väger ungefär 4,5 kg",
+        "ratt": true
+      },
+      {
+        "txt": "Kabeln väger ungefär 0,45 kg",
+        "ratt": false,
+        "kommentar": "60 · 0,075 = 4,5 kg, inte 0,45 kg."
+      },
+      {
+        "txt": "Svaret är rimligt",
+        "ratt": false,
+        "kommentar": "60 · 0,075 = 4,5 kg. 450 kg är hundra gånger för mycket."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.441",
@@ -136637,7 +136920,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken hastighet är rimlig för en person som promenerar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med något du känner till</p><p>En normal promenadtakt är 4–6 km/h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 km/h</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med något du känner till</p><p>En promenad på en kilometer tar ungefär 10–15 minuter. Det är 4–6 km på en timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 km/h.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "geogebra": false,
     "miniräknare": false,
@@ -136648,14 +136931,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Gör ett snabbt överslag med avrundade tal och jämför med svaret.</p>",
+    "ledtrad": "<p>Hur lång tid tar det ungefär att promenera en kilometer?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Överslag och rimlighetsbedömning"
     ],
-    "alternativ": [{"txt": "500 m/h", "ratt": false, "kommentar": "500 m/h är mycket långsamt, ungefär 8 meter i minuten."}, {"txt": "50 km/h", "ratt": false, "kommentar": "50 km/h är som en bil i stan."}, {"txt": "0,5 km/h", "ratt": false, "kommentar": "0,5 km/h är mycket långsamt."}, {"txt": "5 km/h", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "500 m/h",
+        "ratt": false,
+        "kommentar": "500 m/h är mycket långsamt, ungefär 8 meter i minuten."
+      },
+      {
+        "txt": "50 km/h",
+        "ratt": false,
+        "kommentar": "50 km/h är som en bil i stan."
+      },
+      {
+        "txt": "0,5 km/h",
+        "ratt": false,
+        "kommentar": "0,5 km/h är mycket långsamt."
+      },
+      {
+        "txt": "5 km/h",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.529",
@@ -136667,7 +136971,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Väggarna i ett rum ska målas två gånger. Rummet är 4,2 m × 3,8 m och takhöjden är 2,5 m. Dörr och fönster upptar tillsammans ungefär 4 m². En liter färg räcker till 8 m² per strykning.</p><p>Gör ett överslag: hur många liter färg går åt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Omkretsen är \\(2\\cdot(4{,}2+3{,}8)=16\\) m.</p></li><li><p>Väggytan är \\(16\\cdot2{,}5=40\\) m².</p></li><li><p>Utan dörr och fönster: \\(40-4=36\\) m².</p></li><li><p>Två strykningar: \\(72\\) m².</p></li><li><p>Färg: \\(\\frac{72}{8}=9\\) liter.</p></li><li><p>I praktiken köper man ofta lite extra, till exempel två burkar på 5 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 9 liter</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Väggarnas yta = omkrets · takhöjd</p><div class=\"facit-matte\">\\[2\\cdot(4{,}2+3{,}8)=16\\text{ m}\\]</div><div class=\"facit-matte\">\\[16\\cdot2{,}5=40\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Dra bort dörr och fönster</p><div class=\"facit-matte\">\\[40-4=36\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Två strykningar</p><div class=\"facit-matte\">\\[2\\cdot36=72\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">En liter räcker till 8 m²</p><div class=\"facit-matte\">\\[\\frac{72}{8}=9\\text{ liter}\\]</div><p>I praktiken köper man lite extra, till exempel två burkar på 5 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 9 liter.</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "formaga": [
       "problemlösning",
@@ -136683,7 +136987,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 9,
     "tolerans": 0.5,
-    "svarEnhet": "l"
+    "svarEnhet": "liter",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.541",
@@ -136694,8 +136999,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En kollega har räknat ut att det behövs 9 444 kakelplattor med måtten 30 cm × 30 cm till ett golv på 85 m².</p><p>Gör först ett överslag för att se om svaret är rimligt. Hur många plattor behövs egentligen? Avrunda uppåt till helt antal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Överslag: en platta är ungefär \\(0{,}1\\) m², så 85 m² kräver ungefär 850 plattor.</p></li><li><p>9 444 är alltså ungefär tio gånger för många.</p></li><li><p>Exakt: en platta är \\(0{,}30\\cdot0{,}30=0{,}09\\) m².</p></li><li><p>\\(\\frac{85}{0{,}09}\\approx944{,}4\\), alltså 945 plattor.</p></li><li><p>Kollegan räknade troligen med \\(0{,}009\\) m² per platta, alltså fel med en tiopotens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 945 plattor</p></div>",
+    "t": "<p>En kollega har räknat ut att det behövs 9 444 kakelplattor med måtten 30 cm × 30 cm till ett golv på 85 m².</p><p>Gör först ett överslag för att se om svaret är rimligt. Hur många plattor behövs egentligen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Överslag: en platta är ungefär 0,1 m²</p><p>85 m² kräver då ungefär 850 plattor, så 9 444 är ungefär tio gånger för många.</p></li><li><p class=\"facit-rubrik\">En plattas area</p><div class=\"facit-matte\">\\[0{,}30\\cdot0{,}30=0{,}09\\text{ m}^2\\]</div></li><li><p class=\"facit-rubrik\">Antal plattor, avrundat uppåt</p><div class=\"facit-matte\">\\[\\frac{85}{0{,}09}\\approx944{,}4\\]</div><p>944 plattor räcker inte riktigt, så det behövs 945.</p></li><li><p class=\"facit-rubrik\">Kollegans fel</p><p>Kollegan räknade troligen med 0,009 m² per platta, alltså fel med en tiopotens.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 945 plattor.</p></div>",
     "familj": "Överslag i yrkeslivet",
     "formaga": [
       "resonemang",
@@ -136710,7 +137015,9 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "svarstyp": "numeriskt",
     "rättSvar": 945,
-    "tolerans": 0.5
+    "tolerans": 0.5,
+    "svarEnhet": "plattor",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.442",
@@ -175421,8 +175728,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "typ": "största möjliga area",
     "t": "<p>Ett rum mäts till 4,6 m × 3,2 m. Båda måtten är avrundade till närmaste decimeter. Hur stor kan rummets area högst vara?</p>",
-    "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största möjliga mått</p><p>Ett mått som avrundats till 4,6 m kan vara upp till 4,65 m, och 3,2 m upp till 3,25 m.</p><div class=\"facit-matte\">\\[4{,}65\\cdot3{,}25=15{,}1125\\approx15{,}11\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15,11 m²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största möjliga mått</p><p>Ett mått som avrundats till 4,6 m kan vara upp till 4,65 m, och 3,2 m upp till 3,25 m.</p></li><li><p class=\"facit-rubrik\">Största möjliga area</p><div class=\"facit-matte\">\\[4{,}65\\cdot3{,}25=15{,}1125\\approx15{,}11\\text{ m}^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ungefär 15,11 m².</p></div>",
     "familj": "Rimlighet och avrundade mått",
     "formaga": [
       "problemlösning"
@@ -175438,7 +175744,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "rättSvar": 15.11,
     "tolerans": 0.005,
-    "svarEnhet": "m²"
+    "svarEnhet": "m²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "7.786",

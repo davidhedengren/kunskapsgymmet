@@ -174,12 +174,12 @@ window.BANKAI = [
           {
             "txt": "Nej, stegen är inte entydiga",
             "ratt": false,
-            "kommentar": "Olika personer skulle göra olika saker, eftersom stegen inte är exakta."
+            "kommentar": "Koktiden är angiven. Den som följer receptet behöver alltså inte själv avgöra när pastan är klar."
           },
           {
             "txt": "Nej, den tar aldrig slut",
             "ratt": false,
-            "kommentar": "Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat."
+            "kommentar": "När du har hällt av vattnet är du färdig. Inget steg säger att du ska börja om."
           }
         ],
         "visaAlternativ": true,
@@ -197,7 +197,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "a",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Stegen är tydliga och kommer i en bestämd ordning, och efter sista steget är pastan klar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, det är en algoritm.</p><ul><li><strong>Ja, det är en algoritm:</strong> Stegen är tydliga och kommer i en bestämd ordning, och efter sista steget är pastan klar.</li><li><strong>Nej, stegen är inte entydiga:</strong> Olika personer skulle göra olika saker, eftersom stegen inte är exakta.</li><li><strong>Nej, den tar aldrig slut:</strong> Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Stegen är tydliga och kommer i en bestämd ordning, och efter sista steget är pastan klar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, det är en algoritm.</p><ul><li><strong>Ja, det är en algoritm:</strong> Stegen är tydliga och kommer i en bestämd ordning, och efter sista steget är pastan klar.</li><li><strong>Nej, stegen är inte entydiga:</strong> Koktiden är angiven. Den som följer receptet behöver alltså inte själv avgöra när pastan är klar.</li><li><strong>Nej, den tar aldrig slut:</strong> När du har hällt av vattnet är du färdig. Inget steg säger att du ska börja om.</li></ul></div>"
       },
       {
         "fraga": "<p>”Laga något gott till middag.” Är det en algoritm?</p>",
@@ -206,7 +206,7 @@ window.BANKAI = [
           {
             "txt": "Ja, det är en algoritm",
             "ratt": false,
-            "kommentar": "Varje steg är tydligt, och beskrivningen tar slut."
+            "kommentar": "Två personer kan välja helt olika rätter. Hur ska den som följer instruktionen avgöra vad som är gott?"
           },
           {
             "txt": "Nej, stegen är inte entydiga",
@@ -216,7 +216,7 @@ window.BANKAI = [
           {
             "txt": "Nej, den tar aldrig slut",
             "ratt": false,
-            "kommentar": "Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat."
+            "kommentar": "Du kan bli klar med middagen. Problemet uppstår redan när du ska välja vad du ska laga."
           }
         ],
         "visaAlternativ": true,
@@ -234,7 +234,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "b",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Beskrivningen säger inte vad som ska göras. Två personer skulle laga helt olika saker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, stegen är inte entydiga.</p><ul><li><strong>Ja, det är en algoritm:</strong> Varje steg är tydligt, och beskrivningen tar slut.</li><li><strong>Nej, stegen är inte entydiga:</strong> Beskrivningen säger inte vad som ska göras. Två personer skulle laga helt olika saker.</li><li><strong>Nej, den tar aldrig slut:</strong> Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Beskrivningen säger inte vad som ska göras. Två personer skulle laga helt olika saker.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, stegen är inte entydiga.</p><ul><li><strong>Ja, det är en algoritm:</strong> Två personer kan välja helt olika rätter. Hur ska den som följer instruktionen avgöra vad som är gott?</li><li><strong>Nej, stegen är inte entydiga:</strong> Beskrivningen säger inte vad som ska göras. Två personer skulle laga helt olika saker.</li><li><strong>Nej, den tar aldrig slut:</strong> Du kan bli klar med middagen. Problemet uppstår redan när du ska välja vad du ska laga.</li></ul></div>"
       },
       {
         "fraga": "<p>”Skriv talet 1. Lägg till 1 och skriv det nya talet. Gör om från andra steget.” Är det en algoritm?</p>",
@@ -243,12 +243,12 @@ window.BANKAI = [
           {
             "txt": "Ja, det är en algoritm",
             "ratt": false,
-            "kommentar": "Varje steg är tydligt, och beskrivningen tar slut."
+            "kommentar": "Följ instruktionen till talet 3. Du ska skriva 4, sedan 5 och så vidare. Vid vilket tal ska du stanna?"
           },
           {
             "txt": "Nej, stegen är inte entydiga",
             "ratt": false,
-            "kommentar": "Olika personer skulle göra olika saker, eftersom stegen inte är exakta."
+            "kommentar": "Nästa tal är alltid bestämt. Efter 8 skriver du 9. Det som saknas är en gräns för hur länge du ska fortsätta."
           },
           {
             "txt": "Nej, den tar aldrig slut",
@@ -271,7 +271,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "c",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Varje steg är tydligt, men det finns inget villkor för att sluta. Beskrivningen tar aldrig slut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den tar aldrig slut.</p><ul><li><strong>Ja, det är en algoritm:</strong> Varje steg är tydligt, och beskrivningen tar slut.</li><li><strong>Nej, stegen är inte entydiga:</strong> Olika personer skulle göra olika saker, eftersom stegen inte är exakta.</li><li><strong>Nej, den tar aldrig slut:</strong> Varje steg är tydligt, men det finns inget villkor för att sluta. Beskrivningen tar aldrig slut.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Varje steg är tydligt, men det finns inget villkor för att sluta. Beskrivningen tar aldrig slut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den tar aldrig slut.</p><ul><li><strong>Ja, det är en algoritm:</strong> Följ instruktionen till talet 3. Du ska skriva 4, sedan 5 och så vidare. Vid vilket tal ska du stanna?</li><li><strong>Nej, stegen är inte entydiga:</strong> Nästa tal är alltid bestämt. Efter 8 skriver du 9. Det som saknas är en gräns för hur länge du ska fortsätta.</li><li><strong>Nej, den tar aldrig slut:</strong> Varje steg är tydligt, men det finns inget villkor för att sluta. Beskrivningen tar aldrig slut.</li></ul></div>"
       }
     ],
     "svarFormat": [
@@ -336,12 +336,12 @@ window.BANKAI = [
           {
             "txt": "Nej, stegen är inte entydiga",
             "ratt": false,
-            "kommentar": "Olika personer skulle göra olika saker, eftersom stegen inte är exakta."
+            "kommentar": "Roboten jämför två titlar i taget. Bokstavsordningen avgör om de ska byta plats."
           },
           {
             "txt": "Nej, den tar aldrig slut",
             "ratt": false,
-            "kommentar": "Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat."
+            "kommentar": "Varje byte tar bort ett felordnat par. När roboten går igenom hela hyllan utan ett enda byte är den klar."
           }
         ],
         "visaAlternativ": true,
@@ -359,7 +359,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "a",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Varje steg är exakt, och sorteringen slutar när en hel genomgång inte behöver några byten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, det är en algoritm.</p><ul><li><strong>Ja, det är en algoritm:</strong> Varje steg är exakt, och sorteringen slutar när en hel genomgång inte behöver några byten.</li><li><strong>Nej, stegen är inte entydiga:</strong> Olika personer skulle göra olika saker, eftersom stegen inte är exakta.</li><li><strong>Nej, den tar aldrig slut:</strong> Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Varje steg är exakt, och sorteringen slutar när en hel genomgång inte behöver några byten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, det är en algoritm.</p><ul><li><strong>Ja, det är en algoritm:</strong> Varje steg är exakt, och sorteringen slutar när en hel genomgång inte behöver några byten.</li><li><strong>Nej, stegen är inte entydiga:</strong> Roboten jämför två titlar i taget. Bokstavsordningen avgör om de ska byta plats.</li><li><strong>Nej, den tar aldrig slut:</strong> Varje byte tar bort ett felordnat par. När roboten går igenom hela hyllan utan ett enda byte är den klar.</li></ul></div>"
       },
       {
         "fraga": "<p>”Ställ böckerna så att det ser snyggt ut.” Är det en algoritm?</p>",
@@ -368,7 +368,7 @@ window.BANKAI = [
           {
             "txt": "Ja, det är en algoritm",
             "ratt": false,
-            "kommentar": "Varje steg är tydligt, och beskrivningen tar slut."
+            "kommentar": "Ska roboten gå efter färg, höjd eller titel? Ordet ”snyggt” ger den ingen regel att följa."
           },
           {
             "txt": "Nej, stegen är inte entydiga",
@@ -378,7 +378,7 @@ window.BANKAI = [
           {
             "txt": "Nej, den tar aldrig slut",
             "ratt": false,
-            "kommentar": "Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat."
+            "kommentar": "Det står inget om att upprepa ett steg. Däremot saknar roboten en regel för hur böckerna ska stå."
           }
         ],
         "visaAlternativ": true,
@@ -396,7 +396,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "b",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>”Snyggt” är inte exakt. Roboten kan inte avgöra vad den ska göra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, stegen är inte entydiga.</p><ul><li><strong>Ja, det är en algoritm:</strong> Varje steg är tydligt, och beskrivningen tar slut.</li><li><strong>Nej, stegen är inte entydiga:</strong> ”Snyggt” är inte exakt. Roboten kan inte avgöra vad den ska göra.</li><li><strong>Nej, den tar aldrig slut:</strong> Beskrivningen fortsätter för alltid och ger aldrig något färdigt resultat.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>”Snyggt” är inte exakt. Roboten kan inte avgöra vad den ska göra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, stegen är inte entydiga.</p><ul><li><strong>Ja, det är en algoritm:</strong> Ska roboten gå efter färg, höjd eller titel? Ordet ”snyggt” ger den ingen regel att följa.</li><li><strong>Nej, stegen är inte entydiga:</strong> ”Snyggt” är inte exakt. Roboten kan inte avgöra vad den ska göra.</li><li><strong>Nej, den tar aldrig slut:</strong> Det står inget om att upprepa ett steg. Däremot saknar roboten en regel för hur böckerna ska stå.</li></ul></div>"
       },
       {
         "fraga": "<p>”Flytta den första boken sist. Gör om.” Är det en algoritm?</p>",
@@ -405,12 +405,12 @@ window.BANKAI = [
           {
             "txt": "Ja, det är en algoritm",
             "ratt": false,
-            "kommentar": "Varje steg är tydligt, och beskrivningen tar slut."
+            "kommentar": "När alla böcker har flyttats en gång står de i den ursprungliga ordningen igen. Då säger instruktionen fortfarande ”Gör om”."
           },
           {
             "txt": "Nej, stegen är inte entydiga",
             "ratt": false,
-            "kommentar": "Olika personer skulle göra olika saker, eftersom stegen inte är exakta."
+            "kommentar": "Det är alltid den första boken som ska flyttas sist. Roboten vet vad den ska göra men aldrig när den ska sluta."
           },
           {
             "txt": "Nej, den tar aldrig slut",
@@ -433,7 +433,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "c",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Det finns inget villkor för att sluta, så roboten flyttar böcker för alltid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den tar aldrig slut.</p><ul><li><strong>Ja, det är en algoritm:</strong> Varje steg är tydligt, och beskrivningen tar slut.</li><li><strong>Nej, stegen är inte entydiga:</strong> Olika personer skulle göra olika saker, eftersom stegen inte är exakta.</li><li><strong>Nej, den tar aldrig slut:</strong> Det finns inget villkor för att sluta, så roboten flyttar böcker för alltid.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Krav på en algoritm</p><p>Det finns inget villkor för att sluta, så roboten flyttar böcker för alltid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, den tar aldrig slut.</p><ul><li><strong>Ja, det är en algoritm:</strong> När alla böcker har flyttats en gång står de i den ursprungliga ordningen igen. Då säger instruktionen fortfarande ”Gör om”.</li><li><strong>Nej, stegen är inte entydiga:</strong> Det är alltid den första boken som ska flyttas sist. Roboten vet vad den ska göra men aldrig när den ska sluta.</li><li><strong>Nej, den tar aldrig slut:</strong> Det finns inget villkor för att sluta, så roboten flyttar böcker för alltid.</li></ul></div>"
       }
     ],
     "svarFormat": [
@@ -4844,7 +4844,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilken egenskap skiljer miljöerna åt?</p>",
-        "ledtrad": "<p>Leta efter den enda skillnaden mellan miljöerna och fråga dig vilket egenskapspar den hör till.</p>",
+        "ledtrad": "<p>Vad kan hända om programmet väntar en minut med att göra sitt drag?</p>",
         "alternativ": [
           {
             "txt": "Statisk eller dynamisk",
@@ -4854,17 +4854,17 @@ window.BANKAI = [
           {
             "txt": "Deterministisk eller stokastisk",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "Flyttar du en pjäs på samma sätt i samma ställning blir resultatet på brädet detsamma. Klockan inför ingen slump."
           },
           {
             "txt": "Fullt eller delvis observerbar",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "Båda spelarna ser alla pjäser. I blixtschack kan de dessutom se hur mycket tid de har kvar."
           },
           {
             "txt": "En eller flera agenter",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "Schackprogrammet möter en människa i båda partierna. Klockan gör inga egna drag."
           }
         ],
         "visaAlternativ": true,
@@ -4882,7 +4882,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "a",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Statisk eller dynamisk</p><p>Med klockan händer något medan programmet tänker: tiden går. Brädet står still, men tiden påverkar resultatet, så miljön är inte längre helt statisk.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Statisk eller dynamisk.</p><ul><li><strong>Statisk eller dynamisk:</strong> Med klockan händer något medan programmet tänker: tiden går. Brädet står still, men tiden påverkar resultatet, så miljön är inte längre helt statisk.</li><li><strong>Deterministisk eller stokastisk:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>Fullt eller delvis observerbar:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>En eller flera agenter:</strong> Den egenskapen är densamma i båda miljöerna.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Statisk eller dynamisk</p><p>Med klockan händer något medan programmet tänker: tiden går. Brädet står still, men tiden påverkar resultatet, så miljön är inte längre helt statisk.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Statisk eller dynamisk.</p><ul><li><strong>Statisk eller dynamisk:</strong> Med klockan händer något medan programmet tänker: tiden går. Brädet står still, men tiden påverkar resultatet, så miljön är inte längre helt statisk.</li><li><strong>Deterministisk eller stokastisk:</strong> Flyttar du en pjäs på samma sätt i samma ställning blir resultatet på brädet detsamma. Klockan inför ingen slump.</li><li><strong>Fullt eller delvis observerbar:</strong> Båda spelarna ser alla pjäser. I blixtschack kan de dessutom se hur mycket tid de har kvar.</li><li><strong>En eller flera agenter:</strong> Schackprogrammet möter en människa i båda partierna. Klockan gör inga egna drag.</li></ul></div>"
       }
     ],
     "svarFormat": [
@@ -4929,7 +4929,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilken egenskap skiljer miljöerna åt?</p>",
-        "ledtrad": "<p>Leta efter den enda skillnaden mellan miljöerna och fråga dig vilket egenskapspar den hör till.</p>",
+        "ledtrad": "<p>Vilka bilder kan programmet se innan det väljer det första kortet?</p>",
         "alternativ": [
           {
             "txt": "Fullt eller delvis observerbar",
@@ -4939,17 +4939,17 @@ window.BANKAI = [
           {
             "txt": "Deterministisk eller stokastisk",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "När korten väl är utlagda ligger samma bild kvar på samma plats. Att du inte ser bilden betyder inte att den lottas fram när du vänder kortet."
           },
           {
             "txt": "Statisk eller dynamisk",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "Medan programmet funderar ligger korten kvar på sina platser i båda spelen."
           },
           {
             "txt": "Diskret eller kontinuerlig",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "I båda fallen väljer programmet ett av ett bestämt antal kort. Att vända korten ändrar inte antalet möjliga val."
           }
         ],
         "visaAlternativ": true,
@@ -4967,7 +4967,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "a",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fullt eller delvis observerbar</p><p>I den andra miljön är korten dolda, så programmet ser inte allt som behövs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt eller delvis observerbar.</p><ul><li><strong>Fullt eller delvis observerbar:</strong> I den andra miljön är korten dolda, så programmet ser inte allt som behövs.</li><li><strong>Deterministisk eller stokastisk:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>Statisk eller dynamisk:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>Diskret eller kontinuerlig:</strong> Den egenskapen är densamma i båda miljöerna.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fullt eller delvis observerbar</p><p>I den andra miljön är korten dolda, så programmet ser inte allt som behövs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fullt eller delvis observerbar.</p><ul><li><strong>Fullt eller delvis observerbar:</strong> I den andra miljön är korten dolda, så programmet ser inte allt som behövs.</li><li><strong>Deterministisk eller stokastisk:</strong> När korten väl är utlagda ligger samma bild kvar på samma plats. Att du inte ser bilden betyder inte att den lottas fram när du vänder kortet.</li><li><strong>Statisk eller dynamisk:</strong> Medan programmet funderar ligger korten kvar på sina platser i båda spelen.</li><li><strong>Diskret eller kontinuerlig:</strong> I båda fallen väljer programmet ett av ett bestämt antal kort. Att vända korten ändrar inte antalet möjliga val.</li></ul></div>"
       }
     ],
     "svarFormat": [
@@ -5014,7 +5014,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilken egenskap skiljer miljöerna åt?</p>",
-        "ledtrad": "<p>Leta efter den enda skillnaden mellan miljöerna och fråga dig vilket egenskapspar den hör till.</p>",
+        "ledtrad": "<p>Kan du veta hur långt pjäsen får gå innan du slår tärningen?</p>",
         "alternativ": [
           {
             "txt": "Deterministisk eller stokastisk",
@@ -5024,17 +5024,17 @@ window.BANKAI = [
           {
             "txt": "Fullt eller delvis observerbar",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "Spelarna ser var pjäserna står i båda spelen. Att nästa tärningskast är okänt betyder inte att någon del av brädet är dold."
           },
           {
             "txt": "En eller flera agenter",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "Det finns motspelare även när spelarna själva får välja antal steg. Tärningen är ingen spelare."
           },
           {
             "txt": "Diskret eller kontinuerlig",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "I båda spelen flyttar du ett helt antal steg. Du kan till exempel aldrig välja två och ett halvt steg."
           }
         ],
         "visaAlternativ": true,
@@ -5052,7 +5052,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "a",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deterministisk eller stokastisk</p><p>Utan tärning finns ingen slump. Nästa läge bestäms helt av det drag som väljs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk eller stokastisk.</p><ul><li><strong>Deterministisk eller stokastisk:</strong> Utan tärning finns ingen slump. Nästa läge bestäms helt av det drag som väljs.</li><li><strong>Fullt eller delvis observerbar:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>En eller flera agenter:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>Diskret eller kontinuerlig:</strong> Den egenskapen är densamma i båda miljöerna.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Deterministisk eller stokastisk</p><p>Utan tärning finns ingen slump. Nästa läge bestäms helt av det drag som väljs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Deterministisk eller stokastisk.</p><ul><li><strong>Deterministisk eller stokastisk:</strong> Utan tärning finns ingen slump. Nästa läge bestäms helt av det drag som väljs.</li><li><strong>Fullt eller delvis observerbar:</strong> Spelarna ser var pjäserna står i båda spelen. Att nästa tärningskast är okänt betyder inte att någon del av brädet är dold.</li><li><strong>En eller flera agenter:</strong> Det finns motspelare även när spelarna själva får välja antal steg. Tärningen är ingen spelare.</li><li><strong>Diskret eller kontinuerlig:</strong> I båda spelen flyttar du ett helt antal steg. Du kan till exempel aldrig välja två och ett halvt steg.</li></ul></div>"
       }
     ],
     "svarFormat": [
@@ -5091,15 +5091,15 @@ window.BANKAI = [
     "tolerans": [
       null
     ],
-    "t": "<p>Miljö 1: Ett program rättar ett prov fråga för fråga.</p><p>Miljö 2: Ett program väljer nästa fråga i ett prov utifrån hur eleven svarade på de tidigare frågorna.</p><p>Vilken egenskap skiljer miljöerna åt? Motivera.</p>",
+    "t": "<p>Miljö 1: Ett program rättar varje svar för sig. Alla elever får samma frågor i samma ordning.</p><p>Miljö 2: Ett program väljer nästa fråga i ett prov utifrån hur eleven svarade på de tidigare frågorna.</p><p>Vilken egenskap skiljer miljöerna åt? Motivera.</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Episodisk eller sekventiell</p><p>I den andra miljön påverkar varje svar vilka frågor som kommer sedan, så besluten hänger ihop.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Episodisk eller sekventiell.</p></div></div></div></div>",
     "ledtrad": "<p>Två miljöer kan vara lika i allt utom en egenskap.</p>",
-    "spelIntro": "<p>Miljö 1: Ett program rättar ett prov fråga för fråga.</p><p>Miljö 2: Ett program väljer nästa fråga i ett prov utifrån hur eleven svarade på de tidigare frågorna.</p>",
+    "spelIntro": "<p>Miljö 1: Ett program rättar varje svar för sig. Alla elever får samma frågor i samma ordning.</p><p>Miljö 2: Ett program väljer nästa fråga i ett prov utifrån hur eleven svarade på de tidigare frågorna.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "fraga": "<p>Vilken egenskap skiljer miljöerna åt?</p>",
-        "ledtrad": "<p>Leta efter den enda skillnaden mellan miljöerna och fråga dig vilket egenskapspar den hör till.</p>",
+        "ledtrad": "<p>Om två elever svarar olika på första frågan, får de ändå samma nästa fråga?</p>",
         "alternativ": [
           {
             "txt": "Episodisk eller sekventiell",
@@ -5109,17 +5109,17 @@ window.BANKAI = [
           {
             "txt": "Statisk eller dynamisk",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "Frågan ligger kvar medan programmet arbetar. Det intressanta är vad som händer med nästa fråga när eleven har svarat."
           },
           {
             "txt": "En eller flera agenter",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "Programmet och eleven finns med i båda proven. Det är sättet att välja frågor som ändras."
           },
           {
             "txt": "Fullt eller delvis observerbar",
             "ratt": false,
-            "kommentar": "Den egenskapen är densamma i båda miljöerna."
+            "kommentar": "Båda programmen kan läsa elevens svar. Skillnaden ligger i hur programmen använder svaren."
           }
         ],
         "visaAlternativ": true,
@@ -5137,7 +5137,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "a",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Episodisk eller sekventiell</p><p>I den andra miljön påverkar varje svar vilka frågor som kommer sedan, så besluten hänger ihop.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Episodisk eller sekventiell.</p><ul><li><strong>Episodisk eller sekventiell:</strong> I den andra miljön påverkar varje svar vilka frågor som kommer sedan, så besluten hänger ihop.</li><li><strong>Statisk eller dynamisk:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>En eller flera agenter:</strong> Den egenskapen är densamma i båda miljöerna.</li><li><strong>Fullt eller delvis observerbar:</strong> Den egenskapen är densamma i båda miljöerna.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Episodisk eller sekventiell</p><p>I den andra miljön påverkar varje svar vilka frågor som kommer sedan, så besluten hänger ihop.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Episodisk eller sekventiell.</p><ul><li><strong>Episodisk eller sekventiell:</strong> I den andra miljön påverkar varje svar vilka frågor som kommer sedan, så besluten hänger ihop.</li><li><strong>Statisk eller dynamisk:</strong> Frågan ligger kvar medan programmet arbetar. Det intressanta är vad som händer med nästa fråga när eleven har svarat.</li><li><strong>En eller flera agenter:</strong> Programmet och eleven finns med i båda proven. Det är sättet att välja frågor som ändras.</li><li><strong>Fullt eller delvis observerbar:</strong> Båda programmen kan läsa elevens svar. Skillnaden ligger i hur programmen använder svaren.</li></ul></div>"
       }
     ],
     "svarFormat": [
@@ -5448,10 +5448,10 @@ window.BANKAI = [
       0,
       0
     ],
-    "t": "<p>Du har en hink som rymmer 4 liter och en som rymmer 3 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 4-litershinken och y i 3-litershinken. Målet är 2 liter i 4-litershinken.</p><p>a) Vilket är starttillståndet?</p><p>b) Hur många olika tillstånd kan nås med ett drag från starttillståndet?</p><p>c) Hur många drag har en kortaste lösning?</p>",
+    "t": "<p>Du har en hink som rymmer 4 liter och en som rymmer 3 liter, båda tomma, och en kran. I ett drag får du fylla en hink helt, tömma den helt eller hälla över vatten tills den första hinken är tom eller den andra är full. Bara drag som ändrar mängden vatten i minst en hink räknas. Ett tillstånd skrivs (x, y), där x är litrarna i 4-litershinken och y i 3-litershinken. Målet är 2 liter i 4-litershinken.</p><p>a) Vilket är starttillståndet?</p><p>b) Hur många olika tillstånd kan nås med ett drag från starttillståndet?</p><p>c) Hur många drag har en kortaste lösning?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda hinkarna är tomma</p><p>Starttillståndet är (0, 0).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (0, 0).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från (0, 0)</p><p>Det går bara att fylla en av hinkarna: (0, 3) eller (4, 0). Att tömma eller hälla ändrar ingenting.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 3) → (3, 0) → (3, 3) → (4, 2) → (0, 2) → (2, 0).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div></div>",
     "ledtrad": "<p>Ett tillstånd beskriver hur mycket vatten som finns i båda hinkarna.</p>",
-    "spelIntro": "<p>Du har en hink som rymmer 4 liter och en som rymmer 3 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 4-litershinken och y i 3-litershinken. Målet är 2 liter i 4-litershinken.</p>",
+    "spelIntro": "<p>Du har en hink som rymmer 4 liter och en som rymmer 3 liter, båda tomma, och en kran. I ett drag får du fylla en hink helt, tömma den helt eller hälla över vatten tills den första hinken är tom eller den andra är full. Bara drag som ändrar mängden vatten i minst en hink räknas. Ett tillstånd skrivs (x, y), där x är litrarna i 4-litershinken och y i 3-litershinken. Målet är 2 liter i 4-litershinken.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
@@ -5519,7 +5519,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Hur många drag har en kortaste lösning?</p>",
-        "ledtrad": "<p>Rita upp tillstånden nivå för nivå: först alla efter ett drag, sedan efter två, och så vidare.</p>",
+        "ledtrad": "<p>Rita en pil för varje drag som ändrar mängden vatten. På vilken nivå får den stora hinken 2 liter för första gången?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -5584,10 +5584,10 @@ window.BANKAI = [
       null,
       0
     ],
-    "t": "<p>Du har en hink som rymmer 5 liter och en som rymmer 3 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 5-litershinken och y i 3-litershinken. Målet är 4 liter i 5-litershinken.</p><p>a) Hur många olika tillstånd kan nås med ett drag från (5, 0)?</p><p>b) Ge ett exempel på ett måltillstånd.</p><p>c) Hur många drag har en kortaste lösning?</p>",
+    "t": "<p>Du har en hink som rymmer 5 liter och en som rymmer 3 liter, båda tomma, och en kran. I ett drag får du fylla en hink helt, tömma den helt eller hälla över vatten tills den första hinken är tom eller den andra är full. Bara drag som ändrar mängden vatten i minst en hink räknas. Ett tillstånd skrivs (x, y), där x är litrarna i 5-litershinken och y i 3-litershinken. Målet är 4 liter i 5-litershinken.</p><p>a) Hur många olika tillstånd kan nås med ett drag från (5, 0)?</p><p>b) Ge ett exempel på ett måltillstånd.</p><p>c) Börja med två tomma hinkar. Hur många drag har en kortaste lösning som ger 4 liter i den stora hinken?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från (5, 0)</p><p>(0, 0), (2, 3), (5, 3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Måltestet</p><p>Ett tillstånd är ett mål när 4 liter finns i 5-litershinken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel (4, 3).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (5, 0) → (2, 3) → (2, 0) → (0, 2) → (5, 2) → (4, 3).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div></div>",
     "ledtrad": "<p>Ett tillstånd beskriver hur mycket vatten som finns i båda hinkarna.</p>",
-    "spelIntro": "<p>Du har en hink som rymmer 5 liter och en som rymmer 3 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 5-litershinken och y i 3-litershinken. Målet är 4 liter i 5-litershinken.</p>",
+    "spelIntro": "<p>Du har en hink som rymmer 5 liter och en som rymmer 3 liter, båda tomma, och en kran. I ett drag får du fylla en hink helt, tömma den helt eller hälla över vatten tills den första hinken är tom eller den andra är full. Bara drag som ändrar mängden vatten i minst en hink räknas. Ett tillstånd skrivs (x, y), där x är litrarna i 5-litershinken och y i 3-litershinken. Målet är 4 liter i 5-litershinken.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
@@ -5654,8 +5654,8 @@ window.BANKAI = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Måltestet</p><p>Ett tillstånd är ett mål när 4 liter finns i 5-litershinken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (4, 3).</p><ul><li><strong>(4, 3):</strong> Här innehåller rätt hink 4 liter.</li><li><strong>(3, 4):</strong> I (3, 4) innehåller rätt hink inte 4 liter.</li><li><strong>(5, 0):</strong> I (5, 0) innehåller rätt hink inte 4 liter.</li><li><strong>(5, 3):</strong> I (5, 3) innehåller rätt hink inte 4 liter.</li></ul></div>"
       },
       {
-        "fraga": "<p>Hur många drag har en kortaste lösning?</p>",
-        "ledtrad": "<p>Rita upp tillstånden nivå för nivå: först alla efter ett drag, sedan efter två, och så vidare.</p>",
+        "fraga": "<p>Börja med två tomma hinkar. Hur många drag har en kortaste lösning som ger 4 liter i den stora hinken?</p>",
+        "ledtrad": "<p>Börja vid (0, 0). Lägg till båda möjligheterna efter ett drag. Fortsätt en nivå i taget tills första talet är 4.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -5718,15 +5718,15 @@ window.BANKAI = [
       0,
       0
     ],
-    "t": "<p>Du har en hink som rymmer 3 liter och en som rymmer 5 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 3-litershinken och y i 5-litershinken. Målet är 4 liter i 5-litershinken.</p><p>a) Hur många olika tillstånd finns det om hinkarna alltid innehåller ett helt antal liter?</p><p>b) Hur många drag har en kortaste lösning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna möjligheterna</p><p>x kan vara 0–3 (4 värden) och y 0–5 (6 värden): 4 · 6 = 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 5) → (3, 2) → (0, 2) → (2, 0) → (2, 5) → (3, 4).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div></div>",
+    "t": "<p>Du har en hink som rymmer 3 liter och en som rymmer 5 liter, båda tomma, och en kran. I ett drag får du fylla en hink helt, tömma den helt eller hälla över vatten tills den första hinken är tom eller den andra är full. Bara drag som ändrar mängden vatten i minst en hink räknas. Ett tillstånd skrivs (x, y), där x är litrarna i 3-litershinken och y i 5-litershinken. Målet är 4 liter i 5-litershinken.</p><p>a) Hur många olika tillstånd finns det om du räknar alla heltalspar som ryms i hinkarna, även dem som inte går att nå från start?</p><p>b) Maja tror att fem drag räcker för att få 4 liter i den stora hinken. Hur många drag har en kortaste lösning från (0, 0)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla talpar inom hinkarnas gränser</p><p>x kan vara 0–3 (4 värden) och y 0–5 (6 värden): 4 · 6 = 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Börja i (0, 0) och följ alla möjliga drag nivå för nivå. Efter fem drag har inget nytt tillstånd 4 som andra tal. Det första är (3, 4) efter sex drag. Maja behöver alltså minst ett drag till.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 5) → (3, 2) → (0, 2) → (2, 0) → (2, 5) → (3, 4).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div></div></div></div>",
     "ledtrad": "<p>Ett tillstånd beskriver hur mycket vatten som finns i båda hinkarna.</p>",
-    "spelIntro": "<p>Du har en hink som rymmer 3 liter och en som rymmer 5 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 3-litershinken och y i 5-litershinken. Målet är 4 liter i 5-litershinken.</p>",
+    "spelIntro": "<p>Du har en hink som rymmer 3 liter och en som rymmer 5 liter, båda tomma, och en kran. I ett drag får du fylla en hink helt, tömma den helt eller hälla över vatten tills den första hinken är tom eller den andra är full. Bara drag som ändrar mängden vatten i minst en hink räknas. Ett tillstånd skrivs (x, y), där x är litrarna i 3-litershinken och y i 5-litershinken. Målet är 4 liter i 5-litershinken.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "fraga": "<p>Hur många olika tillstånd finns det om hinkarna alltid innehåller ett helt antal liter?</p>",
-        "ledtrad": "<p>Hur många värden kan x och y ha var för sig?</p>",
+        "fraga": "<p>Hur många olika tillstånd finns det om du räknar alla heltalspar som ryms i hinkarna, även dem som inte går att nå från start?</p>",
+        "ledtrad": "<p>Ta med både tom och full hink. Hur många möjliga värden på y finns det för varje värde på x?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -5743,11 +5743,11 @@ window.BANKAI = [
         "svarFormat": "numeriskt",
         "svarEnhet": null,
         "etikett": "a",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna möjligheterna</p><p>x kan vara 0–3 (4 värden) och y 0–5 (6 värden): 4 · 6 = 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Alla talpar inom hinkarnas gränser</p><p>x kan vara 0–3 (4 värden) och y 0–5 (6 värden): 4 · 6 = 24.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 24.</p></div>"
       },
       {
-        "fraga": "<p>Hur många drag har en kortaste lösning?</p>",
-        "ledtrad": "<p>Rita upp tillstånden nivå för nivå: först alla efter ett drag, sedan efter två, och så vidare.</p>",
+        "fraga": "<p>Maja tror att fem drag räcker för att få 4 liter i den stora hinken. Hur många drag har en kortaste lösning från (0, 0)?</p>",
+        "ledtrad": "<p>I den här uppgiften är det andra talet mängden i den stora hinken. Leta efter första nivån där det talet är 4.</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -5764,7 +5764,7 @@ window.BANKAI = [
         "svarFormat": "numeriskt",
         "svarEnhet": null,
         "etikett": "b",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 5) → (3, 2) → (0, 2) → (2, 0) → (2, 5) → (3, 4).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Börja i (0, 0) och följ alla möjliga drag nivå för nivå. Efter fem drag har inget nytt tillstånd 4 som andra tal. Det första är (3, 4) efter sex drag. Maja behöver alltså minst ett drag till.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 5) → (3, 2) → (0, 2) → (2, 0) → (2, 5) → (3, 4).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6.</p></div>"
       }
     ],
     "svarFormat": [
@@ -5809,10 +5809,10 @@ window.BANKAI = [
       0,
       0
     ],
-    "t": "<p>Du har en hink som rymmer 7 liter och en som rymmer 4 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 7-litershinken och y i 4-litershinken. Målet är 5 liter i 7-litershinken.</p><p>a) Ge ett exempel på ett måltillstånd.</p><p>b) Hur många olika tillstånd finns det om hinkarna alltid innehåller ett helt antal liter?</p><p>c) Hur många drag har en kortaste lösning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Måltestet</p><p>Ett tillstånd är ett mål när 5 liter finns i 7-litershinken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel (5, 0).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna möjligheterna</p><p>x kan vara 0–7 (8 värden) och y 0–4 (5 värden): 8 · 5 = 40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 4) → (4, 0) → (4, 4) → (7, 1) → (0, 1) → (1, 0) → (1, 4) → (5, 0).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div></div></div></div>",
+    "t": "<p>Du har en hink som rymmer 7 liter och en som rymmer 4 liter, båda tomma, och en kran. I ett drag får du fylla en hink helt, tömma den helt eller hälla över vatten tills den första hinken är tom eller den andra är full. Bara drag som ändrar mängden vatten i minst en hink räknas. Ett tillstånd skrivs (x, y), där x är litrarna i 7-litershinken och y i 4-litershinken. Målet är 5 liter i 7-litershinken.</p><p>a) Ge ett exempel på ett måltillstånd.</p><p>b) En tabell har en rad för varje heltal från 0 till 7 och en kolumn för varje heltal från 0 till 4. Hur många tillstånd finns det plats för i tabellen?</p><p>c) Hur många drag har en kortaste lösning?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Måltestet</p><p>Ett tillstånd är ett mål när 5 liter finns i 7-litershinken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel (5, 0).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tabellen har 8 rader och 5 kolumner</p><p>x kan vara 0–7 (8 värden) och y 0–4 (5 värden): 8 · 5 = 40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS över tillstånden</p><p>Sök nivå för nivå från (0, 0) tills ett måltillstånd hittas.</p></li><li><p class=\"facit-rubrik\">En kortaste lösning</p><p>(0, 0) → (0, 4) → (4, 0) → (4, 4) → (7, 1) → (0, 1) → (1, 0) → (1, 4) → (5, 0).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8.</p></div></div></div></div>",
     "ledtrad": "<p>Ett tillstånd beskriver hur mycket vatten som finns i båda hinkarna.</p>",
-    "spelIntro": "<p>Du har en hink som rymmer 7 liter och en som rymmer 4 liter, båda tomma, och en kran. Du kan fylla en hink, tömma en hink eller hälla från den ena till den andra tills den ena är full eller den andra tom. Ett tillstånd skrivs (x, y), där x är litrarna i 7-litershinken och y i 4-litershinken. Målet är 5 liter i 7-litershinken.</p>",
+    "spelIntro": "<p>Du har en hink som rymmer 7 liter och en som rymmer 4 liter, båda tomma, och en kran. I ett drag får du fylla en hink helt, tömma den helt eller hälla över vatten tills den första hinken är tom eller den andra är full. Bara drag som ändrar mängden vatten i minst en hink räknas. Ett tillstånd skrivs (x, y), där x är litrarna i 7-litershinken och y i 4-litershinken. Målet är 5 liter i 7-litershinken.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
@@ -5858,8 +5858,8 @@ window.BANKAI = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Måltestet</p><p>Ett tillstånd är ett mål när 5 liter finns i 7-litershinken.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> (5, 0).</p><ul><li><strong>(5, 0):</strong> Här innehåller rätt hink 5 liter.</li><li><strong>(4, 5):</strong> I (4, 5) innehåller rätt hink inte 5 liter.</li><li><strong>(6, 0):</strong> I (6, 0) innehåller rätt hink inte 5 liter.</li><li><strong>(7, 4):</strong> I (7, 4) innehåller rätt hink inte 5 liter.</li></ul></div>"
       },
       {
-        "fraga": "<p>Hur många olika tillstånd finns det om hinkarna alltid innehåller ett helt antal liter?</p>",
-        "ledtrad": "<p>Hur många värden kan x och y ha var för sig?</p>",
+        "fraga": "<p>En tabell har en rad för varje heltal från 0 till 7 och en kolumn för varje heltal från 0 till 4. Hur många tillstånd finns det plats för i tabellen?</p>",
+        "ledtrad": "<p>Skriv 0 i första kolumnen och på första raden. Hur många rader och kolumner får tabellen totalt?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 2,
@@ -5876,11 +5876,11 @@ window.BANKAI = [
         "svarFormat": "numeriskt",
         "svarEnhet": null,
         "etikett": "b",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna möjligheterna</p><p>x kan vara 0–7 (8 värden) och y 0–4 (5 värden): 8 · 5 = 40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40.</p></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tabellen har 8 rader och 5 kolumner</p><p>x kan vara 0–7 (8 värden) och y 0–4 (5 värden): 8 · 5 = 40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40.</p></div>"
       },
       {
         "fraga": "<p>Hur många drag har en kortaste lösning?</p>",
-        "ledtrad": "<p>Rita upp tillstånden nivå för nivå: först alla efter ett drag, sedan efter två, och så vidare.</p>",
+        "ledtrad": "<p>Om du börjar med att fylla den lilla hinken två gånger och hälla över så mycket det går, hur mycket blir kvar när den stora är full?</p>",
         "alternativ": [],
         "visaAlternativ": false,
         "traningsniva": 3,
@@ -6918,15 +6918,15 @@ window.BANKAI = [
       null,
       null
     ],
-    "t": "<p>Vilken sökmetod passar bäst i varje fall: BFS, DFS, A* eller minimax? Motivera.</p><p>a) En app ska hitta den väg i tunnelbanan som har färst byten.</p><p>b) Ett navigationsprogram ska hitta den snabbaste vägen. Vägarna har olika restid, och programmet vet fågelvägen till målet.</p><p>c) Ett program ska välja drag i fyra i rad mot en människa.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje byte räknas lika, och BFS hittar en väg med färst steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Stegen kostar olika, och fågelvägen är en heuristik som aldrig överskattar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Människan väljer drag som är dåliga för programmet, så det är ett spel med en motståndare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p></div></div></div></div>",
+    "t": "<p>Vilken sökmetod passar bäst i varje fall: BFS, DFS, A* eller minimax? Motivera.</p><p>a) En app ska hitta en resa med så få byten som möjligt i tunnelbanan. Varje steg i sökningen är ett byte av linje.</p><p>b) En bilist vill komma fram så snabbt som möjligt. Restiden för varje vägsträcka är känd. Navigatorn beräknar den kortast tänkbara restiden till målet med hjälp av fågelvägen och bilens högsta möjliga hastighet.</p><p>c) Ett program ska välja drag i fyra i rad mot en människa.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje byte räknas lika, och BFS hittar en väg med färst steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>A* lägger ihop restiden hittills med en uppskattning av tiden som återstår. Fågelvägen delad med högsta möjliga hastighet ger en undre gräns för restiden som är kvar. Vid 10 km och 100 km/h blir det 0,1 timmar, alltså 6 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Människan väljer drag som är dåliga för programmet, så det är ett spel med en motståndare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p></div></div></div></div>",
     "ledtrad": "<p>Fråga dig vad som krävs av lösningen och hur miljön ser ut.</p>",
     "spelIntro": "",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "fraga": "<p>En app ska hitta den väg i tunnelbanan som har färst byten. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "fraga": "<p>En app ska hitta en resa med så få byten som möjligt i tunnelbanan. Varje steg i sökningen är ett byte av linje. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Tänk dig att du först prövar alla resor utan byte och sedan alla med ett byte. Vilken sökmetod arbetar så?</p>",
         "alternativ": [
           {
             "txt": "BFS",
@@ -6936,17 +6936,17 @@ window.BANKAI = [
           {
             "txt": "DFS",
             "ratt": false,
-            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+            "kommentar": "Om du följer en linje i taget kan du hitta en resa med fyra byten innan du upptäcker en med två."
           },
           {
             "txt": "A*",
             "ratt": false,
-            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+            "kommentar": "Vilket värde skulle du använda för antalet byten som återstår? Här räcker det att pröva alla resor med ett byte före dem med två."
           },
           {
             "txt": "Minimax",
             "ratt": false,
-            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+            "kommentar": "När du byter linje finns ingen motspelare som försöker tvinga dig till fler byten."
           }
         ],
         "visaAlternativ": true,
@@ -6964,31 +6964,31 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "a",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje byte räknas lika, och BFS hittar en väg med färst steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p><ul><li><strong>BFS:</strong> Varje byte räknas lika, och BFS hittar en väg med färst steg.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje byte räknas lika, och BFS hittar en väg med färst steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p><ul><li><strong>BFS:</strong> Varje byte räknas lika, och BFS hittar en väg med färst steg.</li><li><strong>DFS:</strong> Om du följer en linje i taget kan du hitta en resa med fyra byten innan du upptäcker en med två.</li><li><strong>A*:</strong> Vilket värde skulle du använda för antalet byten som återstår? Här räcker det att pröva alla resor med ett byte före dem med två.</li><li><strong>Minimax:</strong> När du byter linje finns ingen motspelare som försöker tvinga dig till fler byten.</li></ul></div>"
       },
       {
-        "fraga": "<p>Ett navigationsprogram ska hitta den snabbaste vägen. Vägarna har olika restid, och programmet vet fågelvägen till målet. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "fraga": "<p>En bilist vill komma fram så snabbt som möjligt. Restiden för varje vägsträcka är känd. Navigatorn beräknar den kortast tänkbara restiden till målet med hjälp av fågelvägen och bilens högsta möjliga hastighet. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Hur kan du få en uppskattning i minuter om du vet avståndet och den högsta möjliga hastigheten?</p>",
         "alternativ": [
           {
             "txt": "BFS",
             "ratt": false,
-            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+            "kommentar": "En enda vägsträcka kan ta 20 minuter medan två korta sträckor tar 5 minuter var. Att räkna sträckor kan därför ge en långsammare resa."
           },
           {
             "txt": "DFS",
             "ratt": false,
-            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+            "kommentar": "Om programmet följer första möjliga väg ända till målet kan det missa en snabbare väg via en annan korsning."
           },
           {
             "txt": "A*",
             "ratt": true,
-            "kommentar": "Stegen kostar olika, och fågelvägen är en heuristik som aldrig överskattar."
+            "kommentar": "A* lägger ihop restiden hittills med en uppskattning av tiden som återstår. Fågelvägen delad med högsta möjliga hastighet ger en undre gräns för restiden som är kvar. Vid 10 km och 100 km/h blir det 0,1 timmar, alltså 6 minuter."
           },
           {
             "txt": "Minimax",
             "ratt": false,
-            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+            "kommentar": "Vägarnas restider är givna. Ingen motståndare väljer nästa väg åt dig."
           }
         ],
         "visaAlternativ": true,
@@ -7006,26 +7006,26 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "b",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Stegen kostar olika, och fågelvägen är en heuristik som aldrig överskattar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> Stegen kostar olika, och fågelvägen är en heuristik som aldrig överskattar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>A* lägger ihop restiden hittills med en uppskattning av tiden som återstår. Fågelvägen delad med högsta möjliga hastighet ger en undre gräns för restiden som är kvar. Vid 10 km och 100 km/h blir det 0,1 timmar, alltså 6 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p><ul><li><strong>BFS:</strong> En enda vägsträcka kan ta 20 minuter medan två korta sträckor tar 5 minuter var. Att räkna sträckor kan därför ge en långsammare resa.</li><li><strong>DFS:</strong> Om programmet följer första möjliga väg ända till målet kan det missa en snabbare väg via en annan korsning.</li><li><strong>A*:</strong> A* lägger ihop restiden hittills med en uppskattning av tiden som återstår. Fågelvägen delad med högsta möjliga hastighet ger en undre gräns för restiden som är kvar. Vid 10 km och 100 km/h blir det 0,1 timmar, alltså 6 minuter.</li><li><strong>Minimax:</strong> Vägarnas restider är givna. Ingen motståndare väljer nästa väg åt dig.</li></ul></div>"
       },
       {
         "fraga": "<p>Ett program ska välja drag i fyra i rad mot en människa. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "ledtrad": "<p>Vad händer om människan kan få fyra i rad redan vid nästa drag?</p>",
         "alternativ": [
           {
             "txt": "BFS",
             "ratt": false,
-            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+            "kommentar": "Ett drag kan ge fyra i rad om två turer men låta motståndaren vinna redan nu. Det räcker inte att räkna drag."
           },
           {
             "txt": "DFS",
             "ratt": false,
-            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+            "kommentar": "Följer du bara en möjlig fortsättning kanske du missar att människan kan blockera din rad direkt."
           },
           {
             "txt": "A*",
             "ratt": false,
-            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+            "kommentar": "Antalet brickor som saknas i en rad säger inget om huruvida människan kan stoppa dig i nästa drag."
           },
           {
             "txt": "Minimax",
@@ -7048,7 +7048,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "c",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Människan väljer drag som är dåliga för programmet, så det är ett spel med en motståndare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Människan väljer drag som är dåliga för programmet, så det är ett spel med en motståndare.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Människan väljer drag som är dåliga för programmet, så det är ett spel med en motståndare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p><ul><li><strong>BFS:</strong> Ett drag kan ge fyra i rad om två turer men låta motståndaren vinna redan nu. Det räcker inte att räkna drag.</li><li><strong>DFS:</strong> Följer du bara en möjlig fortsättning kanske du missar att människan kan blockera din rad direkt.</li><li><strong>A*:</strong> Antalet brickor som saknas i en rad säger inget om huruvida människan kan stoppa dig i nästa drag.</li><li><strong>Minimax:</strong> Människan väljer drag som är dåliga för programmet, så det är ett spel med en motståndare.</li></ul></div>"
       }
     ],
     "svarFormat": [
@@ -7097,34 +7097,34 @@ window.BANKAI = [
       null
     ],
     "t": "<p>Vilken sökmetod passar bäst i varje fall: BFS, DFS, A* eller minimax? Motivera.</p><p>a) En robot med mycket lite minne ska hitta någon utgång ur ett stort hus. Vägen behöver inte vara kortast.</p><p>b) Ett program ska hitta den kortaste vägen i en labyrint där alla steg är lika långa.</p><p>c) Ett schackprogram ska välja sitt nästa drag.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS sparar bara den gren den följer, och vilken utgång som helst duger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Alla steg kostar lika mycket, så BFS hittar en kortaste väg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Schack har en motståndare, så programmet räknar med att motståndaren väljer sitt bästa drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>Med DFS kan roboten följa en gång och backa vid en återvändsgränd. Den slipper hålla alla rum på en hel nivå i kö och får stanna vid första utgången.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Alla steg kostar lika mycket, så BFS hittar en kortaste väg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Schack har en motståndare, så programmet räknar med att motståndaren väljer sitt bästa drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p></div></div></div></div>",
     "ledtrad": "<p>Fråga dig vad som krävs av lösningen och hur miljön ser ut.</p>",
     "spelIntro": "",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "fraga": "<p>En robot med mycket lite minne ska hitta någon utgång ur ett stort hus. Vägen behöver inte vara kortast. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "ledtrad": "<p>Vilken metod låter roboten utforska en gång i taget och backa om vägen tar slut?</p>",
         "alternativ": [
           {
             "txt": "BFS",
             "ratt": false,
-            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+            "kommentar": "I ett hus med många rum kan kön med alla rum på nästa nivå bli för stor för robotens minne."
           },
           {
             "txt": "DFS",
             "ratt": true,
-            "kommentar": "DFS sparar bara den gren den följer, och vilken utgång som helst duger."
+            "kommentar": "Med DFS kan roboten följa en gång och backa vid en återvändsgränd. Den slipper hålla alla rum på en hel nivå i kö och får stanna vid första utgången."
           },
           {
             "txt": "A*",
             "ratt": false,
-            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+            "kommentar": "Roboten har ingen uppskattning av avståndet till utgången och behöver inte jämföra kostnaden för olika vägar."
           },
           {
             "txt": "Minimax",
             "ratt": false,
-            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+            "kommentar": "En återvändsgränd tvingar roboten att vända, men den väljer inga motdrag."
           }
         ],
         "visaAlternativ": true,
@@ -7142,11 +7142,11 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "a",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS sparar bara den gren den följer, och vilken utgång som helst duger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS sparar bara den gren den följer, och vilken utgång som helst duger.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>Med DFS kan roboten följa en gång och backa vid en återvändsgränd. Den slipper hålla alla rum på en hel nivå i kö och får stanna vid första utgången.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p><ul><li><strong>BFS:</strong> I ett hus med många rum kan kön med alla rum på nästa nivå bli för stor för robotens minne.</li><li><strong>DFS:</strong> Med DFS kan roboten följa en gång och backa vid en återvändsgränd. Den slipper hålla alla rum på en hel nivå i kö och får stanna vid första utgången.</li><li><strong>A*:</strong> Roboten har ingen uppskattning av avståndet till utgången och behöver inte jämföra kostnaden för olika vägar.</li><li><strong>Minimax:</strong> En återvändsgränd tvingar roboten att vända, men den väljer inga motdrag.</li></ul></div>"
       },
       {
         "fraga": "<p>Ett program ska hitta den kortaste vägen i en labyrint där alla steg är lika långa. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "ledtrad": "<p>Hur kan du se till att alla rutor två steg bort prövas före dem som ligger tre steg bort?</p>",
         "alternativ": [
           {
             "txt": "BFS",
@@ -7156,17 +7156,17 @@ window.BANKAI = [
           {
             "txt": "DFS",
             "ratt": false,
-            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+            "kommentar": "En lång gång kan leda till målet först trots att en kortare gång börjar vid samma korsning."
           },
           {
             "txt": "A*",
             "ratt": false,
-            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+            "kommentar": "A* kan också fungera. Här får du ingen uppskattning av återstående avstånd och kan söka ett steg i taget åt alla håll."
           },
           {
             "txt": "Minimax",
             "ratt": false,
-            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+            "kommentar": "Väggarna begränsar var du får gå men flyttar sig inte för att hindra dig."
           }
         ],
         "visaAlternativ": true,
@@ -7184,26 +7184,26 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "b",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Alla steg kostar lika mycket, så BFS hittar en kortaste väg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p><ul><li><strong>BFS:</strong> Alla steg kostar lika mycket, så BFS hittar en kortaste väg.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Alla steg kostar lika mycket, så BFS hittar en kortaste väg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p><ul><li><strong>BFS:</strong> Alla steg kostar lika mycket, så BFS hittar en kortaste väg.</li><li><strong>DFS:</strong> En lång gång kan leda till målet först trots att en kortare gång börjar vid samma korsning.</li><li><strong>A*:</strong> A* kan också fungera. Här får du ingen uppskattning av återstående avstånd och kan söka ett steg i taget åt alla håll.</li><li><strong>Minimax:</strong> Väggarna begränsar var du får gå men flyttar sig inte för att hindra dig.</li></ul></div>"
       },
       {
         "fraga": "<p>Ett schackprogram ska välja sitt nästa drag. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "ledtrad": "<p>Vilket svar från motspelaren behöver schackprogrammet vara berett på?</p>",
         "alternativ": [
           {
             "txt": "BFS",
             "ratt": false,
-            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+            "kommentar": "Det hjälper inte att hitta en kort väg till schackmatt om motspelaren kan undvika den."
           },
           {
             "txt": "DFS",
             "ratt": false,
-            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+            "kommentar": "Du kan söka på djupet i ett schackträd. Du behöver också en regel för hur motståndarens bästa svar ska påverka ditt val."
           },
           {
             "txt": "A*",
             "ratt": false,
-            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+            "kommentar": "Ett drag som ser ut att föra dig närmare matt kan ge motståndaren ett vinnande svar. Vem väljer nästa drag?"
           },
           {
             "txt": "Minimax",
@@ -7226,7 +7226,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "c",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Schack har en motståndare, så programmet räknar med att motståndaren väljer sitt bästa drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Schack har en motståndare, så programmet räknar med att motståndaren väljer sitt bästa drag.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Schack har en motståndare, så programmet räknar med att motståndaren väljer sitt bästa drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p><ul><li><strong>BFS:</strong> Det hjälper inte att hitta en kort väg till schackmatt om motspelaren kan undvika den.</li><li><strong>DFS:</strong> Du kan söka på djupet i ett schackträd. Du behöver också en regel för hur motståndarens bästa svar ska påverka ditt val.</li><li><strong>A*:</strong> Ett drag som ser ut att föra dig närmare matt kan ge motståndaren ett vinnande svar. Vem väljer nästa drag?</li><li><strong>Minimax:</strong> Schack har en motståndare, så programmet räknar med att motståndaren väljer sitt bästa drag.</li></ul></div>"
       }
     ],
     "svarFormat": [
@@ -7274,35 +7274,35 @@ window.BANKAI = [
       null,
       null
     ],
-    "t": "<p>Vilken sökmetod passar bäst i varje fall: BFS, DFS, A* eller minimax? Motivera.</p><p>a) En figur i ett datorspel ska nå en skatt. Sand och vatten kostar mer att gå igenom, och avståndet till skatten är känt.</p><p>b) Ett program ska fylla i ett sudoku. Vilken korrekt lösning som helst duger.</p><p>c) Ett socialt nätverk ska räkna ut hur många vänskapssteg det är mellan två personer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Terrängen gör att stegen kostar olika, och avståndet till skatten kan användas som h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS prövar en siffra i taget och backar när det tar stopp, och första lösningen duger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje vänskapssteg räknas lika, så BFS hittar det minsta antalet steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p></div></div></div></div>",
+    "t": "<p>Vilken sökmetod passar bäst i varje fall: BFS, DFS, A* eller minimax? Motivera.</p><p>a) En spelfigur ska nå en skatt med så få energipoäng som möjligt. Ett steg på gräs kostar 1 poäng och ett steg i sand eller vatten kostar 3. Figuren får gå uppåt, nedåt och åt sidorna. Spelet känner till skattens ruta.</p><p>b) Ett program ska fylla i ett sudoku. Vilken korrekt lösning som helst duger.</p><p>c) I ett socialt nätverk räknas en direkt vän som ett steg och en väns vän som två. Ett program ska hitta den kortaste kedjan mellan två personer.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>A* lägger ihop förbrukad energi och en uppskattning av energin som återstår. Räkna hur många steg som minst krävs i höjdled och sidled. Varje sådant steg kostar minst 1 poäng.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS prövar en siffra i taget och backar när det tar stopp, och första lösningen duger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje vänskapssteg räknas lika, så BFS hittar det minsta antalet steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p></div></div></div></div>",
     "ledtrad": "<p>Fråga dig vad som krävs av lösningen och hur miljön ser ut.</p>",
     "spelIntro": "",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "fraga": "<p>En figur i ett datorspel ska nå en skatt. Sand och vatten kostar mer att gå igenom, och avståndet till skatten är känt. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "fraga": "<p>En spelfigur ska nå en skatt med så få energipoäng som möjligt. Ett steg på gräs kostar 1 poäng och ett steg i sand eller vatten kostar 3. Figuren får gå uppåt, nedåt och åt sidorna. Spelet känner till skattens ruta. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Fundera på vad det minst kostar att nå skatten om du räknar varje steg som ett steg på gräs.</p>",
         "alternativ": [
           {
             "txt": "BFS",
             "ratt": false,
-            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+            "kommentar": "Tre steg genom vatten kan kosta mer än fem på mark. Antalet steg räcker därför inte för att jämföra vägarna."
           },
           {
             "txt": "DFS",
             "ratt": false,
-            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+            "kommentar": "Den första vägen till skatten kan gå rakt genom dyr terräng. Då kan en omväg löna sig."
           },
           {
             "txt": "A*",
             "ratt": true,
-            "kommentar": "Terrängen gör att stegen kostar olika, och avståndet till skatten kan användas som h."
+            "kommentar": "A* lägger ihop förbrukad energi och en uppskattning av energin som återstår. Räkna hur många steg som minst krävs i höjdled och sidled. Varje sådant steg kostar minst 1 poäng."
           },
           {
             "txt": "Minimax",
             "ratt": false,
-            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+            "kommentar": "Sand och vatten påverkar kostnaden men gör inga motdrag när figuren flyttar sig."
           }
         ],
         "visaAlternativ": true,
@@ -7320,16 +7320,16 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "a",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Terrängen gör att stegen kostar olika, och avståndet till skatten kan användas som h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> Terrängen gör att stegen kostar olika, och avståndet till skatten kan användas som h.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>A* lägger ihop förbrukad energi och en uppskattning av energin som återstår. Räkna hur många steg som minst krävs i höjdled och sidled. Varje sådant steg kostar minst 1 poäng.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p><ul><li><strong>BFS:</strong> Tre steg genom vatten kan kosta mer än fem på mark. Antalet steg räcker därför inte för att jämföra vägarna.</li><li><strong>DFS:</strong> Den första vägen till skatten kan gå rakt genom dyr terräng. Då kan en omväg löna sig.</li><li><strong>A*:</strong> A* lägger ihop förbrukad energi och en uppskattning av energin som återstår. Räkna hur många steg som minst krävs i höjdled och sidled. Varje sådant steg kostar minst 1 poäng.</li><li><strong>Minimax:</strong> Sand och vatten påverkar kostnaden men gör inga motdrag när figuren flyttar sig.</li></ul></div>"
       },
       {
         "fraga": "<p>Ett program ska fylla i ett sudoku. Vilken korrekt lösning som helst duger. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "ledtrad": "<p>Anta att du provar en siffra och senare fastnar. Hur kan du gå tillbaka och prova en annan siffra?</p>",
         "alternativ": [
           {
             "txt": "BFS",
             "ratt": false,
-            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+            "kommentar": "Om du sparar alla sätt att fylla i en ruta innan du går vidare till nästa växer kön snabbt. Du behöver bara hitta en lösning."
           },
           {
             "txt": "DFS",
@@ -7339,12 +7339,12 @@ window.BANKAI = [
           {
             "txt": "A*",
             "ratt": false,
-            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+            "kommentar": "Alla färdiga lösningar fyller lika många tomma rutor. Hur många rutor som återstår hjälper dig knappast att välja rätt siffra."
           },
           {
             "txt": "Minimax",
             "ratt": false,
-            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+            "kommentar": "När en siffra leder till en motsägelse beror det på sudokureglerna. Ingen motspelare har valt nästa siffra."
           }
         ],
         "visaAlternativ": true,
@@ -7362,11 +7362,11 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "b",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS prövar en siffra i taget och backar när det tar stopp, och första lösningen duger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS prövar en siffra i taget och backar när det tar stopp, och första lösningen duger.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS prövar en siffra i taget och backar när det tar stopp, och första lösningen duger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p><ul><li><strong>BFS:</strong> Om du sparar alla sätt att fylla i en ruta innan du går vidare till nästa växer kön snabbt. Du behöver bara hitta en lösning.</li><li><strong>DFS:</strong> DFS prövar en siffra i taget och backar när det tar stopp, och första lösningen duger.</li><li><strong>A*:</strong> Alla färdiga lösningar fyller lika många tomma rutor. Hur många rutor som återstår hjälper dig knappast att välja rätt siffra.</li><li><strong>Minimax:</strong> När en siffra leder till en motsägelse beror det på sudokureglerna. Ingen motspelare har valt nästa siffra.</li></ul></div>"
       },
       {
-        "fraga": "<p>Ett socialt nätverk ska räkna ut hur många vänskapssteg det är mellan två personer. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "fraga": "<p>I ett socialt nätverk räknas en direkt vän som ett steg och en väns vän som två. Ett program ska hitta den kortaste kedjan mellan två personer. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Börja med alla direkta vänner. Vilka personer ska du undersöka därefter?</p>",
         "alternativ": [
           {
             "txt": "BFS",
@@ -7376,17 +7376,17 @@ window.BANKAI = [
           {
             "txt": "DFS",
             "ratt": false,
-            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+            "kommentar": "Följer du en vänskapskedja långt kan du missa att personerna har en gemensam vän."
           },
           {
             "txt": "A*",
             "ratt": false,
-            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+            "kommentar": "Här vet du vilka som är vänner men saknar en uppskattning av hur många led som återstår. Börja med de direkta vännerna."
           },
           {
             "txt": "Minimax",
             "ratt": false,
-            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+            "kommentar": "En vänskapslänk är en förbindelse. Ingen av personerna väljer motdrag för att göra kedjan längre."
           }
         ],
         "visaAlternativ": true,
@@ -7404,7 +7404,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "c",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje vänskapssteg räknas lika, så BFS hittar det minsta antalet steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p><ul><li><strong>BFS:</strong> Varje vänskapssteg räknas lika, så BFS hittar det minsta antalet steg.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">BFS</p><p>Varje vänskapssteg räknas lika, så BFS hittar det minsta antalet steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> BFS.</p><ul><li><strong>BFS:</strong> Varje vänskapssteg räknas lika, så BFS hittar det minsta antalet steg.</li><li><strong>DFS:</strong> Följer du en vänskapskedja långt kan du missa att personerna har en gemensam vän.</li><li><strong>A*:</strong> Här vet du vilka som är vänner men saknar en uppskattning av hur många led som återstår. Börja med de direkta vännerna.</li><li><strong>Minimax:</strong> En vänskapslänk är en förbindelse. Ingen av personerna väljer motdrag för att göra kedjan längre.</li></ul></div>"
       }
     ],
     "svarFormat": [
@@ -7452,30 +7452,30 @@ window.BANKAI = [
       null,
       null
     ],
-    "t": "<p>Vilken sökmetod passar bäst i varje fall: BFS, DFS, A* eller minimax? Motivera.</p><p>a) En robot spelar luffarschack mot ett barn.</p><p>b) En leveransdrönare ska flyga den billigaste vägen mellan flera mellanlandningar. Varje sträcka har olika kostnad, och avståndet till målet är känt.</p><p>c) Ett program ska leta efter en fil bland alla mappar på en hårddisk. Det finns så många mappar på varje nivå att minnet inte räcker för att spara en hel nivå.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Barnet är en motståndare som väljer egna drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Sträckorna kostar olika, och avståndet till målet är en heuristik.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS behöver bara spara mapparna längs den väg den följer just nu.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p></div></div></div></div>",
+    "t": "<p>Vilken sökmetod passar bäst i varje fall: BFS, DFS, A* eller minimax? Motivera.</p><p>a) En robot spelar luffarschack mot ett barn.</p><p>b) En drönare ska leverera ett paket så billigt som möjligt. Flygkostnaden varierar mellan sträckorna men är alltid minst 2 kr per kilometer. Drönaren vet hur långt det är fågelvägen till målet.</p><p>c) Ett program ska leta efter en fil bland alla mappar på en hårddisk. Det finns så många mappar på varje nivå att minnet inte räcker för att spara en hel nivå.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Barnet är en motståndare som väljer egna drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>A* lägger ihop kostnaden hittills med en uppskattning av den återstående kostnaden. Om det är 5 km fågelvägen kvar måste flygningen kosta minst 5 · 2 = 10 kr till.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>Med DFS kan programmet gå igenom en undermapp i taget och hålla reda på var det ska fortsätta när det går tillbaka. Då behöver det inte spara en hel nivå.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p></div></div></div></div>",
     "ledtrad": "<p>Fråga dig vad som krävs av lösningen och hur miljön ser ut.</p>",
     "spelIntro": "",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "fraga": "<p>En robot spelar luffarschack mot ett barn. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "ledtrad": "<p>Roboten har två möjliga drag. Hur kan barnets bästa svar på varje drag påverka valet?</p>",
         "alternativ": [
           {
             "txt": "BFS",
             "ratt": false,
-            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+            "kommentar": "En kort väg till fem i rad fungerar bara om barnet låter dig fullfölja den. Barnet kan blockera raden."
           },
           {
             "txt": "DFS",
             "ratt": false,
-            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+            "kommentar": "Att pröva en följd av drag på djupet visar en möjlig fortsättning. Hur ska roboten väga in barnets andra svar?"
           },
           {
             "txt": "A*",
             "ratt": false,
-            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+            "kommentar": "En nästan färdig rad kan vara blockerad i båda ändar. Roboten måste även räkna med barnets nästa drag."
           },
           {
             "txt": "Minimax",
@@ -7498,31 +7498,31 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "a",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Barnet är en motståndare som väljer egna drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Barnet är en motståndare som väljer egna drag.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minimax</p><p>Barnet är en motståndare som väljer egna drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Minimax.</p><ul><li><strong>BFS:</strong> En kort väg till fem i rad fungerar bara om barnet låter dig fullfölja den. Barnet kan blockera raden.</li><li><strong>DFS:</strong> Att pröva en följd av drag på djupet visar en möjlig fortsättning. Hur ska roboten väga in barnets andra svar?</li><li><strong>A*:</strong> En nästan färdig rad kan vara blockerad i båda ändar. Roboten måste även räkna med barnets nästa drag.</li><li><strong>Minimax:</strong> Barnet är en motståndare som väljer egna drag.</li></ul></div>"
       },
       {
-        "fraga": "<p>En leveransdrönare ska flyga den billigaste vägen mellan flera mellanlandningar. Varje sträcka har olika kostnad, och avståndet till målet är känt. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "fraga": "<p>En drönare ska leverera ett paket så billigt som möjligt. Flygkostnaden varierar mellan sträckorna men är alltid minst 2 kr per kilometer. Drönaren vet hur långt det är fågelvägen till målet. Vilken sökmetod passar bäst?</p>",
+        "ledtrad": "<p>Vad kostar det minst att flyga vidare om det är 5 km fågelvägen till målet?</p>",
         "alternativ": [
           {
             "txt": "BFS",
             "ratt": false,
-            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+            "kommentar": "En direktflygning kan vara dyrare än två korta flygningar. Färst landningar behöver därför inte ge lägst kostnad."
           },
           {
             "txt": "DFS",
             "ratt": false,
-            "kommentar": "DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste."
+            "kommentar": "Den första rutten som når fram kan bli dyr. Drönaren behöver jämföra kostnaden för flera möjliga rutter."
           },
           {
             "txt": "A*",
             "ratt": true,
-            "kommentar": "Sträckorna kostar olika, och avståndet till målet är en heuristik."
+            "kommentar": "A* lägger ihop kostnaden hittills med en uppskattning av den återstående kostnaden. Om det är 5 km fågelvägen kvar måste flygningen kosta minst 5 · 2 = 10 kr till."
           },
           {
             "txt": "Minimax",
             "ratt": false,
-            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+            "kommentar": "En landningsplats väljer inte vart drönaren ska flyga sedan. Alla vägval görs av samma program."
           }
         ],
         "visaAlternativ": true,
@@ -7540,31 +7540,31 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "b",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>Sträckorna kostar olika, och avståndet till målet är en heuristik.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS använder lite minne och hittar någon lösning, men inte säkert den kortaste.</li><li><strong>A*:</strong> Sträckorna kostar olika, och avståndet till målet är en heuristik.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A*</p><p>A* lägger ihop kostnaden hittills med en uppskattning av den återstående kostnaden. Om det är 5 km fågelvägen kvar måste flygningen kosta minst 5 · 2 = 10 kr till.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A*.</p><ul><li><strong>BFS:</strong> En direktflygning kan vara dyrare än två korta flygningar. Färst landningar behöver därför inte ge lägst kostnad.</li><li><strong>DFS:</strong> Den första rutten som når fram kan bli dyr. Drönaren behöver jämföra kostnaden för flera möjliga rutter.</li><li><strong>A*:</strong> A* lägger ihop kostnaden hittills med en uppskattning av den återstående kostnaden. Om det är 5 km fågelvägen kvar måste flygningen kosta minst 5 · 2 = 10 kr till.</li><li><strong>Minimax:</strong> En landningsplats väljer inte vart drönaren ska flyga sedan. Alla vägval görs av samma program.</li></ul></div>"
       },
       {
         "fraga": "<p>Ett program ska leta efter en fil bland alla mappar på en hårddisk. Det finns så många mappar på varje nivå att minnet inte räcker för att spara en hel nivå. Vilken sökmetod passar bäst?</p>",
-        "ledtrad": "<p>Kostar stegen lika mycket? Finns det en motståndare? Räcker minnet? Duger vilken lösning som helst?</p>",
+        "ledtrad": "<p>Hur kan du gå igenom en undermapp i taget utan att hålla alla mappar på samma nivå i minnet?</p>",
         "alternativ": [
           {
             "txt": "BFS",
             "ratt": false,
-            "kommentar": "BFS hittar en väg med färst steg när alla steg kostar lika mycket."
+            "kommentar": "Om alla mappar på en nivå läggs i en kö samtidigt uppstår just det minnesproblem som beskrivs."
           },
           {
             "txt": "DFS",
             "ratt": true,
-            "kommentar": "DFS behöver bara spara mapparna längs den väg den följer just nu."
+            "kommentar": "Med DFS kan programmet gå igenom en undermapp i taget och hålla reda på var det ska fortsätta när det går tillbaka. Då behöver det inte spara en hel nivå."
           },
           {
             "txt": "A*",
             "ratt": false,
-            "kommentar": "A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar."
+            "kommentar": "Det finns inget mått på hur nära filen en viss mapp ligger. Det viktiga är att slippa spara alla mappar på samma nivå."
           },
           {
             "txt": "Minimax",
             "ratt": false,
-            "kommentar": "Minimax används när en motståndare väljer drag mot dig."
+            "kommentar": "Mapparna bildar ett träd men ingen motståndare turas om med programmet att välja gren."
           }
         ],
         "visaAlternativ": true,
@@ -7582,7 +7582,7 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "c",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>DFS behöver bara spara mapparna längs den väg den följer just nu.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p><ul><li><strong>BFS:</strong> BFS hittar en väg med färst steg när alla steg kostar lika mycket.</li><li><strong>DFS:</strong> DFS behöver bara spara mapparna längs den väg den följer just nu.</li><li><strong>A*:</strong> A* hittar den billigaste vägen när stegen kostar olika och det finns en uppskattning av avståndet kvar.</li><li><strong>Minimax:</strong> Minimax används när en motståndare väljer drag mot dig.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">DFS</p><p>Med DFS kan programmet gå igenom en undermapp i taget och hålla reda på var det ska fortsätta när det går tillbaka. Då behöver det inte spara en hel nivå.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> DFS.</p><ul><li><strong>BFS:</strong> Om alla mappar på en nivå läggs i en kö samtidigt uppstår just det minnesproblem som beskrivs.</li><li><strong>DFS:</strong> Med DFS kan programmet gå igenom en undermapp i taget och hålla reda på var det ska fortsätta när det går tillbaka. Då behöver det inte spara en hel nivå.</li><li><strong>A*:</strong> Det finns inget mått på hur nära filen en viss mapp ligger. Det viktiga är att slippa spara alla mappar på samma nivå.</li><li><strong>Minimax:</strong> Mapparna bildar ett träd men ingen motståndare turas om med programmet att välja gren.</li></ul></div>"
       }
     ],
     "svarFormat": [
@@ -7628,7 +7628,7 @@ window.BANKAI = [
       null,
       null
     ],
-    "t": "<p>En robot ska ta sig genom ett lager. Golvet är halt, så ibland hamnar roboten i en annan ruta än den försökte köra till.</p><p>a) Varför räcker det inte att räkna ut en hel väg i förväg och sedan följa den? Motivera.</p><p>b) Vilken egenskap hos en miljö gör att minimax behövs i stället för A*?</p>",
+    "t": "<p>En robot ska ta sig genom ett lager. Golvet är halt, så ibland hamnar roboten i en annan ruta än den försökte köra till.</p><p>a) Varför räcker det inte att räkna ut en hel väg i förväg och sedan följa den? Motivera.</p><p>b) Vad gör att minimax passar bättre än A* när ett program ska välja drag i schack?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stokastisk miljö</p><p>En plan räknar med att varje handling ger ett bestämt resultat. När golvet är halt kan roboten hamna någon annanstans, och då stämmer resten av planen inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Roboten kan hamna fel, så den måste titta efter varje steg och planera om.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flera agenter som tävlar</p><p>A* letar efter en väg som agenten själv bestämmer. I ett spel väljer motståndaren varannat drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns en motståndare som väljer egna drag.</p></div></div></div></div>",
     "ledtrad": "<p>Jämför vad sökmetoden förutsätter med hur miljön ser ut.</p>",
     "spelIntro": "<p>En robot ska ta sig genom ett lager. Golvet är halt, så ibland hamnar roboten i en annan ruta än den försökte köra till.</p>",
@@ -7677,7 +7677,7 @@ window.BANKAI = [
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stokastisk miljö</p><p>En plan räknar med att varje handling ger ett bestämt resultat. När golvet är halt kan roboten hamna någon annanstans, och då stämmer resten av planen inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Roboten kan hamna fel, så den måste titta efter varje steg och planera om.</p><ul><li><strong>Roboten kan hamna fel, så den måste titta efter varje steg och planera om:</strong> I en stokastisk miljö kan en handling ge ett annat resultat än planen räknar med.</li><li><strong>Vägen blir för lång för att räknas ut:</strong> Problemet är inte längden utan att resultatet är osäkert.</li><li><strong>BFS fungerar bara i labyrinter med väggar:</strong> Det är inte väggarna som är problemet.</li><li><strong>Roboten har ingen kamera:</strong> Det står inget om kameran. Problemet är det hala golvet.</li></ul></div>"
       },
       {
-        "fraga": "<p>Vilken egenskap hos en miljö gör att minimax behövs i stället för A*?</p>",
+        "fraga": "<p>Vad gör att minimax passar bättre än A* när ett program ska välja drag i schack?</p>",
         "ledtrad": "<p>Vem väljer dragen i ett spel?</p>",
         "alternativ": [
           {
@@ -7688,17 +7688,17 @@ window.BANKAI = [
           {
             "txt": "Stegen kostar olika mycket",
             "ratt": false,
-            "kommentar": "Det hanterar A*."
+            "kommentar": "A* kan lägga ihop olika kostnader längs vägen. Dyrare steg betyder inte att någon försöker hindra roboten."
           },
           {
             "txt": "Miljön är kontinuerlig",
             "ratt": false,
-            "kommentar": "Det avgör inte valet mellan A* och minimax."
+            "kommentar": "En spelplan med ett fåtal rutor kan också kräva minimax. Tänk på vem som väljer nästa drag i luffarschack."
           },
           {
             "txt": "Miljön är delvis observerbar",
             "ratt": false,
-            "kommentar": "Både A* och minimax förutsätter oftast att allt syns."
+            "kommentar": "I schack ser du hela brädet och behöver ändå förutse motståndarens svar. Det avgörande är vem som får välja nästa drag."
           }
         ],
         "visaAlternativ": true,
@@ -7716,7 +7716,9 @@ window.BANKAI = [
         "svarFormat": null,
         "svarEnhet": null,
         "etikett": "b",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flera agenter som tävlar</p><p>A* letar efter en väg som agenten själv bestämmer. I ett spel väljer motståndaren varannat drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns en motståndare som väljer egna drag.</p><ul><li><strong>Det finns en motståndare som väljer egna drag:</strong> Minimax räknar med att motståndaren väljer det som är sämst för dig.</li><li><strong>Stegen kostar olika mycket:</strong> Det hanterar A*.</li><li><strong>Miljön är kontinuerlig:</strong> Det avgör inte valet mellan A* och minimax.</li><li><strong>Miljön är delvis observerbar:</strong> Både A* och minimax förutsätter oftast att allt syns.</li></ul></div>"
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Flera agenter som tävlar</p><p>A* letar efter en väg som agenten själv bestämmer. I ett spel väljer motståndaren varannat drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns en motståndare som väljer egna drag.</p><ul><li><strong>Det finns en motståndare som väljer egna drag:</strong> Minimax räknar med att motståndaren väljer det som är sämst för dig.</li><li><strong>Stegen kostar olika mycket:</strong> A* kan lägga ihop olika kostnader längs vägen. Dyrare steg betyder inte att någon försöker hindra roboten.</li><li><strong>Miljön är kontinuerlig:</strong> En spelplan med ett fåtal rutor kan också kräva minimax. Tänk på vem som väljer nästa drag i luffarschack.</li><li><strong>Miljön är delvis observerbar:</strong> I schack ser du hela brädet och behöver ändå förutse motståndarens svar. Det avgörande är vem som får välja nästa drag.</li></ul></div>",
+        "kgFristaende": true,
+        "t": "<p>Vad gör att minimax passar bättre än A* när ett program ska välja drag i schack?</p>"
       }
     ],
     "svarFormat": [
@@ -13413,7 +13415,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilken ruta tas ut direkt före målet?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De sista uttagen</p><p>Efter C2 tas C3 ut, och C3 lägger in målet C4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C3.</p><p class=\"labyrintjamforelse\">BFS: 10 undersökta rutor, 5 steg. DFS: 7 undersökta rutor, 5 steg.</p><ul><li><strong>C3:</strong> C3 lägger in målet och tas ut direkt före det.</li><li><strong>B3:</strong> B3 tas ut som sjunde ruta.</li><li><strong>C2:</strong> C2 tas ut som åttonde ruta, före C3.</li><li><strong>A4:</strong> A4 tas ut som sjätte ruta.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De sista uttagen</p><p>Efter C2 tas C3 ut, och C3 lägger in målet C4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C3.</p><p class=\"labyrintjamforelse\">BFS: 10 undersökta rutor, 5 steg. DFS: 7 undersökta rutor, 5 steg.</p><ul><li><strong>C3:</strong> C3 lägger in målet och tas ut direkt före det.</li><li><strong>B3:</strong> Efter B3 finns fortfarande C2 och C3 kvar att ta ut före målet. Följ kön ända fram till C4.</li><li><strong>C2:</strong> C2 kommer före C3 i kön. Det är först när C3 tas ut som målet C4 läggs in.</li><li><strong>A4:</strong> A4 tas ut som nummer sex. Målet tas ut som nummer tio, så leta efter den nionde rutan.</li></ul></div>",
         "ledtrad": "<p>Vilken av målets grannar läggs in i kön?</p>",
         "alternativ": [
           {
@@ -13424,17 +13426,17 @@ window.BANKAI = [
           {
             "txt": "B3",
             "ratt": false,
-            "kommentar": "B3 tas ut som sjunde ruta."
+            "kommentar": "Efter B3 finns fortfarande C2 och C3 kvar att ta ut före målet. Följ kön ända fram till C4."
           },
           {
             "txt": "C2",
             "ratt": false,
-            "kommentar": "C2 tas ut som åttonde ruta, före C3."
+            "kommentar": "C2 kommer före C3 i kön. Det är först när C3 tas ut som målet C4 läggs in."
           },
           {
             "txt": "A4",
             "ratt": false,
-            "kommentar": "A4 tas ut som sjätte ruta."
+            "kommentar": "A4 tas ut som nummer sex. Målet tas ut som nummer tio, så leta efter den nionde rutan."
           }
         ],
         "visaAlternativ": true,
@@ -14016,7 +14018,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är vägen som DFS hittar en av de kortaste vägarna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 6 steg. DFS-vägen har 6 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p><p class=\"labyrintjamforelse\">BFS: 12 undersökta rutor, 6 steg. DFS: 8 undersökta rutor, 6 steg.</p><ul><li><strong>Ja:</strong> Ingen väg är kortare än 6 steg.</li><li><strong>Nej:</strong> DFS-vägen har 6 steg, lika många som en kortaste väg.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 6 steg. DFS-vägen har 6 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p><p class=\"labyrintjamforelse\">BFS: 12 undersökta rutor, 6 steg. DFS: 8 undersökta rutor, 6 steg.</p><ul><li><strong>Ja:</strong> Ingen väg är kortare än 6 steg.</li><li><strong>Nej:</strong> DFS behöver inte hitta en kortaste väg men kan göra det. Från A1 till D4 behövs minst tre steg nedåt och tre åt höger.</li></ul></div>",
         "ledtrad": "<p>Hur många steg har en kortaste väg?</p>",
         "alternativ": [
           {
@@ -14027,7 +14029,7 @@ window.BANKAI = [
           {
             "txt": "Nej",
             "ratt": false,
-            "kommentar": "DFS-vägen har 6 steg, lika många som en kortaste väg."
+            "kommentar": "DFS behöver inte hitta en kortaste väg men kan göra det. Från A1 till D4 behövs minst tre steg nedåt och tre åt höger."
           }
         ],
         "visaAlternativ": true,
@@ -14674,7 +14676,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilken nod står först i kön direkt efter att A har tagits ut och dess barn lagts in?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön är B, C, D, E</p><p>B lades in före C, D och E.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden B.</p><ul><li><strong>Noden B:</strong> B står först. Den lades in när S togs ut.</li><li><strong>Noden D:</strong> D är A:s barn och hamnar längst bak, efter C.</li><li><strong>Noden C:</strong> C lades in efter B och står bakom B i kön.</li><li><strong>Noden E:</strong> E lades in sist.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön är B, C, D, E</p><p>B lades in före C, D och E.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden B.</p><ul><li><strong>Noden B:</strong> B står först. Den lades in när S togs ut.</li><li><strong>Noden D:</strong> D är det första barnet till A, men barnen hamnar bakom de noder som väntade när A togs ut.</li><li><strong>Noden C:</strong> Både B och C väntade redan i kön. Titta på vilken av dem som lades in först från roten.</li><li><strong>Noden E:</strong> E lades in sist och står därför längst bak i kön. I en stack hade E däremot legat överst.</li></ul></div>",
         "ledtrad": "<p>Nya noder läggs längst bak i kön.</p>",
         "alternativ": [
           {
@@ -14685,17 +14687,17 @@ window.BANKAI = [
           {
             "txt": "Noden D",
             "ratt": false,
-            "kommentar": "D är A:s barn och hamnar längst bak, efter C."
+            "kommentar": "D är det första barnet till A, men barnen hamnar bakom de noder som väntade när A togs ut."
           },
           {
             "txt": "Noden C",
             "ratt": false,
-            "kommentar": "C lades in efter B och står bakom B i kön."
+            "kommentar": "Både B och C väntade redan i kön. Titta på vilken av dem som lades in först från roten."
           },
           {
             "txt": "Noden E",
             "ratt": false,
-            "kommentar": "E lades in sist."
+            "kommentar": "E lades in sist och står därför längst bak i kön. I en stack hade E däremot legat överst."
           }
         ],
         "visaAlternativ": true,
@@ -15129,18 +15131,18 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilken ruta tas ut ur kön som sjunde ruta?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön efter varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">Kön efter uttaget</th></tr></thead><tbody><tr><td style=\"text-align:left\">Från början</td><td style=\"text-align:left\">A1</td></tr><tr><td style=\"text-align:left\">A1</td><td style=\"text-align:left\">A2 B1</td></tr><tr><td style=\"text-align:left\">A2</td><td style=\"text-align:left\">B1 A3</td></tr><tr><td style=\"text-align:left\">B1</td><td style=\"text-align:left\">A3 C1</td></tr><tr><td style=\"text-align:left\">A3</td><td style=\"text-align:left\">C1 A4 B3</td></tr><tr><td style=\"text-align:left\">C1</td><td style=\"text-align:left\">A4 B3</td></tr><tr><td style=\"text-align:left\">A4</td><td style=\"text-align:left\">B3 A5</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">B3 står först i kön</p><p>Efter att A4 har tagits ut står B3 först i kön och tas ut som sjunde ruta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B3.</p><ul><li><strong>A4:</strong> A4 tas ut som sjätte ruta.</li><li><strong>A5:</strong> A5 tas ut som åttonde ruta.</li><li><strong>B3:</strong> B3 tas ut som sjunde ruta.</li><li><strong>C3:</strong> C3 tas ut som nionde ruta. Det är den ruta som DFS skulle ta som sjunde.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kön efter varje uttag</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">Kön efter uttaget</th></tr></thead><tbody><tr><td style=\"text-align:left\">Från början</td><td style=\"text-align:left\">A1</td></tr><tr><td style=\"text-align:left\">A1</td><td style=\"text-align:left\">A2 B1</td></tr><tr><td style=\"text-align:left\">A2</td><td style=\"text-align:left\">B1 A3</td></tr><tr><td style=\"text-align:left\">B1</td><td style=\"text-align:left\">A3 C1</td></tr><tr><td style=\"text-align:left\">A3</td><td style=\"text-align:left\">C1 A4 B3</td></tr><tr><td style=\"text-align:left\">C1</td><td style=\"text-align:left\">A4 B3</td></tr><tr><td style=\"text-align:left\">A4</td><td style=\"text-align:left\">B3 A5</td></tr></tbody></table></li><li><p class=\"facit-rubrik\">B3 står först i kön</p><p>Efter att A4 har tagits ut står B3 först i kön och tas ut som sjunde ruta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B3.</p><ul><li><strong>A4:</strong> Om du räknar start som första uttag blir A4 nummer sex. Titta på vilken ruta som då står först i kön.</li><li><strong>A5:</strong> A5 läggs sist när A4 tas ut. Då står B3 redan i kön och har väntat längre.</li><li><strong>B3:</strong> B3 tas ut som sjunde ruta.</li><li><strong>C3:</strong> C3 upptäcks när B3 tas ut. Att upptäcka en ruta och att ta ut den är två olika steg.</li></ul></div>",
         "ledtrad": "<p>Skriv upp kön efter varje uttag. Nya rutor läggs längst bak.</p>",
         "alternativ": [
           {
             "txt": "A4",
             "ratt": false,
-            "kommentar": "A4 tas ut som sjätte ruta."
+            "kommentar": "Om du räknar start som första uttag blir A4 nummer sex. Titta på vilken ruta som då står först i kön."
           },
           {
             "txt": "A5",
             "ratt": false,
-            "kommentar": "A5 tas ut som åttonde ruta."
+            "kommentar": "A5 läggs sist när A4 tas ut. Då står B3 redan i kön och har väntat längre."
           },
           {
             "txt": "B3",
@@ -15150,7 +15152,7 @@ window.BANKAI = [
           {
             "txt": "C3",
             "ratt": false,
-            "kommentar": "C3 tas ut som nionde ruta. Det är den ruta som DFS skulle ta som sjunde."
+            "kommentar": "C3 upptäcks när B3 tas ut. Att upptäcka en ruta och att ta ut den är två olika steg."
           }
         ],
         "visaAlternativ": true,
@@ -15650,13 +15652,13 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är vägen som DFS hittar en av de kortaste vägarna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 8 steg. DFS-vägen har 12 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Ja:</strong> Det finns en väg med 8 steg.</li><li><strong>Nej:</strong> DFS-vägen har 12 steg, men en kortaste väg har bara 8.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 8 steg. DFS-vägen har 12 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Ja:</strong> Att sökningen tar slut när den hittar målet säger inget om andra vägar. Jämför de 12 stegen med vägen som BFS hittar.</li><li><strong>Nej:</strong> DFS-vägen har 12 steg, men en kortaste väg har bara 8.</li></ul></div>",
         "ledtrad": "<p>Hur många steg har en kortaste väg?</p>",
         "alternativ": [
           {
             "txt": "Ja",
             "ratt": false,
-            "kommentar": "Det finns en väg med 8 steg."
+            "kommentar": "Att sökningen tar slut när den hittar målet säger inget om andra vägar. Jämför de 12 stegen med vägen som BFS hittar."
           },
           {
             "txt": "Nej",
@@ -16552,7 +16554,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilken nod tas ut ur en stack?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den senast inlagda</p><p>En stack fungerar som en hög: det som lades dit sist ligger överst och tas först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den som lades in senast.</p><ul><li><strong>Den som lades in senast:</strong> Sist in, först ut.</li><li><strong>Den som lades in först:</strong> Det gäller en FIFO-kö.</li><li><strong>Den med lägst värde:</strong> Det gäller en prioritetskö.</li><li><strong>Den som ligger närmast målet:</strong> En stack vet inget om målet.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den senast inlagda</p><p>En stack fungerar som en hög: det som lades dit sist ligger överst och tas först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den som lades in senast.</p><ul><li><strong>Den som lades in senast:</strong> Sist in, först ut.</li><li><strong>Den som lades in först:</strong> Lägg först A och sedan B på en hög. Du måste lyfta bort B för att nå A. Så fungerar stacken.</li><li><strong>Den med lägst värde:</strong> Även en nod med högt värde hamnar överst om den läggs på sist. En stack sorterar inga värden.</li><li><strong>Den som ligger närmast målet:</strong> Stacken känner inte till målets position. Bara ordningen som noderna lades in i spelar roll.</li></ul></div>",
         "ledtrad": "<p>Tänk på en hög med tallrikar.</p>",
         "alternativ": [
           {
@@ -16563,17 +16565,17 @@ window.BANKAI = [
           {
             "txt": "Den som lades in först",
             "ratt": false,
-            "kommentar": "Det gäller en FIFO-kö."
+            "kommentar": "Lägg först A och sedan B på en hög. Du måste lyfta bort B för att nå A. Så fungerar stacken."
           },
           {
             "txt": "Den med lägst värde",
             "ratt": false,
-            "kommentar": "Det gäller en prioritetskö."
+            "kommentar": "Även en nod med högt värde hamnar överst om den läggs på sist. En stack sorterar inga värden."
           },
           {
             "txt": "Den som ligger närmast målet",
             "ratt": false,
-            "kommentar": "En stack vet inget om målet."
+            "kommentar": "Stacken känner inte till målets position. Bara ordningen som noderna lades in i spelar roll."
           }
         ],
         "visaAlternativ": true,
@@ -17228,13 +17230,13 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är vägen som DFS hittar en av de kortaste vägarna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 8 steg. DFS-vägen har 10 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Ja:</strong> Det finns en väg med 8 steg.</li><li><strong>Nej:</strong> DFS-vägen har 10 steg, men en kortaste väg har bara 8.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 8 steg. DFS-vägen har 10 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Ja:</strong> Antalet undersökta rutor säger hur mycket arbete sökningen gör. Jämför i stället antalet steg längs de två vägarna.</li><li><strong>Nej:</strong> DFS-vägen har 10 steg, men en kortaste väg har bara 8.</li></ul></div>",
         "ledtrad": "<p>Hur många steg har en kortaste väg?</p>",
         "alternativ": [
           {
             "txt": "Ja",
             "ratt": false,
-            "kommentar": "Det finns en väg med 8 steg."
+            "kommentar": "Antalet undersökta rutor säger hur mycket arbete sökningen gör. Jämför i stället antalet steg längs de två vägarna."
           },
           {
             "txt": "Nej",
@@ -20685,7 +20687,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är vägen som DFS hittar en av de kortaste vägarna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 6 steg. DFS-vägen har 6 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p><ul><li><strong>Ja:</strong> Ingen väg är kortare än 6 steg.</li><li><strong>Nej:</strong> DFS-vägen har 6 steg, lika många som en kortaste väg.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 6 steg. DFS-vägen har 6 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja.</p><ul><li><strong>Ja:</strong> Ingen väg är kortare än 6 steg.</li><li><strong>Nej:</strong> DFS besöker många rutor som gräsklipparen sedan slipper på vägen till målet. Räkna bara stegen på vägen från E1 till E5.</li></ul></div>",
         "ledtrad": "<p>Hur många steg har en kortaste väg?</p>",
         "alternativ": [
           {
@@ -20696,7 +20698,7 @@ window.BANKAI = [
           {
             "txt": "Nej",
             "ratt": false,
-            "kommentar": "DFS-vägen har 6 steg, lika många som en kortaste väg."
+            "kommentar": "DFS besöker många rutor som gräsklipparen sedan slipper på vägen till målet. Räkna bara stegen på vägen från E1 till E5."
           }
         ],
         "visaAlternativ": true,
@@ -20889,13 +20891,13 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är vägen som DFS hittar en av de kortaste vägarna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 10 steg. DFS-vägen har 14 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Ja:</strong> Det finns en väg med 10 steg.</li><li><strong>Nej:</strong> DFS-vägen har 14 steg, men en kortaste väg har bara 10.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 10 steg. DFS-vägen har 14 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Ja:</strong> Följ vägen från F1 till E6. Drönaren tar sig ända upp till rad A innan den vänder söderut. Kan den nå E6 utan den omvägen?</li><li><strong>Nej:</strong> DFS-vägen har 14 steg, men en kortaste väg har bara 10.</li></ul></div>",
         "ledtrad": "<p>Hur många steg har en kortaste väg?</p>",
         "alternativ": [
           {
             "txt": "Ja",
             "ratt": false,
-            "kommentar": "Det finns en väg med 10 steg."
+            "kommentar": "Följ vägen från F1 till E6. Drönaren tar sig ända upp till rad A innan den vänder söderut. Kan den nå E6 utan den omvägen?"
           },
           {
             "txt": "Nej",
@@ -21093,13 +21095,13 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Är vägen som DFS hittar en av de kortaste vägarna?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 10 steg. DFS-vägen har 14 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Ja:</strong> Det finns en väg med 10 steg.</li><li><strong>Nej:</strong> DFS-vägen har 14 steg, men en kortaste väg har bara 10.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med BFS</p><p>BFS hittar en kortaste väg med 10 steg. DFS-vägen har 14 steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej.</p><ul><li><strong>Ja:</strong> Spelfiguren går först ned från D1 till rad F. Den behöver 14 steg för att nå D7. Jämför med vägen som en sökning i bredd hittar.</li><li><strong>Nej:</strong> DFS-vägen har 14 steg, men en kortaste väg har bara 10.</li></ul></div>",
         "ledtrad": "<p>Hur många steg har en kortaste väg?</p>",
         "alternativ": [
           {
             "txt": "Ja",
             "ratt": false,
-            "kommentar": "Det finns en väg med 10 steg."
+            "kommentar": "Spelfiguren går först ned från D1 till rad F. Den behöver 14 steg för att nå D7. Jämför med vägen som en sökning i bredd hittar."
           },
           {
             "txt": "Nej",
@@ -28144,18 +28146,18 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilken av rutorna P, Q och R har högst f(n)? (h(n) är Manhattanavståndet till målet)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför f(n)</p><p>P och Q har f(n) = 7, R har f(n) = 9.</p></li><li><p class=\"facit-rubrik\">Lågt h(n) räcker inte</p><p>R ligger bredvid målet men har kostat mycket att nå, g(n) = 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan R.</p><ul><li><strong>Rutan P:</strong> P har f(n) = 3 + 4 = 7.</li><li><strong>Rutan Q:</strong> Q har f(n) = 3 + 4 = 7.</li><li><strong>Rutan R:</strong> R har lägst h(n), men g(n) = 8 gör att f(n) = 9 blir högst.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför f(n)</p><p>P och Q har f(n) = 7, R har f(n) = 9.</p></li><li><p class=\"facit-rubrik\">Lågt h(n) räcker inte</p><p>R ligger bredvid målet men har kostat mycket att nå, g(n) = 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan R.</p><ul><li><strong>Rutan P:</strong> P har f(P) = 3 + 4 = 7. Jämför med R där enbart kostnaden från start redan är 8.</li><li><strong>Rutan Q:</strong> Q har samma summa som P. R ligger nära målet men vägen dit kostar så mycket att summan ändå blir större.</li><li><strong>Rutan R:</strong> R har lägst h(n), men g(n) = 8 gör att f(n) = 9 blir högst.</li></ul></div>",
         "ledtrad": "<p>Lägg ihop g(n) och h(n) för varje markerad ruta och jämför summorna.</p>",
         "alternativ": [
           {
             "txt": "Rutan P",
             "ratt": false,
-            "kommentar": "P har f(n) = 3 + 4 = 7."
+            "kommentar": "P har f(P) = 3 + 4 = 7. Jämför med R där enbart kostnaden från start redan är 8."
           },
           {
             "txt": "Rutan Q",
             "ratt": false,
-            "kommentar": "Q har f(n) = 3 + 4 = 7."
+            "kommentar": "Q har samma summa som P. R ligger nära målet men vägen dit kostar så mycket att summan ändå blir större."
           },
           {
             "txt": "Rutan R",
@@ -29388,13 +29390,13 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilken ruta tas ut ur öppna listan som femte ruta? (h(n) är Manhattanavståndet till målet)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttag med g(n), h(n) och f(n)</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">g(n)</th><th style=\"text-align:left\">h(n)</th><th style=\"text-align:left\">f(n)</th></tr></thead><tbody><tr><td style=\"text-align:left\">C1</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">B1</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A1</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A2</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A3</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A4</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">5</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A3.</p><ul><li><strong>A2:</strong> A2 tas ut som fjärde ruta.</li><li><strong>A3:</strong> A3 tas ut som femte ruta.</li><li><strong>A4:</strong> A4 tas ut som sjätte ruta.</li><li><strong>C3:</strong> C3 tas aldrig ut innan sökningen stoppar. Det är den ruta som BFS skulle ta som femte.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttag med g(n), h(n) och f(n)</p><table class=\"data\"><thead><tr><th style=\"text-align:left\">Tas ut</th><th style=\"text-align:left\">g(n)</th><th style=\"text-align:left\">h(n)</th><th style=\"text-align:left\">f(n)</th></tr></thead><tbody><tr><td style=\"text-align:left\">C1</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">B1</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A1</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A2</td><td style=\"text-align:left\">3</td><td style=\"text-align:left\">2</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A3</td><td style=\"text-align:left\">4</td><td style=\"text-align:left\">1</td><td style=\"text-align:left\">5</td></tr><tr><td style=\"text-align:left\">A4</td><td style=\"text-align:left\">5</td><td style=\"text-align:left\">0</td><td style=\"text-align:left\">5</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A3.</p><ul><li><strong>A2:</strong> Starten C1 räknas som första uttag. Efter B1 och A1 kommer A2 på fjärde plats.</li><li><strong>A3:</strong> A3 tas ut som femte ruta.</li><li><strong>A4:</strong> För att nå A4 längs översta raden måste A3 tas ut först. A4 blir därför uttag nummer sex.</li><li><strong>C3:</strong> Sökningen når målet via översta raden innan C3 hinner tas ut. Titta på f-värdena längs den vägen.</li></ul></div>",
         "ledtrad": "<p>Räkna f(n) = g(n) + h(n) för grannarna till varje uttagen ruta.</p>",
         "alternativ": [
           {
             "txt": "A2",
             "ratt": false,
-            "kommentar": "A2 tas ut som fjärde ruta."
+            "kommentar": "Starten C1 räknas som första uttag. Efter B1 och A1 kommer A2 på fjärde plats."
           },
           {
             "txt": "A3",
@@ -29404,12 +29406,12 @@ window.BANKAI = [
           {
             "txt": "A4",
             "ratt": false,
-            "kommentar": "A4 tas ut som sjätte ruta."
+            "kommentar": "För att nå A4 längs översta raden måste A3 tas ut först. A4 blir därför uttag nummer sex."
           },
           {
             "txt": "C3",
             "ratt": false,
-            "kommentar": "C3 tas aldrig ut innan sökningen stoppar. Det är den ruta som BFS skulle ta som femte."
+            "kommentar": "Sökningen når målet via översta raden innan C3 hinner tas ut. Titta på f-värdena längs den vägen."
           }
         ],
         "visaAlternativ": true,
@@ -30371,7 +30373,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilken av vägarna S → A → M och S → B → M är billigast?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför</p><p>S → A → M kostar 4 + 3 = 7. S → B → M kostar 2 + 6 = 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → M.</p><ul><li><strong>S → A → M:</strong> Den kostar 7, mindre än 8.</li><li><strong>S → B → M:</strong> Den kostar 2 + 6 = 8.</li><li><strong>Lika billiga:</strong> De kostar 7 och 8.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför</p><p>S → A → M kostar 4 + 3 = 7. S → B → M kostar 2 + 6 = 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> S → A → M.</p><ul><li><strong>S → A → M:</strong> Den kostar 7, mindre än 8.</li><li><strong>S → B → M:</strong> Det är billigare att börja med S → B, men sista kanten kostar 6. Räkna med båda kanterna på varje väg.</li><li><strong>Lika billiga:</strong> Båda vägarna har två kanter. Summorna blir ändå olika eftersom 4 + 3 är ett mindre än 2 + 6.</li></ul></div>",
         "ledtrad": "<p>Räkna ut kostnaden för båda vägarna.</p>",
         "alternativ": [
           {
@@ -30382,12 +30384,12 @@ window.BANKAI = [
           {
             "txt": "S → B → M",
             "ratt": false,
-            "kommentar": "Den kostar 2 + 6 = 8."
+            "kommentar": "Det är billigare att börja med S → B, men sista kanten kostar 6. Räkna med båda kanterna på varje väg."
           },
           {
             "txt": "Lika billiga",
             "ratt": false,
-            "kommentar": "De kostar 7 och 8."
+            "kommentar": "Båda vägarna har två kanter. Summorna blir ändå olika eftersom 4 + 3 är ett mindre än 2 + 6."
           }
         ],
         "visaAlternativ": true,
@@ -30924,23 +30926,23 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilka rutor ligger i öppna listan direkt efter att D1 har tagits ut? (h(n) är Manhattanavståndet till målet)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inlagda men inte uttagna</p><p>C1 och E2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C1 och E2.</p><ul><li><strong>B1 och E2:</strong> Jämför med grannarna till start och till D1. Väggar och uttagna rutor ligger inte i listan.</li><li><strong>C1 och C5:</strong> Jämför med grannarna till start och till D1. Väggar och uttagna rutor ligger inte i listan.</li><li><strong>C1 och D4:</strong> Jämför med grannarna till start och till D1. Väggar och uttagna rutor ligger inte i listan.</li><li><strong>C1 och E2:</strong> Rätt: grannarna till start och till D1 som inte har tagits ut.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inlagda men inte uttagna</p><p>C1 och E2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> C1 och E2.</p><ul><li><strong>B1 och E2:</strong> Från D1 når du C1 på ett steg. B1 ligger ytterligare ett steg bort och har ännu inte upptäckts.</li><li><strong>C1 och C5:</strong> C5 kan inte nås i ett steg från vare sig start eller D1. Gå tillbaka till start och titta på E2.</li><li><strong>C1 och D4:</strong> D4 ligger tre kolumner från D1. Bara direkta grannar läggs till när D1 tas ut.</li><li><strong>C1 och E2:</strong> Rätt: grannarna till start och till D1 som inte har tagits ut.</li></ul></div>",
         "ledtrad": "<p>Öppna listan innehåller rutor som har lagts in men inte tagits ut.</p>",
         "alternativ": [
           {
             "txt": "B1 och E2",
             "ratt": false,
-            "kommentar": "Jämför med grannarna till start och till D1. Väggar och uttagna rutor ligger inte i listan."
+            "kommentar": "Från D1 når du C1 på ett steg. B1 ligger ytterligare ett steg bort och har ännu inte upptäckts."
           },
           {
             "txt": "C1 och C5",
             "ratt": false,
-            "kommentar": "Jämför med grannarna till start och till D1. Väggar och uttagna rutor ligger inte i listan."
+            "kommentar": "C5 kan inte nås i ett steg från vare sig start eller D1. Gå tillbaka till start och titta på E2."
           },
           {
             "txt": "C1 och D4",
             "ratt": false,
-            "kommentar": "Jämför med grannarna till start och till D1. Väggar och uttagna rutor ligger inte i listan."
+            "kommentar": "D4 ligger tre kolumner från D1. Bara direkta grannar läggs till när D1 tas ut."
           },
           {
             "txt": "C1 och E2",
@@ -32747,15 +32749,15 @@ window.BANKAI = [
       null,
       null
     ],
-    "t": "<p>A* sparar rutorna som ska undersökas i en prioritetskö.</p><p>a) Vilken nod tar en prioritetskö ut?</p><p>b) Varför använder A* en prioritetskö och inte en FIFO-kö?</p>",
+    "t": "<p>A* sparar rutorna som ska undersökas i en prioritetskö.</p><p>a) Vilken nod tar A* ut ur prioritetskön om alla noder har olika f-värden?</p><p>b) Varför använder A* en prioritetskö och inte en FIFO-kö?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den med lägst värde</p><p>I en prioritetskö sorteras noderna efter ett värde, här så att lägst värde tas ut först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den med lägst värde.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A* ska alltid ta lägst f(n)</p><p>A* tar alltid ut den ruta i öppna listan som har lägst f(n), oavsett när rutan lades in. Det kräver en kö som sorterar efter värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A* ska alltid ta ut rutan med lägst f(n), oavsett när den lades in.</p></div></div></div></div>",
     "ledtrad": "<p>En prioritetskö sorterar efter värde.</p>",
     "spelIntro": "<p>A* sparar rutorna som ska undersökas i en prioritetskö.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
-        "fraga": "<p>Vilken nod tar en prioritetskö ut?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den med lägst värde</p><p>I en prioritetskö sorteras noderna efter ett värde, här så att lägst värde tas ut först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den med lägst värde.</p><ul><li><strong>Den med lägst värde:</strong> Värdet avgör, inte när noden lades in.</li><li><strong>Den som lades in först:</strong> Det gäller en FIFO-kö.</li><li><strong>Den som lades in senast:</strong> Det gäller en stack.</li><li><strong>En slumpmässig nod:</strong> En prioritetskö följer värdena.</li></ul></div>",
+        "fraga": "<p>Vilken nod tar A* ut ur prioritetskön om alla noder har olika f-värden?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den med lägst värde</p><p>I en prioritetskö sorteras noderna efter ett värde, här så att lägst värde tas ut först.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den med lägst värde.</p><ul><li><strong>Den med lägst värde:</strong> Värdet avgör, inte när noden lades in.</li><li><strong>Den som lades in först:</strong> Om en ny ruta har f(n) = 4 och den äldsta har f(n) = 7 får den nya gå före. Åldern styr i en FIFO-kö.</li><li><strong>Den som lades in senast:</strong> En ny ruta med f(n) = 9 får vänta om en äldre ruta har f(n) = 5. Det är i en stack som den senaste alltid går först.</li><li><strong>En slumpmässig nod:</strong> A* räknar ut en prioritet för varje ruta. Två olika f-värden ger en bestämd ordning.</li></ul></div>",
         "ledtrad": "<p>Vad betyder prioritet?</p>",
         "alternativ": [
           {
@@ -32766,17 +32768,17 @@ window.BANKAI = [
           {
             "txt": "Den som lades in först",
             "ratt": false,
-            "kommentar": "Det gäller en FIFO-kö."
+            "kommentar": "Om en ny ruta har f(n) = 4 och den äldsta har f(n) = 7 får den nya gå före. Åldern styr i en FIFO-kö."
           },
           {
             "txt": "Den som lades in senast",
             "ratt": false,
-            "kommentar": "Det gäller en stack."
+            "kommentar": "En ny ruta med f(n) = 9 får vänta om en äldre ruta har f(n) = 5. Det är i en stack som den senaste alltid går först."
           },
           {
             "txt": "En slumpmässig nod",
             "ratt": false,
-            "kommentar": "En prioritetskö följer värdena."
+            "kommentar": "A* räknar ut en prioritet för varje ruta. Två olika f-värden ger en bestämd ordning."
           }
         ],
         "visaAlternativ": true,
@@ -34632,7 +34634,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilken nod tas ut efter S?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) för A och B</p><p>A: 2 + 6 = 8. B: 4 + 3 = 7.</p></li><li><p class=\"facit-rubrik\">Lägst f(n)</p><p>B har lägst f(n) och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden B.</p><ul><li><strong>Noden B:</strong> B har f(n) = 7, lägre än A:s 8.</li><li><strong>Noden A:</strong> A har lägre g(n), men högre f(n): 8 mot 7.</li><li><strong>Noden C:</strong> C har inte lagts in än. Den nås först från A eller B.</li><li><strong>Noden M:</strong> M är inte granne med S.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">f(n) för A och B</p><p>A: 2 + 6 = 8. B: 4 + 3 = 7.</p></li><li><p class=\"facit-rubrik\">Lägst f(n)</p><p>B har lägst f(n) och tas ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden B.</p><ul><li><strong>Noden B:</strong> B har f(n) = 7, lägre än A:s 8.</li><li><strong>Noden A:</strong> A är billigare att nå, men lägg också till 6 för vägen som återstår. Då blir f(A) större än f(B).</li><li><strong>Noden C:</strong> Från S går kanterna till A och B. C kan väljas först när en granne till C har tagits ut och lagt in den.</li><li><strong>Noden M:</strong> M har h(M) = 0 men finns ännu inte i kön. Efter S kan du bara välja bland dess direkta grannar.</li></ul></div>",
         "ledtrad": "<p>Jämför f(n) = g(n) + h(n), inte bara g(n).</p>",
         "alternativ": [
           {
@@ -34643,17 +34645,17 @@ window.BANKAI = [
           {
             "txt": "Noden A",
             "ratt": false,
-            "kommentar": "A har lägre g(n), men högre f(n): 8 mot 7."
+            "kommentar": "A är billigare att nå, men lägg också till 6 för vägen som återstår. Då blir f(A) större än f(B)."
           },
           {
             "txt": "Noden C",
             "ratt": false,
-            "kommentar": "C har inte lagts in än. Den nås först från A eller B."
+            "kommentar": "Från S går kanterna till A och B. C kan väljas först när en granne till C har tagits ut och lagt in den."
           },
           {
             "txt": "Noden M",
             "ratt": false,
-            "kommentar": "M är inte granne med S."
+            "kommentar": "M har h(M) = 0 men finns ännu inte i kön. Efter S kan du bara välja bland dess direkta grannar."
           }
         ],
         "visaAlternativ": true,
@@ -34750,7 +34752,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vilken nod tar girig bäst först ut efter S?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S:s grannar</p><p>A har h(n) = 1 och B har h(n) = 3. Girig bäst först väljer lägst h(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden A.</p><ul><li><strong>Noden A:</strong> A har lägst h(n), 1.</li><li><strong>Noden B:</strong> B har h(n) = 3, högre än A.</li><li><strong>Noden M:</strong> M är inte granne med S.</li><li><strong>Noden C:</strong> C har inte lagts in än.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">S:s grannar</p><p>A har h(n) = 1 och B har h(n) = 3. Girig bäst först väljer lägst h(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden A.</p><ul><li><strong>Noden A:</strong> A har lägst h(n), 1.</li><li><strong>Noden B:</strong> Girig bäst först jämför enbart uppskattningen för resten av vägen. För B är den 3 och för A är den 1.</li><li><strong>Noden M:</strong> Målet skulle ha lägst h-värde om det låg i listan. Det finns ingen direkt kant från S till M.</li><li><strong>Noden C:</strong> C är inte en av de två noder som läggs in från S. Jämför h-värdena för A och B.</li></ul></div>",
         "ledtrad": "<p>Jämför bara h(n).</p>",
         "alternativ": [
           {
@@ -34761,17 +34763,17 @@ window.BANKAI = [
           {
             "txt": "Noden B",
             "ratt": false,
-            "kommentar": "B har h(n) = 3, högre än A."
+            "kommentar": "Girig bäst först jämför enbart uppskattningen för resten av vägen. För B är den 3 och för A är den 1."
           },
           {
             "txt": "Noden M",
             "ratt": false,
-            "kommentar": "M är inte granne med S."
+            "kommentar": "Målet skulle ha lägst h-värde om det låg i listan. Det finns ingen direkt kant från S till M."
           },
           {
             "txt": "Noden C",
             "ratt": false,
-            "kommentar": "C har inte lagts in än."
+            "kommentar": "C är inte en av de två noder som läggs in från S. Jämför h-värdena för A och B."
           }
         ],
         "visaAlternativ": true,
@@ -35871,13 +35873,13 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilken ruta tar A* ut ur öppna listan efter start? (h(n) är Manhattanavståndet till målet)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>A1 har f(n) = 9, C1 har f(n) = 7. C1 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C1.</p><ul><li><strong>Rutan A1:</strong> A1 har f(n) = 9, högre än C1:s 7.</li><li><strong>Rutan C1:</strong> C1 har f(n) = 7, det lägsta.</li><li><strong>Rutan D6:</strong> Målet ligger inte bredvid start och kan inte tas ut redan nu.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>A1 har f(n) = 9, C1 har f(n) = 7. C1 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C1.</p><ul><li><strong>Rutan A1:</strong> Från B1 till A1 går du bort från målet. Då blir summan 1 + 8, jämfört med 1 + 6 via C1.</li><li><strong>Rutan C1:</strong> C1 har f(n) = 7, det lägsta.</li><li><strong>Rutan D6:</strong> Roboten börjar i B1. D6 är målet, men det är bara A1 och C1 som har upptäckts efter första uttaget.</li></ul></div>",
         "ledtrad": "<p>Jämför f(n) för grannarna.</p>",
         "alternativ": [
           {
             "txt": "Rutan A1",
             "ratt": false,
-            "kommentar": "A1 har f(n) = 9, högre än C1:s 7."
+            "kommentar": "Från B1 till A1 går du bort från målet. Då blir summan 1 + 8, jämfört med 1 + 6 via C1."
           },
           {
             "txt": "Rutan C1",
@@ -35887,7 +35889,7 @@ window.BANKAI = [
           {
             "txt": "Rutan D6",
             "ratt": false,
-            "kommentar": "Målet ligger inte bredvid start och kan inte tas ut redan nu."
+            "kommentar": "Roboten börjar i B1. D6 är målet, men det är bara A1 och C1 som har upptäckts efter första uttaget."
           }
         ],
         "visaAlternativ": true,
@@ -36030,13 +36032,13 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilken ruta tar A* ut ur öppna listan efter start? (h(n) är Manhattanavståndet till målet)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>B1 har f(n) = 7, C2 har f(n) = 5. C2 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C2.</p><ul><li><strong>Rutan B1:</strong> B1 har f(n) = 7, högre än C2:s 5.</li><li><strong>Rutan C2:</strong> C2 har f(n) = 5, det lägsta.</li><li><strong>Rutan C6:</strong> Målet ligger inte bredvid start och kan inte tas ut redan nu.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>B1 har f(n) = 7, C2 har f(n) = 5. C2 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C2.</p><ul><li><strong>Rutan B1:</strong> B1 ligger en rad längre från stationen. Det kostar lika mycket att gå till C2, som ligger närmare stationen.</li><li><strong>Rutan C2:</strong> C2 har f(n) = 5, det lägsta.</li><li><strong>Rutan C6:</strong> Stationen är i C6. Från C1 kommer roboten bara ett steg i taget, så C6 ligger ännu inte i listan.</li></ul></div>",
         "ledtrad": "<p>Jämför f(n) för grannarna.</p>",
         "alternativ": [
           {
             "txt": "Rutan B1",
             "ratt": false,
-            "kommentar": "B1 har f(n) = 7, högre än C2:s 5."
+            "kommentar": "B1 ligger en rad längre från stationen. Det kostar lika mycket att gå till C2, som ligger närmare stationen."
           },
           {
             "txt": "Rutan C2",
@@ -36046,7 +36048,7 @@ window.BANKAI = [
           {
             "txt": "Rutan C6",
             "ratt": false,
-            "kommentar": "Målet ligger inte bredvid start och kan inte tas ut redan nu."
+            "kommentar": "Stationen är i C6. Från C1 kommer roboten bara ett steg i taget, så C6 ligger ännu inte i listan."
           }
         ],
         "visaAlternativ": true,
@@ -36196,13 +36198,13 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilken ruta tar A* ut ur öppna listan efter start? (h(n) är Manhattanavståndet till målet)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>B1 har f(n) = 7, C2 har f(n) = 5, D1 har f(n) = 7. C2 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C2.</p><ul><li><strong>Rutan B1:</strong> B1 har f(n) = 7, högre än C2:s 5.</li><li><strong>Rutan C2:</strong> C2 har f(n) = 5, det lägsta.</li><li><strong>Rutan D1:</strong> D1 har f(n) = 7, högre än C2:s 5.</li><li><strong>Rutan C6:</strong> Målet ligger inte bredvid start och kan inte tas ut redan nu.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>B1 har f(n) = 7, C2 har f(n) = 5, D1 har f(n) = 7. C2 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C2.</p><ul><li><strong>Rutan B1:</strong> Via B1 tillkommer ett steg tillbaka till rad C. Då blir f(B1) = 7.</li><li><strong>Rutan C2:</strong> C2 har f(n) = 5, det lägsta.</li><li><strong>Rutan D1:</strong> D1 ligger lika långt från målet som B1. Båda ger ett högre f-värde än steget längs rad C.</li><li><strong>Rutan C6:</strong> Drönaren kan se målets position utan att ha upptäckt en väg dit. Hittills har bara B1, C2 och D1 lagts in.</li></ul></div>",
         "ledtrad": "<p>Jämför f(n) för grannarna.</p>",
         "alternativ": [
           {
             "txt": "Rutan B1",
             "ratt": false,
-            "kommentar": "B1 har f(n) = 7, högre än C2:s 5."
+            "kommentar": "Via B1 tillkommer ett steg tillbaka till rad C. Då blir f(B1) = 7."
           },
           {
             "txt": "Rutan C2",
@@ -36212,12 +36214,12 @@ window.BANKAI = [
           {
             "txt": "Rutan D1",
             "ratt": false,
-            "kommentar": "D1 har f(n) = 7, högre än C2:s 5."
+            "kommentar": "D1 ligger lika långt från målet som B1. Båda ger ett högre f-värde än steget längs rad C."
           },
           {
             "txt": "Rutan C6",
             "ratt": false,
-            "kommentar": "Målet ligger inte bredvid start och kan inte tas ut redan nu."
+            "kommentar": "Drönaren kan se målets position utan att ha upptäckt en väg dit. Hittills har bara B1, C2 och D1 lagts in."
           }
         ],
         "visaAlternativ": true,
@@ -36361,7 +36363,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vilken ruta tar A* ut ur öppna listan efter start? (h(n) är Manhattanavståndet till målet)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>C2 har f(n) = 7, D1 har f(n) = 9. C2 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C2.</p><ul><li><strong>Rutan C2:</strong> C2 har f(n) = 7, det lägsta.</li><li><strong>Rutan D1:</strong> D1 har f(n) = 9, högre än C2:s 7.</li><li><strong>Rutan A6:</strong> Målet ligger inte bredvid start och kan inte tas ut redan nu.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägst f(n) vinner</p><p>C2 har f(n) = 7, D1 har f(n) = 9. C2 har lägst f(n).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Rutan C2.</p><ul><li><strong>Rutan C2:</strong> C2 har f(n) = 7, det lägsta.</li><li><strong>Rutan D1:</strong> D1 ligger på rad D medan skatten finns på rad A. Steget nedåt ökar därför radskillnaden.</li><li><strong>Rutan A6:</strong> A6 anger var skatten finns. Det första valet görs mellan C2 och D1 som båda gränsar till C1.</li></ul></div>",
         "ledtrad": "<p>Jämför f(n) för grannarna.</p>",
         "alternativ": [
           {
@@ -36372,12 +36374,12 @@ window.BANKAI = [
           {
             "txt": "Rutan D1",
             "ratt": false,
-            "kommentar": "D1 har f(n) = 9, högre än C2:s 7."
+            "kommentar": "D1 ligger på rad D medan skatten finns på rad A. Steget nedåt ökar därför radskillnaden."
           },
           {
             "txt": "Rutan A6",
             "ratt": false,
-            "kommentar": "Målet ligger inte bredvid start och kan inte tas ut redan nu."
+            "kommentar": "A6 anger var skatten finns. Det första valet görs mellan C2 och D1 som båda gränsar till C1."
           }
         ],
         "visaAlternativ": true,
@@ -53731,13 +53733,13 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>I vilken nod sker den första beskärningen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ sökningen från vänster</p><p>Första gången α ≥ β blir sant är i B, efter L4: α = 7 och β = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden B.</p><ul><li><strong>Noden A:</strong> A undersöks helt.</li><li><strong>Noden B:</strong> Efter L4 är α ≥ β i B.</li><li><strong>Noden C:</strong> C undersöks men avbryts senare.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ sökningen från vänster</p><p>Första gången α ≥ β blir sant är i B, efter L4: α = 7 och β = 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Noden B.</p><ul><li><strong>Noden A:</strong> När A undersöks finns ännu inget tidigare drag vid roten att jämföra med. Alla löv under A behöver därför läsas.</li><li><strong>Noden B:</strong> Efter L4 är α ≥ β i B.</li><li><strong>Noden C:</strong> Vid C går det att hoppa över löv, men redan i B har gränserna mötts. Följ vad som händer direkt efter L4.</li></ul></div>",
         "ledtrad": "<p>Gå igenom löven från vänster och uppdatera α och β efter varje löv.</p>",
         "alternativ": [
           {
             "txt": "Noden A",
             "ratt": false,
-            "kommentar": "A undersöks helt."
+            "kommentar": "När A undersöks finns ännu inget tidigare drag vid roten att jämföra med. Alla löv under A behöver därför läsas."
           },
           {
             "txt": "Noden B",
@@ -53747,7 +53749,7 @@ window.BANKAI = [
           {
             "txt": "Noden C",
             "ratt": false,
-            "kommentar": "C undersöks men avbryts senare."
+            "kommentar": "Vid C går det att hoppa över löv, men redan i B har gränserna mötts. Följ vad som händer direkt efter L4."
           }
         ],
         "visaAlternativ": true,
@@ -54559,7 +54561,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Vad försöker MAX göra?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">MAX vill ha så högt värde som möjligt</p><p>Lövens tal beskriver hur bra slutläget är för MAX. MAX väljer därför draget med störst värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Välja det drag som ger störst värde.</p><ul><li><strong>Välja det drag som ger störst värde:</strong> Uppåtriktad triangel betyder MAX.</li><li><strong>Välja det drag som ger minst värde:</strong> Det gör MIN, motspelaren.</li><li><strong>Välja ett drag slumpmässigt:</strong> Minimax väljer det bästa draget.</li><li><strong>Välja draget längst till vänster:</strong> Placeringen avgör inte.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">MAX vill ha så högt värde som möjligt</p><p>Lövens tal beskriver hur bra slutläget är för MAX. MAX väljer därför draget med störst värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Välja det drag som ger störst värde.</p><ul><li><strong>Välja det drag som ger störst värde:</strong> Uppåtriktad triangel betyder MAX.</li><li><strong>Välja det drag som ger minst värde:</strong> Talen visar hur bra utfallet är för MAX. Att välja det lägsta värdet är därför vad motspelaren MIN vill göra.</li><li><strong>Välja ett drag slumpmässigt:</strong> I minimax jämförs värdena för dragen. Om ett drag ger 2 och ett annat 5 har MAX ett skäl att föredra det ena.</li><li><strong>Välja draget längst till vänster:</strong> Vänster gren kan undersökas först. Det betyder inte att den väljs när alla grenars värden är kända.</li></ul></div>",
         "ledtrad": "<p>Vad betyder talen i löven för MAX?</p>",
         "alternativ": [
           {
@@ -54570,17 +54572,17 @@ window.BANKAI = [
           {
             "txt": "Välja det drag som ger minst värde",
             "ratt": false,
-            "kommentar": "Det gör MIN, motspelaren."
+            "kommentar": "Talen visar hur bra utfallet är för MAX. Att välja det lägsta värdet är därför vad motspelaren MIN vill göra."
           },
           {
             "txt": "Välja ett drag slumpmässigt",
             "ratt": false,
-            "kommentar": "Minimax väljer det bästa draget."
+            "kommentar": "I minimax jämförs värdena för dragen. Om ett drag ger 2 och ett annat 5 har MAX ett skäl att föredra det ena."
           },
           {
             "txt": "Välja draget längst till vänster",
             "ratt": false,
-            "kommentar": "Placeringen avgör inte."
+            "kommentar": "Vänster gren kan undersökas först. Det betyder inte att den väljs när alla grenars värden är kända."
           }
         ],
         "visaAlternativ": true,
@@ -54780,7 +54782,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vad motsvarar en kant mellan två noder?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett drag</p><p>En kant går från ett läge till läget efter ett drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett drag.</p><ul><li><strong>Ett drag:</strong> Kanterna från en nod är de möjliga dragen.</li><li><strong>Ett läge:</strong> Lägena är noderna.</li><li><strong>Ett värde:</strong> Värden finns i löven och räknas fram i noderna.</li><li><strong>En regel för spelet:</strong> Reglerna avgör vilka kanter som finns.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett drag</p><p>En kant går från ett läge till läget efter ett drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett drag.</p><ul><li><strong>Ett drag:</strong> Kanterna från en nod är de möjliga dragen.</li><li><strong>Ett läge:</strong> Rita ett schackbräde före och efter ett drag. De två lägena är noderna. Vad hände på vägen mellan dem?</li><li><strong>Ett värde:</strong> Värdet visar hur bra ett läge är. Kanten visar hur du kan gå från ett läge till ett annat.</li><li><strong>En regel för spelet:</strong> Reglerna bestämmer vilka kanter som får finnas. En enskild kant visar ett av de tillåtna dragen.</li></ul></div>",
         "ledtrad": "<p>Vad tar spelet från ett läge till nästa?</p>",
         "alternativ": [
           {
@@ -54791,17 +54793,17 @@ window.BANKAI = [
           {
             "txt": "Ett läge",
             "ratt": false,
-            "kommentar": "Lägena är noderna."
+            "kommentar": "Rita ett schackbräde före och efter ett drag. De två lägena är noderna. Vad hände på vägen mellan dem?"
           },
           {
             "txt": "Ett värde",
             "ratt": false,
-            "kommentar": "Värden finns i löven och räknas fram i noderna."
+            "kommentar": "Värdet visar hur bra ett läge är. Kanten visar hur du kan gå från ett läge till ett annat."
           },
           {
             "txt": "En regel för spelet",
             "ratt": false,
-            "kommentar": "Reglerna avgör vilka kanter som finns."
+            "kommentar": "Reglerna bestämmer vilka kanter som får finnas. En enskild kant visar ett av de tillåtna dragen."
           }
         ],
         "visaAlternativ": true,
@@ -55070,7 +55072,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Lövet 9 är det högsta. Varför väljer MAX inte draget mot A?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">MIN svarar med 1</p><p>Om MAX går till A väljer MIN lövet 1. Via B kan MIN som bäst ge 4. MAX väljer därför B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> MIN skulle svara med draget som ger 1.</p><ul><li><strong>MIN skulle svara med draget som ger 1:</strong> MAX måste räkna med MIN:s bästa svar, inte med det bästa lövet.</li><li><strong>Lövet 9 kan inte nås:</strong> Det kan nås, men bara om MIN gör ett misstag.</li><li><strong>MAX väljer alltid draget längst till höger:</strong> Placeringen avgör inte.</li><li><strong>9 är för stort för att räknas:</strong> Alla löv räknas. Det är MIN:s val som gör A dåligt för MAX.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">MIN svarar med 1</p><p>Om MAX går till A väljer MIN lövet 1. Via B kan MIN som bäst ge 4. MAX väljer därför B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> MIN skulle svara med draget som ger 1.</p><ul><li><strong>MIN skulle svara med draget som ger 1:</strong> MAX måste räkna med MIN:s bästa svar, inte med det bästa lövet.</li><li><strong>Lövet 9 kan inte nås:</strong> Det finns en väg till 9, men efter A bestämmer MIN vilken av de två vägarna som används.</li><li><strong>MAX väljer alltid draget längst till höger:</strong> Byt plats på A och B i bilden. MIN kan fortfarande välja 1 under A, så läget på papperet avgör inget.</li><li><strong>9 är för stort för att räknas:</strong> Talet 9 är tillåtet och ingår i jämförelsen. Vid A är det MIN som väljer mellan 9 och 1.</li></ul></div>",
         "ledtrad": "<p>Vad gör MIN om MAX går till A?</p>",
         "alternativ": [
           {
@@ -55081,17 +55083,17 @@ window.BANKAI = [
           {
             "txt": "Lövet 9 kan inte nås",
             "ratt": false,
-            "kommentar": "Det kan nås, men bara om MIN gör ett misstag."
+            "kommentar": "Det finns en väg till 9, men efter A bestämmer MIN vilken av de två vägarna som används."
           },
           {
             "txt": "MAX väljer alltid draget längst till höger",
             "ratt": false,
-            "kommentar": "Placeringen avgör inte."
+            "kommentar": "Byt plats på A och B i bilden. MIN kan fortfarande välja 1 under A, så läget på papperet avgör inget."
           },
           {
             "txt": "9 är för stort för att räknas",
             "ratt": false,
-            "kommentar": "Alla löv räknas. Det är MIN:s val som gör A dåligt för MAX."
+            "kommentar": "Talet 9 är tillåtet och ingår i jämförelsen. Vid A är det MIN som väljer mellan 9 och 1."
           }
         ],
         "visaAlternativ": true,
@@ -56474,7 +56476,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Behöver lövet L4 undersökas?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B ≤ 3 är sämre för MAX än A = 5</p><p>Roten kan redan få 5 via A. B kan som mest ge 3. Vad L4 än är väljer roten A, så L4 kan hoppas över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, B kan ändå inte bli bättre än A för MAX.</p><ul><li><strong>Nej, B kan ändå inte bli bättre än A för MAX:</strong> B ≤ 3 och A = 5. L4 kan inte ändra rotens val.</li><li><strong>Ja, L4 kan vara 100:</strong> Även om L4 = 100 väljer MIN 3 i B.</li><li><strong>Ja, alla löv måste alltid undersökas:</strong> Det gäller vanlig minimax, inte alfa–beta.</li><li><strong>Nej, eftersom L4 ligger längst till höger:</strong> Placeringen avgör inte. Det är jämförelsen mellan 3 och 5.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B ≤ 3 är sämre för MAX än A = 5</p><p>Roten kan redan få 5 via A. B kan som mest ge 3. Vad L4 än är väljer roten A, så L4 kan hoppas över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, B kan ändå inte bli bättre än A för MAX.</p><ul><li><strong>Nej, B kan ändå inte bli bättre än A för MAX:</strong> B ≤ 3 och A = 5. L4 kan inte ändra rotens val.</li><li><strong>Ja, L4 kan vara 100:</strong> Även om L4 vore 100 skulle MIN kunna välja 3. MAX har redan ett bättre alternativ via A.</li><li><strong>Ja, alla löv måste alltid undersökas:</strong> För att välja drag behöver MAX bara veta om B kan slå 5. Det första lövet visar redan att B blir högst 3.</li><li><strong>Nej, eftersom L4 ligger längst till höger:</strong> Det är värdet 3 som gör att grenen kan avslutas. Ett annat värde på L3 hade kunnat göra L4 nödvändigt.</li></ul></div>",
         "ledtrad": "<p>Jämför det bästa B kan ge med A:s värde.</p>",
         "alternativ": [
           {
@@ -56485,17 +56487,17 @@ window.BANKAI = [
           {
             "txt": "Ja, L4 kan vara 100",
             "ratt": false,
-            "kommentar": "Även om L4 = 100 väljer MIN 3 i B."
+            "kommentar": "Även om L4 vore 100 skulle MIN kunna välja 3. MAX har redan ett bättre alternativ via A."
           },
           {
             "txt": "Ja, alla löv måste alltid undersökas",
             "ratt": false,
-            "kommentar": "Det gäller vanlig minimax, inte alfa–beta."
+            "kommentar": "För att välja drag behöver MAX bara veta om B kan slå 5. Det första lövet visar redan att B blir högst 3."
           },
           {
             "txt": "Nej, eftersom L4 ligger längst till höger",
             "ratt": false,
-            "kommentar": "Placeringen avgör inte. Det är jämförelsen mellan 3 och 5."
+            "kommentar": "Det är värdet 3 som gör att grenen kan avslutas. Ett annat värde på L3 hade kunnat göra L4 nödvändigt."
           }
         ],
         "visaAlternativ": true,
@@ -59469,7 +59471,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Datorn vet att A ger 3. B:s första svar ger 1. Behöver datorn bedöma B:s andra svar, L4?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B blir högst 1</p><p>Motståndaren kan alltid välja svaret som ger 1.</p></li><li><p class=\"facit-rubrik\">Jämför med A = 3</p><p>B kan aldrig bli bättre än A, så L4 hoppas över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, B kan aldrig bli bättre än A.</p><ul><li><strong>Nej, B kan aldrig bli bättre än A:</strong> B blir högst 1, och A ger redan 3.</li><li><strong>Ja, L4 = 4 är bättre än 3:</strong> Motståndaren väljer inte 4 när 1 finns. B blir högst 1.</li><li><strong>Ja, alla svar måste alltid bedömas:</strong> Det gäller vanlig minimax, inte alfa–beta.</li><li><strong>Nej, eftersom B är ett kungsdrag:</strong> Vilket slags drag det är spelar ingen roll, bara värdena.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B blir högst 1</p><p>Motståndaren kan alltid välja svaret som ger 1.</p></li><li><p class=\"facit-rubrik\">Jämför med A = 3</p><p>B kan aldrig bli bättre än A, så L4 hoppas över.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej, B kan aldrig bli bättre än A.</p><ul><li><strong>Nej, B kan aldrig bli bättre än A:</strong> B blir högst 1, och A ger redan 3.</li><li><strong>Ja, L4 = 4 är bättre än 3:</strong> Det är motståndaren som väljer mellan 1 och 4. Datorn kan därför inte räkna med att få 4.</li><li><strong>Ja, alla svar måste alltid bedömas:</strong> Datorn behöver avgöra om B kan slå 3. Motståndaren har redan ett svar som håller nere värdet till 1.</li><li><strong>Nej, eftersom B är ett kungsdrag:</strong> Vilken pjäs som flyttas påverkar inte regeln för beskärning. Jämför i stället motståndarens första svar med värdet för A.</li></ul></div>",
         "ledtrad": "<p>Vad är det bästa B kan ge datorn?</p>",
         "alternativ": [
           {
@@ -59480,17 +59482,17 @@ window.BANKAI = [
           {
             "txt": "Ja, L4 = 4 är bättre än 3",
             "ratt": false,
-            "kommentar": "Motståndaren väljer inte 4 när 1 finns. B blir högst 1."
+            "kommentar": "Det är motståndaren som väljer mellan 1 och 4. Datorn kan därför inte räkna med att få 4."
           },
           {
             "txt": "Ja, alla svar måste alltid bedömas",
             "ratt": false,
-            "kommentar": "Det gäller vanlig minimax, inte alfa–beta."
+            "kommentar": "Datorn behöver avgöra om B kan slå 3. Motståndaren har redan ett svar som håller nere värdet till 1."
           },
           {
             "txt": "Nej, eftersom B är ett kungsdrag",
             "ratt": false,
-            "kommentar": "Vilket slags drag det är spelar ingen roll, bara värdena."
+            "kommentar": "Vilken pjäs som flyttas påverkar inte regeln för beskärning. Jämför i stället motståndarens första svar med värdet för A."
           }
         ],
         "visaAlternativ": true,
@@ -71733,7 +71735,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Ett e-postprogram tränas på 50 000 mejl som användare har märkt som ”spam” eller ”inte spam”. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Varje mejl har en etikett med rätt kategori.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Varje mejl har en etikett med rätt kategori.</li><li><strong>Övervakad inlärning (regression):</strong> Svaret är en kategori, inte ett tal, så det är klassificering.</li><li><strong>Oövervakad inlärning:</strong> Exemplen har kända svar (etiketter), så inlärningen är övervakad.</li><li><strong>Förstärkningsinlärning:</strong> Ingen agent provar handlingar för att få belöning. Modellen lär sig av märkta exempel.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Varje mejl har en etikett med rätt kategori.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Varje mejl har en etikett med rätt kategori.</li><li><strong>Övervakad inlärning (regression):</strong> Antalet mejl är ett tal. Det du ska förutsäga för ett nytt mejl är däremot en av två kategorier.</li><li><strong>Oövervakad inlärning:</strong> Användarna har redan märkt varje mejl. Programmet får alltså veta vad som är spam under träningen.</li><li><strong>Förstärkningsinlärning:</strong> Användarnas markeringar beskriver mejlen. De är inga belöningar för handlingar som programmet provar.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
@@ -71744,17 +71746,17 @@ window.BANKAI = [
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Svaret är en kategori, inte ett tal, så det är klassificering."
+            "kommentar": "Antalet mejl är ett tal. Det du ska förutsäga för ett nytt mejl är däremot en av två kategorier."
           },
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Exemplen har kända svar (etiketter), så inlärningen är övervakad."
+            "kommentar": "Användarna har redan märkt varje mejl. Programmet får alltså veta vad som är spam under träningen."
           },
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Ingen agent provar handlingar för att få belöning. Modellen lär sig av märkta exempel."
+            "kommentar": "Användarnas markeringar beskriver mejlen. De är inga belöningar för handlingar som programmet provar."
           }
         ],
         "visaAlternativ": true,
@@ -71775,13 +71777,13 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>En mäklarfirma tränar en modell på 3 000 sålda bostäder med yta, läge och slutpris för att kunna förutsäga priset på nya bostäder. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Priset är ett tal, och de sålda bostäderna har kända priser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Svaret som ska förutsägas är ett tal, inte en kategori.</li><li><strong>Övervakad inlärning (regression):</strong> Priset är ett tal, och de sålda bostäderna har kända priser.</li><li><strong>Oövervakad inlärning:</strong> Exemplen har kända tal som svar, så inlärningen är övervakad.</li><li><strong>Förstärkningsinlärning:</strong> Ingen agent får belöning. Modellen lär sig av exempel med kända tal.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Priset är ett tal, och de sålda bostäderna har kända priser.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> En prisklass som ”billig” eller ”dyr” hade varit en kategori. Mäklaren vill ha ett belopp i kronor.</li><li><strong>Övervakad inlärning (regression):</strong> Priset är ett tal, och de sålda bostäderna har kända priser.</li><li><strong>Oövervakad inlärning:</strong> För varje såld bostad finns ett slutpris som modellen kan jämföra sin gissning med.</li><li><strong>Förstärkningsinlärning:</strong> Modellen får se tidigare försäljningar. Den provar inga bud för att få en belöning.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Svaret som ska förutsägas är ett tal, inte en kategori."
+            "kommentar": "En prisklass som ”billig” eller ”dyr” hade varit en kategori. Mäklaren vill ha ett belopp i kronor."
           },
           {
             "txt": "Övervakad inlärning (regression)",
@@ -71791,12 +71793,12 @@ window.BANKAI = [
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Exemplen har kända tal som svar, så inlärningen är övervakad."
+            "kommentar": "För varje såld bostad finns ett slutpris som modellen kan jämföra sin gissning med."
           },
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Ingen agent får belöning. Modellen lär sig av exempel med kända tal."
+            "kommentar": "Modellen får se tidigare försäljningar. Den provar inga bud för att få en belöning."
           }
         ],
         "visaAlternativ": true,
@@ -71910,23 +71912,23 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>En robotdammsugare får pluspoäng när den suger upp damm och minuspoäng när den krockar. Efter många körningar har den lärt sig städa effektivt. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>Roboten provar handlingar och lär sig av poängen den får.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Ingen har märkt exempel med rätt svar. Agenten lär sig av belöningar.</li><li><strong>Övervakad inlärning (regression):</strong> Agenten lär sig av belöningar för sina handlingar, inte av kända tal.</li><li><strong>Oövervakad inlärning:</strong> Agenten handlar i en miljö och får belöning. Det är inte gruppering av data.</li><li><strong>Förstärkningsinlärning:</strong> Roboten provar handlingar och lär sig av poängen den får.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>Roboten provar handlingar och lär sig av poängen den får.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Ingen visar roboten vilken sväng som är rätt vid varje hinder. Den får veta hur det gick efter att den svängt.</li><li><strong>Övervakad inlärning (regression):</strong> Poängen är visserligen tal, men roboten ska lära sig hur den ska köra för att få fler poäng.</li><li><strong>Oövervakad inlärning:</strong> Roboten får återkoppling varje gång den krockar. Den letar alltså inte bara efter mönster i en samling körningar.</li><li><strong>Förstärkningsinlärning:</strong> Roboten provar handlingar och lär sig av poängen den får.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Ingen har märkt exempel med rätt svar. Agenten lär sig av belöningar."
+            "kommentar": "Ingen visar roboten vilken sväng som är rätt vid varje hinder. Den får veta hur det gick efter att den svängt."
           },
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Agenten lär sig av belöningar för sina handlingar, inte av kända tal."
+            "kommentar": "Poängen är visserligen tal, men roboten ska lära sig hur den ska köra för att få fler poäng."
           },
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Agenten handlar i en miljö och får belöning. Det är inte gruppering av data."
+            "kommentar": "Roboten får återkoppling varje gång den krockar. Den letar alltså inte bara efter mönster i en samling körningar."
           },
           {
             "txt": "Förstärkningsinlärning",
@@ -71952,18 +71954,18 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>En nyhetssajt låter en algoritm dela in 10 000 artiklar i grupper med liknande innehåll, utan att någon har bestämt vilka ämnen som finns. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga givna svar, algoritmen hittar grupper själv</p><p>Ingen artikel har en given etikett. Grupperna hittas i datan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Det finns inga givna kategorier att lära sig av.</li><li><strong>Övervakad inlärning (regression):</strong> Det finns inga kända svar att lära sig av, varken tal eller kategorier.</li><li><strong>Oövervakad inlärning:</strong> Ingen artikel har en given etikett. Grupperna hittas i datan.</li><li><strong>Förstärkningsinlärning:</strong> Det finns ingen belöning, bara data som ska delas in i grupper.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga givna svar, algoritmen hittar grupper själv</p><p>Ingen artikel har en given etikett. Grupperna hittas i datan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Vilken ämnesetikett skulle programmet jämföra sitt svar med? Nyhetssajten har ännu inte bestämt ämnena.</li><li><strong>Övervakad inlärning (regression):</strong> 10 000 anger hur många artiklar sajten har. Det finns inget mätvärde att förutsäga för nästa artikel.</li><li><strong>Oövervakad inlärning:</strong> Ingen artikel har en given etikett. Grupperna hittas i datan.</li><li><strong>Förstärkningsinlärning:</strong> Att två artiklar liknar varandra är ett sätt att bilda grupper. Algoritmen får inga poäng för sina val.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Det finns inga givna kategorier att lära sig av."
+            "kommentar": "Vilken ämnesetikett skulle programmet jämföra sitt svar med? Nyhetssajten har ännu inte bestämt ämnena."
           },
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Det finns inga kända svar att lära sig av, varken tal eller kategorier."
+            "kommentar": "10 000 anger hur många artiklar sajten har. Det finns inget mätvärde att förutsäga för nästa artikel."
           },
           {
             "txt": "Oövervakad inlärning",
@@ -71973,7 +71975,7 @@ window.BANKAI = [
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Det finns ingen belöning, bara data som ska delas in i grupper."
+            "kommentar": "Att två artiklar liknar varandra är ett sätt att bilda grupper. Algoritmen får inga poäng för sina val."
           }
         ],
         "visaAlternativ": true,
@@ -72087,7 +72089,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Ett sjukhus tränar en AI på röntgenbilder där läkare har markerat om det finns en tumör eller inte. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Bilderna är märkta av läkare med kategorin tumör eller inte tumör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Bilderna är märkta av läkare med kategorin tumör eller inte tumör.</li><li><strong>Övervakad inlärning (regression):</strong> Svaret är en kategori, inte ett tal, så det är klassificering.</li><li><strong>Oövervakad inlärning:</strong> Exemplen har kända svar (etiketter), så inlärningen är övervakad.</li><li><strong>Förstärkningsinlärning:</strong> Ingen agent provar handlingar för att få belöning. Modellen lär sig av märkta exempel.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Bilderna är märkta av läkare med kategorin tumör eller inte tumör.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Bilderna är märkta av läkare med kategorin tumör eller inte tumör.</li><li><strong>Övervakad inlärning (regression):</strong> Läkarna har markerat om en tumör finns. Uppgiften hade gällt ett mätvärde om modellen skulle ange tumörens diameter.</li><li><strong>Oövervakad inlärning:</strong> Läkarnas markeringar ger modellen rätt svar för varje träningsbild.</li><li><strong>Förstärkningsinlärning:</strong> Modellen jämför sin bedömning med läkarens. Den får ingen belöning för en följd av handlingar.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
@@ -72098,17 +72100,17 @@ window.BANKAI = [
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Svaret är en kategori, inte ett tal, så det är klassificering."
+            "kommentar": "Läkarna har markerat om en tumör finns. Uppgiften hade gällt ett mätvärde om modellen skulle ange tumörens diameter."
           },
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Exemplen har kända svar (etiketter), så inlärningen är övervakad."
+            "kommentar": "Läkarnas markeringar ger modellen rätt svar för varje träningsbild."
           },
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Ingen agent provar handlingar för att få belöning. Modellen lär sig av märkta exempel."
+            "kommentar": "Modellen jämför sin bedömning med läkarens. Den får ingen belöning för en följd av handlingar."
           }
         ],
         "visaAlternativ": true,
@@ -72129,23 +72131,23 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>En AI lär sig spela ett datorspel genom att spela tusentals gånger. Den får pluspoäng när den vinner och minuspoäng när den förlorar. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>AI:n lär sig av belöningen, vinst eller förlust, efter sina drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Ingen har märkt exempel med rätt svar. Agenten lär sig av belöningar.</li><li><strong>Övervakad inlärning (regression):</strong> Agenten lär sig av belöningar för sina handlingar, inte av kända tal.</li><li><strong>Oövervakad inlärning:</strong> Agenten handlar i en miljö och får belöning. Det är inte gruppering av data.</li><li><strong>Förstärkningsinlärning:</strong> AI:n lär sig av belöningen, vinst eller förlust, efter sina drag.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>AI:n lär sig av belöningen, vinst eller förlust, efter sina drag.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Vinst och förlust är två möjliga utfall, men målet är att välja drag som ger fler vinster. Ingen anger rätt drag på förhand.</li><li><strong>Övervakad inlärning (regression):</strong> Poängen används för att styra hur programmet spelar. Uppgiften är inte att förutsäga slutpoängen.</li><li><strong>Oövervakad inlärning:</strong> Spelet ger återkoppling efter varje omgång. Programmet kan använda den för att ändra hur det spelar.</li><li><strong>Förstärkningsinlärning:</strong> AI:n lär sig av belöningen, vinst eller förlust, efter sina drag.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Ingen har märkt exempel med rätt svar. Agenten lär sig av belöningar."
+            "kommentar": "Vinst och förlust är två möjliga utfall, men målet är att välja drag som ger fler vinster. Ingen anger rätt drag på förhand."
           },
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Agenten lär sig av belöningar för sina handlingar, inte av kända tal."
+            "kommentar": "Poängen används för att styra hur programmet spelar. Uppgiften är inte att förutsäga slutpoängen."
           },
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Agenten handlar i en miljö och får belöning. Det är inte gruppering av data."
+            "kommentar": "Spelet ger återkoppling efter varje omgång. Programmet kan använda den för att ändra hur det spelar."
           },
           {
             "txt": "Förstärkningsinlärning",
@@ -72256,21 +72258,21 @@ window.BANKAI = [
       null,
       null
     ],
-    "t": "<p>a) En väderapp tränas på tio års mätningar för att förutsäga hur många millimeter regn som faller i morgon. Vilken sorts inlärning är det?</p><p>b) En bank letar efter ovanliga kortköp genom att se vilka köp som skiljer sig mycket från alla andra, utan att ha exempel på bedrägerier. Vilken sorts inlärning är det?</p><p>c) En modell ska lära sig känna igen djur på bilder. Vad är en etikett i träningsdatan?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Regnmängden är ett tal, och de gamla mätningarna har kända värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga givna svar, algoritmen hittar grupper själv</p><p>Det finns inga märkta exempel. Algoritmen hittar avvikande köp själv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det rätta svaret</p><p>Etiketten är det rätta svaret för ett exempel, till exempel ”katt” på en bild av en katt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det rätta svaret som hör till varje exempel.</p></div></div></div></div>",
+    "t": "<p>a) En väderapp tränas på tio års mätningar för att förutsäga hur många millimeter regn som faller i morgon. Vilken sorts inlärning är det?</p><p>b) En bank vill upptäcka ovanliga kortköp. Modellen får jämföra köpen med varandra utan att få veta vilka köp som är bedrägerier. Vilken sorts inlärning är det?</p><p>c) En modell ska lära sig känna igen djur på bilder. Vad är en etikett i träningsdatan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Regnmängden är ett tal, och de gamla mätningarna har kända värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta avvikelser utan märkta exempel</p><p>Det finns inga märkta exempel. Algoritmen hittar avvikande köp själv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det rätta svaret</p><p>Etiketten är det rätta svaret för ett exempel, till exempel ”katt” på en bild av en katt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det rätta svaret som hör till varje exempel.</p></div></div></div></div>",
     "ledtrad": "<p>Fråga dig om det finns kända svar och vilken sorts svar som ska förutsägas.</p>",
     "spelIntro": "",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "fraga": "<p>En väderapp tränas på tio års mätningar för att förutsäga hur många millimeter regn som faller i morgon. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Regnmängden är ett tal, och de gamla mätningarna har kända värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Svaret som ska förutsägas är ett tal, inte en kategori.</li><li><strong>Övervakad inlärning (regression):</strong> Regnmängden är ett tal, och de gamla mätningarna har kända värden.</li><li><strong>Oövervakad inlärning:</strong> Exemplen har kända tal som svar, så inlärningen är övervakad.</li><li><strong>Förstärkningsinlärning:</strong> Ingen agent får belöning. Modellen lär sig av exempel med kända tal.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Regnmängden är ett tal, och de gamla mätningarna har kända värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> ”Regn” och ”uppehåll” är kategorier. Appen ska kunna skilja mellan exempelvis 2 och 2,5 millimeter.</li><li><strong>Övervakad inlärning (regression):</strong> Regnmängden är ett tal, och de gamla mätningarna har kända värden.</li><li><strong>Oövervakad inlärning:</strong> Mätningarna visar hur mycket det faktiskt regnade. De värdena kan appen använda som facit under träningen.</li><li><strong>Förstärkningsinlärning:</strong> Väderappen försöker förutsäga morgondagens regn. Den kan inte påverka regnet genom sina handlingar.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Svaret som ska förutsägas är ett tal, inte en kategori."
+            "kommentar": "”Regn” och ”uppehåll” är kategorier. Appen ska kunna skilja mellan exempelvis 2 och 2,5 millimeter."
           },
           {
             "txt": "Övervakad inlärning (regression)",
@@ -72280,12 +72282,12 @@ window.BANKAI = [
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Exemplen har kända tal som svar, så inlärningen är övervakad."
+            "kommentar": "Mätningarna visar hur mycket det faktiskt regnade. De värdena kan appen använda som facit under träningen."
           },
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Ingen agent får belöning. Modellen lär sig av exempel med kända tal."
+            "kommentar": "Väderappen försöker förutsäga morgondagens regn. Den kan inte påverka regnet genom sina handlingar."
           }
         ],
         "visaAlternativ": true,
@@ -72305,19 +72307,19 @@ window.BANKAI = [
         "etikett": "a"
       },
       {
-        "fraga": "<p>En bank letar efter ovanliga kortköp genom att se vilka köp som skiljer sig mycket från alla andra, utan att ha exempel på bedrägerier. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga givna svar, algoritmen hittar grupper själv</p><p>Det finns inga märkta exempel. Algoritmen hittar avvikande köp själv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Det finns inga givna kategorier att lära sig av.</li><li><strong>Övervakad inlärning (regression):</strong> Det finns inga kända svar att lära sig av, varken tal eller kategorier.</li><li><strong>Oövervakad inlärning:</strong> Det finns inga märkta exempel. Algoritmen hittar avvikande köp själv.</li><li><strong>Förstärkningsinlärning:</strong> Det finns ingen belöning, bara köp som jämförs med varandra.</li></ul></div>",
-        "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
+        "fraga": "<p>En bank vill upptäcka ovanliga kortköp. Modellen får jämföra köpen med varandra utan att få veta vilka köp som är bedrägerier. Vilken sorts inlärning är det?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta avvikelser utan märkta exempel</p><p>Det finns inga märkta exempel. Algoritmen hittar avvikande köp själv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Banken skulle kunna träna en klassificerare om den visste vilka köp som var bedrägerier. Sådana etiketter saknas här.</li><li><strong>Övervakad inlärning (regression):</strong> Ett köp har ett belopp, men banken försöker hitta ovanliga köp. Den ska inte uppskatta nästa belopp.</li><li><strong>Oövervakad inlärning:</strong> Det finns inga märkta exempel. Algoritmen hittar avvikande köp själv.</li><li><strong>Förstärkningsinlärning:</strong> Banken jämför köp med varandra. Den får ingen belöning för att prova olika åtgärder.</li></ul></div>",
+        "ledtrad": "<p>Kan modellen slå upp om ett visst köp var ett bedrägeri när den tränas?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Det finns inga givna kategorier att lära sig av."
+            "kommentar": "Banken skulle kunna träna en klassificerare om den visste vilka köp som var bedrägerier. Sådana etiketter saknas här."
           },
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Det finns inga kända svar att lära sig av, varken tal eller kategorier."
+            "kommentar": "Ett köp har ett belopp, men banken försöker hitta ovanliga köp. Den ska inte uppskatta nästa belopp."
           },
           {
             "txt": "Oövervakad inlärning",
@@ -72327,7 +72329,7 @@ window.BANKAI = [
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Det finns ingen belöning, bara köp som jämförs med varandra."
+            "kommentar": "Banken jämför köp med varandra. Den får ingen belöning för att prova olika åtgärder."
           }
         ],
         "visaAlternativ": true,
@@ -72441,7 +72443,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>En app känner igen vilken växtart en blomma tillhör. Den är tränad på 200 000 foton som botaniker har artbestämt. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Fotona har etiketter, och svaret är en art, alltså en kategori.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Fotona har etiketter, och svaret är en art, alltså en kategori.</li><li><strong>Övervakad inlärning (regression):</strong> Svaret är en kategori, inte ett tal, så det är klassificering.</li><li><strong>Oövervakad inlärning:</strong> Exemplen har kända svar (etiketter), så inlärningen är övervakad.</li><li><strong>Förstärkningsinlärning:</strong> Ingen agent provar handlingar för att få belöning. Modellen lär sig av märkta exempel.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Fotona har etiketter, och svaret är en art, alltså en kategori.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Fotona har etiketter, och svaret är en art, alltså en kategori.</li><li><strong>Övervakad inlärning (regression):</strong> 200 000 är antalet foton. För varje nytt foto ska appen ge ett artnamn.</li><li><strong>Oövervakad inlärning:</strong> Botanikerna har redan angett arten för varje foto. Därmed finns det ett facit att träna mot.</li><li><strong>Förstärkningsinlärning:</strong> Varje foto har ett artnamn redan innan modellen tränas. Appen behöver inte prova handlingar för att få poäng.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
@@ -72452,17 +72454,17 @@ window.BANKAI = [
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Svaret är en kategori, inte ett tal, så det är klassificering."
+            "kommentar": "200 000 är antalet foton. För varje nytt foto ska appen ge ett artnamn."
           },
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Exemplen har kända svar (etiketter), så inlärningen är övervakad."
+            "kommentar": "Botanikerna har redan angett arten för varje foto. Därmed finns det ett facit att träna mot."
           },
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Ingen agent provar handlingar för att få belöning. Modellen lär sig av märkta exempel."
+            "kommentar": "Varje foto har ett artnamn redan innan modellen tränas. Appen behöver inte prova handlingar för att få poäng."
           }
         ],
         "visaAlternativ": true,
@@ -72483,23 +72485,23 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Ett trafikljus styrs av en AI som får belöning när köerna blir korta och straff när bilar får vänta länge. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>Trafikljuset provar olika sätt att växla och lär sig av belöningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Ingen har märkt exempel med rätt svar. Agenten lär sig av belöningar.</li><li><strong>Övervakad inlärning (regression):</strong> Agenten lär sig av belöningar för sina handlingar, inte av kända tal.</li><li><strong>Oövervakad inlärning:</strong> Agenten handlar i en miljö och får belöning. Det är inte gruppering av data.</li><li><strong>Förstärkningsinlärning:</strong> Trafikljuset provar olika sätt att växla och lär sig av belöningen.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>Trafikljuset provar olika sätt att växla och lär sig av belöningen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Rött och grönt är möjliga val, men ingen har märkt varje trafiksituation med rätt val. Systemet får se hur köerna påverkas.</li><li><strong>Övervakad inlärning (regression):</strong> Kölängden går att mäta. Här ska systemet välja när ljuset ska slå om för att minska kön.</li><li><strong>Oövervakad inlärning:</strong> Det finns tydlig återkoppling. Långa väntetider ger straff som påverkar vilka val systemet gör framöver.</li><li><strong>Förstärkningsinlärning:</strong> Trafikljuset provar olika sätt att växla och lär sig av belöningen.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Ingen har märkt exempel med rätt svar. Agenten lär sig av belöningar."
+            "kommentar": "Rött och grönt är möjliga val, men ingen har märkt varje trafiksituation med rätt val. Systemet får se hur köerna påverkas."
           },
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Agenten lär sig av belöningar för sina handlingar, inte av kända tal."
+            "kommentar": "Kölängden går att mäta. Här ska systemet välja när ljuset ska slå om för att minska kön."
           },
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Agenten handlar i en miljö och får belöning. Det är inte gruppering av data."
+            "kommentar": "Det finns tydlig återkoppling. Långa väntetider ger straff som påverkar vilka val systemet gör framöver."
           },
           {
             "txt": "Förstärkningsinlärning",
@@ -72618,18 +72620,18 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>En streamingtjänst grupperar låtar som låter lika, utan att ha några färdiga genrer att utgå från. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga givna svar, algoritmen hittar grupper själv</p><p>Låtarna har inga givna grupper. Algoritmen hittar likheterna själv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Det finns inga givna kategorier att lära sig av.</li><li><strong>Övervakad inlärning (regression):</strong> Det finns inga kända svar att lära sig av, varken tal eller kategorier.</li><li><strong>Oövervakad inlärning:</strong> Låtarna har inga givna grupper. Algoritmen hittar likheterna själv.</li><li><strong>Förstärkningsinlärning:</strong> Det finns ingen belöning, bara data som ska delas in i grupper.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga givna svar, algoritmen hittar grupper själv</p><p>Låtarna har inga givna grupper. Algoritmen hittar likheterna själv.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Det finns inga genrer angivna för låtarna. Tjänsten behöver först upptäcka vilka låtar som liknar varandra.</li><li><strong>Övervakad inlärning (regression):</strong> Tempot kan vara ett tal som beskriver en låt. Målet här är att hitta grupper av låtar som låter lika.</li><li><strong>Oövervakad inlärning:</strong> Låtarna har inga givna grupper. Algoritmen hittar likheterna själv.</li><li><strong>Förstärkningsinlärning:</strong> Ingen lyssnare ger poäng för vilka låtar tjänsten väljer. Den jämför låtarnas egenskaper direkt.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Det finns inga givna kategorier att lära sig av."
+            "kommentar": "Det finns inga genrer angivna för låtarna. Tjänsten behöver först upptäcka vilka låtar som liknar varandra."
           },
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Det finns inga kända svar att lära sig av, varken tal eller kategorier."
+            "kommentar": "Tempot kan vara ett tal som beskriver en låt. Målet här är att hitta grupper av låtar som låter lika."
           },
           {
             "txt": "Oövervakad inlärning",
@@ -72639,7 +72641,7 @@ window.BANKAI = [
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Det finns ingen belöning, bara data som ska delas in i grupper."
+            "kommentar": "Ingen lyssnare ger poäng för vilka låtar tjänsten väljer. Den jämför låtarnas egenskaper direkt."
           }
         ],
         "visaAlternativ": true,
@@ -72660,13 +72662,13 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>En kollektivtrafikapp tränas på gamla resor för att förutsäga hur många minuter en bussresa tar. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Restiden är ett tal, och de gamla resorna har kända restider.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Svaret som ska förutsägas är ett tal, inte en kategori.</li><li><strong>Övervakad inlärning (regression):</strong> Restiden är ett tal, och de gamla resorna har kända restider.</li><li><strong>Oövervakad inlärning:</strong> Exemplen har kända tal som svar, så inlärningen är övervakad.</li><li><strong>Förstärkningsinlärning:</strong> Ingen agent får belöning. Modellen lär sig av exempel med kända tal.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Restiden är ett tal, och de gamla resorna har kända restider.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> ”I tid” och ”försenad” skulle vara två klasser. Här ska appen uppskatta antalet minuter.</li><li><strong>Övervakad inlärning (regression):</strong> Restiden är ett tal, och de gamla resorna har kända restider.</li><li><strong>Oövervakad inlärning:</strong> För gamla resor vet appen hur lång tid resan tog. Varje resa har alltså ett känt svar.</li><li><strong>Förstärkningsinlärning:</strong> Appen studerar redan genomförda resor. Den väljer inga körvägar som ger mer eller mindre belöning.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Svaret som ska förutsägas är ett tal, inte en kategori."
+            "kommentar": "”I tid” och ”försenad” skulle vara två klasser. Här ska appen uppskatta antalet minuter."
           },
           {
             "txt": "Övervakad inlärning (regression)",
@@ -72676,12 +72678,12 @@ window.BANKAI = [
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Exemplen har kända tal som svar, så inlärningen är övervakad."
+            "kommentar": "För gamla resor vet appen hur lång tid resan tog. Varje resa har alltså ett känt svar."
           },
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Ingen agent får belöning. Modellen lär sig av exempel med kända tal."
+            "kommentar": "Appen studerar redan genomförda resor. Den väljer inga körvägar som ger mer eller mindre belöning."
           }
         ],
         "visaAlternativ": true,
@@ -72795,7 +72797,7 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>Elever har sorterat 5 000 kommentarer på sociala medier som ”vänlig” eller ”elak”. En modell tränas på dem för att flagga elaka kommentarer. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Kommentarerna har en etikett, vänlig eller elak.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Kommentarerna har en etikett, vänlig eller elak.</li><li><strong>Övervakad inlärning (regression):</strong> Svaret är en kategori, inte ett tal, så det är klassificering.</li><li><strong>Oövervakad inlärning:</strong> Exemplen har kända svar (etiketter), så inlärningen är övervakad.</li><li><strong>Förstärkningsinlärning:</strong> Ingen agent provar handlingar för att få belöning. Modellen lär sig av märkta exempel.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är en kategori</p><p>Kommentarerna har en etikett, vänlig eller elak.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (klassificering).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Kommentarerna har en etikett, vänlig eller elak.</li><li><strong>Övervakad inlärning (regression):</strong> Det finns 5 000 exempel, men varje enskilt svar är en etikett som beskriver tonen i kommentaren.</li><li><strong>Oövervakad inlärning:</strong> Eleverna har gjort indelningen i förväg. Modellen får se etiketten som hör till varje kommentar.</li><li><strong>Förstärkningsinlärning:</strong> Orden ”vänlig” och ”elak” beskriver texten. De är inga omdömen om en handling som modellen just utfört.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
@@ -72806,17 +72808,17 @@ window.BANKAI = [
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Svaret är en kategori, inte ett tal, så det är klassificering."
+            "kommentar": "Det finns 5 000 exempel, men varje enskilt svar är en etikett som beskriver tonen i kommentaren."
           },
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Exemplen har kända svar (etiketter), så inlärningen är övervakad."
+            "kommentar": "Eleverna har gjort indelningen i förväg. Modellen får se etiketten som hör till varje kommentar."
           },
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Ingen agent provar handlingar för att få belöning. Modellen lär sig av märkta exempel."
+            "kommentar": "Orden ”vänlig” och ”elak” beskriver texten. De är inga omdömen om en handling som modellen just utfört."
           }
         ],
         "visaAlternativ": true,
@@ -72837,23 +72839,23 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>En robothund lär sig gå. Den får belöning för varje meter den tar sig framåt utan att ramla. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>Robothunden lär sig genom att prova rörelser och få belöning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Ingen har märkt exempel med rätt svar. Agenten lär sig av belöningar.</li><li><strong>Övervakad inlärning (regression):</strong> Agenten lär sig av belöningar för sina handlingar, inte av kända tal.</li><li><strong>Oövervakad inlärning:</strong> Agenten handlar i en miljö och får belöning. Det är inte gruppering av data.</li><li><strong>Förstärkningsinlärning:</strong> Robothunden lär sig genom att prova rörelser och få belöning.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En agent provar handlingar och får belöning</p><p>Robothunden lär sig genom att prova rörelser och få belöning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förstärkningsinlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Ingen anger vilken rörelse som är rätt i varje läge. Hunden får prova sig fram och se hur långt den kommer.</li><li><strong>Övervakad inlärning (regression):</strong> Antalet meter avgör belöningen. Hunden ska lära sig röra benen så att den kommer längre.</li><li><strong>Oövervakad inlärning:</strong> Hunden får återkoppling på sina rörelser genom belöningen för varje meter.</li><li><strong>Förstärkningsinlärning:</strong> Robothunden lär sig genom att prova rörelser och få belöning.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Ingen har märkt exempel med rätt svar. Agenten lär sig av belöningar."
+            "kommentar": "Ingen anger vilken rörelse som är rätt i varje läge. Hunden får prova sig fram och se hur långt den kommer."
           },
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Agenten lär sig av belöningar för sina handlingar, inte av kända tal."
+            "kommentar": "Antalet meter avgör belöningen. Hunden ska lära sig röra benen så att den kommer längre."
           },
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Agenten handlar i en miljö och får belöning. Det är inte gruppering av data."
+            "kommentar": "Hunden får återkoppling på sina rörelser genom belöningen för varje meter."
           },
           {
             "txt": "Förstärkningsinlärning",
@@ -72972,18 +72974,18 @@ window.BANKAI = [
     "spelDelar": [
       {
         "fraga": "<p>En klädbutik låter en algoritm dela in kunderna i grupper efter vad de köper, för att kunna skicka olika erbjudanden. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga givna svar, algoritmen hittar grupper själv</p><p>Kunderna har inga givna grupper. Algoritmen hittar grupperna i köpdatan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Det finns inga givna kategorier att lära sig av.</li><li><strong>Övervakad inlärning (regression):</strong> Det finns inga kända svar att lära sig av, varken tal eller kategorier.</li><li><strong>Oövervakad inlärning:</strong> Kunderna har inga givna grupper. Algoritmen hittar grupperna i köpdatan.</li><li><strong>Förstärkningsinlärning:</strong> Det finns ingen belöning, bara data som ska delas in i grupper.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga givna svar, algoritmen hittar grupper själv</p><p>Kunderna har inga givna grupper. Algoritmen hittar grupperna i köpdatan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Oövervakad inlärning.</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Butiken har inte gett kunderna några gruppnamn i förväg. Grupperna ska växa fram ur köpmönstren.</li><li><strong>Övervakad inlärning (regression):</strong> Inköpens belopp går att mäta, men butiken vill hitta kunder med liknande köpvanor.</li><li><strong>Oövervakad inlärning:</strong> Kunderna har inga givna grupper. Algoritmen hittar grupperna i köpdatan.</li><li><strong>Förstärkningsinlärning:</strong> Erbjudandena skickas senare. Vid själva grupperingen får algoritmen ingen belöning för en kunds reaktion.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Det finns inga givna kategorier att lära sig av."
+            "kommentar": "Butiken har inte gett kunderna några gruppnamn i förväg. Grupperna ska växa fram ur köpmönstren."
           },
           {
             "txt": "Övervakad inlärning (regression)",
             "ratt": false,
-            "kommentar": "Det finns inga kända svar att lära sig av, varken tal eller kategorier."
+            "kommentar": "Inköpens belopp går att mäta, men butiken vill hitta kunder med liknande köpvanor."
           },
           {
             "txt": "Oövervakad inlärning",
@@ -72993,7 +72995,7 @@ window.BANKAI = [
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Det finns ingen belöning, bara data som ska delas in i grupper."
+            "kommentar": "Erbjudandena skickas senare. Vid själva grupperingen får algoritmen ingen belöning för en kunds reaktion."
           }
         ],
         "visaAlternativ": true,
@@ -73014,13 +73016,13 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Ett elbolag tränar en modell på gamla mätningar för att förutsäga hur många kilowattimmar en solpanel producerar i morgon. Vilken sorts inlärning är det?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Elproduktionen är ett tal, och de gamla mätningarna har kända värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> Svaret som ska förutsägas är ett tal, inte en kategori.</li><li><strong>Övervakad inlärning (regression):</strong> Elproduktionen är ett tal, och de gamla mätningarna har kända värden.</li><li><strong>Oövervakad inlärning:</strong> Exemplen har kända tal som svar, så inlärningen är övervakad.</li><li><strong>Förstärkningsinlärning:</strong> Ingen agent får belöning. Modellen lär sig av exempel med kända tal.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Märkta exempel där svaret är ett tal</p><p>Elproduktionen är ett tal, och de gamla mätningarna har kända värden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Övervakad inlärning (regression).</p><ul><li><strong>Övervakad inlärning (klassificering):</strong> ”Hög” eller ”låg” produktion skulle vara klasser. Elbolaget vill veta hur många kilowattimmar panelen ger.</li><li><strong>Övervakad inlärning (regression):</strong> Elproduktionen är ett tal, och de gamla mätningarna har kända värden.</li><li><strong>Oövervakad inlärning:</strong> Gamla mätningar visar den faktiska produktionen varje dag. De ger modellen kända svar att träna på.</li><li><strong>Förstärkningsinlärning:</strong> Modellen studerar tidigare produktion. Den provar inga inställningar på panelen för att få en belöning.</li></ul></div>",
         "ledtrad": "<p>Finns det kända svar? Är svaret en kategori eller ett tal? Finns det belöningar?</p>",
         "alternativ": [
           {
             "txt": "Övervakad inlärning (klassificering)",
             "ratt": false,
-            "kommentar": "Svaret som ska förutsägas är ett tal, inte en kategori."
+            "kommentar": "”Hög” eller ”låg” produktion skulle vara klasser. Elbolaget vill veta hur många kilowattimmar panelen ger."
           },
           {
             "txt": "Övervakad inlärning (regression)",
@@ -73030,12 +73032,12 @@ window.BANKAI = [
           {
             "txt": "Oövervakad inlärning",
             "ratt": false,
-            "kommentar": "Exemplen har kända tal som svar, så inlärningen är övervakad."
+            "kommentar": "Gamla mätningar visar den faktiska produktionen varje dag. De ger modellen kända svar att träna på."
           },
           {
             "txt": "Förstärkningsinlärning",
             "ratt": false,
-            "kommentar": "Ingen agent får belöning. Modellen lär sig av exempel med kända tal."
+            "kommentar": "Modellen studerar tidigare produktion. Den provar inga inställningar på panelen för att få en belöning."
           }
         ],
         "visaAlternativ": true,
@@ -76024,7 +76026,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Var i matrisen finns alla fall som testet klassade rätt?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen</p><p>TP och TN ligger på diagonalen från övre vänstra till nedre högra hörnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> På diagonalen: TP och TN.</p><ul><li><strong>På diagonalen: TP och TN:</strong> Där stämmer verklig och förutsagd klass.</li><li><strong>I den översta raden:</strong> Översta raden är alla sjuka, både rätt och fel klassade.</li><li><strong>I den vänstra kolumnen:</strong> Vänstra kolumnen är alla som fick beskedet sjuk, både rätt och fel.</li><li><strong>I rutorna FP och FN:</strong> Det är just felen.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Diagonalen</p><p>TP och TN ligger på diagonalen från övre vänstra till nedre högra hörnet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> På diagonalen: TP och TN.</p><ul><li><strong>På diagonalen: TP och TN:</strong> Där stämmer verklig och förutsagd klass.</li><li><strong>I den översta raden:</strong> Översta raden visar alla som faktiskt är sjuka. Där finns även sjuka som testet missade.</li><li><strong>I den vänstra kolumnen:</strong> Vänstra kolumnen visar alla positiva test. Bland dem finns också friska som fick ett falskt larm.</li><li><strong>I rutorna FP och FN:</strong> F står för falskt. I båda de rutorna skiljer sig testets besked från personens verkliga tillstånd.</li></ul></div>",
         "ledtrad": "<p>Var stämmer den verkliga klassen med den förutsagda?</p>",
         "alternativ": [
           {
@@ -76035,17 +76037,17 @@ window.BANKAI = [
           {
             "txt": "I den översta raden",
             "ratt": false,
-            "kommentar": "Översta raden är alla sjuka, både rätt och fel klassade."
+            "kommentar": "Översta raden visar alla som faktiskt är sjuka. Där finns även sjuka som testet missade."
           },
           {
             "txt": "I den vänstra kolumnen",
             "ratt": false,
-            "kommentar": "Vänstra kolumnen är alla som fick beskedet sjuk, både rätt och fel."
+            "kommentar": "Vänstra kolumnen visar alla positiva test. Bland dem finns också friska som fick ett falskt larm."
           },
           {
             "txt": "I rutorna FP och FN",
             "ratt": false,
-            "kommentar": "Det är just felen."
+            "kommentar": "F står för falskt. I båda de rutorna skiljer sig testets besked från personens verkliga tillstånd."
           }
         ],
         "visaAlternativ": true,
@@ -77665,7 +77667,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vad betyder k = 40 i modellen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen</p><p>För varje extra kvadratmeter ökar det förutsagda priset med 40 tusen kronor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset ökar med 40 tusen kronor för varje extra kvadratmeter.</p><ul><li><strong>Priset ökar med 40 tusen kronor för varje extra kvadratmeter:</strong> k är linjens lutning.</li><li><strong>Alla lägenheter kostar 40 tusen kronor:</strong> Priset beror på ytan.</li><li><strong>Lägenheten är 40 m²:</strong> k är inte en yta utan en ökning per kvadratmeter.</li><li><strong>Priset när ytan är 0:</strong> Det är m, där linjen skär y-axeln.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen</p><p>För varje extra kvadratmeter ökar det förutsagda priset med 40 tusen kronor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Priset ökar med 40 tusen kronor för varje extra kvadratmeter.</p><ul><li><strong>Priset ökar med 40 tusen kronor för varje extra kvadratmeter:</strong> k är linjens lutning.</li><li><strong>Alla lägenheter kostar 40 tusen kronor:</strong> I formeln multipliceras 40 med ytan. Två lägenheter med olika stor yta får därför olika förutsagda priser.</li><li><strong>Lägenheten är 40 m²:</strong> Ytan är det tal som du multiplicerar med 40. Prova att jämföra priserna för 65 och 66 m².</li><li><strong>Priset när ytan är 0:</strong> När ytan är noll blir hela produkten k · yta noll. Då återstår bara m.</li></ul></div>",
         "ledtrad": "<p>Hur mycket ändras priset när ytan ökar med 1?</p>",
         "alternativ": [
           {
@@ -77676,17 +77678,17 @@ window.BANKAI = [
           {
             "txt": "Alla lägenheter kostar 40 tusen kronor",
             "ratt": false,
-            "kommentar": "Priset beror på ytan."
+            "kommentar": "I formeln multipliceras 40 med ytan. Två lägenheter med olika stor yta får därför olika förutsagda priser."
           },
           {
             "txt": "Lägenheten är 40 m²",
             "ratt": false,
-            "kommentar": "k är inte en yta utan en ökning per kvadratmeter."
+            "kommentar": "Ytan är det tal som du multiplicerar med 40. Prova att jämföra priserna för 65 och 66 m²."
           },
           {
             "txt": "Priset när ytan är 0",
             "ratt": false,
-            "kommentar": "Det är m, där linjen skär y-axeln."
+            "kommentar": "När ytan är noll blir hela produkten k · yta noll. Då återstår bara m."
           }
         ],
         "visaAlternativ": true,
@@ -79185,7 +79187,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Det första steget går från w = 4 till w = −2. Har w kommit närmare minimum eller längre ifrån?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Steget gick för långt</p><p>w = −2 ligger 4 från minimum w = 2. Steget var så långt att w hoppade förbi minimum och hamnade längre bort än förut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längre från minimum, eftersom steget hoppade förbi.</p><ul><li><strong>Längre från minimum, eftersom steget hoppade förbi:</strong> Inlärningstakten α är för stor.</li><li><strong>Närmare minimum:</strong> Avståndet ökade från 2 till 4.</li><li><strong>Precis i minimum:</strong> Minimum är w = 2, inte w = −2.</li><li><strong>På samma avstånd som förut:</strong> Avståndet ökade från 2 till 4.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Steget gick för långt</p><p>w = −2 ligger 4 från minimum w = 2. Steget var så långt att w hoppade förbi minimum och hamnade längre bort än förut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längre från minimum, eftersom steget hoppade förbi.</p><ul><li><strong>Längre från minimum, eftersom steget hoppade förbi:</strong> Inlärningstakten α är för stor.</li><li><strong>Närmare minimum:</strong> Jämför med 2 på tallinjen. Från 4 är det två steg dit, från −2 är det fyra.</li><li><strong>Precis i minimum:</strong> För att hamna i minimum måste w − 2 vara noll. Sätter du in −2 får du −4.</li><li><strong>På samma avstånd som förut:</strong> Punkten som ligger lika långt från 2 som startvärdet 4 på andra sidan är 0. Steget fortsatte förbi 0.</li></ul></div>",
         "ledtrad": "<p>Jämför avståndet från 4 till 2 med avståndet från −2 till 2.</p>",
         "alternativ": [
           {
@@ -79196,17 +79198,17 @@ window.BANKAI = [
           {
             "txt": "Närmare minimum",
             "ratt": false,
-            "kommentar": "Avståndet ökade från 2 till 4."
+            "kommentar": "Jämför med 2 på tallinjen. Från 4 är det två steg dit, från −2 är det fyra."
           },
           {
             "txt": "Precis i minimum",
             "ratt": false,
-            "kommentar": "Minimum är w = 2, inte w = −2."
+            "kommentar": "För att hamna i minimum måste w − 2 vara noll. Sätter du in −2 får du −4."
           },
           {
             "txt": "På samma avstånd som förut",
             "ratt": false,
-            "kommentar": "Avståndet ökade från 2 till 4."
+            "kommentar": "Punkten som ligger lika långt från 2 som startvärdet 4 på andra sidan är 0. Steget fortsatte förbi 0."
           }
         ],
         "visaAlternativ": true,
@@ -79952,7 +79954,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vad klassas den nya frukten som med k = 3?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P2 (äpple, 1), P7 (päron, 2), P1 (äpple, 8).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Äpple.</p><ul><li><strong>Äpple:</strong> Två av de tre närmaste grannarna hör till klassen ”äpple”.</li><li><strong>Päron:</strong> Bara en av de tre närmaste grannarna hör till klassen ”päron”.</li><li><strong>Det blir oavgjort:</strong> Med ett udda k och två klasser kan det inte bli oavgjort.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De givna punkterna räcker för att avgöra klassen.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P2 (äpple, 1), P7 (päron, 2), P1 (äpple, 8).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Äpple.</p><ul><li><strong>Äpple:</strong> Två av de tre närmaste grannarna hör till klassen ”äpple”.</li><li><strong>Päron:</strong> P7 är ett päron. Kontrollera även P2 och P1, som har var sin röst.</li><li><strong>Det blir oavgjort:</strong> P2 och P7 ger en röst var. Vid k = 3 ska också P1 rösta.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> Du har redan sju märkta frukter. När P2, P7 och P1 har röstat är alla tre röster räknade.</li></ul></div>",
         "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
         "alternativ": [
           {
@@ -79963,17 +79965,17 @@ window.BANKAI = [
           {
             "txt": "Päron",
             "ratt": false,
-            "kommentar": "Bara en av de tre närmaste grannarna hör till klassen ”päron”."
+            "kommentar": "P7 är ett päron. Kontrollera även P2 och P1, som har var sin röst."
           },
           {
             "txt": "Det blir oavgjort",
             "ratt": false,
-            "kommentar": "Med ett udda k och två klasser kan det inte bli oavgjort."
+            "kommentar": "P2 och P7 ger en röst var. Vid k = 3 ska också P1 rösta."
           },
           {
             "txt": "Det går inte att avgöra utan fler punkter",
             "ratt": false,
-            "kommentar": "De givna punkterna räcker för att avgöra klassen."
+            "kommentar": "Du har redan sju märkta frukter. När P2, P7 och P1 har röstat är alla tre röster räknade."
           }
         ],
         "visaAlternativ": true,
@@ -80066,7 +80068,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vad blir klassen för den nya kunden med k = 1?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den närmaste grannen</p><p>Avstånd i kvadrat: P3 (stannar kvar, 1).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stannar kvar.</p><ul><li><strong>Stannar kvar:</strong> Den närmaste grannen hör till klassen ”stannar kvar”.</li><li><strong>Slutar:</strong> Den närmaste grannen, P3, hör till klassen ”stannar kvar”.</li><li><strong>Det blir oavgjort:</strong> Med ett udda k och två klasser kan det inte bli oavgjort.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De givna punkterna räcker för att avgöra klassen.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den närmaste grannen</p><p>Avstånd i kvadrat: P3 (stannar kvar, 1).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stannar kvar.</p><ul><li><strong>Stannar kvar:</strong> Den närmaste grannen hör till klassen ”stannar kvar”.</li><li><strong>Slutar:</strong> P4 hör till kunderna som slutar men ligger två enheter bort. P3 ligger bara en enhet bort.</li><li><strong>Det blir oavgjort:</strong> Vid k = 1 har bara den allra närmaste kunden rösträtt. Här är P3 ensam närmast.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> P3 ligger närmare än alla andra kunder i diagrammet. Det är allt du behöver veta vid k = 1.</li></ul></div>",
         "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
         "alternativ": [
           {
@@ -80077,17 +80079,17 @@ window.BANKAI = [
           {
             "txt": "Slutar",
             "ratt": false,
-            "kommentar": "Den närmaste grannen, P3, hör till klassen ”stannar kvar”."
+            "kommentar": "P4 hör till kunderna som slutar men ligger två enheter bort. P3 ligger bara en enhet bort."
           },
           {
             "txt": "Det blir oavgjort",
             "ratt": false,
-            "kommentar": "Med ett udda k och två klasser kan det inte bli oavgjort."
+            "kommentar": "Vid k = 1 har bara den allra närmaste kunden rösträtt. Här är P3 ensam närmast."
           },
           {
             "txt": "Det går inte att avgöra utan fler punkter",
             "ratt": false,
-            "kommentar": "De givna punkterna räcker för att avgöra klassen."
+            "kommentar": "P3 ligger närmare än alla andra kunder i diagrammet. Det är allt du behöver veta vid k = 1."
           }
         ],
         "visaAlternativ": true,
@@ -80108,7 +80110,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vad blir klassen för den nya kunden med k = 3?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P3 (stannar kvar, 1), P4 (slutar, 4), P1 (stannar kvar, 16).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stannar kvar.</p><ul><li><strong>Stannar kvar:</strong> Två av de tre närmaste grannarna hör till klassen ”stannar kvar”.</li><li><strong>Slutar:</strong> Bara en av de tre närmaste grannarna hör till klassen ”slutar”.</li><li><strong>Det blir oavgjort:</strong> Med ett udda k och två klasser kan det inte bli oavgjort.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De givna punkterna räcker för att avgöra klassen.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P3 (stannar kvar, 1), P4 (slutar, 4), P1 (stannar kvar, 16).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Stannar kvar.</p><ul><li><strong>Stannar kvar:</strong> Två av de tre närmaste grannarna hör till klassen ”stannar kvar”.</li><li><strong>Slutar:</strong> P4 är den enda som slutar bland P3, P4 och P1. Varje kund ger en röst oavsett avstånd.</li><li><strong>Det blir oavgjort:</strong> Efter P3 och P4 står det lika. P1 ger den tredje rösten.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> Fem kunder har känd klass. Vid k = 3 använder du bara P3, P4 och P1.</li></ul></div>",
         "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
         "alternativ": [
           {
@@ -80119,17 +80121,17 @@ window.BANKAI = [
           {
             "txt": "Slutar",
             "ratt": false,
-            "kommentar": "Bara en av de tre närmaste grannarna hör till klassen ”slutar”."
+            "kommentar": "P4 är den enda som slutar bland P3, P4 och P1. Varje kund ger en röst oavsett avstånd."
           },
           {
             "txt": "Det blir oavgjort",
             "ratt": false,
-            "kommentar": "Med ett udda k och två klasser kan det inte bli oavgjort."
+            "kommentar": "Efter P3 och P4 står det lika. P1 ger den tredje rösten."
           },
           {
             "txt": "Det går inte att avgöra utan fler punkter",
             "ratt": false,
-            "kommentar": "De givna punkterna räcker för att avgöra klassen."
+            "kommentar": "Fem kunder har känd klass. Vid k = 3 använder du bara P3, P4 och P1."
           }
         ],
         "visaAlternativ": true,
@@ -80400,7 +80402,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vad klassas den nya filmen som med k = 1?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den närmaste grannen</p><p>Avstånd i kvadrat: P7 (romantik, 2).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Romantik.</p><ul><li><strong>Romantik:</strong> Den närmaste grannen hör till klassen ”romantik”.</li><li><strong>Action:</strong> Den närmaste grannen, P7, hör till klassen ”romantik”.</li><li><strong>Det blir oavgjort:</strong> Med ett udda k och två klasser kan det inte bli oavgjort.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De givna punkterna räcker för att avgöra klassen.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den närmaste grannen</p><p>Avstånd i kvadrat: P7 (romantik, 2).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Romantik.</p><ul><li><strong>Romantik:</strong> Den närmaste grannen hör till klassen ”romantik”.</li><li><strong>Action:</strong> P4 är en actionfilm med avståndet √5. Jämför med P7 som ligger på avståndet √2.</li><li><strong>Det blir oavgjort:</strong> P7 ligger ensam närmast. Vid k = 1 kan ingen annan film rösta.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> Du behöver bara identifiera den närmaste filmen. Avståndet till P7 är mindre än till någon annan film.</li></ul></div>",
         "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
         "alternativ": [
           {
@@ -80411,17 +80413,17 @@ window.BANKAI = [
           {
             "txt": "Action",
             "ratt": false,
-            "kommentar": "Den närmaste grannen, P7, hör till klassen ”romantik”."
+            "kommentar": "P4 är en actionfilm med avståndet √5. Jämför med P7 som ligger på avståndet √2."
           },
           {
             "txt": "Det blir oavgjort",
             "ratt": false,
-            "kommentar": "Med ett udda k och två klasser kan det inte bli oavgjort."
+            "kommentar": "P7 ligger ensam närmast. Vid k = 1 kan ingen annan film rösta."
           },
           {
             "txt": "Det går inte att avgöra utan fler punkter",
             "ratt": false,
-            "kommentar": "De givna punkterna räcker för att avgöra klassen."
+            "kommentar": "Du behöver bara identifiera den närmaste filmen. Avståndet till P7 är mindre än till någon annan film."
           }
         ],
         "visaAlternativ": true,
@@ -80442,7 +80444,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vad klassas den nya filmen som med k = 3?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P7 (romantik, 2), P4 (action, 5), P3 (action, 9).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Action.</p><ul><li><strong>Action:</strong> Två av de tre närmaste grannarna hör till klassen ”action”.</li><li><strong>Romantik:</strong> Bara en av de tre närmaste grannarna hör till klassen ”romantik”.</li><li><strong>Det blir oavgjort:</strong> Med ett udda k och två klasser kan det inte bli oavgjort.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De givna punkterna räcker för att avgöra klassen.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P7 (romantik, 2), P4 (action, 5), P3 (action, 9).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Action.</p><ul><li><strong>Action:</strong> Två av de tre närmaste grannarna hör till klassen ”action”.</li><li><strong>Romantik:</strong> P7 ligger närmast, men vid k = 3 väger rösten från P7 lika mycket som rösterna från P4 och P3 var för sig.</li><li><strong>Det blir oavgjort:</strong> P7 och P4 tillhör olika klasser. Kom ihåg att också räkna rösten från P3.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De tre kortaste avstånden går till P7, P4 och P3. Alla tre filmerna har redan en genre.</li></ul></div>",
         "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
         "alternativ": [
           {
@@ -80453,17 +80455,17 @@ window.BANKAI = [
           {
             "txt": "Romantik",
             "ratt": false,
-            "kommentar": "Bara en av de tre närmaste grannarna hör till klassen ”romantik”."
+            "kommentar": "P7 ligger närmast, men vid k = 3 väger rösten från P7 lika mycket som rösterna från P4 och P3 var för sig."
           },
           {
             "txt": "Det blir oavgjort",
             "ratt": false,
-            "kommentar": "Med ett udda k och två klasser kan det inte bli oavgjort."
+            "kommentar": "P7 och P4 tillhör olika klasser. Kom ihåg att också räkna rösten från P3."
           },
           {
             "txt": "Det går inte att avgöra utan fler punkter",
             "ratt": false,
-            "kommentar": "De givna punkterna räcker för att avgöra klassen."
+            "kommentar": "De tre kortaste avstånden går till P7, P4 och P3. Alla tre filmerna har redan en genre."
           }
         ],
         "visaAlternativ": true,
@@ -80558,7 +80560,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vad klassas den nya svampen som med k = 3?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P5 (giftig, 1), P4 (ätlig, 2), P3 (ätlig, 4).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ätlig.</p><ul><li><strong>Ätlig:</strong> Två av de tre närmaste grannarna hör till klassen ”ätlig”.</li><li><strong>Giftig:</strong> Bara en av de tre närmaste grannarna hör till klassen ”giftig”.</li><li><strong>Det blir oavgjort:</strong> Med ett udda k och två klasser kan det inte bli oavgjort.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De givna punkterna räcker för att avgöra klassen.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P5 (giftig, 1), P4 (ätlig, 2), P3 (ätlig, 4).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ätlig.</p><ul><li><strong>Ätlig:</strong> Två av de tre närmaste grannarna hör till klassen ”ätlig”.</li><li><strong>Giftig:</strong> P5 är giftig och ligger närmast. Modellen räknar även rösterna från P4 och P3. En sådan omröstning kan aldrig visa att en svamp är säker att äta.</li><li><strong>Det blir oavgjort:</strong> P5 och P4 röstar olika. P3 avgör vilken klass modellen väljer.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> P5, P4 och P3 har kända klasser. Det räcker för en förutsägelse, men ger ingen garanti för att svampen är säker.</li></ul></div>",
         "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
         "alternativ": [
           {
@@ -80569,17 +80571,17 @@ window.BANKAI = [
           {
             "txt": "Giftig",
             "ratt": false,
-            "kommentar": "Bara en av de tre närmaste grannarna hör till klassen ”giftig”."
+            "kommentar": "P5 är giftig och ligger närmast. Modellen räknar även rösterna från P4 och P3. En sådan omröstning kan aldrig visa att en svamp är säker att äta."
           },
           {
             "txt": "Det blir oavgjort",
             "ratt": false,
-            "kommentar": "Med ett udda k och två klasser kan det inte bli oavgjort."
+            "kommentar": "P5 och P4 röstar olika. P3 avgör vilken klass modellen väljer."
           },
           {
             "txt": "Det går inte att avgöra utan fler punkter",
             "ratt": false,
-            "kommentar": "De givna punkterna räcker för att avgöra klassen."
+            "kommentar": "P5, P4 och P3 har kända klasser. Det räcker för en förutsägelse, men ger ingen garanti för att svampen är säker."
           }
         ],
         "visaAlternativ": true,
@@ -80738,7 +80740,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vad klassas den nya låten som med k = 3?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P4 (lugn, 2), P3 (lugn, 9), P7 (energisk, 10).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lugn.</p><ul><li><strong>Lugn:</strong> Två av de tre närmaste grannarna hör till klassen ”lugn”.</li><li><strong>Energisk:</strong> Bara en av de tre närmaste grannarna hör till klassen ”energisk”.</li><li><strong>Det blir oavgjort:</strong> Med ett udda k och två klasser kan det inte bli oavgjort.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De givna punkterna räcker för att avgöra klassen.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P4 (lugn, 2), P3 (lugn, 9), P7 (energisk, 10).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lugn.</p><ul><li><strong>Lugn:</strong> Två av de tre närmaste grannarna hör till klassen ”lugn”.</li><li><strong>Energisk:</strong> P7 är energisk men står bara för en av tre röster. Vilken klass har P4 och P3?</li><li><strong>Det blir oavgjort:</strong> P4 och P3 röstar redan på samma klass. P7 har bara en röst.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De tre kortaste kvadrerade avstånden är 2, 9 och 10. Läs av klasserna för de tre låtarna.</li></ul></div>",
         "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
         "alternativ": [
           {
@@ -80749,17 +80751,17 @@ window.BANKAI = [
           {
             "txt": "Energisk",
             "ratt": false,
-            "kommentar": "Bara en av de tre närmaste grannarna hör till klassen ”energisk”."
+            "kommentar": "P7 är energisk men står bara för en av tre röster. Vilken klass har P4 och P3?"
           },
           {
             "txt": "Det blir oavgjort",
             "ratt": false,
-            "kommentar": "Med ett udda k och två klasser kan det inte bli oavgjort."
+            "kommentar": "P4 och P3 röstar redan på samma klass. P7 har bara en röst."
           },
           {
             "txt": "Det går inte att avgöra utan fler punkter",
             "ratt": false,
-            "kommentar": "De givna punkterna räcker för att avgöra klassen."
+            "kommentar": "De tre kortaste kvadrerade avstånden är 2, 9 och 10. Läs av klasserna för de tre låtarna."
           }
         ],
         "visaAlternativ": true,
@@ -80898,7 +80900,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Vad klassas det nya mejlet som med k = 3?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P8 (spam, 1), P5 (spam, 2), P7 (spam, 8).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spam.</p><ul><li><strong>Spam:</strong> Alla tre närmaste grannarna hör till klassen ”spam”.</li><li><strong>Inte spam:</strong> Ingen av de tre närmaste grannarna hör till klassen ”inte spam”.</li><li><strong>Det blir oavgjort:</strong> Med ett udda k och två klasser kan det inte bli oavgjort.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> De givna punkterna räcker för att avgöra klassen.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De 3 närmaste grannarna</p><p>Avstånd i kvadrat: P8 (spam, 1), P5 (spam, 2), P7 (spam, 8).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Spam.</p><ul><li><strong>Spam:</strong> Alla tre närmaste grannarna hör till klassen ”spam”.</li><li><strong>Inte spam:</strong> Ingen av de tre närmaste grannarna hör till klassen ”inte spam”.</li><li><strong>Det blir oavgjort:</strong> Alla tre grannarna har samma markering i diagrammet. Rösterna fördelas alltså 3–0.</li><li><strong>Det går inte att avgöra utan fler punkter:</strong> Både antalet länkar och antalet utropstecken är kända. De räcker för att hitta de tre närmaste mejlen i diagrammet.</li></ul></div>",
         "ledtrad": "<p>Jämför avstånden i kvadrat och räkna klasserna bland de närmaste.</p>",
         "alternativ": [
           {
@@ -80914,12 +80916,12 @@ window.BANKAI = [
           {
             "txt": "Det blir oavgjort",
             "ratt": false,
-            "kommentar": "Med ett udda k och två klasser kan det inte bli oavgjort."
+            "kommentar": "Alla tre grannarna har samma markering i diagrammet. Rösterna fördelas alltså 3–0."
           },
           {
             "txt": "Det går inte att avgöra utan fler punkter",
             "ratt": false,
-            "kommentar": "De givna punkterna räcker för att avgöra klassen."
+            "kommentar": "Både antalet länkar och antalet utropstecken är kända. De räcker för att hitta de tre närmaste mejlen i diagrammet."
           }
         ],
         "visaAlternativ": true,
@@ -83074,7 +83076,7 @@ window.BANKAI = [
       },
       {
         "fraga": "<p>Under träningen ändrades bias från −6 till −4, alltså en ökning med 2. Hur ändrades z?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">z ändras lika mycket som bias</p><p>Bias läggs till direkt, så z ökar med lika mycket som bias, från −1 till 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> z ökade med 2.</p><ul><li><strong>z ökade med 2:</strong> z gick från −1 till 1.</li><li><strong>z ökade med 4:</strong> z gick från −1 till 1, det är en ökning med 2.</li><li><strong>z minskade med 2:</strong> Ett större bias gör z större.</li><li><strong>z ändrades inte:</strong> z gick från −1 till 1.</li></ul></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">z ändras lika mycket som bias</p><p>Bias läggs till direkt, så z ökar med lika mycket som bias, från −1 till 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> z ökade med 2.</p><ul><li><strong>z ökade med 2:</strong> z gick från −1 till 1.</li><li><strong>z ökade med 4:</strong> Talet 4 anger hur långt det nya värdet −4 ligger från noll. Förändringen räknar du från −6.</li><li><strong>z minskade med 2:</strong> På tallinjen ligger −4 till höger om −6. När du lägger till −4 drar du alltså bort mindre än förut.</li><li><strong>z ändrades inte:</strong> Produkterna av vikter och indata är oförändrade, men i z ingår också termen b.</li></ul></div>",
         "ledtrad": "<p>Vikterna och indata är oförändrade. Vilken term i uttrycket för z ändras?</p>",
         "alternativ": [
           {
@@ -83085,17 +83087,17 @@ window.BANKAI = [
           {
             "txt": "z ökade med 4",
             "ratt": false,
-            "kommentar": "z gick från −1 till 1, det är en ökning med 2."
+            "kommentar": "Talet 4 anger hur långt det nya värdet −4 ligger från noll. Förändringen räknar du från −6."
           },
           {
             "txt": "z minskade med 2",
             "ratt": false,
-            "kommentar": "Ett större bias gör z större."
+            "kommentar": "På tallinjen ligger −4 till höger om −6. När du lägger till −4 drar du alltså bort mindre än förut."
           },
           {
             "txt": "z ändrades inte",
             "ratt": false,
-            "kommentar": "z gick från −1 till 1."
+            "kommentar": "Produkterna av vikter och indata är oförändrade, men i z ingår också termen b."
           }
         ],
         "visaAlternativ": true,

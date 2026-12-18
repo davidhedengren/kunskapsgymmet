@@ -44067,14 +44067,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>En trafikskola tar en fast avgift på 1 800 kr och 620 kr per körlektion.</p><p>a) Skriv kostnadsfunktionen \\(K(x)\\), där \\(x\\) är antalet körlektioner.<br>b) Sara har betalat 9 240 kr totalt. Hur många lektioner har hon tagit?<br>c) Vad betyder funktionens k- och m-värde?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong></p><div class=\"facit-matte\">\\[K(x)=620x+1800\\].</div></div></li><li><div class=\"facit-matte\">\\[620x+1800=9240\\Rightarrow x=12\\].</div></li><li><p>k=620 är pris per lektion och m=1800 är fast avgift.</p></li></ol></div></div>",
+    "t": "<p>En trafikskola tar 1 800 kr i fast avgift och 620 kr per körlektion.</p><p>a) Skriv en formel för priset y kr för x körlektioner.</p><p>b) Sara betalade totalt 9 240 kr. Hur många körlektioner tog hon?</p><p>c) Vad betyder k och m för priset på trafikskolan?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för x körlektioner</p><div class=\"facit-matte\">\\[620\\cdot x=620x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[y=620x+1800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=620x+1800\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som gick till lektionerna</p><div class=\"facit-matte\">\\[9240-1800=7440\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Antalet lektioner</p><div class=\"facit-matte\">\\[x=7440/620=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 körlektioner.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=620x+1800\\]</div></li><li><p class=\"facit-rubrik\">Priset för en lektion till</p><p>Priset ökar med 620 kr. Avgiften på 1 800 kr är densamma oavsett antalet lektioner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> k är priset per lektion och m är den fasta avgiften.</p></div></div></div></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "K(x)=620x+1800",
+      "y=620*x+1800",
       12,
       null
     ],
@@ -44096,11 +44096,11 @@ window.BANKMA1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "a) kostnadsfunktion",
-      "b) lektioner",
-      "c) tolkning av k och m"
+      "a",
+      "b",
+      "c"
     ],
-    "ledtrad": "<p>Vilken kostnad finns även vid 0 lektioner, och hur mycket tillkommer för varje lektion? I b) sätter du kostnadsfunktionen lika med 9 240.</p>",
+    "ledtrad": "<p>Vilket belopp betalar du bara en gång?</p>",
     "traningsniva": 2,
     "arbetsinsats": 3,
     "spel": true,
@@ -44108,38 +44108,45 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En trafikskola tar en fast avgift på 1 800 kr och 620 kr per körlektion.</p><p>Skriv kostnadsfunktionen \\(K(x)\\), där \\(x\\) är antalet körlektioner.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den fasta avgiften är 1 800 kr och varje lektion kostar 620 kr.</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[K(x)=620x+1800\\].</div></div></li></ol></div>",
+        "t": "<p>En trafikskola tar 1 800 kr i fast avgift och 620 kr per körlektion.</p><p>Skriv en formel för priset y kr för x körlektioner.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för x körlektioner</p><div class=\"facit-matte\">\\[620\\cdot x=620x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till den fasta avgiften</p><div class=\"facit-matte\">\\[y=620x+1800\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=620x+1800\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilken kostnad finns även vid 0 lektioner, och hur mycket tillkommer för varje lektion? I b) sätter du kostnadsfunktionen lika med 9 240.</p>",
+        "ledtrad": "<p>Vilket belopp betalar du bara en gång?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En trafikskola tar en fast avgift på 1 800 kr och 620 kr per körlektion.</p><p>Sara har betalat 9 240 kr totalt. Hur många lektioner har hon tagit?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt totalpriset till 9 240 kr:</p><div class=\"facit-matte\">\\[620x+1800=9240\\].</div></div></li><li><div class=\"facit-matte\">\\[620x=7440\\Rightarrow x=12\\].</div></li><li><p>Eleven har tagit 12 lektioner.</p></li></ol></div>",
+        "t": "<p>En trafikskola tar 1 800 kr i fast avgift och 620 kr per körlektion.</p><p>Sara betalade totalt 9 240 kr. Hur många körlektioner tog hon?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det som gick till lektionerna</p><div class=\"facit-matte\">\\[9240-1800=7440\\ \\mathrm{kr}\\]</div></li><li><p class=\"facit-rubrik\">Antalet lektioner</p><div class=\"facit-matte\">\\[x=7440/620=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 körlektioner.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilken kostnad finns även vid 0 lektioner, och hur mycket tillkommer för varje lektion? I b) sätter du kostnadsfunktionen lika med 9 240.</p>",
+        "ledtrad": "<p>Dra först bort den fasta avgiften.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>En trafikskola tar en fast avgift på 1 800 kr och 620 kr per körlektion.</p><p>Vad betyder funktionens k- och m-värde?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I \\(K(x)=620x+1800\\) är \\(k=620\\) priset per körlektion och \\(m=1800\\) den fasta avgiften.</p></li></ol></div>",
+        "t": "<p>En trafikskola tar 1 800 kr i fast avgift och 620 kr per körlektion.</p><p>Priset för x lektioner är \\(y=620x+1800\\) kr. Vad betyder k och m för priset på trafikskolan?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=620x+1800\\]</div></li><li><p class=\"facit-rubrik\">Priset för en lektion till</p><p>Priset ökar med 620 kr. Avgiften på 1 800 kr är densamma oavsett antalet lektioner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> k är priset per lektion och m är den fasta avgiften.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vilken kostnad finns även vid 0 lektioner, och hur mycket tillkommer för varje lektion? I b) sätter du kostnadsfunktionen lika med 9 240.</p>",
+        "ledtrad": "<p>Jämför priset för två och tre lektioner. Vad ändras?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
-    ]
+    ],
+    "spelIntro": "<p>En trafikskola tar 1 800 kr i fast avgift och 620 kr per körlektion.</p>",
+    "svarEnhet": [
+      null,
+      "lektioner",
+      null
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.30",
@@ -44195,8 +44202,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En hyrbil kostar 420 kr per dygn och då ingår 120 km. Extra körning kostar 2,80 kr/km.</p><p>a) Skriv kostnaden \\(K(x)\\) för körsträckan \\(x\\) km som en styckvis funktion.<br>b) Ange en rimlig definitionsmängd om högst 600 km får köras under dygnet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De första 120 km ingår i dygnspriset, så kostnaden är 420 kr till och med 120 km.</p></li><li><p>Därefter betalas 2,80 kr för varje kilometer utöver 120.</p></li><li><p>\\[K(x)=\\begin{cases}420,&amp;0\\le x\\le120,\\\\420+2{,}80(x-120),&amp;120&lt;x\\le600.\\end{cases}\\]</p></li><li><p>En rimlig definitionsmängd är \\(0\\le x\\le600\\), eftersom \\(x\\) beskriver körsträckan under dygnet.</p></li></ol></div></div>",
+    "t": "<p>Du hyr en bil i ett dygn för 420 kr. I priset ingår 120 km. Varje kilometer därutöver kostar 2,80 kr.</p><p>a) Skriv en formel för priset y kr när du kör högst 120 km och en när du kör längre. Låt x vara antalet kilometer du kör.</p><p>b) Du får köra högst 600 km under dygnet. Vilka värden kan x ha?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De första 120 km ingår</p><div class=\"facit-matte\">\\[y=420\\]</div></li><li><p class=\"facit-rubrik\">Om du kör mer än 120 km</p><p>Du betalar extra för \\(x-120\\) km.</p><div class=\"facit-matte\">\\[y=420+2{,}80(x-120)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Upp till 120 km är \\(y=420\\). För längre sträckor är \\(y=420+2{,}80(x-120)\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränser för körsträckan</p><p>Du kan låta bilen stå eller köra upp till 600 km. Båda gränserna ingår.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le x\\le 600\\).</p></div></div></div></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -44218,7 +44225,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Vilken del av kostnaden gäller innan gränsen 120 km passeras? För sträckor över 120 km: hur många kilometer är faktiskt avgiftsbelagda?</p>",
+    "ledtrad": "<p>Hur många kilometer betalar du extra för om du kör 150 km?</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
@@ -44228,35 +44235,37 @@ window.BANKMA1 = [
       null
     ],
     "svarEtiketter": [
-      "a) resonemang",
-      "b) resonemang"
+      "a",
+      "b"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En hyrbil kostar 420 kr per dygn och då ingår 120 km. Extra körning kostar 2,80 kr/km.</p><p>Skriv kostnaden \\(K(x)\\) för körsträckan \\(x\\) km som en styckvis funktion.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De första 120 km ingår i dygnspriset.</p></li><li><p>Därför är kostnaden 420 kr för \\(0\\le x\\le120\\).</p></li><li><p>För längre körsträcka betalas 2,80 kr per kilometer utöver 120:</p></li><li><p>\\[K(x)=\\begin{cases}420,&amp;0\\le x\\le120,\\\\420+2{,}80(x-120),&amp;120&lt;x\\le600.\\end{cases}\\]</p></li></ol></div>",
+        "t": "<p>Du hyr en bil i ett dygn för 420 kr. I priset ingår 120 km. Varje kilometer därutöver kostar 2,80 kr.</p><p>Skriv en formel för priset y kr när du kör högst 120 km och en när du kör längre. Låt x vara antalet kilometer du kör.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De första 120 km ingår</p><div class=\"facit-matte\">\\[y=420\\]</div></li><li><p class=\"facit-rubrik\">Om du kör mer än 120 km</p><p>Du betalar extra för \\(x-120\\) km.</p><div class=\"facit-matte\">\\[y=420+2{,}80(x-120)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Upp till 120 km är \\(y=420\\). För längre sträckor är \\(y=420+2{,}80(x-120)\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vilken del av kostnaden gäller innan gränsen 120 km passeras? För sträckor över 120 km: hur många kilometer är faktiskt avgiftsbelagda?</p>",
+        "ledtrad": "<p>Hur många kilometer betalar du extra för om du kör 150 km?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En hyrbil kostar 420 kr per dygn och då ingår 120 km. Extra körning kostar 2,80 kr/km.</p><p>Ange en rimlig definitionsmängd om högst 600 km får köras under dygnet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En körsträcka kan inte vara negativ och högst 600 km får köras.</p></li><li><p>En rimlig definitionsmängd är därför \\(0\\le x\\le600\\).</p></li></ol></div>",
+        "t": "<p>Du hyr en bil i ett dygn för 420 kr. I priset ingår 120 km. Varje kilometer därutöver kostar 2,80 kr.</p><p>x är antalet kilometer du kör. Du får köra högst 600 km under dygnet. Vilka värden kan x ha?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gränser för körsträckan</p><p>Du kan låta bilen stå eller köra upp till 600 km. Båda gränserna ingår.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le x\\le 600\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vilken del av kostnaden gäller innan gränsen 120 km passeras? För sträckor över 120 km: hur många kilometer är faktiskt avgiftsbelagda?</p>",
+        "ledtrad": "<p>Tänk på både den kortaste och den längsta tillåtna sträckan.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "spelIntro": "<p>Du hyr en bil i ett dygn för 420 kr. I priset ingår 120 km. Varje kilometer därutöver kostar 2,80 kr.</p>",
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.32",
@@ -46216,8 +46225,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En tank innehåller 600 liter vatten. Under de första 4 minuterna rinner \\(r\\) liter per minut ut. Därefter halveras utflödet. Efter totalt 10 minuter finns 320 liter kvar.</p><p>a) Bestäm \\(r\\).<br>b) Beskriv vattenmängden \\(V(t)\\) med två formler, en för varje del av intervallet \\(0\\le t\\le10\\).<br>c) Gör en tabell för \\(t=0,4,10\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Under de första 4 minuterna försvinner \\(4r\\) liter.</p></li><li><p>Under de följande 6 minuterna är hastigheten \\(r/2\\), så då försvinner \\(6\\cdot r/2=3r\\) liter.</p></li><li><p>Totalt har \\(600-320=280\\) liter runnit ut:</p><div class=\"facit-matte\">\\[4r+3r=280\\Rightarrow r=40\\].</div></li><li><p>Under de första 4 minuterna är</p></li><li><p>\\(V(t)=600-40t\\), för \\(0\\le t\\le4\\).</p></li><li><p>Efter 4 minuter återstår 440 liter.</p></li><li><p>Därefter blir</p></li><li><p>\\(V(t)=440-20(t-4)=520-20t\\), för \\(4&lt;t\\le10\\).</p></li></ol><table class=\"data\"><tbody><tr><th>t</th><th>0</th><th>4</th><th>10</th></tr><tr><th>V(t)</th><td>600</td><td>440</td><td>320</td></tr></tbody></table><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(r=40\\) liter per minut.</strong> Båda uttrycken ger 440 liter vid övergången \\(t=4\\).</p></li></ol></div>",
+    "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>a) Hur många liter rinner ut per minut under de första 4 minuterna?</p><p>b) Skriv två formler för hur många liter y som finns kvar efter x minuter. En ska gälla de första 4 minuterna och en de följande 6 minuterna.</p><p>c) Gör en tabell som visar hur många liter y som finns kvar efter 0, 4 och 10 minuter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet som har runnit ut</p><div class=\"facit-matte\">\\[600-320=280\\ \\mathrm{liter}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till minuter med den högre takten</p><div class=\"facit-matte\">\\[4+6/2=7\\]</div><div class=\"facit-matte\">\\[280/7=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 liter per minut.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De första 4 minuterna</p><div class=\"facit-matte\">\\[y=600-40x\\]</div><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">Sedan rinner det ut 20 liter per minut</p><div class=\"facit-matte\">\\[y=440-20(x-4)\\]</div><div class=\"facit-matte\">\\[y=520-20x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=600-40x\\) under de första 4 minuterna och \\(y=520-20x\\) under de följande 6 minuterna.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter 4 minuter</p><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">x i minuter och y i liter</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>10</td></tr><tr><th scope=\"row\">y</th><td>600</td><td>440</td><td>320</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 liter, 440 liter och 320 liter.</p></div></div></div></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -46225,8 +46234,8 @@ window.BANKMA1 = [
     "rättSvar": [
       40,
       [
-        "600-40*t",
-        "520-20*t"
+        "y=600-40*x",
+        "y=520-20*x"
       ],
       [
         600,
@@ -46253,18 +46262,11 @@ window.BANKMA1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "a) r (L/min)",
-      [
-        "b) V(t), 0≤t≤4",
-        "b) V(t), 4<t≤10"
-      ],
-      [
-        "c) V(0)",
-        "c) V(4)",
-        "c) V(10)"
-      ]
+      "a",
+      "b",
+      "c"
     ],
-    "ledtrad": "<p>Hur mycket vatten har totalt försvunnit? Dela upp den mängden i de första 4 minuterna och de följande 6 minuterna.</p>",
+    "ledtrad": "<p>De sista 6 minuterna rinner lika mycket vatten ut som under 3 minuter i början.</p>",
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
@@ -46272,49 +46274,51 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En tank innehåller 600 liter vatten. Under de första 4 minuterna rinner \\(r\\) liter per minut ut. Därefter halveras utflödet. Efter totalt 10 minuter finns 320 liter kvar.</p><p>Bestäm \\(r\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Under de första 4 minuterna försvinner \\(4r\\) liter.</p></li><li><p>Under de följande 6 minuterna är flödet \\(r/2\\), så då försvinner \\(3r\\) liter.</p></li><li><p>Totalt har \\(600-320=280\\) liter runnit ut: \\(4r+3r=280\\Rightarrow r=40\\) L/min.</p></li></ol></div>",
+        "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>Hur många liter rinner ut per minut under de första 4 minuterna?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vattnet som har runnit ut</p><div class=\"facit-matte\">\\[600-320=280\\ \\mathrm{liter}\\]</div></li><li><p class=\"facit-rubrik\">Räkna om till minuter med den högre takten</p><div class=\"facit-matte\">\\[4+6/2=7\\]</div><div class=\"facit-matte\">\\[280/7=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 liter per minut.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Hur mycket vatten har totalt försvunnit? Dela upp den mängden i de första 4 minuterna och de följande 6 minuterna.</p>",
+        "ledtrad": "<p>De sista 6 minuterna rinner lika mycket vatten ut som under 3 minuter i början.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En tank innehåller 600 liter vatten. Under de första 4 minuterna rinner \\(r\\) liter per minut ut. Därefter halveras utflödet. Efter totalt 10 minuter finns 320 liter kvar.</p><p>Beskriv vattenmängden \\(V(t)\\) med två formler, en för varje del av intervallet \\(0\\le t\\le10\\).</p><p><em>Du kan använda att \\(r=40\\) liter per minut.</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För \\(0\\le t\\le4\\) är \\(V(t)=600-40t\\).</p></li><li><p>Efter 4 minuter återstår 440 liter och därefter minskar mängden med 20 L/min: \\(V(t)=440-20(t-4)=520-20t\\) för \\(4&lt;t\\le10\\).</p></li></ol></div>",
+        "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>De första 4 minuterna rinner det ut 40 liter per minut. Skriv två formler för hur många liter y som finns kvar efter x minuter. En ska gälla de första 4 minuterna och en de följande 6 minuterna.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De första 4 minuterna</p><div class=\"facit-matte\">\\[y=600-40x\\]</div><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">Sedan rinner det ut 20 liter per minut</p><div class=\"facit-matte\">\\[y=440-20(x-4)\\]</div><div class=\"facit-matte\">\\[y=520-20x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=600-40x\\) under de första 4 minuterna och \\(y=520-20x\\) under de följande 6 minuterna.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Hur mycket vatten har totalt försvunnit? Dela upp den mängden i de första 4 minuterna och de följande 6 minuterna.</p>",
+        "ledtrad": "<p>Hur mycket vatten finns kvar efter 4 minuter? Hur många minuter har sedan gått med den lägre takten?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
-          "0 ≤ t ≤ 4",
-          "4 < t ≤ 10"
+          "0 ≤ x ≤ 4",
+          "4 < x ≤ 10"
         ]
       },
       {
         "etikett": "c",
-        "t": "<p>En tank innehåller 600 liter vatten. Under de första 4 minuterna rinner \\(r\\) liter per minut ut. Därefter halveras utflödet. Efter totalt 10 minuter finns 320 liter kvar.</p><p>Gör en tabell för \\(t=0,4,10\\).</p><p><em>Du kan använda \\(V(t)=600-40t\\) för \\(0\\le t\\le4\\) och \\(V(t)=520-20t\\) för \\(4&lt;t\\le10\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Använd de två uttrycken för vattenmängden.</p></li><li><div class=\"facit-matte\">\\[V(0)=600\\],</div></li><li><p>\\(V(4)=440\\) och \\(V(10)=320\\) liter.</p></li></ol></div>",
+        "t": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p><p>De första 4 minuterna rinner det ut 40 liter per minut. Gör en tabell som visar hur många liter y som finns kvar efter 0, 4 och 10 minuter.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter 4 minuter</p><div class=\"facit-matte\">\\[600-40\\cdot4=440\\]</div></li><li><p class=\"facit-rubrik\">x i minuter och y i liter</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>10</td></tr><tr><th scope=\"row\">y</th><td>600</td><td>440</td><td>320</td></tr></tbody></table></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 600 liter, 440 liter och 320 liter.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Hur mycket vatten har totalt försvunnit? Dela upp den mängden i de första 4 minuterna och de följande 6 minuterna.</p>",
+        "ledtrad": "<p>Startmängden och slutmängden står i texten. Räkna ut mängden efter 4 minuter.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
         "svarEtiketter": [
-          "t = 0",
-          "t = 4",
-          "t = 10"
+          "x = 0",
+          "x = 4",
+          "x = 10"
         ]
       }
     ],
     "familjTidigare": [
       "Växla mellan tabell och formel"
-    ]
+    ],
+    "spelIntro": "<p>En tank innehåller 600 liter vatten. De första 4 minuterna rinner lika mycket vatten ut varje minut. Sedan rinner det ut hälften så mycket per minut. Efter 10 minuter finns 320 liter kvar.</p>",
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.71",
@@ -47307,8 +47311,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Kostnaden för ett abonnemang är \\(K(n)=59+12n\\) kronor, där \\(n\\) är antalet extra användningar.</p><p>a) Beräkna \\(K(8)\\).<br>b) Vad betyder \\(K(0)\\) i den här situationen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(K(8)=59+96=\\)<strong>155 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(K(0)=59\\), alltså <strong>den fasta kostnaden när inga extra användningar görs</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>Ett abonnemang kostar y kr i månaden. Om du använder tjänsten x extra gånger blir priset \\(y=59+12x\\).</p><p>a) Hur mycket betalar du om du använder tjänsten 8 extra gånger?</p><p>b) Vad betalar du en månad när du inte använder tjänsten någon extra gång? Förklara varför.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset vid 8 extra tillfällen</p><div class=\"facit-matte\">\\[y=59+12\\cdot8\\]</div><div class=\"facit-matte\">\\[y=59+96=155\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 155 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan extra användning är x noll</p><div class=\"facit-matte\">\\[y=59+12\\cdot0=59\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften</p><p>Du betalar månadsavgiften även utan extra användning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 59 kr. Det är den fasta avgiften.</p></div></div></div></div>",
     "familj": "Funktionsvärden från formel",
     "geogebra": false,
     "miniräknare": true,
@@ -47329,10 +47333,10 @@ window.BANKMA1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "a) K(8)",
-      "b) tolkning"
+      "a",
+      "b"
     ],
-    "ledtrad": "<p>I a sätter du \\(n=8\\). I b är \\(n=0\\), vilket visar vilken kostnad som finns även utan extra användningar.</p>",
+    "ledtrad": "<p>Ersätt x med antalet extra gånger.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -47344,21 +47348,21 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Kostnaden för ett abonnemang är \\(K(n)=59+12n\\) kronor, där \\(n\\) är antalet extra användningar.</p><p>Beräkna \\(K(8)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(K(8)=59+96=\\)<strong>155 kr</strong>.</p></li></ol></div>",
+        "t": "<p>Ett abonnemang kostar y kr i månaden. Om du använder tjänsten x extra gånger blir priset \\(y=59+12x\\).</p><p>Hur mycket betalar du om du använder tjänsten 8 extra gånger?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset vid 8 extra tillfällen</p><div class=\"facit-matte\">\\[y=59+12\\cdot8\\]</div><div class=\"facit-matte\">\\[y=59+96=155\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 155 kr.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I a sätter du \\(n=8\\). I b är \\(n=0\\), vilket visar vilken kostnad som finns även utan extra användningar.</p>",
+        "ledtrad": "<p>Ersätt x med antalet extra gånger.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Kostnaden för ett abonnemang är \\(K(n)=59+12n\\) kronor, där \\(n\\) är antalet extra användningar.</p><p>Vad betyder \\(K(0)\\) i den här situationen?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(K(0)=59\\), alltså <strong>den fasta kostnaden när inga extra användningar görs</strong>.</p></li></ol></div>",
+        "t": "<p>Ett abonnemang kostar y kr i månaden. Om du använder tjänsten x extra gånger blir priset \\(y=59+12x\\).</p><p>Vad betalar du en månad när du inte använder tjänsten någon extra gång? Förklara varför.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utan extra användning är x noll</p><div class=\"facit-matte\">\\[y=59+12\\cdot0=59\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften</p><p>Du betalar månadsavgiften även utan extra användning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 59 kr. Det är den fasta avgiften.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I a sätter du \\(n=8\\). I b är \\(n=0\\), vilket visar vilken kostnad som finns även utan extra användningar.</p>",
+        "ledtrad": "<p>Vad blir x den månaden?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2,
         "miniräknare": false
@@ -47367,7 +47371,13 @@ window.BANKMA1 = [
     "omrTidigare": "funktionsvarden",
     "familjTidigare": [
       "Beräkna funktionsvärden från formel"
-    ]
+    ],
+    "spelIntro": "<p>Ett abonnemang kostar y kr i månaden. Om du använder tjänsten x extra gånger blir priset \\(y=59+12x\\).</p>",
+    "svarEnhet": [
+      "kr",
+      null
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.94",
@@ -47873,9 +47883,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilken av funktionerna är linjär?</p>",
+    "t": "<p>Vilken formel ger en rät linje när du ritar grafen?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En linjär funktion kan skrivas \\(f(x)=kx+m\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)=5x-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=5x-2\\]</div><p>Här är k lika med 5 och m lika med −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5x-2\\).</p></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -47886,14 +47896,30 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>En linjär funktion kan skrivas på formen \\(kx+m\\). Vilket alternativ har bara en förstagradsterm och en konstantterm?</p>",
+    "ledtrad": "<p>Vilken formel kan skrivas som y = kx + m?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
     ],
-    "alternativ": [{"txt": "\\(g(x)=5\\cdot2^x\\)", "ratt": false, "kommentar": "Variabeln står i exponenten, så detta är en exponentialfunktion."}, {"txt": "\\(f(x)=5x-2\\)", "ratt": true}, {"txt": "\\(h(x)=5x^2-2\\)", "ratt": false, "kommentar": "Uttrycket innehåller x² och är därför en andragradsfunktion."}]
+    "alternativ": [
+      {
+        "txt": "\\(y=5\\cdot2^x\\)",
+        "ratt": false,
+        "kommentar": "Här är x en exponent. När x ökar med 1 fördubblas y."
+      },
+      {
+        "txt": "\\(y=5x-2\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=5x^2-2\\)",
+        "ratt": false,
+        "kommentar": "Här finns x². Grafen blir en böjd kurva."
+      }
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.107",
@@ -47906,14 +47932,14 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Vattennivån i en hamn antas minska linjärt under ett dygn. Klockan 06.00 är djupet 3,8 m och klockan 15.00 är det 2,9 m.</p><p>Låt \\(t\\) vara antal timmar efter midnatt.</p><p>a) Bestäm en linjär modell \\(D(t)\\).<br>b) När ger modellen djupet 2,5 m?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Mellan klockan 6 och 15 går 9 timmar och djupet minskar med 0,9 m.</p></li><li><p>Därför är</p></li><li><div class=\"facit-matte\">\\[k=-\\frac{0{,}9}{9}=-0{,}1\\].</div></li><li><p>Sätt in punkten \\((6;\\,3{,}8)\\):</p><div class=\"facit-matte\">\\[3{,}8=-0{,}1\\cdot6+m\\Rightarrow m=4{,}4\\].</div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[D(t)=4{,}4-0{,}1t\\].</div></div></li><li><div class=\"facit-matte\">\\[4{,}4-0{,}1t=2{,}5\\Rightarrow t=19\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(D(t)=4{,}4-0{,}1t\\), och djupet 2,5 m nås klockan 19.00.</strong></p></div></div>",
+    "t": "<p>Vattendjupet i en hamn minskar med lika mycket varje timme under ett dygn. Klockan 06.00 är djupet 3,8 m och klockan 15.00 är det 2,9 m.</p><p>a) Skriv en formel för djupet y meter när det har gått x timmar sedan midnatt.</p><p>b) Hur många timmar efter midnatt är djupet 2,5 m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen per timme</p><div class=\"facit-matte\">\\[(3{,}8-2{,}9)/9=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Djupet vid midnatt</p><div class=\"facit-matte\">\\[3{,}8+6\\cdot0{,}1=4{,}4\\]</div></li><li><p class=\"facit-rubrik\">Djupet efter x timmar</p><div class=\"facit-matte\">\\[y=4{,}4-0{,}1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4{,}4-0{,}1x\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt y lika med 2,5</p><div class=\"facit-matte\">\\[4{,}4-0{,}1x=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tiden efter midnatt</p><div class=\"facit-matte\">\\[x=1{,}9/0{,}1=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 timmar efter midnatt, alltså klockan 19.00.</p></div></div></div></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "D(t)=4.4-0.1t",
+      "y=4.4-0.1*x",
       19
     ],
     "tolerans": null,
@@ -47928,10 +47954,10 @@ window.BANKMA1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "a) modell",
-      "b) klockslag (timme)"
+      "a",
+      "b"
     ],
-    "ledtrad": "<p>Beräkna först förändringen i djup per timme mellan klockan 06 och 15. Använd därefter en av mätpunkterna för att bestämma startvärdet i modellen.</p>",
+    "ledtrad": "<p>Hur mycket minskar djupet på 9 timmar? Räkna sedan bakåt från klockan 06.00.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -47939,28 +47965,34 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Vattennivån i en hamn antas minska linjärt under ett dygn. Klockan 06.00 är djupet 3,8 m och klockan 15.00 är det 2,9 m.</p><p>Låt \\(t\\) vara antal timmar efter midnatt.</p><p>Bestäm en linjär modell \\(D(t)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>På 9 timmar minskar djupet med 0,9 m, så</p><div class=\"facit-matte\">\\[k=-0{,}9/9=-0{,}1\\].</div></div></li><li><p>Sätt in \\((6,3{,}8)\\): \\(3{,}8=-0{,}1\\cdot6+m\\Rightarrow m=4{,}4\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[D(t)=4{,}4-0{,}1t\\].</div></div></li></ol></div>",
+        "t": "<p>Vattendjupet i en hamn minskar med lika mycket varje timme under ett dygn. Klockan 06.00 är djupet 3,8 m och klockan 15.00 är det 2,9 m.</p><p>Skriv en formel för djupet y meter när det har gått x timmar sedan midnatt.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskningen per timme</p><div class=\"facit-matte\">\\[(3{,}8-2{,}9)/9=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Djupet vid midnatt</p><div class=\"facit-matte\">\\[3{,}8+6\\cdot0{,}1=4{,}4\\]</div></li><li><p class=\"facit-rubrik\">Djupet efter x timmar</p><div class=\"facit-matte\">\\[y=4{,}4-0{,}1x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4{,}4-0{,}1x\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Beräkna först förändringen i djup per timme mellan klockan 06 och 15. Använd därefter en av mätpunkterna för att bestämma startvärdet i modellen.</p>",
+        "ledtrad": "<p>Hur mycket minskar djupet på 9 timmar? Räkna sedan bakåt från klockan 06.00.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Vattennivån i en hamn antas minska linjärt under ett dygn. Klockan 06.00 är djupet 3,8 m och klockan 15.00 är det 2,9 m.</p><p>Låt \\(t\\) vara antal timmar efter midnatt.</p><p>När ger modellen djupet 2,5 m?</p><p><em>Du kan använda modellen \\(D(t)=4{,}4-0{,}1t\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Använd modellen</p><div class=\"facit-matte\">\\[D(t)=4{,}4-0{,}1t\\].</div></div></li><li><div class=\"facit-matte\">\\[4{,}4-0{,}1t=2{,}5\\Rightarrow t=19\\].</div></li><li><p>Det motsvarar klockan 19.00.</p></li></ol></div>",
+        "t": "<p>Vattendjupet i en hamn minskar med lika mycket varje timme under ett dygn. Klockan 06.00 är djupet 3,8 m och klockan 15.00 är det 2,9 m.</p><p>Djupet y meter efter x timmar är \\(y=4{,}4-0{,}1x\\). Hur många timmar efter midnatt är djupet 2,5 m?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt y lika med 2,5</p><div class=\"facit-matte\">\\[4{,}4-0{,}1x=2{,}5\\]</div></li><li><p class=\"facit-rubrik\">Tiden efter midnatt</p><div class=\"facit-matte\">\\[x=1{,}9/0{,}1=19\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 timmar efter midnatt, alltså klockan 19.00.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Beräkna först förändringen i djup per timme mellan klockan 06 och 15. Använd därefter en av mätpunkterna för att bestämma startvärdet i modellen.</p>",
+        "ledtrad": "<p>Hur lång tid tar det att gå från 2,9 m till 2,5 m?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "spelIntro": "<p>Vattendjupet i en hamn minskar med lika mycket varje timme under ett dygn. Klockan 06.00 är djupet 3,8 m och klockan 15.00 är det 2,9 m.</p>",
+    "svarEnhet": [
+      null,
+      "h"
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.108",
@@ -48074,25 +48106,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Kostnaden för att hyra en maskin beskrivs av \\(K(t)=275t+650\\), där \\(K\\) är kostnaden i kronor och \\(t\\) är antal timmar.</p><p>Hur stor är den fasta avgiften?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet är funktionens värde när x = 0</p><div class=\"facit-matte\">\\[K(0)=275\\cdot0+650=650\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 650 kr</p></div>",
+    "t": "<p>Du hyr en maskin i x timmar. Priset y kr ges av \\(y=275x+650\\). Hur stor är den fasta avgiften?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den fasta delen av priset</p><p>Timpriset 275 kr multipliceras med x. Beloppet 650 kr läggs till en gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 650 kr.</p></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "numeriskt",
-    "rättSvar": "650",
+    "rättSvar": 650,
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "modellering"
     ],
-    "ledtrad": "<p>Den fasta avgiften är kostnaden när \\(t=0\\). Vilken term finns kvar då?</p>",
+    "ledtrad": "<p>Vilken del av priset är densamma oavsett hur länge du hyr maskinen?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "svarFormat": "numeriskt",
+    "svarEnhet": "kr",
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.111",
@@ -48246,16 +48281,16 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En klass hyr lokal och DJ för totalt 2 400 kr och säljer biljetter för 60 kr.</p><p>a) Hur stor blir vinsten om klassen säljer 80 biljetter?<br>b) Skriv vinstfunktionen \\(V(x)\\).<br>c) Hur många biljetter måste klassen minst sälja för att gå med vinst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(60\\cdot80-2400=\\)<strong>2400 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(V(x)=60x-2400\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(60x-2400&gt;0\\Rightarrow x&gt;40\\).</p></li></ol><p class=\"facit-svar\"><strong>Minst 41 biljetter.</strong></p></div></div></div></div>",
+    "t": "<p>En klass betalar 2 400 kr för lokal och DJ till ett disco. Biljetterna kostar 60 kr styck.</p><p>a) Hur stor blir vinsten om klassen säljer 80 biljetter?</p><p>b) Skriv en formel för vinsten y kr om klassen säljer x biljetter.</p><p>c) Hur många biljetter måste klassen minst sälja för att gå med vinst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pengar från 80 biljetter</p><div class=\"facit-matte\">\\[80\\cdot60=4800\\]</div></li><li><p class=\"facit-rubrik\">Vinsten i kronor</p><div class=\"facit-matte\">\\[4800-2400=2400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 400 kr.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Biljettintäkterna i kronor</p><div class=\"facit-matte\">\\[60\\cdot x=60x\\]</div></li><li><p class=\"facit-rubrik\">Dra bort utgifterna</p><div class=\"facit-matte\">\\[y=60x-2400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=60x-2400\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Så många biljetter täcker kostnaden</p><div class=\"facit-matte\">\\[2400/60=40\\]</div></li><li><p class=\"facit-rubrik\">Första biljetten som ger vinst</p><p>Vid 40 biljetter är vinsten noll. Det behövs en till.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 biljetter.</p></div></div></div></div>",
     "familj": "Linjära funktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "2400",
-      "V(x)=60x-2400",
-      "41"
+      2400,
+      "y=60*x-2400",
+      41
     ],
     "tolerans": null,
     "självrättning": true,
@@ -48263,7 +48298,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Vinsten är intäkter minus den fasta kostnaden. I c) ska vinsten vara större än 0, och antalet biljetter måste vara ett heltal.</p>",
+    "ledtrad": "<p>Dra bort kostnaden för lokal och DJ från biljettintäkterna.</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": true,
@@ -48271,38 +48306,55 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En klass hyr lokal och DJ för totalt 2 400 kr och säljer biljetter för 60 kr.</p><p>Hur stor blir vinsten om klassen säljer 80 biljetter?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(60\\cdot80-2400=\\)<strong>2400 kr</strong>.</p></li></ol></div>",
+        "t": "<p>En klass betalar 2 400 kr för lokal och DJ till ett disco. Biljetterna kostar 60 kr styck.</p><p>Hur stor blir vinsten om klassen säljer 80 biljetter?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pengar från 80 biljetter</p><div class=\"facit-matte\">\\[80\\cdot60=4800\\]</div></li><li><p class=\"facit-rubrik\">Vinsten i kronor</p><div class=\"facit-matte\">\\[4800-2400=2400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 400 kr.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vinsten är intäkter minus den fasta kostnaden. I c) ska vinsten vara större än 0, och antalet biljetter måste vara ett heltal.</p>",
+        "ledtrad": "<p>Dra bort kostnaden för lokal och DJ från biljettintäkterna.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En klass hyr lokal och DJ för totalt 2 400 kr och säljer biljetter för 60 kr.</p><p>Skriv vinstfunktionen \\(V(x)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>\\(V(x)=60x-2400\\)</strong>.</p></li></ol></div>",
+        "t": "<p>En klass betalar 2 400 kr för lokal och DJ till ett disco. Biljetterna kostar 60 kr styck.</p><p>Skriv en formel för vinsten y kr om klassen säljer x biljetter.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Biljettintäkterna i kronor</p><div class=\"facit-matte\">\\[60\\cdot x=60x\\]</div></li><li><p class=\"facit-rubrik\">Dra bort utgifterna</p><div class=\"facit-matte\">\\[y=60x-2400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=60x-2400\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vinsten är intäkter minus den fasta kostnaden. I c) ska vinsten vara större än 0, och antalet biljetter måste vara ett heltal.</p>",
+        "ledtrad": "<p>Hur mycket får klassen in på x biljetter?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>En klass hyr lokal och DJ för totalt 2 400 kr och säljer biljetter för 60 kr.</p><p>Hur många biljetter måste klassen minst sälja för att gå med vinst?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(60x-2400&gt;0\\Rightarrow x&gt;40\\).</p></li></ol><p class=\"facit-svar\"><strong>Minst 41 biljetter.</strong></p></div>",
+        "t": "<p>En klass betalar 2 400 kr för lokal och DJ till ett disco. Biljetterna kostar 60 kr styck.</p><p>Hur många biljetter måste klassen minst sälja för att gå med vinst?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Så många biljetter täcker kostnaden</p><div class=\"facit-matte\">\\[2400/60=40\\]</div></li><li><p class=\"facit-rubrik\">Första biljetten som ger vinst</p><p>Vid 40 biljetter är vinsten noll. Det behövs en till.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 41 biljetter.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Vinsten är intäkter minus den fasta kostnaden. I c) ska vinsten vara större än 0, och antalet biljetter måste vara ett heltal.</p>",
+        "ledtrad": "<p>Hur många biljetter täcker precis utgifterna?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka linjära funktioner från graf och formel"
-    ]
+    ],
+    "spelIntro": "<p>En klass betalar 2 400 kr för lokal och DJ till ett disco. Biljetterna kostar 60 kr styck.</p>",
+    "svarFormat": [
+      "numeriskt",
+      "uttryck",
+      "heltal"
+    ],
+    "svarEnhet": [
+      "kr",
+      null,
+      "biljetter"
+    ],
+    "svarEtiketter": [
+      "a",
+      "b",
+      "c"
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.114",
@@ -48346,14 +48398,14 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Vattenmängden i en tank minskar linjärt. Efter 2 minuter finns 84 liter och efter 7 minuter finns 54 liter.</p><p>a) Bestäm en modell \\(V(t)\\).<br>b) När återstår hälften av vattenmängden som fanns vid \\(t=0\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Förändringen är \\(54-84=-30\\) liter på \\(7-2=5\\) minuter:</p><div class=\"facit-matte\">\\[k=\\frac{-30}{5}=-6\\].</div></li><li><p>Sätt in \\((2,84)\\): \\(84=-6\\cdot2+m\\Rightarrow m=96\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[V(t)=96-6t\\].</div></div></li><li><p>Hälften av startmängden är 48 liter.</p></li><li><div class=\"facit-matte\">\\[96-6t=48\\Rightarrow t=8\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(V(t)=96-6t\\), och hälften återstår efter 8 minuter.</strong></p></div></div>",
+    "t": "<p>Vatten rinner ur en tank i jämn takt. Efter 2 minuter finns 84 liter kvar och efter 7 minuter finns 54 liter kvar.</p><p>a) Skriv en formel för hur många liter y som finns kvar efter x minuter.</p><p>b) Efter hur många minuter finns hälften av vattnet kvar?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal liter som rinner ut per minut</p><div class=\"facit-matte\">\\[(84-54)/(7-2)=6\\]</div></li><li><p class=\"facit-rubrik\">Från början fanns det fler än 84 liter</p><div class=\"facit-matte\">\\[84+2\\cdot6=96\\]</div></li><li><p class=\"facit-rubrik\">Efter x minuter</p><div class=\"facit-matte\">\\[y=96-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=96-6x\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av 96 liter</p><div class=\"facit-matte\">\\[96/2=48\\]</div></li><li><p class=\"facit-rubrik\">Sätt y lika med 48</p><div class=\"facit-matte\">\\[96-6x=48\\]</div><div class=\"facit-matte\">\\[x=48/6=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 minuter.</p></div></div></div></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "V(t)=96-6t",
+      "y=96-6*x",
       8
     ],
     "tolerans": null,
@@ -48368,10 +48420,10 @@ window.BANKMA1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "a) modell",
-      "b) minuter"
+      "a",
+      "b"
     ],
-    "ledtrad": "<p>De två mätpunkterna ger förändringen per minut. När modellen är bestämd kan du först räkna ut volymen vid \\(t=0\\) och sedan ta hälften.</p>",
+    "ledtrad": "<p>Börja med att räkna ut hur mycket som rinner ut på 5 minuter.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -48379,28 +48431,34 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Vattenmängden i en tank minskar linjärt. Efter 2 minuter finns 84 liter och efter 7 minuter finns 54 liter.</p><p>Bestäm en modell \\(V(t)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringen är \\(54-84=-30\\) liter under \\(7-2=5\\) minuter, så \\(k=-6\\).</p></li><li><p>Med punkten \\((2,84)\\): \\(84=-6\\cdot2+m\\Rightarrow m=96\\).</p></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[V(t)=96-6t\\].</div></div></li></ol></div>",
+        "t": "<p>Vatten rinner ur en tank i jämn takt. Efter 2 minuter finns 84 liter kvar och efter 7 minuter finns 54 liter kvar.</p><p>Skriv en formel för hur många liter y som finns kvar efter x minuter.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antal liter som rinner ut per minut</p><div class=\"facit-matte\">\\[(84-54)/(7-2)=6\\]</div></li><li><p class=\"facit-rubrik\">Från början fanns det fler än 84 liter</p><div class=\"facit-matte\">\\[84+2\\cdot6=96\\]</div></li><li><p class=\"facit-rubrik\">Efter x minuter</p><div class=\"facit-matte\">\\[y=96-6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=96-6x\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>De två mätpunkterna ger förändringen per minut. När modellen är bestämd kan du först räkna ut volymen vid \\(t=0\\) och sedan ta hälften.</p>",
+        "ledtrad": "<p>Börja med att räkna ut hur mycket som rinner ut på 5 minuter.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Vattenmängden i en tank minskar linjärt. Efter 2 minuter finns 84 liter och efter 7 minuter finns 54 liter.</p><p>När återstår hälften av vattenmängden som fanns vid \\(t=0\\)?</p><p><em>Du kan använda modellen \\(V(t)=96-6t\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Startmängden enligt modellen är 96 liter, så hälften är 48 liter.</p></li><li><div class=\"facit-matte\">\\[96-6t=48\\Rightarrow t=8\\].</div></li><li><p>Hälften återstår efter 8 minuter.</p></li></ol></div>",
+        "t": "<p>Vatten rinner ur en tank i jämn takt. Efter 2 minuter finns 84 liter kvar och efter 7 minuter finns 54 liter kvar.</p><p>Efter x minuter finns \\(y=96-6x\\) liter kvar. Efter hur många minuter finns hälften av vattnet kvar?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hälften av 96 liter</p><div class=\"facit-matte\">\\[96/2=48\\]</div></li><li><p class=\"facit-rubrik\">Sätt y lika med 48</p><div class=\"facit-matte\">\\[96-6x=48\\]</div><div class=\"facit-matte\">\\[x=48/6=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 minuter.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>De två mätpunkterna ger förändringen per minut. När modellen är bestämd kan du först räkna ut volymen vid \\(t=0\\) och sedan ta hälften.</p>",
+        "ledtrad": "<p>Hur många liter fanns i tanken när x var noll?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "spelIntro": "<p>Vatten rinner ur en tank i jämn takt. Efter 2 minuter finns 84 liter kvar och efter 7 minuter finns 54 liter kvar.</p>",
+    "svarEnhet": [
+      null,
+      "min"
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.116",
@@ -49036,8 +49094,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>En hyrtjänst har kostnaden \\(K(x)=a+bx\\), där \\(x\\) är antal timmar. En kund betalar 610 kr för 4 timmar och 970 kr för 10 timmar.</p><p>En konkurrent tar 250 kr i fast avgift och 75 kr per timme. Bestäm när den första tjänsten är billigare än konkurrenten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong></p><div class=\"facit-matte\">\\[b=(970-610)/(10-4)=60\\].</div></div></li><li><div class=\"facit-matte\">\\[a=610-4\\cdot60=370\\].</div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[K=370+60x\\].</div></div></li><li><p>Första billigare när \\(370+60x&lt;250+75x\\Rightarrow120&lt;15x\\Rightarrow\\)<strong>\\(x&gt;8\\)</strong>.</p></li></ol></div></div>",
+    "t": "<p>Två företag hyr ut maskiner. Båda tar en fast avgift och ett timpris. Hos företag A kostar 4 timmar 610 kr och 10 timmar 970 kr. Företag B tar 250 kr i fast avgift och 75 kr per timme. För vilka tider x i timmar är A billigare än B?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timpriset hos A</p><div class=\"facit-matte\">\\[(970-610)/(10-4)=60\\]</div></li><li><p class=\"facit-rubrik\">Den fasta avgiften hos A</p><div class=\"facit-matte\">\\[610-4\\cdot60=370\\]</div></li><li><p class=\"facit-rubrik\">När är priset hos A lägre?</p><div class=\"facit-matte\">\\[370+60x&lt;250+75x\\]</div><div class=\"facit-matte\">\\[120&lt;15x\\]</div><div class=\"facit-matte\">\\[x&gt;8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är billigare när \\(x&gt;8\\), alltså vid mer än 8 timmar.</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": true,
@@ -49053,10 +49111,11 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>Bestäm först den första tjänstens fasta avgift och timpris från de två kostnadspunkterna. Jämför sedan de två kostnadsuttrycken med en olikhet.</p>",
+    "ledtrad": "<p>Jämför vad 4 och 10 timmar kostar hos A. Vad kostar de 6 extra timmarna?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.133",
@@ -49579,8 +49638,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett budföretags pris beskrivs av \\(P(x)=12x+85\\), där \\(x\\) är körsträckan i kilometer.</p><p>Vad betyder talen 12 och 85 i situationen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I \\(y=kx+m\\) är \\(k\\) ökningen per enhet och \\(m\\) startvärdet</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 kr per kilometer är den rörliga kostnaden och 85 kr den fasta startavgiften.</p></div>",
+    "t": "<p>Ett bud kör x kilometer. Priset y kr ges av \\(y=12x+85\\). Vad betyder 12 och 85?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En kilometer till</p><p>När x ökar med 1 ökar priset med 12 kr.</p></li><li><p class=\"facit-rubrik\">Priset när x är noll</p><div class=\"facit-matte\">\\[y=12\\cdot0+85=85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det kostar 12 kr per kilometer och den fasta avgiften är 85 kr.</p></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -49592,14 +49651,15 @@ window.BANKMA1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Pröva att öka \\(x\\) med 1 km och jämför kostnaden. Sätt sedan \\(x=0\\) för att tolka den andra termen.</p>",
+    "ledtrad": "<p>Vilket tal hör ihop med antalet kilometer?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "manuellKomplettering": true,
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.149",
@@ -49772,8 +49832,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två mobilabonnemang har månadskostnaderna</p><p>\\[A(x)=199+1{,}20x\\qquad B(x)=99+2{,}00x,\\]</p><p>där \\(x\\) är antalet samtalsminuter utöver det som ingår.</p><p>a) Vid hur många minuter kostar abonnemangen lika mycket?<br>b) Vilket abonnemang är billigast om man använder fler minuter än detta? Motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt kostnaderna lika:</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[199+1{,}20x=99+2{,}00x\\]</div></li><li><div class=\"facit-matte\">\\[100=0{,}80x\\Rightarrow x=125\\].</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A har lägre kostnad per extra minut, 1,20 kr jämfört med 2,00 kr.</p></li><li><p>Efter skärningspunkten växer därför A långsammare.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> <strong>De kostar lika vid 125 minuter. För fler minuter är A billigast.</strong></p></div></div>",
+    "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=199+1{,}20x\\)<br>B. \\(y=99+2{,}00x\\)</p><p>a) Vid hur många extra minuter kostar abonnemangen lika mycket?</p><p>b) Vilket abonnemang blir billigast om du ringer mer än så? Förklara varför.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma pris för A och B</p><div class=\"facit-matte\">\\[199+1{,}20x=99+2x\\]</div></li><li><p class=\"facit-rubrik\">Ta bort 99 och 1,20x från båda sidor</p><div class=\"facit-matte\">\\[100=0{,}80x\\]</div><div class=\"facit-matte\">\\[x=125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 125 extra minuter.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset efter att abonnemangen kostat lika mycket</p><p>En minut till kostar 1,20 kr hos A och 2 kr hos B. Då ökar priset långsammare hos A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är billigast eftersom varje extra minut kostar mindre hos A.</p></div></div></div></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -49789,8 +49849,8 @@ window.BANKMA1 = [
     ],
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "a) minuter",
-      "b) billigast därefter"
+      "a",
+      "b"
     ],
     "svarFormat": [
       "numeriskt",
@@ -49800,7 +49860,7 @@ window.BANKMA1 = [
       false,
       true
     ],
-    "ledtrad": "<p>Sätt modellerna lika i a). I b) behöver du inte prova många värden: jämför hur snabbt modellerna växer, alltså deras \\(k\\)-värden.</p>",
+    "ledtrad": "<p>Sätt de två priserna lika.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -49808,28 +49868,34 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Två mobilabonnemang har månadskostnaderna</p><p>\\[A(x)=199+1{,}20x\\qquad B(x)=99+2{,}00x,\\]</p><p>där \\(x\\) är antalet samtalsminuter utöver det som ingår.</p><p>Vid hur många minuter kostar abonnemangen lika mycket?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt kostnaderna lika:</p><div class=\"facit-matte\">\\[199+1{,}20x=99+2{,}00x\\]</div></li><li><div class=\"facit-matte\">\\[100=0{,}80x\\Rightarrow x=125\\].</div></li></ol></div>",
+        "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=199+1{,}20x\\)<br>B. \\(y=99+2{,}00x\\)</p><p>Vid hur många extra minuter kostar abonnemangen lika mycket?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma pris för A och B</p><div class=\"facit-matte\">\\[199+1{,}20x=99+2x\\]</div></li><li><p class=\"facit-rubrik\">Ta bort 99 och 1,20x från båda sidor</p><div class=\"facit-matte\">\\[100=0{,}80x\\]</div><div class=\"facit-matte\">\\[x=125\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 125 extra minuter.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Sätt modellerna lika i a). I b) behöver du inte prova många värden: jämför hur snabbt modellerna växer, alltså deras \\(k\\)-värden.</p>",
+        "ledtrad": "<p>Sätt de två priserna lika.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Två mobilabonnemang har månadskostnaderna</p><p>\\[A(x)=199+1{,}20x\\qquad B(x)=99+2{,}00x,\\]</p><p>där \\(x\\) är antalet samtalsminuter utöver det som ingår.</p><p>Vilket abonnemang är billigast om man använder fler än 125 minuter? Motivera.</p><p><em>Abonnemangen kostar lika mycket vid \\(x=125\\) minuter.</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>A har lägre kostnad per extra minut, 1,20 kr jämfört med 2,00 kr.</p></li><li><p>Efter skärningspunkten växer därför A långsammare.</p></li></ol></div>",
+        "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=199+1{,}20x\\)<br>B. \\(y=99+2{,}00x\\)</p><p>Priserna är lika vid 125 extra minuter. Vilket abonnemang blir billigast om du ringer mer än så? Förklara varför.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset efter att abonnemangen kostat lika mycket</p><p>En minut till kostar 1,20 kr hos A och 2 kr hos B. Då ökar priset långsammare hos A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är billigast eftersom varje extra minut kostar mindre hos A.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Sätt modellerna lika i a). I b) behöver du inte prova många värden: jämför hur snabbt modellerna växer, alltså deras \\(k\\)-värden.</p>",
+        "ledtrad": "<p>Jämför vad ytterligare en minut kostar.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "spelIntro": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=199+1{,}20x\\)<br>B. \\(y=99+2{,}00x\\)</p>",
+    "svarEnhet": [
+      "min",
+      null
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.154",
@@ -53696,25 +53762,27 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett batteri innehåller 900 Wh från början och förlorar 55 Wh per timme.</p><p>Skriv en linjär modell \\(E(t)\\) för den återstående energin efter \\(t\\) timmar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><p>Startvärdet är 900 Wh och ändringen per timme −55 Wh.</p><div class=\"facit-matte\">\\[E(t)=900-55t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(E(t)=900-55t\\)</p></div>",
+    "t": "<p>Ett fulladdat batteri innehåller 900 Wh. Varje timme går det åt 55 Wh. Skriv en formel för hur mycket energi y Wh som finns kvar efter x timmar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Energin som gått åt på x timmar</p><div class=\"facit-matte\">\\[55\\cdot x=55x\\]</div></li><li><p class=\"facit-rubrik\">Dra bort den från 900 Wh</p><div class=\"facit-matte\">\\[y=900-55x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=900-55x\\).</p></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
-    "svarstyp": "ekvation",
-    "rättSvar": "E(t)=900-55t",
+    "svarstyp": "uttryck",
+    "rättSvar": "y=900-55*x",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "modellering"
     ],
-    "ledtrad": "<p>Vid \\(t=0\\) finns 900 Wh. Varje timme ska modellen sedan ändras med \\(-55\\) Wh.</p>",
+    "ledtrad": "<p>Ska mängden energi öka eller minska med tiden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "svarFormat": "uttryck",
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.244",
@@ -54184,14 +54252,14 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En taxi kostar 55 kr i startavgift och 16 kr per kilometer.</p><ol type=\"a\"><li>Skriv en linjär funktion \\(K(x)\\) för kostnaden i kronor när man åker \\(x\\) km.</li><li>Vad betyder \\(k\\) och \\(m\\) i funktionen?</li></ol>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgiften betalas även när \\(x=0\\)</p><p>Den blir konstanten \\(m=55\\).</p></li><li><p class=\"facit-rubrik\">Kilometerpriset multipliceras med antalet km</p><div class=\"facit-matte\">\\[k=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K(x)=16x+55\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(k\\) står framför \\(x\\)</p><p>När sträckan ökar med 1 km ökar kostnaden med 16 kr, alltså är \\(k=16\\) kr priset per kilometer.</p></li><li><p class=\"facit-rubrik\">\\(m\\) är kostnaden när \\(x=0\\)</p><div class=\"facit-matte\">\\[K(0)=16\\cdot0+55=55\\]</div><p>Det är startavgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=16\\) kr är priset per kilometer och \\(m=55\\) kr är startavgiften.</p></div></div>",
+    "t": "<p>En taxi tar 55 kr i startavgift och 16 kr per kilometer.</p><p>a) Skriv en formel för priset y kr om du åker x kilometer.</p><p>b) Vad betyder k och m i formeln för priset?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för x kilometer</p><div class=\"facit-matte\">\\[16\\cdot x=16x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 55 kr för resan</p><div class=\"facit-matte\">\\[y=16x+55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=16x+55\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för en kilometer till</p><p>Priset ökar med 16 kr per kilometer. Det ger k = 16.</p></li><li><p class=\"facit-rubrik\">Priset vid start</p><div class=\"facit-matte\">\\[y=16\\cdot0+55=55\\]</div><p>Startavgiften ger m = 55.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> k är priset per kilometer och m är startavgiften.</p></div></div></div></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "K(x)=16*x+55",
+      "y=16*x+55",
       "\\(k=16\\) kr är priset per kilometer och \\(m=55\\) kr är startavgiften."
     ],
     "tolerans": null,
@@ -54209,22 +54277,22 @@ window.BANKMA1 = [
       "b"
     ],
     "manuellKomplettering": false,
-    "ledtrad": "<p>Startavgiften är värdet vid \\(x=0\\). Kilometerpriset anger hur mycket kostnaden ändras när sträckan ökar med 1 km.</p>",
+    "ledtrad": "<p>Börja med priset för själva sträckan och lägg till startavgiften.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
     ],
-    "spelIntro": "<p>En taxi kostar 55 kr i startavgift och 16 kr per kilometer.</p>",
+    "spelIntro": "<p>En taxi tar 55 kr i startavgift och 16 kr per kilometer.</p>",
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "Skriv en linjär funktion \\(K(x)\\) för kostnaden i kronor när man åker \\(x\\) km.",
-        "t": "<p>En taxi kostar 55 kr i startavgift och 16 kr per kilometer.</p><p>Skriv en linjär funktion \\(K(x)\\) för kostnaden i kronor när man åker \\(x\\) km.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startavgiften betalas även när \\(x=0\\)</p><p>Den blir konstanten \\(m=55\\).</p></li><li><p class=\"facit-rubrik\">Kilometerpriset multipliceras med antalet km</p><div class=\"facit-matte\">\\[k=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K(x)=16x+55\\)</p></div>",
-        "ledtrad": "<p>Vilken del av kostnaden är fast, och vilken del växer med antalet kilometer?</p>",
+        "fraga": "Skriv en formel för priset y kr om du åker x kilometer.",
+        "t": "<p>En taxi tar 55 kr i startavgift och 16 kr per kilometer.</p><p>Skriv en formel för priset y kr om du åker x kilometer.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för x kilometer</p><div class=\"facit-matte\">\\[16\\cdot x=16x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 55 kr för resan</p><div class=\"facit-matte\">\\[y=16x+55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=16x+55\\).</p></div>",
+        "ledtrad": "<p>Börja med priset för själva sträckan och lägg till startavgiften.</p>",
         "niva": "E",
         "traningsniva": 2,
         "arbetsinsats": 1,
@@ -54232,17 +54300,17 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "fraga": "Kostnaden är \\(K(x)=16x+55\\) kronor. Vad betyder \\(k\\) och \\(m\\)?",
-        "t": "<p>En taxi kostar 55 kr i startavgift och 16 kr per kilometer.</p><p>Kostnaden är \\(K(x)=16x+55\\) kronor. Vad betyder \\(k\\) och \\(m\\)?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(k\\) står framför \\(x\\)</p><p>När sträckan ökar med 1 km ökar kostnaden med 16 kr, alltså är \\(k=16\\) kr priset per kilometer.</p></li><li><p class=\"facit-rubrik\">\\(m\\) är kostnaden när \\(x=0\\)</p><div class=\"facit-matte\">\\[K(0)=16\\cdot0+55=55\\]</div><p>Det är startavgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=16\\) kr är priset per kilometer och \\(m=55\\) kr är startavgiften.</p></div>",
-        "ledtrad": "<p>Vilket tal multipliceras med antalet kilometer, och vad kostar resan när \\(x=0\\)?</p>",
+        "fraga": "Priset för x kilometer är \\(y=16x+55\\) kr. Vad betyder k och m i formeln för priset?",
+        "t": "<p>En taxi tar 55 kr i startavgift och 16 kr per kilometer.</p><p>Priset för x kilometer är \\(y=16x+55\\) kr. Vad betyder k och m i formeln för priset?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för en kilometer till</p><p>Priset ökar med 16 kr per kilometer. Det ger k = 16.</p></li><li><p class=\"facit-rubrik\">Priset vid start</p><div class=\"facit-matte\">\\[y=16\\cdot0+55=55\\]</div><p>Startavgiften ger m = 55.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> k är priset per kilometer och m är startavgiften.</p></div>",
+        "ledtrad": "<p>Vilket tal står framför x? Vad står kvar när x är noll?</p>",
         "svarstyp": "alternativ",
         "rättSvar": "\\(k=16\\) kr är priset per kilometer och \\(m=55\\) kr är startavgiften.",
         "alternativ": [
           {
             "txt": "\\(k=55\\) kr är startavgiften och \\(m=16\\) kr är priset per kilometer.",
             "ratt": false,
-            "kommentar": "Det är tvärtom. \\(k\\) står framför \\(x\\) och multipliceras med antalet kilometer."
+            "kommentar": "I formeln står 16 framför x. Det är alltså 16 som multipliceras med antalet kilometer."
           },
           {
             "txt": "\\(k=16\\) kr är priset per kilometer och \\(m=55\\) kr är startavgiften.",
@@ -54251,12 +54319,12 @@ window.BANKMA1 = [
           {
             "txt": "\\(k=16\\) km är sträckan och \\(m=55\\) kr är totalpriset.",
             "ratt": false,
-            "kommentar": "Sträckan är variabeln \\(x\\). Totalpriset är \\(K(x)\\) och beror på hur långt man åker."
+            "kommentar": "Sträckan är x kilometer och priset är y kr. Priset ändras med sträckan."
           },
           {
             "txt": "\\(k\\) och \\(m\\) är kostnaden för 16 km respektive 55 km.",
             "ratt": false,
-            "kommentar": "Kostnaden för en viss sträcka får man först när man sätter in den i \\(K(x)\\)."
+            "kommentar": "För att få priset för en viss sträcka behöver du sätta in antalet kilometer i stället för x."
           }
         ],
         "självrättning": true,
@@ -54265,7 +54333,8 @@ window.BANKMA1 = [
         "arbetsinsats": 1,
         "poang": "1/0/0"
       }
-    ]
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.256",
@@ -59319,8 +59388,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Tabellen beskriver en linjär funktion.</p><table class=\"data\"><tr><th>x</th><th>0</th><th>4</th><th>10</th></tr><tr><th>f(x)</th><td>−3</td><td>5</td><td>17</td></tr></table><p>Bestäm \\(f(7)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ökningen från \\(x=0\\) till 4 är 8, alltså \\(k=2\\).</p></li><li><div class=\"facit-berakning\"><p>Funktionen är</p><div class=\"facit-matte\">\\[f(x)=2x-3\\].</div></div></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[f(7)=14-3=11\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>11</strong>.</p></div></div>",
+    "t": "<p>Tabellen visar tre punkter på en rät linje.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>0</td><td>4</td><td>10</td></tr><tr><th scope=\"row\">y</th><td>−3</td><td>5</td><td>17</td></tr></tbody></table><p>Vad är y när x = 7?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mitt emellan 4 och 10</p><p>På en rät linje ligger också y mitt emellan 5 och 17.</p></li><li><p class=\"facit-rubrik\">Medelvärdet av 5 och 17</p><div class=\"facit-matte\">\\[y=(5+17)/2=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=11\\).</p></div>",
     "familj": "Linjär funktion från tabell",
     "geogebra": false,
     "miniräknare": true,
@@ -59333,13 +59402,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Bestäm den konstanta förändringen per x-enhet från tabellen och använd den för att gå från ett känt värde till x=7.</p>",
+    "ledtrad": "<p>7 ligger mitt emellan 4 och 10. Var ligger då y?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Läsa och använda funktioner från tabell"
-    ]
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.385",
@@ -59385,8 +59455,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Funktionen \\(f(x)=kx+4\\) går genom punkten \\((3,10)\\). Bestäm \\(k\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punkten</p><div class=\"facit-matte\">\\[10=3k+4\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[3k=6\\quad\\Rightarrow\\quad k=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></div>",
+    "t": "<p>Linjen \\(y=kx+4\\) går genom punkten \\((3,10)\\). Vad är k?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in punkten i \\(y=kx+4\\)</p><div class=\"facit-matte\">\\[10=3k+4\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 4 och dela med 3</p><div class=\"facit-matte\">\\[3k=6\\]</div><div class=\"facit-matte\">\\[k=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\).</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": false,
@@ -59402,10 +59472,11 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>Sätt in punkten \\((3,10)\\) i \\(10=3k+4\\).</p>",
+    "ledtrad": "<p>Sätt in 3 i stället för x och 10 i stället för y.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.387",
@@ -59418,8 +59489,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Funktionen \\(g(x)=-3x+m\\) går genom punkten \\((2,1)\\). Bestäm \\(m\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in en punkt i \\(y=kx+m\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[1=-3\\cdot2+m\\quad\\Rightarrow\\quad m=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=7\\)</p></div>",
+    "t": "<p>Punkten \\((2,1)\\) ligger på linjen \\(y=-3x+m\\). Bestäm m.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in x = 2 och y = 1</p><div class=\"facit-matte\">\\[1=-3\\cdot2+m\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 6 på båda sidor</p><div class=\"facit-matte\">\\[m=1+6=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=7\\).</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": false,
@@ -59435,10 +59506,11 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>Sätt in \\(x=2\\) och \\(g(2)=1\\) i \\(g(x)=-3x+m\\).</p>",
+    "ledtrad": "<p>Punkten ger dig både x och y.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.388",
@@ -59451,8 +59523,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För vilken konstant \\(a\\) gäller \\(f(5)=18\\) om \\(f(x)=ax-2\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in x = 5 och f(5) = 18</p><div class=\"facit-matte\">\\[18=5a-2\\]</div></li><li><p class=\"facit-rubrik\">Gör samma sak i båda leden</p><div class=\"facit-matte\">\\[20=5a\\quad\\Rightarrow\\quad a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\)</p></div>",
+    "t": "<p>På linjen \\(y=kx-2\\) är y = 18 när x = 5. Vilket är k-värdet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd x = 5 och y = 18</p><div class=\"facit-matte\">\\[18=5k-2\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 2 och dela med 5</p><div class=\"facit-matte\">\\[5k=20\\]</div><div class=\"facit-matte\">\\[k=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=4\\).</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": false,
@@ -59468,10 +59540,11 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>Villkoret \\(f(5)=18\\) ger en enkel ekvation för \\(a\\): sätt x=5 i uttrycket.</p>",
+    "ledtrad": "<p>Börja med att lägga till 2 på båda sidor.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.389",
@@ -59516,8 +59589,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Funktionen \\(h(x)=2x+b\\) har samma värde vid \\(x=4\\) som funktionen \\(p(x)=-x+17\\). Bestäm \\(b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna p(4)</p><div class=\"facit-matte\">\\[p(4)=-4+17=13\\]</div></li><li><p class=\"facit-rubrik\">h(4) ska ha samma värde</p><div class=\"facit-matte\">\\[8+b=13\\quad\\Rightarrow\\quad b=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=5\\)</p></div>",
+    "t": "<p>Linjerna \\(y=2x+m\\) och \\(y=-x+17\\) har samma y-värde när x = 4. Vad är m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs ut y ur den andra formeln</p><div class=\"facit-matte\">\\[y=-4+17=13\\]</div></li><li><p class=\"facit-rubrik\">Använd samma y i den första formeln</p><div class=\"facit-matte\">\\[13=2\\cdot4+m\\]</div><div class=\"facit-matte\">\\[m=13-8=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=5\\).</p></div>",
     "familj": "Linjär funktion från villkor",
     "geogebra": false,
     "miniräknare": false,
@@ -59533,10 +59606,11 @@ window.BANKMA1 = [
       "Bestämma linjär funktion från villkor",
       "Bestämma en linjär funktion"
     ],
-    "ledtrad": "<p>Beräkna först \\(p(4)\\). Sätt sedan \\(h(4)\\) lika med det värdet och lös ut \\(b\\).</p>",
+    "ledtrad": "<p>Börja med linjen där du känner till båda talen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.401",
@@ -59797,8 +59871,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En kostnad beskrivs av \\(C(x)=75+12x\\), där \\(x\\) är antal hyrda timmar. Vad betyder talet 75?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Konstanttermen är kostnaden när \\(x=0\\), alltså den fasta avgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fast startavgift.</p></div></div>",
+    "t": "<p>Du hyr en cykel i x timmar. Priset y kr är \\(y=75+12x\\). Vad betyder talet 75?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela upp priset</p><p>12 kr tillkommer för varje timme. De 75 kronorna är samma belopp oavsett hur länge du hyr cykeln.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 75 kr är startavgiften.</p></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -59810,14 +59884,35 @@ window.BANKMA1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Vad kostar hyran enligt modellen när \\(x=0\\) timmar? Det avslöjar vad konstanttermen betyder.</p>",
+    "ledtrad": "<p>Vilket belopp betalar du bara en gång?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
     ],
-    "alternativ": [{"txt": "Kostnad per timme", "ratt": false, "kommentar": "Kostnaden per timme är 12 kr."}, {"txt": "Maximal kostnad", "ratt": false, "kommentar": "Kostnaden ökar med antalet timmar, så 75 kr är inget tak."}, {"txt": "Antal timmar", "ratt": false, "kommentar": "x är antalet timmar."}, {"txt": "Fast startavgift", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Kostnad per timme",
+        "ratt": false,
+        "kommentar": "Kostnaden per timme är 12 kr."
+      },
+      {
+        "txt": "Maximal kostnad",
+        "ratt": false,
+        "kommentar": "Kostnaden ökar med antalet timmar, så 75 kr är inget tak."
+      },
+      {
+        "txt": "Antal timmar",
+        "ratt": false,
+        "kommentar": "x är antalet timmar."
+      },
+      {
+        "txt": "Fast startavgift",
+        "ratt": true
+      }
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.410",
@@ -60436,8 +60531,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En tabell över en linjär funktion har fått ett hål.</p><table class='data'><tr><th>x</th><th>1</th><th>3</th><th>5</th><th>7</th></tr><tr><th>f(x)</th><td>9</td><td>2</td><td>−5</td><td>?</td></tr></table><p>Bestäm det saknade värdet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Linjär betyder konstant förändring per lika stora \\(x\\)-steg.</p></li><li><p>Här är stegen 2 hela vägen, så samma förändring upprepas.</p></li><li><p><strong>Steg 1:</strong> Från \\(x=1\\) till \\(x=3\\) minskar värdet från 9 till 2, alltså med 7.</p></li><li><p><strong>Steg 2:</strong> Kontrollera: från 2 till \\(-5\\) är minskningen också 7.</p></li><li><p>Mönstret håller.</p></li><li><div class=\"facit-berakning\"><p><strong>Steg 3:</strong> Nästa värde blir</p><div class=\"facit-matte\">\\[-5-7=-12\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(7)=-12\\)</p></div>",
+    "t": "<p>Punkterna i tabellen ligger på en rät linje.</p><table class=\"data\"><tbody><tr><th scope=\"row\">x</th><td>1</td><td>3</td><td>5</td><td>7</td></tr><tr><th scope=\"row\">y</th><td>9</td><td>2</td><td>−5</td><td>?</td></tr></tbody></table><p>Vilket y-värde saknas?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två steg i x-led</p><div class=\"facit-matte\">\\[2-9=-7\\]</div><div class=\"facit-matte\">\\[-5-2=-7\\]</div></li><li><p class=\"facit-rubrik\">Från x = 5 till x = 7</p><div class=\"facit-matte\">\\[y=-5-7=-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-12\\).</p></div>",
     "familj": "Linjär funktion från tabell",
     "geogebra": false,
     "miniräknare": true,
@@ -60449,14 +60544,15 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>x ökar med 2 i varje kolumn. Kontrollera hur mycket f(x) ändras från 9 till 2 och från 2 till −5, och fortsätt samma förändring en gång till.</p>",
+    "ledtrad": "<p>Jämför de tre första kolumnerna. Hur mycket ändras y varje gång x ökar med 2?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Läsa och använda funktioner från tabell"
-    ]
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.434",
@@ -60566,8 +60662,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Det kostar \\(K(t)=250+90t\\) kronor att hyra en släpvagn i \\(t\\) timmar.</p><p>Hur mycket ökar kostnaden för varje extra timme?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> \\(k\\)-värdet är förändringen per enhet av \\(x\\).</p></li><li><p>Enheten blir alltid \\(y\\)-enhet per \\(x\\)-enhet.</p></li><li><p><strong>Steg 1:</strong> Här mäts \\(K\\) i kronor och \\(t\\) i timmar.</p></li><li><p><strong>Steg 2:</strong> Talet 90 står framför \\(t\\) och är alltså \\(k\\).</p></li><li><p><strong>Tolkning:</strong> Varje ytterligare timme kostar 90 kr.</p></li><li><p>Talet 250 är i stället den fasta avgiften som betalas oavsett hyrtid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 kr per timme</p></div>",
+    "t": "<p>Det kostar y kr att hyra en släpvagn i x timmar. Priset är \\(y=250+90x\\). Vad kostar varje extra timme?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En timme till</p><p>När x ökar med 1 ökar priset med 90 kr. Avgiften på 250 kr är densamma.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 kr per timme.</p></div>",
     "familj": "Egenskaper hos linjära funktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -60579,7 +60675,7 @@ window.BANKMA1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Talet som multiplicerar tiden anger hur mycket kostnaden ändras när tiden ökar med en timme. Svara med både tal och enhet.</p>",
+    "ledtrad": "<p>Vilket tal multipliceras med antalet timmar?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
@@ -60587,7 +60683,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka k- och m-värden i linjära funktioner"
     ],
-    "svarEnhet": "kr/h"
+    "svarEnhet": "kr",
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.438",
@@ -60664,8 +60761,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En simbassäng fylls med vatten. Volymen beskrivs av \\(V(t)=300+250t\\), där \\(V\\) mäts i liter och \\(t\\) i minuter.</p><p>Hur mycket vatten fanns i bassängen när fyllningen började?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet är funktionens värde när x = 0</p><div class=\"facit-matte\">\\[V(0)=300+250\\cdot0=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 liter</p></div>",
+    "t": "<p>En bassäng fylls med vatten. Efter x minuter finns y liter i bassängen enligt \\(y=300+250x\\). Hur mycket vatten fanns där från början?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid starten är x = 0</p><div class=\"facit-matte\">\\[y=300+250\\cdot0=300\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 liter.</p></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -60677,14 +60774,16 @@ window.BANKMA1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>”När fyllningen började” betyder \\(t=0\\). Sätt in noll i modellen.</p>",
+    "ledtrad": "<p>Hur många minuter har gått vid starten?</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "svarEnhet": "liter",
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.441",
@@ -60697,14 +60796,14 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/2/0",
-    "t": "<p>En hantverkare tar 600 kr i framkörningsavgift och 480 kr per arbetstimme.</p><p>a) Skriv en modell \\(K(t)\\) för kostnaden vid \\(t\\) arbetstimmar.<br>b) Hur många hela timmar kan kunden köpa för högst 4 000 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Den fasta avgiften blir \\(m\\) och timpriset blir \\(k\\).</p></li><li><p>I</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>begränsas svaret av att timmar räknas i hela steg.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[K(t)=600+480t\\].</div></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>b) Steg 1:</strong> \\(600+480t\\le4000\\).</p></li><li><p><strong>b) Steg 2:</strong> \\(480t\\le3400\\), alltså \\(t\\le7{,}08\\).</p></li><li><p><strong>b) Steg 3:</strong> Eftersom timmarna ska vara hela blir svaret 7 timmar.</p></li><li><p>Kostnaden blir då \\(600+480\\cdot7=3960\\) kr, medan 8 timmar hade kostat 4 440 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(K(t)=600+480t\\)  b) 7 timmar</p></div>",
+    "t": "<p>En hantverkare tar 600 kr för att köra ut och 480 kr per arbetstimme.</p><p>a) Skriv en formel för priset y kr för x timmars arbete.</p><p>b) Hur många hela timmars arbete räcker 4 000 kr till som mest?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetet kostar 480 kr per timme</p><div class=\"facit-matte\">\\[480\\cdot x=480x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till resan</p><div class=\"facit-matte\">\\[y=480x+600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=480x+600\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pengar kvar till arbete</p><div class=\"facit-matte\">\\[4000-600=3400\\]</div></li><li><p class=\"facit-rubrik\">Bara hela timmar räknas</p><div class=\"facit-matte\">\\[3400/480\\approx7{,}08\\]</div><p>Pengarna räcker till 7 timmar men inte till 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 hela timmar.</p></div></div></div></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
-      "K(t)=600+480*t",
+      "y=480*x+600",
       7
     ],
     "tolerans": null,
@@ -60713,7 +60812,7 @@ window.BANKMA1 = [
       "modellering",
       "procedur"
     ],
-    "ledtrad": "<p>Den fasta avgiften betalas en gång och timpriset för varje timme. I b) måste kostnaden vara högst 4 000 kr och antalet hela timmar får inte avrundas uppåt.</p>",
+    "ledtrad": "<p>Vilket av beloppen betalar du för varje timme?</p>",
     "svarFormat": [
       "uttryck",
       "heltal"
@@ -60726,28 +60825,38 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En hantverkare tar 600 kr i framkörningsavgift och 480 kr per arbetstimme.</p><p>Skriv en modell \\(K(t)\\) för kostnaden vid \\(t\\) arbetstimmar.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[K(t)=600+480t\\].</div></li><li><p><strong></strong></p></li></ol></div>",
+        "t": "<p>En hantverkare tar 600 kr för att köra ut och 480 kr per arbetstimme.</p><p>Skriv en formel för priset y kr för x timmars arbete.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arbetet kostar 480 kr per timme</p><div class=\"facit-matte\">\\[480\\cdot x=480x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till resan</p><div class=\"facit-matte\">\\[y=480x+600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=480x+600\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Den fasta avgiften betalas en gång och timpriset för varje timme. I b) måste kostnaden vara högst 4 000 kr och antalet hela timmar får inte avrundas uppåt.</p>",
+        "ledtrad": "<p>Vilket av beloppen betalar du för varje timme?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>En hantverkare tar 600 kr i framkörningsavgift och 480 kr per arbetstimme.</p><p>Hur många hela timmar kan kunden köpa för högst 4 000 kr?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Steg 1: \\(600+480t\\le4000\\).</p></li><li><p><strong>b) Steg 2:</strong> \\(480t\\le3400\\), alltså \\(t\\le7{,}08\\).</p></li><li><p><strong>b) Steg 3:</strong> Eftersom timmarna ska vara hela blir svaret 7 timmar.</p></li><li><p>Kostnaden blir då \\(600+480\\cdot7=3960\\) kr, medan 8 timmar hade kostat 4 440 kr.</p></li></ol></div>",
+        "t": "<p>En hantverkare tar 600 kr för att köra ut och 480 kr per arbetstimme.</p><p>Hur många hela timmars arbete räcker 4 000 kr till som mest?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pengar kvar till arbete</p><div class=\"facit-matte\">\\[4000-600=3400\\]</div></li><li><p class=\"facit-rubrik\">Bara hela timmar räknas</p><div class=\"facit-matte\">\\[3400/480\\approx7{,}08\\]</div><p>Pengarna räcker till 7 timmar men inte till 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 hela timmar.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Den fasta avgiften betalas en gång och timpriset för varje timme. I b) måste kostnaden vara högst 4 000 kr och antalet hela timmar får inte avrundas uppåt.</p>",
+        "ledtrad": "<p>Dra bort priset för resan innan du räknar ut hur många timmar pengarna räcker till.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "spelIntro": "<p>En hantverkare tar 600 kr för att köra ut och 480 kr per arbetstimme.</p>",
+    "svarEnhet": [
+      null,
+      "h"
+    ],
+    "svarEtiketter": [
+      "a",
+      "b"
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.442",
@@ -60760,8 +60869,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>Ett företag modellerar sin elförbrukning med \\(E(t)=4200-85t\\), där \\(t\\) är antalet månader sedan en energiåtgärd genomfördes och \\(E\\) mäts i kWh per månad.</p><p>a) När ger modellen \\(E=0\\)?<br>b) Ange det största tidsintervall där modellen åtminstone ger icke-negativa värden.<br>c) Förklara varför detta inte betyder att modellen säkert är tillförlitlig under hela intervallet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(4200-85t=0\\) ger \\(t=4200/85\\approx49{,}4\\) månader.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För tiden efter åtgärden krävs \\(t\\ge0\\).</p></li><li><p>För att modellen inte ska ge negativ förbrukning krävs dessutom \\(t\\le49{,}4\\).</p></li><li><p>Det största sådana intervallet är alltså ungefär \\(0\\le t\\le49{,}4\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Att värdena är icke-negativa är bara ett nödvändigt rimlighetsvillkor.</p></li><li><p>En verklig verksamhets förbrukning behöver inte fortsätta minska linjärt med 85 kWh per månad.</p></li><li><p>För att avgöra modellens faktiska giltighetsområde behövs mätdata.</p></li></ol></div></div></div>",
+    "t": "<p>Ett företag vill spara el. Efter x månader räknar företaget med att använda y kWh per månad. Formeln är \\(y=4200-85x\\).</p><p>a) Efter hur många månader blir y noll enligt formeln?</p><p>b) För vilka värden på x är både tiden och elanvändningen minst noll?</p><p>c) Kan företaget lita på formeln hela den tiden bara för att y inte är negativt? Förklara.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När y är noll</p><div class=\"facit-matte\">\\[0=4200-85x\\]</div></li><li><p class=\"facit-rubrik\">Antalet månader</p><div class=\"facit-matte\">\\[x=4200/85\\approx49{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter ungefär 49,4 månader.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden börjar vid noll</p><div class=\"facit-matte\">\\[x\\ge0\\]</div></li><li><p class=\"facit-rubrik\">Elanvändningen får inte bli negativ</p><div class=\"facit-matte\">\\[4200-85x\\ge0\\]</div><div class=\"facit-matte\">\\[x\\le4200/85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le x\\le 4200/85\\), alltså från starten till ungefär 49,4 månader.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln räknar med samma minskning varje månad</p><p>Maskiner som måste vara i gång kan göra att företaget snart inte kan minska elanvändningen med ytterligare 85 kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Minskningen kan avta långt innan y når noll.</p></div></div></div></div>",
     "familj": "Linjära funktioner i vardagliga sammanhang",
     "geogebra": false,
     "miniräknare": true,
@@ -60785,7 +60894,7 @@ window.BANKMA1 = [
       "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Börja med att lösa \\(E(t)=0\\). Fundera sedan på skillnaden mellan att en modell ger fysiskt möjliga värden och att den verkligen stämmer med mätdata.</p>",
+    "ledtrad": "<p>Sätt in 0 i stället för y.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -60796,46 +60905,48 @@ window.BANKMA1 = [
       null
     ],
     "svarEtiketter": [
-      "a) resonemang",
-      "b) resonemang",
-      "c) resonemang"
+      "a",
+      "b",
+      "c"
     ],
     "spelDelning": "deluppgifter",
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Ett företag modellerar sin elförbrukning med \\(E(t)=4200-85t\\), där \\(t\\) är antalet månader sedan en energiåtgärd genomfördes och \\(E\\) mäts i kWh per månad.</p><p>När ger modellen \\(E=0\\)?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt \\(E(t)=0\\): \\(4200-85t=0\\Rightarrow t=4200/85\\approx49{,}4\\) månader.</p></li></ol></div>",
+        "t": "<p>Ett företag vill spara el. Efter x månader räknar företaget med att använda y kWh per månad. Formeln är \\(y=4200-85x\\).</p><p>Efter hur många månader blir y noll enligt formeln?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När y är noll</p><div class=\"facit-matte\">\\[0=4200-85x\\]</div></li><li><p class=\"facit-rubrik\">Antalet månader</p><div class=\"facit-matte\">\\[x=4200/85\\approx49{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter ungefär 49,4 månader.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Börja med att lösa \\(E(t)=0\\). Fundera sedan på skillnaden mellan att en modell ger fysiskt möjliga värden och att den verkligen stämmer med mätdata.</p>",
+        "ledtrad": "<p>Sätt in 0 i stället för y.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Ett företag modellerar sin elförbrukning med \\(E(t)=4200-85t\\), där \\(t\\) är antalet månader sedan en energiåtgärd genomfördes och \\(E\\) mäts i kWh per månad.</p><p>Ange det största tidsintervall där modellen åtminstone ger icke-negativa värden.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tiden efter åtgärden kräver \\(t\\ge0\\), och icke-negativ förbrukning kräver \\(t\\le49{,}4\\).</p></li><li><p>Det största intervallet är alltså ungefär \\(0\\le t\\le49{,}4\\).</p></li></ol></div>",
+        "t": "<p>Ett företag vill spara el. Efter x månader räknar företaget med att använda y kWh per månad. Formeln är \\(y=4200-85x\\).</p><p>För vilka värden på x är både tiden och elanvändningen minst noll?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiden börjar vid noll</p><div class=\"facit-matte\">\\[x\\ge0\\]</div></li><li><p class=\"facit-rubrik\">Elanvändningen får inte bli negativ</p><div class=\"facit-matte\">\\[4200-85x\\ge0\\]</div><div class=\"facit-matte\">\\[x\\le4200/85\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le x\\le 4200/85\\), alltså från starten till ungefär 49,4 månader.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Börja med att lösa \\(E(t)=0\\). Fundera sedan på skillnaden mellan att en modell ger fysiskt möjliga värden och att den verkligen stämmer med mätdata.</p>",
+        "ledtrad": "<p>Vid starten är x = 0. När börjar formeln ge negativa tal?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Ett företag modellerar sin elförbrukning med \\(E(t)=4200-85t\\), där \\(t\\) är antalet månader sedan en energiåtgärd genomfördes och \\(E\\) mäts i kWh per månad.</p><p>Förklara varför detta inte betyder att modellen säkert är tillförlitlig under hela intervallet.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Icke-negativa modellvärden är bara ett nödvändigt rimlighetsvillkor.</p></li><li><p>Den verkliga förbrukningen behöver inte fortsätta minska linjärt med 85 kWh per månad under hela intervallet.</p></li></ol></div>",
+        "t": "<p>Ett företag vill spara el. Efter x månader räknar företaget med att använda y kWh per månad. Formeln är \\(y=4200-85x\\).</p><p>Formeln ger minst noll fram till ungefär 49,4 månader. Kan företaget lita på formeln hela den tiden bara för att y inte är negativt? Förklara.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Formeln räknar med samma minskning varje månad</p><p>Maskiner som måste vara i gång kan göra att företaget snart inte kan minska elanvändningen med ytterligare 85 kWh.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej. Minskningen kan avta långt innan y når noll.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Börja med att lösa \\(E(t)=0\\). Fundera sedan på skillnaden mellan att en modell ger fysiskt möjliga värden och att den verkligen stämmer med mätdata.</p>",
+        "ledtrad": "<p>Måste företaget kunna spara lika mycket el varje månad?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka linjära modeller i en situation"
-    ]
+    ],
+    "spelIntro": "<p>Ett företag vill spara el. Efter x månader räknar företaget med att använda y kWh per månad. Formeln är \\(y=4200-85x\\).</p>",
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "2.443",
@@ -119882,8 +119993,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En taxikostnad modelleras med \\(K(x)=65+18x\\), där \\(x\\) är körsträckan i kilometer. Varför är negativa \\(x\\)-värden inte meningsfulla?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Variabelns matematiska domän begränsas av vad den representerar i verkligheten.</p></li></ol><p class=\"facit-svar\"><strong>Svar: x beskriver en körsträcka och kan därför inte vara negativ i den här modellen.</strong></p></div>",
+    "t": "<p>En taxiresa på x kilometer kostar y kr enligt \\(y=65+18x\\). Varför kan x inte vara negativt här?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan i kilometer</p><p>När resan börjar har taxin kört 0 km. Varje kilometer gör sträckan längre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> x är en körsträcka och kan inte vara negativ.</p></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -119895,7 +120006,7 @@ window.BANKMA1 = [
       "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad betyder x konkret?</p>",
+    "ledtrad": "<p>Vad mäter x under resan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -119903,7 +120014,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
     ],
-    "alternativ": [{"txt": "Startavgiften gör att x måste vara större än 65.", "ratt": false, "kommentar": "65 kr är startavgiften. Den har inget att göra med hur långt man åker."}, {"txt": "Negativa tal får aldrig användas i linjära funktioner.", "ratt": false, "kommentar": "Linjära funktioner kan ha negativa x. Problemet är vad x betyder här."}, {"txt": "Taxikostnader måste alltid modelleras exponentiellt.", "ratt": false, "kommentar": "Kostnaden ökar lika mycket för varje kilometer, så en linjär modell passar."}, {"txt": "x beskriver en körsträcka och kan därför inte vara negativ i den här modellen.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Startavgiften gör att x måste vara större än 65.",
+        "ratt": false,
+        "kommentar": "65 kr är startavgiften. Den har inget att göra med hur långt man åker."
+      },
+      {
+        "txt": "Negativa tal får aldrig användas i linjära funktioner.",
+        "ratt": false,
+        "kommentar": "Linjära funktioner kan ha negativa x. Problemet är vad x betyder här."
+      },
+      {
+        "txt": "Taxikostnader måste alltid modelleras exponentiellt.",
+        "ratt": false,
+        "kommentar": "Kostnaden ökar lika mycket för varje kilometer, så en linjär modell passar."
+      },
+      {
+        "txt": "x beskriver en körsträcka och kan därför inte vara negativ i den här modellen.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "6.57",
@@ -121131,26 +121263,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En taxi tar 75 kr i startavgift och 14 kr per kilometer. Skriv en modell \\(K(x)\\) för kostnaden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Startavgiften 75 kr betalas även när</p><div class=\"facit-matte\">\\[x=0\\].</div></div></li><li><p>Varje körd kilometer lägger sedan till 14 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K(x)=75+14x\\).</p></div></div>",
+    "t": "<p>En taxi tar 75 kr i startavgift och 14 kr per kilometer. Skriv en formel för priset y kr om du åker x kilometer.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för sträckan</p><div class=\"facit-matte\">\\[14\\cdot x=14x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 75 kr vid start</p><div class=\"facit-matte\">\\[y=14x+75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=14x+75\\).</p></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
-    "svarstyp": "ekvation",
-    "rättSvar": "K(x)=75+14x",
+    "svarstyp": "uttryck",
+    "rättSvar": "y=14*x+75",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "modellering"
     ],
-    "ledtrad": "<p>Kostnaden består av en fast del på 75 kr och en rörlig del på 14 kr per kilometer.</p>",
+    "ledtrad": "<p>Vad kostar x kilometer innan du lägger till startavgiften?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "svarFormat": "uttryck",
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "6.88",
@@ -121301,26 +121435,28 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mobilabonnemang kostar 129 kr per månad plus 0,60 kr per extra minut. Skriv en matematisk modell för månadskostnaden \\(K(x)\\) när \\(x\\) extra minuter används.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>129 kr är den fasta månadsavgiften.</p></li><li><p>De extra minuterna kostar \\(0{,}60x\\) kronor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(K(x)=129+0{,}60x\\).</p></div></div>",
+    "t": "<p>Ett mobilabonnemang kostar 129 kr i månaden. Varje extra minut kostar 0,60 kr. Skriv en formel för priset y kr en månad med x extra minuter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för x extra minuter</p><div class=\"facit-matte\">\\[0{,}60\\cdot x=0{,}60x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till månadsavgiften</p><div class=\"facit-matte\">\\[y=129+0{,}60x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=129+0{,}60x\\).</p></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
-    "svarstyp": "ekvation",
-    "rättSvar": "K(x)=129+0.60x",
+    "svarstyp": "uttryck",
+    "rättSvar": "y=129+0.60*x",
     "tolerans": null,
     "självrättning": true,
     "formaga": [
       "modellering"
     ],
-    "ledtrad": "<p>129 kr är den fasta kostnaden. Den rörliga delen är 0,60 gånger antalet extra minuter.</p>",
+    "ledtrad": "<p>Vilket belopp betalar du även när du inte använder några extra minuter?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "svarFormat": "uttryck",
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "6.92",
@@ -123197,9 +123333,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två abonnemang kostar \\(A(x)=129+0{,}80x\\) och \\(B(x)=189+0{,}30x\\) kronor, där \\(x\\) är antalet extra minuter.</p><p>a) För vilket \\(x\\) kostar abonnemangen lika mycket?<br>b) Vilket abonnemang är billigast för \\(x\\) mindre än brytpunkten?<br>c) Vilket är billigast för \\(x\\) större än brytpunkten?</p>",
-    "kgInstruktion": "Svara A eller B i b) och c).",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt modellerna lika:</p><div class=\"facit-matte\">\\[129+0{,}80x=189+0{,}30x\\Rightarrow0{,}50x=60\\Rightarrow x=120\\].</div></li><li><p>Före 120 minuter är A billigast eftersom A har lägre startavgift.</p></li><li><p>Efter 120 minuter är B billigast eftersom B har lägre kostnad per extra minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> lika vid 120 minuter; A billigare före och B billigare efter.</p></div>",
+    "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>a) Vid hur många extra minuter är priset lika för A och B?</p><p>b) Vilket abonnemang är billigast om du ringer färre extra minuter än så?</p><p>c) Vilket abonnemang är billigast om du ringer fler extra minuter än så?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma pris</p><div class=\"facit-matte\">\\[129+0{,}80x=189+0{,}30x\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden per minut ska täcka 60 kr</p><div class=\"facit-matte\">\\[0{,}50x=60\\]</div><div class=\"facit-matte\">\\[x=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 extra minuter.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför de fasta avgifterna</p><p>A kostar 129 kr från början och B kostar 189 kr. A är billigare fram till 120 extra minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför priset för nästa minut</p><p>A ökar med 80 öre per minut och B med 30 öre. B är därför billigare efter 120 extra minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div></div></div></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -123219,15 +123354,15 @@ window.BANKMA1 = [
       "modellering",
       "procedur"
     ],
-    "ledtrad": "<p>Sätt A(x)=B(x). Jämför sedan antingen lutningarna eller testa ett x-värde på vardera sidan om brytpunkten.</p>",
+    "ledtrad": "<p>Hur mycket skiljer de fasta avgifterna? Hur mycket skiljer minutpriserna?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
-      "brytpunkt",
-      "före",
-      "efter"
+      "a",
+      "b",
+      "c"
     ],
     "svarFormat": [
       "numeriskt",
@@ -123238,33 +123373,33 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Två abonnemang kostar \\(A(x)=129+0{,}80x\\) och \\(B(x)=189+0{,}30x\\) kronor, där \\(x\\) är antalet extra minuter.</p><p>För vilket \\(x\\) kostar abonnemangen lika mycket?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt kostnaderna lika:</p><div class=\"facit-matte\">\\[129+0{,}80x=189+0{,}30x\\].</div></div></li><li><div class=\"facit-matte\">\\[0{,}50x=60\\Rightarrow x=120\\].</div></li></ol></div>",
+        "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>Vid hur många extra minuter är priset lika för A och B?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma pris</p><div class=\"facit-matte\">\\[129+0{,}80x=189+0{,}30x\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden per minut ska täcka 60 kr</p><div class=\"facit-matte\">\\[0{,}50x=60\\]</div><div class=\"facit-matte\">\\[x=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 extra minuter.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Sätt A(x)=B(x). Jämför sedan antingen lutningarna eller testa ett x-värde på vardera sidan om brytpunkten.</p>",
+        "ledtrad": "<p>Hur mycket skiljer de fasta avgifterna? Hur mycket skiljer minutpriserna?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Två abonnemang kostar \\(A(x)=129+0{,}80x\\) och \\(B(x)=189+0{,}30x\\) kronor, där \\(x\\) är antalet extra minuter.</p><p>Vilket abonnemang är billigast för \\(x\\) mindre än brytpunkten?</p><p><em>Brytpunkten är \\(x=120\\) minuter.</em></p>",
+        "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>Priserna är lika vid 120 extra minuter. Vilket abonnemang är billigast om du ringer färre extra minuter än så?</p>",
         "kgInstruktion": "Svara A eller B.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Före brytpunkten är A billigare eftersom A har den lägre fasta avgiften.</p></li></ol><p class=\"facit-svar\"><strong>Svar: A.</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför de fasta avgifterna</p><p>A kostar 129 kr från början och B kostar 189 kr. A är billigare fram till 120 extra minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Sätt A(x)=B(x). Jämför sedan antingen lutningarna eller testa ett x-värde på vardera sidan om brytpunkten.</p>",
+        "ledtrad": "<p>Jämför priserna utan några extra minuter.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Två abonnemang kostar \\(A(x)=129+0{,}80x\\) och \\(B(x)=189+0{,}30x\\) kronor, där \\(x\\) är antalet extra minuter.</p><p>Vilket är billigast för \\(x\\) större än brytpunkten?</p><p><em>Brytpunkten är \\(x=120\\) minuter.</em></p>",
+        "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>Priserna är lika vid 120 extra minuter. Vilket abonnemang är billigast om du ringer fler extra minuter än så?</p>",
         "kgInstruktion": "Svara A eller B.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter brytpunkten är B billigare eftersom B har den lägre kostnaden per extra minut.</p></li></ol><p class=\"facit-svar\"><strong>Svar: B.</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför priset för nästa minut</p><p>A ökar med 80 öre per minut och B med 30 öre. B är därför billigare efter 120 extra minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Sätt A(x)=B(x). Jämför sedan antingen lutningarna eller testa ett x-värde på vardera sidan om brytpunkten.</p>",
+        "ledtrad": "<p>Vilket pris ökar minst för varje ny minut?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -123272,7 +123407,14 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "spelIntro": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p>",
+    "svarEnhet": [
+      "min",
+      null,
+      null
+    ],
+    "ändrad": "2026-12-18-xy"
   },
   {
     "id": "6.141",

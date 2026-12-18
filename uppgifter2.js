@@ -37201,26 +37201,34 @@ window.BANK2 = [
     "niva": "E",
     "typ": "beräkna intensitetsmaximum med Wiens lag",
     "poang": "(2/0/0)",
-    "t": "<p>En stjärna kan approximeras som en svartkropp med yttemperaturen 4500 K.</p><p>Vid vilken våglängd ligger intensitetsmaximum?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Wiens förskjutningslag är</p><div class=\"facit-matte\">\\[\\lambda_{\\max} T=2{,}90\\cdot10^{-3}\\,\\mathrm{m\\,K}\\].</div></div></li><li><div class=\"facit-matte\">\\[\\lambda_{\\max}=\\frac{2{,}90\\cdot10^{-3}}{4500}=6{,}44\\cdot10^{-7}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximum ligger vid cirka \\(644{,}4\\ \\mathrm{nm}\\).</p></div>",
+    "t": "<p>En röd jättestjärna har yttemperaturen 4 500 K. Vid vilken våglängd har stjärnans spektrum sin topp om stjärnan strålar som en svartkropp?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag \\(\\lambda_{\\max}T=b\\)</p><div class=\"facit-matte\">\\[\\lambda_{\\max}=\\frac{2{,}898\\cdot10^{-3}}{4500}\\,\\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Från meter till nanometer</p><div class=\"facit-matte\">\\[6{,}44\\cdot10^{-7}\\,\\mathrm m=644\\,\\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 644 nm.</p></div>",
     "familj": "Wiens förskjutningslag",
     "familjNyckel": "temperaturstralning__temperaturstralning_wien_och_stefanboltzmann",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 644.4444444444445,
-    "tolerans": 2,
+    "rättSvar": 644.0,
+    "tolerans": 0.5,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
     "familjNyckelTidigare": "temperaturstralning__wiens_forskjutningslag",
     "familjNyckelFöreHierarki": "temperaturstralning__temperaturstralning_wien_och_stefan_boltzmann",
-    "ledtrad": "<p>Wiens förskjutningslag är \\(\\lambda_{\\max} T=2{,}90\\cdot10^{-3}\\,\\mathrm{m\\,K}\\).</p>",
+    "ledtrad": "<p>Vilken lag kopplar temperaturen till läget för toppen i ett spektrum?</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "svarTabell": [
+      [
+        644.4444444444445,
+        643.9493233333334
+      ]
+    ],
+    "svarVardesiffror": 3,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -37229,28 +37237,37 @@ window.BANK2 = [
     "kap": 4,
     "omr": "temperaturstralning",
     "niva": "E",
-    "typ": "beräkna intensitetsmaximum med Wiens lag",
+    "typ": "jämföra toppvåglängder för två stjärnor",
     "poang": "(2/0/0)",
-    "t": "<p>En stjärna kan approximeras som en svartkropp med yttemperaturen 7200 K.</p><p>Vid vilken våglängd ligger intensitetsmaximum?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Wiens förskjutningslag är</p><div class=\"facit-matte\">\\[\\lambda_{\\max} T=2{,}90\\cdot10^{-3}\\,\\mathrm{m\\,K}\\].</div></div></li><li><div class=\"facit-matte\">\\[\\lambda_{\\max}=\\frac{2{,}90\\cdot10^{-3}}{7200}=4{,}03\\cdot10^{-7}\\ \\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Maximum ligger vid cirka \\(402{,}8\\ \\mathrm{nm}\\).</p></div>",
+    "t": "<p>Två stjärnor strålar som svartkroppar. Den ena har yttemperaturen 4 800 K och ett strålningsmaximum vid 604 nm. Vid vilken våglängd ligger maximum för den andra stjärnan som har yttemperaturen 7 200 K?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Wiens förskjutningslag \\(\\lambda_1 T_1=\\lambda_2 T_2\\)</p><p>Den varmare stjärnan har sin topp vid en kortare våglängd.</p></li><li><p class=\"facit-rubrik\">Temperaturerna ger förhållandet mellan våglängderna</p><div class=\"facit-matte\">\\[\\lambda_2=604\\cdot\\frac{4800}{7200}\\,\\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 403 nm.</p></div>",
     "familj": "Wiens förskjutningslag",
     "familjNyckel": "temperaturstralning__temperaturstralning_wien_och_stefanboltzmann",
     "formaga": [
       "procedur"
     ],
     "svarstyp": "numeriskt",
-    "rättSvar": 402.7777777777777,
-    "tolerans": 2,
+    "rättSvar": 402.6666666666667,
+    "tolerans": 1,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
     "familjNyckelTidigare": "temperaturstralning__wiens_forskjutningslag",
     "familjNyckelFöreHierarki": "temperaturstralning__temperaturstralning_wien_och_stefan_boltzmann",
-    "ledtrad": "<p>Wiens förskjutningslag är \\(\\lambda_{\\max} T=2{,}90\\cdot10^{-3}\\,\\mathrm{m\\,K}\\).</p>",
+    "ledtrad": "<p>Vad händer med våglängden om temperaturen ökar och produkten av de två är konstant?</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "svarVardesiffror": 3,
+    "svarTabell": [
+      [
+        402.5,
+        402.77777777777777,
+        402.46832708333335
+      ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -43809,26 +43826,34 @@ window.BANK2 = [
     "omr": "temperaturstralning",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>En stjärna har temperaturen 5800 K.</p><p>Bestäm våglängden för intensitetsmaximum i nm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Wiens lag \\(\\lambda_{max}T=b\\) kopplar toppvåglängden till temperaturen: högre temperatur ger kortare toppvåglängd.</p></li><li><p>\\[\\lambda_{max}=\\frac{2{,}90\\cdot10^{-3}}{5800}=5{,}0\\cdot10^{-7}\\ \\mathrm m=500\\ \\mathrm{nm}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 500 nm.</p></div></div>",
+    "t": "<p>Modellera solen som en svartkropp med yttemperaturen 5 800 K. Vid vilken våglängd är solens utstrålade effekt per våglängdsintervall störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Solen som svartkropp</p><p>Enligt Wiens förskjutningslag är \\(\\lambda_{\\max}=b/T\\).</p><div class=\"facit-matte\">\\[\\lambda_{\\max}=\\frac{2{,}898\\cdot10^{-3}}{5800}\\,\\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Toppen ligger i det synliga området</p><div class=\"facit-matte\">\\[\\lambda_{\\max}\\approx 5{,}00\\cdot10^{-7}\\,\\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 500 nm.</p></div>",
     "familj": "Wiens förskjutningslag",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "temperaturstralning__temperaturstralning_wien_och_stefanboltzmann",
     "svarstyp": "numeriskt",
-    "rättSvar": 500,
-    "tolerans": 10,
+    "rättSvar": 499.6551724137931,
+    "tolerans": 0.5,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
     "miniräknare": true,
     "familjNyckelFöreHierarki": "temperaturstralning__temperaturstralning_wien_och_stefan_boltzmann",
-    "ledtrad": "<p>Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
+    "ledtrad": "<p>Sök våglängden för solspektrumets topp. Vilken konstant i formelsamlingen har enheten meter gånger kelvin?</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "svarTabell": [
+      [
+        500.0,
+        499.61585431034484
+      ]
+    ],
+    "svarVardesiffror": 3,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -50712,25 +50737,34 @@ window.BANK2 = [
     "omr": "temperaturstralning",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>En kropp kan approximeras som en svartkropp med temperaturen 5800 K.</p><p>Vid vilken våglängd ligger strålningsmaximum?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Wiens lag \\(\\lambda_{max}T=b\\) kopplar toppvåglängden till temperaturen: högre temperatur ger kortare toppvåglängd.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lös ut \\(\\lambda_{max}\\) ur Wiens lag.</p></li><li><div class=\"facit-matte\">\\[\\lambda_{max}=\\frac{2{,}898\\cdot10^{-3}}{5800}=500\\,\\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(500\\,\\mathrm{nm}\\).</p></div></div></div>",
+    "t": "<p>En spektrometer visar att strålningen från en svartkropp har sitt maximum vid våglängden 966 nm. Vilken temperatur har svartkroppen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Våglängden för strålningsmaximum</p><div class=\"facit-matte\">\\[966\\,\\mathrm{nm}=9{,}66\\cdot10^{-7}\\,\\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Temperaturen ur Wiens förskjutningslag</p><div class=\"facit-matte\">\\[T=\\frac{b}{\\lambda_{\\max}}\\]</div><div class=\"facit-matte\">\\[=\\frac{2{,}898\\cdot10^{-3}}{9{,}66\\cdot10^{-7}}\\,\\mathrm K\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 000 K.</p></div>",
     "familj": "Wiens förskjutningslag",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "temperaturstralning__temperaturstralning_wien_och_stefanboltzmann",
     "svarstyp": "numeriskt",
-    "rättSvar": 499.65517241379314,
-    "tolerans": 7.494827586206897,
+    "rättSvar": 3000.0,
+    "tolerans": 0.5,
     "självrättning": true,
     "svarFormat": "numeriskt",
-    "svarEnhet": "nm",
+    "svarEnhet": "K",
     "familjNyckelFöreHierarki": "temperaturstralning__temperaturstralning_wien_och_stefan_boltzmann",
-    "ledtrad": "<p>Lös ut \\(\\lambda_{max}\\) ur Wiens lag. Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
+    "ledtrad": "<p>Börja med att uttrycka våglängden i meter. Vilken storhet ska du lösa ut ur Wiens lag?</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "typ": "bestämma temperaturen ur en uppmätt toppvåglängd",
+    "svarTabell": [
+      [
+        3002.0703933747413,
+        2999.7639285714286
+      ]
+    ],
+    "svarVardesiffror": 3,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -50740,8 +50774,8 @@ window.BANK2 = [
     "omr": "temperaturstralning",
     "niva": "E",
     "poang": "(2/0/0)",
-    "t": "<p>En kropp kan approximeras som en svartkropp med temperaturen 3200 K.</p><p>Vid vilken våglängd ligger strålningsmaximum?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Wiens lag \\(\\lambda_{max}T=b\\) kopplar toppvåglängden till temperaturen: högre temperatur ger kortare toppvåglängd.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lös ut \\(\\lambda_{max}\\) ur Wiens lag.</p></li><li><div class=\"facit-matte\">\\[\\lambda_{max}=\\frac{2{,}898\\cdot10^{-3}}{3200}=906\\,\\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(906\\,\\mathrm{nm}\\).</p></div></div></div>",
+    "t": "<p>Glödtråden i en studiolampa har temperaturen 3 200 K. Anta att glödtråden strålar som en svartkropp. Beräkna våglängden för strålningsmaximum.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Glödtrådens strålningsmaximum enligt Wiens förskjutningslag</p><div class=\"facit-matte\">\\[\\lambda_{\\max}=\\frac{b}{T}\\]</div><div class=\"facit-matte\">\\[=\\frac{2{,}898\\cdot10^{-3}}{3200}\\,\\mathrm m\\]</div></li><li><p class=\"facit-rubrik\">Toppen ligger i det infraröda området</p><div class=\"facit-matte\">\\[\\lambda_{\\max}\\approx9{,}06\\cdot10^{-7}\\,\\mathrm m\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 906 nm.</p></div>",
     "familj": "Wiens förskjutningslag",
     "formaga": [
       "procedur"
@@ -50749,16 +50783,24 @@ window.BANK2 = [
     "familjNyckel": "temperaturstralning__temperaturstralning_wien_och_stefanboltzmann",
     "svarstyp": "numeriskt",
     "rättSvar": 905.625,
-    "tolerans": 13.584375,
+    "tolerans": 0.5,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
     "familjNyckelFöreHierarki": "temperaturstralning__temperaturstralning_wien_och_stefan_boltzmann",
-    "ledtrad": "<p>Lös ut \\(\\lambda_{max}\\) ur Wiens lag. Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
+    "ledtrad": "<p>En lampa avger också strålning som ögat inte ser. Använd glödtrådens temperatur för att hitta toppen i hela spektrumet.</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "svarTabell": [
+      [
+        906.25,
+        905.5537359375
+      ]
+    ],
+    "svarVardesiffror": 3,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -50768,25 +50810,28 @@ window.BANK2 = [
     "omr": "temperaturstralning",
     "niva": "C",
     "poang": "(1/2/0)",
-    "t": "<p>En kropp kan approximeras som en svartkropp med temperaturen 10000 K.</p><p>Vid vilken våglängd ligger strålningsmaximum?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Fysikalisk idé:</strong> Wiens lag \\(\\lambda_{max}T=b\\) kopplar toppvåglängden till temperaturen: högre temperatur ger kortare toppvåglängd.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Lös ut \\(\\lambda_{max}\\) ur Wiens lag.</p></li><li><div class=\"facit-matte\">\\[\\lambda_{max}=\\frac{2{,}898\\cdot10^{-3}}{10000}=290\\,\\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(290\\,\\mathrm{nm}\\).</p></div></div></div>",
+    "t": "<p>Strålningen från en svartkropp har sitt maximum vid 580 nm. Temperaturen i kelvin höjs med 25 %. Vid vilken våglängd ligger maximum efter uppvärmningen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Temperaturökningen i kelvin</p><div class=\"facit-matte\">\\[T_2=1{,}25\\,T_1\\]</div></li><li><p class=\"facit-rubrik\">Våglängden enligt Wiens förskjutningslag</p><p>Produkten av toppvåglängd och absolut temperatur är konstant.</p><div class=\"facit-matte\">\\[\\lambda_2=\\frac{\\lambda_1}{1{,}25}=\\frac{580}{1{,}25}\\,\\mathrm{nm}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 464 nm.</p></div>",
     "familj": "Wiens förskjutningslag",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "temperaturstralning__temperaturstralning_wien_och_stefanboltzmann",
     "svarstyp": "numeriskt",
-    "rättSvar": 289.8,
-    "tolerans": 4.347,
+    "rättSvar": 464,
+    "tolerans": 0.5,
     "självrättning": true,
     "svarFormat": "numeriskt",
     "svarEnhet": "nm",
     "familjNyckelFöreHierarki": "temperaturstralning__temperaturstralning_wien_och_stefan_boltzmann",
-    "ledtrad": "<p>Lös ut \\(\\lambda_{max}\\) ur Wiens lag. Använd Wiens lag för sambandet mellan temperatur och toppvåglängd, och Stefan–Boltzmanns lag när total utstrålad effekt eller luminositet efterfrågas.</p>",
+    "ledtrad": "<p>Skriv den nya temperaturen som en faktor gånger den gamla. Hur påverkar faktorn toppvåglängden?</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "typ": "bestämma toppvåglängden efter en procentuell temperaturökning",
+    "svarVardesiffror": 3,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -50796,8 +50841,8 @@ window.BANK2 = [
     "omr": "temperaturstralning",
     "niva": "C",
     "poang": "(1/2/0)",
-    "t": "<p>En ideal svartkropp har temperaturen 450 K.</p><p>Hur stor strålningseffekt avges per kvadratmeter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Fysikalisk idé:</strong> Stefan–Boltzmanns lag ger</p><div class=\"facit-matte\">\\[P/A=\\sigma T^4\\].</div></div></li><li><p>Fjärdepotensen gör att även en måttlig temperaturökning kan ge en stor effektökning.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt temperaturen i kelvin direkt i Stefan–Boltzmanns lag.</p></li><li><div class=\"facit-matte\">\\[\\frac PA=5{,}67\\cdot10^{-8}\\cdot450^4=2325{,}2\\,\\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(2325\\,\\mathrm{W/m^2}\\).</p></div></div></div>",
+    "t": "<p>En ugns innervägg håller temperaturen 450 K. Hur stor effekt strålar väggen ut per kvadratmeter om den fungerar som en svartkropp?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Utstrålad effekt per area enligt Stefan–Boltzmanns lag</p><div class=\"facit-matte\">\\[\\frac{P}{A}=\\sigma T^4\\]</div></li><li><p class=\"facit-rubrik\">Väggens absoluta temperatur</p><div class=\"facit-matte\">\\[\\frac{P}{A}=5{,}67\\cdot10^{-8}\\cdot450^4\\,\\mathrm{W/m^2}\\]</div><div class=\"facit-matte\">\\[\\approx 2325\\,\\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 300 W/m².</p></div>",
     "familj": "Stefan–Boltzmanns lag",
     "formaga": [
       "procedur"
@@ -50810,11 +50855,18 @@ window.BANK2 = [
     "svarFormat": "numeriskt",
     "svarEnhet": "W/m²",
     "familjNyckelFöreHierarki": "temperaturstralning__temperaturstralning_wien_och_stefan_boltzmann",
-    "ledtrad": "<p>Sätt temperaturen i kelvin direkt i Stefan–Boltzmanns lag.</p>",
+    "ledtrad": "<p>Utgå från Stefan–Boltzmanns lag. Hur kan du få effekten per kvadratmeter utan att känna till väggens area?</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "svarVardesiffror": 2,
+    "svarTabell": [
+      [
+        2325.0543749999997
+      ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "miniräknare": true,
@@ -50824,25 +50876,34 @@ window.BANK2 = [
     "omr": "temperaturstralning",
     "niva": "C",
     "poang": "(0/3/0)",
-    "t": "<p>En ideal svartkropp har temperaturen 900 K.</p><p>Hur stor strålningseffekt avges per kvadratmeter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Fysikalisk idé:</strong> Stefan–Boltzmanns lag ger</p><div class=\"facit-matte\">\\[P/A=\\sigma T^4\\].</div></div></li><li><p>Fjärdepotensen gör att även en måttlig temperaturökning kan ge en stor effektökning.</p></li></ol><div class=\"facit-v2\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-metod\">Sätt temperaturen i kelvin direkt i Stefan–Boltzmanns lag.</p></li><li><div class=\"facit-matte\">\\[\\frac PA=5{,}67\\cdot10^{-8}\\cdot900^4=37203{,}3\\,\\mathrm{W/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka \\(37203\\,\\mathrm{W/m^2}\\).</p></div></div></div>",
+    "t": "<p>En svartkropp strålar ut 7,35 kW per kvadratmeter vid 600 K. Hur stor effekt strålar den ut per kvadratmeter när temperaturen har stigit till 900 K?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Stefan–Boltzmanns lag för samma yta</p><p>Effekten per kvadratmeter är proportionell mot den absoluta temperaturen upphöjd till fyra.</p></li><li><p class=\"facit-rubrik\">Temperaturkvoten upphöjd till fyra</p><div class=\"facit-matte\">\\[\\frac{P_2}{A}=7{,}35\\cdot\\left(\\frac{900}{600}\\right)^4\\,\\mathrm{kW/m^2}\\]</div><div class=\"facit-matte\">\\[\\approx37{,}21\\,\\mathrm{kW/m^2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37,2 kW/m².</p></div>",
     "familj": "Stefan–Boltzmanns lag",
     "formaga": [
       "procedur"
     ],
     "familjNyckel": "temperaturstralning__temperaturstralning_wien_och_stefanboltzmann",
     "svarstyp": "numeriskt",
-    "rättSvar": 37203.326563058996,
-    "tolerans": 558.0498984458849,
+    "rättSvar": 37.209375,
+    "tolerans": 0.05,
     "självrättning": true,
     "svarFormat": "numeriskt",
-    "svarEnhet": "W/m²",
+    "svarEnhet": "kW/m²",
     "familjNyckelFöreHierarki": "temperaturstralning__temperaturstralning_wien_och_stefan_boltzmann",
-    "ledtrad": "<p>Sätt temperaturen i kelvin direkt i Stefan–Boltzmanns lag.</p>",
+    "ledtrad": "<p>Börja med förhållandet mellan temperaturerna. Vilken exponent har temperaturen i Stefan–Boltzmanns lag?</p>",
     "familjTidigare": [
       "Temperaturstrålning: Wien och Stefan–Boltzmann"
     ],
-    "traningsniva": 1
+    "traningsniva": 1,
+    "typ": "bestämma utstrålad effekt per area med en temperaturkvot",
+    "svarVardesiffror": 3,
+    "svarTabell": [
+      [
+        37.200869999999995,
+        37.203326563058994
+      ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "GY25-FY2-TR-01",

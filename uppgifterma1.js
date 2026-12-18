@@ -43012,7 +43012,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -43418,7 +43417,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -43852,7 +43850,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -43954,7 +43951,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -44150,7 +44146,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -45101,7 +45096,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "bestamma_linjar_funktion",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -45782,7 +45776,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -45845,7 +45838,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -45890,7 +45882,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -47022,7 +47013,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -47081,7 +47071,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -47146,7 +47135,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -47210,7 +47198,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -47387,7 +47374,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -47450,7 +47436,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -47624,7 +47609,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "grafisk_ekvationslosning",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -47738,7 +47722,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "grafisk_ekvationslosning",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -47820,7 +47803,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "grafisk_ekvationslosning",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -47985,7 +47967,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -48017,7 +47998,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -48194,7 +48174,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -48330,7 +48309,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -49628,7 +49606,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -49697,7 +49674,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -49728,7 +49704,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -49760,7 +49735,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -49862,7 +49836,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -51285,7 +51258,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "exponentialfunktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -51947,7 +51919,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "jamfora_modeller",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -52755,7 +52726,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "bestamma_linjar_funktion",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53075,7 +53045,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53182,7 +53151,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53246,7 +53214,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53310,7 +53277,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53350,7 +53316,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53414,7 +53379,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53446,7 +53410,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53479,7 +53442,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53545,7 +53507,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -53651,7 +53612,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "exponentialfunktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -54014,7 +53974,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -54460,7 +54419,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -54493,7 +54451,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -54524,7 +54481,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "bestamma_linjar_funktion",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -54768,7 +54724,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -54876,7 +54831,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -54951,7 +54905,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -55038,7 +54991,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -55112,7 +55064,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -55177,7 +55128,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -55423,7 +55373,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -55454,7 +55403,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -55539,7 +55487,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -55606,7 +55553,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -55810,7 +55756,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -55843,7 +55788,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -55943,7 +55887,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -55986,7 +55929,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -56223,7 +56165,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -56441,7 +56382,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -56475,7 +56415,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -56775,7 +56714,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57354,7 +57292,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57386,7 +57323,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57418,7 +57354,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57450,7 +57385,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57483,7 +57417,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57516,7 +57449,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57548,7 +57480,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57581,7 +57512,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57613,7 +57543,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -57646,7 +57575,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -59125,7 +59053,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -59158,7 +59085,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -59191,7 +59117,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -59257,7 +59182,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -59554,7 +59478,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "bestamma_linjar_funktion",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -59901,7 +59824,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -59955,7 +59877,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "exponentialfunktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -60411,7 +60332,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -60444,7 +60364,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -60477,7 +60396,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "bestamma_linjar_funktion",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -60609,7 +60527,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "bestamma_linjar_funktion",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -60677,7 +60594,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -60709,7 +60625,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "linjara_funktioner",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -62747,7 +62662,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -62779,7 +62693,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -62811,7 +62724,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -62843,7 +62755,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -62875,7 +62786,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -62907,7 +62817,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -63475,7 +63384,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -63508,7 +63416,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -63541,7 +63448,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -63574,7 +63480,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -63607,7 +63512,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -63640,7 +63544,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -123033,7 +122936,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "jamfora_modeller",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],
@@ -160139,7 +160041,6 @@ window.BANKMA1 = [
     "kap": 2,
     "omr": "funktionsbegreppet",
     "kurs": [
-      "1a",
       "1b",
       "1c"
     ],

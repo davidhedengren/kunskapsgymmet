@@ -24541,7 +24541,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>I en låda finns 8 röda och 12 blå kulor. Hur stor andel av kulorna är röda?</p>",
     "kgInstruktion": "Svara med ett bråk i enklaste form.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalt finns \\(8+12=20\\) kulor.</p></li><li><div class=\"facit-berakning\"><p>Den röda andelen är</p><div class=\"facit-matte\">\\[\\frac{8}{20}=\\frac25.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela är alla kulor</p><div class=\"facit-matte\">\\[8+12=20\\]</div></li><li><p class=\"facit-rubrik\">Andelen röda är delen genom det hela</p><div class=\"facit-matte\">\\[\\frac{8}{20}=\\frac25\\]</div><p>Förkorta med 4.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac25\\)</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": false,
@@ -24560,7 +24560,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andel som del av helhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.760",
@@ -24604,7 +24605,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>18 elever motsvarar 30 % av en grupp. Hur många elever finns i hela gruppen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt hela gruppen vara \\(x\\).</p></li><li><div class=\"facit-matte\">\\[0{,}30x=18\\Rightarrow x=\\frac{18}{0{,}30}=60.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 elever.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">10 % av gruppen är en tredjedel av 30 %</p><div class=\"facit-matte\">\\[18\\div3=6\\ \\text{elever}\\]</div></li><li><p class=\"facit-rubrik\">Hela gruppen är 100 %, alltså tio gånger så många</p><div class=\"facit-matte\">\\[10\\cdot6=60\\]</div></li><li><p class=\"facit-rubrik\">Det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}30}=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 elever.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -24622,7 +24623,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna det hela när delen och andelen är kända"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.762",
@@ -24634,8 +24636,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I klass A klarade 21 av 28 elever ett test. I klass B klarade 24 av 32 elever testet. Vilken klass hade störst andel godkända?</p><p>Svara A, B eller lika.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{21}{28}=0{,}75,\\qquad\\text{B: }\\frac{24}{32}=0{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> lika</p></div>",
+    "t": "<p>I klass A klarade 21 av 28 elever ett test. I klass B klarade 24 av 32 elever testet. Vilken klass hade störst andel godkända?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen godkända i klass A</p><div class=\"facit-matte\">\\[\\frac{21}{28}=\\frac34=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Andelen godkända i klass B</p><div class=\"facit-matte\">\\[\\frac{24}{32}=\\frac34=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Andelarna är lika</p><p>Båda bråken förkortas till tre fjärdedelar, fast antalen är olika.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Andelarna är lika stora, 75 % i båda klasserna.</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -24654,7 +24656,9 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra andelar"
-    ]
+    ],
+    "kgInstruktion": "Svara A, B eller lika.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.763",
@@ -24667,7 +24671,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En förening har 360 medlemmar. \\(\\frac{5}{12}\\) är ungdomar. Av ungdomarna spelar 40 % fotboll. Hur många av föreningens medlemmar är ungdomar som spelar fotboll?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först bestäms antalet ungdomar:</p><div class=\"facit-matte\">\\[360\\cdot\\frac{5}{12}=150.\\]</div></li><li><p>40 % av 150 är</p></li><li><div class=\"facit-matte\">\\[0{,}40\\cdot150=60.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 medlemmar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Antalet ungdomar: \\(\\frac5{12}\\) av 360</p><div class=\"facit-matte\">\\[360\\div12=30\\]</div><div class=\"facit-matte\">\\[5\\cdot30=150\\]</div></li><li><p class=\"facit-rubrik\">40 % av ungdomarna, inte av alla medlemmar</p><div class=\"facit-matte\">\\[0{,}40\\cdot150=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 medlemmar.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -24685,7 +24689,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.764",
@@ -25068,7 +25073,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv andelen \\(\\frac{7}{20}\\) i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac{7}{20}=\\frac{35}{100}=35\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med 5 så att nämnaren blir 100</p><div class=\"facit-matte\">\\[\\frac{7}{20}=\\frac{35}{100}=35\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35 %</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -25087,7 +25092,8 @@ window.BANKMA1 = [
     "svarFormat": "procent",
     "familjTidigare": [
       "Omvandla mellan bråk, decimalform och procent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.777",
@@ -25100,7 +25106,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv 0,45 som ett bråk i enklaste form.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[0{,}45=\\frac{45}{100}.\\]</div></li><li><div class=\"facit-berakning\"><p>Förkorta med 5:</p><div class=\"facit-matte\">\\[\\frac{45}{100}=\\frac9{20}.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac9{20}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,45 är 45 hundradelar</p><div class=\"facit-matte\">\\[0{,}45=\\frac{45}{100}\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med 5</p><div class=\"facit-matte\">\\[\\frac{45}{100}=\\frac{9}{20}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac9{20}\\)</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -25119,7 +25125,8 @@ window.BANKMA1 = [
     "svarFormat": "bråk",
     "familjTidigare": [
       "Omvandla mellan bråk, decimalform och procent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.778",
@@ -25164,7 +25171,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>\\(\\frac38\\) av 240 böcker är faktaböcker. Hur många faktaböcker finns det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>En åttondel av 240 är</p><div class=\"facit-matte\">\\[240/8=30.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Tre åttondelar är därför</p><div class=\"facit-matte\">\\[3\\cdot30=90.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 böcker.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En åttondel av 240 böcker</p><div class=\"facit-matte\">\\[240\\div8=30\\]</div></li><li><p class=\"facit-rubrik\">Tre åttondelar</p><div class=\"facit-matte\">\\[3\\cdot30=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90 böcker.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": false,
@@ -25182,7 +25189,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Beräkna delen när andelen är känd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.780",
@@ -25195,7 +25203,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>42 personer motsvarar 35 % av alla deltagare. Hur många deltagare finns det totalt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>35 % motsvarar 42 personer.</p></li><li><p>Då motsvarar 5 % \\(42/7=6\\) personer och 100 % motsvarar \\(20\\cdot6=120\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 deltagare.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">35 % är sju gånger 5 %</p><div class=\"facit-matte\">\\[42\\div7=6\\ \\text{personer är }5\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">100 % är tjugo gånger 5 %</p><div class=\"facit-matte\">\\[20\\cdot6=120\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[0{,}35\\cdot120=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 deltagare.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -25213,7 +25221,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Beräkna det hela när delen och andelen är kända"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.781",
@@ -25300,7 +25309,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>På en skola går 250 elever. 60 % av eleverna går i årskurs 1. Av eleverna i årskurs 1 spelar \\(\\frac25\\) i skolans lag. Hur många elever i årskurs 1 spelar i laget?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Först beräknas antalet i årskurs 1:</p><div class=\"facit-matte\">\\[0{,}60\\cdot250=150.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Därefter tas två femtedelar:</p><div class=\"facit-matte\">\\[\\frac25\\cdot150=60.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 elever.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elever i årskurs 1: 60 % av 250</p><div class=\"facit-matte\">\\[0{,}60\\cdot250=150\\]</div></li><li><p class=\"facit-rubrik\">Två femtedelar av eleverna i årskurs 1</p><div class=\"facit-matte\">\\[150\\div5=30\\]</div><div class=\"facit-matte\">\\[2\\cdot30=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 elever.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -25318,7 +25327,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.784",
@@ -25331,7 +25341,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tank är fylld till \\(\\frac35\\). När 24 liter fylls på är den fylld till \\(\\frac45\\). Hur många liter rymmer tanken när den är full?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ökningen från \\(\\frac35\\) till \\(\\frac45\\) är \\(\\frac15\\) av tanken.</p></li><li><p>Den femtedelen motsvarar 24 liter.</p></li><li><p>Hela tanken rymmer därför \\(5\\cdot24=120\\) liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 liter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Påfyllningen är en femtedel av tanken</p><div class=\"facit-matte\">\\[\\frac45-\\frac35=\\frac15\\]</div></li><li><p class=\"facit-rubrik\">En femtedel är 24 liter</p><div class=\"facit-matte\">\\[5\\cdot24=120\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 liter.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -25351,7 +25361,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Beräkna det hela från en förändring av andelen"
     ],
-      "svarEnhet": "l"
+    "svarEnhet": "l",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.785",
@@ -25364,7 +25375,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Det finns 320 biljetter till en föreställning. På förmiddagen säljs \\(\\frac38\\) av biljetterna. På eftermiddagen säljs 40 % av de biljetter som då återstår. Hur många biljetter finns kvar efter eftermiddagen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På förmiddagen säljs \\(\\frac38\\cdot320=120\\) biljetter.</p></li><li><div class=\"facit-berakning\"><p>Då återstår</p><div class=\"facit-matte\">\\[320-120=200.\\]</div></div></li><li><div class=\"facit-berakning\"><p>På eftermiddagen säljs</p><div class=\"facit-matte\">\\[0{,}40\\cdot200=80.\\]</div></div></li><li><div class=\"facit-berakning\"><p>Kvar blir</p><div class=\"facit-matte\">\\[200-80=120.\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 biljetter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sålt på förmiddagen: tre åttondelar av 320</p><div class=\"facit-matte\">\\[320\\div8=40\\]</div><div class=\"facit-matte\">\\[3\\cdot40=120\\]</div></li><li><p class=\"facit-rubrik\">Kvar efter förmiddagen</p><div class=\"facit-matte\">\\[320-120=200\\]</div></li><li><p class=\"facit-rubrik\">40 % av de 200 som är kvar säljs på eftermiddagen</p><div class=\"facit-matte\">\\[0{,}40\\cdot200=80\\]</div></li><li><p class=\"facit-rubrik\">Kvar efter eftermiddagen</p><div class=\"facit-matte\">\\[200-80=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 biljetter.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -25383,7 +25394,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.786",
@@ -142851,7 +142863,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många promille är talet 0,0075?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En promille är en tusendel.</p></li><li><p>Multiplicera därför decimalformen med 1000:</p><div class=\"facit-matte\">\\[0{,}0075\\cdot1000=7{,}5\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 ‰.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Promille betyder tusendelar: \\(1\\,‰=0{,}001\\)</p><p>Antalet promille är talet gånger 1 000.</p></li><li><p class=\"facit-rubrik\">Multiplicera med 1 000</p><div class=\"facit-matte\">\\[0{,}0075\\cdot1000=7{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 ‰</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -142870,7 +142882,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Omvandla mellan decimalform och promille"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.807",
@@ -142883,7 +142896,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många procent är 54 ml av 12 liter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv först mängderna i samma enhet: 12 liter = 12 000 ml.</p></li><li><div class=\"facit-berakning\"><p>Andelen är</p><div class=\"facit-matte\">\\[54/12000=0{,}0045\\].</div></div></li><li><div class=\"facit-berakning\"><p>I procent blir det</p><div class=\"facit-matte\">\\[0{,}0045\\cdot100=0{,}45\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,45 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda mängderna i milliliter</p><div class=\"facit-matte\">\\[12\\,\\text{liter}=12\\,000\\,\\text{ml}\\]</div></li><li><p class=\"facit-rubrik\">Andelen är delen genom det hela</p><div class=\"facit-matte\">\\[\\frac{54}{12\\,000}=0{,}0045\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}0045=0{,}45\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,45 %</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -142901,7 +142914,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Beräkna andel med olika enheter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.808",
@@ -142913,8 +142927,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>Två målvakter jämförs. Nora har räddat 19 av 43 straffar och Sam har räddat 14 av 27. Vem har högst räddningsandel?</p><p>Svara <strong>Nora</strong> eller <strong>Sam</strong>.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Noras andel är \\(19/43\\approx44{,}2\\,\\%\\).</p></li><li><p>Sams andel är \\(14/27\\approx51{,}9\\,\\%\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sam har högst räddningsandel.</p></div>",
+    "t": "<p>Två målvakter jämförs. Nora har räddat 19 av 43 straffar och Sam har räddat 14 av 27. Vem har högst räddningsandel?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Noras räddningsandel</p><div class=\"facit-matte\">\\[\\frac{19}{43}\\approx0{,}442=44{,}2\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Sams räddningsandel</p><div class=\"facit-matte\">\\[\\frac{14}{27}\\approx0{,}519=51{,}9\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Jämför andelarna, inte antalen</p><p>Nora har räddat fler straffar, men hon har också mött många fler. Sam räddar en större andel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Sam har högst räddningsandel.</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": true,
@@ -142937,7 +142951,9 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Jämföra andelar i grupper av olika storlek"
-    ]
+    ],
+    "kgInstruktion": "Svara Nora eller Sam.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.809",
@@ -142950,7 +142966,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I vilken figur är den färgade andelen störst?</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 180\" width=\"520\" height=\"180\" role=\"img\" aria-label=\"Två figurer A och B med färgade andelar\"><rect x=\"1\" y=\"1\" width=\"518\" height=\"178\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><text x=\"35\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#2B2527\">A</text><g transform=\"translate(62,35)\" stroke=\"#2B2527\" stroke-width=\"1.5\"><rect x=\"0\" y=\"0\" width=\"48\" height=\"48\" fill=\"#D9E7B2\"/><rect x=\"48\" y=\"0\" width=\"48\" height=\"48\" fill=\"#fff\"/><rect x=\"96\" y=\"0\" width=\"48\" height=\"48\" fill=\"#D9E7B2\"/><rect x=\"144\" y=\"0\" width=\"48\" height=\"48\" fill=\"#fff\"/><rect x=\"192\" y=\"0\" width=\"48\" height=\"48\" fill=\"#D9E7B2\"/><rect x=\"0\" y=\"48\" width=\"48\" height=\"48\" fill=\"#fff\"/><rect x=\"48\" y=\"48\" width=\"48\" height=\"48\" fill=\"#D9E7B2\"/><rect x=\"96\" y=\"48\" width=\"48\" height=\"48\" fill=\"#fff\"/><rect x=\"144\" y=\"48\" width=\"48\" height=\"48\" fill=\"#fff\"/><rect x=\"192\" y=\"48\" width=\"48\" height=\"48\" fill=\"#D9E7B2\"/></g><text x=\"330\" y=\"36\" font-family=\"Arial,sans-serif\" font-size=\"17\" font-weight=\"700\" fill=\"#2B2527\">B</text><g transform=\"translate(340,50)\" stroke=\"#2B2527\" stroke-width=\"1.5\"><rect x=\"0\" y=\"0\" width=\"42\" height=\"78\" fill=\"#D9E7B2\"/><rect x=\"42\" y=\"0\" width=\"42\" height=\"78\" fill=\"#D9E7B2\"/><rect x=\"84\" y=\"0\" width=\"42\" height=\"78\" fill=\"#fff\"/><rect x=\"126\" y=\"0\" width=\"42\" height=\"78\" fill=\"#fff\"/><line x1=\"84\" y1=\"39\" x2=\"126\" y2=\"39\"/><rect x=\"84\" y=\"0\" width=\"42\" height=\"39\" fill=\"#D9E7B2\"/></g></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I A är 5 av 10 lika stora rutor färgade, alltså 50 %.</p></li><li><div class=\"facit-berakning\"><p>I B är två hela fjärdedelar och en halv fjärdedel färgade:</p><div class=\"facit-matte\">\\[2{,}5/4=62{,}5\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Figur A: 5 av 10 lika stora rutor</p><div class=\"facit-matte\">\\[\\frac{5}{10}=50\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Figur B: två och en halv fjärdedel</p><div class=\"facit-matte\">\\[\\frac{2{,}5}{4}=0{,}625=62{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -142971,7 +142987,18 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra andelar i figurer"
     ],
-    "alternativ": [{"txt": "A", "ratt": false, "kommentar": "I A är 5 av 10 rutor färgade, alltså 50 %. I B är 2,5 av 4 fjärdedelar färgade, alltså 62,5 %."}, {"txt": "B", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "A",
+        "ratt": false,
+        "kommentar": "I A är 5 av 10 rutor färgade, alltså 50 %. I B är 2,5 av 4 fjärdedelar färgade, alltså 62,5 %."
+      },
+      {
+        "txt": "B",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.810",
@@ -142985,7 +143012,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>En detalj ska vara 72,0 mm lång med toleransen ±0,3 mm. Hur många procent av längden är toleransen?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Toleransen 0,3 mm jämförs med måttet 72,0 mm:</p><div class=\"facit-matte\">\\[\\frac{0{,}3}{72{,}0}\\cdot100\\approx0{,}4167\\,\\%\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,42 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen är toleransen genom måttet</p><div class=\"facit-matte\">\\[\\frac{0{,}3}{72{,}0}\\approx0{,}004167\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}004167\\approx0{,}42\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,42 %</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -143003,7 +143030,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Tolerans som andel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.811",
@@ -143017,7 +143045,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>Vid en kvalitetskontroll kasseras 14 av 320 tillverkade delar. Hur många procent av delarna kasseras?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Andelen kasserade är</p><div class=\"facit-matte\">\\[14/320=0{,}04375\\].</div></div></li><li><p>I procent blir det 4,375 %, vilket avrundas till 4,4 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,4 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen kasserade är delen genom det hela</p><div class=\"facit-matte\">\\[\\frac{14}{320}=0{,}04375\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}04375=4{,}375\\,\\%\\approx4{,}4\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,4 %</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -143035,7 +143063,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Beräkna andelen när delen och det hela är kända"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.812",
@@ -143047,8 +143076,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En restaurangägare är på plats hela tiden som restaurangen är öppen: måndag–fredag 11–22, lördag 11–23 och söndag 11–18. Hur många procent av en arbetsvecka på 40 timmar arbetar han?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Måndag–fredag: \\(5\\cdot11=55\\) h.</p></li><li><p>Lördag: 12 h.</p></li><li><p>Söndag: 7 h.</p></li><li><p>Totalt blir det \\(55+12+7=74\\) h.</p></li><li><div class=\"facit-berakning\"><p>Jämfört med 40 h:</p><div class=\"facit-matte\">\\[74/40\\cdot100=185\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 185 %.</p></div>",
+    "t": "<p>En restaurangägare är på plats hela tiden som restaurangen är öppen: måndag–fredag 11–22, lördag 11–23 och söndag 11–18. Hur många procent av en arbetsvecka på 40 timmar arbetar restaurangägaren?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Timmar per dag</p><p>Måndag–fredag 11–22 är 11 h, lördag 11–23 är 12 h och söndag 11–18 är 7 h.</p></li><li><p class=\"facit-rubrik\">Timmar under veckan</p><div class=\"facit-matte\">\\[5\\cdot11+12+7=74\\,\\text{h}\\]</div></li><li><p class=\"facit-rubrik\">Jämför med en arbetsvecka på 40 timmar</p><div class=\"facit-matte\">\\[\\frac{74}{40}=1{,}85=185\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 185 %</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -143066,7 +143095,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Andel större än 100 procent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.813",
@@ -143078,9 +143108,9 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>På en verkstadsfaktura är arbetskostnaden 3 450 kr och reservdelarna kostar 6 150 kr, båda före moms. Hur många procent av beloppet före moms är arbetskostnad?</p>",
+    "t": "<p>På en verkstadsfaktura är arbetskostnaden 3 450 kr och reservdelarna kostar 6 150 kr, båda före moms. Hur många procent av beloppet före moms är arbetskostnad?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Beloppet före moms är \\(3450+6150=9600\\) kr.</p></li><li><div class=\"facit-berakning\"><p>Arbetskostnadens andel är</p><div class=\"facit-matte\">\\[3450/9600\\cdot100=35{,}9375\\,\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35,9 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Det hela är beloppet före moms</p><div class=\"facit-matte\">\\[3\\,450+6\\,150=9\\,600\\,\\text{kr}\\]</div></li><li><p class=\"facit-rubrik\">Arbetskostnadens andel</p><div class=\"facit-matte\">\\[\\frac{3\\,450}{9\\,600}\\approx0{,}359=35{,}9\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 35,9 %</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -143098,7 +143128,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Andelar av en sammansatt totalsumma"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.814",
@@ -143110,8 +143141,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>I kommun A finns 90 arbetslösa och 510 ungdomar med arbete. I kommun B finns 120 arbetslösa och 1080 ungdomar med arbete.</p><p>En person säger: ”Det finns fler arbetslösa ungdomar i B.” En annan säger: ”Arbetslösheten bland ungdomar är högre i A.” Kan båda påståendena vara riktiga?</p><p>Svara ja eller nej.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Antalet arbetslösa är större i B: 120 jämfört med 90.</p></li><li><p>Men andelen arbetslösa är \\(90/600=15\\,\\%\\) i A och \\(120/1200=10\\,\\%\\) i B.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja. Det ena påståendet gäller antal och det andra andel.</p></div>",
+    "t": "<p>I kommun A finns 90 arbetslösa och 510 ungdomar med arbete. I kommun B finns 120 arbetslösa och 1080 ungdomar med arbete.</p><p>En person säger: ”Det finns fler arbetslösa ungdomar i B.” En annan säger: ”Arbetslösheten bland ungdomar är högre i A.” Kan båda påståendena vara riktiga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför antalet arbetslösa</p><p>B har 120 arbetslösa ungdomar och A har 90. Det första påståendet stämmer.</p></li><li><p class=\"facit-rubrik\">Jämför andelen arbetslösa</p><div class=\"facit-matte\">\\[\\text{A: }\\frac{90}{90+510}=\\frac{90}{600}=15\\,\\%\\]</div><div class=\"facit-matte\">\\[\\text{B: }\\frac{120}{120+1\\,080}=\\frac{120}{1\\,200}=10\\,\\%\\]</div><p>Arbetslösheten är högre i A. Det andra påståendet stämmer också.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja. Det ena påståendet gäller antal och det andra andel.</p></div>",
     "familj": "Andel i procent",
     "geogebra": false,
     "miniräknare": true,
@@ -143134,7 +143165,9 @@ window.BANKMA1 = [
     ],
     "familjTidigare": [
       "Skilja mellan antal och andel"
-    ]
+    ],
+    "kgInstruktion": "Svara ja eller nej.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.815",
@@ -143148,7 +143181,7 @@ window.BANKMA1 = [
     "poang": "0/1/2",
     "t": "<p>Du har 12 liter bensin och ska tillsätta olja så att oljan blir exakt 3 % av den färdiga blandningen. Hur många deciliter olja ska du tillsätta?</p>",
     "kgInstruktion": "Avrunda till två decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) liter vara mängden olja.</p></li><li><p>Då är den färdiga mängden \\(12+x\\) liter.</p></li><li><div class=\"facit-matte\">\\[\\frac{x}{12+x}=0{,}03\\].</div></li><li><p>\\(x=0{,}03(12+x)\\Rightarrow0{,}97x=0{,}36\\Rightarrow x\\approx0{,}3711\\) liter.</p></li><li><p>Det är \\(3{,}711\\) dl.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,71 dl.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oljan är 3 % av hela blandningen, \\(12+x\\) liter</p><div class=\"facit-matte\">\\[\\frac{x}{12+x}=0{,}03\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(x\\)</p><div class=\"facit-matte\">\\[x=0{,}03(12+x)=0{,}36+0{,}03x\\]</div><div class=\"facit-matte\">\\[0{,}97x=0{,}36\\]</div><div class=\"facit-matte\">\\[x=\\frac{0{,}36}{0{,}97}\\approx0{,}3711\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">1 liter = 10 dl</p><div class=\"facit-matte\">\\[0{,}3711\\,\\text{liter}\\approx3{,}71\\,\\text{dl}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,71 dl</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": true,
@@ -143167,7 +143200,8 @@ window.BANKMA1 = [
     "svarFormat": "numeriskt",
     "familjTidigare": [
       "Andelar där totalmängden förändras"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.816",
@@ -143180,7 +143214,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En spellista innehåller 18 svenska och 42 engelska låtar. Hur många svenska låtar måste läggas till för att andelen svenska låtar ska bli 40 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) vara antalet svenska låtar som läggs till.</p></li><li><p>Då finns \\(18+x\\) svenska låtar av totalt \\(60+x\\).</p></li><li><div class=\"facit-matte\">\\[\\frac{18+x}{60+x}=0{,}40\\].</div></li><li><div class=\"facit-matte\">\\[18+x=24+0{,}4x\\Rightarrow0{,}6x=6\\Rightarrow x=10\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 låtar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Både de svenska låtarna och hela listan ökar med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{18+x}{60+x}=0{,}40\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera bort nämnaren</p><div class=\"facit-matte\">\\[18+x=24+0{,}4x\\]</div><div class=\"facit-matte\">\\[0{,}6x=6\\]</div><div class=\"facit-matte\">\\[x=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{28}{70}=0{,}40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 låtar.</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -143199,7 +143233,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Förändra en andel genom att ändra totalen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.817",
@@ -143212,7 +143247,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En låda innehåller 30 röda och 70 blå kulor. Endast blå kulor tas bort. Hur många blå kulor måste tas bort för att de röda kulorna ska utgöra 40 % av kulorna som är kvar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Låt \\(x\\) vara antalet blå kulor som tas bort.</p></li><li><p>Antalet röda är fortfarande 30 och totalt finns \\(100-x\\) kulor kvar.</p></li><li><div class=\"facit-matte\">\\[\\frac{30}{100-x}=0{,}40\\].</div></li><li><div class=\"facit-matte\">\\[30=40-0{,}4x\\Rightarrow0{,}4x=10\\Rightarrow x=25\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 blå kulor.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De röda är kvar, men det hela minskar med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{30}{100-x}=0{,}40\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera bort nämnaren</p><div class=\"facit-matte\">\\[30=40-0{,}4x\\]</div><div class=\"facit-matte\">\\[0{,}4x=10\\]</div><div class=\"facit-matte\">\\[x=25\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{30}{75}=0{,}40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 blå kulor.</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -143231,7 +143266,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "familjTidigare": [
       "Förändra en andel genom att minska totalen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.818",
@@ -148079,7 +148115,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Förläng bråket så att nämnaren blir 100.</p>",
+    "ledtrad": "<p>Hur många av 100 godisbitar skulle vara lakrits om andelen var densamma?</p>",
     "svarFormat": "heltal",
     "svarEnhet": "%",
     "traningsniva": 1,
@@ -148087,7 +148123,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andel som del av helhet"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.957",
@@ -148195,8 +148232,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mobilbatteri rymmer 4 000 mAh. Batteriet laddas från 20 % till 85 %. Hur många mAh har laddats in?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Batteriet har laddats \\(85-20=65\\) procentenheter.</p></li><li><p>\\[0{,}65\\cdot4\\,000=2\\,600\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2600 mAh</p></div></div>",
+    "t": "<p>Ett mobilbatteri rymmer 4 000 mAh. Batteriet laddas från 20 % till 85 %. Hur många mAh har laddats in?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Batteriet laddas 65 procentenheter</p><div class=\"facit-matte\">\\[85-20=65\\]</div></li><li><p class=\"facit-rubrik\">65 % av 4 000 mAh</p><div class=\"facit-matte\">\\[0{,}65\\cdot4\\,000=2\\,600\\,\\text{mAh}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 600 mAh</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": false,
@@ -148215,7 +148252,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna delen när andelen är känd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.961",
@@ -148239,7 +148277,7 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Skriv 15 % i decimalform och multiplicera.</p>",
+    "ledtrad": "<p>Hur många gram är 10 % av 240 g? Och hur många är 5 %?</p>",
     "svarFormat": "heltal",
     "svarEnhet": "g",
     "traningsniva": 2,
@@ -148247,7 +148285,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna delen när andelen är känd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.962",
@@ -148292,7 +148331,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en enkät med 400 svarande svarade 58 % ja och 30 % nej. Resten svarade ”vet ej”. Hur många svarade ”vet ej”?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Andelen som svarade ”vet ej” är</p><div class=\"facit-matte\">\\[100-58-30=12\\,\\%\\].</div></div></li><li><p>\\[0{,}12\\cdot400=48\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 personer</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen som svarade ”vet ej”</p><div class=\"facit-matte\">\\[100-58-30=12\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">12 % av 400 personer</p><div class=\"facit-matte\">\\[0{,}12\\cdot400=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 personer.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": false,
@@ -148311,7 +148350,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Beräkna delen när andelen är känd"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.964",
@@ -148324,7 +148364,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lag A vann 17 av 25 matcher. Lag B vann 20 av 30 matcher. Vilket lag vann störst andel av sina matcher?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\text{A: }\\frac{17}{25}=0{,}68\\qquad\\text{B: }\\frac{20}{30}=0{,}666\\ldots\\]</p></li><li><p>Lag A vann störst andel, trots att lag B vann fler matcher.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lag A</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lag A:s andel</p><div class=\"facit-matte\">\\[\\frac{17}{25}=\\frac{68}{100}=68\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Lag B:s andel</p><div class=\"facit-matte\">\\[\\frac{20}{30}=\\frac23\\approx66{,}7\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Jämför andelarna, inte antalen</p><p>Lag B vann fler matcher, men lag A vann en större andel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lag A</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": true,
@@ -148343,7 +148383,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra andelar"
     ],
-    "alternativ": [{"txt": "Lag A", "ratt": true}, {"txt": "Lag B", "ratt": false, "kommentar": "A vann 17/25 = 68 % och B vann 20/30 ≈ 67 %."}, {"txt": "Andelarna är lika stora", "ratt": false, "kommentar": "A vann 17/25 = 68 % och B vann 20/30 ≈ 67 %."}]
+    "alternativ": [
+      {
+        "txt": "Lag A",
+        "ratt": true
+      },
+      {
+        "txt": "Lag B",
+        "ratt": false,
+        "kommentar": "A vann 17/25 = 68 % och B vann 20/30 ≈ 67 %."
+      },
+      {
+        "txt": "Andelarna är lika stora",
+        "ratt": false,
+        "kommentar": "A vann 17/25 = 68 % och B vann 20/30 ≈ 67 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.965",
@@ -148357,7 +148413,7 @@ window.BANKMA1 = [
     "poang": "0/1/0",
     "t": "<p>En skola har 540 elever, och 45 % av dem är pojkar. Av pojkarna går \\(\\frac13\\) på teknikprogrammet och av flickorna \\(\\frac19\\). Hur många procent av skolans elever går på teknikprogrammet?</p>",
     "kgInstruktion": "Avrunda till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Pojkar:</p><div class=\"facit-matte\">\\[0{,}45\\cdot540=243\\].</div></div></li><li><div class=\"facit-berakning\"><p>Flickor:</p><div class=\"facit-matte\">\\[540-243=297\\].</div></div></li><li><p>Teknik: \\(\\frac13\\cdot243=81\\) pojkar och \\(\\frac19\\cdot297=33\\) flickor, totalt 114 elever.</p></li><li><p>\\[\\frac{114}{540}\\approx0{,}2111=21{,}1\\,\\%\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21,1 %</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pojkar och flickor</p><div class=\"facit-matte\">\\[0{,}45\\cdot540=243\\ \\text{pojkar}\\]</div><div class=\"facit-matte\">\\[540-243=297\\ \\text{flickor}\\]</div></li><li><p class=\"facit-rubrik\">Elever på teknikprogrammet</p><div class=\"facit-matte\">\\[\\frac13\\cdot243=81\\]</div><div class=\"facit-matte\">\\[\\frac19\\cdot297=33\\]</div><div class=\"facit-matte\">\\[81+33=114\\]</div></li><li><p class=\"facit-rubrik\">Andelen av alla elever</p><div class=\"facit-matte\">\\[\\frac{114}{540}\\approx0{,}211=21{,}1\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21,1 %</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -148377,7 +148433,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.966",
@@ -148390,7 +148447,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>I en hink finns 8 liter saltvatten. 5 % av innehållet är salt. Hur många liter rent vatten ska tillsättas för att salthalten ska bli 2 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mängden salt ändras inte: \\(0{,}05\\cdot8=0{,}4\\) liter.</p></li><li><p>Efter tillsatsen ska 0,4 liter vara 2 % av hela mängden:</p></li><li><p>\\[\\frac{0{,}4}{0{,}02}=20\\ \\text{liter}\\]</p></li><li><p>\\[20-8=12\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 liter</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Saltet ändras inte när vatten tillsätts</p><div class=\"facit-matte\">\\[0{,}05\\cdot8=0{,}4\\,\\text{liter salt}\\]</div></li><li><p class=\"facit-rubrik\">0,4 liter ska vara 2 % av den nya mängden</p><div class=\"facit-matte\">\\[\\frac{0{,}4}{0{,}02}=20\\,\\text{liter}\\]</div></li><li><p class=\"facit-rubrik\">Tillsatt vatten</p><div class=\"facit-matte\">\\[20-8=12\\,\\text{liter}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 liter.</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -148410,7 +148467,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i blandningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.967",
@@ -148424,7 +148482,7 @@ window.BANKMA1 = [
     "poang": "0/0/1",
     "t": "<p>På ett företag är 60 % av de anställda kvinnor. 25 % av kvinnorna och 40 % av männen arbetar deltid. Hur många procent av dem som arbetar deltid är kvinnor?</p>",
     "kgInstruktion": "Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tänk dig 100 anställda: 60 kvinnor och 40 män.</p></li><li><p>Deltid: \\(0{,}25\\cdot60=15\\) kvinnor och \\(0{,}40\\cdot40=16\\) män, totalt 31 personer.</p></li><li><p>\\[\\frac{15}{31}\\approx0{,}484=48\\,\\%\\]</p></li><li><p>Trots att kvinnorna är fler bland de anställda är de färre bland de deltidsarbetande.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 %</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tänk dig 100 anställda: 60 kvinnor och 40 män</p><div class=\"facit-matte\">\\[0{,}25\\cdot60=15\\ \\text{kvinnor på deltid}\\]</div><div class=\"facit-matte\">\\[0{,}40\\cdot40=16\\ \\text{män på deltid}\\]</div></li><li><p class=\"facit-rubrik\">Det hela är alla som arbetar deltid</p><div class=\"facit-matte\">\\[15+16=31\\]</div></li><li><p class=\"facit-rubrik\">Kvinnornas andel</p><div class=\"facit-matte\">\\[\\frac{15}{31}\\approx0{,}48=48\\,\\%\\]</div><p>Kvinnorna är fler bland de anställda men färre bland dem som arbetar deltid.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 %</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -148444,7 +148502,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.968",
@@ -150114,7 +150173,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv \\(\\frac35\\) i procent.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng eller förkorta: multiplicera eller dividera täljare och nämnare med samma tal</p><div class=\"facit-matte\">\\[\\frac35=\\frac{60}{100}=60\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med 20 så att nämnaren blir 100</p><div class=\"facit-matte\">\\[\\frac35=\\frac{60}{100}=60\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 60 %</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -150133,7 +150192,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Omvandla mellan bråk, decimalform och procent"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1016",
@@ -150274,7 +150334,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I elevrådet är 7 av 12 ledamöter flickor. I klassrådet är 10 av 18 ledamöter flickor. Var är andelen flickor störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[\\text{Elevrådet: }\\frac7{12}\\approx0{,}583\\qquad\\text{Klassrådet: }\\frac{10}{18}\\approx0{,}556\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> i elevrådet</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andelen flickor i elevrådet</p><div class=\"facit-matte\">\\[\\frac{7}{12}\\approx0{,}583=58{,}3\\,\\%\\]</div></li><li><p class=\"facit-rubrik\">Andelen flickor i klassrådet</p><div class=\"facit-matte\">\\[\\frac{10}{18}\\approx0{,}556=55{,}6\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> i elevrådet</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": true,
@@ -150292,7 +150352,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra andelar"
     ],
-    "alternativ": [{"txt": "i elevrådet", "ratt": true}, {"txt": "i klassrådet", "ratt": false, "kommentar": "Elevrådet: 7/12 ≈ 58 %. Klassrådet: 10/18 ≈ 56 %."}, {"txt": "Andelarna är lika stora.", "ratt": false, "kommentar": "Elevrådet: 7/12 ≈ 58 %. Klassrådet: 10/18 ≈ 56 %."}]
+    "alternativ": [
+      {
+        "txt": "i elevrådet",
+        "ratt": true
+      },
+      {
+        "txt": "i klassrådet",
+        "ratt": false,
+        "kommentar": "Elevrådet: 7/12 ≈ 58 %. Klassrådet: 10/18 ≈ 56 %."
+      },
+      {
+        "txt": "Andelarna är lika stora.",
+        "ratt": false,
+        "kommentar": "Elevrådet: 7/12 ≈ 58 %. Klassrådet: 10/18 ≈ 56 %."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1021",
@@ -150305,7 +150381,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En e-sportspelare har vunnit 45 av sina 60 matcher. Hur många matcher i rad måste spelaren vinna för att andelen vunna matcher ska bli 80 %?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Om hon vinner \\(x\\) matcher till har hon vunnit \\(45+x\\) av \\(60+x\\) matcher:</p></li><li><p>\\[\\frac{45+x}{60+x}=0{,}8\\quad\\Longrightarrow\\quad45+x=48+0{,}8x\\quad\\Longrightarrow\\quad0{,}2x=3\\quad\\Longrightarrow\\quad x=15\\]</p></li><li><div class=\"facit-berakning\"><p>Kontroll:</p><div class=\"facit-matte\">\\[\\frac{60}{75}=0{,}8\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 matcher</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter \\(x\\) vinster till: \\(45+x\\) vinster av \\(60+x\\) matcher</p><div class=\"facit-matte\">\\[\\frac{45+x}{60+x}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera bort nämnaren</p><div class=\"facit-matte\">\\[45+x=48+0{,}8x\\]</div><div class=\"facit-matte\">\\[0{,}2x=3\\]</div><div class=\"facit-matte\">\\[x=15\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\frac{60}{75}=0{,}8=80\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 matcher.</p></div>",
     "familj": "Jämföra och omvandla andelar",
     "geogebra": false,
     "miniräknare": false,
@@ -150325,7 +150401,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Förändra en andel genom att ändra totalen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1022",
@@ -150338,7 +150415,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>300 g av en blandning med 20 % socker blandas med 200 g av en blandning med 45 % socker. Hur många procent socker innehåller den nya blandningen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Socker: \\(0{,}20\\cdot300=60\\) g och \\(0{,}45\\cdot200=90\\) g, alltså 150 g av totalt 500 g.</p></li><li><p>\\[\\frac{150}{500}=0{,}30=30\\,\\%\\]</p></li><li><p>Man kan inte ta medelvärdet av 20 % och 45 %, eftersom blandningarna har olika massa.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 %</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Socker i varje blandning</p><div class=\"facit-matte\">\\[0{,}20\\cdot300=60\\,\\text{g}\\]</div><div class=\"facit-matte\">\\[0{,}45\\cdot200=90\\,\\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Socker och massa i den nya blandningen</p><div class=\"facit-matte\">\\[60+90=150\\,\\text{g}\\]</div><div class=\"facit-matte\">\\[300+200=500\\,\\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Andelen socker</p><div class=\"facit-matte\">\\[\\frac{150}{500}=0{,}30=30\\,\\%\\]</div><p>Medelvärdet av 20 % och 45 % ger fel, eftersom blandningarna väger olika mycket.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 %</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -150358,7 +150435,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i blandningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1023",
@@ -150372,7 +150450,7 @@ window.BANKMA1 = [
     "poang": "0/0/1",
     "t": "<p>Ett test för en viss sjukdom är positivt för 90 % av dem som har sjukdomen. Testet blir också positivt för 5 % av dem som är friska. 2 % av befolkningen har sjukdomen. Hur många procent av dem som får ett positivt test är sjuka?</p>",
     "kgInstruktion": "Avrunda till heltal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tänk dig 10 000 personer: 200 sjuka och 9 800 friska.</p></li><li><p>Positiva test: \\(0{,}90\\cdot200=180\\) sjuka och \\(0{,}05\\cdot9\\,800=490\\) friska, totalt 670.</p></li><li><p>\\[\\frac{180}{670}\\approx0{,}27=27\\,\\%\\]</p></li><li><p>Bara ungefär var fjärde person med positivt test är sjuk, eftersom de friska är så många fler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 %</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tänk dig 10 000 personer</p><div class=\"facit-matte\">\\[0{,}02\\cdot10\\,000=200\\ \\text{sjuka}\\]</div><div class=\"facit-matte\">\\[10\\,000-200=9\\,800\\ \\text{friska}\\]</div></li><li><p class=\"facit-rubrik\">Positiva test</p><div class=\"facit-matte\">\\[0{,}90\\cdot200=180\\ \\text{sjuka}\\]</div><div class=\"facit-matte\">\\[0{,}05\\cdot9\\,800=490\\ \\text{friska}\\]</div><div class=\"facit-matte\">\\[180+490=670\\]</div></li><li><p class=\"facit-rubrik\">Andelen sjuka bland de positiva</p><div class=\"facit-matte\">\\[\\frac{180}{670}\\approx0{,}27=27\\,\\%\\]</div><p>De friska är så många fler att de flesta positiva testen kommer från friska personer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 27 %</p></div>",
     "familj": "Beräkningar när procentsatsen är känd",
     "geogebra": false,
     "miniräknare": true,
@@ -150392,7 +150470,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Andelar i flera steg"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1024",
@@ -153726,7 +153805,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Hur många procent är 15 av 60?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dividera delen med det hela och multiplicera med 100:</p>\\[\\frac{15}{60}\\cdot100=25\\,\\%\\]<p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{15}{60}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
   "familj": "Andelar i procent",
   "formaga": [
     "procedur"
@@ -153738,7 +153817,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Vilket tal är delen och vilket är det hela?</p>",
+  "ledtrad": "<p>15 är delen och 60 är det hela. Hur många gånger ryms 15 i 60?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -153747,7 +153826,8 @@ window.BANKMA1 = [
     "uppgift": 10,
     "variant": 0
   },
-  "svarEnhet": "%"
+  "svarEnhet": "%",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1107",
@@ -153760,7 +153840,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Hur många procent är 18 av 72?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dividera delen med det hela och multiplicera med 100:</p>\\[\\frac{18}{72}\\cdot100=25\\,\\%\\]<p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{18}{72}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 %</p></div>",
   "familj": "Andelar i procent",
   "formaga": [
     "procedur"
@@ -153772,7 +153852,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Vilket tal är delen och vilket är det hela?</p>",
+  "ledtrad": "<p>Dela 18 med 72. Vilken enkel andel blir det?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -153781,7 +153861,8 @@ window.BANKMA1 = [
     "uppgift": 10,
     "variant": 1
   },
-  "svarEnhet": "%"
+  "svarEnhet": "%",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1108",
@@ -153794,7 +153875,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Hur många procent är 21 av 140?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Dividera delen med det hela och multiplicera med 100:</p>\\[\\frac{21}{140}\\cdot100=15\\,\\%\\]<p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andel: \\(\\frac{\\text{delen}}{\\text{det hela}}\\)</p><div class=\"facit-matte\">\\[\\frac{21}{140}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
   "familj": "Andelar i procent",
   "formaga": [
     "procedur"
@@ -153806,7 +153887,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Vilket tal är delen och vilket är det hela?</p>",
+  "ledtrad": "<p>Sätt 21 i täljaren och 140 i nämnaren. Förkorta med 7 först om du vill.</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -153815,7 +153896,8 @@ window.BANKMA1 = [
     "uppgift": 10,
     "variant": 2
   },
-  "svarEnhet": "%"
+  "svarEnhet": "%",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1109",
@@ -153948,7 +154030,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Beräkna den angivna andelen av priset.</p>",
+  "ledtrad": "<p>Hur många kronor är 10 % av 550 kr? Rabatten är dubbelt så stor.</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -153957,7 +154039,8 @@ window.BANKMA1 = [
     "uppgift": 12,
     "variant": 0
   },
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1113",
@@ -153982,7 +154065,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Beräkna den angivna andelen av priset.</p>",
+  "ledtrad": "<p>Skriv 15 % i decimalform och multiplicera med hjälmens pris.</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -153991,7 +154074,8 @@ window.BANKMA1 = [
     "uppgift": 12,
     "variant": 1
   },
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1114",
@@ -154016,7 +154100,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "numeriskt",
-  "ledtrad": "<p>Beräkna den angivna andelen av priset.</p>",
+  "ledtrad": "<p>25 % är en fjärdedel. Hur mycket är en fjärdedel av 360 kr?</p>",
   "traningsniva": 1,
   "arbetsinsats": 1,
   "spel": true,
@@ -154025,7 +154109,8 @@ window.BANKMA1 = [
     "uppgift": 12,
     "variant": 2
   },
-  "svarEnhet": "kr"
+  "svarEnhet": "kr",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1115",
@@ -183929,7 +184014,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(10\\,\\%\\) av \\(80\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}1\\cdot80=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(10\\,\\%\\) i decimalform och multiplicera med 80.</p>",
       "rättSvar": 8,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -183947,7 +184032,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(50\\,\\%\\) av \\(36\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(50\\,\\%\\) i decimalform och multiplicera med 36.</p>",
       "rättSvar": 18,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -183965,7 +184050,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(25\\,\\%\\) av \\(120\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}25\\cdot120=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(25\\,\\%\\) i decimalform och multiplicera med 120.</p>",
       "rättSvar": 30,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184010,7 +184095,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur mycket är \\(10\\,\\%\\) av \\(80\\)?</p><p>b) Hur mycket är \\(50\\,\\%\\) av \\(36\\)?</p><p>c) Hur mycket är \\(25\\,\\%\\) av \\(120\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}1\\cdot80=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(18\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}25\\cdot120=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>"
+  "ledtrad": "<p><strong>a)</strong> Skriv \\(10\\,\\%\\) i decimalform och multiplicera med 80.</p><p><strong>b)</strong> Skriv \\(50\\,\\%\\) i decimalform och multiplicera med 36.</p><p><strong>c)</strong> Skriv \\(25\\,\\%\\) i decimalform och multiplicera med 120.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1291",
@@ -184038,7 +184124,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(20\\,\\%\\) av \\(150\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}2\\cdot150=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(20\\,\\%\\) i decimalform och multiplicera med 150.</p>",
       "rättSvar": 30,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184056,7 +184142,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(5\\,\\%\\) av \\(200\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}05\\cdot200=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(5\\,\\%\\) i decimalform och multiplicera med 200.</p>",
       "rättSvar": 10,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184074,7 +184160,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(75\\,\\%\\) av \\(80\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}75\\cdot80=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(75\\,\\%\\) i decimalform och multiplicera med 80.</p>",
       "rättSvar": 60,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184119,7 +184205,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur mycket är \\(20\\,\\%\\) av \\(150\\)?</p><p>b) Hur mycket är \\(5\\,\\%\\) av \\(200\\)?</p><p>c) Hur mycket är \\(75\\,\\%\\) av \\(80\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}2\\cdot150=30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}05\\cdot200=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}75\\cdot80=60\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>"
+  "ledtrad": "<p><strong>a)</strong> Skriv \\(20\\,\\%\\) i decimalform och multiplicera med 150.</p><p><strong>b)</strong> Skriv \\(5\\,\\%\\) i decimalform och multiplicera med 200.</p><p><strong>c)</strong> Skriv \\(75\\,\\%\\) i decimalform och multiplicera med 80.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1292",
@@ -184147,7 +184234,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(15\\,\\%\\) av \\(240\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}15\\cdot240=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(15\\,\\%\\) i decimalform och multiplicera med 240.</p>",
       "rättSvar": 36,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184165,7 +184252,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(30\\,\\%\\) av \\(450\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}3\\cdot450=135\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(135\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(30\\,\\%\\) i decimalform och multiplicera med 450.</p>",
       "rättSvar": 135,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184183,7 +184270,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(12\\,\\%\\) av \\(350\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}12\\cdot350=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(12\\,\\%\\) i decimalform och multiplicera med 350.</p>",
       "rättSvar": 42,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184228,7 +184315,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur mycket är \\(15\\,\\%\\) av \\(240\\)?</p><p>b) Hur mycket är \\(30\\,\\%\\) av \\(450\\)?</p><p>c) Hur mycket är \\(12\\,\\%\\) av \\(350\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}15\\cdot240=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}3\\cdot450=135\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(135\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}12\\cdot350=42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>"
+  "ledtrad": "<p><strong>a)</strong> Skriv \\(15\\,\\%\\) i decimalform och multiplicera med 240.</p><p><strong>b)</strong> Skriv \\(30\\,\\%\\) i decimalform och multiplicera med 450.</p><p><strong>c)</strong> Skriv \\(12\\,\\%\\) i decimalform och multiplicera med 350.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1293",
@@ -184256,7 +184344,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(2\\,\\%\\) av \\(750\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[2\\,\\%=0{,}02\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}02\\cdot750=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(2\\,\\%\\) i decimalform och multiplicera med 750.</p>",
       "rättSvar": 15,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184274,7 +184362,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(8\\,\\%\\) av \\(125\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}08\\cdot125=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(8\\,\\%\\) i decimalform och multiplicera med 125.</p>",
       "rättSvar": 10,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184292,7 +184380,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur mycket är \\(35\\,\\%\\) av \\(180\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[35\\,\\%=0{,}35\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}35\\cdot180=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(63\\).</p></div>",
-      "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>",
+      "ledtrad": "<p>Skriv \\(35\\,\\%\\) i decimalform och multiplicera med 180.</p>",
       "rättSvar": 63,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184337,7 +184425,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur mycket är \\(2\\,\\%\\) av \\(750\\)?</p><p>b) Hur mycket är \\(8\\,\\%\\) av \\(125\\)?</p><p>c) Hur mycket är \\(35\\,\\%\\) av \\(180\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[2\\,\\%=0{,}02\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}02\\cdot750=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}08\\cdot125=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Procent betyder hundradelar.</p><div class=\"facit-matte\">\\[35\\,\\%=0{,}35\\]</div></li><li><p class=\"facit-rubrik\">Beräkna delen: \\(\\text{delen}=\\text{andelen}\\cdot\\text{det hela}\\)</p><p>Multiplicera andelen i decimalform med det hela.</p><div class=\"facit-matte\">\\[0{,}35\\cdot180=63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(63\\).</p></div></div></div>",
-  "ledtrad": "<p>Skriv procentsatsen i decimalform och multiplicera med det hela.</p>"
+  "ledtrad": "<p><strong>a)</strong> Skriv \\(2\\,\\%\\) i decimalform och multiplicera med 750.</p><p><strong>b)</strong> Skriv \\(8\\,\\%\\) i decimalform och multiplicera med 125.</p><p><strong>c)</strong> Skriv \\(35\\,\\%\\) i decimalform och multiplicera med 180.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1294",
@@ -184365,7 +184454,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(6\\) av \\(24\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{6}{24}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 24 är 6? Skriv kvoten \\(\\frac{6}{24}\\) i procent.</p>",
       "rättSvar": 25,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184383,7 +184472,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(15\\) av \\(30\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{15}{30}=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}5=50\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(50\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 30 är 15? Skriv kvoten \\(\\frac{15}{30}\\) i procent.</p>",
       "rättSvar": 50,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184401,7 +184490,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(8\\) av \\(40\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{8}{40}=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}2=20\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 40 är 8? Skriv kvoten \\(\\frac{8}{40}\\) i procent.</p>",
       "rättSvar": 20,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184446,7 +184535,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur många procent är \\(6\\) av \\(24\\)?</p><p>b) Hur många procent är \\(15\\) av \\(30\\)?</p><p>c) Hur många procent är \\(8\\) av \\(40\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{6}{24}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}25=25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{15}{30}=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}5=50\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(50\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{8}{40}=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}2=20\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\,\\%\\).</p></div></div></div>",
-  "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>"
+  "ledtrad": "<p><strong>a)</strong> Hur stor del av 24 är 6? Skriv kvoten \\(\\frac{6}{24}\\) i procent.</p><p><strong>b)</strong> Hur stor del av 30 är 15? Skriv kvoten \\(\\frac{15}{30}\\) i procent.</p><p><strong>c)</strong> Hur stor del av 40 är 8? Skriv kvoten \\(\\frac{8}{40}\\) i procent.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1295",
@@ -184474,7 +184564,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(9\\) av \\(12\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{9}{12}=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}75=75\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(75\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 12 är 9? Skriv kvoten \\(\\frac{9}{12}\\) i procent.</p>",
       "rättSvar": 75,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184492,7 +184582,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(3\\) av \\(60\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{3}{60}=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}05=5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 60 är 3? Skriv kvoten \\(\\frac{3}{60}\\) i procent.</p>",
       "rättSvar": 5,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184510,7 +184600,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(14\\) av \\(100\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{14}{100}=0{,}14\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}14=14\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 100 är 14? Skriv kvoten \\(\\frac{14}{100}\\) i procent.</p>",
       "rättSvar": 14,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184555,7 +184645,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur många procent är \\(9\\) av \\(12\\)?</p><p>b) Hur många procent är \\(3\\) av \\(60\\)?</p><p>c) Hur många procent är \\(14\\) av \\(100\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{9}{12}=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}75=75\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(75\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{3}{60}=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}05=5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{14}{100}=0{,}14\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}14=14\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\,\\%\\).</p></div></div></div>",
-  "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>"
+  "ledtrad": "<p><strong>a)</strong> Hur stor del av 12 är 9? Skriv kvoten \\(\\frac{9}{12}\\) i procent.</p><p><strong>b)</strong> Hur stor del av 60 är 3? Skriv kvoten \\(\\frac{3}{60}\\) i procent.</p><p><strong>c)</strong> Hur stor del av 100 är 14? Skriv kvoten \\(\\frac{14}{100}\\) i procent.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1296",
@@ -184583,7 +184674,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(18\\) av \\(120\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{18}{120}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 120 är 18? Skriv kvoten \\(\\frac{18}{120}\\) i procent.</p>",
       "rättSvar": 15,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184601,7 +184692,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(24\\) av \\(80\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{24}{80}=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}3=30\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 80 är 24? Skriv kvoten \\(\\frac{24}{80}\\) i procent.</p>",
       "rättSvar": 30,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184619,7 +184710,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(42\\) av \\(140\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{42}{140}=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}3=30\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 140 är 42? Skriv kvoten \\(\\frac{42}{140}\\) i procent.</p>",
       "rättSvar": 30,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184664,7 +184755,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur många procent är \\(18\\) av \\(120\\)?</p><p>b) Hur många procent är \\(24\\) av \\(80\\)?</p><p>c) Hur många procent är \\(42\\) av \\(140\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{18}{120}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{24}{80}=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}3=30\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{42}{140}=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}3=30\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(30\\,\\%\\).</p></div></div></div>",
-  "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>"
+  "ledtrad": "<p><strong>a)</strong> Hur stor del av 120 är 18? Skriv kvoten \\(\\frac{18}{120}\\) i procent.</p><p><strong>b)</strong> Hur stor del av 80 är 24? Skriv kvoten \\(\\frac{24}{80}\\) i procent.</p><p><strong>c)</strong> Hur stor del av 140 är 42? Skriv kvoten \\(\\frac{42}{140}\\) i procent.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1297",
@@ -184692,7 +184784,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(7\\) av \\(200\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{7}{200}=0{,}035\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}035=3{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}5\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 200 är 7? Skriv kvoten \\(\\frac{7}{200}\\) i procent.</p>",
       "rättSvar": 3.5,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184710,7 +184802,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(27\\) av \\(180\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{27}{180}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 180 är 27? Skriv kvoten \\(\\frac{27}{180}\\) i procent.</p>",
       "rättSvar": 15,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184728,7 +184820,7 @@ window.BANKMA1 = [
     {
       "t": "<p>Hur många procent är \\(36\\) av \\(240\\)?</p>",
       "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{36}{240}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div>",
-      "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>",
+      "ledtrad": "<p>Hur stor del av 240 är 36? Skriv kvoten \\(\\frac{36}{240}\\) i procent.</p>",
       "rättSvar": 15,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184773,7 +184865,8 @@ window.BANKMA1 = [
   ],
   "t": "<div class=\"deluppgifter\"><p>a) Hur många procent är \\(7\\) av \\(200\\)?</p><p>b) Hur många procent är \\(27\\) av \\(180\\)?</p><p>c) Hur många procent är \\(36\\) av \\(240\\)?</p></div>",
   "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{7}{200}=0{,}035\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}035=3{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3{,}5\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{27}{180}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna andelen: \\(\\text{andelen}=\\frac{\\text{delen}}{\\text{det hela}}\\)</p><p>Dela den angivna delen med det hela.</p><div class=\"facit-matte\">\\[\\frac{36}{240}=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Omvandla till procent: \\(1=100\\,\\%\\)</p><p>Multiplicera decimaltalet med 100 för att få antalet procent.</p><div class=\"facit-matte\">\\[0{,}15=15\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\%\\).</p></div></div></div>",
-  "ledtrad": "<p>Sätt delen i täljaren och det hela i nämnaren. Omvandla sedan kvoten till procent.</p>"
+  "ledtrad": "<p><strong>a)</strong> Hur stor del av 200 är 7? Skriv kvoten \\(\\frac{7}{200}\\) i procent.</p><p><strong>b)</strong> Hur stor del av 180 är 27? Skriv kvoten \\(\\frac{27}{180}\\) i procent.</p><p><strong>c)</strong> Hur stor del av 240 är 36? Skriv kvoten \\(\\frac{36}{240}\\) i procent.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1298",
@@ -184800,8 +184893,8 @@ window.BANKMA1 = [
   "spelDelar": [
     {
       "t": "<p>\\(50\\,\\%\\) av ett tal är \\(18\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}5}=36\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}5}=36\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 50 % av 36 ska vara 18</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div>",
+      "ledtrad": "<p>\\(50\\,\\%\\) av talet är 18. Dividera 18 med 50 % skrivet i decimalform.</p>",
       "rättSvar": 36,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184818,8 +184911,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(25\\,\\%\\) av ett tal är \\(15\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{15}{0{,}25}=60\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}25\\cdot60=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{15}{0{,}25}=60\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 25 % av 60 ska vara 15</p><div class=\"facit-matte\">\\[0{,}25\\cdot60=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div>",
+      "ledtrad": "<p>\\(25\\,\\%\\) av talet är 15. Dividera 15 med 25 % skrivet i decimalform.</p>",
       "rättSvar": 60,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184836,8 +184929,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(10\\,\\%\\) av ett tal är \\(24\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{24}{0{,}1}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}1\\cdot240=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{24}{0{,}1}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 10 % av 240 ska vara 24</p><div class=\"facit-matte\">\\[0{,}1\\cdot240=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div>",
+      "ledtrad": "<p>\\(10\\,\\%\\) av talet är 24. Dividera 24 med 10 % skrivet i decimalform.</p>",
       "rättSvar": 240,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184881,8 +184974,9 @@ window.BANKMA1 = [
     null
   ],
   "t": "<div class=\"deluppgifter\"><p>a) \\(50\\,\\%\\) av ett tal är \\(18\\). Vilket är talet?</p><p>b) \\(25\\,\\%\\) av ett tal är \\(15\\). Vilket är talet?</p><p>c) \\(10\\,\\%\\) av ett tal är \\(24\\). Vilket är talet?</p></div>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}5}=36\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{15}{0{,}25}=60\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}25\\cdot60=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{24}{0{,}1}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}1\\cdot240=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div></div></div>",
-  "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[50\\,\\%=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{18}{0{,}5}=36\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 50 % av 36 ska vara 18</p><div class=\"facit-matte\">\\[0{,}5\\cdot36=18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(36\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[25\\,\\%=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{15}{0{,}25}=60\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 25 % av 60 ska vara 15</p><div class=\"facit-matte\">\\[0{,}25\\cdot60=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[10\\,\\%=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{24}{0{,}1}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 10 % av 240 ska vara 24</p><div class=\"facit-matte\">\\[0{,}1\\cdot240=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> \\(50\\,\\%\\) av talet är 18. Dividera 18 med 50 % skrivet i decimalform.</p><p><strong>b)</strong> \\(25\\,\\%\\) av talet är 15. Dividera 15 med 25 % skrivet i decimalform.</p><p><strong>c)</strong> \\(10\\,\\%\\) av talet är 24. Dividera 24 med 10 % skrivet i decimalform.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1299",
@@ -184909,8 +185003,8 @@ window.BANKMA1 = [
   "spelDelar": [
     {
       "t": "<p>\\(20\\,\\%\\) av ett tal är \\(46\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{46}{0{,}2}=230\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}2\\cdot230=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(230\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{46}{0{,}2}=230\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 20 % av 230 ska vara 46</p><div class=\"facit-matte\">\\[0{,}2\\cdot230=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(230\\).</p></div>",
+      "ledtrad": "<p>\\(20\\,\\%\\) av talet är 46. Dividera 46 med 20 % skrivet i decimalform.</p>",
       "rättSvar": 230,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184927,8 +185021,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(30\\,\\%\\) av ett tal är \\(72\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{72}{0{,}3}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}3\\cdot240=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{72}{0{,}3}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 30 % av 240 ska vara 72</p><div class=\"facit-matte\">\\[0{,}3\\cdot240=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div>",
+      "ledtrad": "<p>\\(30\\,\\%\\) av talet är 72. Dividera 72 med 30 % skrivet i decimalform.</p>",
       "rättSvar": 240,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184945,8 +185039,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(75\\,\\%\\) av ett tal är \\(90\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{90}{0{,}75}=120\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}75\\cdot120=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(120\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{90}{0{,}75}=120\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 75 % av 120 ska vara 90</p><div class=\"facit-matte\">\\[0{,}75\\cdot120=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(120\\).</p></div>",
+      "ledtrad": "<p>\\(75\\,\\%\\) av talet är 90. Dividera 90 med 75 % skrivet i decimalform.</p>",
       "rättSvar": 120,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -184990,8 +185084,9 @@ window.BANKMA1 = [
     null
   ],
   "t": "<div class=\"deluppgifter\"><p>a) \\(20\\,\\%\\) av ett tal är \\(46\\). Vilket är talet?</p><p>b) \\(30\\,\\%\\) av ett tal är \\(72\\). Vilket är talet?</p><p>c) \\(75\\,\\%\\) av ett tal är \\(90\\). Vilket är talet?</p></div>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{46}{0{,}2}=230\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}2\\cdot230=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(230\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{72}{0{,}3}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}3\\cdot240=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{90}{0{,}75}=120\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}75\\cdot120=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(120\\).</p></div></div></div>",
-  "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[20\\,\\%=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{46}{0{,}2}=230\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 20 % av 230 ska vara 46</p><div class=\"facit-matte\">\\[0{,}2\\cdot230=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(230\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[30\\,\\%=0{,}3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{72}{0{,}3}=240\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 30 % av 240 ska vara 72</p><div class=\"facit-matte\">\\[0{,}3\\cdot240=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(240\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[75\\,\\%=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{90}{0{,}75}=120\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 75 % av 120 ska vara 90</p><div class=\"facit-matte\">\\[0{,}75\\cdot120=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(120\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> \\(20\\,\\%\\) av talet är 46. Dividera 46 med 20 % skrivet i decimalform.</p><p><strong>b)</strong> \\(30\\,\\%\\) av talet är 72. Dividera 72 med 30 % skrivet i decimalform.</p><p><strong>c)</strong> \\(75\\,\\%\\) av talet är 90. Dividera 90 med 75 % skrivet i decimalform.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1300",
@@ -185018,8 +185113,8 @@ window.BANKMA1 = [
   "spelDelar": [
     {
       "t": "<p>\\(15\\,\\%\\) av ett tal är \\(48\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{48}{0{,}15}=320\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}15\\cdot320=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(320\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{48}{0{,}15}=320\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 15 % av 320 ska vara 48</p><div class=\"facit-matte\">\\[0{,}15\\cdot320=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(320\\).</p></div>",
+      "ledtrad": "<p>\\(15\\,\\%\\) av talet är 48. Dividera 48 med 15 % skrivet i decimalform.</p>",
       "rättSvar": 320,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185036,8 +185131,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(12\\,\\%\\) av ett tal är \\(54\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{54}{0{,}12}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}12\\cdot450=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{54}{0{,}12}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 12 % av 450 ska vara 54</p><div class=\"facit-matte\">\\[0{,}12\\cdot450=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div>",
+      "ledtrad": "<p>\\(12\\,\\%\\) av talet är 54. Dividera 54 med 12 % skrivet i decimalform.</p>",
       "rättSvar": 450,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185054,8 +185149,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(8\\,\\%\\) av ett tal är \\(28\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{28}{0{,}08}=350\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}08\\cdot350=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(350\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{28}{0{,}08}=350\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 8 % av 350 ska vara 28</p><div class=\"facit-matte\">\\[0{,}08\\cdot350=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(350\\).</p></div>",
+      "ledtrad": "<p>\\(8\\,\\%\\) av talet är 28. Dividera 28 med 8 % skrivet i decimalform.</p>",
       "rättSvar": 350,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185099,8 +185194,9 @@ window.BANKMA1 = [
     null
   ],
   "t": "<div class=\"deluppgifter\"><p>a) \\(15\\,\\%\\) av ett tal är \\(48\\). Vilket är talet?</p><p>b) \\(12\\,\\%\\) av ett tal är \\(54\\). Vilket är talet?</p><p>c) \\(8\\,\\%\\) av ett tal är \\(28\\). Vilket är talet?</p></div>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{48}{0{,}15}=320\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}15\\cdot320=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(320\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{54}{0{,}12}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}12\\cdot450=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{28}{0{,}08}=350\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}08\\cdot350=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(350\\).</p></div></div></div>",
-  "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[15\\,\\%=0{,}15\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{48}{0{,}15}=320\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 15 % av 320 ska vara 48</p><div class=\"facit-matte\">\\[0{,}15\\cdot320=48\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(320\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[12\\,\\%=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{54}{0{,}12}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 12 % av 450 ska vara 54</p><div class=\"facit-matte\">\\[0{,}12\\cdot450=54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[8\\,\\%=0{,}08\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{28}{0{,}08}=350\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 8 % av 350 ska vara 28</p><div class=\"facit-matte\">\\[0{,}08\\cdot350=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(350\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> \\(15\\,\\%\\) av talet är 48. Dividera 48 med 15 % skrivet i decimalform.</p><p><strong>b)</strong> \\(12\\,\\%\\) av talet är 54. Dividera 54 med 12 % skrivet i decimalform.</p><p><strong>c)</strong> \\(8\\,\\%\\) av talet är 28. Dividera 28 med 8 % skrivet i decimalform.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1301",
@@ -185127,8 +185223,8 @@ window.BANKMA1 = [
   "spelDelar": [
     {
       "t": "<p>\\(5\\,\\%\\) av ett tal är \\(35\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{35}{0{,}05}=700\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}05\\cdot700=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(700\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{35}{0{,}05}=700\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 5 % av 700 ska vara 35</p><div class=\"facit-matte\">\\[0{,}05\\cdot700=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(700\\).</p></div>",
+      "ledtrad": "<p>\\(5\\,\\%\\) av talet är 35. Dividera 35 med 5 % skrivet i decimalform.</p>",
       "rättSvar": 700,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185145,8 +185241,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(40\\,\\%\\) av ett tal är \\(180\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[40\\,\\%=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{180}{0{,}4}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}4\\cdot450=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[40\\,\\%=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{180}{0{,}4}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 40 % av 450 ska vara 180</p><div class=\"facit-matte\">\\[0{,}4\\cdot450=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div>",
+      "ledtrad": "<p>\\(40\\,\\%\\) av talet är 180. Dividera 180 med 40 % skrivet i decimalform.</p>",
       "rättSvar": 450,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185163,8 +185259,8 @@ window.BANKMA1 = [
     },
     {
       "t": "<p>\\(60\\,\\%\\) av ett tal är \\(156\\). Vilket är talet?</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[60\\,\\%=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{156}{0{,}6}=260\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}6\\cdot260=156\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(260\\).</p></div>",
-      "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[60\\,\\%=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{156}{0{,}6}=260\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 60 % av 260 ska vara 156</p><div class=\"facit-matte\">\\[0{,}6\\cdot260=156\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(260\\).</p></div>",
+      "ledtrad": "<p>\\(60\\,\\%\\) av talet är 156. Dividera 156 med 60 % skrivet i decimalform.</p>",
       "rättSvar": 260,
       "svarFormat": "numeriskt",
       "svarstyp": "numeriskt",
@@ -185208,8 +185304,9 @@ window.BANKMA1 = [
     null
   ],
   "t": "<div class=\"deluppgifter\"><p>a) \\(5\\,\\%\\) av ett tal är \\(35\\). Vilket är talet?</p><p>b) \\(40\\,\\%\\) av ett tal är \\(180\\). Vilket är talet?</p><p>c) \\(60\\,\\%\\) av ett tal är \\(156\\). Vilket är talet?</p></div>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{35}{0{,}05}=700\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}05\\cdot700=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(700\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[40\\,\\%=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{180}{0{,}4}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}4\\cdot450=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[60\\,\\%=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{156}{0{,}6}=260\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att beräkna delen igen</p><p>Den givna procenten av ditt tal ska bli den angivna delen.</p><div class=\"facit-matte\">\\[0{,}6\\cdot260=156\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(260\\).</p></div></div></div>",
-  "ledtrad": "<p>Du känner till delen och procentsatsen. Dividera delen med andelen i decimalform för att få hela talet.</p>"
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[5\\,\\%=0{,}05\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{35}{0{,}05}=700\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 5 % av 700 ska vara 35</p><div class=\"facit-matte\">\\[0{,}05\\cdot700=35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(700\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[40\\,\\%=0{,}4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{180}{0{,}4}=450\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 40 % av 450 ska vara 180</p><div class=\"facit-matte\">\\[0{,}4\\cdot450=180\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(450\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv procenten som en andel: \\(p\\,\\%=\\frac{p}{100}\\)</p><p>Det givna värdet är bara en del av talet.</p><div class=\"facit-matte\">\\[60\\,\\%=0{,}6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna det hela: \\(\\text{det hela}=\\frac{\\text{delen}}{\\text{andelen}}\\)</p><p>Dividera den givna delen med andelen i decimalform.</p><div class=\"facit-matte\">\\[\\frac{156}{0{,}6}=260\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 60 % av 260 ska vara 156</p><div class=\"facit-matte\">\\[0{,}6\\cdot260=156\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(260\\).</p></div></div></div></div>",
+  "ledtrad": "<p><strong>a)</strong> \\(5\\,\\%\\) av talet är 35. Dividera 35 med 5 % skrivet i decimalform.</p><p><strong>b)</strong> \\(40\\,\\%\\) av talet är 180. Dividera 180 med 40 % skrivet i decimalform.</p><p><strong>c)</strong> \\(60\\,\\%\\) av talet är 156. Dividera 156 med 60 % skrivet i decimalform.</p>",
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
   {
     "id": "0.1302",
@@ -189093,7 +189190,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Skriv \\(0{,}35\\) i procent.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent betyder hundradelar: multiplicera med 100</p><div class=\"facit-matte\">\\[0{,}35=35\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(35\\) %</p></div>",
-        "ledtrad": "<p>Hur många hundradelar är talet?</p>",
+        "ledtrad": "<p>0,35 är 35 hundradelar. Hur många procent är det?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -189102,7 +189199,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Skriv \\(8\\,\\%\\) i decimalform.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent betyder hundradelar: dividera med 100</p><div class=\"facit-matte\">\\[8\\,\\%=\\frac{8}{100}=0{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}08\\)</p></div>",
-        "ledtrad": "<p>Procent betyder hundradelar.</p>",
+        "ledtrad": "<p>8 % är 8 hundradelar. Skriv 8 hundradelar som ett decimaltal.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -189111,20 +189208,21 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Skriv \\(1{,}2\\) i procent.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent betyder hundradelar: multiplicera med 100</p><div class=\"facit-matte\">\\[1{,}2=120\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(120\\) %</p></div>",
-        "ledtrad": "<p>Hur många hundradelar är talet?</p>",
+        "ledtrad": "<p>1,2 är mer än en hel. Hur många hundradelar är 1,2?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Hur många hundradelar är talet?</p><p><strong>b)</strong> Procent betyder hundradelar.</p><p><strong>c)</strong> Hur många hundradelar är talet?</p>",
+    "ledtrad": "<p><strong>a)</strong> 0,35 är 35 hundradelar. Hur många procent är det?</p><p><strong>b)</strong> 8 % är 8 hundradelar. Skriv 8 hundradelar som ett decimaltal.</p><p><strong>c)</strong> 1,2 är mer än en hel. Hur många hundradelar är 1,2?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarEnhet": [
       "%",
       null,
       "%"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1369",
@@ -189164,7 +189262,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Skriv \\(42\\,\\%\\) i decimalform.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent betyder hundradelar: dividera med 100</p><div class=\"facit-matte\">\\[42\\,\\%=\\frac{42}{100}=0{,}42\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}42\\)</p></div>",
-        "ledtrad": "<p>Procent betyder hundradelar.</p>",
+        "ledtrad": "<p>42 % är 42 hundradelar. Skriv det som ett decimaltal.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -189173,19 +189271,20 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Skriv \\(0{,}075\\) i procent.</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent betyder hundradelar: multiplicera med 100</p><div class=\"facit-matte\">\\[0{,}075=7{,}5\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}5\\) %</p></div>",
-        "ledtrad": "<p>Hur många hundradelar är talet?</p>",
+        "ledtrad": "<p>Hur många hundradelar är 0,075? Det kan bli ett tal med decimaler.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Procent betyder hundradelar.</p><p><strong>b)</strong> Hur många hundradelar är talet?</p>",
+    "ledtrad": "<p><strong>a)</strong> 42 % är 42 hundradelar. Skriv det som ett decimaltal.</p><p><strong>b)</strong> Hur många hundradelar är 0,075? Det kan bli ett tal med decimaler.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "svarEnhet": [
       null,
       "%"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1370",
@@ -189229,7 +189328,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Hur många procent är \\(6\\) av \\(24\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 6 med det hela 24</p><div class=\"facit-matte\">\\[\\frac{6}{24}=0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[0{,}25=\\ 25\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>Hur många gånger ryms 6 i 24? Vilken andel är det?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -189238,7 +189337,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Hur många procent är \\(18\\) av \\(40\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 18 med det hela 40</p><div class=\"facit-matte\">\\[\\frac{18}{40}=0{,}45\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[0{,}45=\\ 45\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(45\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>Skriv \\(\\frac{18}{40}\\) som ett decimaltal och sedan i procent.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -189247,7 +189346,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Hur många procent är \\(7\\) av \\(35\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 7 med det hela 35</p><div class=\"facit-matte\">\\[\\frac{7}{35}=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[0{,}2=\\ 20\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>Förkorta \\(\\frac{7}{35}\\) först. Vilken andel blir det?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -189256,13 +189355,13 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Hur många procent är \\(45\\) av \\(36\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 45 med det hela 36</p><div class=\"facit-matte\">\\[\\frac{45}{36}=1{,}25\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[1{,}25=\\ 125\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(125\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>45 är mer än 36. Blir svaret större eller mindre än 100 %?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många gånger ryms 6 i 24? Vilken andel är det?</p><p><strong>b)</strong> Skriv \\(\\frac{18}{40}\\) som ett decimaltal och sedan i procent.</p><p><strong>c)</strong> Förkorta \\(\\frac{7}{35}\\) först. Vilken andel blir det?</p><p><strong>d)</strong> 45 är mer än 36. Blir svaret större eller mindre än 100 %?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "svarEnhet": [
@@ -189270,7 +189369,8 @@ window.BANKMA1 = [
       "%",
       "%",
       "%"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1371",
@@ -189297,10 +189397,11 @@ window.BANKMA1 = [
     "rättSvar": 6,
     "tolerans": 1e-09,
     "svarFormat": "decimalform",
-    "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+    "ledtrad": "<p>Dela 9 med 150. Du kan också förkorta \\(\\frac{9}{150}\\) till \\(\\frac{3}{50}\\) och förlänga till hundradelar.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "svarEnhet": "%"
+    "svarEnhet": "%",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1372",
@@ -189340,7 +189441,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Hur många procent är \\(4\\) av \\(5\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 4 med det hela 5</p><div class=\"facit-matte\">\\[\\frac{4}{5}=0{,}8\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[0{,}8=\\ 80\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(80\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>Förläng \\(\\frac45\\) så att nämnaren blir 100.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -189349,19 +189450,20 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Hur många procent är \\(13\\) av \\(20\\)?</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela delen 13 med det hela 20</p><div class=\"facit-matte\">\\[\\frac{13}{20}=0{,}65\\]</div></li><li><p class=\"facit-rubrik\">Skriv andelen i procent: gånger 100</p><div class=\"facit-matte\">\\[0{,}65=\\ 65\\,\\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(65\\) %</p></div>",
-        "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+        "ledtrad": "<p>Förläng \\(\\frac{13}{20}\\) så att nämnaren blir 100.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p>Dela delen med det hela och skriv svaret i procent.</p>",
+    "ledtrad": "<p><strong>a)</strong> Förläng \\(\\frac45\\) så att nämnaren blir 100.</p><p><strong>b)</strong> Förläng \\(\\frac{13}{20}\\) så att nämnaren blir 100.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "svarEnhet": [
       "%",
       "%"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1373",

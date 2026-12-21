@@ -9968,7 +9968,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 3,2 kW till W.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kW}=1000\\,\\mathrm{W}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><p>Från kW till W multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[3{,}2\\cdot1000=3200\\,\\mathrm{W}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3200\\,\\mathrm{W}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 kW = 1 000 W</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kW}=1000\\,\\mathrm{W}.\\]</div></li><li><p class=\"facit-rubrik\">Watt är mindre, så talet 3,2 blir större</p><p>Från kW till W multiplicerar vi talvärdet med 1000:</p><div class=\"facit-matte\">\\[3{,}2\\cdot1000=3200\\,\\mathrm{W}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3200\\,\\mathrm{W}\\).</p></div>",
     "ledtrad": "<p>Blir talvärdet större eller mindre när du byter från kilowatt till watt?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -9988,7 +9988,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.241",
@@ -10002,7 +10003,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många ampere är 450 mA?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd prefixets betydelse</p><p>Milli betyder en tusendel:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{mA}=0{,}001\\,\\mathrm{A}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[450\\cdot0{,}001=0{,}45\\,\\mathrm{A}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}45\\,\\mathrm{A}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 mA = 0,001 A</p><p>Milli betyder en tusendel:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{mA}=0{,}001\\,\\mathrm{A}.\\]</div></li><li><p class=\"facit-rubrik\">Ampere är större, så talet 450 blir mindre</p><div class=\"facit-matte\">\\[450\\cdot0{,}001=0{,}45\\,\\mathrm{A}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}45\\,\\mathrm{A}\\).</p></div>",
     "ledtrad": "<p>Hur många milliampere motsvarar en ampere?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -10022,7 +10023,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.242",
@@ -10036,7 +10038,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 0,075 MW till kW.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd prefixets betydelse</p><p>Mega betyder en miljon och kilo betyder tusen:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{MW}=1000000\\,\\mathrm{W}=1000\\,\\mathrm{kW}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[0{,}075\\cdot1000=75\\,\\mathrm{kW}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(75\\,\\mathrm{kW}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 MW = 1 000 kW</p><p>Mega betyder en miljon och kilo betyder tusen:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{MW}=1000000\\,\\mathrm{W}=1000\\,\\mathrm{kW}.\\]</div></li><li><p class=\"facit-rubrik\">Kilowatt är mindre, så talet 0,075 blir större</p><div class=\"facit-matte\">\\[0{,}075\\cdot1000=75\\,\\mathrm{kW}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(75\\,\\mathrm{kW}\\).</p></div>",
     "ledtrad": "<p>Hur många kilowatt ryms i en megawatt?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -10056,7 +10058,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.243",
@@ -10070,7 +10073,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många meter är 2,4 mm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd prefixets betydelse</p><p>En millimeter är en tusendels meter:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{mm}=0{,}001\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[2{,}4\\cdot0{,}001=0{,}0024\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0024\\,\\mathrm{m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 mm = 0,001 m</p><p>En millimeter är en tusendels meter:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{mm}=0{,}001\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Meter är större, så talet 2,4 blir mindre</p><div class=\"facit-matte\">\\[2{,}4\\cdot0{,}001=0{,}0024\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}0024\\,\\mathrm{m}\\).</p></div>",
     "ledtrad": "<p>En millimeter är vilken del av en meter?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -10090,7 +10093,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.244",
@@ -10105,7 +10109,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>Ett hårstrå är 8,5 µm tjockt. Hur många meter är det?</p>",
     "kgInstruktion": "Skriv svaret som ett vanligt tal, utan tiopotens.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mikro betyder en miljondel: 1 µm = \\(10^{-6}\\) m.</p></li><li><p>Därför är 8,5 µm = \\(8{,}5\\cdot10^{-6}\\) m = 0,0000085 m.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mikro betyder en miljondel: 1 µm = \\(10^{-6}\\) m</p><div class=\"facit-matte\">\\[8{,}5\\,\\mu\\mathrm{m}=8{,}5\\cdot10^{-6}\\,\\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Dividera 8,5 med en miljon: decimaltecknet flyttas 6 steg åt vänster</p><div class=\"facit-matte\">\\[8{,}5\\cdot10^{-6}=0{,}0000085\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,0000085 m</p></div>",
     "ledtrad": "<p>Vilken tiopotens motsvarar en miljondel?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -10125,7 +10129,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.245",
@@ -10139,7 +10144,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 0,36 kV till V.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd prefixets betydelse</p><p>Kilo betyder tusen:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kV}=1000\\,\\mathrm{V}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[0{,}36\\cdot1000=360\\,\\mathrm{V}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(360\\,\\mathrm{V}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 kV = 1 000 V</p><p>Kilo betyder tusen:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kV}=1000\\,\\mathrm{V}.\\]</div></li><li><p class=\"facit-rubrik\">Volt är mindre, så talet 0,36 blir större</p><div class=\"facit-matte\">\\[0{,}36\\cdot1000=360\\,\\mathrm{V}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(360\\,\\mathrm{V}\\).</p></div>",
     "ledtrad": "<p>Betyder kilo tusen gånger större eller en tusendel?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -10159,7 +10164,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.246",
@@ -10174,7 +10180,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "t": "<p>En radiostation sänder på frekvensen 5,2 MHz. Hur många hertz är det?</p>",
     "kgInstruktion": "Skriv svaret som ett vanligt tal, utan tiopotens.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Prefix: kilo = 1 000, mega = 1 000 000, milli = 0,001</p><div class=\"facit-matte\">\\[5{,}2\\ \\mathrm{MHz}=5{,}2\\cdot1\\,000\\,000\\ \\mathrm{Hz}=5\\,200\\,000\\ \\mathrm{Hz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 200 000 Hz</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mega betyder en miljon: 1 MHz = 1 000 000 Hz</p><div class=\"facit-matte\">\\[5{,}2\\,\\mathrm{MHz}=5{,}2\\cdot1\\,000\\,000\\,\\mathrm{Hz}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera 5,2 med en miljon: decimaltecknet flyttas 6 steg åt höger</p><div class=\"facit-matte\">\\[5{,}2\\cdot1\\,000\\,000=5\\,200\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 200 000 Hz</p></div>",
     "ledtrad": "<p>Hur många hertz motsvarar en megahertz?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -10194,7 +10200,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.247",
@@ -10208,7 +10215,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många kilowatt är 7500 W?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd prefixets betydelse</p><p>En kilowatt är tusen watt:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kW}=1000\\,\\mathrm{W}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[\\frac{7500}{1000}=7{,}5\\,\\mathrm{kW}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}5\\,\\mathrm{kW}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 000 W = 1 kW</p><p>En kilowatt är tusen watt:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kW}=1000\\,\\mathrm{W}.\\]</div></li><li><p class=\"facit-rubrik\">Kilowatt är större, så talet 7 500 blir mindre</p><div class=\"facit-matte\">\\[\\frac{7500}{1000}=7{,}5\\,\\mathrm{kW}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}5\\,\\mathrm{kW}\\).</p></div>",
     "ledtrad": "<p>Hur många grupper om tusen watt finns i 7 500 watt?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -10228,7 +10235,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.248",
@@ -10242,7 +10250,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Kim ska omvandla 0,0045 A till mA. Vilket svar är rätt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd prefixets betydelse</p><p>En ampere är tusen milliampere. Talvärdet ökar när samma ström anges i den mindre enheten:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{A}=1000\\,\\mathrm{mA}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[0{,}0045\\cdot1000=4{,}5\\,\\mathrm{mA}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}5\\,\\mathrm{mA}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 A = 1 000 mA</p><p>En ampere är tusen milliampere. Talvärdet ökar när samma ström anges i den mindre enheten:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{A}=1000\\,\\mathrm{mA}.\\]</div></li><li><p class=\"facit-rubrik\">Milliampere är mindre, så talet 0,0045 blir större</p><div class=\"facit-matte\">\\[0{,}0045\\cdot1000=4{,}5\\,\\mathrm{mA}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}5\\,\\mathrm{mA}\\).</p></div>",
     "ledtrad": "<p>Hur många milliampere går det på en ampere, och ska talvärdet bli större eller mindre när enheten blir mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -10261,7 +10269,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
     ],
-    "alternativ": [{"txt": "0,0000045 mA, eftersom talvärdet ska divideras med 1 000.", "ratt": false, "kommentar": "Det ska bli fler milliampere än ampere, så talvärdet ska multipliceras med 1 000."}, {"txt": "0,0045 mA, eftersom bara enhetsnamnet ska bytas.", "ratt": false, "kommentar": "När enheten byts måste talvärdet också ändras. 1 A = 1 000 mA."}, {"txt": "4,5 mA, eftersom talvärdet ska multipliceras med 1 000.", "ratt": true}, {"txt": "4 500 mA, eftersom talvärdet ska multipliceras med 1 000 000.", "ratt": false, "kommentar": "1 A = 1 000 mA, inte 1 000 000 mA."}]
+    "alternativ": [
+      {
+        "txt": "0,0000045 mA, eftersom talvärdet ska divideras med 1 000.",
+        "ratt": false,
+        "kommentar": "Det ska bli fler milliampere än ampere, så talvärdet ska multipliceras med 1 000."
+      },
+      {
+        "txt": "0,0045 mA, eftersom bara enhetsnamnet ska bytas.",
+        "ratt": false,
+        "kommentar": "När enheten byts måste talvärdet också ändras. 1 A = 1 000 mA."
+      },
+      {
+        "txt": "4,5 mA, eftersom talvärdet ska multipliceras med 1 000.",
+        "ratt": true
+      },
+      {
+        "txt": "4 500 mA, eftersom talvärdet ska multipliceras med 1 000 000.",
+        "ratt": false,
+        "kommentar": "1 A = 1 000 mA, inte 1 000 000 mA."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.249",
@@ -10275,7 +10304,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En processor har klockfrekvensen 2,8 GHz. Hur många MHz är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Giga betyder \\(10^9\\) och mega \\(10^6\\).</p></li><li><p>Kvoten är \\(10^3\\).</p></li><li><p>Därför är 2,8 GHz = 2 800 MHz.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Giga är \\(10^9\\) och mega \\(10^6\\), så 1 GHz = 1 000 MHz</p><div class=\"facit-matte\">\\[\\frac{10^9}{10^6}=10^3=1000\\]</div></li><li><p class=\"facit-rubrik\">Megahertz är mindre, så talet 2,8 multipliceras med 1 000</p><div class=\"facit-matte\">\\[2{,}8\\cdot1000=2800\\,\\mathrm{MHz}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 800 MHz</p></div>",
     "ledtrad": "<p>Jämför gigas och megas tiopotenser.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -10295,7 +10324,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.250",
@@ -10309,7 +10339,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 0,015 m till mm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd prefixets betydelse</p><p>En meter är tusen millimeter:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}=1000\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[0{,}015\\cdot1000=15\\,\\mathrm{mm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\mathrm{mm}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 1 000 mm</p><p>En meter är tusen millimeter:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}=1000\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Millimeter är mindre, så talet 0,015 blir större</p><div class=\"facit-matte\">\\[0{,}015\\cdot1000=15\\,\\mathrm{mm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(15\\,\\mathrm{mm}\\).</p></div>",
     "ledtrad": "<p>Hur många millimeter finns i en meter?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -10329,7 +10359,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.251",
@@ -10343,7 +10374,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många milligram är 640 µg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd prefixets betydelse</p><p>Milli betyder en tusendel och mikro en miljondel. Ett milligram är därför tusen mikrogram:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{mg}=1000\\,\\mu\\mathrm{g}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[\\frac{640}{1000}=0{,}64\\,\\mathrm{mg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}64\\,\\mathrm{mg}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 mg = 1 000 µg</p><p>Milli betyder en tusendel och mikro en miljondel. Ett milligram är därför tusen mikrogram:</p><div class=\"facit-matte\">\\[1\\,\\mathrm{mg}=1000\\,\\mu\\mathrm{g}.\\]</div></li><li><p class=\"facit-rubrik\">Milligram är större, så talet 640 blir mindre</p><div class=\"facit-matte\">\\[\\frac{640}{1000}=0{,}64\\,\\mathrm{mg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}64\\,\\mathrm{mg}\\).</p></div>",
     "ledtrad": "<p>Vilken av enheterna mikrogram och milligram är större?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -10363,7 +10394,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.252",
@@ -13174,8 +13206,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En mätare gör 250 mätningar per sekund, och varje mätning tar 2 400 byte i minnet. Minnet är tomt och rymmer 9 MB (1 MB = 1 000 000 byte). Hur många hela sekunder kan mätaren mäta innan minnet är fullt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På en sekund sparas 2 400 · 250 = 600 000 byte.</p></li><li><p>Minnet rymmer 9 000 000 byte, så tiden är 9 000 000 ÷ 600 000 = 15 sekunder.</p></li></ol></div>",
+    "t": "<p>En mätare gör 250 mätningar per sekund, och varje mätning tar 2 400 byte i minnet. Minnet är tomt och rymmer 9 MB (1 MB = 1 000 000 byte). Hur många hela sekunder kan mätaren mäta innan minnet är fullt?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På en sekund sparas 250 · 2 400 byte</p><div class=\"facit-matte\">\\[250\\cdot2\\,400=600\\,000\\,\\mathrm{byte}\\]</div></li><li><p class=\"facit-rubrik\">9 MB är 9 000 000 byte</p><div class=\"facit-matte\">\\[9\\cdot1\\,000\\,000=9\\,000\\,000\\,\\mathrm{byte}\\]</div></li><li><p class=\"facit-rubrik\">Dela minnet med det som sparas per sekund</p><div class=\"facit-matte\">\\[\\frac{9\\,000\\,000}{600\\,000}=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 s</p></div>",
     "ledtrad": "<p>Vilken datamängd sparas under en sekund?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -13195,7 +13227,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja beräkning med prefix"
     ],
-      "svarEnhet": "s"
+    "svarEnhet": "s",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.328",
@@ -13955,8 +13988,8 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En laddare drar effekten 2 mW. Elias läser fel och räknar med 2 MW. Hur blir effekten han räknar med jämfört med den riktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10^9\\) gånger för stor. Milli motsvarar \\(10^{-3}\\) och mega \\(10^6\\). Kvoten mellan det felaktiga och det riktiga värdet är \\(10^6/10^{-3}=10^9\\). Stora och små bokstäver har olika betydelse i prefix.</p></div>",
+    "t": "<p>En laddare drar effekten 2 mW. Elias läser fel och räknar med 2 MW. Hur blir effekten Elias räknar med jämfört med den riktiga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2 mW och 2 MW med tiopotenser</p><div class=\"facit-matte\">\\[2\\,\\mathrm{mW}=2\\cdot10^{-3}\\,\\mathrm{W}\\]</div><div class=\"facit-matte\">\\[2\\,\\mathrm{MW}=2\\cdot10^{6}\\,\\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Värdet 2 MW är \\(10^{9}\\) gånger för stort</p><div class=\"facit-matte\">\\[\\frac{10^{6}}{10^{-3}}=10^{9}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^9\\) gånger för stor.</p></div>",
     "ledtrad": "<p>Jämför båda effekterna i watt. Vilket värde är störst?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -13976,7 +14009,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera ett prefixfel"
     ],
-    "alternativ": [{"txt": "\\(10^9\\) gånger för stor.", "ratt": true}, {"txt": "\\(10^6\\) gånger för stor.", "ratt": false, "kommentar": "m = 10⁻³ och M = 10⁶. Prefixen skiljer sig åt med faktorn 10⁹, så värdet blir 10⁹ gånger för stort."}, {"txt": "\\(10^3\\) gånger för stor.", "ratt": false, "kommentar": "m = 10⁻³ och M = 10⁶. Prefixen skiljer sig åt med faktorn 10⁹, så värdet blir 10⁹ gånger för stort."}, {"txt": "\\(10^9\\) gånger för liten.", "ratt": false, "kommentar": "Värdet blir för stort, inte för litet. m = 10⁻³ och M = 10⁶. Prefixen skiljer sig åt med faktorn 10⁹, så värdet blir 10⁹ gånger för stort."}]
+    "alternativ": [
+      {
+        "txt": "\\(10^9\\) gånger för stor.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(10^6\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "m = 10⁻³ och M = 10⁶. Prefixen skiljer sig åt med faktorn 10⁹, så värdet blir 10⁹ gånger för stort."
+      },
+      {
+        "txt": "\\(10^3\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "m = 10⁻³ och M = 10⁶. Prefixen skiljer sig åt med faktorn 10⁹, så värdet blir 10⁹ gånger för stort."
+      },
+      {
+        "txt": "\\(10^9\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "Värdet blir för stort, inte för litet. m = 10⁻³ och M = 10⁶. Prefixen skiljer sig åt med faktorn 10⁹, så värdet blir 10⁹ gånger för stort."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.413",
@@ -14140,7 +14194,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En tråd är 1,05 m lång. Den kapas i bitar som är 2,5 mm långa. För varje bit försvinner dessutom 0,5 mm tråd vid kapningen. Hur många hela bitar kan man få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tråden är 1 050 mm.</p></li><li><p>Varje färdig bit förbrukar 2,5 + 0,5 = 3 mm, inklusive kapförlusten.</p></li><li><p>Därför fås 1 050 ÷ 3 = 350 bitar.</p></li><li><p>Kontroll: bitarna är sammanlagt 875 mm och kapförlusten 175 mm.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1,05 m i millimeter</p><div class=\"facit-matte\">\\[1{,}05\\,\\mathrm{m}=1\\,050\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Varje bit tar 2,5 mm plus 0,5 mm spill</p><div class=\"facit-matte\">\\[2{,}5+0{,}5=3\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Dela 1 050 mm med 3 mm</p><div class=\"facit-matte\">\\[\\frac{1\\,050}{3}=350\\]</div><p>Divisionen går jämnt upp, så hela längden används.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 hela bitar.</p></div>",
     "ledtrad": "<p>Hur mycket av tråden förbrukas för varje färdig bit?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -14159,7 +14213,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Modellera med prefix och spill"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.418",
@@ -18415,8 +18470,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många meter är 4,7 km?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}=1000\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[4{,}7\\cdot1000=4700\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4700\\,\\mathrm{m}\\).</p></div>",
-    "ledtrad": "<p>Blir talvärdet större eller mindre när du byter från km till m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 km = 1 000 m</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}=1000\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Meter är mindre, så talet 4,7 blir större</p><div class=\"facit-matte\">\\[4{,}7\\cdot1000=4700\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4700\\,\\mathrm{m}\\).</p></div>",
+    "ledtrad": "<p>Hur många meter är en kilometer?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Omvandla med prefix",
@@ -18435,7 +18490,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.614",
@@ -18449,8 +18505,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 250 mg till gram.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=1000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[\\frac{250}{1000}=0{,}25\\,\\mathrm{g}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}25\\,\\mathrm{g}\\).</p></div>",
-    "ledtrad": "<p>Blir talvärdet större eller mindre när du byter från mg till g?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 g = 1 000 mg</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=1000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Gram är större, så talet 250 blir mindre</p><div class=\"facit-matte\">\\[\\frac{250}{1000}=0{,}25\\,\\mathrm{g}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}25\\,\\mathrm{g}\\).</p></div>",
+    "ledtrad": "<p>Hur många milligram går det på ett gram?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Omvandla med prefix",
@@ -18469,7 +18525,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.615",
@@ -18483,8 +18540,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Ett kraftverk ger effekten 0,85 MW. Hur många kilowatt är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{MW}=1000\\,\\mathrm{kW}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[0{,}85\\cdot1000=850\\,\\mathrm{kW}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(850\\,\\mathrm{kW}\\).</p></div>",
-    "ledtrad": "<p>Blir talvärdet större eller mindre när du byter från MW till kW?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 MW = 1 000 kW</p><div class=\"facit-matte\">\\[1\\,\\mathrm{MW}=1000\\,\\mathrm{kW}.\\]</div></li><li><p class=\"facit-rubrik\">Kilowatt är mindre, så talet 0,85 blir större</p><div class=\"facit-matte\">\\[0{,}85\\cdot1000=850\\,\\mathrm{kW}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(850\\,\\mathrm{kW}\\).</p></div>",
+    "ledtrad": "<p>Mega betyder miljon och kilo tusen. Hur många kilowatt är en megawatt?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Omvandla med prefix",
@@ -18503,7 +18560,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.616",
@@ -18517,8 +18575,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 62 µm till mm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{mm}=1000\\,\\mathrm{\\mu m}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[\\frac{62}{1000}=0{,}062\\,\\mathrm{mm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}062\\,\\mathrm{mm}\\).</p></div>",
-    "ledtrad": "<p>Blir talvärdet större eller mindre när du byter från µm till mm?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 mm = 1 000 µm</p><div class=\"facit-matte\">\\[1\\,\\mathrm{mm}=1000\\,\\mathrm{\\mu m}.\\]</div></li><li><p class=\"facit-rubrik\">Millimeter är större, så talet 62 blir mindre</p><div class=\"facit-matte\">\\[\\frac{62}{1000}=0{,}062\\,\\mathrm{mm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}062\\,\\mathrm{mm}\\).</p></div>",
+    "ledtrad": "<p>Hur många mikrometer ryms på en millimeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Omvandla med prefix",
@@ -18537,7 +18595,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.617",
@@ -18551,8 +18610,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>En film är 3,4 GB stor. Hur många MB är det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{GB}=1000\\,\\mathrm{MB}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[3{,}4\\cdot1000=3400\\,\\mathrm{MB}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3400\\,\\mathrm{MB}\\).</p></div>",
-    "ledtrad": "<p>Blir talvärdet större eller mindre när du byter från GB till MB?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 GB = 1 000 MB</p><div class=\"facit-matte\">\\[1\\,\\mathrm{GB}=1000\\,\\mathrm{MB}.\\]</div></li><li><p class=\"facit-rubrik\">Megabyte är mindre, så talet 3,4 blir större</p><div class=\"facit-matte\">\\[3{,}4\\cdot1000=3400\\,\\mathrm{MB}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3400\\,\\mathrm{MB}\\).</p></div>",
+    "ledtrad": "<p>Giga är tusen gånger mega. Ska talet 3,4 bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Omvandla med prefix",
@@ -18571,7 +18630,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.618",
@@ -18585,8 +18645,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 750 mL till L.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{L}=1000\\,\\mathrm{mL}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[\\frac{750}{1000}=0{,}75\\,\\mathrm{L}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}75\\,\\mathrm{L}\\).</p></div>",
-    "ledtrad": "<p>Blir talvärdet större eller mindre när du byter från mL till L?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 L = 1 000 mL</p><div class=\"facit-matte\">\\[1\\,\\mathrm{L}=1000\\,\\mathrm{mL}.\\]</div></li><li><p class=\"facit-rubrik\">Liter är större, så talet 750 blir mindre</p><div class=\"facit-matte\">\\[\\frac{750}{1000}=0{,}75\\,\\mathrm{L}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}75\\,\\mathrm{L}\\).</p></div>",
+    "ledtrad": "<p>Hur många milliliter rymmer en literflaska?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Omvandla med prefix",
@@ -18605,7 +18665,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.619",
@@ -18619,8 +18680,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många millisekunder är 0,042 s?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{s}=1000\\,\\mathrm{ms}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[0{,}042\\cdot1000=42\\,\\mathrm{ms}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42\\,\\mathrm{ms}\\).</p></div>",
-    "ledtrad": "<p>Blir talvärdet större eller mindre när du byter från s till ms?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 s = 1 000 ms</p><div class=\"facit-matte\">\\[1\\,\\mathrm{s}=1000\\,\\mathrm{ms}.\\]</div></li><li><p class=\"facit-rubrik\">Millisekunder är mindre, så talet 0,042 blir större</p><div class=\"facit-matte\">\\[0{,}042\\cdot1000=42\\,\\mathrm{ms}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(42\\,\\mathrm{ms}\\).</p></div>",
+    "ledtrad": "<p>Hur många millisekunder är en sekund?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Omvandla med prefix",
@@ -18639,7 +18700,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.620",
@@ -18653,8 +18715,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 18 cm till meter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}=100\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[\\frac{18}{100}=0{,}18\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}18\\,\\mathrm{m}\\).</p></div>",
-    "ledtrad": "<p>Blir talvärdet större eller mindre när du byter från cm till m?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 m = 100 cm</p><div class=\"facit-matte\">\\[1\\,\\mathrm{m}=100\\,\\mathrm{cm}.\\]</div></li><li><p class=\"facit-rubrik\">Meter är större, så talet 18 blir mindre</p><div class=\"facit-matte\">\\[\\frac{18}{100}=0{,}18\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}18\\,\\mathrm{m}\\).</p></div>",
+    "ledtrad": "<p>Centi betyder hundradel. Hur många centimeter är en meter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Omvandla med prefix",
@@ -18673,7 +18735,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.621",
@@ -18687,8 +18750,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Hur många newton är 2,6 kN?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kN}=1000\\,\\mathrm{N}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[2{,}6\\cdot1000=2600\\,\\mathrm{N}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2600\\,\\mathrm{N}\\).</p></div>",
-    "ledtrad": "<p>Blir talvärdet större eller mindre när du byter från kN till N?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 kN = 1 000 N</p><div class=\"facit-matte\">\\[1\\,\\mathrm{kN}=1000\\,\\mathrm{N}.\\]</div></li><li><p class=\"facit-rubrik\">Newton är mindre, så talet 2,6 blir större</p><div class=\"facit-matte\">\\[2{,}6\\cdot1000=2600\\,\\mathrm{N}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2600\\,\\mathrm{N}\\).</p></div>",
+    "ledtrad": "<p>Kilo betyder tusen. Ska talet 2,6 bli större eller mindre?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Omvandla med prefix",
@@ -18707,7 +18770,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.622",
@@ -18721,8 +18785,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": false,
     "t": "<p>Omvandla 95 nm till µm.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{\\mu m}=1000\\,\\mathrm{nm}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla talvärdet</p><div class=\"facit-matte\">\\[\\frac{95}{1000}=0{,}095\\,\\mathrm{\\mu m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}095\\,\\mathrm{\\mu m}\\).</p></div>",
-    "ledtrad": "<p>Blir talvärdet större eller mindre när du byter från nm till µm?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 µm = 1 000 nm</p><div class=\"facit-matte\">\\[1\\,\\mathrm{\\mu m}=1000\\,\\mathrm{nm}.\\]</div></li><li><p class=\"facit-rubrik\">Mikrometer är större, så talet 95 blir mindre</p><div class=\"facit-matte\">\\[\\frac{95}{1000}=0{,}095\\,\\mathrm{\\mu m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}095\\,\\mathrm{\\mu m}\\).</p></div>",
+    "ledtrad": "<p>Nano är en miljarddel och mikro en miljondel. Hur många nanometer är en mikrometer?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Omvandla med prefix",
@@ -18741,7 +18805,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.623",
@@ -18756,7 +18821,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>Ett laboratorium har 0,024 g av ett ämne. Varje analys kräver 3 µg. Analyserna körs i omgångar med 500 analyser per omgång. Hur många hela omgångar kan köras?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla mängden till mikrogram</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=1\\,000\\,000\\,\\mathrm{\\mu g}.\\]</div><div class=\"facit-matte\">\\[0{,}024\\,\\mathrm{g}=24\\,000\\,\\mathrm{\\mu g}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet analyser</p><p>Varje analys kräver 3 mikrogram:</p><div class=\"facit-matte\">\\[\\frac{24\\,000}{3}=8000.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela omgångar</p><p>Varje omgång innehåller 500 analyser:</p><div class=\"facit-matte\">\\[\\frac{8000}{500}=16.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16\\) hela omgångar.</p></div>",
-    "ledtrad": "<p>Börja med att skriva båda mängderna i samma enhet.</p>",
+    "ledtrad": "<p>Hur många mikrogram är 0,024 g?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -18774,7 +18839,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.624",
@@ -18788,8 +18854,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En flaska innehåller 1,2 L vätska. Varje prov kräver 15 mL. Proven ställs i brickor med 20 prov i varje. Hur många hela brickor fylls?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mängderna i samma enhet</p><div class=\"facit-matte\">\\[1{,}2\\,\\mathrm{L}=1200\\,\\mathrm{mL}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet prov</p><div class=\"facit-matte\">\\[\\frac{1200}{15}=80.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela brickor</p><div class=\"facit-matte\">\\[\\frac{80}{20}=4.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 hela brickor.</p></div>",
-    "ledtrad": "<p>Börja med att skriva båda mängderna i samma enhet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1,2 L i milliliter</p><div class=\"facit-matte\">\\[1{,}2\\,\\mathrm{L}=1200\\,\\mathrm{mL}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet prov</p><div class=\"facit-matte\">\\[\\frac{1200}{15}=80.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela brickor</p><div class=\"facit-matte\">\\[\\frac{80}{20}=4.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 hela brickor.</p></div>",
+    "ledtrad": "<p>Hur många milliliter finns i flaskan? Hur många prov räcker det till?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -18807,7 +18873,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.625",
@@ -18821,8 +18888,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett apotek har 0,5 kg pulver. Varje kapsel innehåller 250 mg. Kapslarna packas 100 per burk. Hur många hela burkar blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mängderna i samma enhet</p><div class=\"facit-matte\">\\[0{,}5\\,\\mathrm{kg}=500\\,000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet kapslar</p><div class=\"facit-matte\">\\[\\frac{500\\,000}{250}=2000.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela burkar</p><div class=\"facit-matte\">\\[\\frac{2000}{100}=20.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 hela burkar.</p></div>",
-    "ledtrad": "<p>Börja med att skriva båda mängderna i samma enhet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,5 kg i milligram</p><div class=\"facit-matte\">\\[0{,}5\\,\\mathrm{kg}=500\\,000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet kapslar</p><div class=\"facit-matte\">\\[\\frac{500\\,000}{250}=2000.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela burkar</p><div class=\"facit-matte\">\\[\\frac{2000}{100}=20.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 hela burkar.</p></div>",
+    "ledtrad": "<p>Hur många milligram är ett kilogram?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -18840,7 +18907,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.626",
@@ -18853,9 +18921,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Ett minneskort rymmer 2,5 MB, där 1 MB = 1 000 kB. Varje bild är 8 kB. Bilderna sorteras i album med 12 bilder i varje. Hur många hela album fylls?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mängderna i samma enhet</p><div class=\"facit-matte\">\\[2{,}5\\,\\mathrm{MB}=2500\\,\\mathrm{kB}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet bilder</p><div class=\"facit-matte\">\\[\\frac{2500}{8}=312{,}5.\\]</div><p>Det ryms 312 hela bilder; en halv bild räknas inte.</p></li><li><p class=\"facit-rubrik\">Beräkna antalet hela album</p><div class=\"facit-matte\">\\[\\frac{312}{12}=26.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 hela album.</p></div>",
-    "ledtrad": "<p>Börja med att skriva båda mängderna i samma enhet.</p>",
+    "t": "<p>Ett minneskort rymmer 2,5 MB, där 1 MB = 1 000 kB. Varje bild är 8 kB. Bilderna sorteras i album med 12 bilder i varje. Hur många hela album fylls?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2,5 MB i kilobyte</p><div class=\"facit-matte\">\\[2{,}5\\,\\mathrm{MB}=2500\\,\\mathrm{kB}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet bilder</p><div class=\"facit-matte\">\\[\\frac{2500}{8}=312{,}5.\\]</div><p>Det ryms 312 hela bilder; en halv bild räknas inte.</p></li><li><p class=\"facit-rubrik\">Beräkna antalet hela album</p><div class=\"facit-matte\">\\[\\frac{312}{12}=26.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 hela album.</p></div>",
+    "ledtrad": "<p>Hur många bilder på 8 kB ryms? Bara hela bilder räknas.</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -18873,7 +18941,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.627",
@@ -18887,8 +18956,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En rulle innehåller 0,9 m tråd. Varje krets kräver 6 mm tråd. Kretsarna monteras 25 per panel. Hur många hela paneler blir klara?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mängderna i samma enhet</p><div class=\"facit-matte\">\\[0{,}9\\,\\mathrm{m}=900\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet kretsar</p><div class=\"facit-matte\">\\[\\frac{900}{6}=150.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela paneler</p><div class=\"facit-matte\">\\[\\frac{150}{25}=6.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 hela paneler.</p></div>",
-    "ledtrad": "<p>Börja med att skriva båda mängderna i samma enhet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,9 m i millimeter</p><div class=\"facit-matte\">\\[0{,}9\\,\\mathrm{m}=900\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet kretsar</p><div class=\"facit-matte\">\\[\\frac{900}{6}=150.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela paneler</p><div class=\"facit-matte\">\\[\\frac{150}{25}=6.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 hela paneler.</p></div>",
+    "ledtrad": "<p>Hur många millimeter tråd finns på rullen?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -18906,7 +18975,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.628",
@@ -18920,8 +18990,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En behållare rymmer 0,018 L. Varje droppe är 45 µL. Dropparna fördelas i serier med 40 droppar i varje. Hur många hela serier blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,018 L = 18 000 µL.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Antal droppar:</p><div class=\"facit-matte\">\\[\\frac{18\\,000}{45}=400\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Antal hela serier:</p><div class=\"facit-matte\">\\[\\frac{400}{40}=10\\]</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
-    "ledtrad": "<p>Börja med att skriva båda mängderna i samma enhet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,018 L i mikroliter: 1 L = 1 000 000 µL</p><div class=\"facit-matte\">\\[0{,}018\\,\\mathrm{L}=18\\,000\\,\\mu\\mathrm{L}\\]</div></li><li><p class=\"facit-rubrik\">Dela 18 000 µL med 45 µL för att få antalet droppar</p><div class=\"facit-matte\">\\[\\frac{18\\,000}{45}=400\\]</div></li><li><p class=\"facit-rubrik\">40 droppar per serie ger antalet serier</p><div class=\"facit-matte\">\\[\\frac{400}{40}=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10 hela serier.</p></div>",
+    "ledtrad": "<p>Hur många mikroliter rymmer behållaren?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -18939,41 +19009,43 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
-  "id": "0.629",
-  "kap": 0,
-  "omr": "prefix",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "geogebra": false,
-  "miniräknare": true,
-  "t": "<p>En tillverkare har 4,8 g av ett ämne till tabletter. Varje tablett ska innehålla 120 mg av ämnet. En tablettkarta ska innehålla 15 tabletter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 245\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"En tablettkarta med fem kolumner och tre rader, totalt femton tabletter.\"><title>En tablettkarta med fem kolumner och tre rader, totalt femton tabletter.</title><rect width=\"500\" height=\"245\" fill=\"white\" rx=\"10\"/><rect x=\"110\" y=\"45\" width=\"280\" height=\"140\" rx=\"12\" fill=\"#e4eff4\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"75\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"75\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"75\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"300\" cy=\"75\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"350\" cy=\"75\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"115\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"115\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"115\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"300\" cy=\"115\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"350\" cy=\"115\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"155\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"155\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"155\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"300\" cy=\"155\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"350\" cy=\"155\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><text x=\"250\" y=\"220\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#172e46\">En karta innehåller 15 tabletter.</text></svg></span><p>Hur många hela tablettkartor räcker ämnet till?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mängderna i samma enhet</p><div class=\"facit-matte\">\\[4{,}8\\,\\mathrm{g}=4800\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet tabletter</p><div class=\"facit-matte\">\\[\\frac{4800}{120}=40.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela kartor</p><div class=\"facit-matte\">\\[\\frac{40}{15}=\\frac83\\approx2{,}67.\\]</div><p>Två kartor kräver 30 tabletter. Tre skulle kräva 45, vilket är fler än de 40 som finns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 hela kartor.</p></div>",
-  "ledtrad": "<p>Börja med att skriva båda mängderna i samma enhet.</p>",
-  "niva": "E",
-  "poang": "1/0/0",
-  "familj": "Prefix i tillämpningar",
-  "formaga": [
-    "procedur"
-  ],
-  "svarstyp": "numeriskt",
-  "rättSvar": 2,
-  "tolerans": 2e-12,
-  "självrättning": true,
-  "svarFormat": "numeriskt",
-  "traningsniva": 2,
-  "arbetsinsats": 2,
-  "spel": true,
-  "omrTidigare": "tiopotenser_prefix",
-  "familjTidigare": [
-    "Prefix och heltalsvillkor"
-  ]
-},
+    "id": "0.629",
+    "kap": 0,
+    "omr": "prefix",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "geogebra": false,
+    "miniräknare": true,
+    "t": "<p>En tillverkare har 4,8 g av ett ämne till tabletter. Varje tablett ska innehålla 120 mg av ämnet. En tablettkarta ska innehålla 15 tabletter.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 245\" style=\"width:100%;max-width:500px\" role=\"img\" aria-label=\"En tablettkarta med fem kolumner och tre rader, totalt femton tabletter.\"><title>En tablettkarta med fem kolumner och tre rader, totalt femton tabletter.</title><rect width=\"500\" height=\"245\" fill=\"white\" rx=\"10\"/><rect x=\"110\" y=\"45\" width=\"280\" height=\"140\" rx=\"12\" fill=\"#e4eff4\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"75\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"75\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"75\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"300\" cy=\"75\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"350\" cy=\"75\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"115\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"115\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"115\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"300\" cy=\"115\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"350\" cy=\"115\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"150\" cy=\"155\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"200\" cy=\"155\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"250\" cy=\"155\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"300\" cy=\"155\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><ellipse cx=\"350\" cy=\"155\" rx=\"14\" ry=\"10\" fill=\"white\" stroke=\"#264663\" stroke-width=\"2\"/><text x=\"250\" y=\"220\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-size=\"19\" fill=\"#172e46\">En karta innehåller 15 tabletter.</text></svg></span><p>Hur många hela tablettkartor räcker ämnet till?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 4,8 g i milligram</p><div class=\"facit-matte\">\\[4{,}8\\,\\mathrm{g}=4800\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet tabletter</p><div class=\"facit-matte\">\\[\\frac{4800}{120}=40.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela kartor</p><div class=\"facit-matte\">\\[\\frac{40}{15}=\\frac83\\approx2{,}67.\\]</div><p>Två kartor kräver 30 tabletter. Tre skulle kräva 45, vilket är fler än de 40 som finns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 hela kartor.</p></div>",
+    "ledtrad": "<p>Hur många tabletter på 120 mg kan tillverkas av ämnet?</p>",
+    "niva": "E",
+    "poang": "1/0/0",
+    "familj": "Prefix i tillämpningar",
+    "formaga": [
+      "procedur"
+    ],
+    "svarstyp": "numeriskt",
+    "rättSvar": 2,
+    "tolerans": 2e-12,
+    "självrättning": true,
+    "svarFormat": "numeriskt",
+    "traningsniva": 2,
+    "arbetsinsats": 2,
+    "spel": true,
+    "omrTidigare": "tiopotenser_prefix",
+    "familjTidigare": [
+      "Prefix och heltalsvillkor"
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "0.630",
     "kap": 0,
@@ -18985,9 +19057,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En hårddisk har 6 GB ledigt, där 1 GB = 1 000 MB. Varje film tar 250 MB. Filmerna sorteras i mappar med 4 filmer i varje. Hur många hela mappar fylls?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mängderna i samma enhet</p><div class=\"facit-matte\">\\[6\\,\\mathrm{GB}=6000\\,\\mathrm{MB}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet filmer</p><div class=\"facit-matte\">\\[\\frac{6000}{250}=24.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela mappar</p><div class=\"facit-matte\">\\[\\frac{24}{4}=6.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 hela mappar.</p></div>",
-    "ledtrad": "<p>Börja med att skriva båda mängderna i samma enhet.</p>",
+    "t": "<p>En hårddisk har 6 GB ledigt, där 1 GB = 1 000 MB. Varje film tar 250 MB. Filmerna sorteras i mappar med 4 filmer i varje. Hur många hela mappar fylls?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 6 GB i megabyte</p><div class=\"facit-matte\">\\[6\\,\\mathrm{GB}=6000\\,\\mathrm{MB}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet filmer</p><div class=\"facit-matte\">\\[\\frac{6000}{250}=24.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela mappar</p><div class=\"facit-matte\">\\[\\frac{24}{4}=6.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 hela mappar.</p></div>",
+    "ledtrad": "<p>Hur många filmer på 250 MB ryms på hårddisken?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -19005,7 +19077,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.631",
@@ -19019,8 +19092,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En kabel är 1,4 m lång. Varje uttag kräver 35 mm kabel. Uttagen levereras i lådor om 8 stycken. Hur många hela lådor med uttag kan kabeln räcka till?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mängderna i samma enhet</p><div class=\"facit-matte\">\\[1{,}4\\,\\mathrm{m}=1400\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet uttag</p><div class=\"facit-matte\">\\[\\frac{1400}{35}=40.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela lådor</p><div class=\"facit-matte\">\\[\\frac{40}{8}=5.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 hela lådor.</p></div>",
-    "ledtrad": "<p>Börja med att skriva båda mängderna i samma enhet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1,4 m i millimeter</p><div class=\"facit-matte\">\\[1{,}4\\,\\mathrm{m}=1400\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet uttag</p><div class=\"facit-matte\">\\[\\frac{1400}{35}=40.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela lådor</p><div class=\"facit-matte\">\\[\\frac{40}{8}=5.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 hela lådor.</p></div>",
+    "ledtrad": "<p>Hur många uttag räcker kabeln till om varje kräver 35 mm?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -19038,7 +19111,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.632",
@@ -19052,8 +19126,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En sats väger 0,036 kg. Varje dos är 90 mg. Doserna packas 20 per förpackning. Hur många hela förpackningar blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv mängderna i samma enhet</p><div class=\"facit-matte\">\\[0{,}036\\,\\mathrm{kg}=36\\,000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet doser</p><div class=\"facit-matte\">\\[\\frac{36\\,000}{90}=400.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela förpackningar</p><div class=\"facit-matte\">\\[\\frac{400}{20}=20.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 hela förpackningar.</p></div>",
-    "ledtrad": "<p>Börja med att skriva båda mängderna i samma enhet.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,036 kg i milligram</p><div class=\"facit-matte\">\\[0{,}036\\,\\mathrm{kg}=36\\,000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet doser</p><div class=\"facit-matte\">\\[\\frac{36\\,000}{90}=400.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela förpackningar</p><div class=\"facit-matte\">\\[\\frac{400}{20}=20.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 hela förpackningar.</p></div>",
+    "ledtrad": "<p>Hur många milligram väger satsen? Hur många doser blir det?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -19071,7 +19145,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och heltalsvillkor"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.633",
@@ -19084,9 +19159,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En mätare sparar 1 800 byte per mätning och gör 400 mätningar per sekund. Minnet rymmer 12 MB, där 1 MB = 1 000 000 byte. Hur många hela sekunders mätning ryms?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Per sekund: 1 800 · 400 = 720 000 byte.</p></li><li><p>Minnet: 12 MB = 12 000 000 byte.</p></li><li><p>12 000 000 / 720 000 = 16,67, alltså 16 hela sekunder.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 s</p></div>",
-    "ledtrad": "<p>Räkna först ut vad som går åt per enhet tid, i samma enhet som förrådet.</p>",
+    "t": "<p>En mätare sparar 1 800 byte per mätning och gör 400 mätningar per sekund. Minnet rymmer 12 MB, där 1 MB = 1 000 000 byte. Hur många hela sekunders mätning ryms?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På en sekund sparas 400 · 1 800 byte</p><div class=\"facit-matte\">\\[400\\cdot1\\,800=720\\,000\\,\\mathrm{byte}\\]</div></li><li><p class=\"facit-rubrik\">12 MB är 12 000 000 byte</p><div class=\"facit-matte\">\\[12\\cdot1\\,000\\,000=12\\,000\\,000\\,\\mathrm{byte}\\]</div></li><li><p class=\"facit-rubrik\">Dela och avrunda nedåt till hela sekunder</p><div class=\"facit-matte\">\\[\\frac{12\\,000\\,000}{720\\,000}\\approx16{,}67\\]</div><p>Efter 17 s skulle minnet behöva 12 240 000 byte, och det ryms inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16 s</p></div>",
+    "ledtrad": "<p>Hur många byte sparas på en sekund?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -19105,7 +19180,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja beräkning med prefix"
     ],
-      "svarEnhet": "s"
+    "svarEnhet": "s",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.634",
@@ -19118,9 +19194,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En logg skriver 2,5 kB per rad och 60 rader per sekund. Utrymmet är 9 MB, där 1 MB = 1 000 kB. Hur många hela sekunder räcker utrymmet?</p>",
+    "t": "<p>En logg skriver 2,5 kB per rad och 60 rader per sekund. Utrymmet är 9 MB, där 1 MB = 1 000 kB. Hur många hela sekunder räcker utrymmet?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm utrymmet som används per sekund</p><p>En rad tar 2,5 kB och det skrivs 60 rader per sekund:</p><div class=\"facit-matte\">\\[2{,}5\\cdot60=150\\,\\mathrm{kB}\\quad\\text{per sekund}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla lagringsutrymmet</p><div class=\"facit-matte\">\\[9\\,\\mathrm{MB}=9000\\,\\mathrm{kB}.\\]</div></li><li><p class=\"facit-rubrik\">Dividera utrymmet med förbrukningen per sekund</p><div class=\"facit-matte\">\\[t=\\frac{9000}{150}=60\\,\\mathrm{s}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(60\\,\\mathrm{s}\\).</p></div>",
-    "ledtrad": "<p>Räkna först ut vad som går åt per enhet tid, i samma enhet som förrådet.</p>",
+    "ledtrad": "<p>Hur många kilobyte skrivs varje sekund? Hur många kilobyte är 9 MB?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -19139,7 +19215,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja beräkning med prefix"
     ],
-      "svarEnhet": "s"
+    "svarEnhet": "s",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.635",
@@ -19154,7 +19231,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>En pump doserar 3,2 mL per minut. Tanken rymmer 0,96 L. Hur många hela minuter räcker tanken?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla tankens volym</p><div class=\"facit-matte\">\\[0{,}96\\,\\mathrm{L}=960\\,\\mathrm{mL}.\\]</div></li><li><p class=\"facit-rubrik\">Dividera volymen med förbrukningen per minut</p><div class=\"facit-matte\">\\[t=\\frac{960}{3{,}2}=300\\,\\mathrm{min}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(300\\,\\mathrm{min}\\).</p></div>",
-    "ledtrad": "<p>Räkna först ut vad som går åt per enhet tid, i samma enhet som förrådet.</p>",
+    "ledtrad": "<p>Hur många milliliter rymmer tanken?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -19173,7 +19250,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja beräkning med prefix"
     ],
-      "svarEnhet": "min"
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.636",
@@ -19186,9 +19264,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En kamera lagrar 6 kB per bild och tar 75 bilder per sekund. Kortet rymmer 45 MB, där 1 MB = 1 000 kB. Hur många hela sekunder kan kameran spela in?</p>",
+    "t": "<p>En kamera lagrar 6 kB per bild och tar 75 bilder per sekund. Kortet rymmer 45 MB, där 1 MB = 1 000 kB. Hur många hela sekunder kan kameran spela in?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm utrymmet som används per sekund</p><div class=\"facit-matte\">\\[6\\cdot75=450\\,\\mathrm{kB}\\quad\\text{per sekund}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla kortets lagringsutrymme</p><div class=\"facit-matte\">\\[45\\,\\mathrm{MB}=45\\,000\\,\\mathrm{kB}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna inspelningstiden</p><div class=\"facit-matte\">\\[t=\\frac{45\\,000}{450}=100\\,\\mathrm{s}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(100\\,\\mathrm{s}\\).</p></div>",
-    "ledtrad": "<p>Räkna först ut vad som går åt per enhet tid, i samma enhet som förrådet.</p>",
+    "ledtrad": "<p>Hur mycket lagrar kameran på en sekund, i kilobyte?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -19207,7 +19285,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja beräkning med prefix"
     ],
-      "svarEnhet": "s"
+    "svarEnhet": "s",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.637",
@@ -19220,9 +19299,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En videoinspelning tar 4 MB per minut. Kortet rymmer 2,4 GB, där 1 GB = 1 000 MB. Hur många hela minuter går att spela in?</p>",
+    "t": "<p>En videoinspelning tar 4 MB per minut. Kortet rymmer 2,4 GB, där 1 GB = 1 000 MB. Hur många hela minuter går att spela in?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla kortets lagringsutrymme</p><div class=\"facit-matte\">\\[2{,}4\\,\\mathrm{GB}=2400\\,\\mathrm{MB}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna inspelningstiden</p><div class=\"facit-matte\">\\[t=\\frac{2400}{4}=600\\,\\mathrm{min}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(600\\,\\mathrm{min}\\).</p></div>",
-    "ledtrad": "<p>Räkna först ut vad som går åt per enhet tid, i samma enhet som förrådet.</p>",
+    "ledtrad": "<p>Hur många megabyte rymmer kortet?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -19241,7 +19320,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja beräkning med prefix"
     ],
-      "svarEnhet": "min"
+    "svarEnhet": "min",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.638",
@@ -19256,7 +19336,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>En burk innehåller 0,336 g verksam substans. Varje tablett innehåller 8 mg och patienten tar 3 tabletter per dag. Hur många hela dagar räcker burken?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla den totala mängden till milligram</p><div class=\"facit-matte\">\\[0{,}336\\,\\mathrm{g}=336\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna mängden som används per dag</p><div class=\"facit-matte\">\\[3\\cdot8=24\\,\\mathrm{mg}\\quad\\text{per dag}.\\]</div></li><li><p class=\"facit-rubrik\">Dividera den totala mängden med dagsförbrukningen</p><div class=\"facit-matte\">\\[\\frac{336}{24}=14.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\) hela dagar.</p></div>",
-    "ledtrad": "<p>Räkna först ut vad som går åt per enhet tid, i samma enhet som förrådet.</p>",
+    "ledtrad": "<p>Hur många milligram tar patienten varje dag?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -19275,7 +19355,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja beräkning med prefix"
     ],
-      "svarEnhet": "dygn"
+    "svarEnhet": "dygn",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.639",
@@ -19290,7 +19371,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>En flaska rymmer 1,5 L. Varje spruta fylls med 2,5 mL och maskinen fyller 150 sprutor per timme. Hur många hela timmar räcker flaskan?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla flaskans volym</p><div class=\"facit-matte\">\\[1{,}5\\,\\mathrm{L}=1500\\,\\mathrm{mL}.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm antalet sprutor</p><div class=\"facit-matte\">\\[\\frac{1500}{2{,}5}=600.\\]</div></li><li><p class=\"facit-rubrik\">Bestäm tiden för 600 sprutor</p><div class=\"facit-matte\">\\[t=\\frac{600}{150}=4\\,\\mathrm{h}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4\\,\\mathrm{h}\\).</p></div>",
-    "ledtrad": "<p>Räkna först ut vad som går åt per enhet tid, i samma enhet som förrådet.</p>",
+    "ledtrad": "<p>Hur många sprutor räcker flaskan till?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -19309,7 +19390,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja beräkning med prefix"
     ],
-      "svarEnhet": "h"
+    "svarEnhet": "h",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.640",
@@ -19324,7 +19406,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "t": "<p>En maskin drar in 0,25 mm tråd per varv och gör 40 varv per sekund. Rullen innehåller 3 m tråd. Hur många hela sekunder räcker rullen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm trådförbrukningen per sekund</p><p>Varje varv kräver 0,25 mm och maskinen gör 40 varv på en sekund:</p><div class=\"facit-matte\">\\[0{,}25\\cdot40=10\\,\\mathrm{mm}\\quad\\text{per sekund}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla rullens längd</p><div class=\"facit-matte\">\\[3\\,\\mathrm{m}=3000\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna hur länge tråden räcker</p><div class=\"facit-matte\">\\[t=\\frac{3000}{10}=300\\,\\mathrm{s}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(300\\,\\mathrm{s}\\).</p></div>",
-    "ledtrad": "<p>Räkna först ut vad som går åt per enhet tid, i samma enhet som förrådet.</p>",
+    "ledtrad": "<p>Hur många millimeter tråd går åt på en sekund?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -19343,7 +19425,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja beräkning med prefix"
     ],
-      "svarEnhet": "s"
+    "svarEnhet": "s",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.641",
@@ -19356,9 +19439,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En fil som är 18 MB laddas ned med hastigheten 750 kB per sekund (1 MB = 1 000 kB). Hur lång tid tar nedladdningen?</p>",
+    "t": "<p>En fil som är 18 MB laddas ned med hastigheten 750 kB per sekund (1 MB = 1 000 kB). Hur lång tid tar nedladdningen?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Omvandla filens storlek</p><div class=\"facit-matte\">\\[18\\,\\mathrm{MB}=18\\,000\\,\\mathrm{kB}.\\]</div></li><li><p class=\"facit-rubrik\">Dividera storleken med överföringen per sekund</p><div class=\"facit-matte\">\\[t=\\frac{18\\,000}{750}=24\\,\\mathrm{s}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(24\\,\\mathrm{s}\\).</p></div>",
-    "ledtrad": "<p>Räkna först ut vad som går åt per enhet tid, i samma enhet som förrådet.</p>",
+    "ledtrad": "<p>Hur många kilobyte är filen?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -19377,7 +19460,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Välja beräkning med prefix"
     ],
-      "svarEnhet": "s"
+    "svarEnhet": "s",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.642",
@@ -20493,8 +20577,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett lock består av ett lager papper som är 0,15 mm tjockt och ett lager aluminiumfolie som är 60 µm tjockt. Hur många lock får som mest plats i en hög som är 3 mm hög?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tjocklekarna i millimeter</p><div class=\"facit-matte\">\\[60\\,\\mathrm{\\mu m}=0{,}06\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tjockleken för ett dubbelt skikt</p><div class=\"facit-matte\">\\[0{,}15+0{,}06=0{,}21\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera hur många hela dubbla skikt som ryms</p><div class=\"facit-matte\">\\[14\\cdot0{,}21=2{,}94\\le 3.\\]</div><div class=\"facit-matte\">\\[15\\cdot0{,}21=3{,}15\\gt 3.\\]</div><p>Alla tjocklekar i jämförelsen är i millimeter. Det första antalet ryms, men ett ytterligare dubbelt skikt gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 14 hela dubbla skikt.</p></div>",
-    "ledtrad": "<p>Räkna om båda tjocklekarna till samma enhet innan du adderar dem.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 60 µm i millimeter</p><div class=\"facit-matte\">\\[60\\,\\mu\\mathrm{m}=0{,}06\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Ett lock är 0,21 mm tjockt</p><div class=\"facit-matte\">\\[0{,}15+0{,}06=0{,}21\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">14 lock ryms, men inte 15</p><div class=\"facit-matte\">\\[14\\cdot0{,}21=2{,}94\\le3\\]</div><div class=\"facit-matte\">\\[15\\cdot0{,}21=3{,}15\\gt3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Som mest 14 lock.</p></div>",
+    "ledtrad": "<p>Hur tjockt är ett lock i millimeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -20512,7 +20596,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och begränsningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.664",
@@ -20526,8 +20611,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En väggskiva består av en träskiva som är 2,5 cm tjock och en gipsskiva som är 4 mm tjock. Hur många sådana väggskivor kan man som mest lägga på varandra om högen får vara högst 0,5 m?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tjocklekarna i millimeter</p><div class=\"facit-matte\">\\[2{,}5\\,\\mathrm{cm}=25\\,\\mathrm{mm},\\quad0{,}5\\,\\mathrm{m}=500\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tjockleken för ett dubbelt skikt</p><div class=\"facit-matte\">\\[25+4=29\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera hur många hela dubbla skikt som ryms</p><div class=\"facit-matte\">\\[17\\cdot29=493\\le 500.\\]</div><div class=\"facit-matte\">\\[18\\cdot29=522\\gt 500.\\]</div><p>Alla tjocklekar i jämförelsen är i millimeter. Det första antalet ryms, men ett ytterligare dubbelt skikt gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 17 hela dubbla skikt.</p></div>",
-    "ledtrad": "<p>Räkna om båda tjocklekarna till samma enhet innan du adderar dem.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2,5 cm och 0,5 m i millimeter</p><div class=\"facit-matte\">\\[2{,}5\\,\\mathrm{cm}=25\\,\\mathrm{mm}\\]</div><div class=\"facit-matte\">\\[0{,}5\\,\\mathrm{m}=500\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">En väggskiva är 29 mm tjock</p><div class=\"facit-matte\">\\[25+4=29\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">17 väggskivor ryms, men inte 18</p><div class=\"facit-matte\">\\[17\\cdot29=493\\le500\\]</div><div class=\"facit-matte\">\\[18\\cdot29=522\\gt500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Som mest 17 väggskivor.</p></div>",
+    "ledtrad": "<p>Skriv alla mått i millimeter. Hur tjock är en väggskiva?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -20545,7 +20630,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och begränsningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.665",
@@ -20559,8 +20645,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett skyddsglas till en mobil består av ett glaslager som är 0,8 mm tjockt och en skyddsfilm som är 350 µm tjock. Hur många skyddsglas ryms som mest i en ask som är 25 mm hög?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tjocklekarna i millimeter</p><div class=\"facit-matte\">\\[350\\,\\mathrm{\\mu m}=0{,}35\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tjockleken för ett dubbelt skikt</p><div class=\"facit-matte\">\\[0{,}8+0{,}35=1{,}15\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera hur många hela dubbla skikt som ryms</p><div class=\"facit-matte\">\\[21\\cdot1{,}15=24{,}15\\le 25.\\]</div><div class=\"facit-matte\">\\[22\\cdot1{,}15=25{,}3\\gt 25.\\]</div><p>Alla tjocklekar i jämförelsen är i millimeter. Det första antalet ryms, men ett ytterligare dubbelt skikt gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 21 hela dubbla skikt.</p></div>",
-    "ledtrad": "<p>Räkna om båda tjocklekarna till samma enhet innan du adderar dem.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 350 µm i millimeter</p><div class=\"facit-matte\">\\[350\\,\\mu\\mathrm{m}=0{,}35\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Ett skyddsglas är 1,15 mm tjockt</p><div class=\"facit-matte\">\\[0{,}8+0{,}35=1{,}15\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">21 skyddsglas ryms, men inte 22</p><div class=\"facit-matte\">\\[21\\cdot1{,}15=24{,}15\\le25\\]</div><div class=\"facit-matte\">\\[22\\cdot1{,}15=25{,}3\\gt25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Som mest 21 skyddsglas.</p></div>",
+    "ledtrad": "<p>Hur många millimeter är 350 µm?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -20578,7 +20664,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och begränsningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.666",
@@ -20592,8 +20679,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>På ett kretskort läggs ett kopparlager som är 12 µm tjockt och ett lackskikt som är 0,004 mm tjockt. Hur många sådana dubbla skikt ryms som mest i en tjocklek på 0,5 mm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tjocklekarna i millimeter</p><div class=\"facit-matte\">\\[12\\,\\mathrm{\\mu m}=0{,}012\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tjockleken för ett dubbelt skikt</p><div class=\"facit-matte\">\\[0{,}012+0{,}004=0{,}016\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera hur många hela dubbla skikt som ryms</p><div class=\"facit-matte\">\\[31\\cdot0{,}016=0{,}496\\le 0{,}5.\\]</div><div class=\"facit-matte\">\\[32\\cdot0{,}016=0{,}512\\gt 0{,}5.\\]</div><p>Alla tjocklekar i jämförelsen är i millimeter. Det första antalet ryms, men ett ytterligare dubbelt skikt gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31 hela dubbla skikt.</p></div>",
-    "ledtrad": "<p>Räkna om båda tjocklekarna till samma enhet innan du adderar dem.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 12 µm i millimeter</p><div class=\"facit-matte\">\\[12\\,\\mu\\mathrm{m}=0{,}012\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Ett dubbelt skikt är 0,016 mm tjockt</p><div class=\"facit-matte\">\\[0{,}012+0{,}004=0{,}016\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">31 dubbla skikt ryms, men inte 32</p><div class=\"facit-matte\">\\[31\\cdot0{,}016=0{,}496\\le0{,}5\\]</div><div class=\"facit-matte\">\\[32\\cdot0{,}016=0{,}512\\gt0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Som mest 31 dubbla skikt.</p></div>",
+    "ledtrad": "<p>Hur många millimeter är 12 µm?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -20611,7 +20698,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och begränsningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.667",
@@ -20625,8 +20713,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett golv läggs med laminat som är 3,2 mm tjockt ovanpå en matta som är 0,9 mm tjock. Hur många sådana golvbitar med matta kan man stapla på varandra om högen får vara högst 8 cm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tjocklekarna i millimeter</p><div class=\"facit-matte\">\\[8\\,\\mathrm{cm}=80\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tjockleken för ett dubbelt skikt</p><div class=\"facit-matte\">\\[3{,}2+0{,}9=4{,}1\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera hur många hela dubbla skikt som ryms</p><div class=\"facit-matte\">\\[19\\cdot4{,}1=77{,}9\\le 80.\\]</div><div class=\"facit-matte\">\\[20\\cdot4{,}1=82\\gt 80.\\]</div><p>Alla tjocklekar i jämförelsen är i millimeter. Det första antalet ryms, men ett ytterligare dubbelt skikt gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 19 hela dubbla skikt.</p></div>",
-    "ledtrad": "<p>Räkna om båda tjocklekarna till samma enhet innan du adderar dem.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 8 cm i millimeter</p><div class=\"facit-matte\">\\[8\\,\\mathrm{cm}=80\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">En golvbit med matta är 4,1 mm tjock</p><div class=\"facit-matte\">\\[3{,}2+0{,}9=4{,}1\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">19 golvbitar ryms, men inte 20</p><div class=\"facit-matte\">\\[19\\cdot4{,}1=77{,}9\\le80\\]</div><div class=\"facit-matte\">\\[20\\cdot4{,}1=82\\gt80\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Som mest 19 golvbitar.</p></div>",
+    "ledtrad": "<p>Hur många millimeter hög får högen vara?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -20644,7 +20732,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och begränsningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.668",
@@ -20658,8 +20747,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En trätrall består av en planka som är 0,045 m tjock och en gummilist som är 15 mm tjock. Hur många trallar kan man som mest stapla på varandra i ett förråd som är 1,2 m högt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tjocklekarna i millimeter</p><div class=\"facit-matte\">\\[0{,}045\\,\\mathrm{m}=45\\,\\mathrm{mm},\\quad1{,}2\\,\\mathrm{m}=1200\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tjockleken för ett dubbelt skikt</p><div class=\"facit-matte\">\\[45+15=60\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera hur många hela dubbla skikt som ryms</p><div class=\"facit-matte\">\\[20\\cdot60=1200\\le 1200.\\]</div><div class=\"facit-matte\">\\[21\\cdot60=1260\\gt 1200.\\]</div><p>Alla tjocklekar i jämförelsen är i millimeter. Det första antalet ryms, men ett ytterligare dubbelt skikt gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 20 hela dubbla skikt.</p></div>",
-    "ledtrad": "<p>Räkna om båda tjocklekarna till samma enhet innan du adderar dem.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,045 m och 1,2 m i millimeter</p><div class=\"facit-matte\">\\[0{,}045\\,\\mathrm{m}=45\\,\\mathrm{mm}\\]</div><div class=\"facit-matte\">\\[1{,}2\\,\\mathrm{m}=1\\,200\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">En trall är 60 mm tjock</p><div class=\"facit-matte\">\\[45+15=60\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">20 trallar ryms, men inte 21</p><div class=\"facit-matte\">\\[20\\cdot60=1\\,200\\le1\\,200\\]</div><div class=\"facit-matte\">\\[21\\cdot60=1\\,260\\gt1\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Som mest 20 trallar.</p></div>",
+    "ledtrad": "<p>Skriv plankans tjocklek och förrådets höjd i millimeter.</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -20677,7 +20766,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och begränsningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.669",
@@ -20691,8 +20781,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett busskort består av ett plastkort som är 250 µm tjockt och en skyddsfilm som är 0,1 mm tjock. Hur många busskort får som mest plats i en hög som är 9 mm hög?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tjocklekarna i millimeter</p><div class=\"facit-matte\">\\[250\\,\\mathrm{\\mu m}=0{,}25\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tjockleken för ett dubbelt skikt</p><div class=\"facit-matte\">\\[0{,}25+0{,}1=0{,}35\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera hur många hela dubbla skikt som ryms</p><div class=\"facit-matte\">\\[25\\cdot0{,}35=8{,}75\\le 9.\\]</div><div class=\"facit-matte\">\\[26\\cdot0{,}35=9{,}1\\gt 9.\\]</div><p>Alla tjocklekar i jämförelsen är i millimeter. Det första antalet ryms, men ett ytterligare dubbelt skikt gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 hela dubbla skikt.</p></div>",
-    "ledtrad": "<p>Räkna om båda tjocklekarna till samma enhet innan du adderar dem.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 250 µm i millimeter</p><div class=\"facit-matte\">\\[250\\,\\mu\\mathrm{m}=0{,}25\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Ett busskort med film är 0,35 mm tjockt</p><div class=\"facit-matte\">\\[0{,}25+0{,}1=0{,}35\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">25 busskort ryms, men inte 26</p><div class=\"facit-matte\">\\[25\\cdot0{,}35=8{,}75\\le9\\]</div><div class=\"facit-matte\">\\[26\\cdot0{,}35=9{,}1\\gt9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Som mest 25 busskort.</p></div>",
+    "ledtrad": "<p>Hur tjockt är ett busskort med skyddsfilm, i millimeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -20710,7 +20800,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och begränsningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.670",
@@ -20724,8 +20815,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En bänkskiva består av en träskiva som är 1,8 cm tjock och en filtmatta som är 6 mm tjock. Hur många bänkskivor kan man som mest stapla på varandra om högen får vara högst 0,75 m?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tjocklekarna i millimeter</p><div class=\"facit-matte\">\\[1{,}8\\,\\mathrm{cm}=18\\,\\mathrm{mm},\\quad0{,}75\\,\\mathrm{m}=750\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tjockleken för ett dubbelt skikt</p><div class=\"facit-matte\">\\[18+6=24\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera hur många hela dubbla skikt som ryms</p><div class=\"facit-matte\">\\[31\\cdot24=744\\le 750.\\]</div><div class=\"facit-matte\">\\[32\\cdot24=768\\gt 750.\\]</div><p>Alla tjocklekar i jämförelsen är i millimeter. Det första antalet ryms, men ett ytterligare dubbelt skikt gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 31 hela dubbla skikt.</p></div>",
-    "ledtrad": "<p>Räkna om båda tjocklekarna till samma enhet innan du adderar dem.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1,8 cm och 0,75 m i millimeter</p><div class=\"facit-matte\">\\[1{,}8\\,\\mathrm{cm}=18\\,\\mathrm{mm}\\]</div><div class=\"facit-matte\">\\[0{,}75\\,\\mathrm{m}=750\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">En bänkskiva med filtmatta är 24 mm tjock</p><div class=\"facit-matte\">\\[18+6=24\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">31 bänkskivor ryms, men inte 32</p><div class=\"facit-matte\">\\[31\\cdot24=744\\le750\\]</div><div class=\"facit-matte\">\\[32\\cdot24=768\\gt750\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Som mest 31 bänkskivor.</p></div>",
+    "ledtrad": "<p>Hur tjock är en bänkskiva med filtmatta, i millimeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -20743,7 +20834,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och begränsningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.671",
@@ -20757,8 +20849,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett kuvert består av en kartongbit som är 0,6 mm tjock och en bubbelfilm som är 900 µm tjock. Hur många kuvert får som mest plats i en låda som är 4,5 cm hög?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tjocklekarna i millimeter</p><div class=\"facit-matte\">\\[900\\,\\mathrm{\\mu m}=0{,}9\\,\\mathrm{mm},\\quad4{,}5\\,\\mathrm{cm}=45\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tjockleken för ett dubbelt skikt</p><div class=\"facit-matte\">\\[0{,}6+0{,}9=1{,}5\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera hur många hela dubbla skikt som ryms</p><div class=\"facit-matte\">\\[30\\cdot1{,}5=45\\le 45.\\]</div><div class=\"facit-matte\">\\[31\\cdot1{,}5=46{,}5\\gt 45.\\]</div><p>Alla tjocklekar i jämförelsen är i millimeter. Det första antalet ryms, men ett ytterligare dubbelt skikt gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 30 hela dubbla skikt.</p></div>",
-    "ledtrad": "<p>Räkna om båda tjocklekarna till samma enhet innan du adderar dem.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 900 µm och 4,5 cm i millimeter</p><div class=\"facit-matte\">\\[900\\,\\mu\\mathrm{m}=0{,}9\\,\\mathrm{mm}\\]</div><div class=\"facit-matte\">\\[4{,}5\\,\\mathrm{cm}=45\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Ett kuvert är 1,5 mm tjockt</p><div class=\"facit-matte\">\\[0{,}6+0{,}9=1{,}5\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">30 kuvert ryms, men inte 31</p><div class=\"facit-matte\">\\[30\\cdot1{,}5=45\\le45\\]</div><div class=\"facit-matte\">\\[31\\cdot1{,}5=46{,}5\\gt45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Som mest 30 kuvert.</p></div>",
+    "ledtrad": "<p>Skriv bubbelfilmens tjocklek och lådans höjd i millimeter.</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -20776,7 +20868,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och begränsningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.672",
@@ -20790,8 +20883,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett etikettark består av ett papper som är 0,125 mm tjockt och en plastfilm som är 75 µm tjock. Hur många ark får som mest plats i en hög som är 2,4 mm hög?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv tjocklekarna i millimeter</p><div class=\"facit-matte\">\\[75\\,\\mathrm{\\mu m}=0{,}075\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop tjockleken för ett dubbelt skikt</p><div class=\"facit-matte\">\\[0{,}075+0{,}125=0{,}2\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera hur många hela dubbla skikt som ryms</p><div class=\"facit-matte\">\\[12\\cdot0{,}2=2{,}4\\le 2{,}4.\\]</div><div class=\"facit-matte\">\\[13\\cdot0{,}2=2{,}6\\gt 2{,}4.\\]</div><p>Alla tjocklekar i jämförelsen är i millimeter. Det första antalet ryms, men ett ytterligare dubbelt skikt gör det inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12 hela dubbla skikt.</p></div>",
-    "ledtrad": "<p>Räkna om båda tjocklekarna till samma enhet innan du adderar dem.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 75 µm i millimeter</p><div class=\"facit-matte\">\\[75\\,\\mu\\mathrm{m}=0{,}075\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Ett ark är 0,2 mm tjockt</p><div class=\"facit-matte\">\\[0{,}125+0{,}075=0{,}2\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">12 ark ryms, men inte 13</p><div class=\"facit-matte\">\\[12\\cdot0{,}2=2{,}4\\le2{,}4\\]</div><div class=\"facit-matte\">\\[13\\cdot0{,}2=2{,}6\\gt2{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Som mest 12 ark.</p></div>",
+    "ledtrad": "<p>Hur många millimeter är 75 µm? Hur tjockt blir ett ark?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -20809,7 +20902,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Prefix och begränsningar"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.673",
@@ -20822,9 +20916,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En pipett tar upp <strong>5 µL</strong>. Saga skriver av misstag <strong>5 mL</strong> i sin beräkning. Hur blir volymen hon räknar med jämfört med den riktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10^{3}\\) gånger för stor. Skillnaden mellan prefixen är en faktor \\(10^{3}\\), och det feltolkade värdet är större än det riktiga.</p></div>",
-    "ledtrad": "<p>Hur många tiopotenser skiljer de två prefixen åt, och åt vilket håll?</p>",
+    "t": "<p>En pipett tar upp <strong>5 µL</strong>. Saga skriver av misstag <strong>5 mL</strong> i sin beräkning. Hur blir volymen Saga räknar med jämfört med den riktiga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 5 µL och 5 mL med tiopotenser</p><div class=\"facit-matte\">\\[5\\,\\mu\\mathrm{L}=5\\cdot10^{-6}\\,\\mathrm{L}\\]</div><div class=\"facit-matte\">\\[5\\,\\mathrm{mL}=5\\cdot10^{-3}\\,\\mathrm{L}\\]</div></li><li><p class=\"facit-rubrik\">Värdet 5 mL är \\(10^{3}\\) gånger för stort</p><div class=\"facit-matte\">\\[\\frac{10^{-3}}{10^{-6}}=10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^{3}\\) gånger för stor.</p></div>",
+    "ledtrad": "<p>Skriv både 5 µL och 5 mL i liter. Hur många gånger större är det ena?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -20843,7 +20937,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera ett prefixfel"
     ],
-    "alternativ": [{"txt": "\\(10^{6}\\) gånger för stor.", "ratt": false, "kommentar": "µ = 10⁻⁶ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."}, {"txt": "\\(10^{3}\\) gånger för stor.", "ratt": true}, {"txt": "\\(10^{3}\\) gånger för liten.", "ratt": false, "kommentar": "Värdet blir för stort, inte för litet. µ = 10⁻⁶ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."}, {"txt": "\\(10^{6}\\) gånger för liten.", "ratt": false, "kommentar": "µ = 10⁻⁶ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."}]
+    "alternativ": [
+      {
+        "txt": "\\(10^{6}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "µ = 10⁻⁶ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för stor.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "Värdet blir för stort, inte för litet. µ = 10⁻⁶ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "µ = 10⁻⁶ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.674",
@@ -20856,9 +20971,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En sats väger <strong>3 kg</strong>. Ali skriver av misstag <strong>3 mg</strong> i sin beräkning. Hur blir massan han räknar med jämfört med den riktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10^{6}\\) gånger för liten. Skillnaden mellan prefixen är en faktor \\(10^{6}\\), och det feltolkade värdet är mindre än det riktiga.</p></div>",
-    "ledtrad": "<p>Hur många tiopotenser skiljer de två prefixen åt, och åt vilket håll?</p>",
+    "t": "<p>En sats väger <strong>3 kg</strong>. Ali skriver av misstag <strong>3 mg</strong> i sin beräkning. Hur blir massan Ali räknar med jämfört med den riktiga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 3 kg och 3 mg med tiopotenser</p><div class=\"facit-matte\">\\[3\\,\\mathrm{kg}=3\\cdot10^{3}\\,\\mathrm{g}\\]</div><div class=\"facit-matte\">\\[3\\,\\mathrm{mg}=3\\cdot10^{-3}\\,\\mathrm{g}\\]</div></li><li><p class=\"facit-rubrik\">Värdet 3 mg är \\(10^{6}\\) gånger för litet</p><div class=\"facit-matte\">\\[\\frac{10^{3}}{10^{-3}}=10^{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^{6}\\) gånger för liten.</p></div>",
+    "ledtrad": "<p>Är milligram större eller mindre än kilogram, och hur många gånger?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -20877,7 +20992,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera ett prefixfel"
     ],
-    "alternativ": [{"txt": "\\(10^{6}\\) gånger för liten.", "ratt": true}, {"txt": "\\(10^{6}\\) gånger för stor.", "ratt": false, "kommentar": "Värdet blir för litet, inte för stort. k = 10³ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."}, {"txt": "\\(10^{3}\\) gånger för liten.", "ratt": false, "kommentar": "k = 10³ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."}, {"txt": "\\(10^{3}\\) gånger för stor.", "ratt": false, "kommentar": "k = 10³ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."}]
+    "alternativ": [
+      {
+        "txt": "\\(10^{6}\\) gånger för liten.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "Värdet blir för litet, inte för stort. k = 10³ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "k = 10³ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "k = 10³ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.675",
@@ -20891,8 +21027,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En detalj i ett datorchip är <strong>8 nm</strong> bred. Någon skriver av misstag <strong>8 mm</strong>. Hur blir bredden i beräkningen jämfört med den riktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10^{6}\\) gånger för stor. Skillnaden mellan prefixen är en faktor \\(10^{6}\\), och det feltolkade värdet är större än det riktiga.</p></div>",
-    "ledtrad": "<p>Hur många tiopotenser skiljer de två prefixen åt, och åt vilket håll?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 8 nm och 8 mm med tiopotenser</p><div class=\"facit-matte\">\\[8\\,\\mathrm{nm}=8\\cdot10^{-9}\\,\\mathrm{m}\\]</div><div class=\"facit-matte\">\\[8\\,\\mathrm{mm}=8\\cdot10^{-3}\\,\\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Värdet 8 mm är \\(10^{6}\\) gånger för stort</p><div class=\"facit-matte\">\\[\\frac{10^{-3}}{10^{-9}}=10^{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^{6}\\) gånger för stor.</p></div>",
+    "ledtrad": "<p>Nano är \\(10^{-9}\\) och milli \\(10^{-3}\\). Är millimeter större eller mindre än nanometer?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -20911,7 +21047,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera ett prefixfel"
     ],
-    "alternativ": [{"txt": "\\(10^{3}\\) gånger för stor.", "ratt": false, "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."}, {"txt": "\\(10^{3}\\) gånger för liten.", "ratt": false, "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."}, {"txt": "\\(10^{6}\\) gånger för stor.", "ratt": true}, {"txt": "\\(10^{6}\\) gånger för liten.", "ratt": false, "kommentar": "Värdet blir för stort, inte för litet. n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."}]
+    "alternativ": [
+      {
+        "txt": "\\(10^{3}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för stor.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "Värdet blir för stort, inte för litet. n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.676",
@@ -20924,9 +21081,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En fil är <strong>250 MB</strong> stor. Wilma skriver av misstag <strong>250 kB</strong> när hon räknar på nedladdningen. Hur blir filstorleken hon räknar med jämfört med den riktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10^{3}\\) gånger för liten. Skillnaden mellan prefixen är en faktor \\(10^{3}\\), och det feltolkade värdet är mindre än det riktiga.</p></div>",
-    "ledtrad": "<p>Hur många tiopotenser skiljer de två prefixen åt, och åt vilket håll?</p>",
+    "t": "<p>En fil är <strong>250 MB</strong> stor. Wilma skriver av misstag <strong>250 kB</strong> när nedladdningen beräknas. Hur blir filstorleken Wilma räknar med jämfört med den riktiga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 250 MB och 250 kB med tiopotenser</p><div class=\"facit-matte\">\\[250\\,\\mathrm{MB}=250\\cdot10^{6}\\,\\mathrm{B}\\]</div><div class=\"facit-matte\">\\[250\\,\\mathrm{kB}=250\\cdot10^{3}\\,\\mathrm{B}\\]</div></li><li><p class=\"facit-rubrik\">Värdet 250 kB är \\(10^{3}\\) gånger för litet</p><div class=\"facit-matte\">\\[\\frac{10^{6}}{10^{3}}=10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^{3}\\) gånger för liten.</p></div>",
+    "ledtrad": "<p>Är kilobyte större eller mindre än megabyte, och hur många gånger?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -20945,7 +21102,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera ett prefixfel"
     ],
-    "alternativ": [{"txt": "\\(10^{3}\\) gånger för stor.", "ratt": false, "kommentar": "Värdet blir för litet, inte för stort. M = 10⁶ och k = 10³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."}, {"txt": "\\(10^{6}\\) gånger för stor.", "ratt": false, "kommentar": "M = 10⁶ och k = 10³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."}, {"txt": "\\(10^{6}\\) gånger för liten.", "ratt": false, "kommentar": "M = 10⁶ och k = 10³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."}, {"txt": "\\(10^{3}\\) gånger för liten.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(10^{3}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "Värdet blir för litet, inte för stort. M = 10⁶ och k = 10³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "M = 10⁶ och k = 10³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "M = 10⁶ och k = 10³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för liten.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.677",
@@ -20959,8 +21137,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En fördröjning i ett nätverk är <strong>4 ms</strong>. I en beräkning råkar den skrivas som <strong>4 s</strong>. Hur blir tiden i beräkningen jämfört med den riktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10^{3}\\) gånger för stor. Skillnaden mellan prefixen är en faktor \\(10^{3}\\), och det feltolkade värdet är större än det riktiga.</p></div>",
-    "ledtrad": "<p>Hur många tiopotenser skiljer de två prefixen åt, och åt vilket håll?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 4 ms och 4 s med tiopotenser</p><div class=\"facit-matte\">\\[4\\,\\mathrm{ms}=4\\cdot10^{-3}\\,\\mathrm{s}\\]</div><p>4 s har inget prefix.</p></li><li><p class=\"facit-rubrik\">Värdet 4 s är \\(10^{3}\\) gånger för stort</p><div class=\"facit-matte\">\\[\\frac{10^{0}}{10^{-3}}=10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^{3}\\) gånger för stor.</p></div>",
+    "ledtrad": "<p>Vilken är störst av sekund och millisekund, och hur många gånger?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -20979,7 +21157,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera ett prefixfel"
     ],
-    "alternativ": [{"txt": "\\(10^{3}\\) gånger för liten.", "ratt": false, "kommentar": "Värdet blir för stort, inte för litet. m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."}, {"txt": "\\(10^{6}\\) gånger för stor.", "ratt": false, "kommentar": "m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."}, {"txt": "\\(10^{3}\\) gånger för stor.", "ratt": true}, {"txt": "\\(10^{6}\\) gånger för liten.", "ratt": false, "kommentar": "m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."}]
+    "alternativ": [
+      {
+        "txt": "\\(10^{3}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "Värdet blir för stort, inte för litet. m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för stor.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "m = 10⁻³. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för stort."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.678",
@@ -20993,8 +21192,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En dos av ett läkemedel är <strong>12 µg</strong>. Någon läser fel och skriver <strong>12 g</strong>. Hur blir massan som skrivs jämfört med den riktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10^{6}\\) gånger för stor. Skillnaden mellan prefixen är en faktor \\(10^{6}\\), och det feltolkade värdet är större än det riktiga.</p></div>",
-    "ledtrad": "<p>Hur många tiopotenser skiljer de två prefixen åt, och åt vilket håll?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 12 µg och 12 g med tiopotenser</p><div class=\"facit-matte\">\\[12\\,\\mu\\mathrm{g}=12\\cdot10^{-6}\\,\\mathrm{g}\\]</div><p>12 g har inget prefix.</p></li><li><p class=\"facit-rubrik\">Värdet 12 g är \\(10^{6}\\) gånger för stort</p><div class=\"facit-matte\">\\[\\frac{10^{0}}{10^{-6}}=10^{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^{6}\\) gånger för stor.</p></div>",
+    "ledtrad": "<p>Hur många mikrogram är ett gram?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -21013,7 +21212,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera ett prefixfel"
     ],
-    "alternativ": [{"txt": "\\(10^{6}\\) gånger för stor.", "ratt": true}, {"txt": "\\(10^{3}\\) gånger för stor.", "ratt": false, "kommentar": "µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."}, {"txt": "\\(10^{3}\\) gånger för liten.", "ratt": false, "kommentar": "µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."}, {"txt": "\\(10^{6}\\) gånger för liten.", "ratt": false, "kommentar": "Värdet blir för stort, inte för litet. µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."}]
+    "alternativ": [
+      {
+        "txt": "\\(10^{6}\\) gånger för stor.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "Värdet blir för stort, inte för litet. µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.679",
@@ -21026,9 +21246,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>Strömmen genom en lysdiod är <strong>7 mA</strong>. Adam skriver av misstag <strong>7 µA</strong>. Hur blir strömmen han räknar med jämfört med den riktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10^{3}\\) gånger för liten. Skillnaden mellan prefixen är en faktor \\(10^{3}\\), och det feltolkade värdet är mindre än det riktiga.</p></div>",
-    "ledtrad": "<p>Hur många tiopotenser skiljer de två prefixen åt, och åt vilket håll?</p>",
+    "t": "<p>Strömmen genom en lysdiod är <strong>7 mA</strong>. Adam skriver av misstag <strong>7 µA</strong>. Hur blir strömmen Adam räknar med jämfört med den riktiga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 7 mA och 7 µA med tiopotenser</p><div class=\"facit-matte\">\\[7\\,\\mathrm{mA}=7\\cdot10^{-3}\\,\\mathrm{A}\\]</div><div class=\"facit-matte\">\\[7\\,\\mu\\mathrm{A}=7\\cdot10^{-6}\\,\\mathrm{A}\\]</div></li><li><p class=\"facit-rubrik\">Värdet 7 µA är \\(10^{3}\\) gånger för litet</p><div class=\"facit-matte\">\\[\\frac{10^{-3}}{10^{-6}}=10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^{3}\\) gånger för liten.</p></div>",
+    "ledtrad": "<p>Är mikroampere större eller mindre än milliampere?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -21047,7 +21267,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera ett prefixfel"
     ],
-    "alternativ": [{"txt": "\\(10^{3}\\) gånger för stor.", "ratt": false, "kommentar": "Värdet blir för litet, inte för stort. m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."}, {"txt": "\\(10^{3}\\) gånger för liten.", "ratt": true}, {"txt": "\\(10^{6}\\) gånger för stor.", "ratt": false, "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."}, {"txt": "\\(10^{6}\\) gånger för liten.", "ratt": false, "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."}]
+    "alternativ": [
+      {
+        "txt": "\\(10^{3}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "Värdet blir för litet, inte för stort. m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för liten.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.680",
@@ -21061,8 +21302,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett kraftverk ger <strong>0,5 GW</strong>. I en rapport har det blivit <strong>0,5 kW</strong>. Hur blir effekten i rapporten jämfört med den riktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10^{6}\\) gånger för liten. Skillnaden mellan prefixen är en faktor \\(10^{6}\\), och det feltolkade värdet är mindre än det riktiga.</p></div>",
-    "ledtrad": "<p>Hur många tiopotenser skiljer de två prefixen åt, och åt vilket håll?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,5 GW och 0,5 kW med tiopotenser</p><div class=\"facit-matte\">\\[0{,}5\\,\\mathrm{GW}=0{,}5\\cdot10^{9}\\,\\mathrm{W}\\]</div><div class=\"facit-matte\">\\[0{,}5\\,\\mathrm{kW}=0{,}5\\cdot10^{3}\\,\\mathrm{W}\\]</div></li><li><p class=\"facit-rubrik\">Värdet 0,5 kW är \\(10^{6}\\) gånger för litet</p><div class=\"facit-matte\">\\[\\frac{10^{9}}{10^{3}}=10^{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^{6}\\) gånger för liten.</p></div>",
+    "ledtrad": "<p>Vilka tiopotenser står G och k för?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -21081,7 +21322,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera ett prefixfel"
     ],
-    "alternativ": [{"txt": "\\(10^{6}\\) gånger för liten.", "ratt": true}, {"txt": "\\(10^{6}\\) gånger för stor.", "ratt": false, "kommentar": "Värdet blir för litet, inte för stort. G = 10⁹ och k = 10³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."}, {"txt": "\\(10^{3}\\) gånger för liten.", "ratt": false, "kommentar": "G = 10⁹ och k = 10³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."}, {"txt": "\\(10^{3}\\) gånger för stor.", "ratt": false, "kommentar": "G = 10⁹ och k = 10³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."}]
+    "alternativ": [
+      {
+        "txt": "\\(10^{6}\\) gånger för liten.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "Värdet blir för litet, inte för stort. G = 10⁹ och k = 10³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "G = 10⁹ och k = 10³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "G = 10⁹ och k = 10³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för litet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.681",
@@ -21094,9 +21356,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En spalt är <strong>60 mm</strong> bred. Lova skriver av misstag <strong>60 µm</strong>. Hur blir bredden hon räknar med jämfört med den riktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10^{3}\\) gånger för liten. Skillnaden mellan prefixen är en faktor \\(10^{3}\\), och det feltolkade värdet är mindre än det riktiga.</p></div>",
-    "ledtrad": "<p>Hur många tiopotenser skiljer de två prefixen åt, och åt vilket håll?</p>",
+    "t": "<p>En spalt är <strong>60 mm</strong> bred. Lova skriver av misstag <strong>60 µm</strong>. Hur blir bredden Lova räknar med jämfört med den riktiga?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 60 mm och 60 µm med tiopotenser</p><div class=\"facit-matte\">\\[60\\,\\mathrm{mm}=60\\cdot10^{-3}\\,\\mathrm{m}\\]</div><div class=\"facit-matte\">\\[60\\,\\mu\\mathrm{m}=60\\cdot10^{-6}\\,\\mathrm{m}\\]</div></li><li><p class=\"facit-rubrik\">Värdet 60 µm är \\(10^{3}\\) gånger för litet</p><div class=\"facit-matte\">\\[\\frac{10^{-3}}{10^{-6}}=10^{3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^{3}\\) gånger för liten.</p></div>",
+    "ledtrad": "<p>Hur många mikrometer är en millimeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -21115,7 +21377,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera ett prefixfel"
     ],
-    "alternativ": [{"txt": "\\(10^{3}\\) gånger för stor.", "ratt": false, "kommentar": "Värdet blir för litet, inte för stort. m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."}, {"txt": "\\(10^{3}\\) gånger för liten.", "ratt": true}, {"txt": "\\(10^{6}\\) gånger för stor.", "ratt": false, "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."}, {"txt": "\\(10^{6}\\) gånger för liten.", "ratt": false, "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."}]
+    "alternativ": [
+      {
+        "txt": "\\(10^{3}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "Värdet blir för litet, inte för stort. m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för liten.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "m = 10⁻³ och µ = 10⁻⁶. Prefixen skiljer sig åt med faktorn 10³, så värdet blir 10³ gånger för litet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.682",
@@ -21129,8 +21412,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>Ett prov innehåller <strong>9 ng</strong> av ett ämne. I en beräkning råkar det skrivas som <strong>9 mg</strong>. Hur blir massan i beräkningen jämfört med den riktiga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(10^{6}\\) gånger för stor. Skillnaden mellan prefixen är en faktor \\(10^{6}\\), och det feltolkade värdet är större än det riktiga.</p></div>",
-    "ledtrad": "<p>Hur många tiopotenser skiljer de två prefixen åt, och åt vilket håll?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 9 ng och 9 mg med tiopotenser</p><div class=\"facit-matte\">\\[9\\,\\mathrm{ng}=9\\cdot10^{-9}\\,\\mathrm{g}\\]</div><div class=\"facit-matte\">\\[9\\,\\mathrm{mg}=9\\cdot10^{-3}\\,\\mathrm{g}\\]</div></li><li><p class=\"facit-rubrik\">Värdet 9 mg är \\(10^{6}\\) gånger för stort</p><div class=\"facit-matte\">\\[\\frac{10^{-3}}{10^{-9}}=10^{6}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10^{6}\\) gånger för stor.</p></div>",
+    "ledtrad": "<p>Vilka tiopotenser står n och m för?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Välja och kontrollera beräkningar med prefix",
@@ -21149,7 +21432,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Analysera ett prefixfel"
     ],
-    "alternativ": [{"txt": "\\(10^{3}\\) gånger för stor.", "ratt": false, "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."}, {"txt": "\\(10^{3}\\) gånger för liten.", "ratt": false, "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."}, {"txt": "\\(10^{6}\\) gånger för stor.", "ratt": true}, {"txt": "\\(10^{6}\\) gånger för liten.", "ratt": false, "kommentar": "Värdet blir för stort, inte för litet. n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."}]
+    "alternativ": [
+      {
+        "txt": "\\(10^{3}\\) gånger för stor.",
+        "ratt": false,
+        "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+      },
+      {
+        "txt": "\\(10^{3}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för stor.",
+        "ratt": true
+      },
+      {
+        "txt": "\\(10^{6}\\) gånger för liten.",
+        "ratt": false,
+        "kommentar": "Värdet blir för stort, inte för litet. n = 10⁻⁹ och m = 10⁻³. Prefixen skiljer sig åt med faktorn 10⁶, så värdet blir 10⁶ gånger för stort."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.683",
@@ -21163,7 +21467,7 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En tråd är 2,4 m lång. Den kapas i bitar som är 3 mm långa. För varje bit försvinner dessutom 0,4 mm tråd vid kapningen. Hur många hela bitar kan man få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv trådens längd i millimeter</p><div class=\"facit-matte\">\\[2{,}4\\,\\mathrm{m}=2400\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med spillet för varje bit</p><p>Varje färdig bit kräver enligt frågan en kapning:</p><div class=\"facit-matte\">\\[3+0{,}4=3{,}4\\,\\mathrm{mm}\\quad\\text{per bit}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera det största heltalet</p><div class=\"facit-matte\">\\[705\\cdot3{,}4=2397\\,\\mathrm{mm}\\le2400\\,\\mathrm{mm}.\\]</div><div class=\"facit-matte\">\\[706\\cdot3{,}4=2400{,}4\\,\\mathrm{mm}\\gt2400\\,\\mathrm{mm}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(705\\) hela bitar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2,4 m i millimeter</p><div class=\"facit-matte\">\\[2{,}4\\,\\mathrm{m}=2\\,400\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Varje bit tar 3 mm plus 0,4 mm spill</p><div class=\"facit-matte\">\\[3+0{,}4=3{,}4\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">705 bitar ryms, men inte 706</p><div class=\"facit-matte\">\\[\\frac{2\\,400}{3{,}4}\\approx705{,}88\\]</div><div class=\"facit-matte\">\\[705\\cdot3{,}4=2\\,397\\le2\\,400\\]</div><div class=\"facit-matte\">\\[706\\cdot3{,}4=2\\,400{,}4\\gt2\\,400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 705 hela bitar.</p></div>",
     "ledtrad": "<p>Hur mycket tråd går åt för varje färdig bit, spillet inräknat?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -21182,7 +21486,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Modellera med prefix och spill"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.684",
@@ -21196,8 +21501,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En metallstång är 0,96 m lång. En smed sågar den i bitar som är 5 mm långa. Sågbladet tar bort 1 mm för varje bit som sågas av. Hur många hela bitar kan smeden få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv längden på metallstången i millimeter</p><div class=\"facit-matte\">\\[0{,}96\\,\\mathrm{m}=960\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med spillet för varje bit</p><p>Varje färdig del kräver enligt frågan ett snitt. Därför måste vi räkna med både delens längd och spillet:</p><div class=\"facit-matte\">\\[5+1=6\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela delar</p><div class=\"facit-matte\">\\[\\frac{960}{6}=160.\\]</div><p>Divisionen går jämnt upp. 160 färdiga delar, med ett snitt för var och en, använder hela den tillgängliga längden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160 hela bitar.</p></div>",
-    "ledtrad": "<p>Hur mycket av metallstången går åt för varje färdig bit, spillet inräknat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,96 m i millimeter</p><div class=\"facit-matte\">\\[0{,}96\\,\\mathrm{m}=960\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Varje bit tar 5 mm plus 1 mm spill</p><div class=\"facit-matte\">\\[5+1=6\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Dela 960 mm med 6 mm</p><div class=\"facit-matte\">\\[\\frac{960}{6}=160\\]</div><p>Divisionen går jämnt upp, så hela längden används.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 160 hela bitar.</p></div>",
+    "ledtrad": "<p>Hur många millimeter är stången, och hur mycket går åt för varje bit med sågspåret?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -21215,7 +21520,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Modellera med prefix och spill"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.685",
@@ -21229,8 +21535,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En list är 1,5 m lång och ska kapas till distanser som är 4,5 mm långa. För varje distans som kapas försvinner 0,5 mm av listen. Hur många hela distanser blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv längden på listen i millimeter</p><div class=\"facit-matte\">\\[1{,}5\\,\\mathrm{m}=1500\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med spillet för varje distans</p><p>Varje färdig del kräver enligt frågan ett snitt. Därför måste vi räkna med både delens längd och spillet:</p><div class=\"facit-matte\">\\[4{,}5+0{,}5=5\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela delar</p><div class=\"facit-matte\">\\[\\frac{1500}{5}=300.\\]</div><p>Divisionen går jämnt upp. 300 färdiga delar, med ett snitt för var och en, använder hela den tillgängliga längden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 hela distanser.</p></div>",
-    "ledtrad": "<p>Hur mycket av listen går åt för varje färdig distans, spillet inräknat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1,5 m i millimeter</p><div class=\"facit-matte\">\\[1{,}5\\,\\mathrm{m}=1\\,500\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Varje distans tar 4,5 mm plus 0,5 mm spill</p><div class=\"facit-matte\">\\[4{,}5+0{,}5=5\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Dela 1 500 mm med 5 mm</p><div class=\"facit-matte\">\\[\\frac{1\\,500}{5}=300\\]</div><p>Divisionen går jämnt upp, så hela längden används.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 hela distanser.</p></div>",
+    "ledtrad": "<p>Varje distans kostar 4,5 mm plus spillet. Hur lång är listen i millimeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -21248,7 +21554,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Modellera med prefix och spill"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.686",
@@ -21262,8 +21569,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En laserskärare skär en plastremsa som är 3,2 m lång i bitar som är 7 mm långa. Lasern bränner bort 1 mm för varje bit den skär av. Hur många hela bitar kan man få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv längden på plastremsan i millimeter</p><div class=\"facit-matte\">\\[3{,}2\\,\\mathrm{m}=3200\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med spillet för varje bit</p><p>Varje färdig del kräver enligt frågan ett snitt. Därför måste vi räkna med både delens längd och spillet:</p><div class=\"facit-matte\">\\[7+1=8\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela delar</p><div class=\"facit-matte\">\\[\\frac{3200}{8}=400.\\]</div><p>Divisionen går jämnt upp. 400 färdiga delar, med ett snitt för var och en, använder hela den tillgängliga längden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 hela bitar.</p></div>",
-    "ledtrad": "<p>Hur mycket av plastremsan går åt för varje färdig bit, spillet inräknat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 3,2 m i millimeter</p><div class=\"facit-matte\">\\[3{,}2\\,\\mathrm{m}=3\\,200\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Varje bit tar 7 mm plus 1 mm spill</p><div class=\"facit-matte\">\\[7+1=8\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Dela 3 200 mm med 8 mm</p><div class=\"facit-matte\">\\[\\frac{3\\,200}{8}=400\\]</div><p>Divisionen går jämnt upp, så hela längden används.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 hela bitar.</p></div>",
+    "ledtrad": "<p>Hur mycket plast går åt till en bit när lasern bränner bort 1 mm?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -21281,7 +21588,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Modellera med prefix och spill"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.687",
@@ -21295,8 +21603,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En kabel som är 0,84 m lång klipps i bitar som är 2 mm långa. För varje bit går 0,8 mm kabel förlorad vid klippet. Hur många hela bitar blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv längden på kabeln i millimeter</p><div class=\"facit-matte\">\\[0{,}84\\,\\mathrm{m}=840\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med spillet för varje bit</p><p>Varje färdig del kräver enligt frågan ett snitt. Därför måste vi räkna med både delens längd och spillet:</p><div class=\"facit-matte\">\\[2+0{,}8=2{,}8\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela delar</p><div class=\"facit-matte\">\\[\\frac{840}{2{,}8}=300.\\]</div><p>Divisionen går jämnt upp. 300 färdiga delar, med ett snitt för var och en, använder hela den tillgängliga längden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 hela bitar.</p></div>",
-    "ledtrad": "<p>Hur mycket av kabeln går åt för varje färdig bit, spillet inräknat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,84 m i millimeter</p><div class=\"facit-matte\">\\[0{,}84\\,\\mathrm{m}=840\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Varje bit tar 2 mm plus 0,8 mm spill</p><div class=\"facit-matte\">\\[2+0{,}8=2{,}8\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Dela 840 mm med 2,8 mm</p><div class=\"facit-matte\">\\[\\frac{840}{2{,}8}=300\\]</div><p>Divisionen går jämnt upp, så hela längden används.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 hela bitar.</p></div>",
+    "ledtrad": "<p>Hur lång är kabeln i millimeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -21314,7 +21622,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Modellera med prefix och spill"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.688",
@@ -21327,9 +21636,9 @@ window.BANKMA1 = [
     ],
     "geogebra": false,
     "miniräknare": true,
-    "t": "<p>En metallstång är 2,1 m lång. Ellen sågar den i bitar som är 6 mm långa. Sågbladet tar bort 1 mm för varje bit som sågas av. Hur många hela bitar kan hon få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv längden på metallstången i millimeter</p><div class=\"facit-matte\">\\[2{,}1\\,\\mathrm{m}=2100\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med spillet för varje bit</p><p>Varje färdig del kräver enligt frågan ett snitt. Därför måste vi räkna med både delens längd och spillet:</p><div class=\"facit-matte\">\\[6+1=7\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela delar</p><div class=\"facit-matte\">\\[\\frac{2100}{7}=300.\\]</div><p>Divisionen går jämnt upp. 300 färdiga delar, med ett snitt för var och en, använder hela den tillgängliga längden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 hela bitar.</p></div>",
-    "ledtrad": "<p>Hur mycket av metallstången går åt för varje färdig bit, spillet inräknat?</p>",
+    "t": "<p>En metallstång är 2,1 m lång. Ellen sågar den i bitar som är 6 mm långa. Sågbladet tar bort 1 mm för varje bit som sågas av. Hur många hela bitar kan Ellen få?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2,1 m i millimeter</p><div class=\"facit-matte\">\\[2{,}1\\,\\mathrm{m}=2\\,100\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Varje bit tar 6 mm plus 1 mm spill</p><div class=\"facit-matte\">\\[6+1=7\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Dela 2 100 mm med 7 mm</p><div class=\"facit-matte\">\\[\\frac{2\\,100}{7}=300\\]</div><p>Divisionen går jämnt upp, så hela längden används.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 hela bitar.</p></div>",
+    "ledtrad": "<p>Hur mycket av stången försvinner för varje bit som Ellen sågar av?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -21347,7 +21656,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Modellera med prefix och spill"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.689",
@@ -21361,8 +21671,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En list är 1,26 m lång och ska kapas till distanser som är 3,5 mm långa. För varje distans som kapas försvinner 0,7 mm av listen. Hur många hela distanser blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv längden på listen i millimeter</p><div class=\"facit-matte\">\\[1{,}26\\,\\mathrm{m}=1260\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med spillet för varje distans</p><p>Varje färdig del kräver enligt frågan ett snitt. Därför måste vi räkna med både delens längd och spillet:</p><div class=\"facit-matte\">\\[3{,}5+0{,}7=4{,}2\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela delar</p><div class=\"facit-matte\">\\[\\frac{1260}{4{,}2}=300.\\]</div><p>Divisionen går jämnt upp. 300 färdiga delar, med ett snitt för var och en, använder hela den tillgängliga längden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 hela distanser.</p></div>",
-    "ledtrad": "<p>Hur mycket av listen går åt för varje färdig distans, spillet inräknat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1,26 m i millimeter</p><div class=\"facit-matte\">\\[1{,}26\\,\\mathrm{m}=1\\,260\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Varje distans tar 3,5 mm plus 0,7 mm spill</p><div class=\"facit-matte\">\\[3{,}5+0{,}7=4{,}2\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Dela 1 260 mm med 4,2 mm</p><div class=\"facit-matte\">\\[\\frac{1\\,260}{4{,}2}=300\\]</div><p>Divisionen går jämnt upp, så hela längden används.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 300 hela distanser.</p></div>",
+    "ledtrad": "<p>Hur många millimeter går åt till en distans, spillet inräknat?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -21380,7 +21690,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Modellera med prefix och spill"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.690",
@@ -21394,8 +21705,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En laserskärare skär en plastremsa som är 0,72 m lång i bitar som är 1,5 mm långa. Lasern bränner bort 0,3 mm för varje bit den skär av. Hur många hela bitar kan man få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv längden på plastremsan i millimeter</p><div class=\"facit-matte\">\\[0{,}72\\,\\mathrm{m}=720\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med spillet för varje bit</p><p>Varje färdig del kräver enligt frågan ett snitt. Därför måste vi räkna med både delens längd och spillet:</p><div class=\"facit-matte\">\\[1{,}5+0{,}3=1{,}8\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela delar</p><div class=\"facit-matte\">\\[\\frac{720}{1{,}8}=400.\\]</div><p>Divisionen går jämnt upp. 400 färdiga delar, med ett snitt för var och en, använder hela den tillgängliga längden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 hela bitar.</p></div>",
-    "ledtrad": "<p>Hur mycket av plastremsan går åt för varje färdig bit, spillet inräknat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,72 m i millimeter</p><div class=\"facit-matte\">\\[0{,}72\\,\\mathrm{m}=720\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Varje bit tar 1,5 mm plus 0,3 mm spill</p><div class=\"facit-matte\">\\[1{,}5+0{,}3=1{,}8\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Dela 720 mm med 1,8 mm</p><div class=\"facit-matte\">\\[\\frac{720}{1{,}8}=400\\]</div><p>Divisionen går jämnt upp, så hela längden används.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400 hela bitar.</p></div>",
+    "ledtrad": "<p>Skriv remsans längd i millimeter. Hur mycket går åt per bit?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -21413,7 +21724,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Modellera med prefix och spill"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.691",
@@ -21427,8 +21739,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En kabel som är 4,5 m lång klipps i bitar som är 9 mm långa. För varje bit går 1 mm kabel förlorad vid klippet. Hur många hela bitar blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv längden på kabeln i millimeter</p><div class=\"facit-matte\">\\[4{,}5\\,\\mathrm{m}=4500\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med spillet för varje bit</p><p>Varje färdig del kräver enligt frågan ett snitt. Därför måste vi räkna med både delens längd och spillet:</p><div class=\"facit-matte\">\\[9+1=10\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela delar</p><div class=\"facit-matte\">\\[\\frac{4500}{10}=450.\\]</div><p>Divisionen går jämnt upp. 450 färdiga delar, med ett snitt för var och en, använder hela den tillgängliga längden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 hela bitar.</p></div>",
-    "ledtrad": "<p>Hur mycket av kabeln går åt för varje färdig bit, spillet inräknat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 4,5 m i millimeter</p><div class=\"facit-matte\">\\[4{,}5\\,\\mathrm{m}=4\\,500\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Varje bit tar 9 mm plus 1 mm spill</p><div class=\"facit-matte\">\\[9+1=10\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Dela 4 500 mm med 10 mm</p><div class=\"facit-matte\">\\[\\frac{4\\,500}{10}=450\\]</div><p>Divisionen går jämnt upp, så hela längden används.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 hela bitar.</p></div>",
+    "ledtrad": "<p>Varje bit tar 9 mm plus spillet. Hur lång är kabeln i millimeter?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -21446,7 +21758,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Modellera med prefix och spill"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.692",
@@ -21460,8 +21773,8 @@ window.BANKMA1 = [
     "geogebra": false,
     "miniräknare": true,
     "t": "<p>En metallstång är 1,68 m lång. En smed sågar den i bitar som är 4 mm långa. Sågbladet tar bort 0,8 mm för varje bit som sågas av. Hur många hela bitar kan smeden få?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv längden på metallstången i millimeter</p><div class=\"facit-matte\">\\[1{,}68\\,\\mathrm{m}=1680\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Räkna med spillet för varje bit</p><p>Varje färdig del kräver enligt frågan ett snitt. Därför måste vi räkna med både delens längd och spillet:</p><div class=\"facit-matte\">\\[4+0{,}8=4{,}8\\,\\mathrm{mm}.\\]</div></li><li><p class=\"facit-rubrik\">Beräkna antalet hela delar</p><div class=\"facit-matte\">\\[\\frac{1680}{4{,}8}=350.\\]</div><p>Divisionen går jämnt upp. 350 färdiga delar, med ett snitt för var och en, använder hela den tillgängliga längden.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 hela bitar.</p></div>",
-    "ledtrad": "<p>Hur mycket av metallstången går åt för varje färdig bit, spillet inräknat?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1,68 m i millimeter</p><div class=\"facit-matte\">\\[1{,}68\\,\\mathrm{m}=1\\,680\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Varje bit tar 4 mm plus 0,8 mm spill</p><div class=\"facit-matte\">\\[4+0{,}8=4{,}8\\,\\mathrm{mm}\\]</div></li><li><p class=\"facit-rubrik\">Dela 1 680 mm med 4,8 mm</p><div class=\"facit-matte\">\\[\\frac{1\\,680}{4{,}8}=350\\]</div><p>Divisionen går jämnt upp, så hela längden används.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 350 hela bitar.</p></div>",
+    "ledtrad": "<p>Hur lång är stången i millimeter? Hur mycket tar varje bit med sågspåret?</p>",
     "niva": "E",
     "poang": "1/0/0",
     "familj": "Prefix i tillämpningar",
@@ -21479,7 +21792,8 @@ window.BANKMA1 = [
     "omrTidigare": "tiopotenser_prefix",
     "familjTidigare": [
       "Modellera med prefix och spill"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.693",
@@ -23663,7 +23977,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många meter är 3 km?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}=1000\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla det givna värdet</p><div class=\"facit-matte\">\\[3\\cdot1000=3000\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3000\\,\\mathrm{m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 km = 1 000 m</p><div class=\"facit-matte\">\\[1\\,\\mathrm{km}=1000\\,\\mathrm{m}.\\]</div></li><li><p class=\"facit-rubrik\">Meter är mindre, så talet 3 blir större</p><div class=\"facit-matte\">\\[3\\cdot1000=3000\\,\\mathrm{m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3000\\,\\mathrm{m}\\).</p></div>",
     "familj": "Omvandla med prefix",
     "geogebra": false,
     "miniräknare": false,
@@ -23675,7 +23989,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken tiopotens står prefixet eller exponenten för? Åt vilket håll flyttas kommat?</p>",
+    "ledtrad": "<p>Kilo betyder tusen. Ska talet bli större eller mindre när enheten är meter?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -23683,7 +23997,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
     ],
-      "svarEnhet": "m"
+    "svarEnhet": "m",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.755",
@@ -23697,7 +24012,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många milligram är 2,5 g?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=1000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla det givna värdet</p><div class=\"facit-matte\">\\[2{,}5\\cdot1000=2500\\,\\mathrm{mg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2500\\,\\mathrm{mg}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 g = 1 000 mg</p><div class=\"facit-matte\">\\[1\\,\\mathrm{g}=1000\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Milligram är mindre, så talet 2,5 blir större</p><div class=\"facit-matte\">\\[2{,}5\\cdot1000=2500\\,\\mathrm{mg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2500\\,\\mathrm{mg}\\).</p></div>",
     "familj": "Omvandla med prefix",
     "geogebra": false,
     "miniräknare": false,
@@ -23709,7 +24024,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken tiopotens står prefixet eller exponenten för? Åt vilket håll flyttas kommat?</p>",
+    "ledtrad": "<p>Milli betyder tusendel. Hur många milligram är ett gram?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -23717,7 +24032,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
     ],
-      "svarEnhet": "mg"
+    "svarEnhet": "mg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.756",
@@ -23731,7 +24047,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många mikrometer (µm) är 3 mm?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd sambandet mellan enheterna</p><div class=\"facit-matte\">\\[1\\,\\mathrm{mm}=1000\\,\\mathrm{\\mu m}.\\]</div></li><li><p class=\"facit-rubrik\">Omvandla det givna värdet</p><div class=\"facit-matte\">\\[3\\cdot1000=3000\\,\\mathrm{\\mu m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3000\\,\\mathrm{\\mu m}\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 mm = 1 000 µm</p><div class=\"facit-matte\">\\[1\\,\\mathrm{mm}=1000\\,\\mathrm{\\mu m}.\\]</div></li><li><p class=\"facit-rubrik\">Mikrometer är mindre, så talet 3 blir större</p><div class=\"facit-matte\">\\[3\\cdot1000=3000\\,\\mathrm{\\mu m}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3000\\,\\mathrm{\\mu m}\\).</p></div>",
     "familj": "Omvandla med prefix",
     "geogebra": false,
     "miniräknare": false,
@@ -23743,7 +24059,7 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Vilken tiopotens står prefixet eller exponenten för? Åt vilket håll flyttas kommat?</p>",
+    "ledtrad": "<p>Mikro är tusen gånger mindre än milli. Ska talet bli större eller mindre?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -23751,7 +24067,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
     ],
-      "svarEnhet": "\u00b5m"
+    "svarEnhet": "µm",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.757",
@@ -23764,8 +24081,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Hur många megawatt (MW) är 4 500 kW?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Prefix: kilo = 1 000, mega = 1 000 000, milli = 0,001</p><div class=\"facit-matte\">\\[4\\,500\\ \\mathrm{kW}=\\frac{4\\,500}{1\\,000}\\ \\mathrm{MW}=4{,}5\\ \\mathrm{MW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 MW</p></div>",
+    "t": "<p>Hur många megawatt (MW) är 4 500 kW?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mega är tusen gånger kilo, så 1 MW = 1 000 kW</p><div class=\"facit-matte\">\\[1\\,\\mathrm{MW}=1\\,000\\,000\\,\\mathrm{W}=1000\\,\\mathrm{kW}\\]</div></li><li><p class=\"facit-rubrik\">Megawatt är större, så talet 4 500 divideras med 1 000</p><div class=\"facit-matte\">\\[\\frac{4\\,500}{1\\,000}=4{,}5\\,\\mathrm{MW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,5 MW</p></div>",
     "familj": "Omvandla med prefix",
     "geogebra": false,
     "miniräknare": false,
@@ -23785,7 +24102,8 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Omvandla med tiopotenser och prefix"
     ],
-      "svarEnhet": "MW"
+    "svarEnhet": "MW",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1070",
@@ -23844,7 +24162,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Skriv \\(0{,}045\\) Mg i hektogram.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1 Mg \\(=10^6\\) g och 1 hg \\(=10^2\\) g.</p></li><li><p>\\(0{,}045\\) Mg \\(=0{,}045\\cdot10^6\\) g \\(=45\\,000\\) g \\(=\\dfrac{45\\,000}{100}\\) hg \\(=450\\) hg.</p></li><li><p>Rimlighet: 0,045 Mg är 45 kg, och 1 kg är 10 hg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 hg</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,045 Mg i gram: 1 Mg = \\(10^6\\) g</p><div class=\"facit-matte\">\\[0{,}045\\cdot10^6\\,\\mathrm{g}=45\\,000\\,\\mathrm{g}\\]</div></li><li><p class=\"facit-rubrik\">Skriv 45 000 g i hektogram: 1 hg = 100 g</p><div class=\"facit-matte\">\\[\\frac{45\\,000}{100}=450\\,\\mathrm{hg}\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera via kilogram</p><p>0,045 Mg är 45 kg, och 1 kg är 10 hg. Då är 45 kg lika med 450 hg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 hg</p></div>",
     "familj": "Omvandla med prefix",
     "formaga": [
       "procedur"
@@ -23859,7 +24177,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 450,
     "tolerans": null,
-    "svarEnhet": "hg"
+    "svarEnhet": "hg",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1072",
@@ -23872,8 +24191,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Tre provrör innehåller 3 500 µl, 0,4 cl respektive 3,2 ml vätska.</p><p>Hur många milliliter innehåller provröret med mest vätska?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv allt i milliliter.</p></li><li><p>1 ml \\(=1000\\) µl och 1 cl \\(=10\\) ml.</p></li></ol><ul><li>3 500 µl \\(=3{,}5\\) ml</li><li>0,4 cl \\(=4\\) ml</li><li>3,2 ml</li></ul><ol class=\"facit-steglista\" role=\"list\"><li><p>Störst är 0,4 cl \\(=4\\) ml, trots att talet 0,4 ser minst ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 ml</p></div>",
+    "t": "<p>Tre provrör innehåller 3 500 µl, 0,4 cl respektive 3,2 ml vätska.</p><p>Hur många milliliter innehåller provröret med mest vätska?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv allt i milliliter: 1 ml = 1 000 µl och 1 cl = 10 ml</p><div class=\"facit-matte\">\\[3\\,500\\,\\mu\\mathrm{l}=3{,}5\\,\\mathrm{ml}\\]</div><div class=\"facit-matte\">\\[0{,}4\\,\\mathrm{cl}=4\\,\\mathrm{ml}\\]</div></li><li><p class=\"facit-rubrik\">Jämför de tre mängderna i milliliter</p><div class=\"facit-matte\">\\[3{,}2\\lt3{,}5\\lt4\\]</div><p>Talet 0,4 ser minst ut, men centiliter är den största av enheterna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 ml</p></div>",
     "familj": "Välja och kontrollera beräkningar med prefix",
     "formaga": [
       "procedur",
@@ -23889,7 +24208,8 @@ window.BANKMA1 = [
     "svarstyp": "numeriskt",
     "rättSvar": 4,
     "tolerans": null,
-    "svarEnhet": "ml"
+    "svarEnhet": "ml",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1077",
@@ -152634,7 +152954,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>a) \\(3{,}4\\,\\text{kW}\\) = ______ W</p><p>b) \\(6{,}2\\cdot10^{-2}\\,\\text{s}\\) = ______ ms</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>a) Kilo betyder 1 000. Därför är 3,4 · 1 000 = 3 400 W.</p><p>b) Talet är 0,062 s. Eftersom 1 s = 1 000 ms blir det 0,062 · 1 000 = 62 ms.</p><p class=\"facit-svar\"><strong>Svar:</strong> 3400 W, 62 ms</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo betyder tusen: 1 kW = 1 000 W</p><div class=\"facit-matte\">\\[3{,}4\\cdot1000=3400\\,\\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 400 W</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(6{,}2\\cdot10^{-2}\\) s är 0,062 s</p><div class=\"facit-matte\">\\[6{,}2\\cdot10^{-2}=0{,}062\\]</div></li><li><p class=\"facit-rubrik\">1 s = 1 000 ms, så multiplicera med 1 000</p><div class=\"facit-matte\">\\[0{,}062\\cdot1000=62\\,\\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62 ms</p></div></div></div></div>",
   "familj": "Prefix och enheter",
   "formaga": [
     "procedur"
@@ -152652,7 +152972,7 @@ window.BANKMA1 = [
     "omvandling",
     "omvandling"
   ],
-  "ledtrad": "<p>Kilo betyder 1 000. Milli betyder en tusendel, så \\(10^{-2}\\) s är 10 ms.</p>",
+  "ledtrad": "<p><strong>a)</strong> Ska talet 3,4 bli större eller mindre när enheten blir watt?</p><p><strong>b)</strong> Skriv först tiden som ett decimaltal i sekunder. Hur många millisekunder är en sekund?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152671,8 +152991,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Omvandla \\(3{,}4\\,\\text{kW}\\) till W.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kilo betyder 1 000. Därför är 3,4 · 1 000 = 3 400 W.</p><p class=\"facit-svar\"><strong>Svar:</strong> 3400 W</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo betyder tusen: 1 kW = 1 000 W</p><div class=\"facit-matte\">\\[3{,}4\\cdot1000=3400\\,\\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 400 W</p></div>",
+      "ledtrad": "<p>Ska talet 3,4 bli större eller mindre när enheten blir watt?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
@@ -152680,13 +153000,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Omvandla \\(6{,}2\\cdot10^{-2}\\,\\text{s}\\) till ms.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Talet är 0,062 s. Eftersom 1 s = 1 000 ms blir det 0,062 · 1 000 = 62 ms.</p><p class=\"facit-svar\"><strong>Svar:</strong> 62 ms</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(6{,}2\\cdot10^{-2}\\) s är 0,062 s</p><div class=\"facit-matte\">\\[6{,}2\\cdot10^{-2}=0{,}062\\]</div></li><li><p class=\"facit-rubrik\">1 s = 1 000 ms, så multiplicera med 1 000</p><div class=\"facit-matte\">\\[0{,}062\\cdot1000=62\\,\\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 62 ms</p></div>",
+      "ledtrad": "<p>Skriv först tiden som ett decimaltal i sekunder. Hur många millisekunder är en sekund?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 1
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1098",
@@ -152700,7 +153021,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>a) \\(2{,}6\\,\\text{kW}\\) = ______ W</p><p>b) \\(4{,}8\\cdot10^{-2}\\,\\text{s}\\) = ______ ms</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>a) Kilo betyder 1 000. Därför är 2,6 · 1 000 = 2 600 W.</p><p>b) Talet är 0,048 s. Det blir 0,048 · 1 000 = 48 ms.</p><p class=\"facit-svar\"><strong>Svar:</strong> 2600 W, 48 ms</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo betyder tusen: 1 kW = 1 000 W</p><div class=\"facit-matte\">\\[2{,}6\\cdot1000=2600\\,\\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 600 W</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(4{,}8\\cdot10^{-2}\\) s är 0,048 s</p><div class=\"facit-matte\">\\[4{,}8\\cdot10^{-2}=0{,}048\\]</div></li><li><p class=\"facit-rubrik\">1 s = 1 000 ms, så multiplicera med 1 000</p><div class=\"facit-matte\">\\[0{,}048\\cdot1000=48\\,\\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 ms</p></div></div></div></div>",
   "familj": "Prefix och enheter",
   "formaga": [
     "procedur"
@@ -152718,7 +153039,7 @@ window.BANKMA1 = [
     "omvandling",
     "omvandling"
   ],
-  "ledtrad": "<p>Kilo betyder 1 000. Milli betyder en tusendel, så \\(10^{-2}\\) s är 10 ms.</p>",
+  "ledtrad": "<p><strong>a)</strong> Hur många watt är en kilowatt?</p><p><strong>b)</strong> Exponenten −2 betyder hundradelar. Skriv tiden i sekunder först.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152737,8 +153058,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Omvandla \\(2{,}6\\,\\text{kW}\\) till W.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Kilo betyder 1 000. Därför är 2,6 · 1 000 = 2 600 W.</p><p class=\"facit-svar\"><strong>Svar:</strong> 2600 W</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo betyder tusen: 1 kW = 1 000 W</p><div class=\"facit-matte\">\\[2{,}6\\cdot1000=2600\\,\\mathrm{W}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 600 W</p></div>",
+      "ledtrad": "<p>Hur många watt är en kilowatt?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
@@ -152746,13 +153067,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Omvandla \\(4{,}8\\cdot10^{-2}\\,\\text{s}\\) till ms.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Talet är 0,048 s. Det blir 0,048 · 1 000 = 48 ms.</p><p class=\"facit-svar\"><strong>Svar:</strong> 48 ms</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(4{,}8\\cdot10^{-2}\\) s är 0,048 s</p><div class=\"facit-matte\">\\[4{,}8\\cdot10^{-2}=0{,}048\\]</div></li><li><p class=\"facit-rubrik\">1 s = 1 000 ms, så multiplicera med 1 000</p><div class=\"facit-matte\">\\[0{,}048\\cdot1000=48\\,\\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 48 ms</p></div>",
+      "ledtrad": "<p>Exponenten −2 betyder hundradelar. Skriv tiden i sekunder först.</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 1
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1099",
@@ -152766,7 +153088,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "2/0/0",
   "t": "<p>a) \\(0{,}45\\,\\text{MW}\\) = ______ kW</p><p>b) \\(7{,}5\\cdot10^{-3}\\,\\text{s}\\) = ______ ms</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>a) Mega betyder en miljon och kilo tusen. 1 MW = 1 000 kW, så 0,45 MW = 450 kW.</p><p>b) Talet är 0,0075 s. Det blir 0,0075 · 1 000 = 7,5 ms.</p><p class=\"facit-svar\"><strong>Svar:</strong> 450 kW, 7,5 ms</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mega är tusen gånger kilo: 1 MW = 1 000 kW</p><div class=\"facit-matte\">\\[0{,}45\\cdot1000=450\\,\\mathrm{kW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 kW</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(10^{-3}\\) s är 1 ms, så \\(7{,}5\\cdot10^{-3}\\) s är 7,5 ms</p><div class=\"facit-matte\">\\[7{,}5\\cdot10^{-3}\\,\\mathrm{s}=0{,}0075\\,\\mathrm{s}=7{,}5\\,\\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 ms</p></div></div></div></div>",
   "familj": "Prefix och enheter",
   "formaga": [
     "procedur"
@@ -152784,7 +153106,7 @@ window.BANKMA1 = [
     "omvandling",
     "omvandling"
   ],
-  "ledtrad": "<p>1 MW = 1 000 kW. Milli betyder en tusendel, så \\(10^{-3}\\) s är 1 ms.</p>",
+  "ledtrad": "<p><strong>a)</strong> Mega är tusen gånger kilo. Ska talet 0,45 bli större eller mindre?</p><p><strong>b)</strong> Vilket prefix motsvarar \\(10^{-3}\\)?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152803,8 +153125,8 @@ window.BANKMA1 = [
     {
       "etikett": "a",
       "t": "<p>Omvandla \\(0{,}45\\,\\text{MW}\\) till kW.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Mega betyder en miljon och kilo tusen. 1 MW = 1 000 kW, så 0,45 MW = 450 kW.</p><p class=\"facit-svar\"><strong>Svar:</strong> 450 kW</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mega är tusen gånger kilo: 1 MW = 1 000 kW</p><div class=\"facit-matte\">\\[0{,}45\\cdot1000=450\\,\\mathrm{kW}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 450 kW</p></div>",
+      "ledtrad": "<p>Mega är tusen gånger kilo. Ska talet 0,45 bli större eller mindre?</p>",
       "traningsniva": 1,
       "niva": "E",
       "arbetsinsats": 1
@@ -152812,13 +153134,14 @@ window.BANKMA1 = [
     {
       "etikett": "b",
       "t": "<p>Omvandla \\(7{,}5\\cdot10^{-3}\\,\\text{s}\\) till ms.</p>",
-      "s": "<div class=\"facit-v2 facit-stegvis\"><p>Talet är 0,0075 s. Det blir 0,0075 · 1 000 = 7,5 ms.</p><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 ms</p></div>",
-      "ledtrad": "<p>Hur många av den mindre enheten ryms i den större?</p>",
+      "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(10^{-3}\\) s är 1 ms, så \\(7{,}5\\cdot10^{-3}\\) s är 7,5 ms</p><div class=\"facit-matte\">\\[7{,}5\\cdot10^{-3}\\,\\mathrm{s}=0{,}0075\\,\\mathrm{s}=7{,}5\\,\\mathrm{ms}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7,5 ms</p></div>",
+      "ledtrad": "<p>Vilket prefix motsvarar \\(10^{-3}\\)?</p>",
       "traningsniva": 2,
       "niva": "E",
       "arbetsinsats": 1
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1100",
@@ -189126,7 +189449,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "4/0/0",
     "t": "<div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Skriv \\(4\\ \\text{km}\\) i m.</div><div>b) Skriv \\(350\\ \\text{mg}\\) i g.</div><div>c) Skriv \\(2{,}5\\ \\text{MW}\\) i W.</div><div>d) Skriv \\(80\\ \\text{µs}\\) i s.</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">k betyder \\(10^{3}\\)</p><div class=\"facit-matte\">\\[4\\ \\text{km}=4\\cdot 10^{3}\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt höger</p><div class=\"facit-matte\">\\[4\\cdot 10^{3}=4000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4000\\) m</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">m betyder \\(10^{-3}\\)</p><div class=\"facit-matte\">\\[350\\ \\text{mg}=350\\cdot 10^{-3}\\ \\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt vänster</p><div class=\"facit-matte\">\\[350\\cdot 10^{-3}=0{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}35\\) g</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">M betyder \\(10^{6}\\)</p><div class=\"facit-matte\">\\[2{,}5\\ \\text{MW}=2{,}5\\cdot 10^{6}\\ \\text{W}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 6 steg åt höger</p><div class=\"facit-matte\">\\[2{,}5\\cdot 10^{6}=2\\ 500\\ 000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\ 500\\ 000\\) W</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">µ betyder \\(10^{-6}\\)</p><div class=\"facit-matte\">\\[80\\ \\text{µs}=80\\cdot 10^{-6}\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 6 steg åt vänster</p><div class=\"facit-matte\">\\[80\\cdot 10^{-6}=0{,}00008\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}00008\\) s</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">k betyder \\(10^{3}\\)</p><div class=\"facit-matte\">\\[4\\ \\text{km}=4\\cdot 10^{3}\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera 4 med 1 000: decimaltecknet flyttas 3 steg åt höger</p><div class=\"facit-matte\">\\[4\\cdot 10^{3}=4000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4000\\) m</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">m betyder \\(10^{-3}\\)</p><div class=\"facit-matte\">\\[350\\ \\text{mg}=350\\cdot 10^{-3}\\ \\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Dividera 350 med 1 000: decimaltecknet flyttas 3 steg åt vänster</p><div class=\"facit-matte\">\\[350\\cdot 10^{-3}=0{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}35\\) g</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">M betyder \\(10^{6}\\)</p><div class=\"facit-matte\">\\[2{,}5\\ \\text{MW}=2{,}5\\cdot 10^{6}\\ \\text{W}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera 2,5 med en miljon: decimaltecknet flyttas 6 steg åt höger</p><div class=\"facit-matte\">\\[2{,}5\\cdot 10^{6}=2\\ 500\\ 000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\ 500\\ 000\\) W</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">µ betyder \\(10^{-6}\\)</p><div class=\"facit-matte\">\\[80\\ \\text{µs}=80\\cdot 10^{-6}\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Dividera 80 med en miljon: decimaltecknet flyttas 6 steg åt vänster</p><div class=\"facit-matte\">\\[80\\cdot 10^{-6}=0{,}00008\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}00008\\) s</p></div></div></div></div>",
     "familj": "Omvandla med prefix",
     "geogebra": false,
     "miniräknare": false,
@@ -189155,7 +189478,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Skriv \\(4\\ \\text{km}\\) i m.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">k betyder \\(10^{3}\\)</p><div class=\"facit-matte\">\\[4\\ \\text{km}=4\\cdot 10^{3}\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt höger</p><div class=\"facit-matte\">\\[4\\cdot 10^{3}=4000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4000\\) m</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">k betyder \\(10^{3}\\)</p><div class=\"facit-matte\">\\[4\\ \\text{km}=4\\cdot 10^{3}\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera 4 med 1 000: decimaltecknet flyttas 3 steg åt höger</p><div class=\"facit-matte\">\\[4\\cdot 10^{3}=4000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4000\\) m</p></div>",
         "ledtrad": "<p>Vilken tiopotens står prefixet k för?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189164,7 +189487,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Skriv \\(350\\ \\text{mg}\\) i g.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">m betyder \\(10^{-3}\\)</p><div class=\"facit-matte\">\\[350\\ \\text{mg}=350\\cdot 10^{-3}\\ \\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt vänster</p><div class=\"facit-matte\">\\[350\\cdot 10^{-3}=0{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}35\\) g</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">m betyder \\(10^{-3}\\)</p><div class=\"facit-matte\">\\[350\\ \\text{mg}=350\\cdot 10^{-3}\\ \\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Dividera 350 med 1 000: decimaltecknet flyttas 3 steg åt vänster</p><div class=\"facit-matte\">\\[350\\cdot 10^{-3}=0{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}35\\) g</p></div>",
         "ledtrad": "<p>Vilken tiopotens står prefixet m för?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189173,7 +189496,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Skriv \\(2{,}5\\ \\text{MW}\\) i W.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">M betyder \\(10^{6}\\)</p><div class=\"facit-matte\">\\[2{,}5\\ \\text{MW}=2{,}5\\cdot 10^{6}\\ \\text{W}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 6 steg åt höger</p><div class=\"facit-matte\">\\[2{,}5\\cdot 10^{6}=2\\ 500\\ 000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\ 500\\ 000\\) W</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">M betyder \\(10^{6}\\)</p><div class=\"facit-matte\">\\[2{,}5\\ \\text{MW}=2{,}5\\cdot 10^{6}\\ \\text{W}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera 2,5 med en miljon: decimaltecknet flyttas 6 steg åt höger</p><div class=\"facit-matte\">\\[2{,}5\\cdot 10^{6}=2\\ 500\\ 000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\ 500\\ 000\\) W</p></div>",
         "ledtrad": "<p>Vilken tiopotens står prefixet M för?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189182,7 +189505,7 @@ window.BANKMA1 = [
       {
         "etikett": "d",
         "t": "<p>Skriv \\(80\\ \\text{µs}\\) i s.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">µ betyder \\(10^{-6}\\)</p><div class=\"facit-matte\">\\[80\\ \\text{µs}=80\\cdot 10^{-6}\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 6 steg åt vänster</p><div class=\"facit-matte\">\\[80\\cdot 10^{-6}=0{,}00008\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}00008\\) s</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">µ betyder \\(10^{-6}\\)</p><div class=\"facit-matte\">\\[80\\ \\text{µs}=80\\cdot 10^{-6}\\ \\text{s}\\]</div></li><li><p class=\"facit-rubrik\">Dividera 80 med en miljon: decimaltecknet flyttas 6 steg åt vänster</p><div class=\"facit-matte\">\\[80\\cdot 10^{-6}=0{,}00008\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}00008\\) s</p></div>",
         "ledtrad": "<p>Vilken tiopotens står prefixet µ för?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189197,7 +189520,8 @@ window.BANKMA1 = [
       "g",
       "W",
       "s"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1382",
@@ -189211,7 +189535,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) Skriv \\(12\\ \\text{cm}\\) i m.</div><div>b) Skriv \\(0{,}6\\ \\text{kg}\\) i g.</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">c betyder \\(10^{-2}\\)</p><div class=\"facit-matte\">\\[12\\ \\text{cm}=12\\cdot 10^{-2}\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 2 steg åt vänster</p><div class=\"facit-matte\">\\[12\\cdot 10^{-2}=0{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}12\\) m</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">k betyder \\(10^{3}\\)</p><div class=\"facit-matte\">\\[0{,}6\\ \\text{kg}=0{,}6\\cdot 10^{3}\\ \\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt höger</p><div class=\"facit-matte\">\\[0{,}6\\cdot 10^{3}=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(600\\) g</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">c betyder \\(10^{-2}\\)</p><div class=\"facit-matte\">\\[12\\ \\text{cm}=12\\cdot 10^{-2}\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Dividera 12 med 100: decimaltecknet flyttas 2 steg åt vänster</p><div class=\"facit-matte\">\\[12\\cdot 10^{-2}=0{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}12\\) m</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo betyder \\(10^{3}\\), så 1 kg = 1 000 g</p><div class=\"facit-matte\">\\[0{,}6\\ \\text{kg}=0{,}6\\cdot 10^{3}\\ \\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera 0,6 med 1 000: decimaltecknet flyttas 3 steg åt höger</p><div class=\"facit-matte\">\\[0{,}6\\cdot 10^{3}=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(600\\) g</p></div></div></div></div>",
     "familj": "Omvandla med prefix",
     "geogebra": false,
     "miniräknare": false,
@@ -189236,7 +189560,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Skriv \\(12\\ \\text{cm}\\) i m.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">c betyder \\(10^{-2}\\)</p><div class=\"facit-matte\">\\[12\\ \\text{cm}=12\\cdot 10^{-2}\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 2 steg åt vänster</p><div class=\"facit-matte\">\\[12\\cdot 10^{-2}=0{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}12\\) m</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">c betyder \\(10^{-2}\\)</p><div class=\"facit-matte\">\\[12\\ \\text{cm}=12\\cdot 10^{-2}\\ \\text{m}\\]</div></li><li><p class=\"facit-rubrik\">Dividera 12 med 100: decimaltecknet flyttas 2 steg åt vänster</p><div class=\"facit-matte\">\\[12\\cdot 10^{-2}=0{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}12\\) m</p></div>",
         "ledtrad": "<p>Vilken tiopotens står prefixet c för?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -189245,20 +189569,21 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Skriv \\(0{,}6\\ \\text{kg}\\) i g.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">k betyder \\(10^{3}\\)</p><div class=\"facit-matte\">\\[0{,}6\\ \\text{kg}=0{,}6\\cdot 10^{3}\\ \\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 3 steg åt höger</p><div class=\"facit-matte\">\\[0{,}6\\cdot 10^{3}=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(600\\) g</p></div>",
-        "ledtrad": "<p>Vilken tiopotens står prefixet k för?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kilo betyder \\(10^{3}\\), så 1 kg = 1 000 g</p><div class=\"facit-matte\">\\[0{,}6\\ \\text{kg}=0{,}6\\cdot 10^{3}\\ \\text{g}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera 0,6 med 1 000: decimaltecknet flyttas 3 steg åt höger</p><div class=\"facit-matte\">\\[0{,}6\\cdot 10^{3}=600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(600\\) g</p></div>",
+        "ledtrad": "<p>Hur många gram är ett kilogram?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Vilken tiopotens står prefixet c för?</p><p><strong>b)</strong> Vilken tiopotens står prefixet k för?</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilken tiopotens står prefixet c för?</p><p><strong>b)</strong> Hur många gram är ett kilogram?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "svarEnhet": [
       "m",
       "g"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1383",
@@ -189272,7 +189597,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv \\(1{,}5\\ \\text{GW}\\) i W.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">G betyder \\(10^{9}\\)</p><div class=\"facit-matte\">\\[1{,}5\\ \\text{GW}=1{,}5\\cdot 10^{9}\\ \\text{W}\\]</div></li><li><p class=\"facit-rubrik\">Flytta decimaltecknet 9 steg åt höger</p><div class=\"facit-matte\">\\[1{,}5\\cdot 10^{9}=1\\ 500\\ 000\\ 000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\ 500\\ 000\\ 000\\) W</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">G betyder \\(10^{9}\\)</p><div class=\"facit-matte\">\\[1{,}5\\ \\text{GW}=1{,}5\\cdot 10^{9}\\ \\text{W}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera 1,5 med en miljard: decimaltecknet flyttas 9 steg åt höger</p><div class=\"facit-matte\">\\[1{,}5\\cdot 10^{9}=1\\ 500\\ 000\\ 000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1\\ 500\\ 000\\ 000\\) W</p></div>",
     "familj": "Omvandla med prefix",
     "geogebra": false,
     "miniräknare": false,
@@ -189288,7 +189613,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Vilken tiopotens står prefixet G för?</p>",
     "traningsniva": 3,
     "arbetsinsats": 1,
-    "svarEnhet": "W"
+    "svarEnhet": "W",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1384",

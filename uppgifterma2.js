@@ -33814,7 +33814,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "konjugat med x²",
     "t": "<p>Förenkla \\((x^2+3)(x^2-3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln med termerna \\(x^2\\) och 3</p><div class=\"facit-matte\">\\[(x^2+3)(x^2-3)=(x^2)^2-3^2\\]</div></li><li><p class=\"facit-rubrik\">\\((x^2)^2=x^4\\)</p><div class=\"facit-matte\">\\[=x^4-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^4-9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=x^2\\) och \\(b=3\\)</p><div class=\"facit-matte\">\\[(x^2+3)(x^2-3)=(x^2)^2-3^2\\]</div></li><li><p class=\"facit-rubrik\">Potenslagen \\((x^2)^2=x^{2\\cdot2}=x^4\\)</p><div class=\"facit-matte\">\\[=x^4-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^4-9\\)</p></div>",
     "familj": "Utveckla och räkna med konjugatregeln",
     "formaga": [
       "procedur"
@@ -33829,7 +33829,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "x^4-9",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1113",
@@ -33844,7 +33845,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "konjugat med decimalkoefficient",
     "t": "<p>Förenkla \\((0{,}5x+4)(0{,}5x-4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln med termerna \\(0{,}5x\\) och 4</p><div class=\"facit-matte\">\\[(0{,}5x)^2-4^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera: \\(0{,}5^2=0{,}25\\)</p><div class=\"facit-matte\">\\[=0{,}25x^2-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}25x^2-16\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=0{,}5x\\) och \\(b=4\\)</p><div class=\"facit-matte\">\\[(0{,}5x+4)(0{,}5x-4)\\]</div><div class=\"facit-matte\">\\[=(0{,}5x)^2-4^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera både 0,5 och \\(x\\): \\(0{,}5^2=0{,}25\\)</p><div class=\"facit-matte\">\\[=0{,}25x^2-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}25x^2-16\\)</p></div>",
     "familj": "Utveckla och räkna med konjugatregeln",
     "formaga": [
       "procedur"
@@ -33859,7 +33860,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "0.25x^2-16",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1114",
@@ -33874,7 +33876,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "faktorisera med talet först",
     "t": "<p>Faktorisera \\(49-x^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv båda termerna som kvadrater</p><div class=\"facit-matte\">\\[49-x^2=7^2-x^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\)</p><div class=\"facit-matte\">\\[=(7-x)(7+x)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((7-x)(7+x)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna är kvadrater: \\(49=7^2\\)</p><div class=\"facit-matte\">\\[49-x^2=7^2-x^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=7\\) och \\(b=x\\)</p><div class=\"facit-matte\">\\[=(7-x)(7+x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera ihop faktorerna</p><div class=\"facit-matte\">\\[(7-x)(7+x)\\]</div><div class=\"facit-matte\">\\[=49+7x-7x-x^2=49-x^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((7-x)(7+x)\\)</p></div>",
     "familj": "Faktorisera och lösa ekvationer med konjugatregeln",
     "formaga": [
       "procedur"
@@ -33889,7 +33891,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "faktoriserat",
     "rättSvar": "(7-x)(7+x)",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1115",
@@ -33904,7 +33907,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "produkt av decimaltal",
     "t": "<p>Beräkna \\(7{,}5\\cdot8{,}5\\) utan räknare med hjälp av konjugatregeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda talen ligger 0,5 från 8</p><div class=\"facit-matte\">\\[7{,}5\\cdot8{,}5=(8-0{,}5)(8+0{,}5)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(8^2-0{,}5^2\\)</p><div class=\"facit-matte\">\\[=64-0{,}25=63{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63,75</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7,5 och 8,5 ligger 0,5 från 8 åt var sitt håll</p><div class=\"facit-matte\">\\[7{,}5\\cdot8{,}5=(8-0{,}5)(8+0{,}5)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=8\\) och \\(b=0{,}5\\)</p><div class=\"facit-matte\">\\[=8^2-0{,}5^2\\]</div></li><li><p class=\"facit-rubrik\">\\(8^2=64\\) och \\(0{,}5^2=0{,}25\\)</p><div class=\"facit-matte\">\\[=64-0{,}25=63{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 63,75</p></div>",
     "familj": "Utveckla och räkna med konjugatregeln",
     "formaga": [
       "procedur",
@@ -33920,7 +33923,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 63.75,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1116",
@@ -33935,7 +33939,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "ekvation med bråk i konstanten",
     "t": "<p>Lös ekvationen \\(x^2-\\dfrac14=0\\) genom att faktorisera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac14\\) som \\(\\left(\\frac12\\right)^2\\) och använd konjugatregeln</p><div class=\"facit-matte\">\\[x^2-\\tfrac14=\\left(x-\\tfrac12\\right)\\left(x+\\tfrac12\\right)\\]</div></li><li><p class=\"facit-rubrik\">En produkt är noll när någon av faktorerna är noll</p><div class=\"facit-matte\">\\[x=\\tfrac12\\quad\\text{eller}\\quad x=-\\tfrac12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm\\frac12\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv \\(\\frac{1}{4}\\) som kvadraten \\(\\left(\\frac{1}{2}\\right)^2\\)</p><div class=\"facit-matte\">\\[x^2-\\frac{1}{4}=x^2-\\left(\\frac{1}{2}\\right)^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=x\\) och \\(b=\\frac{1}{2}\\)</p><div class=\"facit-matte\">\\[\\left(x-\\frac{1}{2}\\right)\\left(x+\\frac{1}{2}\\right)=0\\]</div></li><li><p class=\"facit-rubrik\">En produkt är noll när någon av faktorerna är noll</p><div class=\"facit-matte\">\\[x-\\frac{1}{2}=0\\]</div><div class=\"facit-matte\">\\[x=\\frac{1}{2}\\]</div><div class=\"facit-matte\">\\[x+\\frac{1}{2}=0\\]</div><div class=\"facit-matte\">\\[x=-\\frac{1}{2}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(\\left(\\pm\\frac{1}{2}\\right)^2=\\frac{1}{4}\\)</p><div class=\"facit-matte\">\\[\\frac{1}{4}-\\frac{1}{4}=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-\\frac{1}{2}\\) eller \\(x=\\frac{1}{2}\\)</p></div>",
     "familj": "Faktorisera och lösa ekvationer med konjugatregeln",
     "formaga": [
       "procedur"
@@ -33964,7 +33968,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1117",
@@ -33979,7 +33984,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "differens av stora kvadrater",
     "t": "<p>Beräkna \\(2026^2-2024^2\\) utan räknare.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En skillnad mellan två kvadrater kan faktoriseras med konjugatregeln</p><div class=\"facit-matte\">\\[\\begin{gathered}2026^2-2024^2\\\\=(2026-2024)(2026+2024)\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Räkna ut de två enkla faktorerna</p><div class=\"facit-matte\">\\[=2\\cdot4050=8100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8100</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=2026\\) och \\(b=2024\\)</p><div class=\"facit-matte\">\\[2026^2-2024^2\\]</div><div class=\"facit-matte\">\\[=(2026-2024)(2026+2024)\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden är 2 och summan 4050</p><div class=\"facit-matte\">\\[=2\\cdot4050=8\\,100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 100</p></div>",
     "familj": "Utveckla och räkna med konjugatregeln",
     "formaga": [
       "procedur",
@@ -33995,7 +34000,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 8100,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1118",
@@ -34010,7 +34016,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "faktorisera fjärdegradsuttryck",
     "t": "<p>Vilket av uttrycken är \\(x^4-16\\) faktoriserat så långt som möjligt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln på \\((x^2)^2-4^2\\)</p><div class=\"facit-matte\">\\[x^4-16=(x^2-4)(x^2+4)\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2-4\\) är också en skillnad mellan två kvadrater</p><div class=\"facit-matte\">\\[=(x-2)(x+2)(x^2+4)\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera om något mer kan faktoriseras</p><p>\\(x^2+4\\) kan inte faktoriseras vidare med reella tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-2)(x+2)(x^2+4)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=x^2\\) och \\(b=4\\)</p><div class=\"facit-matte\">\\[x^4-16=(x^2)^2-4^2\\]</div><div class=\"facit-matte\">\\[=(x^2-4)(x^2+4)\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2-4=x^2-2^2\\) är också en skillnad mellan två kvadrater</p><div class=\"facit-matte\">\\[x^2-4=(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2+4\\) är en summa av två kvadrater och kan inte faktoriseras</p><p>\\(x^2+4\\) är alltid positivt, så det finns ingen faktor \\(x-k\\).</p><div class=\"facit-matte\">\\[x^4-16=(x-2)(x+2)(x^2+4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-2)(x+2)(x^2+4)\\)</p></div>",
     "familj": "Faktorisera och lösa ekvationer med konjugatregeln",
     "formaga": [
       "procedur",
@@ -34046,7 +34052,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "\\(x^2+4\\) kan inte faktoriseras med reella tal."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1119",
@@ -34061,7 +34068,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "rektangel jämfört med kvadrat",
     "t": "<p>En kvadrat har sidan \\(x\\) cm. En rektangel har sidorna \\(x+5\\) cm och \\(x-5\\) cm, där \\(x\\gt 5\\). Hur många cm² mindre area har rektangeln än kvadraten?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Teckna skillnaden och använd konjugatregeln på rektangelns area</p><div class=\"facit-matte\">\\[x^2-(x+5)(x-5)=x^2-(x^2-25)\\]</div></li><li><p class=\"facit-rubrik\">\\(x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[=25\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden beror inte på x</p><p>Skillnaden är alltid 25 cm², oavsett x.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvadratens area minus rektangelns area</p><div class=\"facit-matte\">\\[x^2-(x+5)(x-5)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) på rektangelns area</p><div class=\"facit-matte\">\\[(x+5)(x-5)=x^2-25\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på båda termerna; \\(x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[x^2-(x^2-25)\\]</div><div class=\"facit-matte\">\\[=x^2-x^2+25=25\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=10\\)</p><div class=\"facit-matte\">\\[10^2-15\\cdot5=100-75=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25 cm²</p></div>",
     "familj": "Utveckla och räkna med konjugatregeln",
     "formaga": [
       "procedur"
@@ -34072,12 +34079,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Teckna skillnaden och förenkla.</p>",
+    "ledtrad": "<p>Teckna kvadratens area minus rektangelns area. Rektangelns area kan förenklas med konjugatregeln.</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 25,
     "tolerans": 0,
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1120",
@@ -34092,7 +34100,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "två tal ur summa och produkt via konjugat",
     "t": "<p>För två positiva heltal \\(a\\) och \\(b\\) gäller \\(a+b=11\\) och \\(a^2-b^2=33\\). Bestäm \\(a\\) och \\(b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorisera \\(a^2-b^2\\) med konjugatregeln</p><div class=\"facit-matte\">\\[a^2-b^2=(a+b)(a-b)\\]</div></li><li><p class=\"facit-rubrik\">Använd att \\(a+b=11\\)</p><div class=\"facit-matte\">\\[33=11(a-b)\\Rightarrow a-b=3\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna \\(a+b=11\\) och \\(a-b=3\\)</p><div class=\"facit-matte\">\\[a+b=11,\\ a-b=3\\Rightarrow a=7,\\ b=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=7,\\ b=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a+b)(a-b)\\)</p><div class=\"facit-matte\">\\[33=(a+b)(a-b)\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a+b=11\\)</p><div class=\"facit-matte\">\\[33=11(a-b)\\]</div><div class=\"facit-matte\">\\[a-b=3\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(a+b=11\\) och \\(a-b=3\\)</p><div class=\"facit-matte\">\\[2a=14\\]</div><div class=\"facit-matte\">\\[a=7\\]</div><div class=\"facit-matte\">\\[b=11-7=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(a=7\\) och \\(b=4\\) uppfyller båda villkoren</p><div class=\"facit-matte\">\\[7+4=11\\]</div><div class=\"facit-matte\">\\[7^2-4^2=49-16=33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=7\\) och \\(b=4\\)</p></div>",
     "familj": "Faktorisera och lösa ekvationer med konjugatregeln",
     "formaga": [
       "problemlösning",
@@ -34125,7 +34133,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "a",
       "b"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1121",
@@ -34140,7 +34149,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "konjugat med rotuttryck",
     "t": "<p>Beräkna \\((2\\sqrt3+1)(2\\sqrt3-1)\\) exakt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln med termerna \\(2\\sqrt3\\) och 1</p><div class=\"facit-matte\">\\[(2\\sqrt3)^2-1^2\\]</div></li><li><p class=\"facit-rubrik\">\\((2\\sqrt3)^2=4\\cdot3\\)</p><div class=\"facit-matte\">\\[=4\\cdot3-1=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=2\\sqrt3\\) och \\(b=1\\)</p><div class=\"facit-matte\">\\[(2\\sqrt3+1)(2\\sqrt3-1)\\]</div><div class=\"facit-matte\">\\[=(2\\sqrt3)^2-1^2\\]</div></li><li><p class=\"facit-rubrik\">\\((2\\sqrt3)^2=2^2\\cdot(\\sqrt3)^2=4\\cdot3\\)</p><div class=\"facit-matte\">\\[=4\\cdot3-1=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
     "familj": "Utveckla och räkna med konjugatregeln",
     "formaga": [
       "procedur"
@@ -34155,7 +34164,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 11,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1122",
@@ -34170,7 +34180,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "0/1/0",
     "typ": "differens av två binomkvadrater",
     "t": "<p>Lös ekvationen \\((2x+1)^2-(x+2)^2=0\\) genom att faktorisera vänster led med konjugatregeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vänster led är \\(a^2-b^2\\) med \\(a=2x+1\\) och \\(b=x+2\\)</p><div class=\"facit-matte\">\\[\\begin{gathered}\\big((2x+1)-(x+2)\\big)\\big((2x+1)+(x+2)\\big)\\\\=0\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Förenkla varje parentes</p><div class=\"facit-matte\">\\[(x-1)(3x+3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x-1=0\\) eller \\(3x+3=0\\)</p><div class=\"facit-matte\">\\[x=1\\quad\\text{eller}\\quad x=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=-1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(A^2-B^2=(A-B)(A+B)\\) med \\(A=2x+1\\) och \\(B=x+2\\)</p><p>Räkna ut skillnaden och summan av \\(A\\) och \\(B\\):</p><div class=\"facit-matte\">\\[(2x+1)-(x+2)=x-1\\]</div><div class=\"facit-matte\">\\[(2x+1)+(x+2)=3x+3\\]</div></li><li><p class=\"facit-rubrik\">Ekvationen blir en produkt som är noll</p><div class=\"facit-matte\">\\[(x-1)(3x+3)=0\\]</div></li><li><p class=\"facit-rubrik\">Nollproduktmetoden: \\(x-1=0\\) eller \\(3x+3=0\\)</p><div class=\"facit-matte\">\\[x=1\\]</div><div class=\"facit-matte\">\\[3x=-3\\]</div><div class=\"facit-matte\">\\[x=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=1\\) och \\(x=-1\\)</p><div class=\"facit-matte\">\\[3^2-3^2=0\\]</div><div class=\"facit-matte\">\\[(-1)^2-1^2=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) eller \\(x=-1\\)</p></div>",
     "familj": "Faktorisera och lösa ekvationer med konjugatregeln",
     "formaga": [
       "procedur"
@@ -34181,7 +34191,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "ledtrad": "<p>Se \\(2x+1\\) som a och \\(x+2\\) som b i \\(a^2-b^2\\).</p>",
+    "ledtrad": "<p>Se \\(2x+1\\) och \\(x+2\\) som de två termerna i \\(A^2-B^2=(A-B)(A+B)\\).</p>",
     "svarstyp": "mängd",
     "rättSvar": [
       1,
@@ -34199,7 +34209,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1123",
@@ -48242,7 +48253,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "area av L-form",
     "t": "<p>En kvadrat med sidan 7 cm har fått ett hörn bortklippt. Hörnet var en kvadrat med sidan 3 cm.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"348\" height=\"314\" viewBox=\"0 0 348 314\" role=\"img\" aria-label=\"En kvadrat med sidan 7 cm där en kvadrat med sidan 3 cm har klippts bort i ett hörn. Den blå L-formen är kvar.\"><title>En kvadrat med sidan 7 cm där en kvadrat med sidan 3 cm har klippts bort i ett hörn. Den blå L-formen är kvar.</title><rect x=\"1\" y=\"1\" width=\"346\" height=\"312\" rx=\"10\" fill=\"#fff\" stroke=\"#dce4ed\"/><polygon points=\"50,40 288,40 288,176 186,176 186,278 50,278\" fill=\"#d9ecf2\" stroke=\"#216d87\" stroke-width=\"2\"/><rect x=\"186\" y=\"176\" width=\"102\" height=\"102\" fill=\"none\" stroke=\"#5b6773\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/><text x=\"169.0\" y=\"28.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"middle\" fill=\"#216d87\" font-weight=\"bold\">7 cm</text><text x=\"40.0\" y=\"159.0\" font-family=\"Arial,sans-serif\" font-size=\"15\" text-anchor=\"end\" fill=\"#216d87\" font-weight=\"bold\">7 cm</text><text x=\"237.0\" y=\"298.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"middle\" fill=\"#5b6773\">3 cm</text><text x=\"296.0\" y=\"232.0\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" fill=\"#5b6773\">3 cm</text></svg></span><p>Beräkna arean av den blå delen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hela kvadraten minus den bortklippta kvadraten</p><div class=\"facit-matte\">\\[7^2-3^2=49-9=40\\]</div></li><li><p class=\"facit-rubrik\">Samma sak med konjugatregeln</p><p>Det är samma sak som \\((7+3)(7-3)=10\\cdot4=40\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 cm²</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den blå delen är hela kvadraten minus den bortklippta kvadraten</p><div class=\"facit-matte\">\\[7^2-3^2=49-9=40\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) ger samma resultat</p><div class=\"facit-matte\">\\[7^2-3^2=(7-3)(7+3)\\]</div><div class=\"facit-matte\">\\[=4\\cdot10=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40 cm²</p></div>",
     "familj": "Utveckla och räkna med konjugatregeln",
     "formaga": [
       "procedur",
@@ -48254,12 +48265,13 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Hela kvadraten minus den bortklippta kvadraten.</p>",
+    "ledtrad": "<p>Hela kvadraten minus den bortklippta kvadraten. Vilka sidor har de två kvadraterna?</p>",
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 40,
     "tolerans": 0,
-    "svarEnhet": "cm²"
+    "svarEnhet": "cm²",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1216",
@@ -48274,7 +48286,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "välj rätt produkt",
     "t": "<p>Vilket uttryck är lika med \\((x+6)(x-6)\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln med termerna x och 6</p><div class=\"facit-matte\">\\[(x+6)(x-6)=x^2-6^2=x^2-36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-36\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=x\\) och \\(b=6\\)</p><div class=\"facit-matte\">\\[(x+6)(x-6)=x^2-6^2\\]</div><div class=\"facit-matte\">\\[=x^2-36\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\)-termerna tar ut varandra</p><div class=\"facit-matte\">\\[(x+6)(x-6)\\]</div><div class=\"facit-matte\">\\[=x^2-6x+6x-36\\]</div><p>Därför har svaret ingen \\(x\\)-term, och 6 ska kvadreras.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^2-36\\)</p></div>",
     "familj": "Utveckla och räkna med konjugatregeln",
     "formaga": [
       "begrepp"
@@ -48309,7 +48321,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
         "ratt": false,
         "kommentar": "6 ska kvadreras."
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1217",
@@ -48324,7 +48337,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "saknat tal i konjugatparet",
     "t": "<p>Vilket tal ska stå i båda rutorna? \\[(x+\\square)(x-\\square)=x^2-49\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x^2-49=x^2-\\square^2\\), så rutan ska vara ett tal vars kvadrat är 49</p><div class=\"facit-matte\">\\[7^2=49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\): rutan är \\(b\\), och \\(b^2=49\\)</p><div class=\"facit-matte\">\\[x^2-\\square^2=x^2-49\\]</div><div class=\"facit-matte\">\\[7^2=49\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(b=7\\) som kontroll</p><div class=\"facit-matte\">\\[(x+7)(x-7)=x^2-49\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Faktorisera och lösa ekvationer med konjugatregeln",
     "formaga": [
       "begrepp"
@@ -48339,7 +48352,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 7,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1218",
@@ -48354,7 +48368,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "faktorisera x² − 1",
     "t": "<p>Faktorisera \\(x^2-1\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1 som \\(1^2\\)</p><div class=\"facit-matte\">\\[x^2-1=x^2-1^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges</p><div class=\"facit-matte\">\\[=(x-1)(x+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-1)(x+1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1 som kvadraten \\(1^2\\)</p><div class=\"facit-matte\">\\[x^2-1=x^2-1^2\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln baklänges: \\(a^2-b^2=(a-b)(a+b)\\) med \\(a=x\\) och \\(b=1\\)</p><div class=\"facit-matte\">\\[=(x-1)(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera ihop faktorerna</p><div class=\"facit-matte\">\\[(x-1)(x+1)\\]</div><div class=\"facit-matte\">\\[=x^2+x-x-1=x^2-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((x-1)(x+1)\\)</p></div>",
     "familj": "Faktorisera och lösa ekvationer med konjugatregeln",
     "formaga": [
       "procedur"
@@ -48369,7 +48383,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "uttryck",
     "svarFormat": "faktoriserat",
     "rättSvar": "(x-1)(x+1)",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1219",
@@ -48384,7 +48399,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "decimaltal nära 1",
     "t": "<p>Beräkna \\(1{,}1\\cdot0{,}9\\) med hjälp av konjugatregeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda talen ligger 0,1 från 1</p><div class=\"facit-matte\">\\[1{,}1\\cdot0{,}9=(1+0{,}1)(1-0{,}1)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(1^2-0{,}1^2\\)</p><div class=\"facit-matte\">\\[=1-0{,}01=0{,}99\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,99</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1,1 och 0,9 ligger 0,1 från 1 åt var sitt håll</p><div class=\"facit-matte\">\\[1{,}1\\cdot0{,}9=(1+0{,}1)(1-0{,}1)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=1\\) och \\(b=0{,}1\\)</p><div class=\"facit-matte\">\\[=1^2-0{,}1^2\\]</div></li><li><p class=\"facit-rubrik\">\\(0{,}1^2=0{,}01\\)</p><div class=\"facit-matte\">\\[=1-0{,}01=0{,}99\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,99</p></div>",
     "familj": "Utveckla och räkna med konjugatregeln",
     "formaga": [
       "procedur",
@@ -48400,7 +48415,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": 0.99,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1220",
@@ -48415,7 +48431,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "konjugat med två variabler",
     "t": "<p>Förenkla \\((3a+2b)(3a-2b)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln med termerna \\(3a\\) och \\(2b\\)</p><div class=\"facit-matte\">\\[(3a)^2-(2b)^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera båda termerna</p><div class=\"facit-matte\">\\[=9a^2-4b^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9a^2-4b^2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((A+B)(A-B)=A^2-B^2\\) med \\(A=3a\\) och \\(B=2b\\)</p><div class=\"facit-matte\">\\[(3a+2b)(3a-2b)\\]</div><div class=\"facit-matte\">\\[=(3a)^2-(2b)^2\\]</div></li><li><p class=\"facit-rubrik\">Kvadrera både talet och variabeln i varje term</p><div class=\"facit-matte\">\\[(3a)^2=9a^2\\]</div><div class=\"facit-matte\">\\[(2b)^2=4b^2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9a^2-4b^2\\)</p></div>",
     "familj": "Utveckla och räkna med konjugatregeln",
     "formaga": [
       "procedur"
@@ -48426,11 +48442,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "självrättning": true,
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "ledtrad": "<p>Kvadrera båda termerna.</p>",
+    "ledtrad": "<p>Termerna är \\(3a\\) och \\(2b\\). Kvadrera båda, och tänk på att både talet och variabeln ska kvadreras.</p>",
     "svarstyp": "uttryck",
     "svarFormat": "förenklat_polynom",
     "rättSvar": "9a^2-4b^2",
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1221",
@@ -48445,7 +48462,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "skillnad mellan två konjugatprodukter",
     "t": "<p>Förenkla \\((x+5)(x-5)-(x+3)(x-3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Använd konjugatregeln på båda produkterna</p><div class=\"facit-matte\">\\[(x^2-25)-(x^2-9)\\]</div></li><li><p class=\"facit-rubrik\">Ta bort parenteserna; \\(x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[=-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-16\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) på den första produkten</p><div class=\"facit-matte\">\\[(x+5)(x-5)=x^2-25\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) på den andra produkten</p><div class=\"facit-matte\">\\[(x+3)(x-3)=x^2-9\\]</div></li><li><p class=\"facit-rubrik\">Minustecknet byter tecken på båda termerna i den andra; \\(x^2\\) tar ut varandra</p><div class=\"facit-matte\">\\[x^2-25-(x^2-9)\\]</div><div class=\"facit-matte\">\\[=x^2-25-x^2+9=-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-16\\)</p></div>",
     "familj": "Utveckla och räkna med konjugatregeln",
     "formaga": [
       "procedur"
@@ -48460,7 +48477,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarstyp": "numeriskt",
     "svarFormat": "numeriskt",
     "rättSvar": -16,
-    "tolerans": 0
+    "tolerans": 0,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1222",
@@ -48475,7 +48493,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "poang": "1/0/0",
     "typ": "ekvation med konjugatprodukt",
     "t": "<p>Lös ekvationen \\((x+4)(x-4)=9\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förenkla vänster led med konjugatregeln</p><div class=\"facit-matte\">\\[x^2-16=9\\]</div></li><li><p class=\"facit-rubrik\">Addera 16 och dra roten ur; båda tecknen ger lösningar</p><div class=\"facit-matte\">\\[x^2=25\\Rightarrow x=\\pm5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=\\pm5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konjugatregeln: \\((a+b)(a-b)=a^2-b^2\\) med \\(a=x\\) och \\(b=4\\)</p><div class=\"facit-matte\">\\[(x+4)(x-4)=x^2-16\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(x^2-16=9\\)</p><div class=\"facit-matte\">\\[x^2=25\\]</div><div class=\"facit-matte\">\\[x=5\\text{ eller }x=-5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(x=5\\) och \\(x=-5\\)</p><div class=\"facit-matte\">\\[(5+4)(5-4)=9\\cdot1=9\\]</div><div class=\"facit-matte\">\\[(-5+4)(-5-4)\\]</div><div class=\"facit-matte\">\\[=(-1)\\cdot(-9)=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-5\\) eller \\(x=5\\)</p></div>",
     "familj": "Faktorisera och lösa ekvationer med konjugatregeln",
     "formaga": [
       "procedur"
@@ -48504,7 +48522,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEtiketter": [
       "lösning",
       "lösning"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1223",

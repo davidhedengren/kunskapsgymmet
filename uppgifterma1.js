@@ -63568,7 +63568,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En mängd beskrivs av \\(f(t)=120\\cdot1{,}08^t\\). Hur mycket ökar mängden från \\(t=0\\) till \\(t=1\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(f(0)=120\\) och \\(f(1)=120\\cdot1{,}08=129{,}6\\).</p></li><li><div class=\"facit-berakning\"><p>Ökningen är</p><div class=\"facit-matte\">\\[129{,}6-120=9{,}6\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,6.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mängden från början är startvärdet</p><div class=\"facit-matte\">\\[f(0)=120\\]</div></li><li><p class=\"facit-rubrik\">Efter ett steg multipliceras mängden med 1,08</p><div class=\"facit-matte\">\\[f(1)=120\\cdot1{,}08=129{,}6\\]</div></li><li><p class=\"facit-rubrik\">Ökningen är skillnaden</p><div class=\"facit-matte\">\\[129{,}6-120=9{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9,6</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -63580,13 +63580,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Beräkna värdet vid t=0 och t=1 och ta differensen. Frågan gäller den absoluta ökningen, inte procenttalet.</p>",
+    "ledtrad": "<p>Räkna ut \\(f(0)\\) och \\(f(1)\\) och ta skillnaden. Frågan gäller hur mycket mängden ökar, inte hur många procent.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.402",
@@ -63600,7 +63601,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken förändringsfaktor motsvarar en ökning med 8 % per tidsenhet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En ökning med 8 % betyder att 100 % + 8 % = 108 % av föregående värde återstår.</p></li><li><div class=\"facit-matte\">\\[108\\%=1{,}08\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,08.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 8 % ger 108 % av föregående värde</p><div class=\"facit-matte\">\\[100\\ \\%+8\\ \\%=108\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Skriv 108 % som decimaltal</p><div class=\"facit-matte\">\\[108\\ \\%=1{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,08</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -63618,7 +63619,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.403",
@@ -63632,7 +63634,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken förändringsfaktor motsvarar en minskning med 8 % per tidsenhet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter en minskning med 8 % återstår 92 % av det föregående värdet.</p></li><li><div class=\"facit-matte\">\\[92\\%=0{,}92\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,92.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Efter en minskning med 8 % finns 92 % kvar</p><div class=\"facit-matte\">\\[100\\ \\%-8\\ \\%=92\\ \\%\\]</div></li><li><p class=\"facit-rubrik\">Skriv 92 % som decimaltal</p><div class=\"facit-matte\">\\[92\\ \\%=0{,}92\\]</div><p>Faktorn är mindre än 1 eftersom värdet minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,92</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -63650,7 +63652,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.404",
@@ -63664,7 +63667,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken funktion beskriver ett startvärde 300 som ökar med 5 % per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid procentuell förändring upprepas multiplikation med förändringsfaktorn 1,05.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(300\\cdot1{,}05^t\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet 300 står framför och faktorn 1,05 upphöjs till \\(t\\)</p><div class=\"facit-matte\">\\[300\\cdot1{,}05^t\\]</div><p>Varje år multipliceras värdet med 1,05, och efter \\(t\\) år har det gjorts \\(t\\) gånger.</p></li><li><p class=\"facit-rubrik\">Därför fungerar inte de andra</p><p>\\(300+1{,}05t\\) ökar bara med 1,05 per år, \\(300\\cdot0{,}95^t\\) minskar med 5 % per år, och i \\(1{,}05\\cdot300^t\\) har startvärdet och faktorn bytt plats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(300\\cdot1{,}05^t\\)</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -63682,7 +63685,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
     ],
-    "alternativ": [{"txt": "\\(300+1{,}05t\\)", "ratt": false, "kommentar": "Faktorn 1,05 ska upphöjas till t, inte multipliceras med t."}, {"txt": "\\(300\\cdot0{,}95^t\\)", "ratt": false, "kommentar": "Faktorn 0,95 betyder en minskning med 5 %."}, {"txt": "\\(1{,}05\\cdot300^t\\)", "ratt": false, "kommentar": "300 är startvärdet och ska stå framför. Det är 1,05 som upphöjs till t."}, {"txt": "\\(300\\cdot1{,}05^t\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(300+1{,}05t\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 1,05 ska upphöjas till t, inte multipliceras med t."
+      },
+      {
+        "txt": "\\(300\\cdot0{,}95^t\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 0,95 betyder en minskning med 5 %."
+      },
+      {
+        "txt": "\\(1{,}05\\cdot300^t\\)",
+        "ratt": false,
+        "kommentar": "300 är startvärdet och ska stå framför. Det är 1,05 som upphöjs till t."
+      },
+      {
+        "txt": "\\(300\\cdot1{,}05^t\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.405",
@@ -63695,7 +63719,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett värde är 200 från början och ökar med 10 % per år. Bestäm värdet efter 3 år.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialfunktion: \\(y=C\\cdot a^x\\), där \\(C\\) är startvärdet och \\(a\\) förändringsfaktorn</p><div class=\"facit-matte\">\\[200\\cdot1{,}10^3=266{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 266,2</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet 200 multipliceras med 1,10 en gång per år</p><div class=\"facit-matte\">\\[200\\cdot1{,}10^3\\]</div></li><li><p class=\"facit-rubrik\">Räkna potensen först</p><div class=\"facit-matte\">\\[1{,}10^3=1{,}331\\]</div><div class=\"facit-matte\">\\[200\\cdot1{,}331=266{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 266,2</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -63713,7 +63737,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.406",
@@ -63726,7 +63751,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En exponentialfunktion har formen \\(f(x)=C\\cdot a^x\\). Det gäller att \\(f(0)=50\\) och \\(f(2)=72\\). Bestäm förändringsfaktorn \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Från \\(f(0)=50\\) fås \\(C=50\\).</p></li><li><div class=\"facit-berakning\"><p>Sedan</p><div class=\"facit-matte\">\\[50a^2=72\\Rightarrow a^2=1{,}44\\Rightarrow a=1{,}20\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,20.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)\\) är startvärdet \\(C\\)</p><div class=\"facit-matte\">\\[C=50\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(f(2)=72\\)</p><div class=\"facit-matte\">\\[50\\cdot a^2=72\\]</div><div class=\"facit-matte\">\\[a^2=\\dfrac{72}{50}=1{,}44\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorn är positiv</p><div class=\"facit-matte\">\\[a=\\sqrt{1{,}44}=1{,}20\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[50\\cdot1{,}20^2=50\\cdot1{,}44=72\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1{,}20\\)</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -63738,13 +63763,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Eftersom \\(f(0)=C\\) får du först C=50. Använd sedan \\(f(2)=72\\) för att lösa \\(50a^2=72\\).</p>",
+    "ledtrad": "<p>Vad är \\(f(0)\\) i \\(C\\cdot a^x\\)? Använd sedan \\(f(2)=72\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.407",
@@ -63922,7 +63948,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En exponentialfunktion är \\(f(x)=250\\cdot1{,}08^x\\). Med hur många procent förändras funktionsvärdet när \\(x\\) ökar med <strong>2</strong>?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Två x-steg innebär att förändringsfaktorn 1,08 används två gånger:</p><div class=\"facit-matte\">\\[1{,}08^2=1{,}1664\\].</div></div></li><li><div class=\"facit-berakning\"><p>Det motsvarar en ökning med</p><div class=\"facit-matte\">\\[0{,}1664=16{,}64\\%\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,64 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">När \\(x\\) ökar med 2 används faktorn 1,08 två gånger</p><div class=\"facit-matte\">\\[1{,}08^2=1{,}1664\\]</div><p>Startvärdet 250 påverkar inte den procentuella förändringen.</p></li><li><p class=\"facit-rubrik\">Jämför med 1</p><div class=\"facit-matte\">\\[1{,}1664=1+0{,}1664\\]</div><p>0,1664 = 16,64 %. Det är mer än 2 · 8 % = 16 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 16,64 %</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -63935,13 +63961,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>När x ökar med 2 används förändringsfaktorn två gånger. Beräkna därför \\(1{,}08^2\\) och jämför resultatet med 1.</p>",
+    "ledtrad": "<p>När \\(x\\) ökar med 2 används förändringsfaktorn två gånger. Beräkna därför \\(1{,}08^2\\) och jämför resultatet med 1.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.412",
@@ -63955,7 +63982,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En mängd beskrivs av \\(g(x)=1200\\cdot0{,}92^x\\). Hur stor andel av startvärdet, i procent, återstår efter två steg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialfunktion: \\(y=C\\cdot a^x\\), där \\(C\\) är startvärdet och \\(a\\) förändringsfaktorn</p><div class=\"facit-matte\">\\[0{,}92^2=0{,}8464=84{,}64\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 84,64 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två steg betyder att faktorn 0,92 används två gånger</p><div class=\"facit-matte\">\\[0{,}92^2=0{,}8464\\]</div><p>Startvärdet 1 200 behövs inte, eftersom frågan gäller andelen.</p></li><li><p class=\"facit-rubrik\">Skriv andelen i procent</p><div class=\"facit-matte\">\\[0{,}8464=84{,}64\\ \\%\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 84,64 %</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -63974,7 +64001,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.413",
@@ -64100,7 +64128,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>En exponentialfunktion ges av \\(f(x)=3\\cdot1{,}2^x\\).</p><p>Beräkna \\(f(4)\\).</p>",
     "kgInstruktion": "Avrunda till tre decimaler.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialfunktion: \\(y=C\\cdot a^x\\), där \\(C\\) är startvärdet och \\(a\\) förändringsfaktorn</p><div class=\"facit-matte\">\\[f(4)=3\\cdot1{,}2^4\\approx6{,}221\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,221</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[f(4)=3\\cdot1{,}2^4\\]</div></li><li><p class=\"facit-rubrik\">Potensen räknas före multiplikationen</p><div class=\"facit-matte\">\\[1{,}2^4=2{,}0736\\]</div><div class=\"facit-matte\">\\[3\\cdot2{,}0736\\approx6{,}221\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,221</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -64112,13 +64140,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt x=4 i uttrycket. Potensen \\(1{,}2^4\\) ska beräknas före multiplikationen med 3.</p>",
+    "ledtrad": "<p>Sätt \\(x=4\\) i uttrycket. Potensen \\(1{,}2^4\\) ska beräknas före multiplikationen med 3.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.418",
@@ -64131,7 +64160,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En exponentialfunktion ges av \\(f(x)=80\\cdot0{,}85^x\\).</p><p>Beräkna \\(f(3)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialfunktion: \\(y=C\\cdot a^x\\), där \\(C\\) är startvärdet och \\(a\\) förändringsfaktorn</p><div class=\"facit-matte\">\\[f(3)=80\\cdot0{,}85^3\\approx49{,}13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,13</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\)</p><div class=\"facit-matte\">\\[f(3)=80\\cdot0{,}85^3\\]</div></li><li><p class=\"facit-rubrik\">Potensen räknas först</p><div class=\"facit-matte\">\\[0{,}85^3=0{,}614125\\]</div><div class=\"facit-matte\">\\[80\\cdot0{,}614125\\approx49{,}13\\]</div></li><li><p class=\"facit-rubrik\">Rimligt</p><p>Faktorn 0,85 är mindre än 1, så värdet ska bli mindre än startvärdet 80.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 49,13</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -64143,13 +64172,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt x=3. Eftersom faktorn är mindre än 1 bör svaret bli mindre än startvärdet 80.</p>",
+    "ledtrad": "<p>Sätt \\(x=3\\). Eftersom faktorn är mindre än 1 bör svaret bli mindre än startvärdet 80.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.419",
@@ -64162,7 +64192,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En exponentialfunktion har formen \\(f(x)=5\\cdot b^x\\) och \\(f(2)=20\\).</p><p>Bestäm förändringsfaktorn \\(b\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt in \\(x=2\\): \\(5b^2=20\\).</p></li><li><div class=\"facit-berakning\"><p>Då</p><div class=\"facit-matte\">\\[b^2=4\\].</div></div></li><li><div class=\"facit-berakning\"><p>En förändringsfaktor är positiv, så</p><div class=\"facit-matte\">\\[b=2\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(f(2)=20\\)</p><div class=\"facit-matte\">\\[5\\cdot b^2=20\\]</div><div class=\"facit-matte\">\\[b^2=4\\]</div></li><li><p class=\"facit-rubrik\">En förändringsfaktor är positiv</p><div class=\"facit-matte\">\\[b=\\sqrt{4}=2\\]</div><p>Värdet fördubblas för varje steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b=2\\)</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -64174,13 +64204,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in x=2 och f(2)=20. Dividera först bort startfaktorn 5 och ta sedan den positiva kvadratroten.</p>",
+    "ledtrad": "<p>Sätt in \\(x=2\\) och \\(f(2)=20\\). Dela sedan bort 5.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.420",
@@ -64194,7 +64225,7 @@ window.BANKMA1 = [
     "poang": "0/2/0",
     "t": "<p>En exponentialfunktion har formen \\(f(x)=100\\cdot b^x\\) och \\(f(3)=64\\).</p><p>a) Bestäm förändringsfaktorn \\(b\\).<br>b) Hur stor är den procentuella förändringen per steg?</p>",
     "kgInstruktion": "Avrunda förändringsfaktorn till tre decimaler och den procentuella förändringen till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(100b^3=64\\) ger \\(b^3=0{,}64\\), så \\(b=\\sqrt[3]{0{,}64}\\approx0{,}862\\).</p></li><li><p>Faktorn ligger under 1.</p></li><li><p>Minskningen är \\((1-0{,}8618\\ldots)\\cdot100\\%\\approx13{,}8\\%\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(b\\approx0{,}862\\). b) cirka 13,8 % minskning.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) och \\(f(3)=64\\)</p><div class=\"facit-matte\">\\[100\\cdot b^3=64\\]</div><div class=\"facit-matte\">\\[b^3=0{,}64\\]</div></li><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 3 blir 0,64?</p><div class=\"facit-matte\">\\[b=\\sqrt[3]{0{,}64}\\approx0{,}862\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[100\\cdot0{,}862^3\\approx64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b\\approx0{,}862\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn är mindre än 1, så funktionen minskar</p><div class=\"facit-matte\">\\[b=\\sqrt[3]{0{,}64}\\approx0{,}8618\\]</div></li><li><p class=\"facit-rubrik\">Minskningen är det som saknas upp till 1</p><div class=\"facit-matte\">\\[1-0{,}8618=0{,}1382\\]</div><p>0,1382 ≈ 13,8 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13,8 % minskning per steg.</p></div></div></div></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -64218,7 +64249,7 @@ window.BANKMA1 = [
       "numeriskt",
       "procent"
     ],
-    "ledtrad": "<p>Lös först potensekvationen för b. För procentdelen jämför du den exakta faktorn med 1 innan du avrundar.</p>",
+    "ledtrad": "<p><strong>a)</strong> Dela med 100. Vilket tal blir 0,64 när det upphöjs till 3?</p><p><strong>b)</strong> Jämför faktorn med 1. Avrunda först när du har procenttalet.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -64233,10 +64264,10 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>En exponentialfunktion har formen \\(f(x)=100\\cdot b^x\\) och \\(f(3)=64\\).</p><p>Bestäm förändringsfaktorn \\(b\\).</p>",
         "kgInstruktion": "Avrunda till tre decimaler.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(b\\approx0{,}862\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) och \\(f(3)=64\\)</p><div class=\"facit-matte\">\\[100\\cdot b^3=64\\]</div><div class=\"facit-matte\">\\[b^3=0{,}64\\]</div></li><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 3 blir 0,64?</p><div class=\"facit-matte\">\\[b=\\sqrt[3]{0{,}64}\\approx0{,}862\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[100\\cdot0{,}862^3\\approx64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(b\\approx0{,}862\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Lös först potensekvationen för b. För procentdelen jämför du den exakta faktorn med 1 innan du avrundar.</p>",
+        "ledtrad": "<p>Dela med 100. Vilket tal blir 0,64 när det upphöjs till 3?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
@@ -64244,17 +64275,18 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>En exponentialfunktion har formen \\(f(x)=100\\cdot b^x\\) och \\(f(3)=64\\).</p><p>Hur stor är den procentuella förändringen per steg?</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>cirka 13,8 % minskning.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn är mindre än 1, så funktionen minskar</p><div class=\"facit-matte\">\\[b=\\sqrt[3]{0{,}64}\\approx0{,}8618\\]</div></li><li><p class=\"facit-rubrik\">Minskningen är det som saknas upp till 1</p><div class=\"facit-matte\">\\[1-0{,}8618=0{,}1382\\]</div><p>0,1382 ≈ 13,8 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 13,8 % minskning per steg.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Lös först potensekvationen för b. För procentdelen jämför du den exakta faktorn med 1 innan du avrundar.</p>",
+        "ledtrad": "<p>Jämför faktorn med 1. Avrunda först när du har procenttalet.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.421",
@@ -65220,7 +65252,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En modell ges av \\(N(t)=850\\cdot1{,}035^t\\), där \\(t\\) mäts i år.</p><p>Med hur många procent per år ökar \\(N\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Förändringsfaktorn är talet som upphöjs till \\(t\\).</p></li><li><p>Procentsatsen fås genom att jämföra den med 1.</p></li><li><p><strong>Steg 1:</strong> Förändringsfaktorn är \\(1{,}035\\).</p></li><li><p><strong>Steg 2:</strong> \\(1{,}035-1=0{,}035\\), alltså 3,5 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 % per år</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är talet som upphöjs till \\(t\\)</p><div class=\"facit-matte\">\\[a=1{,}035\\]</div></li><li><p class=\"facit-rubrik\">Det som ligger över 1 är ökningen</p><div class=\"facit-matte\">\\[1{,}035=1+0{,}035\\]</div><p>0,035 = 3,5 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 % per år</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -65238,7 +65270,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.450",
@@ -65252,7 +65285,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En modell ges av \\(M(t)=1200\\cdot0{,}88^t\\).</p><p>Beskriv vad basen 0,88 betyder, och ange med hur många procent värdet minskar per tidsenhet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> En förändringsfaktor mindre än 1 betyder minskning.</p></li><li><p>Faktorn talar om hur stor andel som är <em>kvar</em>, inte hur mycket som försvinner.</p></li><li><p><strong>Steg 1:</strong> Efter varje tidsenhet återstår 88 % av föregående värde.</p></li><li><p><strong>Steg 2:</strong> Minskningen är \\(1-0{,}88=0{,}12\\), alltså 12 %.</p></li><li><p><strong>Vanligt fel:</strong> Att svara 88 % — men 88 % är det som blir kvar, inte det som försvinner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En minskning med 12 % per tidsenhet.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,88 är andelen som finns kvar efter varje tidsenhet</p><p>Faktorn är mindre än 1, så värdet minskar. Efter varje tidsenhet finns 88 % av det förra värdet kvar.</p></li><li><p class=\"facit-rubrik\">Minskningen är det som saknas upp till 1</p><div class=\"facit-matte\">\\[1-0{,}88=0{,}12\\]</div><p>0,12 = 12 %. Svarar man 88 % har man angett det som blir kvar, inte det som försvinner.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En minskning med 12 % per tidsenhet.</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -65272,7 +65305,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.451",
@@ -65286,7 +65320,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett värde ökar först med 30 % och minskar sedan med 30 %.</p><p>Bestäm den totala förändringsfaktorn och den totala procentuella förändringen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Förändringar som sker efter varandra multipliceras — de adderas inte.</p></li><li><p>Därför tar +30 % och −30 % inte ut varandra.</p></li><li><p><strong>Steg 1:</strong> Faktorerna är \\(1{,}30\\) och \\(0{,}70\\).</p></li><li><div class=\"facit-berakning\"><p><strong>Steg 2:</strong></p><div class=\"facit-matte\">\\[1{,}30\\cdot0{,}70=0{,}91\\].</div></div></li><li><p><strong>Steg 3:</strong> \\(0{,}91-1=-0{,}09\\), alltså en minskning med 9 %.</p></li><li><p><strong>Förklaring:</strong> Ökningen räknas på det ursprungliga värdet, men minskningen på det förhöjda.</p></li><li><p>Minskningen blir därför större i absoluta tal, och resultatet hamnar under utgångsläget.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Faktorn är 0,91, alltså en minskning med 9 %.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökning med 30 % ger faktorn 1,30, minskning med 30 % faktorn 0,70</p><div class=\"facit-matte\">\\[1+0{,}30=1{,}30\\]</div><div class=\"facit-matte\">\\[1-0{,}30=0{,}70\\]</div></li><li><p class=\"facit-rubrik\">Förändringar efter varandra multipliceras</p><div class=\"facit-matte\">\\[1{,}30\\cdot0{,}70=0{,}91\\]</div></li><li><p class=\"facit-rubrik\">Jämför den totala faktorn med 1</p><div class=\"facit-matte\">\\[1-0{,}91=0{,}09\\]</div><p>Värdet har minskat med 9 %.</p></li><li><p class=\"facit-rubrik\">Varför tar de inte ut varandra?</p><p>Minskningen räknas på det högre värdet. Med 100 kr från början: 100 kr blir 130 kr, och 30 % av 130 kr är 39 kr, så det blir 91 kr kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Faktorn är 0,91, alltså en minskning med 9 %.</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -65304,7 +65338,7 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Omvandlas varje procentförändring till en faktor och multiplicera faktorerna. Jämför produkten med 1 — procenttalen ska inte adderas.</p>",
+    "ledtrad": "<p>Gör om varje procentförändring till en faktor och multiplicera faktorerna. Jämför produkten med 1; procenttalen ska inte adderas.</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt"
@@ -65319,7 +65353,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.452",
@@ -65332,8 +65367,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Ett kapital på 24 000 kr sätts in på ett konto med räntesatsen 2,5 % per år.</p><p>Hur mycket finns på kontot efter 8 år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Ränta läggs på det belopp som finns just då, vilket ger en exponentiell modell med startvärde och förändringsfaktor.</p></li><li><p><strong>Steg 1:</strong> Förändringsfaktorn är \\(1{,}025\\).</p></li><li><div class=\"facit-berakning\"><p><strong>Steg 2:</strong></p><div class=\"facit-matte\">\\[K(8)=24\\,000\\cdot1{,}025^8\\].</div></div></li><li><p><strong>Steg 3:</strong> \\(1{,}025^8\\approx1{,}2184\\), så \\(K(8)\\approx29\\,242\\) kr.</p></li><li><p><strong>Rimlighet:</strong> Enkel ränta hade gett \\(24\\,000\\cdot0{,}025\\cdot8=4\\,800\\) kr i ränta.</p></li><li><p>Att svaret ligger något över detta är väntat, eftersom räntan räknas även på tidigare räntor.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 29 242 kr</p></div>",
+    "t": "<p>Ett kapital på 24 000 kr sätts in på ett konto med räntesatsen 2,5 % per år.</p><p>Hur mycket finns på kontot efter 8 år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räntan 2,5 % ger förändringsfaktorn 1,025</p><div class=\"facit-matte\">\\[1+0{,}025=1{,}025\\]</div></li><li><p class=\"facit-rubrik\">Räntan läggs till varje år i 8 år</p><div class=\"facit-matte\">\\[K=24\\,000\\cdot1{,}025^8\\]</div><div class=\"facit-matte\">\\[K\\approx24\\,000\\cdot1{,}2184\\]</div><div class=\"facit-matte\">\\[K\\approx29\\,242\\]</div></li><li><p class=\"facit-rubrik\">Rimligt: lite mer än utan ränta på ränta</p><div class=\"facit-matte\">\\[24\\,000\\cdot0{,}025\\cdot8=4\\,800\\]</div><p>Utan ränta på räntan hade räntan blivit 4 800 kr. Nu blir den 5 242 kr, eftersom också tidigare års ränta ger ränta.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 29 242 kr</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -65351,7 +65386,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.453",
@@ -65364,8 +65400,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>En bakteriekultur innehåller 400 celler vid \\(t=0\\) och 2 500 celler vid \\(t=4\\) timmar. Tillväxten antas vara exponentiell.</p><p>Bestäm förändringsfaktorn per timme med tre decimaler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> Modellen är</p><div class=\"facit-matte\">\\[N(t)=C\\cdot a^t\\].</div></div></li><li><p>Startvärdet ger \\(C\\) direkt, och den andra mätpunkten ger en potensekvation för \\(a\\).</p></li><li><p><strong>Steg 1:</strong> \\(C=400\\), så \\(N(t)=400a^t\\).</p></li><li><p><strong>Steg 2:</strong> \\(400a^4=2500\\) ger \\(a^4=6{,}25\\).</p></li><li><div class=\"facit-berakning\"><p><strong>Steg 3:</strong></p><div class=\"facit-matte\">\\[a=\\sqrt[4]{6{,}25}=6{,}25^{0{,}25}\\approx1{,}581\\].</div></div></li><li><p><strong>Kontroll:</strong> \\(400\\cdot1{,}581^4\\approx2\\,500\\).</p></li><li><p>Stämmer.</p></li><li><p>Tillväxten är alltså cirka 58 % per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx1{,}581\\)</p></div>",
+    "t": "<p>En bakteriekultur innehåller 400 celler vid \\(t=0\\) och 2 500 celler vid \\(t=4\\) timmar. Tillväxten antas vara exponentiell.</p><p>Bestäm förändringsfaktorn per timme.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet 400 och okänd faktor \\(a\\) per timme</p><div class=\"facit-matte\">\\[N(t)=400\\cdot a^t\\]</div></li><li><p class=\"facit-rubrik\">Efter 4 timmar finns 2 500 celler</p><div class=\"facit-matte\">\\[400\\cdot a^4=2\\,500\\]</div><div class=\"facit-matte\">\\[a^4=6{,}25\\]</div></li><li><p class=\"facit-rubrik\">\\(a^4\\) är \\(a^2\\) i kvadrat, så dra roten ur två gånger</p><div class=\"facit-matte\">\\[a^2=\\sqrt{6{,}25}=2{,}5\\]</div><div class=\"facit-matte\">\\[a=\\sqrt{2{,}5}\\approx1{,}581\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[400\\cdot1{,}581^4\\approx2\\,500\\]</div><p>Antalet ökar alltså med cirka 58 % per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a\\approx1{,}581\\)</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -65376,14 +65412,16 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Skriv \\(400a^4=2500\\). Dividera bort 400 och ta sedan fjärde roten; avrunda först efter att du fått fram a.</p>",
+    "ledtrad": "<p>Skriv en ekvation med \\(a^4\\). Tänk på att \\(a^4=(a^2)^2\\).</p>",
     "svarFormat": "numeriskt",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "kgInstruktion": "Avrunda till tre decimaler.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.454",
@@ -67864,8 +67902,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Värdet av en tavla är \\(V(t)=20\\,000\\cdot1{,}06^t\\) kr efter t år. Med hur många procent ökar värdet per år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(a=1+\\text{ökning}\\) eller \\(a=1-\\text{minskning}\\) i decimalform</p><div class=\"facit-matte\">\\[1{,}06=1+0{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 %</p></div>",
+    "t": "<p>Värdet av en tavla är \\(V(t)=20\\,000\\cdot1{,}06^t\\) kr efter \\(t\\) år. Med hur många procent ökar värdet per år?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,06 betyder 106 % av förra årets värde</p><div class=\"facit-matte\">\\[1{,}06=1+0{,}06\\]</div><p>Värdet ökar med 0,06 = 6 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6 %</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -67877,13 +67915,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>I y = C · aˣ är C startvärdet och a förändringsfaktorn.</p>",
+    "ledtrad": "<p>Vilket tal står under exponenten? Hur mycket större än 1 är det?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.521",
@@ -67896,8 +67935,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Mängden av ett läkemedel i kroppen är \\(M(t)=400\\cdot0{,}85^t\\) mg efter t timmar. Med hur många procent minskar mängden per timme?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringsfaktorn 0,85 betyder att 85 % finns kvar, alltså en minskning med 15 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>15 %</strong></p></div></div>",
+    "t": "<p>Mängden av ett läkemedel i kroppen är \\(M(t)=400\\cdot0{,}85^t\\) mg efter \\(t\\) timmar. Med hur många procent minskar mängden per timme?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 0,85 betyder att 85 % finns kvar efter en timme</p><div class=\"facit-matte\">\\[1-0{,}85=0{,}15\\]</div><p>Det som försvinner varje timme är 0,15 = 15 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 15 %</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -67909,13 +67948,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "procent",
-    "ledtrad": "<p>I y = C · aˣ är C startvärdet och a förändringsfaktorn.</p>",
+    "ledtrad": "<p>Hur stor del av läkemedlet finns kvar efter en timme? Hur mycket har då försvunnit?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.522",
@@ -67928,8 +67968,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En population beskrivs av \\(P(t)=3\\,500\\cdot1{,}02^t\\). Hur stor är populationen när t = 0?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet är funktionens värde när x = 0</p><div class=\"facit-matte\">\\[P(0)=3\\,500\\cdot1{,}02^0=3\\,500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 500</p></div>",
+    "t": "<p>En population beskrivs av \\(P(t)=3\\,500\\cdot1{,}02^t\\). Hur stor är populationen när \\(t=0\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[P(0)=3\\,500\\cdot1{,}02^0\\]</div><div class=\"facit-matte\">\\[P(0)=3\\,500\\cdot1=3\\,500\\]</div><p>3 500 är startvärdet, populationen från början.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 500</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -67941,13 +67981,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>I y = C · aˣ är C startvärdet och a förändringsfaktorn.</p>",
+    "ledtrad": "<p>Vad blir \\(1{,}02^0\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.523",
@@ -67960,8 +68001,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett sparkonto växer enligt \\(y=5\\,000\\cdot1{,}04^x\\). Beräkna y när x = 3.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialfunktion: \\(y=C\\cdot a^x\\), där \\(C\\) är startvärdet och \\(a\\) förändringsfaktorn</p><div class=\"facit-matte\">\\[y=5\\,000\\cdot1{,}04^3\\approx5\\,624\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 624</p></div>",
+    "t": "<p>Ett sparkonto växer enligt \\(y=5\\,000\\cdot1{,}04^x\\). Beräkna \\(y\\) när \\(x=3\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\): kontot växer med 4 % tre gånger</p><div class=\"facit-matte\">\\[y=5\\,000\\cdot1{,}04^3\\]</div></li><li><p class=\"facit-rubrik\">Räkna potensen först</p><div class=\"facit-matte\">\\[1{,}04^3=1{,}124864\\]</div><div class=\"facit-matte\">\\[5\\,000\\cdot1{,}124864\\approx5\\,624\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5 624</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -67973,13 +68014,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>I y = C · aˣ är C startvärdet och a förändringsfaktorn.</p>",
+    "ledtrad": "<p>Räkna ut \\(1{,}04^3\\) först och multiplicera sedan med 5 000.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.524",
@@ -67993,7 +68035,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En bils värde är \\(V(t)=180\\,000\\cdot0{,}8^t\\) kr. Beräkna värdet efter 2 år.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialfunktion: \\(y=C\\cdot a^x\\), där \\(C\\) är startvärdet och \\(a\\) förändringsfaktorn</p><div class=\"facit-matte\">\\[V(2)=180\\,000\\cdot0{,}8^2=180\\,000\\cdot0{,}64=115\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 115 200 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två år ger två minskningar med faktorn 0,8</p><div class=\"facit-matte\">\\[V(2)=180\\,000\\cdot0{,}8^2\\]</div></li><li><p class=\"facit-rubrik\">Räkna potensen först</p><div class=\"facit-matte\">\\[0{,}8^2=0{,}64\\]</div><div class=\"facit-matte\">\\[180\\,000\\cdot0{,}64=115\\,200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 115 200 kr</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -68005,13 +68047,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>I y = C · aˣ är C startvärdet och a förändringsfaktorn.</p>",
+    "ledtrad": "<p>Vad blir \\(0{,}8^2\\)? Multiplicera sedan med bilens värde från början.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.525",
@@ -68024,8 +68067,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En stad har 40 000 invånare och ökar med 3 % per år. Vilken förändringsfaktor ska användas i en exponentialfunktion för invånarantalet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(a=1+\\text{ökning}\\) eller \\(a=1-\\text{minskning}\\) i decimalform</p><div class=\"facit-matte\">\\[1+0{,}03=1{,}03\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,03</p></div>",
+    "t": "<p>En stad har 40 000 invånare och ökar med 3 % per år. Vilken förändringsfaktor ska användas i en exponentialfunktion för invånarantalet?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 3 % ger 103 % av förra årets invånarantal</p><div class=\"facit-matte\">\\[1+0{,}03=1{,}03\\]</div><p>Invånarantalet 40 000 är startvärdet och påverkar inte faktorn.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,03</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -68037,13 +68080,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>I y = C · aˣ är C startvärdet och a förändringsfaktorn.</p>",
+    "ledtrad": "<p>Hur många procent av förra årets invånarantal bor i staden året efter? Skriv det som decimaltal.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.547",
@@ -68056,8 +68100,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Två bakteriekulturer odlas. Kultur A har 500 bakterier från början och fördubblas var tredje timme. Kultur B har 4 000 bakterier från början och ökar med 20 % per timme.</p><p>Efter hur lång tid har kulturerna lika många bakterier? Lös grafiskt eller med prövning och svara i timmar med en decimal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kultur A ökar med faktorn \\(2^{1/3}\\approx1{,}26\\) per timme, alltså cirka 26 % per timme.</p></li><li><p>Den ökar snabbare än B och kommer därför ikapp.</p></li><li><p>\\[A(t)=500\\cdot2^{t/3},\\qquad B(t)=4000\\cdot1{,}2^t.\\]</p></li><li><p>Rita båda graferna och bestäm skärningspunkten, eller pröva:</p></li></ol><ul><li>\\(t=40\\): \\(A\\approx5{,}2\\cdot10^6\\), \\(B\\approx5{,}9\\cdot10^6\\). B är fortfarande större.</li><li>\\(t=43\\): \\(A\\approx10{,}3\\cdot10^6\\), \\(B\\approx10{,}2\\cdot10^6\\). A har gått förbi.</li></ul><ol class=\"facit-steglista\" role=\"list\"><li><p>Finare prövning ger skärningen vid \\(t\\approx42{,}7\\) h.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> efter cirka 42,7 timmar</p></div>",
+    "t": "<p>Två bakteriekulturer odlas. Kultur A har 500 bakterier från början och fördubblas var tredje timme. Kultur B har 4 000 bakterier från början och ökar med 20 % per timme.</p><p>Efter hur lång tid har kulturerna lika många bakterier? Lös grafiskt eller med prövning.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför tre timmar i taget</p><p>Under tre timmar fördubblas kultur A. Kultur B multipliceras med</p><div class=\"facit-matte\">\\[1{,}2^3=1{,}728\\]</div><p>A växer alltså snabbare och kommer till slut ikapp B, trots att B har fler bakterier från början.</p></li><li><p class=\"facit-rubrik\">En formel för varje kultur</p><p>A fördubblas en gång var tredje timme, alltså \\(\\dfrac{t}{3}\\) gånger på \\(t\\) timmar.</p><div class=\"facit-matte\">\\[A(t)=500\\cdot2^{t/3}\\]</div><div class=\"facit-matte\">\\[B(t)=4\\,000\\cdot1{,}2^t\\]</div></li><li><p class=\"facit-rubrik\">Pröva några tider</p><div class=\"facit-matte\">\\[A(42{,}6)\\approx9{,}41\\cdot10^6\\]</div><div class=\"facit-matte\">\\[B(42{,}6)\\approx9{,}44\\cdot10^6\\]</div><div class=\"facit-matte\">\\[A(42{,}7)\\approx9{,}63\\cdot10^6\\]</div><div class=\"facit-matte\">\\[B(42{,}7)\\approx9{,}62\\cdot10^6\\]</div><p>Vid 42,6 timmar har B fler bakterier och vid 42,7 timmar A. Kulturerna är lika stora vid ungefär 42,7 timmar.</p></li><li><p class=\"facit-rubrik\">Alternativ: lös grafiskt</p><p>Rita \\(y=500\\cdot2^{x/3}\\) och \\(y=4\\,000\\cdot1{,}2^x\\) i GeoGebra. Graferna skär varandra vid \\(x\\approx42{,}7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter cirka 42,7 timmar</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "formaga": [
       "modellering",
@@ -68066,14 +68110,16 @@ window.BANKMA1 = [
     "miniräknare": true,
     "geogebra": true,
     "självrättning": true,
-    "ledtrad": "<p>Skriv en exponentialfunktion för varje kultur. Hur stor är A:s förändringsfaktor per timme om den fördubblas på 3 timmar?</p>",
+    "ledtrad": "<p>Jämför tillväxten under tre timmar: A fördubblas, och B multipliceras med \\(1{,}2^3\\). Skriv sedan en formel för varje kultur.</p>",
     "spel": true,
     "traningsniva": 5,
     "arbetsinsats": 3,
     "svarstyp": "numeriskt",
     "rättSvar": 42.7,
     "tolerans": 0.2,
-    "svarEnhet": "h"
+    "svarEnhet": "h",
+    "kgInstruktion": "Svara i timmar med en decimal.",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.526",

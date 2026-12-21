@@ -37542,7 +37542,7 @@ window.BANKMATO2 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "fraga": "<p>\\(f(x)=\\ln(x^2+1)\\)</p>",
+        "fraga": "<p>\\(f(x)=\\ln(x^3+1)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[f'(x)=\\frac{(x^3+1)'}{x^3+1}=\\frac{3x^2}{x^3+1}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f'(x)=\\frac{3x^2}{x^3+1}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -37551,7 +37551,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(g(x)=\\ln(5-2x)\\)</p>",
+        "fraga": "<p>\\(g(x)=\\ln(4-3x)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(\\ln u\\right)'=\\frac{u'}{u}\\)</p><div class=\"facit-matte\">\\[g'(x)=\\frac{(4-3x)'}{4-3x}=-\\frac{3}{4-3x}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(g'(x)=-\\frac{3}{4-3x}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -37560,7 +37560,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "c",
-        "fraga": "<p>\\(h(x)=e^{x^2}\\)</p>",
+        "fraga": "<p>\\(h(x)=e^{x^3}\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kedjeregeln: \\(\\left(e^u\\right)'=e^u\\cdot u'\\)</p><div class=\"facit-matte\">\\[h'(x)=e^{x^3}\\cdot3x^2=3x^2e^{x^3}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(h'(x)=3x^2e^{x^3}\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38898,7 +38898,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "b",
-        "fraga": "<p>\\(g(x)=\\ln(x-3)\\)</p>",
+        "fraga": "<p>\\(g(x)=\\ln(x+4)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttrycket i logaritmen måste vara positivt</p><div class=\"facit-matte\">\\[x+4\\gt0\\quad\\Leftrightarrow\\quad x\\gt-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\gt-4\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",
@@ -38916,7 +38916,7 @@ window.BANKMATO2 = [
       },
       {
         "etikett": "d",
-        "fraga": "<p>\\(p(x)=\\ln(x^2-4)\\)</p>",
+        "fraga": "<p>\\(p(x)=\\ln(x^2-9)\\)</p>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Uttrycket i logaritmen måste vara positivt</p><div class=\"facit-matte\">\\[x^2-9\\gt0\\quad\\Leftrightarrow\\quad x^2\\gt9\\]</div><p>Det gäller när \\(x\\) ligger längre bort från 0 än 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\lt-3\\) eller \\(x\\gt3\\).</p></div>",
         "niva": "E",
         "poang": "1/0/0",

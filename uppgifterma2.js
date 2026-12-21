@@ -21828,7 +21828,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "addera direkt, summa och differens",
   "t": "<p>Lös systemet med additionsmetoden.</p><p>\\[\\begin{cases}x+y=10\\\\x-y=2\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Addera ekvationerna:</p></li><li><div class=\"facit-matte\">\\[2x=12\\Rightarrow x=6\\]</div></li><li><div class=\"facit-matte\">\\[6+y=10\\Rightarrow y=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6,\\ y=4\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna, så tar \\(y\\) och \\(-y\\) ut varandra</p><div class=\"facit-matte\">\\[(x+y)+(x-y)=10+2\\]</div><div class=\"facit-matte\">\\[2x=12\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=6\\) i \\(x+y=10\\)</p><div class=\"facit-matte\">\\[6+y=10\\]</div><div class=\"facit-matte\">\\[y=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\) och \\(y=4\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -21842,7 +21842,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   ],
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Vad händer med y om du adderar ekvationerna?</p>",
+  "ledtrad": "<p>Vad händer med \\(y\\) om du adderar ekvationerna?</p>",
   "svarstyp": "flera_delar",
   "rättSvar": [
     6,
@@ -21860,7 +21860,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.919",
@@ -21875,7 +21876,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "vad blir summan av ekvationerna",
   "t": "<p>Vad får du om du adderar ekvationerna i systemet?</p><p>\\[\\begin{cases}3x+y=11\\\\2x-y=4\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[(3x+2x)+(y-y)=11+4\\quad\\Rightarrow\\quad5x=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x=15\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera vänsterleden för sig och högerleden för sig</p><div class=\"facit-matte\">\\[(3x+y)+(2x-y)=11+4\\]</div></li><li><p class=\"facit-rubrik\">\\(y\\) och \\(-y\\) tar ut varandra</p><div class=\"facit-matte\">\\[5x=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x=15\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "begrepp"
@@ -21910,7 +21911,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "Högerleden ska också adderas: 11 + 4."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.920",
@@ -21925,7 +21927,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "addera och sätt in",
   "t": "<p>Vilka värden på \\(x\\) och \\(y\\) gör att båda ekvationerna stämmer?</p><p>\\[\\begin{cases}2x+y=8\\\\x-y=1\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[3x=9\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[3-y=1\\quad\\Rightarrow\\quad y=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=2\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna, så tar \\(y\\) och \\(-y\\) ut varandra</p><div class=\"facit-matte\">\\[3x=9\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(x-y=1\\)</p><div class=\"facit-matte\">\\[3-y=1\\]</div><div class=\"facit-matte\">\\[y=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(2x+y=8\\)</p><div class=\"facit-matte\">\\[2\\cdot3+2=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) och \\(y=2\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -21957,7 +21959,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.921",
@@ -21972,7 +21975,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "eliminera x genom addition",
   "t": "<p>Lös systemet med additionsmetoden.</p><p>\\[\\begin{cases}x+2y=9\\\\-x+3y=1\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Addera: x och −x tar ut varandra.</p></li><li><div class=\"facit-matte\">\\[5y=10\\Rightarrow y=2\\]</div></li><li><div class=\"facit-matte\">\\[x+4=9\\Rightarrow x=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5,\\ y=2\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna, så tar \\(x\\) och \\(-x\\) ut varandra</p><div class=\"facit-matte\">\\[5y=10\\]</div><div class=\"facit-matte\">\\[y=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=2\\) i \\(x+2y=9\\)</p><div class=\"facit-matte\">\\[x+4=9\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(-x+3y=1\\)</p><div class=\"facit-matte\">\\[-5+3\\cdot2=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och \\(y=2\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -22004,7 +22007,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.922",
@@ -22019,7 +22023,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "subtrahera ekvationerna",
   "t": "<p>Lös systemet.</p><p>\\[\\begin{cases}3x+y=14\\\\x+y=6\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[(3x+y)-(x+y)=14-6\\]</div></li><li><div class=\"facit-matte\">\\[2x=8\\Rightarrow x=4\\]</div></li><li><div class=\"facit-matte\">\\[4+y=6\\Rightarrow y=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4,\\ y=2\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda ekvationerna har \\(+y\\): subtrahera den nedre från den övre</p><div class=\"facit-matte\">\\[(3x+y)-(x+y)=14-6\\]</div><div class=\"facit-matte\">\\[2x=8\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i \\(x+y=6\\)</p><div class=\"facit-matte\">\\[4+y=6\\]</div><div class=\"facit-matte\">\\[y=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) och \\(y=2\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -22051,7 +22055,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.923",
@@ -22066,7 +22071,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "välj multiplikator för att få bort x",
   "t": "<p>Med vilket tal ska den första ekvationen multipliceras för att \\(x\\) ska försvinna när ekvationerna sedan adderas?</p><p>\\[\\begin{cases}x+y=5\\\\2x+3y=12\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplicera med −2:</p></li><li><div class=\"facit-matte\">\\[-2x-2y=-10\\]</div></li><li><p>Då tar \\(-2x\\) och \\(2x\\) ut varandra vid additionen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −2</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den första ekvationen ska få \\(-2x\\), som tar ut \\(2x\\)</p><p>Den första ekvationen har \\(x\\). För att få \\(-2x\\) multipliceras den med \\(-2\\):</p><div class=\"facit-matte\">\\[-2x-2y=-10\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(-2x-2y=-10\\) och \\(2x+3y=12\\)</p><div class=\"facit-matte\">\\[y=2\\]</div><p>\\(x\\)-termerna tar ut varandra, och bara \\(y\\) blir kvar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-2\\)</p></div>",
   "familj": "Välja multiplikator och parametrar",
   "formaga": [
     "begrepp"
@@ -22081,7 +22086,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": -2,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.924",
@@ -22096,7 +22102,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "lösning med x = 0",
   "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}2x+3y=12\\\\-2x+y=4\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[4y=16\\quad\\Rightarrow\\quad y=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[2x+12=12\\quad\\Rightarrow\\quad x=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0,\\ y=4\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna, så tar \\(2x\\) och \\(-2x\\) ut varandra</p><div class=\"facit-matte\">\\[4y=16\\]</div><div class=\"facit-matte\">\\[y=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=4\\) i \\(2x+3y=12\\)</p><div class=\"facit-matte\">\\[2x+12=12\\]</div><div class=\"facit-matte\">\\[2x=0\\]</div><div class=\"facit-matte\">\\[x=0\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(-2x+y=4\\)</p><div class=\"facit-matte\">\\[-2\\cdot0+4=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0\\) och \\(y=4\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -22128,7 +22134,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.925",
@@ -22143,7 +22150,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "sätt in x för att få y",
   "t": "<p>Med additionsmetoden har du fått fram att \\(x=3\\) i systemet nedan.</p><p>\\[\\begin{cases}x+y=8\\\\x-y=-2\\end{cases}\\]</p><p>Vilket värde har y?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[3+y=8\\quad\\Rightarrow\\quad y=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(x+y=8\\)</p><div class=\"facit-matte\">\\[3+y=8\\]</div><div class=\"facit-matte\">\\[y=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(x-y=-2\\)</p><div class=\"facit-matte\">\\[3-5=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=5\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -22158,7 +22165,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 5,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.926",
@@ -22173,7 +22181,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "addera, koefficient 4 och 2",
   "t": "<p>Eliminera \\(y\\) genom att addera ekvationerna. Lös sedan systemet.</p><p>\\[\\begin{cases}4x+y=13\\\\2x-y=5\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[6x=18\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[4\\cdot3+y=13\\quad\\Rightarrow\\quad y=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=1\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna, så tar \\(y\\) och \\(-y\\) ut varandra</p><div class=\"facit-matte\">\\[6x=18\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(4x+y=13\\)</p><div class=\"facit-matte\">\\[12+y=13\\]</div><div class=\"facit-matte\">\\[y=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(2x-y=5\\)</p><div class=\"facit-matte\">\\[2\\cdot3-1=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) och \\(y=1\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -22205,7 +22213,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.927",
@@ -22220,7 +22229,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "andra variabelnamn",
   "t": "<p>Lös systemet.</p><p>\\[\\begin{cases}a+b=15\\\\a-b=3\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[2a=18\\quad\\Rightarrow\\quad a=9\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[9+b=15\\quad\\Rightarrow\\quad b=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=9,\\ b=6\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna, så tar \\(b\\) och \\(-b\\) ut varandra</p><div class=\"facit-matte\">\\[2a=18\\]</div><div class=\"facit-matte\">\\[a=9\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a=9\\) i \\(a+b=15\\)</p><div class=\"facit-matte\">\\[9+b=15\\]</div><div class=\"facit-matte\">\\[b=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=9\\) och \\(b=6\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -22252,7 +22261,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "a",
     "b"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.928",
@@ -22267,7 +22277,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "vad blir differensen",
   "t": "<p>Vad får du om du subtraherar den nedre ekvationen från den övre?</p><p>\\[\\begin{cases}5x+2y=16\\\\3x+2y=12\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[(5x-3x)+(2y-2y)=16-12\\quad\\Rightarrow\\quad2x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x=4\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera vänsterleden för sig och högerleden för sig</p><div class=\"facit-matte\">\\[(5x+2y)-(3x+2y)=16-12\\]</div></li><li><p class=\"facit-rubrik\">\\(2y-2y=0\\), så \\(y\\) försvinner</p><div class=\"facit-matte\">\\[2x=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x=4\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "begrepp"
@@ -22302,7 +22312,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "16 − 12 = 4."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.929",
@@ -22317,7 +22328,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "addera, en vanlig ekvation till",
   "t": "<p>Två linjer har ekvationerna \\(3x-y=5\\) och \\(x+y=7\\). Bestäm skärningspunkten algebraiskt.</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[4x=12\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[3+y=7\\quad\\Rightarrow\\quad y=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,4)\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skärningspunkten uppfyller båda ekvationerna: addera dem</p><p>\\(-y\\) och \\(y\\) tar ut varandra.</p><div class=\"facit-matte\">\\[4x=12\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(x+y=7\\)</p><div class=\"facit-matte\">\\[3+y=7\\]</div><div class=\"facit-matte\">\\[y=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(3x-y=5\\)</p><div class=\"facit-matte\">\\[3\\cdot3-4=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((3,\\ 4)\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -22349,7 +22360,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.930",
@@ -22364,7 +22376,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "multiplikator för y",
   "t": "<p>Med vilket tal ska den första ekvationen multipliceras för att \\(y\\) ska försvinna när ekvationerna adderas?</p><p>\\[\\begin{cases}2x+y=7\\\\3x-2y=0\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">y ska få motsatta koefficienter i de två ekvationerna</p><p>Den andra ekvationen har \\(-2y\\), så den första behöver \\(+2y\\).</p></li><li><p class=\"facit-rubrik\">Multiplicera den första ekvationen med 2</p><div class=\"facit-matte\">\\[4x+2y=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\)-termerna ska bli motsatta tal</p><p>Den andra ekvationen har \\(-2y\\), så den första behöver \\(+2y\\).</p></li><li><p class=\"facit-rubrik\">Multiplicera \\(2x+y=7\\) med 2</p><div class=\"facit-matte\">\\[4x+2y=14\\]</div><p>Vid addition tar \\(2y\\) och \\(-2y\\) ut varandra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2</p></div>",
   "familj": "Välja multiplikator och parametrar",
   "formaga": [
     "begrepp"
@@ -22375,11 +22387,12 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "självrättning": true,
   "traningsniva": 1,
   "arbetsinsats": 1,
-  "ledtrad": "<p>Hur stor ska y-termen bli för att ta ut −2y?</p>",
+  "ledtrad": "<p>Hur stor ska \\(y\\)-termen bli för att ta ut \\(-2y\\)?</p>",
   "svarstyp": "numeriskt",
   "svarFormat": "numeriskt",
   "rättSvar": 2,
-  "tolerans": 0
+  "tolerans": 0,
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.931",
@@ -22394,7 +22407,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "y-termer med koefficient 3",
   "t": "<p>Lös systemet med additionsmetoden.</p><p>\\[\\begin{cases}x+3y=11\\\\x-3y=-1\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[2x=10\\quad\\Rightarrow\\quad x=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[5+3y=11\\quad\\Rightarrow\\quad y=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5,\\ y=2\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna, så tar \\(3y\\) och \\(-3y\\) ut varandra</p><div class=\"facit-matte\">\\[2x=11+(-1)\\]</div><div class=\"facit-matte\">\\[2x=10\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) i \\(x+3y=11\\)</p><div class=\"facit-matte\">\\[5+3y=11\\]</div><div class=\"facit-matte\">\\[3y=6\\]</div><div class=\"facit-matte\">\\[y=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(x-3y=-1\\)</p><div class=\"facit-matte\">\\[5-3\\cdot2=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och \\(y=2\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -22426,7 +22439,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.932",
@@ -22441,7 +22455,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "hitta felet vid addition",
   "t": "<p>Ebba adderar ekvationerna</p><p>\\[\\begin{cases}2x+y=7\\\\x-y=2\\end{cases}\\]</p><p>och skriver \\(3x=5\\). Vad är fel?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[(2x+x)+(y-y)=7+2\\quad\\Rightarrow\\quad3x=9\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Ebbas rad</p><p>Ebba har glömt att addera högerleden. 7 + 2 = 9, inte 5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högerleden ska också adderas: 7 + 2 = 9, så det ska stå 3x = 9.</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera vänsterleden och högerleden var för sig</p><div class=\"facit-matte\">\\[(2x+y)+(x-y)=7+2\\]</div><div class=\"facit-matte\">\\[3x=9\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Ebbas rad \\(3x=5\\)</p><p>Vänsterledet \\(3x\\) är rätt. Ebba har räknat fel på högerledet, som ska bli \\(7+2=9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Högerleden ska också adderas: \\(7+2=9\\), så det ska stå \\(3x=9\\).</p></div>",
   "familj": "Välja multiplikator och parametrar",
   "formaga": [
     "begrepp"
@@ -22476,7 +22490,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "ratt": false,
       "kommentar": "7 + 2 = 9, inte 5."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.933",
@@ -22491,7 +22506,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "minus x i den ena ekvationen",
   "t": "<p>Bestäm \\(x\\) och \\(y\\) så att båda ekvationerna stämmer.</p><p>\\[\\begin{cases}-x+y=1\\\\x+y=7\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[2y=8\\quad\\Rightarrow\\quad y=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[x+4=7\\quad\\Rightarrow\\quad x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=4\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna, så tar \\(-x\\) och \\(x\\) ut varandra</p><div class=\"facit-matte\">\\[2y=8\\]</div><div class=\"facit-matte\">\\[y=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=4\\) i \\(x+y=7\\)</p><div class=\"facit-matte\">\\[x+4=7\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(-x+y=1\\)</p><div class=\"facit-matte\">\\[-3+4=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) och \\(y=4\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -22523,7 +22538,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.934",
@@ -22538,7 +22554,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "stora koefficienter som tar ut",
   "t": "<p>Lös systemet med additionsmetoden.</p><p>\\[\\begin{cases}6x+y=20\\\\6x-y=16\\end{cases}\\]</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[12x=36\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[6\\cdot3+y=20\\quad\\Rightarrow\\quad y=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=2\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna, så tar \\(y\\) och \\(-y\\) ut varandra</p><div class=\"facit-matte\">\\[12x=36\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(6x+y=20\\)</p><div class=\"facit-matte\">\\[18+y=20\\]</div><div class=\"facit-matte\">\\[y=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(6x-y=16\\)</p><div class=\"facit-matte\">\\[18-2=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) och \\(y=2\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -22570,7 +22586,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.935",
@@ -22585,7 +22602,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "poang": "1/0/0",
   "typ": "negativ lösning",
   "t": "<p>Summan av två tal \\(x\\) och \\(y\\) är 0, och skillnaden \\(x-y\\) är 6.</p><p>\\[\\begin{cases}x+y=0\\\\x-y=6\\end{cases}\\]</p><p>Bestäm \\(x\\) och \\(y\\).</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna så att en variabel försvinner</p><div class=\"facit-matte\">\\[2x=6\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in värdet i en av ekvationerna</p><div class=\"facit-matte\">\\[3+y=0\\quad\\Rightarrow\\quad y=-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=-3\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Additionsmetoden: addera ekvationerna, så tar \\(y\\) och \\(-y\\) ut varandra</p><div class=\"facit-matte\">\\[2x=6\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(x+y=0\\)</p><div class=\"facit-matte\">\\[3+y=0\\]</div><div class=\"facit-matte\">\\[y=-3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(x-y=6\\)</p><div class=\"facit-matte\">\\[3-(-3)=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) och \\(y=-3\\)</p></div>",
   "familj": "Eliminera med additionsmetoden",
   "formaga": [
     "procedur"
@@ -22617,7 +22634,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
   "svarEtiketter": [
     "x",
     "y"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "1.936",

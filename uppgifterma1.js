@@ -124454,7 +124454,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En linjär modell beskriver ett träds höjd som att det växer 40 cm varje år för all framtid. Vilken är en rimlig begränsning hos modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Konstant årlig tillväxt kan fungera lokalt men inte rimligen för all framtid.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Modellen förutsätter samma tillväxt varje år och blir orimlig när trädet mognar eller når biologiska gränser.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen lägger till 40 cm varje år, hur länge som helst</p><p>Efter 50 år skulle trädet ha vuxit 20 m till, och efter 100 år 40 m. Träd växer långsammare när de blir äldre och slutar till slut att växa på höjden.</p></li><li><p class=\"facit-rubrik\">Därför passar inte de andra alternativen</p><p>En linjär modell kan ha positiv lutning, 40 cm är 0,4 m, och en konstant modell skulle betyda att trädet inte växer alls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen förutsätter samma tillväxt varje år och blir orimlig när trädet mognar eller når biologiska gränser.</p></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -124474,7 +124474,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
     ],
-    "alternativ": [{"txt": "Alla linjära modeller måste ha negativ lutning.", "ratt": false, "kommentar": "Linjära modeller kan ha positiv lutning, till exempel när något växer."}, {"txt": "Modellen är orimlig därför att 40 cm inte kan skrivas i meter.", "ratt": false, "kommentar": "40 cm = 0,4 m. Enheten är inte problemet."}, {"txt": "Modellen förutsätter samma tillväxt varje år och blir orimlig när trädet mognar eller når biologiska gränser.", "ratt": true}, {"txt": "Ett träd kan bara modelleras med en konstant funktion.", "ratt": false, "kommentar": "En konstant funktion betyder att trädet inte växer alls."}]
+    "alternativ": [
+      {
+        "txt": "Alla linjära modeller måste ha negativ lutning.",
+        "ratt": false,
+        "kommentar": "Linjära modeller kan ha positiv lutning, till exempel när något växer."
+      },
+      {
+        "txt": "Modellen är orimlig därför att 40 cm inte kan skrivas i meter.",
+        "ratt": false,
+        "kommentar": "40 cm = 0,4 m. Enheten är inte problemet."
+      },
+      {
+        "txt": "Modellen förutsätter samma tillväxt varje år och blir orimlig när trädet mognar eller når biologiska gränser.",
+        "ratt": true
+      },
+      {
+        "txt": "Ett träd kan bara modelleras med en konstant funktion.",
+        "ratt": false,
+        "kommentar": "En konstant funktion betyder att trädet inte växer alls."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.54",
@@ -124488,7 +124509,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tank modelleras med \\(V(t)=180-15t\\). Varför är modellen orimlig om den används för \\(t=20\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tanken når 0 liter efter 12 timmar i modellen.</p></li><li><p>Därefter ska modellen inte användas.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Modellen ger \\(V(20)=180-300=-120\\) liter, vilket saknar fysisk mening eftersom tanken redan blivit tom.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tanken är tom när modellen ger 0</p><div class=\"facit-matte\">\\[180-15t=0\\]</div><div class=\"facit-matte\">\\[t=12\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=20\\)</p><div class=\"facit-matte\">\\[V(20)=180-15\\cdot20=-120\\]</div><p>En tank kan inte innehålla −120 liter. Modellen gäller bara fram till att tanken är tom.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modellen ger \\(V(20)=180-300=-120\\) liter, vilket saknar fysisk mening eftersom tanken redan blivit tom.</p></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -124500,7 +124521,7 @@ window.BANKMA1 = [
       "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Beräkna V(20) och fråga om svaret är fysiskt möjligt.</p>",
+    "ledtrad": "<p>Beräkna \\(V(20)\\). Kan en tank innehålla så mycket vatten?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -124508,7 +124529,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
     ],
-    "alternativ": [{"txt": "Modellen ger \\(V(20)=180-300=-120\\) liter, vilket saknar fysisk mening eftersom tanken redan blivit tom.", "ratt": true}, {"txt": "Modellen går inte att beräkna när t är heltal.", "ratt": false, "kommentar": "Modellen går att räkna ut för t = 20."}, {"txt": "Modellen ger för stor positiv volym.", "ratt": false, "kommentar": "V(20) = 180 − 300 = −120 liter, alltså negativ volym, inte för stor."}, {"txt": "Modellen är exponentiell och måste därför alltid vara positiv.", "ratt": false, "kommentar": "Modellen är linjär, eftersom 15 liter dras av varje tidsenhet."}]
+    "alternativ": [
+      {
+        "txt": "Modellen ger \\(V(20)=180-300=-120\\) liter, vilket saknar fysisk mening eftersom tanken redan blivit tom.",
+        "ratt": true
+      },
+      {
+        "txt": "Modellen går inte att beräkna när t är heltal.",
+        "ratt": false,
+        "kommentar": "Modellen går att räkna ut för t = 20."
+      },
+      {
+        "txt": "Modellen ger för stor positiv volym.",
+        "ratt": false,
+        "kommentar": "V(20) = 180 − 300 = −120 liter, alltså negativ volym, inte för stor."
+      },
+      {
+        "txt": "Modellen är exponentiell och måste därför alltid vara positiv.",
+        "ratt": false,
+        "kommentar": "Modellen är linjär, eftersom 15 liter dras av varje tidsenhet."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.55",
@@ -124522,7 +124564,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En bils värde modelleras med \\(V(t)=320\\,000\\cdot0{,}80^t\\).</p><p>a) Beräkna värdet efter 5 år och efter 20 år.<br>b) Förklara varför samma procentuella värdeminskning inte självklart är rimlig under hela perioden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(V(5)=320\\,000\\cdot0{,}80^5\\approx104\\,858\\) kr och \\(V(20)=320\\,000\\cdot0{,}80^{20}\\approx3\\,689\\) kr.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modellen antar att bilen tappar 20 % av sitt aktuella värde varje år.</p></li><li><p>I verkligheten påverkas värdet bland annat av ålder, skick, marknad och ett möjligt restvärde.</p></li><li><p>Därför är det inte självklart att samma faktor är rimlig i 20 år.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[V(5)=320\\,000\\cdot0{,}80^5\\]</div><div class=\"facit-matte\">\\[V(5)\\approx104\\,858\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=20\\)</p><div class=\"facit-matte\">\\[V(20)=320\\,000\\cdot0{,}80^{20}\\]</div><div class=\"facit-matte\">\\[V(20)\\approx3\\,689\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 104 858 kr efter 5 år och cirka 3 689 kr efter 20 år</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen tar 20 % av det som är kvar varje år</p><p>Efter 20 år skulle bilen vara värd under 4 000 kr. I verkligheten beror värdet också på skick, efterfrågan och att en fungerande bil sällan blir nästan värdelös.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdeminskningen beror på mer än bilens ålder, så samma faktor i 20 år är inte självklar.</p></div></div></div></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -124556,7 +124598,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellers_begransningar",
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.56",
@@ -124569,8 +124612,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En taxiresa på x kilometer kostar y kr enligt \\(y=65+18x\\). Varför kan x inte vara negativt här?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sträckan i kilometer</p><p>När resan börjar har taxin kört 0 km. Varje kilometer gör sträckan längre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> x är en körsträcka och kan inte vara negativ.</p></div>",
+    "t": "<p>En taxiresa på \\(x\\) kilometer kostar \\(y\\) kr enligt \\(y=65+18x\\). Varför kan \\(x\\) inte vara negativt här?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) är körsträckan i kilometer</p><p>Resan börjar vid 0 km, och sträckan blir längre för varje kilometer. En sträcka kan inte vara negativ.</p></li><li><p class=\"facit-rubrik\">Därför passar inte de andra alternativen</p><p>65 kr är startavgiften och har inget med sträckan att göra. Linjära modeller kan ha negativa \\(x\\) i andra sammanhang, och kostnaden ökar lika mycket för varje kilometer, så modellen är linjär.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\) beskriver en körsträcka och kan därför inte vara negativ i den här modellen.</p></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -124582,7 +124625,7 @@ window.BANKMA1 = [
       "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Vad mäter x under resan?</p>",
+    "ledtrad": "<p>Vad mäter \\(x\\) under resan?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -124611,7 +124654,7 @@ window.BANKMA1 = [
         "ratt": true
       }
     ],
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.57",
@@ -124625,7 +124668,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Restiden för 180 km modelleras med \\(T(v)=\\frac{180}{v}\\), där \\(v\\) är medelhastigheten i km/h.</p><p>a) Beräkna restiden vid 60 km/h och 120 km/h.<br>b) Ange två begränsningar hos modellen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(T(60)=\\frac{180}{60}=3\\) h och \\(T(120)=\\frac{180}{120}=1,5\\) h.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modellen behandlar hela resan som om en enda medelhastighet räcker.</p></li><li><p>Den tar till exempel inte explicit hänsyn till stopp, köer, acceleration eller pauser.</p></li><li><p>Dessutom kan mycket låga eller höga hastigheter vara praktiskt orimliga.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(v=60\\) och \\(v=120\\)</p><div class=\"facit-matte\">\\[T(60)=\\dfrac{180}{60}=3\\]</div><div class=\"facit-matte\">\\[T(120)=\\dfrac{180}{120}=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3 h vid 60 km/h och 1,5 h vid 120 km/h</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen räknar med en enda medelhastighet</p><p>Stopp, köer, pauser och att bilen måste accelerera syns inte i modellen.</p></li><li><p class=\"facit-rubrik\">Alla hastigheter är inte möjliga</p><p>Mycket låga eller mycket höga hastigheter är inte rimliga, och \\(v=0\\) går inte att sätta in.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel: modellen tar inte hänsyn till stopp och köer, och mycket låga eller höga hastigheter är orimliga.</p></div></div></div></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -124644,7 +124687,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellers_begransningar",
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.58",
@@ -124657,8 +124701,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>En stad med 100 000 invånare modelleras med \\(P(t)=100\\,000\\cdot1{,}035^t\\). Stadens planeringsmål är högst 3 500 invånare per km² och ytan är 45 km².</p><p>a) Efter hur många hela år överskrider modellen för första gången målet?<br>b) En politiker säger: ”Då måste modellen vara fel från och med det året.” Förklara varför slutsatsen är för stark.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Planeringsmålet motsvarar \\(3\\,500\\cdot45=157\\,500\\) invånare.</p></li><li><p>Modellen ger \\(P(13)\\approx156\\,396\\) och \\(P(14)\\approx161\\,869\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>Första hela året över gränsen är år 14.</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Att prognosen passerar en planeringsgräns betyder inte att modellen plötsligt blir matematiskt fel.</p></li><li><p>Om modellen är rimlig måste bedömas mot verkliga data och antagandet om fortsatt 3,5 % tillväxt.</p></li></ol></div></div></div>",
+    "t": "<p>En stad med 100 000 invånare modelleras med \\(P(t)=100\\,000\\cdot1{,}035^t\\). Stadens planeringsmål är högst 3 500 invånare per km² och ytan är 45 km².</p><p>a) Efter hur många hela år överskrider modellen för första gången målet?<br>b) En politiker säger: ”Då måste modellen vara fel från och med det året.” Förklara varför slutsatsen är för stark.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Planeringsmålet i antal invånare</p><div class=\"facit-matte\">\\[3\\,500\\cdot45=157\\,500\\]</div></li><li><p class=\"facit-rubrik\">Pröva hela år</p><div class=\"facit-matte\">\\[P(13)=100\\,000\\cdot1{,}035^{13}\\]</div><div class=\"facit-matte\">\\[P(13)\\approx156\\,396\\]</div><div class=\"facit-matte\">\\[P(14)=100\\,000\\cdot1{,}035^{14}\\]</div><div class=\"facit-matte\">\\[P(14)\\approx161\\,869\\]</div></li><li><p class=\"facit-rubrik\">Alternativ: lös grafiskt</p><p>Rita \\(y=100\\,000\\cdot1{,}035^x\\) och \\(y=157\\,500\\) i GeoGebra. Graferna skär varandra vid \\(x\\approx13{,}2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 14 år</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En planeringsgräns säger inget om att modellen är fel</p><p>Modellen beskriver hur staden kan växa. Om den stämmer avgörs av verkliga befolkningssiffror och om tillväxten fortsätter att vara 3,5 % per år, inte av när staden passerar planeringsmålet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Att prognosen passerar målet betyder bara att staden växer förbi planeringen, inte att modellen är fel.</p></div></div></div></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -124677,7 +124721,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellers_begransningar",
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.59",
@@ -124691,7 +124736,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Temperaturen under tre morgontimmar passar modellen \\(T(t)=8+2{,}5t\\). Förklara varför man bör vara försiktig med att använda modellen ett helt dygn framåt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En lokal trend under morgonen behöver inte fortsätta oförändrad genom eftermiddag och natt.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Temperaturen kan följa ett annat mönster senare på dagen, så extrapolation långt utanför mätintervallet är osäker.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen bygger på tre morgontimmar</p><p>Ett dygn framåt ger modellen</p><div class=\"facit-matte\">\\[T(24)=8+2{,}5\\cdot24=68\\]</div><p>68 °C är inte rimligt. Temperaturen stiger på förmiddagen men sjunker igen på kvällen och natten.</p></li><li><p class=\"facit-rubrik\">Därför passar inte de andra alternativen</p><p>Tre timmar säger inget säkert om resten av dygnet, temperaturen får gärna vara positiv, och antalet mätningar avgör inte vilken typ av modell som passar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Temperaturen kan följa ett annat mönster senare på dagen, så modellen är osäker långt utanför de tre timmar då den mättes.</p></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -124703,7 +124748,7 @@ window.BANKMA1 = [
       "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Jämför intervallet där modellen stöds av data med intervallet där du vill använda den.</p>",
+    "ledtrad": "<p>Vad säger modellen om temperaturen 24 timmar senare, alltså \\(T(24)\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -124711,7 +124756,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
     ],
-    "alternativ": [{"txt": "En linjär modell som passar tre morgontimmar måste gälla exakt hela dygnet.", "ratt": false, "kommentar": "Tre timmar säger inget säkert om resten av dygnet. Temperaturen brukar sjunka igen på kvällen."}, {"txt": "Temperaturen kan följa ett annat mönster senare på dagen, så extrapolation långt utanför mätintervallet är osäker.", "ratt": true}, {"txt": "Modellen är ogiltig eftersom temperatur aldrig får vara positiv.", "ratt": false, "kommentar": "Temperaturen kan mycket väl vara positiv."}, {"txt": "Tre mätningar gör att modellen automatiskt blir exponentiell.", "ratt": false, "kommentar": "Antalet mätningar avgör inte vilken typ av modell som passar."}]
+    "alternativ": [
+      {
+        "txt": "En linjär modell som passar tre morgontimmar måste gälla exakt hela dygnet.",
+        "ratt": false,
+        "kommentar": "Tre timmar säger inget säkert om resten av dygnet. Temperaturen brukar sjunka igen på kvällen."
+      },
+      {
+        "txt": "Temperaturen kan följa ett annat mönster senare på dagen, så modellen är osäker långt utanför de tre timmar då den mättes.",
+        "ratt": true
+      },
+      {
+        "txt": "Modellen är ogiltig eftersom temperatur aldrig får vara positiv.",
+        "ratt": false,
+        "kommentar": "Temperaturen kan mycket väl vara positiv."
+      },
+      {
+        "txt": "Tre mätningar gör att modellen automatiskt blir exponentiell.",
+        "ratt": false,
+        "kommentar": "Antalet mätningar avgör inte vilken typ av modell som passar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.60",
@@ -124725,7 +124791,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En algmängd mäts under fyra veckor och resultaten är ungefär 100, 110, 120 och 130 enheter. Två elever föreslår</p><p>\\(L(t)=100+10t\\)<br>\\(E(t)=100\\cdot1{,}095^t\\).</p><p>a) Jämför modellerna vid \\(t=30\\).<br>b) Bestäm den första hela veckan då exponentialmodellen ger minst dubbelt så stort värde som den linjära modellen.<br>c) Bedöm påståendet: ”Den modell som passar de första fyra mätningarna bäst måste också vara bäst vid vecka 30.”</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(L(30)=100+10\\cdot30=400\\), medan \\(E(30)=100\\cdot1{,}095^{30}\\approx1\\,522\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Vid vecka 19 är</p><div class=\"facit-matte\">\\[E(19)\\approx561&lt;2L(19)=580\\].</div></div></li><li><div class=\"facit-berakning\"><p>Vid vecka 20 är</p><div class=\"facit-matte\">\\[E(20)\\approx614\\ge2L(20)=600\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Första hela veckan är alltså vecka 20.</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Båda modellerna ligger nära de första mätvärdena.</p></li><li><p>Det säger inte vilken modell som beskriver processen långt utanför mätintervallet.</p></li><li><p>En liten skillnad nära start är därför inte tillräcklig för att avgöra vilken extrapolation som är rimlig vid vecka 30.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=30\\)</p><div class=\"facit-matte\">\\[L(30)=100+10\\cdot30=400\\]</div><div class=\"facit-matte\">\\[E(30)=100\\cdot1{,}095^{30}\\approx1\\,522\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L(30)=400\\) och \\(E(30)\\approx1\\,522\\), nästan fyra gånger så mycket.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför \\(E(t)\\) med \\(2\\cdot L(t)\\) vecka för vecka</p><div class=\"facit-matte\">\\[E(19)\\approx561\\]</div><div class=\"facit-matte\">\\[2\\cdot L(19)=580\\]</div><div class=\"facit-matte\">\\[E(20)\\approx614\\]</div><div class=\"facit-matte\">\\[2\\cdot L(20)=600\\]</div></li><li><p class=\"facit-rubrik\">Vecka 19 räcker inte, vecka 20 räcker</p><div class=\"facit-matte\">\\[614\\ge600\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vecka 20</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda modellerna stämmer bra med de fyra mätningarna</p><p>Mätningarna gäller bara de fyra första veckorna. Att en modell passar där säger inte vilken som stämmer vid vecka 30, långt utanför mätvärdena.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Påståendet stämmer inte. Fler mätningar under längre tid behövs för att avgöra vilken modell som gäller vid vecka 30.</p></div></div></div></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -124738,14 +124804,15 @@ window.BANKMA1 = [
       "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Jämför modellerna numeriskt utanför mätintervallet. Den sista delen handlar om extrapolation: god lokal anpassning är inte samma sak som säker långsiktig modell.</p>",
+    "ledtrad": "<p>Räkna ut båda modellerna vid vecka 30. I b jämför du \\(E(t)\\) med \\(2\\cdot L(t)\\) vecka för vecka. Säger fyra veckors mätningar något säkert om vecka 30?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
     "omrTidigare": "modellers_begransningar",
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.61",
@@ -124758,8 +124825,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En modell säger att en bils värde minskar med 25 000 kr varje år. Vilket påstående beskriver bäst en begränsning hos modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En linjär modell kan fungera under en begränsad tid.</p></li><li><p>Fortsätter man den många år framåt blir värdet till slut negativt, vilket är orimligt.</p></li><li><p>I verkligheten minskar värdet dessutom ofta mer i början än senare.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Efter tillräckligt många år ger modellen värdet noll och sedan negativa värden. Dessutom minskar en bils värde oftast mest de första åren.</strong></p></div>",
+    "t": "<p>En modell säger att en bils värde minskar med 25 000 kr varje år. Vilket påstående beskriver bäst en begränsning hos modellen?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma minskning i kronor varje år leder till noll och sedan minus</p><p>Fortsätter man modellen tillräckligt många år blir värdet noll och sedan negativt, vilket är orimligt.</p></li><li><p class=\"facit-rubrik\">Verkliga bilar tappar mest i början</p><p>En ny bil tappar ofta mer i värde de första åren än senare.</p></li><li><p class=\"facit-rubrik\">Därför passar inte de andra alternativen</p><p>Bilar minskar i värde, en minskning kan anges i kronor per år, och modellen fungerar inte för alla år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter tillräckligt många år ger modellen värdet noll och sedan negativa värden. Dessutom minskar en bils värde oftast mest de första åren.</p></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -124779,7 +124846,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
     ],
-    "alternativ": [{"txt": "Modellen kan inte användas alls, eftersom bilar aldrig minskar i värde.", "ratt": false, "kommentar": "Bilar minskar i värde, så modellen kan användas under en tid."}, {"txt": "Modellen fungerar för alla år, eftersom minskningen är lika stor varje år.", "ratt": false, "kommentar": "Efter några år ger en lika stor minskning varje år noll och sedan negativa värden."}, {"txt": "Modellen är fel eftersom en värdeminskning alltid måste anges i procent.", "ratt": false, "kommentar": "En värdeminskning kan anges i kronor per år."}, {"txt": "Efter tillräckligt många år ger modellen värdet noll och sedan negativa värden. Dessutom minskar en bils värde oftast mest de första åren.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Modellen kan inte användas alls, eftersom bilar aldrig minskar i värde.",
+        "ratt": false,
+        "kommentar": "Bilar minskar i värde, så modellen kan användas under en tid."
+      },
+      {
+        "txt": "Modellen fungerar för alla år, eftersom minskningen är lika stor varje år.",
+        "ratt": false,
+        "kommentar": "Efter några år ger en lika stor minskning varje år noll och sedan negativa värden."
+      },
+      {
+        "txt": "Modellen är fel eftersom en värdeminskning alltid måste anges i procent.",
+        "ratt": false,
+        "kommentar": "En värdeminskning kan anges i kronor per år."
+      },
+      {
+        "txt": "Efter tillräckligt många år ger modellen värdet noll och sedan negativa värden. Dessutom minskar en bils värde oftast mest de första åren.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.62",
@@ -124793,7 +124881,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En befolkning modelleras med \\(P(t)=5\\,000\\cdot1{,}04^t\\). Vilket viktigt antagande gör modellen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Faktorn 1,04 innebär att varje nytt värde antas vara 1,04 gånger föregående värde, alltså en ökning med 4 % per tidsenhet.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Befolkningen förändras med samma relativa faktor 1,04, alltså 4 % per tidsenhet.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,04 betyder 104 % av föregående värde</p><div class=\"facit-matte\">\\[1{,}04=1+0{,}04\\]</div><p>Modellen antar att befolkningen ökar med 4 % varje tidsenhet, hela tiden.</p></li><li><p class=\"facit-rubrik\">Därför passar inte de andra alternativen</p><p>4 % av 5 000 är 200 bara första gången, sedan blir ökningen större. Faktorn är större än 1, så befolkningen växer och minskar inte.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Befolkningen förändras med samma relativa faktor 1,04, alltså 4 % per tidsenhet.</p></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -124813,7 +124901,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
     ],
-    "alternativ": [{"txt": "Befolkningen förändras med samma relativa faktor 1,04, alltså 4 % per tidsenhet.", "ratt": true}, {"txt": "Befolkningen ökar med exakt 200 personer varje tidsenhet.", "ratt": false, "kommentar": "4 % av 5 000 är 200 bara det första året. Sedan blir ökningen större."}, {"txt": "Befolkningen kan aldrig bli större än 5 000.", "ratt": false, "kommentar": "Faktorn 1,04 är större än 1, så befolkningen växer över 5 000."}, {"txt": "Befolkningen minskar med 4 % per tidsenhet.", "ratt": false, "kommentar": "Faktorn 1,04 betyder en ökning med 4 %, inte en minskning."}]
+    "alternativ": [
+      {
+        "txt": "Befolkningen förändras med samma relativa faktor 1,04, alltså 4 % per tidsenhet.",
+        "ratt": true
+      },
+      {
+        "txt": "Befolkningen ökar med exakt 200 personer varje tidsenhet.",
+        "ratt": false,
+        "kommentar": "4 % av 5 000 är 200 bara det första året. Sedan blir ökningen större."
+      },
+      {
+        "txt": "Befolkningen kan aldrig bli större än 5 000.",
+        "ratt": false,
+        "kommentar": "Faktorn 1,04 är större än 1, så befolkningen växer över 5 000."
+      },
+      {
+        "txt": "Befolkningen minskar med 4 % per tidsenhet.",
+        "ratt": false,
+        "kommentar": "Faktorn 1,04 betyder en ökning med 4 %, inte en minskning."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.63",
@@ -125732,7 +125841,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En fabrik har redan producerat 120 detaljer när ett arbetspass börjar och producerar sedan 35 detaljer per timme. Skriv en formel för det totala antalet detaljer \\(P(t)\\) efter \\(t\\) timmar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De 120 detaljerna finns redan vid \\(t=0\\), så de är startvärdet.</p></li><li><p>Därefter tillkommer 35 detaljer per timme.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(t)=120+35t\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">120 detaljer finns redan vid \\(t=0\\)</p><div class=\"facit-matte\">\\[P(0)=120\\]</div></li><li><p class=\"facit-rubrik\">35 detaljer till varje timme, \\(35t\\) på \\(t\\) timmar</p><div class=\"facit-matte\">\\[P(t)=120+35t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(t)=120+35t\\)</p></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -125750,7 +125859,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.84",
@@ -125764,7 +125874,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En maskins produktion under de fyra första dagarna är ungefär</p><table class='data'><tr><th>dag</th><th>0</th><th>1</th><th>2</th><th>3</th></tr><tr><th>antal</th><td>200</td><td>216</td><td>233</td><td>252</td></tr></table><p>Ida väljer en linjär modell genom första och sista punkten. Amir väljer \\(E(t)=200\\cdot1{,}08^t\\).</p><p>a) Bestäm den linjära modellen.<br>b) Jämför prognoserna för dag 10.<br>c) Vilken är den första hela dagen då modellerna skiljer sig med minst 100 enheter?<br>d) Vilken mer information behövs innan man väljer modell för prognoser långt fram i tiden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Linjen genom \\((0,200)\\) och \\((3,252)\\) har lutningen</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[k=\\frac{252-200}{3-0}=\\frac{52}{3}\\].</div></li><li><div class=\"facit-berakning\"><p>Alltså</p><div class=\"facit-matte\">\\[L(t)=200+\\frac{52}{3}t\\].</div></div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(L(10)\\approx373{,}3\\), medan \\(E(10)=200\\cdot1{,}08^{10}\\approx431{,}8\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Dag 12 är skillnaden ännu mindre än 100.</p></li><li><p>Dag 13 får vi \\(L(13)\\approx425{,}3\\) och \\(E(13)\\approx543{,}9\\), en skillnad på cirka 118,6.</p></li><li><p>Första hela dagen är därför <strong>dag 13</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För ett långsiktigt modellval behövs fler mätningar över längre tid och kunskap om processen, till exempel kapacitetsgränser, råvarubegränsningar eller andra orsaker till att konstant procentuell tillväxt kan vara orimlig.</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{252-200}{3-0}=\\dfrac{52}{3}\\approx17{,}3\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet är 200</p><div class=\"facit-matte\">\\[L(t)=200+\\dfrac{52}{3}t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L(t)=200+\\dfrac{52}{3}t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[L(10)=200+\\dfrac{520}{3}\\approx373{,}3\\]</div><div class=\"facit-matte\">\\[E(10)=200\\cdot1{,}08^{10}\\approx431{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ida: cirka 373 enheter, Amir: cirka 432 enheter</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva dagar</p><div class=\"facit-matte\">\\[E(12)\\approx503{,}6\\]</div><div class=\"facit-matte\">\\[L(12)=408\\]</div><p>Skillnaden är cirka 95,6.</p><div class=\"facit-matte\">\\[E(13)\\approx543{,}9\\]</div><div class=\"facit-matte\">\\[L(13)\\approx425{,}3\\]</div><p>Skillnaden är cirka 118,6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Dag 13</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fler mätningar och kunskap om maskinen</p><p>Man behöver mätningar under längre tid och veta mer om maskinen, till exempel hur mycket den som mest kan producera och om det finns brist på material.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Fler mätningar under längre tid och kunskap om vad som begränsar produktionen.</p></div></div></div></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -125777,14 +125887,15 @@ window.BANKMA1 = [
       "modellering",
       "resonemang"
     ],
-    "ledtrad": "<p>Bestäm först den linjära modellens lutning från dag 0 till 3. Jämför sedan modellerna numeriskt och var särskilt försiktig med extrapolation långt utanför mätintervallet.</p>",
+    "ledtrad": "<p>Bestäm först den linjära modellens lutning från dag 0 till dag 3. Jämför sedan modellerna dag för dag. Mätningarna gäller bara de fyra första dagarna.</p>",
     "traningsniva": 5,
     "arbetsinsats": 2,
     "spel": false,
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.85",
@@ -125798,7 +125909,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En bakteriekultur innehåller 240 bakterier och ökar med 18 % per timme. Skriv en modell för antalet bakterier \\(N(t)\\) efter \\(t\\) timmar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En ökning med 18 % per timme ger förändringsfaktorn \\(1{,}18\\).</p></li><li><p>Startvärdet är 240.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N(t)=240\\cdot1{,}18^t\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ökning med 18 % ger förändringsfaktorn 1,18</p><div class=\"facit-matte\">\\[1+0{,}18=1{,}18\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet 240 multipliceras med 1,18 varje timme</p><div class=\"facit-matte\">\\[N(t)=240\\cdot1{,}18^t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N(t)=240\\cdot1{,}18^t\\)</p></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -125816,7 +125927,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.86",
@@ -125830,7 +125942,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En population är 500 vid \\(t=0\\) och 605 vid \\(t=2\\). Antag en exponentiell modell med samma procentuella förändring varje tidsenhet.</p><p>a) Bestäm modellen \\(P(t)\\).<br>b) Beräkna populationen vid \\(t=5\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>På två tidssteg är den totala förändringsfaktorn</p><div class=\"facit-matte\">\\[605/500=1{,}21\\].</div></div></li><li><p>Om den årliga faktorn är \\(a\\) gäller \\(a^2=1{,}21\\), alltså \\(a=1{,}10\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\(P(t)=500\\cdot1{,}10^t\\).</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[P(5)=500\\cdot1{,}10^5\\approx805\\].</div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> cirka 805.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn över två steg</p><div class=\"facit-matte\">\\[\\dfrac{605}{500}=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Två steg med faktorn \\(a\\)</p><div class=\"facit-matte\">\\[a^2=1{,}21\\]</div><div class=\"facit-matte\">\\[a=\\sqrt{1{,}21}=1{,}1\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet 500</p><div class=\"facit-matte\">\\[P(t)=500\\cdot1{,}1^t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(t)=500\\cdot1{,}1^t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[P(5)=500\\cdot1{,}1^5\\]</div><div class=\"facit-matte\">\\[P(5)=500\\cdot1{,}61051\\approx805\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 805</p></div></div></div></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -125848,7 +125960,7 @@ window.BANKMA1 = [
       "modellering",
       "procedur"
     ],
-    "ledtrad": "<p>605/500 är förändringsfaktorn över två steg. Vilken faktor multiplicerad med sig själv ger 1,21?</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många gånger större är 605 än 500? Det är faktorn för två steg.</p><p><strong>b)</strong> Sätt in \\(t=5\\) i modellen.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -125866,20 +125978,20 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En population är 500 vid \\(t=0\\) och 605 vid \\(t=2\\). Antag en exponentiell modell med samma procentuella förändring varje tidsenhet.</p><p>Bestäm modellen \\(P(t)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>\\(P(t)=500\\cdot1{,}10^t\\).</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn över två steg</p><div class=\"facit-matte\">\\[\\dfrac{605}{500}=1{,}21\\]</div></li><li><p class=\"facit-rubrik\">Två steg med faktorn \\(a\\)</p><div class=\"facit-matte\">\\[a^2=1{,}21\\]</div><div class=\"facit-matte\">\\[a=\\sqrt{1{,}21}=1{,}1\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet 500</p><div class=\"facit-matte\">\\[P(t)=500\\cdot1{,}1^t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(P(t)=500\\cdot1{,}1^t\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>605/500 är förändringsfaktorn över två steg. Vilken faktor multiplicerad med sig själv ger 1,21?</p>",
+        "ledtrad": "<p>Hur många gånger större är 605 än 500? Det är faktorn för två steg.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En population är 500 vid \\(t=0\\) och 605 vid \\(t=2\\). Antag en exponentiell modell med samma procentuella förändring varje tidsenhet.</p><p>Beräkna populationen vid \\(t=5\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[P(5)=500\\cdot1{,}10^5\\approx805\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=5\\)</p><div class=\"facit-matte\">\\[P(5)=500\\cdot1{,}1^5\\]</div><div class=\"facit-matte\">\\[P(5)=500\\cdot1{,}61051\\approx805\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 805</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>605/500 är förändringsfaktorn över två steg. Vilken faktor multiplicerad med sig själv ger 1,21?</p>",
+        "ledtrad": "<p>Sätt in \\(t=5\\) i modellen.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
@@ -125887,7 +125999,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.87",
@@ -125900,8 +126013,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En taxi tar 75 kr i startavgift och 14 kr per kilometer. Skriv en formel för priset y kr om du åker x kilometer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för sträckan</p><div class=\"facit-matte\">\\[14\\cdot x=14x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till 75 kr vid start</p><div class=\"facit-matte\">\\[y=14x+75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=14x+75\\).</p></div>",
+    "t": "<p>En taxi tar 75 kr i startavgift och 14 kr per kilometer. Skriv en formel för priset \\(y\\) kr om du åker \\(x\\) kilometer.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">14 kr per kilometer blir \\(14x\\) kr för \\(x\\) kilometer</p><div class=\"facit-matte\">\\[14\\cdot x=14x\\]</div></li><li><p class=\"facit-rubrik\">Startavgiften 75 kr läggs till</p><div class=\"facit-matte\">\\[y=14x+75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=14x+75\\)</p></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -125912,7 +126025,7 @@ window.BANKMA1 = [
     "formaga": [
       "modellering"
     ],
-    "ledtrad": "<p>Vad kostar x kilometer innan du lägger till startavgiften?</p>",
+    "ledtrad": "<p>Vad kostar \\(x\\) kilometer innan du lägger till startavgiften?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
@@ -125921,7 +126034,7 @@ window.BANKMA1 = [
       "Skapa och använda matematiska modeller"
     ],
     "svarFormat": "uttryck",
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.88",
@@ -125935,7 +126048,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/3",
     "t": "<p>En rektangulär hage byggs mot en lång rak vägg. Bara tre sidor behöver stängsel, och totalt finns 40 m stängsel. Låt de två korta sidorna vara \\(x\\) meter.</p><span class=\"fig\"><svg width=\"420\" height=\"235\" viewBox=\"0 0 420 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"rektangulär hage mot vägg\"><rect x=\"1\" y=\"1\" width=\"418\" height=\"233\" rx=\"10\" fill=\"#fff\" stroke=\"#d8d8d8\"/><line x1=\"55\" y1=\"55\" x2=\"360\" y2=\"55\" stroke=\"#333\" stroke-width=\"4\"/><line x1=\"105\" y1=\"55\" x2=\"105\" y2=\"185\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"105\" y1=\"185\" x2=\"315\" y2=\"185\" stroke=\"#333\" stroke-width=\"2\"/><line x1=\"315\" y1=\"185\" x2=\"315\" y2=\"55\" stroke=\"#333\" stroke-width=\"2\"/><text x=\"210\" y=\"210\" text-anchor=\"middle\" font-family=\"monospace\" font-size=\"13.78\">40 - 2x</text><text x=\"88\" y=\"125\" text-anchor=\"end\" font-family=\"monospace\" font-size=\"13.78\">x</text><text x=\"365\" y=\"48\" font-family=\"monospace\" font-size=\"12.63\">vägg</text></svg></span><p>a) Visa att arean kan skrivas \\(A(x)=x(40-2x)\\) och ange en rimlig definitionsmängd.<br>b) Bestäm alla bredder som ger en area på minst 150 m².</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Två sidor är \\(x\\), så den tredje stängselsidan är \\(40-2x\\).</p></li><li><div class=\"facit-berakning\"><p>Arean blir</p><div class=\"facit-matte\">\\[A(x)=x(40-2x)\\].</div></div></li><li><p>För positiva sidlängder gäller \\(0&lt;x&lt;20\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kravet \\(x(40-2x)\\ge150\\) har gränsvärden vid \\(x=5\\) och \\(x=15\\).</p></li><li><p>Parabeln ligger över 150 mellan rötterna.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\le x\\le15\\) meter.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Två korta sidor är \\(x\\), så den långa sidan är \\(40-2x\\)</p><div class=\"facit-matte\">\\[x+x+(40-2x)=40\\]</div></li><li><p class=\"facit-rubrik\">Arean är bredd gånger längd</p><div class=\"facit-matte\">\\[A(x)=x(40-2x)\\]</div></li><li><p class=\"facit-rubrik\">Alla sidor måste vara positiva</p><div class=\"facit-matte\">\\[x\\gt0\\]</div><div class=\"facit-matte\">\\[40-2x\\gt0\\]</div><div class=\"facit-matte\">\\[0\\lt x\\lt20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A(x)=x(40-2x)\\) med \\(0\\lt x\\lt20\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rita arean och linjen \\(y=150\\)</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 380 300\" width=\"380\" height=\"300\" role=\"img\" aria-label=\"Parabeln y = x(40 − 2x) och linjen y = 150, som skär varandra i (5, 150) och (15, 150).\" style=\"max-width:100%;height:auto\"><title>Parabeln y = x(40 − 2x) och linjen y = 150, som skär varandra i (5, 150) och (15, 150).</title><rect width=\"380\" height=\"300\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"125.0\" y1=\"260.0\" x2=\"125.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"204.0\" y1=\"260.0\" x2=\"204.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"283.0\" y1=\"260.0\" x2=\"283.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"362.0\" y1=\"260.0\" x2=\"362.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"362.0\" y2=\"260.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"205.0\" x2=\"362.0\" y2=\"205.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"150.0\" x2=\"362.0\" y2=\"150.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"95.0\" x2=\"362.0\" y2=\"95.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"40.0\" x2=\"362.0\" y2=\"40.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"363.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"372.0,260.0 363.0,264.1 363.0,255.9\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"260.0\" x2=\"46.0\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"46.0,8.0 50.0,17.0 42.0,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"46.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"125.0\" y1=\"256.0\" x2=\"125.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"125.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"204.0\" y1=\"256.0\" x2=\"204.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"204.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">10</text><line x1=\"283.0\" y1=\"256.0\" x2=\"283.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"283.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">15</text><line x1=\"362.0\" y1=\"256.0\" x2=\"362.0\" y2=\"264.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"362.0\" y=\"278.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">20</text><line x1=\"42.0\" y1=\"260.0\" x2=\"50.0\" y2=\"260.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"42.0\" y1=\"205.0\" x2=\"50.0\" y2=\"205.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"209.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">50</text><line x1=\"42.0\" y1=\"150.0\" x2=\"50.0\" y2=\"150.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"154.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">100</text><line x1=\"42.0\" y1=\"95.0\" x2=\"50.0\" y2=\"95.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"99.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">150</text><line x1=\"42.0\" y1=\"40.0\" x2=\"50.0\" y2=\"40.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"38.0\" y=\"44.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">200</text><text x=\"370.0\" y=\"251.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"55.0\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,260.0 47.3,256.3 48.6,252.7 50.0,249.1 51.3,245.6 52.6,242.0 53.9,238.6 55.2,235.1 56.5,231.6 57.9,228.2 59.2,224.9 60.5,221.5 61.8,218.2 63.1,214.9 64.4,211.7 65.8,208.4 67.1,205.2 68.4,202.1 69.7,198.9 71.0,195.8 72.3,192.8 73.7,189.7 75.0,186.7 76.3,183.7 77.6,180.8 78.9,177.9 80.2,175.0 81.6,172.1 82.9,169.3 84.2,166.5 85.5,163.8 86.8,161.0 88.1,158.3 89.5,155.6 90.8,153.0 92.1,150.4 93.4,147.8 94.7,145.2 96.0,142.7 97.3,140.2 98.7,137.8 100.0,135.3 101.3,132.9 102.6,130.6 103.9,128.2 105.2,125.9 106.6,123.7 107.9,121.4 109.2,119.2 110.5,117.0 111.8,114.9 113.1,112.7 114.5,110.6 115.8,108.6 117.1,106.5 118.4,104.5 119.7,102.6 121.0,100.6 122.4,98.7 123.7,96.8 125.0,95.0 126.3,93.2 127.6,91.4 128.9,89.6 130.3,87.9 131.6,86.2 132.9,84.6 134.2,82.9 135.5,81.3 136.8,79.7 138.2,78.2 139.5,76.7 140.8,75.2 142.1,73.7 143.4,72.3 144.8,70.9 146.1,69.6 147.4,68.2 148.7,67.0 150.0,65.7 151.3,64.4 152.7,63.2 154.0,62.1 155.3,60.9 156.6,59.8 157.9,58.7 159.2,57.7 160.6,56.6 161.9,55.6 163.2,54.7 164.5,53.8 165.8,52.8 167.1,52.0 168.4,51.1 169.8,50.3 171.1,49.5 172.4,48.8 173.7,48.1 175.0,47.4 176.3,46.7 177.7,46.1 179.0,45.5 180.3,45.0 181.6,44.4 182.9,43.9 184.2,43.4 185.6,43.0 186.9,42.6 188.2,42.2 189.5,41.8 190.8,41.5 192.2,41.2 193.5,41.0 194.8,40.7 196.1,40.5 197.4,40.4 198.7,40.2 200.0,40.1 201.4,40.1 202.7,40.0 204.0,40.0 205.3,40.0 206.6,40.1 207.9,40.1 209.3,40.2 210.6,40.4 211.9,40.5 213.2,40.7 214.5,41.0 215.8,41.2 217.2,41.5 218.5,41.8 219.8,42.2 221.1,42.6 222.4,43.0 223.8,43.4 225.1,43.9 226.4,44.4 227.7,45.0 229.0,45.5 230.3,46.1 231.7,46.7 233.0,47.4 234.3,48.1 235.6,48.8 236.9,49.5 238.2,50.3 239.6,51.1 240.9,52.0 242.2,52.8 243.5,53.8 244.8,54.7 246.1,55.6 247.4,56.6 248.8,57.7 250.1,58.7 251.4,59.8 252.7,60.9 254.0,62.1 255.3,63.2 256.7,64.4 258.0,65.7 259.3,67.0 260.6,68.2 261.9,69.6 263.2,70.9 264.6,72.3 265.9,73.7 267.2,75.2 268.5,76.7 269.8,78.2 271.1,79.7 272.5,81.3 273.8,82.9 275.1,84.6 276.4,86.2 277.7,87.9 279.1,89.6 280.4,91.4 281.7,93.2 283.0,95.0 284.3,96.8 285.6,98.7 286.9,100.6 288.3,102.6 289.6,104.5 290.9,106.5 292.2,108.6 293.5,110.6 294.9,112.7 296.2,114.9 297.5,117.0 298.8,119.2 300.1,121.4 301.4,123.7 302.8,125.9 304.1,128.2 305.4,130.6 306.7,132.9 308.0,135.3 309.3,137.8 310.7,140.2 312.0,142.7 313.3,145.2 314.6,147.8 315.9,150.4 317.2,153.0 318.6,155.6 319.9,158.3 321.2,161.0 322.5,163.8 323.8,166.5 325.1,169.3 326.4,172.1 327.8,175.0 329.1,177.9 330.4,180.8 331.7,183.7 333.0,186.7 334.3,189.7 335.7,192.8 337.0,195.8 338.3,198.9 339.6,202.1 340.9,205.2 342.2,208.4 343.6,211.7 344.9,214.9 346.2,218.2 347.5,221.5 348.8,224.9 350.2,228.2 351.5,231.6 352.8,235.1 354.1,238.6 355.4,242.0 356.7,245.6 358.1,249.1 359.4,252.7 360.7,256.3 362.0,260.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"46.0,95.0 47.3,95.0 48.6,95.0 50.0,95.0 51.3,95.0 52.6,95.0 53.9,95.0 55.2,95.0 56.5,95.0 57.9,95.0 59.2,95.0 60.5,95.0 61.8,95.0 63.1,95.0 64.4,95.0 65.8,95.0 67.1,95.0 68.4,95.0 69.7,95.0 71.0,95.0 72.3,95.0 73.7,95.0 75.0,95.0 76.3,95.0 77.6,95.0 78.9,95.0 80.2,95.0 81.6,95.0 82.9,95.0 84.2,95.0 85.5,95.0 86.8,95.0 88.1,95.0 89.5,95.0 90.8,95.0 92.1,95.0 93.4,95.0 94.7,95.0 96.0,95.0 97.3,95.0 98.7,95.0 100.0,95.0 101.3,95.0 102.6,95.0 103.9,95.0 105.2,95.0 106.6,95.0 107.9,95.0 109.2,95.0 110.5,95.0 111.8,95.0 113.1,95.0 114.5,95.0 115.8,95.0 117.1,95.0 118.4,95.0 119.7,95.0 121.0,95.0 122.4,95.0 123.7,95.0 125.0,95.0 126.3,95.0 127.6,95.0 128.9,95.0 130.3,95.0 131.6,95.0 132.9,95.0 134.2,95.0 135.5,95.0 136.8,95.0 138.2,95.0 139.5,95.0 140.8,95.0 142.1,95.0 143.4,95.0 144.8,95.0 146.1,95.0 147.4,95.0 148.7,95.0 150.0,95.0 151.3,95.0 152.7,95.0 154.0,95.0 155.3,95.0 156.6,95.0 157.9,95.0 159.2,95.0 160.6,95.0 161.9,95.0 163.2,95.0 164.5,95.0 165.8,95.0 167.1,95.0 168.4,95.0 169.8,95.0 171.1,95.0 172.4,95.0 173.7,95.0 175.0,95.0 176.3,95.0 177.7,95.0 179.0,95.0 180.3,95.0 181.6,95.0 182.9,95.0 184.2,95.0 185.6,95.0 186.9,95.0 188.2,95.0 189.5,95.0 190.8,95.0 192.2,95.0 193.5,95.0 194.8,95.0 196.1,95.0 197.4,95.0 198.7,95.0 200.0,95.0 201.4,95.0 202.7,95.0 204.0,95.0 205.3,95.0 206.6,95.0 207.9,95.0 209.3,95.0 210.6,95.0 211.9,95.0 213.2,95.0 214.5,95.0 215.8,95.0 217.2,95.0 218.5,95.0 219.8,95.0 221.1,95.0 222.4,95.0 223.8,95.0 225.1,95.0 226.4,95.0 227.7,95.0 229.0,95.0 230.3,95.0 231.7,95.0 233.0,95.0 234.3,95.0 235.6,95.0 236.9,95.0 238.2,95.0 239.6,95.0 240.9,95.0 242.2,95.0 243.5,95.0 244.8,95.0 246.1,95.0 247.4,95.0 248.8,95.0 250.1,95.0 251.4,95.0 252.7,95.0 254.0,95.0 255.3,95.0 256.7,95.0 258.0,95.0 259.3,95.0 260.6,95.0 261.9,95.0 263.2,95.0 264.6,95.0 265.9,95.0 267.2,95.0 268.5,95.0 269.8,95.0 271.1,95.0 272.5,95.0 273.8,95.0 275.1,95.0 276.4,95.0 277.7,95.0 279.1,95.0 280.4,95.0 281.7,95.0 283.0,95.0 284.3,95.0 285.6,95.0 286.9,95.0 288.3,95.0 289.6,95.0 290.9,95.0 292.2,95.0 293.5,95.0 294.9,95.0 296.2,95.0 297.5,95.0 298.8,95.0 300.1,95.0 301.4,95.0 302.8,95.0 304.1,95.0 305.4,95.0 306.7,95.0 308.0,95.0 309.3,95.0 310.7,95.0 312.0,95.0 313.3,95.0 314.6,95.0 315.9,95.0 317.2,95.0 318.6,95.0 319.9,95.0 321.2,95.0 322.5,95.0 323.8,95.0 325.1,95.0 326.4,95.0 327.8,95.0 329.1,95.0 330.4,95.0 331.7,95.0 333.0,95.0 334.3,95.0 335.7,95.0 337.0,95.0 338.3,95.0 339.6,95.0 340.9,95.0 342.2,95.0 343.6,95.0 344.9,95.0 346.2,95.0 347.5,95.0 348.8,95.0 350.2,95.0 351.5,95.0 352.8,95.0 354.1,95.0 355.4,95.0 356.7,95.0 358.1,95.0 359.4,95.0 360.7,95.0 362.0,95.0\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\" stroke-dasharray=\"6 4\"/><circle cx=\"125.0\" cy=\"95.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"117.0\" y=\"85.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(5, 150)</text><circle cx=\"283.0\" cy=\"95.0\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"291.0\" y=\"85.0\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(15, 150)</text></svg></span></span></li><li><p class=\"facit-rubrik\">Läs av skärningspunkterna</p><p>Graferna skär varandra vid \\(x=5\\) och \\(x=15\\). Mellan dem ligger parabeln över linjen, och där är arean minst 150 m².</p></li><li><p class=\"facit-rubrik\">Alternativ: pq-formeln</p><div class=\"facit-matte\">\\[x(40-2x)=150\\]</div><div class=\"facit-matte\">\\[-2x^2+40x-150=0\\]</div><div class=\"facit-matte\">\\[x^2-20x+75=0\\]</div><div class=\"facit-matte\">\\[x=10\\pm\\sqrt{100-75}=10\\pm5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5\\le x\\le15\\) meter</p></div></div></div></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": true,
     "miniräknare": true,
@@ -125956,7 +126069,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.89",
@@ -125970,7 +126084,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En planta är 18 cm hög efter 2 dagar och 42 cm efter 8 dagar. Antag linjär tillväxt.</p><p>a) Bestäm en modell \\(H(t)\\).<br>b) Uppskatta höjden efter 15 dagar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lutningen är \\(k=\\frac{42-18}{8-2}=4\\) cm/dag.</p></li><li><p>Sätt in punkten \\((2,18)\\): \\(18=4\\cdot2+m\\), vilket ger \\(m=10\\).</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\(H(t)=4t+10\\).</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[H(15)=4\\cdot15+10=70\\].</div></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 70 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{42-18}{8-2}=\\dfrac{24}{6}=4\\]</div><p>Plantan växer 4 cm per dag.</p></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((2,\\ 18)\\)</p><div class=\"facit-matte\">\\[18=4\\cdot2+m\\]</div><div class=\"facit-matte\">\\[m=10\\]</div><div class=\"facit-matte\">\\[H(t)=4t+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(t)=4t+10\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=15\\)</p><div class=\"facit-matte\">\\[H(15)=4\\cdot15+10=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 cm</p></div></div></div></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -125988,7 +126102,7 @@ window.BANKMA1 = [
       "modellering",
       "procedur"
     ],
-    "ledtrad": "<p>Bestäm först förändringen per dag från de två punkterna. Använd sedan en av punkterna för att hitta startvärdet.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur mycket växer plantan per dag mellan dag 2 och dag 8?</p><p><strong>b)</strong> Sätt in \\(t=15\\) i modellen.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -126006,20 +126120,20 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En planta är 18 cm hög efter 2 dagar och 42 cm efter 8 dagar. Antag linjär tillväxt.</p><p>Bestäm en modell \\(H(t)\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>\\(H(t)=4t+10\\).</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lutningen: \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{42-18}{8-2}=\\dfrac{24}{6}=4\\]</div><p>Plantan växer 4 cm per dag.</p></li><li><p class=\"facit-rubrik\">Sätt in punkten \\((2,\\ 18)\\)</p><div class=\"facit-matte\">\\[18=4\\cdot2+m\\]</div><div class=\"facit-matte\">\\[m=10\\]</div><div class=\"facit-matte\">\\[H(t)=4t+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(H(t)=4t+10\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Bestäm först förändringen per dag från de två punkterna. Använd sedan en av punkterna för att hitta startvärdet.</p>",
+        "ledtrad": "<p>Hur mycket växer plantan per dag mellan dag 2 och dag 8?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>En planta är 18 cm hög efter 2 dagar och 42 cm efter 8 dagar. Antag linjär tillväxt.</p><p>Uppskatta höjden efter 15 dagar.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[H(15)=4\\cdot15+10=70\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=15\\)</p><div class=\"facit-matte\">\\[H(15)=4\\cdot15+10=70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 70 cm</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Bestäm först förändringen per dag från de två punkterna. Använd sedan en av punkterna för att hitta startvärdet.</p>",
+        "ledtrad": "<p>Sätt in \\(t=15\\) i modellen.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
@@ -126027,7 +126141,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.90",
@@ -126041,7 +126156,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "1/2/3",
     "t": "<p>Figuren består av tre lika rektanglar med sidlängderna \\(a\\) och \\(b\\), ordnade som en L-form.</p><span class=\"fig\"><svg width=\"390\" height=\"255\" viewBox=\"0 0 390 255\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tre lika rektanglar ordnade som en L-form\"><rect x=\"1\" y=\"1\" width=\"388\" height=\"253\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n<rect x=\"70\" y=\"55\" width=\"105\" height=\"75\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<rect x=\"70\" y=\"130\" width=\"105\" height=\"75\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<rect x=\"175\" y=\"130\" width=\"105\" height=\"75\" fill=\"#F8F7F5\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<text x=\"118\" y=\"45\" font-family=\"monospace\" font-size=\"12\">a</text>\n<text x=\"52\" y=\"98\" font-family=\"monospace\" font-size=\"12\">b</text>\n<text x=\"220\" y=\"225\" font-family=\"monospace\" font-size=\"11\">tre lika rektanglar a×b</text>\n</svg></span><p>a) Visa att omkretsen är \\(4a+4b\\).<br>b) Om omkretsen är 32 m och \\(a,b\\) är positiva heltal, vilka värden kan \\((a,b)\\) ha?<br>c) För vilket par blir arean störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Följ ytterkanten: den totala horisontella längden är \\(4a\\) och den vertikala \\(4b\\), alltså \\(O=4a+4b\\).</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[4a+4b=32\\Rightarrow a+b=8\\].</div></li><li><p>Möjliga positiva heltalspar är (1,7),(2,6),(3,5),(4,4) och omvända.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Arean är \\(3ab\\).</p></li><li><p>Produkten \\(ab\\) är störst när talen är så lika som möjligt: \\(a=b=4\\).</p></li><li><p>Då blir arean <strong>48 m²</strong>.</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Följ ytterkanten runt L-formen</p><p>Vågrätt finns sträckor som tillsammans är \\(2a\\) upptill och \\(2a\\) nertill, alltså \\(4a\\). Lodrätt blir det på samma sätt \\(4b\\).</p><div class=\"facit-matte\">\\[O=4a+4b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(O=4a+4b\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt omkretsen till 32</p><div class=\"facit-matte\">\\[4a+4b=32\\]</div><div class=\"facit-matte\">\\[a+b=8\\]</div></li><li><p class=\"facit-rubrik\">Positiva heltal med summan 8</p><p>\\((1,7)\\), \\((2,6)\\), \\((3,5)\\), \\((4,4)\\), \\((5,3)\\), \\((6,2)\\) och \\((7,1)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((a,b)\\) = (1, 7), (2, 6), (3, 5), (4, 4), (5, 3), (6, 2) eller (7, 1)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Arean är tre rektanglar, \\(3ab\\)</p><div class=\"facit-matte\">\\[3\\cdot1\\cdot7=21\\]</div><div class=\"facit-matte\">\\[3\\cdot2\\cdot6=36\\]</div><div class=\"facit-matte\">\\[3\\cdot3\\cdot5=45\\]</div><div class=\"facit-matte\">\\[3\\cdot4\\cdot4=48\\]</div></li><li><p class=\"facit-rubrik\">Produkten är störst när talen är lika</p><p>\\(a=b=4\\) ger den största arean, 48 m².</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=b=4\\), som ger arean 48 m²</p></div></div></div></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -126059,7 +126174,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.91",
@@ -126072,8 +126188,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Ett mobilabonnemang kostar 129 kr i månaden. Varje extra minut kostar 0,60 kr. Skriv en formel för priset y kr en månad med x extra minuter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Priset för x extra minuter</p><div class=\"facit-matte\">\\[0{,}60\\cdot x=0{,}60x\\]</div></li><li><p class=\"facit-rubrik\">Lägg till månadsavgiften</p><div class=\"facit-matte\">\\[y=129+0{,}60x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=129+0{,}60x\\).</p></div>",
+    "t": "<p>Ett mobilabonnemang kostar 129 kr i månaden. Varje extra minut kostar 0,60 kr. Skriv en formel för priset \\(y\\) kr en månad med \\(x\\) extra minuter.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,60 kr per extra minut blir \\(0{,}60x\\) kr</p><div class=\"facit-matte\">\\[0{,}60\\cdot x=0{,}60x\\]</div></li><li><p class=\"facit-rubrik\">Månadsavgiften 129 kr betalas alltid</p><div class=\"facit-matte\">\\[y=129+0{,}60x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=129+0{,}60x\\)</p></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -126093,7 +126209,7 @@ window.BANKMA1 = [
       "Skapa och använda matematiska modeller"
     ],
     "svarFormat": "uttryck",
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.92",
@@ -126107,7 +126223,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "3/4/4",
     "t": "<p>Ett kubmönster följer tabellen.</p><table class='data'><tr><th>figur</th><td>1</td><td>2</td><td>3</td><td>4</td></tr><tr><th>vita</th><td>1</td><td>4</td><td>9</td><td>16</td></tr><tr><th>grå</th><td>0</td><td>1</td><td>3</td><td>6</td></tr></table><p>a) Bestäm antalet vita och grå i figur 8.<br>b) Skriv formler för de båda följderna.<br>c) Härled en formel för totalantalet och motivera.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De vita kuberna följer kvadrattalen, så i figur 8 finns \\(8^2=64\\) vita.</p></li><li><p>De grå följer \\(0,1,3,6,\\ldots\\), alltså triangelantalen \\(\\frac{n(n-1)}2\\).</p></li><li><p>För \\(n=8\\) blir det \\(\\frac{8\\cdot7}{2}=28\\) grå.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Vita:</strong></p><div class=\"facit-matte\">\\[V(n)=n^2\\].</div></div></li><li><div class=\"facit-berakning\"><p><strong>Grå:</strong></p><div class=\"facit-matte\">\\[G(n)=\\frac{n(n-1)}2\\].</div></div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Totalantalet är</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[T(n)=n^2+\\frac{n(n-1)}2=\\frac{2n^2+n^2-n}{2}=\\frac{n(3n-1)}2\\].</div></li><li><p>Formeln stämmer exempelvis för \\(n=1\\): \\(T(1)=1\\), vilket motsvarar tabellen.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">De vita följer kvadrattalen</p><div class=\"facit-matte\">\\[1,\\ 4,\\ 9,\\ 16,\\ \\ldots\\]</div><div class=\"facit-matte\">\\[8^2=64\\]</div></li><li><p class=\"facit-rubrik\">De grå ökar med 1, 2, 3, …</p><p>Figur 5 har 6 + 4 = 10, figur 6 har 15, figur 7 har 21 och figur 8 har 28 grå.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 64 vita och 28 grå</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vita: figur \\(n\\) har \\(n^2\\)</p><div class=\"facit-matte\">\\[V(n)=n^2\\]</div></li><li><p class=\"facit-rubrik\">Grå: summan \\(1+2+\\ldots+(n-1)\\)</p><div class=\"facit-matte\">\\[G(n)=\\dfrac{n(n-1)}{2}\\]</div><div class=\"facit-matte\">\\[G(8)=\\dfrac{8\\cdot7}{2}=28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(n)=n^2\\) och \\(G(n)=\\dfrac{n(n-1)}{2}\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lägg ihop vita och grå</p><div class=\"facit-matte\">\\[T(n)=n^2+\\dfrac{n(n-1)}{2}\\]</div><div class=\"facit-matte\">\\[T(n)=\\dfrac{2n^2+n^2-n}{2}\\]</div><div class=\"facit-matte\">\\[T(n)=\\dfrac{n(3n-1)}{2}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med tabellen</p><div class=\"facit-matte\">\\[T(4)=\\dfrac{4\\cdot11}{2}=22\\]</div><p>Figur 4 har 16 + 6 = 22 kuber.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(T(n)=\\dfrac{n(3n-1)}{2}\\)</p></div></div></div></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -126126,7 +126242,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.93",
@@ -127715,7 +127832,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En tank innehåller 300 liter och töms med 18 liter per minut. Skriv en linjär modell för vattenvolymen \\(V(t)\\) i liter efter \\(t\\) minuter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid \\(t=0\\) finns 300 liter.</p></li><li><p>Eftersom tanken töms minskar volymen med 18 liter per minut, alltså är riktningskoefficienten \\(-18\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=300-18t\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vid \\(t=0\\) finns 300 liter</p><div class=\"facit-matte\">\\[V(0)=300\\]</div></li><li><p class=\"facit-rubrik\">Tanken töms med 18 liter per minut, så riktningskoefficienten är negativ</p><div class=\"facit-matte\">\\[V(t)=300-18t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=300-18t\\)</p></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -127733,7 +127850,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.134",
@@ -127971,8 +128089,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>a) Vid hur många extra minuter är priset lika för A och B?</p><p>b) Vilket abonnemang är billigast om du ringer färre extra minuter än så?</p><p>c) Vilket abonnemang är billigast om du ringer fler extra minuter än så?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma pris</p><div class=\"facit-matte\">\\[129+0{,}80x=189+0{,}30x\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden per minut ska täcka 60 kr</p><div class=\"facit-matte\">\\[0{,}50x=60\\]</div><div class=\"facit-matte\">\\[x=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 extra minuter.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför de fasta avgifterna</p><p>A kostar 129 kr från början och B kostar 189 kr. A är billigare fram till 120 extra minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför priset för nästa minut</p><p>A ökar med 80 öre per minut och B med 30 öre. B är därför billigare efter 120 extra minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div></div></div></div>",
+    "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris \\(y\\) kr för \\(x\\) extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>a) Vid hur många extra minuter är priset lika för A och B?</p><p>b) Vilket abonnemang är billigast om du ringer färre extra minuter än så?</p><p>c) Vilket abonnemang är billigast om du ringer fler extra minuter än så?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma pris: sätt uttrycken lika</p><div class=\"facit-matte\">\\[129+0{,}80x=189+0{,}30x\\]</div></li><li><p class=\"facit-rubrik\">A är 60 kr billigare från början men 50 öre dyrare per minut</p><div class=\"facit-matte\">\\[0{,}50x=60\\]</div><div class=\"facit-matte\">\\[x=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 extra minuter</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A har den lägre fasta avgiften</p><p>Utan extra minuter kostar A 129 kr och B 189 kr. A är billigare ända tills priserna är lika vid 120 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B har det lägre minutpriset</p><p>A ökar med 80 öre per minut och B med 30 öre. Efter 120 minuter är B billigare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div></div></div></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -128011,8 +128129,8 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>Vid hur många extra minuter är priset lika för A och B?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma pris</p><div class=\"facit-matte\">\\[129+0{,}80x=189+0{,}30x\\]</div></li><li><p class=\"facit-rubrik\">Skillnaden per minut ska täcka 60 kr</p><div class=\"facit-matte\">\\[0{,}50x=60\\]</div><div class=\"facit-matte\">\\[x=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 extra minuter.</p></div>",
+        "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris \\(y\\) kr för \\(x\\) extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>Vid hur många extra minuter är priset lika för A och B?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samma pris: sätt uttrycken lika</p><div class=\"facit-matte\">\\[129+0{,}80x=189+0{,}30x\\]</div></li><li><p class=\"facit-rubrik\">A är 60 kr billigare från början men 50 öre dyrare per minut</p><div class=\"facit-matte\">\\[0{,}50x=60\\]</div><div class=\"facit-matte\">\\[x=120\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 120 extra minuter</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Hur mycket skiljer de fasta avgifterna? Hur mycket skiljer minutpriserna?</p>",
@@ -128021,9 +128139,9 @@ window.BANKMA1 = [
       },
       {
         "etikett": "b",
-        "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>Priserna är lika vid 120 extra minuter. Vilket abonnemang är billigast om du ringer färre extra minuter än så?</p>",
+        "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris \\(y\\) kr för \\(x\\) extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>Priserna är lika vid 120 extra minuter. Vilket abonnemang är billigast om du ringer färre extra minuter än så?</p>",
         "kgInstruktion": "Svara A eller B.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför de fasta avgifterna</p><p>A kostar 129 kr från början och B kostar 189 kr. A är billigare fram till 120 extra minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A har den lägre fasta avgiften</p><p>Utan extra minuter kostar A 129 kr och B 189 kr. A är billigare ända tills priserna är lika vid 120 minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Jämför priserna utan några extra minuter.</p>",
@@ -128032,9 +128150,9 @@ window.BANKMA1 = [
       },
       {
         "etikett": "c",
-        "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>Priserna är lika vid 120 extra minuter. Vilket abonnemang är billigast om du ringer fler extra minuter än så?</p>",
+        "t": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris \\(y\\) kr för \\(x\\) extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p><p>Priserna är lika vid 120 extra minuter. Vilket abonnemang är billigast om du ringer fler extra minuter än så?</p>",
         "kgInstruktion": "Svara A eller B.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför priset för nästa minut</p><p>A ökar med 80 öre per minut och B med 30 öre. B är därför billigare efter 120 extra minuter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">B har det lägre minutpriset</p><p>A ökar med 80 öre per minut och B med 30 öre. Efter 120 minuter är B billigare.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Vilket pris ökar minst för varje ny minut?</p>",
@@ -128046,13 +128164,13 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
     ],
-    "spelIntro": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris y kr för x extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p>",
+    "spelIntro": "<p>Två mobilabonnemang har olika priser. Formlerna visar månadens pris \\(y\\) kr för \\(x\\) extra samtalsminuter.</p><p>A. \\(y=129+0{,}80x\\)<br>B. \\(y=189+0{,}30x\\)</p>",
     "svarEnhet": [
       "min",
       null,
       null
     ],
-    "ändrad": "2026-12-18-xy"
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.141",
@@ -166614,9 +166732,9 @@ window.BANKMA1 = [
     "geogebra": false,
     "spel": true,
     "självrättning": true,
-    "t": "<p>Två modeller används för mängden material i ett lager. Vilket påstående stämmer med tabellen?</p><table style=\"border-collapse:collapse;width:100%;max-width:420px\"><thead><tr><th style=\"padding:7px;border:1px solid #8192a3\">Vecka</th><th style=\"padding:7px;border:1px solid #8192a3\">Modell A (ton)</th><th style=\"padding:7px;border:1px solid #8192a3\">Modell B (ton)</th></tr></thead><tbody><tr><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">0</td><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">100</td><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">100</td></tr><tr><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">1</td><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">90</td><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">90</td></tr><tr><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">2</td><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">80</td><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">81</td></tr><tr><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">3</td><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">70</td><td style=\"padding:7px;text-align:center;border:1px solid #8192a3\">72,9</td></tr></tbody></table>",
+    "t": "<p>Två modeller används för mängden material i ett lager. Vilket påstående stämmer med tabellen?</p><table class=\"data\"><thead><tr><th>Vecka</th><th>Modell A (ton)</th><th>Modell B (ton)</th></tr></thead><tbody><tr><td>0</td><td>100</td><td>100</td></tr><tr><td>1</td><td>90</td><td>90</td></tr><tr><td>2</td><td>80</td><td>81</td></tr><tr><td>3</td><td>70</td><td>72,9</td></tr></tbody></table>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2\"><p class=\"facit-rubrik\"><strong>Jämför skillnader respektive kvoter.</strong></p><p>A minskar med 10 ton per vecka. B multipliceras med 0,90 varje vecka.</p><p class=\"facit-svar\"><strong>Svar:</strong> A är linjär och B är exponentiell.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">A minskar med lika många ton varje vecka</p><div class=\"facit-matte\">\\[100-90=10\\]</div><div class=\"facit-matte\">\\[90-80=10\\]</div><div class=\"facit-matte\">\\[80-70=10\\]</div><p>A är linjär.</p></li><li><p class=\"facit-rubrik\">B minskar med lika många procent varje vecka</p><div class=\"facit-matte\">\\[\\dfrac{90}{100}=\\dfrac{81}{90}=\\dfrac{72{,}9}{81}=0{,}9\\]</div><p>B multipliceras med 0,9, så B är exponentiell.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A är linjär och B är exponentiell.</p></div>",
     "ledtrad": "<p>Är förändringen lika stor i ton eller i procent?</p>",
     "rättSvar": null,
     "svarFormat": "text",
@@ -166650,7 +166768,8 @@ window.BANKMA1 = [
       }
     ],
     "omrTidigare": "np_repetition",
-    "familjTidigare": "Funktioner och grafer"
+    "familjTidigare": "Funktioner och grafer",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "8.20",

@@ -188209,8 +188209,8 @@ window.BANKMATO1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>För funktionen \\(f\\) gäller att \\(f(x)=x^2\\) för \\(x\\lt3\\) och \\(f(x)=x+21\\) för \\(x\\ge3\\).</p><p>Bestäm högergränsvärdet \\(\\displaystyle\\lim_{x\\to3^+}f(x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Högergränsvärdet \\(\\lim\\limits_{x\\to3^+}\\) använder uttrycket för \\(x\\gt 3\\)</p><p>Till höger om 3 gäller \\(f(x)=x+21\\).</p></li><li><p class=\"facit-rubrik\">Ett polynom är kontinuerligt: \\(\\lim\\limits_{x\\to a}f(x)=f(a)\\)</p><div class=\"facit-matte\">\\[\\lim_{x\\to3^+}(x+21)=3+21=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\displaystyle\\lim_{x\\to3^+}f(x)=24\\)</p></div>",
+    "t": "<p>\\[f(x)=\\begin{cases}x^2 &amp; x\\lt 3\\\\x+21 &amp; x\\ge 3\\end{cases}\\]</p><p>Vilket värde närmar sig \\(f(x)\\) när \\(x\\) går mot 3 från höger?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Till höger om 3 är \\(x\\gt 3\\)</p><p>Då gäller den undre raden, \\(f(x)=x+21\\).</p></li><li><p class=\"facit-rubrik\">Låt \\(x\\) gå mot 3 från höger</p><div class=\"facit-matte\">\\[\\lim_{x\\to3^+}(x+21)=3+21=24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(x)\\) närmar sig 24.</p></div>",
     "familj": "Vänster- och högergränsvärden",
     "formaga": [
       "procedur"
@@ -188222,10 +188222,10 @@ window.BANKMATO1 = [
     "tolerans": 1e-09,
     "svarFormat": "numeriskt",
     "självrättning": true,
-    "traningsniva": 1,
-    "arbetsinsats": 1,
+    "traningsniva": 2,
+    "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Från höger betyder x-värden som är lite större än 3. Vilket uttryck gäller där?</p>",
+    "ledtrad": "<p>Tänk dig att \\(x=3{,}01\\). Vilken rad i formeln ska du använda då?</p>",
     "tillagd": "ma3 gransvarde 2 2026-12-10",
     "omrTidigare": [
       "gransvarde"

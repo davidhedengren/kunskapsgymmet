@@ -175532,7 +175532,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "typ": "när intervallen inte överlappar",
-    "t": "<p>I mars fick ett parti 21 % i en opinionsmätning med felmarginalen ±2 procentenheter. Nästa mätning har samma felmarginal. Vilket är det minsta heltalsresultat (i procent) som partiet kan få i den nya mätningen, om de två osäkerhetsintervallen inte ska ha någon gemensam punkt?</p>",
+    "t": "<p>I mars fick ett parti 21 % i en opinionsmätning. I nästa mätning ökar stödet för partiet. Felmarginalen är ±2 procentenheter i båda mätningarna.</p><p>Vilket är det lägsta resultatet i hela procent som partiet kan få i den nya mätningen om osäkerhetsintervallen inte får ha någon gemensam punkt?</p>",
     "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Intervallet i mars</p><div class=\"facit-matte\">\\[\\begin{gathered}21-2=19,\\quad 21+2=23\\\\\\Rightarrow [19;\\,23]\\end{gathered}\\]</div></li><li><p class=\"facit-rubrik\">Det nya intervallets nedre gräns måste ligga över 23</p><div class=\"facit-matte\">\\[x-2\\gt 23\\quad\\Rightarrow\\quad x\\gt 25\\]</div><p>Med 25 % blir det nya intervallet 23–27 %, som har punkten 23 gemensam med det gamla. Det minsta heltal som fungerar är 26.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 26 %</p></div>",
     "familj": "Signifikans och statistisk osäkerhet",
     "formaga": [

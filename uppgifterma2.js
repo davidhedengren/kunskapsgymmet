@@ -96509,7 +96509,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationssystemet med substitutionsmetoden.</p><p>\\[\\begin{cases}y=4x\\\\x+y=15\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\(4x\\) i \\(x+y=15\\)</p><div class=\"facit-matte\">\\[x+4x=15\\quad\\Rightarrow\\quad 5x=15\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(y=4x\\)</p><div class=\"facit-matte\">\\[y=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) och \\(y=12\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(y\\) mot \\(4x\\) i \\(x+y=15\\)</p><div class=\"facit-matte\">\\[x+4x=15\\]</div><div class=\"facit-matte\">\\[5x=15\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(y=4x\\)</p><div class=\"facit-matte\">\\[y=4\\cdot3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) och \\(y=12\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -96533,14 +96533,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Den första ekvationen säger att y är 4x. Skriv 4x i stället för y.</p>",
+    "ledtrad": "<p>Den första ekvationen säger att \\(y\\) är \\(4x\\). Skriv \\(4x\\) i stället för \\(y\\).</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1594",
@@ -96554,7 +96555,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationssystemet med substitutionsmetoden.</p><p>\\[\\begin{cases}x=3y\\\\2x+y=21\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(3y\\) i \\(2x+y=21\\)</p><div class=\"facit-matte\">\\[2\\cdot3y+y=21\\quad\\Rightarrow\\quad 7y=21\\quad\\Rightarrow\\quad y=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=3\\) i \\(x=3y\\)</p><div class=\"facit-matte\">\\[x=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\) och \\(y=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(x\\) mot \\(3y\\) i \\(2x+y=21\\)</p><div class=\"facit-matte\">\\[2\\cdot3y+y=21\\]</div><div class=\"facit-matte\">\\[7y=21\\]</div><div class=\"facit-matte\">\\[y=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=3\\) i \\(x=3y\\)</p><div class=\"facit-matte\">\\[x=3\\cdot3=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9\\) och \\(y=3\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -96578,14 +96579,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Här är det x som är utlöst. Sätt in 3y där det står x.</p>",
+    "ledtrad": "<p>Här är det \\(x\\) som är utlöst. Sätt in \\(3y\\) där det står \\(x\\).</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1595",
@@ -96599,7 +96601,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}y=x-2\\\\2x+y=13\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\(x-2\\) i \\(2x+y=13\\)</p><div class=\"facit-matte\">\\[2x+x-2=13\\quad\\Rightarrow\\quad 3x=15\\quad\\Rightarrow\\quad x=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) i \\(y=x-2\\)</p><div class=\"facit-matte\">\\[y=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[2\\cdot5+3=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och \\(y=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(y\\) mot \\(x-2\\) i \\(2x+y=13\\)</p><div class=\"facit-matte\">\\[2x+(x-2)=13\\]</div><div class=\"facit-matte\">\\[3x-2=13\\]</div><div class=\"facit-matte\">\\[3x=15\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) i \\(y=x-2\\)</p><div class=\"facit-matte\">\\[y=5-2=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(2x+y=13\\)</p><div class=\"facit-matte\">\\[2\\cdot5+3=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och \\(y=3\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -96623,14 +96625,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>y är redan utlöst i den första ekvationen.</p>",
+    "ledtrad": "<p>\\(y\\) är redan utlöst i den första ekvationen.</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1596",
@@ -96644,7 +96647,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bestäm \\(x\\) i lösningen till ekvationssystemet.</p><p>\\[\\begin{cases}x=y+6\\\\x+2y=12\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(y+6\\) i \\(x+2y=12\\)</p><div class=\"facit-matte\">\\[y+6+2y=12\\quad\\Rightarrow\\quad 3y=6\\quad\\Rightarrow\\quad y=2\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(x=y+6\\)</p><div class=\"facit-matte\">\\[x=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(x\\) mot \\(y+6\\) i \\(x+2y=12\\)</p><div class=\"facit-matte\">\\[(y+6)+2y=12\\]</div><div class=\"facit-matte\">\\[3y+6=12\\]</div><div class=\"facit-matte\">\\[3y=6\\]</div><div class=\"facit-matte\">\\[y=2\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=2\\) i \\(x=y+6\\)</p><div class=\"facit-matte\">\\[x=2+6=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -96659,8 +96662,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Bestäm y först genom att sätta in x = y + 6. Räkna sedan ut x.</p>",
-    "tillagd": "ma2 substitutionsmetoden 2026-12-10"
+    "ledtrad": "<p>Bestäm först \\(y\\) genom att sätta in \\(x=y+6\\). Räkna sedan ut \\(x\\).</p>",
+    "tillagd": "ma2 substitutionsmetoden 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1597",
@@ -96673,8 +96677,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Omar ska lösa ekvationssystemet nedan med substitutionsmetoden. Vilken ekvation får han när han har ersatt \\(y\\)?</p><p>\\[\\begin{cases}y=3x-2\\\\2x+y=13\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med hela uttrycket \\(3x-2\\)</p><div class=\"facit-matte\">\\[2x+(3x-2)=13\\quad\\Rightarrow\\quad 2x+3x-2=13\\]</div></li><li><p class=\"facit-rubrik\">Lös ekvationen</p><div class=\"facit-matte\">\\[5x=15\\quad\\Rightarrow\\quad x=3,\\qquad y=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+3x-2=13\\)</p></div>",
+    "t": "<p>Omar ska lösa ekvationssystemet nedan med substitutionsmetoden. Vilken ekvation får Omar efter att ha ersatt \\(y\\)?</p><p>\\[\\begin{cases}y=3x-2\\\\2x+y=13\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: hela uttrycket \\(3x-2\\) ska stå där det står \\(y\\)</p><div class=\"facit-matte\">\\[2x+(3x-2)=13\\]</div><div class=\"facit-matte\">\\[2x+3x-2=13\\]</div><p>Ekvationen har bara \\(x\\) kvar. Den ger \\(5x=15\\), så \\(x=3\\) och \\(y=7\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x+3x-2=13\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur",
@@ -96711,8 +96715,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Hela uttrycket 3x − 2 ska stå där det står y.</p>",
-    "tillagd": "ma2 substitutionsmetoden 2026-12-10"
+    "ledtrad": "<p>Hela uttrycket \\(3x-2\\) ska stå där det står \\(y\\).</p>",
+    "tillagd": "ma2 substitutionsmetoden 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1598",
@@ -96726,7 +96731,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ut \\(x\\) ur ekvationen \\(x-4y=3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(4y\\) till båda leden</p><div class=\"facit-matte\">\\[x-4y+4y=3+4y\\quad\\Rightarrow\\quad x=4y+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4y+3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(4y\\) till båda leden i \\(x-4y=3\\)</p><div class=\"facit-matte\">\\[x-4y+4y=3+4y\\]</div><div class=\"facit-matte\">\\[x=4y+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4y+3\\)</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "procedur"
@@ -96762,8 +96767,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Vad ska du göra för att −4y ska försvinna från vänsterledet?</p>",
-    "tillagd": "ma2 substitutionsmetoden 2026-12-10"
+    "ledtrad": "<p>Vad ska du göra för att \\(-4y\\) ska försvinna från vänsterledet?</p>",
+    "tillagd": "ma2 substitutionsmetoden 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1599",
@@ -96777,7 +96783,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}y=-2x+11\\\\y=x+2\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda högerleden är lika med \\(y\\): \\(-2x+11=x+2\\)</p><div class=\"facit-matte\">\\[9=3x\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(y=x+2\\)</p><div class=\"facit-matte\">\\[y=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) och \\(y=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda högerleden är lika med \\(y\\): sätt \\(-2x+11=x+2\\)</p><div class=\"facit-matte\">\\[-2x+11=x+2\\]</div><div class=\"facit-matte\">\\[9=3x\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(y=x+2\\)</p><div class=\"facit-matte\">\\[y=3+2=5\\]</div><p>Kontroll i \\(y=-2x+11\\): \\(-6+11=5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\) och \\(y=5\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -96801,14 +96807,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Båda ekvationerna säger vad y är. Sätt uttrycken lika.</p>",
+    "ledtrad": "<p>Båda ekvationerna säger vad \\(y\\) är. Sätt uttrycken lika.</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1600",
@@ -96822,7 +96829,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}x=5\\\\3x-y=8\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med 5 i \\(3x-y=8\\)</p><div class=\"facit-matte\">\\[15-y=8\\quad\\Rightarrow\\quad y=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och \\(y=7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\) är redan känt: sätt in \\(x=5\\) i \\(3x-y=8\\)</p><div class=\"facit-matte\">\\[3\\cdot5-y=8\\]</div><div class=\"facit-matte\">\\[15-y=8\\]</div><div class=\"facit-matte\">\\[y=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och \\(y=7\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -96846,14 +96853,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Värdet på x är redan givet. Sätt in det i den andra ekvationen.</p>",
+    "ledtrad": "<p>Värdet på \\(x\\) är redan givet. Sätt in det i den andra ekvationen.</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1601",
@@ -96867,7 +96875,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett äpple kostar 3 kr mer än ett päron. Två äpplen och tre päron kostar 46 kr. Vad kostar ett äpple och vad kostar ett päron?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med \\(a\\) för äpplet och \\(p\\) för päronet</p><div class=\"facit-matte\">\\[\\begin{cases}a=p+3\\\\2a+3p=46\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(a\\) med \\(p+3\\)</p><div class=\"facit-matte\">\\[2(p+3)+3p=46\\quad\\Rightarrow\\quad 5p+6=46\\quad\\Rightarrow\\quad p=8\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(a=p+3\\)</p><div class=\"facit-matte\">\\[a=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett äpple kostar 11 kr och ett päron 8 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med \\(a\\) kr för ett äpple och \\(p\\) kr för ett päron</p><div class=\"facit-matte\">\\[\\begin{cases}a=p+3\\\\2a+3p=46\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(a\\) mot \\(p+3\\) i \\(2a+3p=46\\)</p><div class=\"facit-matte\">\\[2(p+3)+3p=46\\]</div><div class=\"facit-matte\">\\[5p+6=46\\]</div><div class=\"facit-matte\">\\[5p=40\\]</div><div class=\"facit-matte\">\\[p=8\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(p=8\\) i \\(a=p+3\\)</p><div class=\"facit-matte\">\\[a=8+3=11\\]</div><p>Kontroll: \\(2\\cdot11+3\\cdot8=46\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ett äpple kostar 11 kr och ett päron 8 kr.</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "modellering",
@@ -96899,7 +96907,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "äpple (kr)",
       "päron (kr)"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1602",
@@ -96913,7 +96922,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ekvationssystemet har en lösning där \\(x=2\\). Bestäm \\(k\\).</p><p>\\[\\begin{cases}y=kx\\\\x+y=16\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(x+y=16\\)</p><div class=\"facit-matte\">\\[2+y=16\\quad\\Rightarrow\\quad y=14\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=14\\) i \\(y=kx\\)</p><div class=\"facit-matte\">\\[14=2k\\quad\\Rightarrow\\quad k=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(x+y=16\\), som inte innehåller \\(k\\)</p><div class=\"facit-matte\">\\[2+y=16\\]</div><div class=\"facit-matte\">\\[y=14\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=14\\) i \\(y=kx\\)</p><div class=\"facit-matte\">\\[14=2k\\]</div><div class=\"facit-matte\">\\[k=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=7\\)</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "procedur",
@@ -96929,8 +96938,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Använd ekvationen utan k för att få y först.</p>",
-    "tillagd": "ma2 substitutionsmetoden 2026-12-10"
+    "ledtrad": "<p>Använd ekvationen utan \\(k\\) för att få \\(y\\) först.</p>",
+    "tillagd": "ma2 substitutionsmetoden 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1603",
@@ -96944,7 +96954,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationssystemet med substitutionsmetoden.</p><p>\\[\\begin{cases}y=2x+3\\\\4x-y=7\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\((2x+3)\\). Minustecknet gäller hela parentesen</p><div class=\"facit-matte\">\\[4x-(2x+3)=7\\quad\\Rightarrow\\quad 2x-3=7\\quad\\Rightarrow\\quad x=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) i \\(y=2x+3\\)</p><div class=\"facit-matte\">\\[y=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och \\(y=13\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(y\\) mot \\((2x+3)\\); minustecknet gäller hela parentesen</p><div class=\"facit-matte\">\\[4x-(2x+3)=7\\]</div><div class=\"facit-matte\">\\[4x-2x-3=7\\]</div><div class=\"facit-matte\">\\[2x=10\\]</div><div class=\"facit-matte\">\\[x=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) i \\(y=2x+3\\)</p><div class=\"facit-matte\">\\[y=2\\cdot5+3=13\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(4x-y=7\\)</p><div class=\"facit-matte\">\\[4\\cdot5-13=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5\\) och \\(y=13\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -96968,14 +96978,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
-    "ledtrad": "<p>Sätt uttrycket för y inom parentes. Vad händer med tecknen?</p>",
+    "ledtrad": "<p>Sätt uttrycket för \\(y\\) inom parentes. Vad händer med tecknen?</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1604",
@@ -96989,7 +97000,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett 18 m långt rep klipps i två delar. Den ena delen är dubbelt så lång som den andra. Hur långa är delarna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med den långa delen \\(l\\) och den korta \\(k\\)</p><div class=\"facit-matte\">\\[\\begin{cases}l=2k\\\\l+k=18\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(l\\) med \\(2k\\)</p><div class=\"facit-matte\">\\[2k+k=18\\quad\\Rightarrow\\quad k=6,\\qquad l=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delarna är 12 m och 6 m.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med den långa delen \\(l\\) m och den korta \\(k\\) m</p><div class=\"facit-matte\">\\[\\begin{cases}l=2k\\\\l+k=18\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(l\\) mot \\(2k\\) i \\(l+k=18\\)</p><div class=\"facit-matte\">\\[2k+k=18\\]</div><div class=\"facit-matte\">\\[3k=18\\]</div><div class=\"facit-matte\">\\[k=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k=6\\) i \\(l=2k\\)</p><div class=\"facit-matte\">\\[l=2\\cdot6=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delarna är 12 m och 6 m.</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "modellering",
@@ -97021,7 +97032,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "långa delen (m)",
       "korta delen (m)"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1605",
@@ -97035,7 +97047,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationssystemet med substitutionsmetoden.</p><p>\\[\\begin{cases}y=\\dfrac12x+2\\\\3x-2y=8\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\(\\left(\\dfrac12x+2\\right)\\)</p><div class=\"facit-matte\">\\[3x-2\\left(\\frac12x+2\\right)=8\\quad\\Rightarrow\\quad 3x-x-4=8\\quad\\Rightarrow\\quad x=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=6\\)</p><div class=\"facit-matte\">\\[y=\\frac12\\cdot6+2=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\) och \\(y=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(y\\) mot \\(\\frac12x+2\\) i \\(3x-2y=8\\)</p><div class=\"facit-matte\">\\[3x-2\\left(\\frac12x+2\\right)=8\\]</div><div class=\"facit-matte\">\\[3x-x-4=8\\]</div><div class=\"facit-matte\">\\[2x=12\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=6\\) i \\(y=\\frac12x+2\\)</p><div class=\"facit-matte\">\\[y=\\frac12\\cdot6+2=5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(3x-2y=8\\)</p><div class=\"facit-matte\">\\[3\\cdot6-2\\cdot5=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\) och \\(y=5\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -97059,14 +97071,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Multiplicera in −2 i hela parentesen.</p>",
+    "ledtrad": "<p>Multiplicera in \\(-2\\) i hela parentesen.</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1606",
@@ -97080,7 +97093,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationssystemet med substitutionsmetoden. Lös först ut \\(x\\) ur den första ekvationen.</p><p>\\[\\begin{cases}x+3y=10\\\\2x-y=-1\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(x\\): \\(x=10-3y\\)</p><p>Sätt in i den andra ekvationen.</p><div class=\"facit-matte\">\\[2(10-3y)-y=-1\\quad\\Rightarrow\\quad 20-7y=-1\\quad\\Rightarrow\\quad y=3\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(x=10-3y\\)</p><div class=\"facit-matte\">\\[x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[1+9=10,\\qquad 2-3=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) och \\(y=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(x\\) ur \\(x+3y=10\\)</p><div class=\"facit-matte\">\\[x=10-3y\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(x\\) mot \\(10-3y\\) i \\(2x-y=-1\\)</p><div class=\"facit-matte\">\\[2(10-3y)-y=-1\\]</div><div class=\"facit-matte\">\\[20-6y-y=-1\\]</div><div class=\"facit-matte\">\\[20-7y=-1\\]</div><div class=\"facit-matte\">\\[-7y=-21\\]</div><div class=\"facit-matte\">\\[y=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=3\\) i \\(x=10-3y\\)</p><div class=\"facit-matte\">\\[x=10-3\\cdot3=1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(x=1\\) och \\(y=3\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[1+3\\cdot3=10\\]</div><div class=\"facit-matte\">\\[2\\cdot1-3=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1\\) och \\(y=3\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -97104,14 +97117,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>x har koefficienten 1 i den första ekvationen, så den är lätt att lösa ut.</p>",
+    "ledtrad": "<p>\\(x\\) har koefficienten 1 i den första ekvationen, så det är lätt att lösa ut.</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1607",
@@ -97125,7 +97139,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}y=-3x+4\\\\2x+y=7\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\(-3x+4\\)</p><div class=\"facit-matte\">\\[2x-3x+4=7\\quad\\Rightarrow\\quad -x=3\\quad\\Rightarrow\\quad x=-3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=-3\\)</p><div class=\"facit-matte\">\\[y=-3\\cdot(-3)+4=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(y=13\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(y\\) mot \\(-3x+4\\) i \\(2x+y=7\\)</p><div class=\"facit-matte\">\\[2x+(-3x+4)=7\\]</div><div class=\"facit-matte\">\\[-x+4=7\\]</div><div class=\"facit-matte\">\\[-x=3\\]</div><div class=\"facit-matte\">\\[x=-3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=-3\\) i \\(y=-3x+4\\)</p><div class=\"facit-matte\">\\[y=-3\\cdot(-3)+4=9+4=13\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(2x+y=7\\)</p><div class=\"facit-matte\">\\[2\\cdot(-3)+13=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(y=13\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -97156,7 +97170,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1608",
@@ -97170,7 +97185,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationssystemet med substitutionsmetoden.</p><p>\\[\\begin{cases}y=0{,}5x-1\\\\x+2y=10\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\((0{,}5x-1)\\)</p><div class=\"facit-matte\">\\[x+2(0{,}5x-1)=10\\quad\\Rightarrow\\quad 2x-2=10\\quad\\Rightarrow\\quad x=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=6\\)</p><div class=\"facit-matte\">\\[y=0{,}5\\cdot6-1=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\) och \\(y=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(y\\) mot \\(0{,}5x-1\\) i \\(x+2y=10\\)</p><div class=\"facit-matte\">\\[x+2(0{,}5x-1)=10\\]</div><div class=\"facit-matte\">\\[x+x-2=10\\]</div><div class=\"facit-matte\">\\[2x=12\\]</div><div class=\"facit-matte\">\\[x=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=6\\) i \\(y=0{,}5x-1\\)</p><div class=\"facit-matte\">\\[y=0{,}5\\cdot6-1=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(x+2y=10\\)</p><div class=\"facit-matte\">\\[6+2\\cdot2=10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=6\\) och \\(y=2\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -97194,14 +97209,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>2 gånger 0,5x blir ett heltal gånger x.</p>",
+    "ledtrad": "<p>\\(2\\cdot0{,}5x\\) blir ett heltal gånger \\(x\\).</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1609",
@@ -97214,8 +97230,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>Theo ska lösa ekvationssystemet nedan. Han ersätter \\(y\\) och skriver \\(5x-2x-8=11\\). Vad är fel?</p><p>\\[\\begin{cases}y=x-4\\\\5x-2y=11\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\((x-4)\\): \\(5x-2(x-4)=11\\)</p><div class=\"facit-matte\">\\[5x-2x+8=11\\quad\\Rightarrow\\quad 3x=3\\quad\\Rightarrow\\quad x=1\\]</div></li><li><p class=\"facit-rubrik\">Theos fel</p><p>Han multiplicerade bara \\(x\\) med \\(-2\\). Termen \\(-4\\) ska också multipliceras: \\(-2\\cdot(-4)=+8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det ska stå \\(+8\\), eftersom \\(-2\\cdot(-4)=+8\\).</p></div>",
+    "t": "<p>Theo ska lösa ekvationssystemet nedan. Theo ersätter \\(y\\) och skriver \\(5x-2x-8=11\\). Vad är fel?</p><p>\\[\\begin{cases}y=x-4\\\\5x-2y=11\\end{cases}\\]</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(y\\) mot \\((x-4)\\) i \\(5x-2y=11\\)</p><div class=\"facit-matte\">\\[5x-2(x-4)=11\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera in \\(-2\\) i båda termerna: \\(-2\\cdot(-4)=+8\\)</p><div class=\"facit-matte\">\\[5x-2x+8=11\\]</div><div class=\"facit-matte\">\\[3x=3\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li><li><p class=\"facit-rubrik\">Jämför med Theos rad \\(5x-2x-8=11\\)</p><p>Theo multiplicerade bara \\(x\\) med \\(-2\\). Termen \\(-4\\) ska också multipliceras, och \\(-2\\cdot(-4)=+8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det ska stå \\(+8\\), eftersom \\(-2\\cdot(-4)=+8\\).</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "resonemang",
@@ -97252,8 +97268,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Skriv uttrycket för y inom parentes och multiplicera in −2 i båda termerna.</p>",
-    "tillagd": "ma2 substitutionsmetoden 2026-12-10"
+    "ledtrad": "<p>Skriv uttrycket för \\(y\\) inom parentes och multiplicera in \\(-2\\) i båda termerna.</p>",
+    "tillagd": "ma2 substitutionsmetoden 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1610",
@@ -97267,7 +97284,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En vuxenbiljett till tåget kostar dubbelt så mycket som en barnbiljett. Två vuxna och tre barn betalar 490 kr. Vad kostar biljetterna?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med priserna \\(v\\) och \\(b\\)</p><div class=\"facit-matte\">\\[\\begin{cases}v=2b\\\\2v+3b=490\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(v\\) med \\(2b\\)</p><div class=\"facit-matte\">\\[4b+3b=490\\quad\\Rightarrow\\quad 7b=490\\quad\\Rightarrow\\quad b=70\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(v=2b\\)</p><div class=\"facit-matte\">\\[v=140\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En vuxenbiljett kostar 140 kr och en barnbiljett 70 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med vuxenpriset \\(v\\) kr och barnpriset \\(b\\) kr</p><div class=\"facit-matte\">\\[\\begin{cases}v=2b\\\\2v+3b=490\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(v\\) mot \\(2b\\) i \\(2v+3b=490\\)</p><div class=\"facit-matte\">\\[2\\cdot2b+3b=490\\]</div><div class=\"facit-matte\">\\[7b=490\\]</div><div class=\"facit-matte\">\\[b=70\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(b=70\\) i \\(v=2b\\)</p><div class=\"facit-matte\">\\[v=2\\cdot70=140\\]</div><p>Kontroll: \\(2\\cdot140+3\\cdot70=490\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En vuxenbiljett kostar 140 kr och en barnbiljett 70 kr.</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "modellering",
@@ -97299,7 +97316,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "vuxen (kr)",
       "barn (kr)"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1611",
@@ -97313,7 +97331,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ekvationssystemet har en lösning där \\(x=2\\). Bestäm \\(a\\).</p><p>\\[\\begin{cases}y=3x+a\\\\x+y=9\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(x+y=9\\)</p><div class=\"facit-matte\">\\[y=7\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=7\\) i \\(y=3x+a\\)</p><div class=\"facit-matte\">\\[7=6+a\\quad\\Rightarrow\\quad a=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(x+y=9\\), som inte innehåller \\(a\\)</p><div class=\"facit-matte\">\\[2+y=9\\]</div><div class=\"facit-matte\">\\[y=7\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=7\\) i \\(y=3x+a\\)</p><div class=\"facit-matte\">\\[7=3\\cdot2+a\\]</div><div class=\"facit-matte\">\\[7=6+a\\]</div><div class=\"facit-matte\">\\[a=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\)</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "procedur",
@@ -97329,8 +97347,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Bestäm först y med ekvationen som inte innehåller a.</p>",
-    "tillagd": "ma2 substitutionsmetoden 2026-12-10"
+    "ledtrad": "<p>Bestäm först \\(y\\) med ekvationen som inte innehåller \\(a\\).</p>",
+    "tillagd": "ma2 substitutionsmetoden 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1612",
@@ -97344,7 +97363,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationssystemet med substitutionsmetoden.</p><p>\\[\\begin{cases}x=2y-1\\\\3x-4y=5\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\((2y-1)\\)</p><div class=\"facit-matte\">\\[3(2y-1)-4y=5\\quad\\Rightarrow\\quad 2y-3=5\\quad\\Rightarrow\\quad y=4\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(x=2y-1\\)</p><div class=\"facit-matte\">\\[x=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\) och \\(y=4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(x\\) mot \\((2y-1)\\) i \\(3x-4y=5\\)</p><div class=\"facit-matte\">\\[3(2y-1)-4y=5\\]</div><div class=\"facit-matte\">\\[6y-3-4y=5\\]</div><div class=\"facit-matte\">\\[2y=8\\]</div><div class=\"facit-matte\">\\[y=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=4\\) i \\(x=2y-1\\)</p><div class=\"facit-matte\">\\[x=2\\cdot4-1=7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(3x-4y=5\\)</p><div class=\"facit-matte\">\\[3\\cdot7-4\\cdot4=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=7\\) och \\(y=4\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -97368,14 +97387,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Här är x utlöst. Sätt in 2y − 1 inom parentes.</p>",
+    "ledtrad": "<p>Här är \\(x\\) utlöst. Sätt in \\(2y-1\\) inom parentes.</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1613",
@@ -97389,7 +97409,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm skärningspunkten mellan linjerna \\(y=4x-3\\) och \\(y=x+6\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I skärningspunkten är \\(y\\)-värdena lika: \\(4x-3=x+6\\)</p><div class=\"facit-matte\">\\[3x=9\\quad\\Rightarrow\\quad x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(y=x+6\\)</p><div class=\"facit-matte\">\\[y=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skärningspunkten är \\((3,\\ 9)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I skärningspunkten är \\(y\\)-värdena lika</p><div class=\"facit-matte\">\\[4x-3=x+6\\]</div><div class=\"facit-matte\">\\[3x=9\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(y=x+6\\)</p><div class=\"facit-matte\">\\[y=3+6=9\\]</div><p>Kontroll i \\(y=4x-3\\): \\(12-3=9\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skärningspunkten är \\((3,\\ 9)\\).</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -97413,14 +97433,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Skärningspunkten ligger på båda linjerna. Sätt uttrycken för y lika.</p>",
+    "ledtrad": "<p>Skärningspunkten ligger på båda linjerna. Sätt uttrycken för \\(y\\) lika.</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1614",
@@ -97434,7 +97455,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Wilma löser ekvationssystemet nedan med substitutionsmetoden och får \\(0=0\\). Vad betyder det?</p><p>\\[\\begin{cases}y=2x-1\\\\4x-2y=2\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\((2x-1)\\)</p><div class=\"facit-matte\">\\[4x-2(2x-1)=2\\quad\\Rightarrow\\quad 4x-4x+2=2\\quad\\Rightarrow\\quad 0=0\\]</div></li><li><p class=\"facit-rubrik\">Tolkning</p><p>Påståendet är sant för alla \\(x\\). Den andra ekvationen är den första multiplicerad med 2, så båda beskriver samma linje.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systemet har oändligt många lösningar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(y\\) mot \\((2x-1)\\) i \\(4x-2y=2\\)</p><div class=\"facit-matte\">\\[4x-2(2x-1)=2\\]</div><div class=\"facit-matte\">\\[4x-4x+2=2\\]</div><div class=\"facit-matte\">\\[0=0\\]</div></li><li><p class=\"facit-rubrik\">\\(0=0\\) är sant för alla \\(x\\)</p><p>Varje \\(x\\) ger en lösning. Den andra ekvationen är den första multiplicerad med 2 (\\(2y=4x-2\\)), så båda beskriver samma linje.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Systemet har oändligt många lösningar.</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "begrepp",
@@ -97471,8 +97492,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>0 = 0 är alltid sant. Vad säger det om linjerna?</p>",
-    "tillagd": "ma2 substitutionsmetoden 2026-12-10"
+    "ledtrad": "<p>\\(0=0\\) är alltid sant. Vad säger det om linjerna?</p>",
+    "tillagd": "ma2 substitutionsmetoden 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1615",
@@ -97486,7 +97508,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Bestäm \\(x\\)-koordinaterna för skärningspunkterna mellan kurvan \\(y=x^2\\) och linjen \\(y=2x+3\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitution: sätt \\(x^2=2x+3\\)</p><div class=\"facit-matte\">\\[x^2-2x-3=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1+3}=1\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[x=3:\\ 9=2\\cdot3+3,\\qquad x=-1:\\ 1=2\\cdot(-1)+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda uttrycken är lika med \\(y\\): sätt \\(x^2=2x+3\\)</p><div class=\"facit-matte\">\\[x^2=2x+3\\]</div><div class=\"facit-matte\">\\[x^2-2x-3=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(p=-2\\) och \\(q=-3\\)</p><div class=\"facit-matte\">\\[x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\]</div><div class=\"facit-matte\">\\[x=1\\pm\\sqrt{1+3}\\]</div><div class=\"facit-matte\">\\[x=1\\pm2\\]</div></li><li><p class=\"facit-rubrik\">Två rötter, en med plus och en med minus</p><div class=\"facit-matte\">\\[x_1=1+2=3\\]</div><div class=\"facit-matte\">\\[x_2=1-2=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: kurvan och linjen ger samma \\(y\\)</p><div class=\"facit-matte\">\\[3^2=9=2\\cdot3+3\\]</div><div class=\"facit-matte\">\\[(-1)^2=1=2\\cdot(-1)+3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-1\\) och \\(x=3\\)</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "procedur",
@@ -97517,8 +97539,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Båda ekvationerna säger vad y är. Sätt dem lika och lös andragradsekvationen.</p>",
-    "tillagd": "ma2 substitutionsmetoden 2026-12-10"
+    "ledtrad": "<p>Båda ekvationerna säger vad \\(y\\) är. Sätt dem lika och lös andragradsekvationen.</p>",
+    "tillagd": "ma2 substitutionsmetoden 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1616",
@@ -97532,7 +97555,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ekvationssystemet har en lösning där \\(x=2\\). Bestäm \\(a\\) och lösningens \\(y\\)-värde.</p><p>\\[\\begin{cases}y=ax+1\\\\2x+y=13\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(2x+y=13\\)</p><div class=\"facit-matte\">\\[4+y=13\\quad\\Rightarrow\\quad y=9\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=9\\) i \\(y=ax+1\\)</p><div class=\"facit-matte\">\\[9=2a+1\\quad\\Rightarrow\\quad a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\) och \\(y=9\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(2x+y=13\\), som inte innehåller \\(a\\)</p><div class=\"facit-matte\">\\[4+y=13\\]</div><div class=\"facit-matte\">\\[y=9\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) och \\(y=9\\) i \\(y=ax+1\\)</p><div class=\"facit-matte\">\\[9=2a+1\\]</div><div class=\"facit-matte\">\\[8=2a\\]</div><div class=\"facit-matte\">\\[a=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4\\) och \\(y=9\\)</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "procedur",
@@ -97557,14 +97580,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Använd först ekvationen utan a.</p>",
+    "ledtrad": "<p>Använd först ekvationen utan \\(a\\).</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "a",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1617",
@@ -97578,7 +97602,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}x=2(y-1)\\\\3x-2y=14\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(x\\) med \\(2(y-1)=2y-2\\)</p><div class=\"facit-matte\">\\[3(2y-2)-2y=14\\quad\\Rightarrow\\quad 6y-6-2y=14\\quad\\Rightarrow\\quad 4y=20\\quad\\Rightarrow\\quad y=5\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(x=2(y-1)\\)</p><div class=\"facit-matte\">\\[x=2\\cdot4=8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: sätt in \\(x\\) och \\(y\\) i båda ekvationerna</p><div class=\"facit-matte\">\\[3\\cdot8-2\\cdot5=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\) och \\(y=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera ut \\(x=2(y-1)\\)</p><div class=\"facit-matte\">\\[x=2y-2\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(x\\) mot \\((2y-2)\\) i \\(3x-2y=14\\)</p><div class=\"facit-matte\">\\[3(2y-2)-2y=14\\]</div><div class=\"facit-matte\">\\[6y-6-2y=14\\]</div><div class=\"facit-matte\">\\[4y=20\\]</div><div class=\"facit-matte\">\\[y=5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=5\\) i \\(x=2(y-1)\\)</p><div class=\"facit-matte\">\\[x=2\\cdot4=8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(3x-2y=14\\)</p><div class=\"facit-matte\">\\[3\\cdot8-2\\cdot5=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=8\\) och \\(y=5\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -97602,14 +97626,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Multiplicera först ut 2(y − 1). Sätt sedan in i den andra ekvationen.</p>",
+    "ledtrad": "<p>Multiplicera först ut \\(2(y-1)\\). Sätt sedan in i den andra ekvationen.</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1618",
@@ -97623,7 +97648,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>En rektangel har omkretsen 44 cm. Längden är 4 cm mer än dubbla bredden. Bestäm längden och bredden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna: omkretsen \\(2l+2b=44\\)</p><div class=\"facit-matte\">\\[\\begin{cases}l=2b+4\\\\2l+2b=44\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Ersätt \\(l\\) med \\(2b+4\\)</p><div class=\"facit-matte\">\\[2(2b+4)+2b=44\\quad\\Rightarrow\\quad 6b+8=44\\quad\\Rightarrow\\quad b=6\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(l=2b+4\\)</p><div class=\"facit-matte\">\\[l=16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längden är 16 cm och bredden 6 cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med längden \\(l\\) cm och bredden \\(b\\) cm</p><div class=\"facit-matte\">\\[\\begin{cases}l=2b+4\\\\2l+2b=44\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(l\\) mot \\(2b+4\\) i omkretsen</p><div class=\"facit-matte\">\\[2(2b+4)+2b=44\\]</div><div class=\"facit-matte\">\\[4b+8+2b=44\\]</div><div class=\"facit-matte\">\\[6b=36\\]</div><div class=\"facit-matte\">\\[b=6\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(b=6\\) i \\(l=2b+4\\)</p><div class=\"facit-matte\">\\[l=2\\cdot6+4=16\\]</div><p>Kontroll: \\(2\\cdot16+2\\cdot6=44\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Längden är 16 cm och bredden 6 cm.</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "modellering",
@@ -97648,14 +97673,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
-    "ledtrad": "<p>Översätt ”4 cm mer än dubbla bredden” till ett uttryck i b.</p>",
+    "ledtrad": "<p>Översätt ”4 cm mer än dubbla bredden” till ett uttryck i \\(b\\).</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "längd (cm)",
       "bredd (cm)"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1619",
@@ -97669,7 +97695,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Lös ekvationssystemet.</p><p>\\[\\begin{cases}y=\\dfrac{x+3}{2}\\\\3x-4y=-2\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\): \\(4\\cdot\\dfrac{x+3}{2}=2(x+3)\\)</p><div class=\"facit-matte\">\\[3x-2(x+3)=-2\\quad\\Rightarrow\\quad x-6=-2\\quad\\Rightarrow\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[y=\\frac{4+3}{2}=3{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) och \\(y=3{,}5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(y\\) mot \\(\\frac{x+3}{2}\\) i \\(3x-4y=-2\\)</p><div class=\"facit-matte\">\\[3x-4\\cdot\\frac{x+3}{2}=-2\\]</div></li><li><p class=\"facit-rubrik\">Förenkla: \\(4\\cdot\\frac{x+3}{2}=2(x+3)\\)</p><div class=\"facit-matte\">\\[3x-2(x+3)=-2\\]</div><div class=\"facit-matte\">\\[3x-2x-6=-2\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i \\(y=\\frac{x+3}{2}\\)</p><div class=\"facit-matte\">\\[y=\\frac{4+3}{2}=3{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(3x-4y=-2\\)</p><div class=\"facit-matte\">\\[3\\cdot4-4\\cdot3{,}5=12-14=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=4\\) och \\(y=3{,}5\\)</p></div>",
     "familj": "Lösa med substitutionsmetoden",
     "formaga": [
       "procedur"
@@ -97700,7 +97726,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1620",
@@ -97714,7 +97741,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Linjen \\(y=8x-15\\) och kurvan \\(y=x^2+1\\) har exakt en gemensam punkt. Bestäm punkten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitution: sätt \\(x^2+1=8x-15\\)</p><div class=\"facit-matte\">\\[x^2-8x+16=0\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\(x^2-8x+16=(x-4)^2\\)</p><div class=\"facit-matte\">\\[(x-4)^2=0\\quad\\Rightarrow\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[y=4^2+1=17\\]</div><p>Ekvationen har bara en rot, så linjen tangerar kurvan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten är \\((4,\\ 17)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda uttrycken är lika med \\(y\\): sätt \\(x^2+1=8x-15\\)</p><div class=\"facit-matte\">\\[x^2+1=8x-15\\]</div><div class=\"facit-matte\">\\[x^2-8x+16=0\\]</div></li><li><p class=\"facit-rubrik\">Kvadreringsregeln: \\(x^2-8x+16=(x-4)^2\\)</p><div class=\"facit-matte\">\\[(x-4)^2=0\\]</div><div class=\"facit-matte\">\\[x=4\\]</div><p>Ekvationen har bara en rot, så linjen tangerar kurvan.</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i \\(y=x^2+1\\)</p><div class=\"facit-matte\">\\[y=4^2+1=17\\]</div><p>Kontroll i linjen: \\(8\\cdot4-15=17\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten är \\((4,\\ 17)\\).</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "procedur",
@@ -97739,14 +97766,15 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Sätt uttrycken för y lika. Andragradsekvationen har en dubbelrot.</p>",
+    "ledtrad": "<p>Sätt uttrycken för \\(y\\) lika. Andragradsekvationen har en dubbelrot.</p>",
     "tillagd": "ma2 substitutionsmetoden 2026-12-10",
     "svarsstruktur": "ordnad",
     "svarEtiketter": [
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1621",
@@ -97760,7 +97788,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>För vilket värde på \\(a\\) saknar ekvationssystemet lösning?</p><p>\\[\\begin{cases}y=ax+1\\\\5x-y=3\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ersätt \\(y\\) med \\((ax+1)\\)</p><div class=\"facit-matte\">\\[5x-(ax+1)=3\\quad\\Rightarrow\\quad (5-a)x=4\\]</div></li><li><p class=\"facit-rubrik\">Ingen lösning när koefficienten framför \\(x\\) är 0</p><p>Med \\(a=5\\) blir ekvationen \\(0\\cdot x=4\\), som aldrig stämmer.</p></li><li><p class=\"facit-rubrik\">Med linjer</p><p>Båda linjerna får då \\(k=5\\) men olika \\(m\\), så de är parallella.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(y\\) mot \\((ax+1)\\) i \\(5x-y=3\\)</p><div class=\"facit-matte\">\\[5x-(ax+1)=3\\]</div><div class=\"facit-matte\">\\[5x-ax-1=3\\]</div><div class=\"facit-matte\">\\[(5-a)x=4\\]</div></li><li><p class=\"facit-rubrik\">Ingen lösning när koefficienten framför \\(x\\) är 0</p><p>Med \\(a=5\\) blir ekvationen \\(0\\cdot x=4\\), som aldrig stämmer.</p></li><li><p class=\"facit-rubrik\">Med \\(a=5\\) är linjerna parallella</p><p>Den andra ekvationen är \\(y=5x-3\\). Båda linjerna får då riktningskoefficienten 5 men olika \\(m\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=5\\)</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "begrepp",
@@ -97776,8 +97804,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 4,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Sätt in och samla x-termerna. När går ekvationen inte att lösa?</p>",
-    "tillagd": "ma2 substitutionsmetoden 2026-12-10"
+    "ledtrad": "<p>Sätt in och samla \\(x\\)-termerna. När går ekvationen inte att lösa?</p>",
+    "tillagd": "ma2 substitutionsmetoden 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1622",
@@ -97790,8 +97819,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Om 5 år är Mira dubbelt så gammal som Leo. För 3 år sedan var hon tre gånger så gammal som han. Hur gamla är de nu?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med åldrarna \\(m\\) och \\(l\\)</p><div class=\"facit-matte\">\\[\\begin{cases}m+5=2(l+5)\\\\m-3=3(l-3)\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(m\\) ur den första: \\(m=2l+5\\)</p><div class=\"facit-matte\">\\[2l+5-3=3l-9\\quad\\Rightarrow\\quad l=11\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(m=2l+5\\)</p><div class=\"facit-matte\">\\[m=27\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[27+5=32=2\\cdot16,\\qquad 27-3=24=3\\cdot8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mira är 27 år och Leo 11 år.</p></div>",
+    "t": "<p>Om 5 år är Mira dubbelt så gammal som Leo. För 3 år sedan var Mira tre gånger så gammal som Leo. Hur gamla är de nu?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ekvationerna med Miras ålder \\(m\\) år och Leos ålder \\(l\\) år</p><div class=\"facit-matte\">\\[\\begin{cases}m+5=2(l+5)\\\\m-3=3(l-3)\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(m\\) ur den första ekvationen</p><div class=\"facit-matte\">\\[m+5=2l+10\\]</div><div class=\"facit-matte\">\\[m=2l+5\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(m\\) mot \\(2l+5\\) i den andra ekvationen</p><div class=\"facit-matte\">\\[2l+5-3=3(l-3)\\]</div><div class=\"facit-matte\">\\[2l+2=3l-9\\]</div><div class=\"facit-matte\">\\[l=11\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(l=11\\) i \\(m=2l+5\\)</p><div class=\"facit-matte\">\\[m=2\\cdot11+5=27\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: om 5 år är de 32 och 16, för 3 år sedan 24 och 8</p><div class=\"facit-matte\">\\[32=2\\cdot16\\]</div><div class=\"facit-matte\">\\[24=3\\cdot8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Mira är 27 år och Leo 11 år.</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "modellering",
@@ -97823,7 +97852,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "Mira (år)",
       "Leo (år)"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1623",
@@ -97837,7 +97867,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Lös ekvationssystemet. Ange lösningarnas \\(x\\)-värden.</p><p>\\[\\begin{cases}x-y=1\\\\x^2+y^2=25\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(y=x-1\\) och sätt in</p><div class=\"facit-matte\">\\[x^2+(x-1)^2=25\\quad\\Rightarrow\\quad 2x^2-2x-24=0\\quad\\Rightarrow\\quad x^2-x-12=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[x=\\frac12\\pm\\sqrt{\\frac14+12}=\\frac12\\pm\\frac72\\]</div></li><li><p class=\"facit-rubrik\">Beräkna \\(y=x-1\\)</p><p>\\(x=4\\) ger \\(y=3\\) och \\(x=-3\\) ger \\(y=-4\\).</p><div class=\"facit-matte\">\\[4^2+3^2=25,\\qquad (-3)^2+(-4)^2=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=4\\). Lösningarna är \\((4,\\ 3)\\) och \\((-3,\\ -4)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(y\\) ur \\(x-y=1\\)</p><div class=\"facit-matte\">\\[y=x-1\\]</div></li><li><p class=\"facit-rubrik\">Substitutionsmetoden: byt \\(y\\) mot \\(x-1\\) i \\(x^2+y^2=25\\)</p><div class=\"facit-matte\">\\[x^2+(x-1)^2=25\\]</div><div class=\"facit-matte\">\\[x^2+x^2-2x+1=25\\]</div><div class=\"facit-matte\">\\[2x^2-2x-24=0\\]</div></li><li><p class=\"facit-rubrik\">Dela med 2 för att få normalform</p><div class=\"facit-matte\">\\[x^2-x-12=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(p=-1\\) och \\(q=-12\\)</p><div class=\"facit-matte\">\\[x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\]</div><div class=\"facit-matte\">\\[x=\\frac12\\pm\\sqrt{\\frac14+12}\\]</div><div class=\"facit-matte\">\\[x=\\frac12\\pm\\sqrt{\\frac{49}{4}}\\]</div><div class=\"facit-matte\">\\[x=\\frac12\\pm\\frac72\\]</div></li><li><p class=\"facit-rubrik\">Två rötter och deras \\(y\\)-värden</p><div class=\"facit-matte\">\\[x_1=4,\\ y_1=3\\]</div><div class=\"facit-matte\">\\[x_2=-3,\\ y_2=-4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(x^2+y^2=25\\)</p><div class=\"facit-matte\">\\[4^2+3^2=25\\]</div><div class=\"facit-matte\">\\[(-3)^2+(-4)^2=25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=-3\\) och \\(x=4\\). Lösningarna är \\((4,\\ 3)\\) och \\((-3,\\ -4)\\).</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "procedur",
@@ -97868,8 +97898,9 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": true,
-    "ledtrad": "<p>Lös ut y ur den första ekvationen. Utveckla (x − 1)² med kvadreringsregeln.</p>",
-    "tillagd": "ma2 substitutionsmetoden 2026-12-10"
+    "ledtrad": "<p>Lös ut \\(y\\) ur den första ekvationen. Utveckla \\((x-1)^2\\) med kvadreringsregeln.</p>",
+    "tillagd": "ma2 substitutionsmetoden 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1624",
@@ -97883,7 +97914,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Bestäm \\(a\\) så att ekvationssystemet har exakt en lösning med \\(x\\gt 0\\).</p><p>\\[\\begin{cases}y=ax+3\\\\y=x^2+12\\end{cases}\\]</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Substitution: \\(x^2+12=ax+3\\)</p><div class=\"facit-matte\">\\[x^2-ax+9=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln: \\(x=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\). Exakt en lösning när talet under rottecknet är 0</p><div class=\"facit-matte\">\\[\\left(\\frac a2\\right)^2-9=0\\quad\\Rightarrow\\quad a=\\pm6\\]</div></li><li><p class=\"facit-rubrik\">Lösningen är \\(x=\\dfrac a2\\), som ska vara positiv</p><p>\\(a=6\\) ger \\(x=3\\). \\(a=-6\\) ger \\(x=-3\\), som inte är positivt.</p></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[x^2-6x+9=(x-3)^2=0,\\qquad y=6\\cdot3+3=21=3^2+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda uttrycken är lika med \\(y\\): sätt \\(x^2+12=ax+3\\)</p><div class=\"facit-matte\">\\[x^2+12=ax+3\\]</div><div class=\"facit-matte\">\\[x^2-ax+9=0\\]</div></li><li><p class=\"facit-rubrik\">pq-formeln med \\(p=-a\\) och \\(q=9\\)</p><div class=\"facit-matte\">\\[x=-\\frac{p}{2}\\pm\\sqrt{\\left(\\frac{p}{2}\\right)^2-q}\\]</div><div class=\"facit-matte\">\\[x=\\frac{a}{2}\\pm\\sqrt{\\left(\\frac{a}{2}\\right)^2-9}\\]</div></li><li><p class=\"facit-rubrik\">Exakt en lösning när uttrycket under rottecknet är 0</p><div class=\"facit-matte\">\\[\\left(\\frac{a}{2}\\right)^2=9\\]</div><div class=\"facit-matte\">\\[\\frac{a}{2}=\\pm3\\]</div><div class=\"facit-matte\">\\[a=\\pm6\\]</div></li><li><p class=\"facit-rubrik\">Lösningen är \\(x=\\frac{a}{2}\\), som ska vara positiv</p><p>\\(a=6\\) ger \\(x=3\\). \\(a=-6\\) ger \\(x=-3\\), som inte är positivt.</p></li><li><p class=\"facit-rubrik\">Kontroll med \\(a=6\\) och \\(x=3\\)</p><div class=\"facit-matte\">\\[x^2-6x+9=(x-3)^2\\]</div><div class=\"facit-matte\">\\[y=6\\cdot3+3=21\\]</div><div class=\"facit-matte\">\\[3^2+12=21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=6\\)</p></div>",
     "familj": "Substitution med parametrar och resonemang",
     "formaga": [
       "problemlösning",
@@ -97900,7 +97931,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Sätt uttrycken lika. När har en andragradsekvation exakt en lösning?</p>",
-    "tillagd": "ma2 substitutionsmetoden 2026-12-10"
+    "tillagd": "ma2 substitutionsmetoden 2026-12-10",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1625",

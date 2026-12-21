@@ -40,7 +40,7 @@ test('Alla 23 polära facit stämmer mot oberoende beräknade real- och imaginä
  const answers={
   '4.09':[[a,b],[0,4],[10,0],[-2,0]],'4.117':[[0,8],[Math.sqrt(3),-1],[-8,0]],
   '4.12':[[2,2],[0,-3],[-1,-Math.sqrt(3)]],'4.24':[[1,1],[-1,1],[0,-2]],
-  '4.48':[[1,1],[-1,1],[-Math.sqrt(3),-1],[0,2]],'4.61':[[a,b],[0,4],[0,10]],
+  '4.48':[[1,1],[-1,1],[-Math.sqrt(3),-1],[0,2]],'4.61':[[8*Math.cos(7*Math.PI/12),8*Math.sin(7*Math.PI/12)],[-2.5,2.5*Math.sqrt(3)],[0,10]],
   '4.64':[[Math.sqrt(3),1],[-1,-1],[0,3]]
  };
  for(const [id,expected] of Object.entries(answers)){

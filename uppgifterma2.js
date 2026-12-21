@@ -74285,7 +74285,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös ekvationssystemet med additionsmetoden.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=14\\\\x-y=4\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(y\\) och \\(-y\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+y)+(x-y)=14+4\\\\&2x=18\\\\&x=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=9\\) i \\(x+y=14\\)</p><div class=\"facit-matte\">\\[9+y=14\\quad\\Rightarrow\\quad y=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9,\\ y=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(y\\) och \\(-y\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&(x+y)+(x-y)=14+4\\\\&2x=18\\\\&x=9\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=9\\) i \\(x+y=14\\)</p><div class=\"facit-matte\">\\[9+y=14\\]</div><div class=\"facit-matte\">\\[y=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=9,\\ y=5\\)</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "procedur"
@@ -74316,7 +74316,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1242",
@@ -74330,7 +74331,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös systemet.</p><div class=\"facit-matte\">\\[\\begin{cases}2x+y=13\\\\3x-y=12\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(y+(-y)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5x=25\\\\&x=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) i \\(2x+y=13\\)</p><div class=\"facit-matte\">\\[10+y=13\\quad\\Rightarrow\\quad y=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(3x-y=12\\)</p><div class=\"facit-matte\">\\[15-3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5,\\ y=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(y+(-y)=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5x=25\\\\&x=5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=5\\) i \\(2x+y=13\\)</p><div class=\"facit-matte\">\\[10+y=13\\]</div><div class=\"facit-matte\">\\[y=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(3x-y=12\\)</p><div class=\"facit-matte\">\\[15-3=12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=5,\\ y=3\\)</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "procedur"
@@ -74361,7 +74362,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1243",
@@ -74375,7 +74377,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös systemet med additionsmetoden.</p><div class=\"facit-matte\">\\[\\begin{cases}x+3y=10\\\\-x+2y=5\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(x\\) och \\(-x\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&5y=15\\\\&y=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=3\\) i \\(x+3y=10\\)</p><div class=\"facit-matte\">\\[x+9=10\\quad\\Rightarrow\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1,\\ y=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(x\\) och \\(-x\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&5y=15\\\\&y=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=3\\) i \\(x+3y=10\\)</p><div class=\"facit-matte\">\\[x+9=10\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1,\\ y=3\\)</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "procedur"
@@ -74406,7 +74408,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1244",
@@ -74420,7 +74423,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken ekvation får du om du adderar ekvationerna i systemet?</p><div class=\"facit-matte\">\\[\\begin{cases}4x-2y=6\\\\x+2y=9\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera vänsterleden: \\(-2y+2y=0\\)</p><div class=\"facit-matte\">\\[4x+x=5x\\]</div></li><li><p class=\"facit-rubrik\">Addera högerleden</p><div class=\"facit-matte\">\\[6+9=15\\]</div></li><li><p class=\"facit-rubrik\">Ny ekvation</p><div class=\"facit-matte\">\\[5x=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x=15\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera vänsterleden: \\(-2y+2y=0\\)</p><div class=\"facit-matte\">\\[4x+x=5x\\]</div></li><li><p class=\"facit-rubrik\">Addera högerleden</p><div class=\"facit-matte\">\\[6+9=15\\]</div></li><li><p class=\"facit-rubrik\">Vänsterled och högerled tillsammans ger den nya ekvationen</p><div class=\"facit-matte\">\\[5x=15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x=15\\)</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "begrepp"
@@ -74457,7 +74460,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 1,
     "spel": true,
     "ledtrad": "<p>Addera vänsterleden för sig och högerleden för sig. Vad händer med \\(-2y\\) och \\(2y\\)?</p>",
-    "tillagd": "ma2 additionsmetoden 2026-12-09"
+    "tillagd": "ma2 additionsmetoden 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1245",
@@ -74501,7 +74505,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Lös systemet genom att subtrahera den nedre ekvationen från den övre.</p><div class=\"facit-matte\">\\[\\begin{cases}4x+3y=27\\\\x+3y=18\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera: \\(3y-3y=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(4x+3y)-(x+3y)=27-18\\\\&3x=9\\\\&x=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(x+3y=18\\)</p><div class=\"facit-matte\">\\[3+3y=18\\quad\\Rightarrow\\quad 3y=15\\quad\\Rightarrow\\quad y=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera: \\(3y-3y=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&(4x+3y)-(x+3y)=27-18\\\\&3x=9\\\\&x=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(x+3y=18\\)</p><div class=\"facit-matte\">\\[3+3y=18\\]</div><div class=\"facit-matte\">\\[3y=15\\]</div><div class=\"facit-matte\">\\[y=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=5\\)</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "procedur"
@@ -74532,7 +74536,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1247",
@@ -74546,7 +74551,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Summan av två tal är 25 och skillnaden mellan dem är 7. Vilka är talen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem</p><p>Kalla det större talet \\(x\\) och det mindre \\(y\\).</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=25\\\\x-y=7\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(y\\) och \\(-y\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=32\\\\&x=16\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=16\\) i \\(x+y=25\\)</p><div class=\"facit-matte\">\\[y=25-16=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 16 och 9.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ekvation för summan och en för skillnaden</p><p>Kalla det större talet \\(x\\) och det mindre \\(y\\).</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=25\\\\x-y=7\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(y\\) och \\(-y\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=32\\\\&x=16\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=16\\) i \\(x+y=25\\)</p><div class=\"facit-matte\">\\[y=25-16=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talen är 16 och 9.</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "problemlösning"
@@ -74577,7 +74582,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "det större talet",
       "det mindre talet"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1248",
@@ -74796,7 +74802,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös systemet med additionsmetoden.</p><div class=\"facit-matte\">\\[\\begin{cases}3x+2y=7\\\\x-y=4\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x-y=4\\) med 2 så att \\(y\\)-termerna blir \\(2y\\) och \\(-2y\\)</p><div class=\"facit-matte\">\\[2x-2y=8\\]</div></li><li><p class=\"facit-rubrik\">Addera till \\(3x+2y=7\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5x=15\\\\&x=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(x-y=4\\)</p><div class=\"facit-matte\">\\[3-y=4\\quad\\Rightarrow\\quad y=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=-1\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x-y=4\\) med 2 så att \\(y\\)-termerna blir \\(2y\\) och \\(-2y\\)</p><div class=\"facit-matte\">\\[2x-2y=8\\]</div></li><li><p class=\"facit-rubrik\">Addera till \\(3x+2y=7\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5x=15\\\\&x=3\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) i \\(x-y=4\\)</p><div class=\"facit-matte\">\\[3-y=4\\]</div><div class=\"facit-matte\">\\[y=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3,\\ y=-1\\)</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "procedur"
@@ -74827,7 +74833,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1254",
@@ -74841,7 +74848,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös ekvationssystemet.</p><div class=\"facit-matte\">\\[\\begin{cases}2x+3y=-4\\\\x-y=3\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x-y=3\\) med 3 så att \\(y\\) kan elimineras</p><div class=\"facit-matte\">\\[3x-3y=9\\]</div></li><li><p class=\"facit-rubrik\">Addera till \\(2x+3y=-4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5x=5\\\\&x=1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\) i \\(x-y=3\\)</p><div class=\"facit-matte\">\\[1-y=3\\quad\\Rightarrow\\quad y=-2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(2x+3y=-4\\)</p><div class=\"facit-matte\">\\[2-6=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1,\\ y=-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x-y=3\\) med 3 så att \\(y\\) kan elimineras</p><div class=\"facit-matte\">\\[3x-3y=9\\]</div></li><li><p class=\"facit-rubrik\">Addera till \\(2x+3y=-4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5x=5\\\\&x=1\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\) i \\(x-y=3\\)</p><div class=\"facit-matte\">\\[1-y=3\\]</div><div class=\"facit-matte\">\\[y=-2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(2x+3y=-4\\)</p><div class=\"facit-matte\">\\[2-6=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1,\\ y=-2\\)</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "procedur"
@@ -74872,7 +74879,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1255",
@@ -74886,7 +74894,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös systemet med additionsmetoden.</p><div class=\"facit-matte\">\\[\\begin{cases}4x+2y=5\\\\x-y=-1\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x-y=-1\\) med 2</p><div class=\"facit-matte\">\\[2x-2y=-2\\]</div></li><li><p class=\"facit-rubrik\">Addera till \\(4x+2y=5\\): \\(2y-2y=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x=3\\\\&x=\\tfrac12=0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0{,}5\\) i \\(x-y=-1\\)</p><div class=\"facit-matte\">\\[0{,}5-y=-1\\quad\\Rightarrow\\quad y=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}5,\\ y=1{,}5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x-y=-1\\) med 2</p><div class=\"facit-matte\">\\[2x-2y=-2\\]</div></li><li><p class=\"facit-rubrik\">Addera till \\(4x+2y=5\\): \\(2y-2y=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x=3\\\\&x=\\tfrac12=0{,}5\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=0{,}5\\) i \\(x-y=-1\\)</p><div class=\"facit-matte\">\\[0{,}5-y=-1\\]</div><div class=\"facit-matte\">\\[y=1{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=0{,}5,\\ y=1{,}5\\)</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "procedur"
@@ -74917,7 +74925,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1256",
@@ -74931,7 +74940,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vilket steg gör att \\(x\\) försvinner när ekvationerna sedan adderas?</p><div class=\"facit-matte\">\\[\\begin{cases}3x+2y=8\\\\6x-5y=7\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\)-termerna ska bli motsatta tal: \\(-6x\\) och \\(6x\\)</p><p>\\(3x\\) blir \\(-6x\\) om den övre ekvationen multipliceras med \\(-2\\).</p></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[\\begin{aligned}&{-6x}-4y=-16\\\\&6x-5y=7\\\\&\\text{Summa: }-9y=-9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Multiplicera den övre ekvationen med \\(-2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(x\\)-termerna ska bli motsatta tal: \\(-6x\\) och \\(6x\\)</p><p>\\(3x\\) blir \\(-6x\\) om den övre ekvationen multipliceras med \\(-2\\).</p></li><li><p class=\"facit-rubrik\">Kontroll: addera \\(-6x-4y=-16\\) och \\(6x-5y=7\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&{-6x}-4y=-16\\\\&6x-5y=7\\\\&\\text{Summa: }-9y=-9\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Multiplicera den övre ekvationen med \\(-2\\).</p></div>",
     "familj": "Välja multiplikator och parametrar",
     "formaga": [
       "begrepp"
@@ -74968,7 +74977,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Den nedre ekvationen har \\(6x\\). Vad ska \\(3x\\) bli för att summan av \\(x\\)-termerna ska bli noll?</p>",
-    "tillagd": "ma2 additionsmetoden 2026-12-09"
+    "tillagd": "ma2 additionsmetoden 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1257",
@@ -74982,7 +74992,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Lös systemet.</p><div class=\"facit-matte\">\\[\\begin{cases}x+4y=9\\\\2x+3y=8\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x+4y=9\\) med 2 så att båda får \\(2x\\)</p><div class=\"facit-matte\">\\[2x+8y=18\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x+3y=8\\): \\(2x-2x=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5y=10\\\\&y=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=2\\) i \\(x+4y=9\\)</p><div class=\"facit-matte\">\\[x+8=9\\quad\\Rightarrow\\quad x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1,\\ y=2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(x+4y=9\\) med 2 så att båda får \\(2x\\)</p><div class=\"facit-matte\">\\[2x+8y=18\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(2x+3y=8\\): \\(2x-2x=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&5y=10\\\\&y=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=2\\) i \\(x+4y=9\\)</p><div class=\"facit-matte\">\\[x+8=9\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=1,\\ y=2\\)</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "procedur"
@@ -75013,7 +75023,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1258",
@@ -75027,7 +75038,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm talet \\(a\\) så att \\(y\\) försvinner när ekvationerna adderas.</p><div class=\"facit-matte\">\\[\\begin{cases}2x+ay=5\\\\3x+4y=9\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\)-termerna ska bli motsatta tal: \\(ay+4y=0\\)</p><div class=\"facit-matte\">\\[a+4=0\\]</div></li><li><p class=\"facit-rubrik\">Lös ut \\(a\\)</p><div class=\"facit-matte\">\\[a=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\)-termerna ska bli motsatta tal: \\(ay+4y=0\\)</p><div class=\"facit-matte\">\\[a+4=0\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera 4 från båda leden</p><div class=\"facit-matte\">\\[a=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-4\\)</p></div>",
     "familj": "Välja multiplikator och parametrar",
     "formaga": [
       "begrepp"
@@ -75043,7 +75054,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Vilken koefficient ska \\(y\\) ha i den första ekvationen för att ta ut \\(4y\\)?</p>",
-    "tillagd": "ma2 additionsmetoden 2026-12-09"
+    "tillagd": "ma2 additionsmetoden 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1259",
@@ -75057,7 +75069,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett hotell har 40 rum. Varje rum är ett enkelrum med en säng eller ett dubbelrum med två sängar. Totalt finns det 64 sängar. Hur många enkelrum och hur många dubbelrum har hotellet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem</p><p>Låt \\(x\\) vara antalet enkelrum och \\(y\\) antalet dubbelrum.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=40\\\\x+2y=64\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den första ekvationen från den andra: \\(x-x=0\\)</p><div class=\"facit-matte\">\\[y=24\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=24\\) i \\(x+y=40\\)</p><div class=\"facit-matte\">\\[x=40-24=16\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[16+2\\cdot24=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hotellet har 16 enkelrum och 24 dubbelrum.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ekvation för antalet rum och en för antalet sängar</p><p>Låt \\(x\\) vara antalet enkelrum och \\(y\\) antalet dubbelrum.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=40\\\\x+2y=64\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den första ekvationen från den andra: \\(x-x=0\\)</p><div class=\"facit-matte\">\\[y=24\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=24\\) i \\(x+y=40\\)</p><div class=\"facit-matte\">\\[x=40-24=16\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: 16 enkelrum och 24 dubbelrum ger 64 sängar</p><div class=\"facit-matte\">\\[16+2\\cdot24=64\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hotellet har 16 enkelrum och 24 dubbelrum.</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "problemlösning"
@@ -75088,7 +75100,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "enkelrum",
       "dubbelrum"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1260",
@@ -75147,7 +75160,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Figuren visar linjerna \\(2x+y=1\\) och \\(x-3y=11\\). Bestäm skärningspunkten med additionsmetoden.</p><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 330\" width=\"360\" height=\"330\" role=\"img\" aria-label=\"Två räta linjer i ett koordinatsystem som skär varandra\" style=\"max-width:100%;height:auto\"><title>Två räta linjer i ett koordinatsystem som skär varandra</title><rect width=\"360\" height=\"330\" fill=\"#fff\"/><line x1=\"64.5\" y1=\"290.0\" x2=\"64.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"101.5\" y1=\"290.0\" x2=\"101.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"138.5\" y1=\"290.0\" x2=\"138.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"175.5\" y1=\"290.0\" x2=\"175.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"212.5\" y1=\"290.0\" x2=\"212.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"249.5\" y1=\"290.0\" x2=\"249.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"286.5\" y1=\"290.0\" x2=\"286.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"323.5\" y1=\"290.0\" x2=\"323.5\" y2=\"18.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"278.7\" x2=\"342.0\" y2=\"278.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"256.0\" x2=\"342.0\" y2=\"256.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"233.3\" x2=\"342.0\" y2=\"233.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"210.7\" x2=\"342.0\" y2=\"210.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"188.0\" x2=\"342.0\" y2=\"188.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"165.3\" x2=\"342.0\" y2=\"165.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"142.7\" x2=\"342.0\" y2=\"142.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"120.0\" x2=\"342.0\" y2=\"120.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"97.3\" x2=\"342.0\" y2=\"97.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"74.7\" x2=\"342.0\" y2=\"74.7\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"52.0\" x2=\"342.0\" y2=\"52.0\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"29.3\" x2=\"342.0\" y2=\"29.3\" stroke=\"#A29EA8\" stroke-width=\"1.2\"/><line x1=\"46.0\" y1=\"142.7\" x2=\"343.0\" y2=\"142.7\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"352.0,142.7 343.0,146.7 343.0,138.6\" fill=\"#203746\"/><line x1=\"138.5\" y1=\"290.0\" x2=\"138.5\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"138.5,8.0 142.6,17.0 134.4,17.0\" fill=\"#203746\"/><line x1=\"64.5\" y1=\"138.7\" x2=\"64.5\" y2=\"146.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"64.5\" y=\"160.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"101.5\" y1=\"138.7\" x2=\"101.5\" y2=\"146.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"101.5\" y=\"160.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"138.5\" y1=\"138.7\" x2=\"138.5\" y2=\"146.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"175.5\" y1=\"138.7\" x2=\"175.5\" y2=\"146.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"175.5\" y=\"160.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"212.5\" y1=\"138.7\" x2=\"212.5\" y2=\"146.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"212.5\" y=\"160.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"249.5\" y1=\"138.7\" x2=\"249.5\" y2=\"146.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"249.5\" y=\"160.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"286.5\" y1=\"138.7\" x2=\"286.5\" y2=\"146.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"286.5\" y=\"160.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"323.5\" y1=\"138.7\" x2=\"323.5\" y2=\"146.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"323.5\" y=\"160.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><line x1=\"134.5\" y1=\"278.7\" x2=\"142.5\" y2=\"278.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.5\" y=\"283.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−6</text><line x1=\"134.5\" y1=\"256.0\" x2=\"142.5\" y2=\"256.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.5\" y=\"260.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−5</text><line x1=\"134.5\" y1=\"233.3\" x2=\"142.5\" y2=\"233.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.5\" y=\"237.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−4</text><line x1=\"134.5\" y1=\"210.7\" x2=\"142.5\" y2=\"210.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.5\" y=\"215.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"134.5\" y1=\"188.0\" x2=\"142.5\" y2=\"188.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.5\" y=\"192.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"134.5\" y1=\"165.3\" x2=\"142.5\" y2=\"165.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.5\" y=\"169.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"134.5\" y1=\"142.7\" x2=\"142.5\" y2=\"142.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"134.5\" y1=\"120.0\" x2=\"142.5\" y2=\"120.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.5\" y=\"124.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"134.5\" y1=\"97.3\" x2=\"142.5\" y2=\"97.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.5\" y=\"101.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"134.5\" y1=\"74.7\" x2=\"142.5\" y2=\"74.7\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.5\" y=\"79.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"134.5\" y1=\"52.0\" x2=\"142.5\" y2=\"52.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.5\" y=\"56.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"134.5\" y1=\"29.3\" x2=\"142.5\" y2=\"29.3\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"130.5\" y=\"33.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"350.0\" y=\"133.7\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">x</text><text x=\"147.5\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"55.2,18.0 56.2,19.1 57.1,20.3 58.0,21.4 59.0,22.5 59.9,23.7 60.8,24.8 61.7,25.9 62.7,27.1 63.6,28.2 64.5,29.3 65.4,30.5 66.3,31.6 67.3,32.7 68.2,33.9 69.1,35.0 70.0,36.1 71.0,37.3 71.9,38.4 72.8,39.5 73.8,40.7 74.7,41.8 75.6,42.9 76.5,44.1 77.5,45.2 78.4,46.3 79.3,47.5 80.2,48.6 81.2,49.7 82.1,50.9 83.0,52.0 83.9,53.1 84.8,54.3 85.8,55.4 86.7,56.5 87.6,57.7 88.5,58.8 89.5,59.9 90.4,61.1 91.3,62.2 92.2,63.3 93.2,64.5 94.1,65.6 95.0,66.7 96.0,67.9 96.9,69.0 97.8,70.1 98.7,71.3 99.7,72.4 100.6,73.5 101.5,74.7 102.4,75.8 103.3,76.9 104.3,78.1 105.2,79.2 106.1,80.3 107.0,81.5 108.0,82.6 108.9,83.7 109.8,84.9 110.8,86.0 111.7,87.1 112.6,88.3 113.5,89.4 114.5,90.5 115.4,91.7 116.3,92.8 117.2,93.9 118.1,95.1 119.1,96.2 120.0,97.3 120.9,98.5 121.8,99.6 122.8,100.7 123.7,101.9 124.6,103.0 125.5,104.1 126.5,105.3 127.4,106.4 128.3,107.5 129.2,108.7 130.2,109.8 131.1,110.9 132.0,112.1 132.9,113.2 133.9,114.3 134.8,115.5 135.7,116.6 136.7,117.7 137.6,118.9 138.5,120.0 139.4,121.1 140.3,122.3 141.3,123.4 142.2,124.5 143.1,125.7 144.1,126.8 145.0,127.9 145.9,129.1 146.8,130.2 147.8,131.3 148.7,132.5 149.6,133.6 150.5,134.7 151.4,135.9 152.4,137.0 153.3,138.1 154.2,139.3 155.2,140.4 156.1,141.5 157.0,142.7 157.9,143.8 158.8,144.9 159.8,146.1 160.7,147.2 161.6,148.3 162.6,149.5 163.5,150.6 164.4,151.7 165.3,152.9 166.2,154.0 167.2,155.1 168.1,156.3 169.0,157.4 169.9,158.5 170.9,159.7 171.8,160.8 172.7,161.9 173.7,163.1 174.6,164.2 175.5,165.3 176.4,166.5 177.3,167.6 178.3,168.7 179.2,169.9 180.1,171.0 181.0,172.1 182.0,173.3 182.9,174.4 183.8,175.5 184.8,176.7 185.7,177.8 186.6,178.9 187.5,180.1 188.5,181.2 189.4,182.3 190.3,183.5 191.2,184.6 192.2,185.7 193.1,186.9 194.0,188.0 194.9,189.1 195.8,190.3 196.8,191.4 197.7,192.5 198.6,193.7 199.6,194.8 200.5,195.9 201.4,197.1 202.3,198.2 203.2,199.3 204.2,200.5 205.1,201.6 206.0,202.7 206.9,203.9 207.9,205.0 208.8,206.1 209.7,207.3 210.7,208.4 211.6,209.5 212.5,210.7 213.4,211.8 214.3,212.9 215.3,214.1 216.2,215.2 217.1,216.3 218.1,217.5 219.0,218.6 219.9,219.7 220.8,220.9 221.8,222.0 222.7,223.1 223.6,224.3 224.5,225.4 225.4,226.5 226.4,227.7 227.3,228.8 228.2,229.9 229.2,231.1 230.1,232.2 231.0,233.3 231.9,234.5 232.8,235.6 233.8,236.7 234.7,237.9 235.6,239.0 236.6,240.1 237.5,241.3 238.4,242.4 239.3,243.5 240.2,244.7 241.2,245.8 242.1,246.9 243.0,248.1 243.9,249.2 244.9,250.3 245.8,251.5 246.7,252.6 247.7,253.7 248.6,254.9 249.5,256.0 250.4,257.1 251.3,258.3 252.3,259.4 253.2,260.5 254.1,261.7 255.1,262.8 256.0,263.9 256.9,265.1 257.8,266.2 258.8,267.3 259.7,268.5 260.6,269.6 261.5,270.7 262.4,271.9 263.4,273.0 264.3,274.1 265.2,275.3 266.1,276.4 267.1,277.5 268.0,278.7 268.9,279.8 269.9,280.9 270.8,282.1 271.7,283.2 272.6,284.3 273.6,285.5 274.5,286.6 275.4,287.7 276.3,288.9 277.2,290.0\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><polyline points=\"46.0,244.7 47.2,244.4 48.5,244.2 49.7,243.9 50.9,243.7 52.2,243.4 53.4,243.2 54.6,242.9 55.9,242.7 57.1,242.4 58.3,242.1 59.6,241.9 60.8,241.6 62.0,241.4 63.3,241.1 64.5,240.9 65.7,240.6 67.0,240.4 68.2,240.1 69.4,239.9 70.7,239.6 71.9,239.4 73.1,239.1 74.4,238.9 75.6,238.6 76.8,238.4 78.1,238.1 79.3,237.9 80.5,237.6 81.8,237.4 83.0,237.1 84.2,236.9 85.5,236.6 86.7,236.4 87.9,236.1 89.2,235.9 90.4,235.6 91.6,235.3 92.9,235.1 94.1,234.8 95.3,234.6 96.6,234.3 97.8,234.1 99.0,233.8 100.3,233.6 101.5,233.3 102.7,233.1 104.0,232.8 105.2,232.6 106.4,232.3 107.7,232.1 108.9,231.8 110.1,231.6 111.4,231.3 112.6,231.1 113.8,230.8 115.1,230.6 116.3,230.3 117.5,230.1 118.8,229.8 120.0,229.6 121.2,229.3 122.5,229.1 123.7,228.8 124.9,228.5 126.2,228.3 127.4,228.0 128.6,227.8 129.9,227.5 131.1,227.3 132.3,227.0 133.6,226.8 134.8,226.5 136.0,226.3 137.3,226.0 138.5,225.8 139.7,225.5 141.0,225.3 142.2,225.0 143.4,224.8 144.7,224.5 145.9,224.3 147.1,224.0 148.4,223.8 149.6,223.5 150.8,223.3 152.1,223.0 153.3,222.8 154.5,222.5 155.8,222.3 157.0,222.0 158.2,221.7 159.5,221.5 160.7,221.2 161.9,221.0 163.2,220.7 164.4,220.5 165.6,220.2 166.9,220.0 168.1,219.7 169.3,219.5 170.6,219.2 171.8,219.0 173.0,218.7 174.3,218.5 175.5,218.2 176.7,218.0 178.0,217.7 179.2,217.5 180.4,217.2 181.7,217.0 182.9,216.7 184.1,216.5 185.4,216.2 186.6,216.0 187.8,215.7 189.1,215.5 190.3,215.2 191.5,214.9 192.8,214.7 194.0,214.4 195.2,214.2 196.5,213.9 197.7,213.7 198.9,213.4 200.2,213.2 201.4,212.9 202.6,212.7 203.9,212.4 205.1,212.2 206.3,211.9 207.6,211.7 208.8,211.4 210.0,211.2 211.3,210.9 212.5,210.7 213.7,210.4 215.0,210.2 216.2,209.9 217.4,209.7 218.7,209.4 219.9,209.2 221.1,208.9 222.4,208.7 223.6,208.4 224.8,208.1 226.1,207.9 227.3,207.6 228.5,207.4 229.8,207.1 231.0,206.9 232.2,206.6 233.5,206.4 234.7,206.1 235.9,205.9 237.2,205.6 238.4,205.4 239.6,205.1 240.9,204.9 242.1,204.6 243.3,204.4 244.6,204.1 245.8,203.9 247.0,203.6 248.3,203.4 249.5,203.1 250.7,202.9 252.0,202.6 253.2,202.4 254.4,202.1 255.7,201.9 256.9,201.6 258.1,201.3 259.4,201.1 260.6,200.8 261.8,200.6 263.1,200.3 264.3,200.1 265.5,199.8 266.8,199.6 268.0,199.3 269.2,199.1 270.5,198.8 271.7,198.6 272.9,198.3 274.2,198.1 275.4,197.8 276.6,197.6 277.9,197.3 279.1,197.1 280.3,196.8 281.6,196.6 282.8,196.3 284.0,196.1 285.3,195.8 286.5,195.6 287.7,195.3 289.0,195.1 290.2,194.8 291.4,194.5 292.7,194.3 293.9,194.0 295.1,193.8 296.4,193.5 297.6,193.3 298.8,193.0 300.1,192.8 301.3,192.5 302.5,192.3 303.8,192.0 305.0,191.8 306.2,191.5 307.5,191.3 308.7,191.0 309.9,190.8 311.2,190.5 312.4,190.3 313.6,190.0 314.9,189.8 316.1,189.5 317.3,189.3 318.6,189.0 319.8,188.8 321.0,188.5 322.3,188.3 323.5,188.0 324.7,187.7 326.0,187.5 327.2,187.2 328.4,187.0 329.7,186.7 330.9,186.5 332.1,186.2 333.4,186.0 334.6,185.7 335.8,185.5 337.1,185.2 338.3,185.0 339.5,184.7 340.8,184.5 342.0,184.2\" fill=\"none\" stroke=\"#b25c17\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><text x=\"268.0\" y=\"253.7\" fill=\"#0b6fa4\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"start\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2x + y = 1</text><text x=\"308.7\" y=\"178.9\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">x − 3y = 11</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skärningspunkten uppfyller båda ekvationerna</p><div class=\"facit-matte\">\\[\\begin{cases}2x+y=1\\\\x-3y=11\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(2x+y=1\\) med 3 så att \\(y\\)-termerna blir \\(3y\\) och \\(-3y\\)</p><div class=\"facit-matte\">\\[6x+3y=3\\]</div></li><li><p class=\"facit-rubrik\">Addera till \\(x-3y=11\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&7x=14\\\\&x=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(2x+y=1\\)</p><div class=\"facit-matte\">\\[4+y=1\\quad\\Rightarrow\\quad y=-3\\]</div></li><li><p class=\"facit-rubrik\">Jämför med figuren</p><p>Linjerna skär varandra i \\((2,\\,-3)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skärningspunkten är \\((2,\\,-3)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skärningspunkten uppfyller båda ekvationerna</p><div class=\"facit-matte\">\\[\\begin{cases}2x+y=1\\\\x-3y=11\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(2x+y=1\\) med 3 så att \\(y\\)-termerna blir \\(3y\\) och \\(-3y\\)</p><div class=\"facit-matte\">\\[6x+3y=3\\]</div></li><li><p class=\"facit-rubrik\">Addera till \\(x-3y=11\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&7x=14\\\\&x=2\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(2x+y=1\\)</p><div class=\"facit-matte\">\\[4+y=1\\]</div><div class=\"facit-matte\">\\[y=-3\\]</div></li><li><p class=\"facit-rubrik\">Jämför med figuren</p><p>Linjerna skär varandra i \\((2,\\,-3)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Skärningspunkten är \\((2,\\,-3)\\).</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "procedur"
@@ -75178,7 +75191,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "x",
       "y"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1262",
@@ -75192,7 +75206,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Vilken ekvation får du om du multiplicerar båda leden i \\(2x-3y=5\\) med \\(-4\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term multipliceras med \\(-4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&{-4}\\cdot2x=-8x\\\\&{-4}\\cdot(-3y)=12y\\\\&{-4}\\cdot5=-20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ny ekvation</p><div class=\"facit-matte\">\\[-8x+12y=-20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-8x+12y=-20\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Varje term multipliceras med \\(-4\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&{-4}\\cdot2x=-8x\\\\&{-4}\\cdot(-3y)=12y\\\\&{-4}\\cdot5=-20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt ihop termerna till den nya ekvationen</p><div class=\"facit-matte\">\\[-8x+12y=-20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-8x+12y=-20\\)</p></div>",
     "familj": "Välja multiplikator och parametrar",
     "formaga": [
       "procedur"
@@ -75229,7 +75243,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 2,
     "spel": true,
     "ledtrad": "<p>Alla tre termerna ska multipliceras, även högerledet. Vad blir minus gånger minus?</p>",
-    "tillagd": "ma2 additionsmetoden 2026-12-09"
+    "tillagd": "ma2 additionsmetoden 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1263",
@@ -75288,7 +75303,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>På ett kafé kostar 3 koppar kaffe och 2 kanelbullar 115 kr. 2 koppar kaffe och 5 kanelbullar kostar 150 kr. Vad kostar en kopp kaffe och vad kostar en kanelbulle?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem</p><p>Låt \\(x\\) kr vara priset för kaffet och \\(y\\) kr för bullen.</p><div class=\"facit-matte\">\\[\\begin{cases}3x+2y=115\\\\2x+5y=150\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Gör \\(x\\)-termerna lika: multiplicera med 2 och 3</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x+4y=230\\\\&6x+15y=450\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den övre från den nedre: \\(6x-6x=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&11y=220\\\\&y=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=20\\) i \\(3x+2y=115\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x+40=115\\\\&x=25\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En kopp kaffe kostar 25 kr och en kanelbulle 20 kr.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ekvation för varje beställning</p><p>Låt \\(x\\) kr vara priset för kaffet och \\(y\\) kr för bullen.</p><div class=\"facit-matte\">\\[\\begin{cases}3x+2y=115\\\\2x+5y=150\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Gör \\(x\\)-termerna lika: multiplicera med 2 och 3</p><div class=\"facit-matte\">\\[\\begin{aligned}&6x+4y=230\\\\&6x+15y=450\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera den övre från den nedre: \\(6x-6x=0\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&11y=220\\\\&y=20\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=20\\) i \\(3x+2y=115\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&3x+40=115\\\\&x=25\\end{aligned}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> En kopp kaffe kostar 25 kr och en kanelbulle 20 kr.</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "problemlösning"
@@ -75323,7 +75338,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "kr",
       "kr"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1265",
@@ -75413,7 +75429,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Systemet nedan har lösningen \\(x=3,\\ y=1\\). Bestäm konstanterna \\(a\\) och \\(b\\).</p><div class=\"facit-matte\">\\[\\begin{cases}ax+by=17\\\\ax-by=7\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) och \\(y=1\\)</p><div class=\"facit-matte\">\\[\\begin{cases}3a+b=17\\\\3a-b=7\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(b\\) och \\(-b\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&6a=24\\\\&a=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a=4\\) i \\(3a+b=17\\)</p><div class=\"facit-matte\">\\[12+b=17\\quad\\Rightarrow\\quad b=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4,\\ b=5\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=3\\) och \\(y=1\\)</p><div class=\"facit-matte\">\\[\\begin{cases}3a+b=17\\\\3a-b=7\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(b\\) och \\(-b\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&6a=24\\\\&a=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a=4\\) i \\(3a+b=17\\)</p><div class=\"facit-matte\">\\[12+b=17\\]</div><div class=\"facit-matte\">\\[b=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=4,\\ b=5\\)</p></div>",
     "familj": "Välja multiplikator och parametrar",
     "formaga": [
       "problemlösning"
@@ -75444,7 +75460,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "a",
       "b"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1268",
@@ -75457,8 +75474,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Vera ska blanda 12 liter saltlösning med halten 30 %. Hon har en lösning med halten 20 % och en med halten 50 %. Hur många liter av varje lösning ska hon ta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem</p><p>Låt \\(x\\) liter vara 20-procentig och \\(y\\) liter 50-procentig. Saltet i blandningen är \\(0{,}30\\cdot12=3{,}6\\) liter.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=12\\\\0{,}2x+0{,}5y=3{,}6\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(x+y=12\\) med \\(0{,}2\\) så att \\(x\\)-termerna blir lika</p><div class=\"facit-matte\">\\[0{,}2x+0{,}2y=2{,}4\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(0{,}5y-0{,}2y=0{,}3y\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}3y=1{,}2\\\\&y=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=4\\) i \\(x+y=12\\)</p><div class=\"facit-matte\">\\[x=8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av saltet</p><div class=\"facit-matte\">\\[0{,}2\\cdot8+0{,}5\\cdot4=1{,}6+2=3{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hon ska ta 8 liter 20-procentig och 4 liter 50-procentig lösning.</p></div>",
+    "t": "<p>Vera ska blanda 12 liter saltlösning med halten 30 %. Vera har en lösning med halten 20 % och en med halten 50 %. Hur många liter av varje lösning behövs?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En ekvation för volymen och en för mängden salt</p><p>Låt \\(x\\) liter vara 20-procentig och \\(y\\) liter 50-procentig. Saltet i blandningen är \\(0{,}30\\cdot12=3{,}6\\) liter.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=12\\\\0{,}2x+0{,}5y=3{,}6\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Multiplicera \\(x+y=12\\) med \\(0{,}2\\) så att \\(x\\)-termerna blir lika</p><div class=\"facit-matte\">\\[0{,}2x+0{,}2y=2{,}4\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera: \\(0{,}5y-0{,}2y=0{,}3y\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&0{,}3y=1{,}2\\\\&y=4\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(y=4\\) i \\(x+y=12\\)</p><div class=\"facit-matte\">\\[x=8\\]</div></li><li><p class=\"facit-rubrik\">Kontroll av saltet</p><div class=\"facit-matte\">\\[0{,}2\\cdot8+0{,}5\\cdot4=1{,}6+2=3{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vera ska ta 8 liter 20-procentig och 4 liter 50-procentig lösning.</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "problemlösning",
@@ -75494,7 +75511,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "liter",
       "liter"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1269",
@@ -75508,7 +75526,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Bestäm \\(a\\) och \\(b\\) så att systemet har oändligt många lösningar.</p><div class=\"facit-matte\">\\[\\begin{cases}3x-2y=5\\\\ax+4y=b\\end{cases}\\]</div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oändligt många lösningar: den andra ekvationen är en multipel av den första</p><p>Båda ekvationerna beskriver då samma linje.</p></li><li><p class=\"facit-rubrik\">\\(-2y\\) ska bli \\(4y\\): multiplicera med \\(-2\\)</p><div class=\"facit-matte\">\\[-6x+4y=-10\\]</div></li><li><p class=\"facit-rubrik\">Jämför med den andra ekvationen</p><div class=\"facit-matte\">\\[a=-6,\\qquad b=-10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med additionsmetoden</p><p>Multiplicera den första ekvationen med 2 och addera:</p><div class=\"facit-matte\">\\[(6x-4y)+(-6x+4y)=10+(-10)\\quad\\Rightarrow\\quad0=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-6,\\ b=-10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Oändligt många lösningar: den andra ekvationen är en multipel av den första</p><p>Båda ekvationerna beskriver då samma linje.</p></li><li><p class=\"facit-rubrik\">\\(-2y\\) ska bli \\(4y\\): multiplicera med \\(-2\\)</p><div class=\"facit-matte\">\\[-6x+4y=-10\\]</div></li><li><p class=\"facit-rubrik\">Jämför med den andra ekvationen</p><div class=\"facit-matte\">\\[a=-6\\]</div><div class=\"facit-matte\">\\[b=-10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med additionsmetoden</p><p>Multiplicera den första ekvationen med 2 och addera:</p><div class=\"facit-matte\">\\[6x-4y=10\\]</div><div class=\"facit-matte\">\\[-6x+4y=-10\\]</div><div class=\"facit-matte\">\\[0=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=-6,\\ b=-10\\)</p></div>",
     "familj": "Välja multiplikator och parametrar",
     "formaga": [
       "resonemang",
@@ -75540,7 +75558,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
       "a",
       "b"
     ],
-    "antalSvar": 2
+    "antalSvar": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1270",
@@ -75554,7 +75573,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En båt kör 24 km medströms på 1,5 timmar. Samma sträcka motströms tar 2 timmar. Båtens fart i stilla vatten och strömmens fart är hela tiden desamma. Bestäm båtens fart i stilla vatten och strömmens fart.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten medströms och motströms: \\(v=\\frac st\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Medströms: }\\frac{24}{1{,}5}=16\\text{ km/h}\\\\&\\text{Motströms: }\\frac{24}{2}=12\\text{ km/h}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem</p><p>Låt \\(x\\) km/h vara båtens fart i stilla vatten och \\(y\\) km/h strömmens fart. Medströms hjälper strömmen till, motströms bromsar den.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=16\\\\x-y=12\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(y\\) och \\(-y\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=28\\\\&x=14\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=14\\) i \\(x+y=16\\)</p><div class=\"facit-matte\">\\[y=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båtens fart i stilla vatten är 14 km/h och strömmens fart 2 km/h.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Farten medströms och motströms: \\(v=\\frac st\\)</p><div class=\"facit-matte\">\\[\\begin{aligned}&\\text{Medströms: }\\frac{24}{1{,}5}=16\\text{ km/h}\\\\&\\text{Motströms: }\\frac{24}{2}=12\\text{ km/h}\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Strömmen hjälper till medströms och bromsar motströms</p><p>Låt \\(x\\) km/h vara båtens fart i stilla vatten och \\(y\\) km/h strömmens fart. Medströms hjälper strömmen till, motströms bromsar den.</p><div class=\"facit-matte\">\\[\\begin{cases}x+y=16\\\\x-y=12\\end{cases}\\]</div></li><li><p class=\"facit-rubrik\">Addera ekvationerna: \\(y\\) och \\(-y\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&2x=28\\\\&x=14\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=14\\) i \\(x+y=16\\)</p><div class=\"facit-matte\">\\[y=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Båtens fart i stilla vatten är 14 km/h och strömmens fart 2 km/h.</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "problemlösning",
@@ -75590,7 +75609,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "svarEnhet": [
       "km/h",
       "km/h"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1271",
@@ -75650,7 +75670,7 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Ett tvåsiffrigt tal har siffersumman 11. Om siffrorna byter plats blir talet 27 större. Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tvåsiffrigt tal med tiotalssiffran \\(a\\) och entalssiffran \\(b\\) är \\(10a+b\\)</p><p>Med siffrorna i omvänd ordning blir talet \\(10b+a\\).</p></li><li><p class=\"facit-rubrik\">Ställ upp ett ekvationssystem</p><div class=\"facit-matte\">\\[\\begin{aligned}&a+b=11\\\\&(10b+a)-(10a+b)=27\\end{aligned}\\]</div><p>Den andra ekvationen förenklas till \\(9b-9a=27\\), det vill säga \\(b-a=3\\).</p></li><li><p class=\"facit-rubrik\">Addera \\(a+b=11\\) och \\(-a+b=3\\): \\(a\\) och \\(-a\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&2b=14\\\\&b=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(b=7\\) i \\(a+b=11\\)</p><div class=\"facit-matte\">\\[a=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[74-47=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet är 47.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tvåsiffrigt tal med tiotalssiffran \\(a\\) och entalssiffran \\(b\\) är \\(10a+b\\)</p><p>Med siffrorna i omvänd ordning blir talet \\(10b+a\\).</p></li><li><p class=\"facit-rubrik\">Siffersumman och skillnaden ger två ekvationer</p><div class=\"facit-matte\">\\[\\begin{aligned}&a+b=11\\\\&(10b+a)-(10a+b)=27\\end{aligned}\\]</div><p>Den andra ekvationen förenklas till \\(9b-9a=27\\), det vill säga \\(b-a=3\\).</p></li><li><p class=\"facit-rubrik\">Addera \\(a+b=11\\) och \\(-a+b=3\\): \\(a\\) och \\(-a\\) tar ut varandra</p><div class=\"facit-matte\">\\[\\begin{aligned}&2b=14\\\\&b=7\\end{aligned}\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(b=7\\) i \\(a+b=11\\)</p><div class=\"facit-matte\">\\[a=4\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: siffersumman är \\(4+7=11\\), och talet växer med 27</p><div class=\"facit-matte\">\\[74-47=27\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Talet är 47.</p></div>",
     "familj": "Eliminera med additionsmetoden",
     "formaga": [
       "problemlösning",
@@ -75667,7 +75687,8 @@ window.BANKMA2 = [{"id":"1.01","kap":1,"omr":"multiplicera_parenteser","kurs":["
     "arbetsinsats": 3,
     "spel": true,
     "ledtrad": "<p>Skriv talet som \\(10a+b\\), där \\(a\\) är tiotalssiffran. Hur skrivs talet med siffrorna i omvänd ordning?</p>",
-    "tillagd": "ma2 additionsmetoden 2026-12-09"
+    "tillagd": "ma2 additionsmetoden 2026-12-09",
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.1710",

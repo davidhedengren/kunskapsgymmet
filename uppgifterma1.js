@@ -46477,7 +46477,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En storhet beskrivs av \\(y=500\\cdot1{,}08^x\\). Hur många procent ökar storheten när \\(x\\) ökar med 1?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(a=1+\\text{ökning}\\) eller \\(a=1-\\text{minskning}\\) i decimalform</p><div class=\"facit-matte\">\\[1{,}08=1+0{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,08 betyder 108 % av föregående värde</p><div class=\"facit-matte\">\\[1{,}08=1+0{,}08\\]</div><p>Ökningen är 0,08 = 8 % per steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 %</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -46494,7 +46494,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.10",
@@ -47823,7 +47824,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En population beskrivs av \\(P(t)=480\\cdot1{,}06^t\\).</p><p>a) Vad betyder talen 480 och 1,06?<br>b) Efter hur många hela år är populationen första gången större än 700?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(480\\) är startvärdet och \\(1{,}06\\) betyder 6 % årlig ökning.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(480\\cdot1{,}06^t&gt;700\\) ger \\(t&gt;6{,}48\\).</p></li><li><p>Efter 6 hela år är antalet ännu inte över 700, men efter 7 hela år är det det.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> 7 hela år.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">480 är värdet när \\(t=0\\)</p><div class=\"facit-matte\">\\[P(0)=480\\cdot1{,}06^0=480\\]</div><p>Populationen är 480 från början.</p></li><li><p class=\"facit-rubrik\">1,06 är förändringsfaktorn per år</p><div class=\"facit-matte\">\\[1{,}06=1+0{,}06\\]</div><p>Populationen ökar med 6 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 480 är antalet från början, och 1,06 betyder att populationen ökar med 6 % per år.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva hela år nära gränsen</p><div class=\"facit-matte\">\\[P(6)=480\\cdot1{,}06^6\\approx681\\]</div><div class=\"facit-matte\">\\[P(7)=480\\cdot1{,}06^7\\approx722\\]</div></li><li><p class=\"facit-rubrik\">Populationen växer hela tiden</p><p>Efter 6 år är den under 700, och efter 7 år är den över 700.</p></li><li><p class=\"facit-rubrik\">Alternativ: lös grafiskt</p><p>Rita \\(y=480\\cdot1{,}06^x\\) och \\(y=700\\) i GeoGebra. Graferna skär varandra vid \\(x\\approx6{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 hela år</p></div></div></div></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": true,
     "miniräknare": true,
@@ -47850,7 +47851,7 @@ window.BANKMA1 = [
       "a) tolkning",
       "b) hela år"
     ],
-    "ledtrad": "<p>I a läser du startvärde och förändringsfaktor direkt ur modellen. I b söker du det första hela t där \\(480\\cdot1{,}06^t\\) passerar 700.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vad blir \\(P(0)\\)? Vad betyder det att antalet multipliceras med 1,06 varje år?</p><p><strong>b)</strong> Beräkna \\(P(t)\\) för några hela år nära gränsen.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -47859,10 +47860,10 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En population beskrivs av \\(P(t)=480\\cdot1{,}06^t\\).</p><p>Vad betyder talen 480 och 1,06?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(480\\) är startvärdet och \\(1{,}06\\) betyder 6 % årlig ökning.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">480 är värdet när \\(t=0\\)</p><div class=\"facit-matte\">\\[P(0)=480\\cdot1{,}06^0=480\\]</div><p>Populationen är 480 från början.</p></li><li><p class=\"facit-rubrik\">1,06 är förändringsfaktorn per år</p><div class=\"facit-matte\">\\[1{,}06=1+0{,}06\\]</div><p>Populationen ökar med 6 % per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 480 är antalet från början, och 1,06 betyder att populationen ökar med 6 % per år.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I a läser du startvärde och förändringsfaktor direkt ur modellen. I b söker du det första hela t där \\(480\\cdot1{,}06^t\\) passerar 700.</p>",
+        "ledtrad": "<p>Vad blir \\(P(0)\\)? Vad betyder det att antalet multipliceras med 1,06 varje år?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "geogebra": false
@@ -47870,17 +47871,18 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En population beskrivs av \\(P(t)=480\\cdot1{,}06^t\\).</p><p>Efter hur många hela år är populationen första gången större än 700?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(480\\cdot1{,}06^t&gt;700\\) ger \\(t&gt;6{,}48\\).</p></li><li><p>Efter 6 hela år är antalet ännu inte över 700, men efter 7 hela år är det det.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva hela år nära gränsen</p><div class=\"facit-matte\">\\[P(6)=480\\cdot1{,}06^6\\approx681\\]</div><div class=\"facit-matte\">\\[P(7)=480\\cdot1{,}06^7\\approx722\\]</div></li><li><p class=\"facit-rubrik\">Populationen växer hela tiden</p><p>Efter 6 år är den under 700, och efter 7 år är den över 700.</p></li><li><p class=\"facit-rubrik\">Alternativ: lös grafiskt</p><p>Rita \\(y=480\\cdot1{,}06^x\\) och \\(y=700\\) i GeoGebra. Graferna skär varandra vid \\(x\\approx6{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7 hela år</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>I a läser du startvärde och förändringsfaktor direkt ur modellen. I b söker du det första hela t där \\(480\\cdot1{,}06^t\\) passerar 700.</p>",
+        "ledtrad": "<p>Beräkna \\(P(t)\\) för några hela år nära gränsen.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.37",
@@ -47894,7 +47896,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>a) Vilket startvärde har \\(y=400\\cdot1{,}06^x\\)?<br>b) Vilken förändringsfaktor har \\(y=400\\cdot1{,}06^x\\)?<br>c) Ökar eller minskar \\(y=250\\cdot0{,}88^x\\), och med hur många procent per steg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>400</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>1,06</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringsfaktorn 0,88 är mindre än 1, så värdet <strong>minskar med 12 %</strong> per steg</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I \\(y=C\\cdot a^x\\) är \\(C\\) värdet när \\(x=0\\)</p><div class=\"facit-matte\">\\[y=400\\cdot1{,}06^0=400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är talet som upphöjs till \\(x\\)</p><div class=\"facit-matte\">\\[a=1{,}06\\]</div><p>För varje steg multipliceras värdet med 1,06.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,06</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,88 är mindre än 1, så värdet minskar</p><div class=\"facit-matte\">\\[0{,}88=1-0{,}12\\]</div><p>Det som försvinner varje steg är 0,12 = 12 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet minskar med 12 % per steg.</p></div></div></div></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -47921,7 +47923,7 @@ window.BANKMA1 = [
       ]
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>I \\(C\\cdot a^x\\) är C startvärdet och a förändringsfaktorn. För en faktor 0,88: hur stor del saknas upp till 1?</p>",
+    "ledtrad": "<p><strong>a)</strong> Vad blir \\(y\\) när \\(x=0\\)?</p><p><strong>b)</strong> Vilket tal multipliceras värdet med för varje steg?</p><p><strong>c)</strong> Hur stor del saknas från 0,88 upp till 1?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -47930,39 +47932,43 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Vilket startvärde har \\(y=400\\cdot1{,}06^x\\)?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>400</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I \\(y=C\\cdot a^x\\) är \\(C\\) värdet när \\(x=0\\)</p><div class=\"facit-matte\">\\[y=400\\cdot1{,}06^0=400\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 400</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I \\(C\\cdot a^x\\) är C startvärdet och a förändringsfaktorn. För en faktor 0,88: hur stor del saknas upp till 1?</p>",
+        "ledtrad": "<p>Vad blir \\(y\\) när \\(x=0\\)?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Vilken förändringsfaktor har \\(y=400\\cdot1{,}06^x\\)?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>1,06</strong></p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är talet som upphöjs till \\(x\\)</p><div class=\"facit-matte\">\\[a=1{,}06\\]</div><p>För varje steg multipliceras värdet med 1,06.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,06</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I \\(C\\cdot a^x\\) är C startvärdet och a förändringsfaktorn. För en faktor 0,88: hur stor del saknas upp till 1?</p>",
+        "ledtrad": "<p>Vilket tal multipliceras värdet med för varje steg?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Ökar eller minskar \\(y=250\\cdot0{,}88^x\\), och med hur många procent per steg?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringsfaktorn 0,88 är mindre än 1, så värdet <strong>minskar med 12 %</strong> per steg</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,88 är mindre än 1, så värdet minskar</p><div class=\"facit-matte\">\\[0{,}88=1-0{,}12\\]</div><p>Det som försvinner varje steg är 0,12 = 12 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet minskar med 12 % per steg.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>I \\(C\\cdot a^x\\) är C startvärdet och a förändringsfaktorn. För en faktor 0,88: hur stor del saknas upp till 1?</p>",
+        "ledtrad": "<p>Hur stor del saknas från 0,88 upp till 1?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Ökar eller minskar?", "Förändring i procent"]
+        "svarEtiketter": [
+          "Ökar eller minskar?",
+          "Förändring i procent"
+        ]
       }
     ],
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.38",
@@ -47975,8 +47981,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "1/1/0",
-    "t": "<p>En bil är värd 120 000 kr och minskar 14 % per år.</p><p>a) Bestäm värdet efter 4 år.<br>b) Efter ungefär hur många år är värdet under 60 000 kr?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(120000\\cdot0{,}86^4\\approx\\)<strong>65641 kr</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(120000\\cdot0{,}86^x&lt;60000\\) ger <strong>efter 5 hela år</strong>.</p></li></ol></div></div></div>",
+    "t": "<p>En bil är värd 120 000 kr och minskar 14 % per år.</p><p>a) Bestäm värdet efter 4 år.<br>b) Efter ungefär hur många år är värdet under 60 000 kr?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning med 14 %: förändringsfaktorn \\(1-0{,}14\\)</p><div class=\"facit-matte\">\\[a=0{,}86\\]</div></li><li><p class=\"facit-rubrik\">Värdet efter 4 år: \\(y=C\\cdot a^x\\)</p><div class=\"facit-matte\">\\[120\\,000\\cdot0{,}86^4\\approx65\\,641\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 641 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva hela år</p><div class=\"facit-matte\">\\[120\\,000\\cdot0{,}86^4\\approx65\\,641\\]</div><div class=\"facit-matte\">\\[120\\,000\\cdot0{,}86^5\\approx56\\,451\\]</div></li><li><p class=\"facit-rubrik\">Värdet minskar varje år</p><p>Efter 4 år är värdet över 60 000 kr och efter 5 år under.</p></li><li><p class=\"facit-rubrik\">Alternativ: lös grafiskt</p><p>Rita \\(y=120\\,000\\cdot0{,}86^x\\) och \\(y=60\\,000\\) i GeoGebra. Graferna skär varandra vid \\(x\\approx4{,}6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 5 år</p></div></div></div></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": true,
     "miniräknare": true,
@@ -47995,29 +48001,30 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En bil är värd 120 000 kr och minskar 14 % per år.</p><div class=\"spel-en-del\">Bestäm värdet efter 4 år.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Jämför med formen för en exponentialfunktion på formelbladet,</p><div class=\"facit-matte\">\\[y=Ca^x\\].</div></div></li><li><p>\\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(120000\\cdot0{,}86^4\\approx\\)<strong>65641 kr</strong>.</p></div></div>",
-        "ledtrad": "<p>Jämför med formen för en exponentialfunktion på formelbladet, \\(y=Ca^x\\). \\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p>",
+        "t": "<p>En bil är värd 120 000 kr och minskar 14 % per år.</p><div class=\"spel-en-del\">Bestäm värdet efter 4 år.</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning med 14 %: förändringsfaktorn \\(1-0{,}14\\)</p><div class=\"facit-matte\">\\[a=0{,}86\\]</div></li><li><p class=\"facit-rubrik\">Värdet efter 4 år: \\(y=C\\cdot a^x\\)</p><div class=\"facit-matte\">\\[120\\,000\\cdot0{,}86^4\\approx65\\,641\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 65 641 kr</p></div>",
+        "ledtrad": "<p>Vilket tal multipliceras värdet med varje år när det minskar med 14 %?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "geogebra": false
       },
       {
         "etikett": "b",
-        "t": "<p>En bil är värd 120 000 kr och minskar 14 % per år.</p><div class=\"spel-en-del\">Efter ungefär hur många år är värdet under 60 000 kr?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Jämför med formen för en exponentialfunktion på formelbladet,</p><div class=\"facit-matte\">\\[y=Ca^x\\].</div></div></li><li><p>\\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(120000\\cdot0{,}86^x&lt;60000\\) ger <strong>efter 5 hela år</strong>.</p></div></div>",
-        "ledtrad": "<p>Jämför med formen för en exponentialfunktion på formelbladet, \\(y=Ca^x\\). \\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p>",
+        "t": "<p>En bil är värd 120 000 kr och minskar 14 % per år.</p><div class=\"spel-en-del\">Efter ungefär hur många år är värdet under 60 000 kr?</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva hela år</p><div class=\"facit-matte\">\\[120\\,000\\cdot0{,}86^4\\approx65\\,641\\]</div><div class=\"facit-matte\">\\[120\\,000\\cdot0{,}86^5\\approx56\\,451\\]</div></li><li><p class=\"facit-rubrik\">Värdet minskar varje år</p><p>Efter 4 år är värdet över 60 000 kr och efter 5 år under.</p></li><li><p class=\"facit-rubrik\">Alternativ: lös grafiskt</p><p>Rita \\(y=120\\,000\\cdot0{,}86^x\\) och \\(y=60\\,000\\) i GeoGebra. Graferna skär varandra vid \\(x\\approx4{,}6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 5 år</p></div>",
+        "ledtrad": "<p>Beräkna värdet för några hela år. När hamnar det under 60 000 kr?</p>",
         "niva": "C",
         "poang": "0/1/0"
       }
     ],
-    "ledtrad": "<p>Minskning med 14 % ger förändringsfaktorn 0,86. Använd den både för värdet efter fyra år och för att hitta första hela året då värdet passerar under 60 000.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilket tal multipliceras värdet med varje år när det minskar med 14 %?</p><p><strong>b)</strong> Beräkna värdet för några hela år. När hamnar det under 60 000 kr?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.39",
@@ -48031,7 +48038,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I funktionen \\(y=800\\cdot0{,}92^x\\), ökar eller minskar värdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En förändringsfaktor mindre än 1 ger minskning</p><p>\\(0{,}92<1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet minskar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 0,92 är mindre än 1</p><div class=\"facit-matte\">\\[0{,}92\\lt1\\]</div><p>För varje steg blir värdet 92 % av det föregående, alltså mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Värdet minskar.</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -48048,7 +48055,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.40",
@@ -54736,7 +54744,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>För en exponentialfunktion \\(f(x)=C\\cdot a^x\\) gäller att \\(f(2)=18\\) och \\(f(5)=486\\).</p><p>Bestäm \\(C\\) och \\(a\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Bilda kvoten mellan funktionsvärdena.</p></li><li><p>Konstanten \\(C\\) förkortas då bort:</p></li><li><p>\\[\\frac{f(5)}{f(2)}=\\frac{C\\cdot a^5}{C\\cdot a^2}=a^3=\\frac{486}{18}=27.\\]</p></li><li><div class=\"facit-berakning\"><p>Alltså är</p><div class=\"facit-matte\">\\[a=3\\].</div></div></li><li><p>Insättning i \\(f(2)=18\\) ger \\(C\\cdot3^2=18\\), så \\(C=2\\).</p></li></ol><p class=\"facit-svar\"><strong>\\(C=2\\) och \\(a=3\\), alltså \\(f(x)=2\\cdot3^x\\).</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontroll: \\(f(2)=2\\cdot9=18\\) och \\(f(5)=2\\cdot243=486\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela \\(f(5)\\) med \\(f(2)\\) så att \\(C\\) försvinner</p><div class=\"facit-matte\">\\[\\dfrac{f(5)}{f(2)}=\\dfrac{C\\cdot a^5}{C\\cdot a^2}=a^3\\]</div><div class=\"facit-matte\">\\[a^3=\\dfrac{486}{18}=27\\]</div></li><li><p class=\"facit-rubrik\">Vilket tal upphöjt till 3 blir 27?</p><div class=\"facit-matte\">\\[3^3=27\\]</div><div class=\"facit-matte\">\\[a=3\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(a=3\\) i \\(f(2)=18\\)</p><div class=\"facit-matte\">\\[C\\cdot3^2=18\\]</div><div class=\"facit-matte\">\\[9C=18\\]</div><div class=\"facit-matte\">\\[C=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(f(5)\\)</p><div class=\"facit-matte\">\\[2\\cdot3^5=2\\cdot243=486\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(C=2\\) och \\(a=3\\), alltså \\(f(x)=2\\cdot3^x\\).</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -54765,7 +54773,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.187",
@@ -54779,7 +54788,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Värdet på en maskin är \\(V(x)=85\\,000\\cdot0{,}82^x\\) kr efter \\(x\\) år. Med hur många procent minskar värdet varje år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(a=1+\\text{ökning}\\) eller \\(a=1-\\text{minskning}\\) i decimalform</p><div class=\"facit-matte\">\\[0{,}82=1-0{,}18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 0,82 betyder att 82 % av värdet finns kvar</p><div class=\"facit-matte\">\\[0{,}82=1-0{,}18\\]</div><p>Det som försvinner varje år är 0,18 = 18 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 18 %</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -54797,7 +54806,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.188",
@@ -54812,7 +54822,7 @@ window.BANKMA1 = [
     "poang": "2/1/0",
     "t": "<p>Efter en injektion finns 80 mg av ett läkemedel i kroppen. Mängden minskar med 25 % per timme.</p><p>a) Skriv en formel för mängden \\(M(t)\\) mg efter \\(t\\) timmar.<br>b) Beräkna mängden efter 4 timmar.<br>c) Efter hur många hela timmar är mängden för första gången under 20 mg?</p>",
     "kgInstruktion": "Avrunda svaret i b) till en decimal.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm förändringsfaktorn</p><div class=\"facit-matte\">\\[1-0{,}25=0{,}75.\\]</div></li><li><p class=\"facit-rubrik\">Skriv modellen</p><p>Startmängden är 80 mg och samma faktor används för varje timme:</p><div class=\"facit-matte\">\\[M(t)=80\\cdot0{,}75^t.\\]</div><p>Modellen ger mängden i mg när t anges i timmar, för \\(t\\ge0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M(t)=80\\cdot0{,}75^t\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna mängden efter fyra timmar</p><div class=\"facit-matte\">\\[M(4)=80\\cdot0{,}75^4=25{,}3125\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Avrunda till en decimal</p><div class=\"facit-matte\">\\[M(4)\\approx25{,}3\\,\\mathrm{mg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25{,}3\\,\\mathrm{mg}\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva helt antal timmar</p><div class=\"facit-matte\">\\[M(4)=25{,}3125\\,\\mathrm{mg}>20\\,\\mathrm{mg}.\\]</div><div class=\"facit-matte\">\\[M(5)=18{,}984375\\,\\mathrm{mg}<20\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det är första gången</p><p>Mängden minskar varje timme eftersom faktorn 0,75 är mindre än 1. Vid fyra timmar är mängden fortfarande över gränsen, men vid fem är den under.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 5 timmar.</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning med 25 %: förändringsfaktorn \\(1-0{,}25\\)</p><div class=\"facit-matte\">\\[1-0{,}25=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Startmängden 80 mg multipliceras med 0,75 varje timme</p><div class=\"facit-matte\">\\[M(t)=80\\cdot0{,}75^t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M(t)=80\\cdot0{,}75^t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=4\\) i \\(M(t)=80\\cdot0{,}75^t\\)</p><div class=\"facit-matte\">\\[M(4)=80\\cdot0{,}75^4=25{,}3125\\]</div></li><li><p class=\"facit-rubrik\">Avrundat till en decimal</p><div class=\"facit-matte\">\\[M(4)\\approx25{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25,3 mg</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva hela timmar nära gränsen</p><div class=\"facit-matte\">\\[M(4)\\approx25{,}3\\gt20\\]</div><div class=\"facit-matte\">\\[M(5)\\approx19{,}0\\lt20\\]</div></li><li><p class=\"facit-rubrik\">Mängden minskar varje timme</p><p>Faktorn 0,75 är mindre än 1. Efter 5 timmar är mängden under 20 mg för första gången.</p></li><li><p class=\"facit-rubrik\">Alternativ: lös grafiskt</p><p>Rita \\(y=80\\cdot0{,}75^x\\) och \\(y=20\\) i GeoGebra. Graferna skär varandra vid \\(x\\approx4{,}8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 5 timmar.</p></div></div></div></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": true,
     "miniräknare": true,
@@ -54842,7 +54852,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Efter en injektion finns 80 mg av ett läkemedel i kroppen. Mängden minskar med 25 % per timme.</p><p>Skriv en formel för mängden \\(M(t)\\) mg efter \\(t\\) timmar.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bestäm förändringsfaktorn</p><div class=\"facit-matte\">\\[1-0{,}25=0{,}75.\\]</div></li><li><p class=\"facit-rubrik\">Skriv modellen</p><p>Startmängden är 80 mg och samma faktor används för varje timme:</p><div class=\"facit-matte\">\\[M(t)=80\\cdot0{,}75^t.\\]</div><p>Modellen ger mängden i mg när t anges i timmar, för \\(t\\ge0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M(t)=80\\cdot0{,}75^t\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning med 25 %: förändringsfaktorn \\(1-0{,}25\\)</p><div class=\"facit-matte\">\\[1-0{,}25=0{,}75\\]</div></li><li><p class=\"facit-rubrik\">Startmängden 80 mg multipliceras med 0,75 varje timme</p><div class=\"facit-matte\">\\[M(t)=80\\cdot0{,}75^t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(M(t)=80\\cdot0{,}75^t\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Hur stor andel av mängden finns kvar efter varje timme?</p>",
@@ -54854,7 +54864,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Efter en injektion finns 80 mg av ett läkemedel i kroppen. Mängden minskar med 25 % per timme.</p><p>Beräkna mängden efter 4 timmar.</p>",
         "kgInstruktion": "Avrunda till en decimal.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna mängden efter fyra timmar</p><div class=\"facit-matte\">\\[M(4)=80\\cdot0{,}75^4=25{,}3125\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Avrunda till en decimal</p><div class=\"facit-matte\">\\[M(4)\\approx25{,}3\\,\\mathrm{mg}.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(25{,}3\\,\\mathrm{mg}\\).</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=4\\) i \\(M(t)=80\\cdot0{,}75^t\\)</p><div class=\"facit-matte\">\\[M(4)=80\\cdot0{,}75^4=25{,}3125\\]</div></li><li><p class=\"facit-rubrik\">Avrundat till en decimal</p><div class=\"facit-matte\">\\[M(4)\\approx25{,}3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 25,3 mg</p></div>",
         "niva": "E",
         "poang": "1/0/0",
         "ledtrad": "<p>Efter varje timme återstår samma andel. Hur många gånger ska startmängden multipliceras med den andelen?</p>",
@@ -54865,7 +54875,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Efter en injektion finns 80 mg av ett läkemedel i kroppen. Mängden minskar med 25 % per timme.</p><p>Efter hur många hela timmar är mängden för första gången under 20 mg?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva helt antal timmar</p><div class=\"facit-matte\">\\[M(4)=25{,}3125\\,\\mathrm{mg}>20\\,\\mathrm{mg}.\\]</div><div class=\"facit-matte\">\\[M(5)=18{,}984375\\,\\mathrm{mg}<20\\,\\mathrm{mg}.\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera att det är första gången</p><p>Mängden minskar varje timme eftersom faktorn 0,75 är mindre än 1. Vid fyra timmar är mängden fortfarande över gränsen, men vid fem är den under.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 5 timmar.</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Pröva hela timmar nära gränsen</p><div class=\"facit-matte\">\\[M(4)\\approx25{,}3\\gt20\\]</div><div class=\"facit-matte\">\\[M(5)\\approx19{,}0\\lt20\\]</div></li><li><p class=\"facit-rubrik\">Mängden minskar varje timme</p><p>Faktorn 0,75 är mindre än 1. Efter 5 timmar är mängden under 20 mg för första gången.</p></li><li><p class=\"facit-rubrik\">Alternativ: lös grafiskt</p><p>Rita \\(y=80\\cdot0{,}75^x\\) och \\(y=20\\) i GeoGebra. Graferna skär varandra vid \\(x\\approx4{,}8\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 5 timmar.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
         "ledtrad": "<p>Pröva hela timtal. Kontrollera både det första timtalet under gränsen och timtalet precis före.</p>",
@@ -54880,7 +54890,8 @@ window.BANKMA1 = [
       null,
       "mg",
       "h"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.189",
@@ -54893,7 +54904,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "2/1/0",
     "t": "<p>Grafen visar en exponentialfunktion \\(f\\).</p><p>a) Bestäm \\(f(0)\\).<br>b) Bestäm \\(f(3)\\).<br>c) Bestäm funktionens förändringsfaktor och förklara hur du ser den i grafen.</p><span class=\"fig\"><svg width=\"430\" height=\"290\" viewBox=\"0 0 430 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stigande exponentialkurva genom punkterna (0,5), (1,10), (2,20) och (3,40)\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clipe191\"><rect x=\"55\" y=\"30\" width=\"350\" height=\"210\"/></clipPath></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55.0\" y1=\"30\" x2=\"55.0\" y2=\"240\"/><line x1=\"142.5\" y1=\"30\" x2=\"142.5\" y2=\"240\"/><line x1=\"230.0\" y1=\"30\" x2=\"230.0\" y2=\"240\"/><line x1=\"317.5\" y1=\"30\" x2=\"317.5\" y2=\"240\"/><line x1=\"405.0\" y1=\"30\" x2=\"405.0\" y2=\"240\"/><line x1=\"55\" y1=\"240.0\" x2=\"405\" y2=\"240.0\"/><line x1=\"55\" y1=\"226.9\" x2=\"405\" y2=\"226.9\"/><line x1=\"55\" y1=\"213.8\" x2=\"405\" y2=\"213.8\"/><line x1=\"55\" y1=\"200.6\" x2=\"405\" y2=\"200.6\"/><line x1=\"55\" y1=\"187.5\" x2=\"405\" y2=\"187.5\"/><line x1=\"55\" y1=\"174.4\" x2=\"405\" y2=\"174.4\"/><line x1=\"55\" y1=\"161.2\" x2=\"405\" y2=\"161.2\"/><line x1=\"55\" y1=\"148.1\" x2=\"405\" y2=\"148.1\"/><line x1=\"55\" y1=\"135.0\" x2=\"405\" y2=\"135.0\"/><line x1=\"55\" y1=\"121.9\" x2=\"405\" y2=\"121.9\"/><line x1=\"55\" y1=\"108.8\" x2=\"405\" y2=\"108.8\"/><line x1=\"55\" y1=\"95.6\" x2=\"405\" y2=\"95.6\"/><line x1=\"55\" y1=\"82.5\" x2=\"405\" y2=\"82.5\"/><line x1=\"55\" y1=\"69.4\" x2=\"405\" y2=\"69.4\"/><line x1=\"55\" y1=\"56.2\" x2=\"405\" y2=\"56.2\"/><line x1=\"55\" y1=\"43.1\" x2=\"405\" y2=\"43.1\"/><line x1=\"55\" y1=\"30.0\" x2=\"405\" y2=\"30.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"240\" x2=\"412\" y2=\"240\"/><line x1=\"55\" y1=\"248\" x2=\"55\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"55.0\" y=\"262\" text-anchor=\"middle\">0</text><text x=\"142.5\" y=\"262\" text-anchor=\"middle\">1</text><text x=\"230.0\" y=\"262\" text-anchor=\"middle\">2</text><text x=\"317.5\" y=\"262\" text-anchor=\"middle\">3</text><text x=\"405.0\" y=\"262\" text-anchor=\"middle\">4</text><text x=\"46\" y=\"230.9\" text-anchor=\"end\">5</text><text x=\"46\" y=\"217.8\" text-anchor=\"end\">10</text><text x=\"46\" y=\"204.6\" text-anchor=\"end\">15</text><text x=\"46\" y=\"191.5\" text-anchor=\"end\">20</text><text x=\"46\" y=\"178.4\" text-anchor=\"end\">25</text><text x=\"46\" y=\"165.2\" text-anchor=\"end\">30</text><text x=\"46\" y=\"152.1\" text-anchor=\"end\">35</text><text x=\"46\" y=\"139.0\" text-anchor=\"end\">40</text><text x=\"46\" y=\"125.9\" text-anchor=\"end\">45</text><text x=\"46\" y=\"112.8\" text-anchor=\"end\">50</text><text x=\"46\" y=\"99.6\" text-anchor=\"end\">55</text><text x=\"46\" y=\"86.5\" text-anchor=\"end\">60</text><text x=\"46\" y=\"73.4\" text-anchor=\"end\">65</text><text x=\"46\" y=\"60.2\" text-anchor=\"end\">70</text><text x=\"46\" y=\"47.1\" text-anchor=\"end\">75</text><text x=\"46\" y=\"34.0\" text-anchor=\"end\">80</text></g><g clip-path=\"url(#clipe191)\"><polyline points=\"55.0,226.9 56.8,226.7 58.5,226.5 60.2,226.3 62.0,226.1 63.8,225.9 65.5,225.7 67.2,225.5 69.0,225.3 70.8,225.1 72.5,224.9 74.2,224.7 76.0,224.5 77.8,224.3 79.5,224.1 81.2,223.8 83.0,223.6 84.8,223.4 86.5,223.2 88.2,222.9 90.0,222.7 91.8,222.4 93.5,222.2 95.2,221.9 97.0,221.7 98.8,221.4 100.5,221.2 102.2,220.9 104.0,220.7 105.8,220.4 107.5,220.1 109.2,219.8 111.0,219.5 112.8,219.3 114.5,219.0 116.2,218.7 118.0,218.4 119.8,218.1 121.5,217.8 123.2,217.5 125.0,217.1 126.8,216.8 128.5,216.5 130.2,216.2 132.0,215.8 133.8,215.5 135.5,215.2 137.2,214.8 139.0,214.5 140.8,214.1 142.5,213.8 144.2,213.4 146.0,213.0 147.8,212.6 149.5,212.3 151.2,211.9 153.0,211.5 154.8,211.1 156.5,210.7 158.2,210.3 160.0,209.8 161.8,209.4 163.5,209.0 165.2,208.6 167.0,208.1 168.8,207.7 170.5,207.2 172.2,206.8 174.0,206.3 175.8,205.8 177.5,205.4 179.2,204.9 181.0,204.4 182.8,203.9 184.5,203.4 186.2,202.9 188.0,202.4 189.8,201.8 191.5,201.3 193.2,200.8 195.0,200.2 196.8,199.7 198.5,199.1 200.2,198.5 202.0,197.9 203.8,197.4 205.5,196.8 207.2,196.2 209.0,195.5 210.8,194.9 212.5,194.3 214.2,193.7 216.0,193.0 217.8,192.4 219.5,191.7 221.2,191.0 223.0,190.3 224.8,189.6 226.5,188.9 228.2,188.2 230.0,187.5 231.8,186.8 233.5,186.0 235.2,185.3 237.0,184.5 238.8,183.7 240.5,182.9 242.2,182.1 244.0,181.3 245.8,180.5 247.5,179.7 249.3,178.9 251.0,178.0 252.7,177.1 254.5,176.3 256.2,175.4 258.0,174.5 259.8,173.5 261.5,172.6 263.2,171.7 265.0,170.7 266.8,169.8 268.5,168.8 270.2,167.8 272.0,166.8 273.8,165.8 275.5,164.7 277.2,163.7 279.0,162.6 280.8,161.5 282.5,160.4 284.2,159.3 286.0,158.2 287.8,157.0 289.5,155.9 291.2,154.7 293.0,153.5 294.8,152.3 296.5,151.1 298.2,149.9 300.0,148.6 301.8,147.3 303.5,146.0 305.2,144.7 307.0,143.4 308.8,142.0 310.5,140.7 312.2,139.3 314.0,137.9 315.8,136.4 317.5,135.0 319.2,133.5 321.0,132.0 322.8,130.5 324.5,129.0 326.2,127.5 328.0,125.9 329.8,124.3 331.5,122.7 333.2,121.0 335.0,119.4 336.8,117.7 338.5,116.0 340.2,114.3 342.0,112.5 343.8,110.7 345.5,108.9 347.2,107.1 349.0,105.2 350.8,103.4 352.5,101.5 354.2,99.5 356.0,97.6 357.8,95.6 359.5,93.6 361.2,91.5 363.0,89.4 364.8,87.3 366.5,85.2 368.2,83.0 370.0,80.8 371.8,78.6 373.5,76.4 375.2,74.1 377.0,71.8 378.8,69.4 380.5,67.0 382.2,64.6 384.0,62.2 385.8,59.7 387.5,57.2 389.2,54.6 391.0,52.0 392.8,49.4 394.5,46.8 396.2,44.1 398.0,41.3 399.8,38.6 401.5,35.7 403.2,32.9 405.0,30.0\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"61.0\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">f</text><text x=\"417\" y=\"233\" font-family=\"sans-serif\" font-size=\"12\">x</text><text x=\"63\" y=\"20\" font-family=\"sans-serif\" font-size=\"12\">y</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kurvan skär y-axeln vid 5, alltså <strong>\\(f(0)=5\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid \\(x=3\\) är kurvan på höjden 40, alltså <strong>\\(f(3)=40\\)</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Värdet fördubblas för varje steg åt höger (5, 10, 20, 40), alltså är <strong>förändringsfaktorn 2</strong> och</p><div class=\"facit-matte\">\\[f(x)=5\\cdot2^x\\]</div></div></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)\\) är där kurvan skär \\(y\\)-axeln</p><div class=\"facit-matte\">\\[f(0)=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(0)=5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå upp från \\(x=3\\) till kurvan</p><p>Kurvan går genom \\((3,40)\\).</p><div class=\"facit-matte\">\\[f(3)=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(3)=40\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av värden vid hela \\(x\\)</p><p>\\(f(0)=5\\), \\(f(1)=10\\), \\(f(2)=20\\) och \\(f(3)=40\\).</p></li><li><p class=\"facit-rubrik\">Förändringsfaktorn är kvoten mellan två värden i rad</p><div class=\"facit-matte\">\\[\\dfrac{10}{5}=\\dfrac{20}{10}=\\dfrac{40}{20}=2\\]</div><p>Värdet fördubblas för varje steg åt höger.</p><div class=\"facit-matte\">\\[f(x)=5\\cdot2^x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringsfaktorn är 2, eftersom värdet fördubblas för varje steg åt höger.</p></div></div></div></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -54922,7 +54933,7 @@ window.BANKMA1 = [
       "c) förändringsfaktor"
     ],
     "manuellKomplettering": true,
-    "ledtrad": "<p>Avläs först värden vid två heltalssteg. Förändringsfaktorn är kvoten mellan två på varandra följande funktionsvärden, inte skillnaden.</p>",
+    "ledtrad": "<p><strong>a)</strong> Var skär kurvan \\(y\\)-axeln?</p><p><strong>b)</strong> Följ den lodräta linjen vid \\(x=3\\) upp till kurvan.</p><p><strong>c)</strong> Dela ett värde med värdet ett steg till vänster. Blir kvoten densamma hela tiden?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
@@ -54931,37 +54942,38 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Grafen visar en exponentialfunktion \\(f\\).</p><p>Bestäm \\(f(0)\\).</p><span class=\"fig\"><svg width=\"430\" height=\"290\" viewBox=\"0 0 430 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stigande exponentialkurva genom punkterna (0,5), (1,10), (2,20) och (3,40)\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clipe191\"><rect x=\"55\" y=\"30\" width=\"350\" height=\"210\"/></clipPath></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55.0\" y1=\"30\" x2=\"55.0\" y2=\"240\"/><line x1=\"142.5\" y1=\"30\" x2=\"142.5\" y2=\"240\"/><line x1=\"230.0\" y1=\"30\" x2=\"230.0\" y2=\"240\"/><line x1=\"317.5\" y1=\"30\" x2=\"317.5\" y2=\"240\"/><line x1=\"405.0\" y1=\"30\" x2=\"405.0\" y2=\"240\"/><line x1=\"55\" y1=\"240.0\" x2=\"405\" y2=\"240.0\"/><line x1=\"55\" y1=\"226.9\" x2=\"405\" y2=\"226.9\"/><line x1=\"55\" y1=\"213.8\" x2=\"405\" y2=\"213.8\"/><line x1=\"55\" y1=\"200.6\" x2=\"405\" y2=\"200.6\"/><line x1=\"55\" y1=\"187.5\" x2=\"405\" y2=\"187.5\"/><line x1=\"55\" y1=\"174.4\" x2=\"405\" y2=\"174.4\"/><line x1=\"55\" y1=\"161.2\" x2=\"405\" y2=\"161.2\"/><line x1=\"55\" y1=\"148.1\" x2=\"405\" y2=\"148.1\"/><line x1=\"55\" y1=\"135.0\" x2=\"405\" y2=\"135.0\"/><line x1=\"55\" y1=\"121.9\" x2=\"405\" y2=\"121.9\"/><line x1=\"55\" y1=\"108.8\" x2=\"405\" y2=\"108.8\"/><line x1=\"55\" y1=\"95.6\" x2=\"405\" y2=\"95.6\"/><line x1=\"55\" y1=\"82.5\" x2=\"405\" y2=\"82.5\"/><line x1=\"55\" y1=\"69.4\" x2=\"405\" y2=\"69.4\"/><line x1=\"55\" y1=\"56.2\" x2=\"405\" y2=\"56.2\"/><line x1=\"55\" y1=\"43.1\" x2=\"405\" y2=\"43.1\"/><line x1=\"55\" y1=\"30.0\" x2=\"405\" y2=\"30.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"240\" x2=\"412\" y2=\"240\"/><line x1=\"55\" y1=\"248\" x2=\"55\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"55.0\" y=\"262\" text-anchor=\"middle\">0</text><text x=\"142.5\" y=\"262\" text-anchor=\"middle\">1</text><text x=\"230.0\" y=\"262\" text-anchor=\"middle\">2</text><text x=\"317.5\" y=\"262\" text-anchor=\"middle\">3</text><text x=\"405.0\" y=\"262\" text-anchor=\"middle\">4</text><text x=\"46\" y=\"230.9\" text-anchor=\"end\">5</text><text x=\"46\" y=\"217.8\" text-anchor=\"end\">10</text><text x=\"46\" y=\"204.6\" text-anchor=\"end\">15</text><text x=\"46\" y=\"191.5\" text-anchor=\"end\">20</text><text x=\"46\" y=\"178.4\" text-anchor=\"end\">25</text><text x=\"46\" y=\"165.2\" text-anchor=\"end\">30</text><text x=\"46\" y=\"152.1\" text-anchor=\"end\">35</text><text x=\"46\" y=\"139.0\" text-anchor=\"end\">40</text><text x=\"46\" y=\"125.9\" text-anchor=\"end\">45</text><text x=\"46\" y=\"112.8\" text-anchor=\"end\">50</text><text x=\"46\" y=\"99.6\" text-anchor=\"end\">55</text><text x=\"46\" y=\"86.5\" text-anchor=\"end\">60</text><text x=\"46\" y=\"73.4\" text-anchor=\"end\">65</text><text x=\"46\" y=\"60.2\" text-anchor=\"end\">70</text><text x=\"46\" y=\"47.1\" text-anchor=\"end\">75</text><text x=\"46\" y=\"34.0\" text-anchor=\"end\">80</text></g><g clip-path=\"url(#clipe191)\"><polyline points=\"55.0,226.9 56.8,226.7 58.5,226.5 60.2,226.3 62.0,226.1 63.8,225.9 65.5,225.7 67.2,225.5 69.0,225.3 70.8,225.1 72.5,224.9 74.2,224.7 76.0,224.5 77.8,224.3 79.5,224.1 81.2,223.8 83.0,223.6 84.8,223.4 86.5,223.2 88.2,222.9 90.0,222.7 91.8,222.4 93.5,222.2 95.2,221.9 97.0,221.7 98.8,221.4 100.5,221.2 102.2,220.9 104.0,220.7 105.8,220.4 107.5,220.1 109.2,219.8 111.0,219.5 112.8,219.3 114.5,219.0 116.2,218.7 118.0,218.4 119.8,218.1 121.5,217.8 123.2,217.5 125.0,217.1 126.8,216.8 128.5,216.5 130.2,216.2 132.0,215.8 133.8,215.5 135.5,215.2 137.2,214.8 139.0,214.5 140.8,214.1 142.5,213.8 144.2,213.4 146.0,213.0 147.8,212.6 149.5,212.3 151.2,211.9 153.0,211.5 154.8,211.1 156.5,210.7 158.2,210.3 160.0,209.8 161.8,209.4 163.5,209.0 165.2,208.6 167.0,208.1 168.8,207.7 170.5,207.2 172.2,206.8 174.0,206.3 175.8,205.8 177.5,205.4 179.2,204.9 181.0,204.4 182.8,203.9 184.5,203.4 186.2,202.9 188.0,202.4 189.8,201.8 191.5,201.3 193.2,200.8 195.0,200.2 196.8,199.7 198.5,199.1 200.2,198.5 202.0,197.9 203.8,197.4 205.5,196.8 207.2,196.2 209.0,195.5 210.8,194.9 212.5,194.3 214.2,193.7 216.0,193.0 217.8,192.4 219.5,191.7 221.2,191.0 223.0,190.3 224.8,189.6 226.5,188.9 228.2,188.2 230.0,187.5 231.8,186.8 233.5,186.0 235.2,185.3 237.0,184.5 238.8,183.7 240.5,182.9 242.2,182.1 244.0,181.3 245.8,180.5 247.5,179.7 249.3,178.9 251.0,178.0 252.7,177.1 254.5,176.3 256.2,175.4 258.0,174.5 259.8,173.5 261.5,172.6 263.2,171.7 265.0,170.7 266.8,169.8 268.5,168.8 270.2,167.8 272.0,166.8 273.8,165.8 275.5,164.7 277.2,163.7 279.0,162.6 280.8,161.5 282.5,160.4 284.2,159.3 286.0,158.2 287.8,157.0 289.5,155.9 291.2,154.7 293.0,153.5 294.8,152.3 296.5,151.1 298.2,149.9 300.0,148.6 301.8,147.3 303.5,146.0 305.2,144.7 307.0,143.4 308.8,142.0 310.5,140.7 312.2,139.3 314.0,137.9 315.8,136.4 317.5,135.0 319.2,133.5 321.0,132.0 322.8,130.5 324.5,129.0 326.2,127.5 328.0,125.9 329.8,124.3 331.5,122.7 333.2,121.0 335.0,119.4 336.8,117.7 338.5,116.0 340.2,114.3 342.0,112.5 343.8,110.7 345.5,108.9 347.2,107.1 349.0,105.2 350.8,103.4 352.5,101.5 354.2,99.5 356.0,97.6 357.8,95.6 359.5,93.6 361.2,91.5 363.0,89.4 364.8,87.3 366.5,85.2 368.2,83.0 370.0,80.8 371.8,78.6 373.5,76.4 375.2,74.1 377.0,71.8 378.8,69.4 380.5,67.0 382.2,64.6 384.0,62.2 385.8,59.7 387.5,57.2 389.2,54.6 391.0,52.0 392.8,49.4 394.5,46.8 396.2,44.1 398.0,41.3 399.8,38.6 401.5,35.7 403.2,32.9 405.0,30.0\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"61.0\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">f</text><text x=\"417\" y=\"233\" font-family=\"sans-serif\" font-size=\"12\">x</text><text x=\"63\" y=\"20\" font-family=\"sans-serif\" font-size=\"12\">y</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kurvan skär y-axeln vid 5, alltså <strong>\\(f(0)=5\\)</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(f(0)\\) är där kurvan skär \\(y\\)-axeln</p><div class=\"facit-matte\">\\[f(0)=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(0)=5\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Avläs först värden vid två heltalssteg. Förändringsfaktorn är kvoten mellan två på varandra följande funktionsvärden, inte skillnaden.</p>",
+        "ledtrad": "<p>Var skär kurvan \\(y\\)-axeln?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Grafen visar en exponentialfunktion \\(f\\).</p><p>Bestäm \\(f(3)\\).</p><span class=\"fig\"><svg width=\"430\" height=\"290\" viewBox=\"0 0 430 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stigande exponentialkurva genom punkterna (0,5), (1,10), (2,20) och (3,40)\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clipe191\"><rect x=\"55\" y=\"30\" width=\"350\" height=\"210\"/></clipPath></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55.0\" y1=\"30\" x2=\"55.0\" y2=\"240\"/><line x1=\"142.5\" y1=\"30\" x2=\"142.5\" y2=\"240\"/><line x1=\"230.0\" y1=\"30\" x2=\"230.0\" y2=\"240\"/><line x1=\"317.5\" y1=\"30\" x2=\"317.5\" y2=\"240\"/><line x1=\"405.0\" y1=\"30\" x2=\"405.0\" y2=\"240\"/><line x1=\"55\" y1=\"240.0\" x2=\"405\" y2=\"240.0\"/><line x1=\"55\" y1=\"226.9\" x2=\"405\" y2=\"226.9\"/><line x1=\"55\" y1=\"213.8\" x2=\"405\" y2=\"213.8\"/><line x1=\"55\" y1=\"200.6\" x2=\"405\" y2=\"200.6\"/><line x1=\"55\" y1=\"187.5\" x2=\"405\" y2=\"187.5\"/><line x1=\"55\" y1=\"174.4\" x2=\"405\" y2=\"174.4\"/><line x1=\"55\" y1=\"161.2\" x2=\"405\" y2=\"161.2\"/><line x1=\"55\" y1=\"148.1\" x2=\"405\" y2=\"148.1\"/><line x1=\"55\" y1=\"135.0\" x2=\"405\" y2=\"135.0\"/><line x1=\"55\" y1=\"121.9\" x2=\"405\" y2=\"121.9\"/><line x1=\"55\" y1=\"108.8\" x2=\"405\" y2=\"108.8\"/><line x1=\"55\" y1=\"95.6\" x2=\"405\" y2=\"95.6\"/><line x1=\"55\" y1=\"82.5\" x2=\"405\" y2=\"82.5\"/><line x1=\"55\" y1=\"69.4\" x2=\"405\" y2=\"69.4\"/><line x1=\"55\" y1=\"56.2\" x2=\"405\" y2=\"56.2\"/><line x1=\"55\" y1=\"43.1\" x2=\"405\" y2=\"43.1\"/><line x1=\"55\" y1=\"30.0\" x2=\"405\" y2=\"30.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"240\" x2=\"412\" y2=\"240\"/><line x1=\"55\" y1=\"248\" x2=\"55\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"55.0\" y=\"262\" text-anchor=\"middle\">0</text><text x=\"142.5\" y=\"262\" text-anchor=\"middle\">1</text><text x=\"230.0\" y=\"262\" text-anchor=\"middle\">2</text><text x=\"317.5\" y=\"262\" text-anchor=\"middle\">3</text><text x=\"405.0\" y=\"262\" text-anchor=\"middle\">4</text><text x=\"46\" y=\"230.9\" text-anchor=\"end\">5</text><text x=\"46\" y=\"217.8\" text-anchor=\"end\">10</text><text x=\"46\" y=\"204.6\" text-anchor=\"end\">15</text><text x=\"46\" y=\"191.5\" text-anchor=\"end\">20</text><text x=\"46\" y=\"178.4\" text-anchor=\"end\">25</text><text x=\"46\" y=\"165.2\" text-anchor=\"end\">30</text><text x=\"46\" y=\"152.1\" text-anchor=\"end\">35</text><text x=\"46\" y=\"139.0\" text-anchor=\"end\">40</text><text x=\"46\" y=\"125.9\" text-anchor=\"end\">45</text><text x=\"46\" y=\"112.8\" text-anchor=\"end\">50</text><text x=\"46\" y=\"99.6\" text-anchor=\"end\">55</text><text x=\"46\" y=\"86.5\" text-anchor=\"end\">60</text><text x=\"46\" y=\"73.4\" text-anchor=\"end\">65</text><text x=\"46\" y=\"60.2\" text-anchor=\"end\">70</text><text x=\"46\" y=\"47.1\" text-anchor=\"end\">75</text><text x=\"46\" y=\"34.0\" text-anchor=\"end\">80</text></g><g clip-path=\"url(#clipe191)\"><polyline points=\"55.0,226.9 56.8,226.7 58.5,226.5 60.2,226.3 62.0,226.1 63.8,225.9 65.5,225.7 67.2,225.5 69.0,225.3 70.8,225.1 72.5,224.9 74.2,224.7 76.0,224.5 77.8,224.3 79.5,224.1 81.2,223.8 83.0,223.6 84.8,223.4 86.5,223.2 88.2,222.9 90.0,222.7 91.8,222.4 93.5,222.2 95.2,221.9 97.0,221.7 98.8,221.4 100.5,221.2 102.2,220.9 104.0,220.7 105.8,220.4 107.5,220.1 109.2,219.8 111.0,219.5 112.8,219.3 114.5,219.0 116.2,218.7 118.0,218.4 119.8,218.1 121.5,217.8 123.2,217.5 125.0,217.1 126.8,216.8 128.5,216.5 130.2,216.2 132.0,215.8 133.8,215.5 135.5,215.2 137.2,214.8 139.0,214.5 140.8,214.1 142.5,213.8 144.2,213.4 146.0,213.0 147.8,212.6 149.5,212.3 151.2,211.9 153.0,211.5 154.8,211.1 156.5,210.7 158.2,210.3 160.0,209.8 161.8,209.4 163.5,209.0 165.2,208.6 167.0,208.1 168.8,207.7 170.5,207.2 172.2,206.8 174.0,206.3 175.8,205.8 177.5,205.4 179.2,204.9 181.0,204.4 182.8,203.9 184.5,203.4 186.2,202.9 188.0,202.4 189.8,201.8 191.5,201.3 193.2,200.8 195.0,200.2 196.8,199.7 198.5,199.1 200.2,198.5 202.0,197.9 203.8,197.4 205.5,196.8 207.2,196.2 209.0,195.5 210.8,194.9 212.5,194.3 214.2,193.7 216.0,193.0 217.8,192.4 219.5,191.7 221.2,191.0 223.0,190.3 224.8,189.6 226.5,188.9 228.2,188.2 230.0,187.5 231.8,186.8 233.5,186.0 235.2,185.3 237.0,184.5 238.8,183.7 240.5,182.9 242.2,182.1 244.0,181.3 245.8,180.5 247.5,179.7 249.3,178.9 251.0,178.0 252.7,177.1 254.5,176.3 256.2,175.4 258.0,174.5 259.8,173.5 261.5,172.6 263.2,171.7 265.0,170.7 266.8,169.8 268.5,168.8 270.2,167.8 272.0,166.8 273.8,165.8 275.5,164.7 277.2,163.7 279.0,162.6 280.8,161.5 282.5,160.4 284.2,159.3 286.0,158.2 287.8,157.0 289.5,155.9 291.2,154.7 293.0,153.5 294.8,152.3 296.5,151.1 298.2,149.9 300.0,148.6 301.8,147.3 303.5,146.0 305.2,144.7 307.0,143.4 308.8,142.0 310.5,140.7 312.2,139.3 314.0,137.9 315.8,136.4 317.5,135.0 319.2,133.5 321.0,132.0 322.8,130.5 324.5,129.0 326.2,127.5 328.0,125.9 329.8,124.3 331.5,122.7 333.2,121.0 335.0,119.4 336.8,117.7 338.5,116.0 340.2,114.3 342.0,112.5 343.8,110.7 345.5,108.9 347.2,107.1 349.0,105.2 350.8,103.4 352.5,101.5 354.2,99.5 356.0,97.6 357.8,95.6 359.5,93.6 361.2,91.5 363.0,89.4 364.8,87.3 366.5,85.2 368.2,83.0 370.0,80.8 371.8,78.6 373.5,76.4 375.2,74.1 377.0,71.8 378.8,69.4 380.5,67.0 382.2,64.6 384.0,62.2 385.8,59.7 387.5,57.2 389.2,54.6 391.0,52.0 392.8,49.4 394.5,46.8 396.2,44.1 398.0,41.3 399.8,38.6 401.5,35.7 403.2,32.9 405.0,30.0\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"61.0\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">f</text><text x=\"417\" y=\"233\" font-family=\"sans-serif\" font-size=\"12\">x</text><text x=\"63\" y=\"20\" font-family=\"sans-serif\" font-size=\"12\">y</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid \\(x=3\\) är kurvan på höjden 40, alltså <strong>\\(f(3)=40\\)</strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gå upp från \\(x=3\\) till kurvan</p><p>Kurvan går genom \\((3,40)\\).</p><div class=\"facit-matte\">\\[f(3)=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(f(3)=40\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Avläs först värden vid två heltalssteg. Förändringsfaktorn är kvoten mellan två på varandra följande funktionsvärden, inte skillnaden.</p>",
+        "ledtrad": "<p>Följ den lodräta linjen vid \\(x=3\\) upp till kurvan.</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Grafen visar en exponentialfunktion \\(f\\).</p><p>Bestäm funktionens förändringsfaktor och förklara hur du ser den i grafen.</p><span class=\"fig\"><svg width=\"430\" height=\"290\" viewBox=\"0 0 430 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stigande exponentialkurva genom punkterna (0,5), (1,10), (2,20) och (3,40)\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clipe191\"><rect x=\"55\" y=\"30\" width=\"350\" height=\"210\"/></clipPath></defs><g stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55.0\" y1=\"30\" x2=\"55.0\" y2=\"240\"/><line x1=\"142.5\" y1=\"30\" x2=\"142.5\" y2=\"240\"/><line x1=\"230.0\" y1=\"30\" x2=\"230.0\" y2=\"240\"/><line x1=\"317.5\" y1=\"30\" x2=\"317.5\" y2=\"240\"/><line x1=\"405.0\" y1=\"30\" x2=\"405.0\" y2=\"240\"/><line x1=\"55\" y1=\"240.0\" x2=\"405\" y2=\"240.0\"/><line x1=\"55\" y1=\"226.9\" x2=\"405\" y2=\"226.9\"/><line x1=\"55\" y1=\"213.8\" x2=\"405\" y2=\"213.8\"/><line x1=\"55\" y1=\"200.6\" x2=\"405\" y2=\"200.6\"/><line x1=\"55\" y1=\"187.5\" x2=\"405\" y2=\"187.5\"/><line x1=\"55\" y1=\"174.4\" x2=\"405\" y2=\"174.4\"/><line x1=\"55\" y1=\"161.2\" x2=\"405\" y2=\"161.2\"/><line x1=\"55\" y1=\"148.1\" x2=\"405\" y2=\"148.1\"/><line x1=\"55\" y1=\"135.0\" x2=\"405\" y2=\"135.0\"/><line x1=\"55\" y1=\"121.9\" x2=\"405\" y2=\"121.9\"/><line x1=\"55\" y1=\"108.8\" x2=\"405\" y2=\"108.8\"/><line x1=\"55\" y1=\"95.6\" x2=\"405\" y2=\"95.6\"/><line x1=\"55\" y1=\"82.5\" x2=\"405\" y2=\"82.5\"/><line x1=\"55\" y1=\"69.4\" x2=\"405\" y2=\"69.4\"/><line x1=\"55\" y1=\"56.2\" x2=\"405\" y2=\"56.2\"/><line x1=\"55\" y1=\"43.1\" x2=\"405\" y2=\"43.1\"/><line x1=\"55\" y1=\"30.0\" x2=\"405\" y2=\"30.0\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"240\" x2=\"412\" y2=\"240\"/><line x1=\"55\" y1=\"248\" x2=\"55\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"55.0\" y=\"262\" text-anchor=\"middle\">0</text><text x=\"142.5\" y=\"262\" text-anchor=\"middle\">1</text><text x=\"230.0\" y=\"262\" text-anchor=\"middle\">2</text><text x=\"317.5\" y=\"262\" text-anchor=\"middle\">3</text><text x=\"405.0\" y=\"262\" text-anchor=\"middle\">4</text><text x=\"46\" y=\"230.9\" text-anchor=\"end\">5</text><text x=\"46\" y=\"217.8\" text-anchor=\"end\">10</text><text x=\"46\" y=\"204.6\" text-anchor=\"end\">15</text><text x=\"46\" y=\"191.5\" text-anchor=\"end\">20</text><text x=\"46\" y=\"178.4\" text-anchor=\"end\">25</text><text x=\"46\" y=\"165.2\" text-anchor=\"end\">30</text><text x=\"46\" y=\"152.1\" text-anchor=\"end\">35</text><text x=\"46\" y=\"139.0\" text-anchor=\"end\">40</text><text x=\"46\" y=\"125.9\" text-anchor=\"end\">45</text><text x=\"46\" y=\"112.8\" text-anchor=\"end\">50</text><text x=\"46\" y=\"99.6\" text-anchor=\"end\">55</text><text x=\"46\" y=\"86.5\" text-anchor=\"end\">60</text><text x=\"46\" y=\"73.4\" text-anchor=\"end\">65</text><text x=\"46\" y=\"60.2\" text-anchor=\"end\">70</text><text x=\"46\" y=\"47.1\" text-anchor=\"end\">75</text><text x=\"46\" y=\"34.0\" text-anchor=\"end\">80</text></g><g clip-path=\"url(#clipe191)\"><polyline points=\"55.0,226.9 56.8,226.7 58.5,226.5 60.2,226.3 62.0,226.1 63.8,225.9 65.5,225.7 67.2,225.5 69.0,225.3 70.8,225.1 72.5,224.9 74.2,224.7 76.0,224.5 77.8,224.3 79.5,224.1 81.2,223.8 83.0,223.6 84.8,223.4 86.5,223.2 88.2,222.9 90.0,222.7 91.8,222.4 93.5,222.2 95.2,221.9 97.0,221.7 98.8,221.4 100.5,221.2 102.2,220.9 104.0,220.7 105.8,220.4 107.5,220.1 109.2,219.8 111.0,219.5 112.8,219.3 114.5,219.0 116.2,218.7 118.0,218.4 119.8,218.1 121.5,217.8 123.2,217.5 125.0,217.1 126.8,216.8 128.5,216.5 130.2,216.2 132.0,215.8 133.8,215.5 135.5,215.2 137.2,214.8 139.0,214.5 140.8,214.1 142.5,213.8 144.2,213.4 146.0,213.0 147.8,212.6 149.5,212.3 151.2,211.9 153.0,211.5 154.8,211.1 156.5,210.7 158.2,210.3 160.0,209.8 161.8,209.4 163.5,209.0 165.2,208.6 167.0,208.1 168.8,207.7 170.5,207.2 172.2,206.8 174.0,206.3 175.8,205.8 177.5,205.4 179.2,204.9 181.0,204.4 182.8,203.9 184.5,203.4 186.2,202.9 188.0,202.4 189.8,201.8 191.5,201.3 193.2,200.8 195.0,200.2 196.8,199.7 198.5,199.1 200.2,198.5 202.0,197.9 203.8,197.4 205.5,196.8 207.2,196.2 209.0,195.5 210.8,194.9 212.5,194.3 214.2,193.7 216.0,193.0 217.8,192.4 219.5,191.7 221.2,191.0 223.0,190.3 224.8,189.6 226.5,188.9 228.2,188.2 230.0,187.5 231.8,186.8 233.5,186.0 235.2,185.3 237.0,184.5 238.8,183.7 240.5,182.9 242.2,182.1 244.0,181.3 245.8,180.5 247.5,179.7 249.3,178.9 251.0,178.0 252.7,177.1 254.5,176.3 256.2,175.4 258.0,174.5 259.8,173.5 261.5,172.6 263.2,171.7 265.0,170.7 266.8,169.8 268.5,168.8 270.2,167.8 272.0,166.8 273.8,165.8 275.5,164.7 277.2,163.7 279.0,162.6 280.8,161.5 282.5,160.4 284.2,159.3 286.0,158.2 287.8,157.0 289.5,155.9 291.2,154.7 293.0,153.5 294.8,152.3 296.5,151.1 298.2,149.9 300.0,148.6 301.8,147.3 303.5,146.0 305.2,144.7 307.0,143.4 308.8,142.0 310.5,140.7 312.2,139.3 314.0,137.9 315.8,136.4 317.5,135.0 319.2,133.5 321.0,132.0 322.8,130.5 324.5,129.0 326.2,127.5 328.0,125.9 329.8,124.3 331.5,122.7 333.2,121.0 335.0,119.4 336.8,117.7 338.5,116.0 340.2,114.3 342.0,112.5 343.8,110.7 345.5,108.9 347.2,107.1 349.0,105.2 350.8,103.4 352.5,101.5 354.2,99.5 356.0,97.6 357.8,95.6 359.5,93.6 361.2,91.5 363.0,89.4 364.8,87.3 366.5,85.2 368.2,83.0 370.0,80.8 371.8,78.6 373.5,76.4 375.2,74.1 377.0,71.8 378.8,69.4 380.5,67.0 382.2,64.6 384.0,62.2 385.8,59.7 387.5,57.2 389.2,54.6 391.0,52.0 392.8,49.4 394.5,46.8 396.2,44.1 398.0,41.3 399.8,38.6 401.5,35.7 403.2,32.9 405.0,30.0\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"388.5\" y=\"61.0\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">f</text><text x=\"417\" y=\"233\" font-family=\"sans-serif\" font-size=\"12\">x</text><text x=\"63\" y=\"20\" font-family=\"sans-serif\" font-size=\"12\">y</text></svg></span>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Värdet fördubblas för varje steg åt höger (5, 10, 20, 40), alltså är <strong>förändringsfaktorn 2</strong> och</p><div class=\"facit-matte\">\\[f(x)=5\\cdot2^x\\]</div></div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av värden vid hela \\(x\\)</p><p>\\(f(0)=5\\), \\(f(1)=10\\), \\(f(2)=20\\) och \\(f(3)=40\\).</p></li><li><p class=\"facit-rubrik\">Förändringsfaktorn är kvoten mellan två värden i rad</p><div class=\"facit-matte\">\\[\\dfrac{10}{5}=\\dfrac{20}{10}=\\dfrac{40}{20}=2\\]</div><p>Värdet fördubblas för varje steg åt höger.</p><div class=\"facit-matte\">\\[f(x)=5\\cdot2^x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringsfaktorn är 2, eftersom värdet fördubblas för varje steg åt höger.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Avläs först värden vid två heltalssteg. Förändringsfaktorn är kvoten mellan två på varandra följande funktionsvärden, inte skillnaden.</p>",
+        "ledtrad": "<p>Dela ett värde med värdet ett steg till vänster. Blir kvoten densamma hela tiden?</p>",
         "traningsniva": 4,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.190",
@@ -54976,7 +54988,7 @@ window.BANKMA1 = [
     "poang": "3/0/0",
     "t": "<p>Antalet bakterier i en odling är \\(y=2\\,000\\cdot1{,}4^x\\), där \\(x\\) är antalet timmar efter försökets början.</p><p>a) Hur många bakterier fanns från början?<br>b) Med hur många procent ökar antalet varje timme?<br>c) Beräkna antalet bakterier efter 4 timmar.</p>",
     "kgInstruktion": "Avrunda svaret i c) till två värdesiffror.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(x=0\\) får man startvärdet.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[y=2\\,000\\cdot1{,}4^0=2\\,000\\cdot1=2\\,000\\]</p></li><li><p>Alltså fanns det <strong>2 000 bakterier från början</strong>.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringsfaktorn är \\(1{,}4\\).</p></li><li><p>Det betyder att mängden varje timme multipliceras med 1,4.</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>En faktor på \\(1{,}4\\) motsvarar \\(100\\%+40\\%=140\\%\\), alltså en <strong>ökning med 40 % per timme</strong>.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt in</p><div class=\"facit-matte\">\\[x=4\\]:</div></div></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>\\[y=2\\,000\\cdot1{,}4^4=2\\,000\\cdot3{,}8416=7\\,683{,}2\\]</p></li><li><p>Avrundat till två värdesiffror blir det <strong>7 700 bakterier</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet är \\(y\\) när \\(x=0\\)</p><div class=\"facit-matte\">\\[y=2\\,000\\cdot1{,}4^0=2\\,000\\cdot1=2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 000 bakterier</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,4 betyder 140 % av antalet timmen före</p><div class=\"facit-matte\">\\[1{,}4=1+0{,}4\\]</div><p>0,4 = 40 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet ökar med 40 % per timme.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[y=2\\,000\\cdot1{,}4^4\\]</div><div class=\"facit-matte\">\\[y=2\\,000\\cdot3{,}8416=7\\,683{,}2\\]</div></li><li><p class=\"facit-rubrik\">Avrunda till två värdesiffror</p><div class=\"facit-matte\">\\[7\\,683{,}2\\approx7\\,700\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7 700 bakterier</p></div></div></div></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -54994,7 +55006,7 @@ window.BANKMA1 = [
       "modellering"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Startvärdet är värdet när x=0. Faktorn 1,4 motsvarar en procentuell ökning; i c sätter du x=4 och avrundar först i slutet.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vad blir \\(1{,}4^0\\)?</p><p><strong>b)</strong> Vad betyder det att antalet multipliceras med 1,4 varje timme?</p><p><strong>c)</strong> Räkna ut \\(1{,}4^4\\) först och multiplicera sedan med startvärdet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -55003,20 +55015,20 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Antalet bakterier i en odling är \\(y=2\\,000\\cdot1{,}4^x\\), där \\(x\\) är antalet timmar efter försökets början.</p><p>Hur många bakterier fanns från början?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(x=0\\) får man startvärdet.</p></li><li><p>\\[y=2\\,000\\cdot1{,}4^0=2\\,000\\cdot1=2\\,000\\]</p></li><li><p>Alltså fanns det <strong>2 000 bakterier från början</strong>.</p></li><li><p><strong></strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet är \\(y\\) när \\(x=0\\)</p><div class=\"facit-matte\">\\[y=2\\,000\\cdot1{,}4^0=2\\,000\\cdot1=2\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2 000 bakterier</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Startvärdet är värdet när x=0. Faktorn 1,4 motsvarar en procentuell ökning; i c sätter du x=4 och avrundar först i slutet.</p>",
+        "ledtrad": "<p>Vad blir \\(1{,}4^0\\)?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Antalet bakterier i en odling är \\(y=2\\,000\\cdot1{,}4^x\\), där \\(x\\) är antalet timmar efter försökets början.</p><p>Med hur många procent ökar antalet varje timme?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Förändringsfaktorn är \\(1{,}4\\).</p></li><li><p>Det betyder att mängden varje timme multipliceras med 1,4.</p></li><li><p>En faktor på \\(1{,}4\\) motsvarar \\(100\\%+40\\%=140\\%\\), alltså en <strong>ökning med 40 % per timme</strong>.</p></li><li><p><strong></strong></p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,4 betyder 140 % av antalet timmen före</p><div class=\"facit-matte\">\\[1{,}4=1+0{,}4\\]</div><p>0,4 = 40 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Antalet ökar med 40 % per timme.</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Startvärdet är värdet när x=0. Faktorn 1,4 motsvarar en procentuell ökning; i c sätter du x=4 och avrundar först i slutet.</p>",
+        "ledtrad": "<p>Vad betyder det att antalet multipliceras med 1,4 varje timme?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
@@ -55024,17 +55036,18 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Antalet bakterier i en odling är \\(y=2\\,000\\cdot1{,}4^x\\), där \\(x\\) är antalet timmar efter försökets början.</p><p>Beräkna antalet bakterier efter 4 timmar.</p>",
         "kgInstruktion": "Avrunda till två värdesiffror.",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt in</p><div class=\"facit-matte\">\\[x=4\\]:</div></div></li><li><p>\\[y=2\\,000\\cdot1{,}4^4=2\\,000\\cdot3{,}8416=7\\,683{,}2\\]</p></li><li><p>Avrundat till två värdesiffror blir det <strong>7 700 bakterier</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[y=2\\,000\\cdot1{,}4^4\\]</div><div class=\"facit-matte\">\\[y=2\\,000\\cdot3{,}8416=7\\,683{,}2\\]</div></li><li><p class=\"facit-rubrik\">Avrunda till två värdesiffror</p><div class=\"facit-matte\">\\[7\\,683{,}2\\approx7\\,700\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 7 700 bakterier</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Startvärdet är värdet när x=0. Faktorn 1,4 motsvarar en procentuell ökning; i c sätter du x=4 och avrundar först i slutet.</p>",
+        "ledtrad": "<p>Räkna ut \\(1{,}4^4\\) först och multiplicera sedan med startvärdet.</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.191",
@@ -55048,7 +55061,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En bakteriekultur innehåller 300 bakterier och ökar med 20 % per timme. Skriv en exponentialfunktion för antalet bakterier \\(N(t)\\) efter \\(t\\) timmar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialfunktion: \\(y=C\\cdot a^x\\), där \\(C\\) är startvärdet och \\(a\\) förändringsfaktorn</p><div class=\"facit-matte\">\\[C=300,\\ a=1{,}20\\quad\\Rightarrow\\quad N(t)=300\\cdot1{,}20^t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N(t)=300\\cdot1{,}20^t\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökning med 20 %: förändringsfaktorn \\(1+0{,}20\\)</p><div class=\"facit-matte\">\\[a=1{,}20\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet 300 multipliceras med 1,20 varje timme: \\(y=C\\cdot a^x\\)</p><div class=\"facit-matte\">\\[N(t)=300\\cdot1{,}20^t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(N(t)=300\\cdot1{,}20^t\\)</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -55065,7 +55078,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.192",
@@ -55078,8 +55092,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/3/0",
-    "t": "<p>Studshöjden för en boll modelleras av \\(h(n)=1{,}8\\cdot0{,}62^n\\), där \\(n\\) är antal studsar.</p><p>a) Tolka talen 1,8 och 0,62.<br>b) Vad beskriver \\(h(4)-h(5)\\)?<br>c) Formulera med ord vilken fråga olikheten \\(h(n)&lt;0{,}25\\) besvarar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> 1,8 är starthöjden och 0,62 är andelen som återstår per studs (38 % minskning).</p></li><li><p>\\(h(4)-h(5)\\) är minskningen i studshöjd mellan studs 4 och 5.</p></li><li><p>Olikheten frågar <strong>från vilken studs studshöjden är under 0,25 m</strong>.</p></li></ol></div></div>",
+    "t": "<p>Studshöjden för en boll modelleras av \\(h(n)=1{,}8\\cdot0{,}62^n\\), där \\(n\\) är antal studsar.</p><p>a) Tolka talen 1,8 och 0,62.<br>b) Vad beskriver \\(h(4)-h(5)\\)?<br>c) Formulera med ord vilken fråga olikheten \\(h(n)\\lt 0{,}25\\) besvarar.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1,8 är höjden när \\(n=0\\)</p><div class=\"facit-matte\">\\[h(0)=1{,}8\\cdot0{,}62^0=1{,}8\\]</div><p>Bollen släpps från 1,8 m.</p></li><li><p class=\"facit-rubrik\">0,62 är förändringsfaktorn per studs</p><div class=\"facit-matte\">\\[0{,}62=1-0{,}38\\]</div><p>Efter varje studs når bollen 62 % av förra höjden. Höjden minskar med 38 % per studs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,8 m är starthöjden, och 0,62 betyder att studshöjden minskar med 38 % per studs.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(h(4)\\) och \\(h(5)\\) är höjderna efter studs 4 och studs 5</p><p>Skillnaden är hur mycket lägre bollen studsar efter den femte studsen än efter den fjärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hur mycket studshöjden minskar mellan den fjärde och den femte studsen.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(h(n)\\lt0{,}25\\) betyder att höjden är under 0,25 m</p><p>Olikheten frågar från vilken studs bollen studsar lägre än 0,25 m, alltså 25 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vilken studs är studshöjden lägre än 0,25 m?</p></div></div></div></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -55103,7 +55117,7 @@ window.BANKMA1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Tolka varje uttryck i situationen: 1,8 hör till n=0, 0,62 beskriver vad som återstår efter en studs, och en differens mellan två h-värden beskriver en förändring i höjd.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vad är \\(h(0)\\)? Hur stor del av höjden finns kvar efter en studs?</p><p><strong>b)</strong> Vad betyder \\(h(4)\\) och \\(h(5)\\) var för sig?</p><p><strong>c)</strong> Läs olikheten med ord: höjden efter \\(n\\) studsar är …</p>",
     "traningsniva": 3,
     "arbetsinsats": 3,
     "spel": true,
@@ -55123,37 +55137,38 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Studshöjden för en boll modelleras av \\(h(n)=1{,}8\\cdot0{,}62^n\\), där \\(n\\) är antal studsar.</p><p>Tolka talen 1,8 och 0,62.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Talet 1,8 är starthöjden.</p></li><li><p>Faktorn 0,62 betyder att 62 % av föregående höjd återstår efter varje studs, alltså en minskning med 38 % per studs.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1,8 är höjden när \\(n=0\\)</p><div class=\"facit-matte\">\\[h(0)=1{,}8\\cdot0{,}62^0=1{,}8\\]</div><p>Bollen släpps från 1,8 m.</p></li><li><p class=\"facit-rubrik\">0,62 är förändringsfaktorn per studs</p><div class=\"facit-matte\">\\[0{,}62=1-0{,}38\\]</div><p>Efter varje studs når bollen 62 % av förra höjden. Höjden minskar med 38 % per studs.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,8 m är starthöjden, och 0,62 betyder att studshöjden minskar med 38 % per studs.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Tolka varje uttryck i situationen: 1,8 hör till n=0, 0,62 beskriver vad som återstår efter en studs, och en differens mellan två h-värden beskriver en förändring i höjd.</p>",
+        "ledtrad": "<p>Vad är \\(h(0)\\)? Hur stor del av höjden finns kvar efter en studs?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Studshöjden för en boll modelleras av \\(h(n)=1{,}8\\cdot0{,}62^n\\), där \\(n\\) är antal studsar.</p><p>Vad beskriver \\(h(4)-h(5)\\)?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(h(4)-h(5)\\) är skillnaden mellan höjden efter den fjärde och den femte studsen, alltså hur mycket studshöjden minskar mellan dessa studsar.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(h(4)\\) och \\(h(5)\\) är höjderna efter studs 4 och studs 5</p><p>Skillnaden är hur mycket lägre bollen studsar efter den femte studsen än efter den fjärde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Hur mycket studshöjden minskar mellan den fjärde och den femte studsen.</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Tolka varje uttryck i situationen: 1,8 hör till n=0, 0,62 beskriver vad som återstår efter en studs, och en differens mellan två h-värden beskriver en förändring i höjd.</p>",
+        "ledtrad": "<p>Vad betyder \\(h(4)\\) och \\(h(5)\\) var för sig?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Studshöjden för en boll modelleras av \\(h(n)=1{,}8\\cdot0{,}62^n\\), där \\(n\\) är antal studsar.</p><p>Formulera med ord vilken fråga olikheten \\(h(n)&lt;0{,}25\\) besvarar.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Olikheten \\(h(n)&lt;0{,}25\\) frågar från vilken studs studshöjden är mindre än 0,25 m.</p></li></ol></div>",
+        "t": "<p>Studshöjden för en boll modelleras av \\(h(n)=1{,}8\\cdot0{,}62^n\\), där \\(n\\) är antal studsar.</p><p>Formulera med ord vilken fråga olikheten \\(h(n)\\lt 0{,}25\\) besvarar.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(h(n)\\lt0{,}25\\) betyder att höjden är under 0,25 m</p><p>Olikheten frågar från vilken studs bollen studsar lägre än 0,25 m, alltså 25 cm.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Från vilken studs är studshöjden lägre än 0,25 m?</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Tolka varje uttryck i situationen: 1,8 hör till n=0, 0,62 beskriver vad som återstår efter en studs, och en differens mellan två h-värden beskriver en förändring i höjd.</p>",
+        "ledtrad": "<p>Läs olikheten med ord: höjden efter \\(n\\) studsar är …</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.193",
@@ -55166,8 +55181,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>En bil är värd 240 000 kr. Värdet minskar med 15 % per år.</p><p>a) Skriv en exponentialfunktion \\(V(t)\\) för värdet efter \\(t\\) år.<br>b) Beräkna bilens värde efter 3 år.<br>c) Beräkna bilens värde efter 10 år. Svara avrundat till hela tusental kronor.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> En minskning med 15 % ger förändringsfaktorn</p><div class=\"facit-matte\">\\[1-0{,}15=0{,}85\\].</div></div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><p class=\"facit-svar\"><strong>\\(V(t)=240\\,000\\cdot0{,}85^t\\)</strong></p></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(V(3)=240\\,000\\cdot0{,}85^3=\\)<strong>147 390 kr</strong></p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(V(10)=240\\,000\\cdot0{,}85^{10}\\approx47\\,250\\), alltså <strong>ungefär 47 000 kr</strong></p></li></ol></div></div></div></div>",
+    "t": "<p>En bil är värd 240 000 kr. Värdet minskar med 15 % per år.</p><p>a) Skriv en exponentialfunktion \\(V(t)\\) för värdet efter \\(t\\) år.<br>b) Beräkna bilens värde efter 3 år.<br>c) Beräkna bilens värde efter 10 år.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning med 15 %: förändringsfaktorn \\(1-0{,}15\\)</p><div class=\"facit-matte\">\\[a=0{,}85\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet 240 000 kr multipliceras med 0,85 varje år</p><div class=\"facit-matte\">\\[V(t)=240\\,000\\cdot0{,}85^t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=240\\,000\\cdot0{,}85^t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=3\\)</p><div class=\"facit-matte\">\\[V(3)=240\\,000\\cdot0{,}85^3\\]</div><div class=\"facit-matte\">\\[V(3)=240\\,000\\cdot0{,}614125\\]</div><div class=\"facit-matte\">\\[V(3)=147\\,390\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 147 390 kr</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[V(10)=240\\,000\\cdot0{,}85^{10}\\approx47\\,250\\]</div></li><li><p class=\"facit-rubrik\">Avrundat till hela tusental kronor</p><div class=\"facit-matte\">\\[47\\,250\\approx47\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 47 000 kr</p></div></div></div></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -55191,36 +55206,38 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>En bil är värd 240 000 kr. Värdet minskar med 15 % per år.</p><div class=\"spel-en-del\">Skriv en exponentialfunktion \\(V(t)\\) för värdet efter \\(t\\) år.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Jämför med formen för en exponentialfunktion på formelbladet,</p><div class=\"facit-matte\">\\[y=Ca^x\\].</div></div></li><li><p>\\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p></li><li><div class=\"facit-berakning\"><p>En minskning med 15 % ger förändringsfaktorn</p><div class=\"facit-matte\">\\[1-0{,}15=0{,}85\\].</div></div></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(V(t)=240\\,000\\cdot0{,}85^t\\)</strong></p></div></div>",
-        "ledtrad": "<p>Jämför med formen för en exponentialfunktion på formelbladet, \\(y=Ca^x\\). \\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p>",
+        "t": "<p>En bil är värd 240 000 kr. Värdet minskar med 15 % per år.</p><div class=\"spel-en-del\">Skriv en exponentialfunktion \\(V(t)\\) för värdet efter \\(t\\) år.</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning med 15 %: förändringsfaktorn \\(1-0{,}15\\)</p><div class=\"facit-matte\">\\[a=0{,}85\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet 240 000 kr multipliceras med 0,85 varje år</p><div class=\"facit-matte\">\\[V(t)=240\\,000\\cdot0{,}85^t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=240\\,000\\cdot0{,}85^t\\)</p></div>",
+        "ledtrad": "<p>Hur stor del av värdet finns kvar efter ett år?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
-        "t": "<p>En bil är värd 240 000 kr. Värdet minskar med 15 % per år.</p><div class=\"spel-en-del\">Beräkna bilens värde efter 3 år.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Jämför med formen för en exponentialfunktion på formelbladet,</p><div class=\"facit-matte\">\\[y=Ca^x\\].</div></div></li><li><p>\\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p></li><li><div class=\"facit-berakning\"><p>En minskning med 15 % ger förändringsfaktorn</p><div class=\"facit-matte\">\\[1-0{,}15=0{,}85\\].</div></div></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(3)=240\\,000\\cdot0{,}85^3=\\)<strong>147 390 kr</strong></p></div></div>",
-        "ledtrad": "<p>Jämför med formen för en exponentialfunktion på formelbladet, \\(y=Ca^x\\). \\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p>",
+        "t": "<p>En bil är värd 240 000 kr. Värdet minskar med 15 % per år.</p><div class=\"spel-en-del\">Beräkna bilens värde efter 3 år.</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=3\\)</p><div class=\"facit-matte\">\\[V(3)=240\\,000\\cdot0{,}85^3\\]</div><div class=\"facit-matte\">\\[V(3)=240\\,000\\cdot0{,}614125\\]</div><div class=\"facit-matte\">\\[V(3)=147\\,390\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 147 390 kr</p></div>",
+        "ledtrad": "<p>Multiplicera startvärdet med \\(0{,}85^3\\).</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
-        "t": "<p>En bil är värd 240 000 kr. Värdet minskar med 15 % per år.</p><div class=\"spel-en-del\">Beräkna bilens värde efter 10 år. Svara avrundat till hela tusental kronor.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Metod:</strong> Jämför med formen för en exponentialfunktion på formelbladet,</p><div class=\"facit-matte\">\\[y=Ca^x\\].</div></div></li><li><p>\\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p></li><li><div class=\"facit-berakning\"><p>En minskning med 15 % ger förändringsfaktorn</p><div class=\"facit-matte\">\\[1-0{,}15=0{,}85\\].</div></div></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(10)=240\\,000\\cdot0{,}85^{10}\\approx47\\,250\\), alltså <strong>ungefär 47 000 kr</strong></p></div></div>",
-        "ledtrad": "<p>Jämför med formen för en exponentialfunktion på formelbladet, \\(y=Ca^x\\). \\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p>",
+        "t": "<p>En bil är värd 240 000 kr. Värdet minskar med 15 % per år.</p><div class=\"spel-en-del\">Beräkna bilens värde efter 10 år.</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=10\\)</p><div class=\"facit-matte\">\\[V(10)=240\\,000\\cdot0{,}85^{10}\\approx47\\,250\\]</div></li><li><p class=\"facit-rubrik\">Avrundat till hela tusental kronor</p><div class=\"facit-matte\">\\[47\\,250\\approx47\\,000\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 47 000 kr</p></div>",
+        "ledtrad": "<p>Hur många gånger ska 0,85 användas på tio år?</p>",
         "niva": "C",
-        "poang": "0/1/0"
+        "poang": "0/1/0",
+        "kgInstruktion": "Avrunda till hela tusental kronor."
       }
     ],
-    "ledtrad": "<p>15 % värdeminskning ger faktorn 0,85. Skriv modellen först och använd samma modell för båda tidpunkterna; avrunda enligt instruktionen.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur stor del av värdet finns kvar efter ett år?</p><p><strong>b)</strong> Multiplicera startvärdet med \\(0{,}85^3\\).</p><p><strong>c)</strong> Hur många gånger ska 0,85 användas på tio år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.194",
@@ -57162,8 +57179,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Två sparformer jämförs. Insatsen är 100 kr i båda.</p><p>\\(A(x)=100+40x\\)<br>\\(B(x)=100\\cdot1{,}15^x\\)</p><p>där \\(x\\) är antalet år. Förklara varför \\(B\\) förr eller senare ger mer än \\(A\\), och bestäm det minsta antalet hela år då \\(B(x)&gt;A(x)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> \\(A\\) ökar med lika mycket varje år, medan \\(B\\) ökar med 15 % av ett hela tiden växande belopp.</p></li><li><p>Den årliga ökningen i \\(B\\) blir därför större och större, medan ökningen i \\(A\\) är konstant 40.</p></li><li><p>När \\(B\\):s årliga ökning väl passerat 40 kr fortsätter den att växa, så \\(B\\) hinner i kapp och går om \\(A\\).</p></li><li><p>Prövning nära skärningen:</p></li><li><p>\\(x=13\\): \\(A=620\\) och \\(B\\approx615{,}3\\), alltså \\(B&lt;A\\).</p></li><li><p>\\(x=14\\): \\(A=660\\) och \\(B\\approx707{,}6\\), alltså \\(B&gt;A\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Det minsta antalet hela år är 14.</strong></p></div></div>",
+    "t": "<p>Två sparformer jämförs. Insatsen är 100 kr i båda.</p><p>\\(A(x)=100+40x\\)<br>\\(B(x)=100\\cdot1{,}15^x\\)</p><p>där \\(x\\) är antalet år. Förklara varför \\(B\\) förr eller senare ger mer än \\(A\\), och bestäm det minsta antalet hela år då \\(B(x)\\gt A(x)\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(A\\) ökar med 40 kr varje år</p><p>\\(A(x)=100+40x\\) är en rät linje.</p></li><li><p class=\"facit-rubrik\">\\(B\\) ökar med 15 % av ett belopp som hela tiden växer</p><p>Ökningen i \\(B\\) blir större för varje år. När den är större än 40 kr per år och fortsätter att växa, hinner \\(B\\) ikapp och går förbi \\(A\\).</p></li><li><p class=\"facit-rubrik\">Pröva hela år nära skärningen</p><div class=\"facit-matte\">\\[A(13)=100+40\\cdot13=620\\]</div><div class=\"facit-matte\">\\[B(13)=100\\cdot1{,}15^{13}\\approx615\\]</div><div class=\"facit-matte\">\\[A(14)=100+40\\cdot14=660\\]</div><div class=\"facit-matte\">\\[B(14)=100\\cdot1{,}15^{14}\\approx708\\]</div></li><li><p class=\"facit-rubrik\">Efter 13 år är \\(B\\lt A\\), efter 14 år är \\(B\\gt A\\)</p><p>Första hela året då \\(B\\) ger mer är år 14.</p></li><li><p class=\"facit-rubrik\">Alternativ: lös grafiskt</p><p>Rita \\(y=100+40x\\) och \\(y=100\\cdot1{,}15^x\\) i GeoGebra. Efter starten skär graferna varandra vid \\(x\\approx13{,}1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det minsta antalet hela år är 14.</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": true,
     "miniräknare": true,
@@ -57183,7 +57200,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.238",
@@ -57304,7 +57322,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I funktionen \\(y=200\\cdot1{,}05^x\\), vilket är startvärdet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialfunktion: \\(y=C\\cdot a^x\\), där \\(C\\) är startvärdet och \\(a\\) förändringsfaktorn</p><div class=\"facit-matte\">\\[C=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet är \\(y\\) när \\(x=0\\)</p><div class=\"facit-matte\">\\[y=200\\cdot1{,}05^0=200\\cdot1=200\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 200</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -57321,7 +57339,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.242",
@@ -57645,7 +57664,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En population är 500 individer vid start och 720 individer två år senare. Tillväxten antas vara exponentiell.</p><p>Bestäm den årliga förändringsfaktorn och ange den procentuella ökningen per år.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Modellen är</p><div class=\"facit-matte\">\\[y=500\\cdot a^x\\].</div></div></li><li><div class=\"facit-berakning\"><p>Efter två år gäller</p><div class=\"facit-matte\">\\[500\\cdot a^2=720\\].</div></div></li><li><p>\\(a^2=\\frac{720}{500}=1{,}44\\), alltså \\(a=\\sqrt{1{,}44}=1{,}2\\).</p></li></ol><p class=\"facit-svar\"><strong>Förändringsfaktorn är 1,2, vilket motsvarar en ökning med 20 % per år.</strong></p><ol class=\"facit-steglista\" role=\"list\"><li><p>Kontroll: \\(500\\cdot1{,}2=600\\) och \\(600\\cdot1{,}2=720\\).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet 500 och okänd faktor \\(a\\): \\(y=C\\cdot a^x\\)</p><div class=\"facit-matte\">\\[y=500\\cdot a^x\\]</div></li><li><p class=\"facit-rubrik\">Efter två år är populationen 720</p><div class=\"facit-matte\">\\[500\\cdot a^2=720\\]</div><div class=\"facit-matte\">\\[a^2=\\dfrac{720}{500}=1{,}44\\]</div></li><li><p class=\"facit-rubrik\">Förändringsfaktorn är positiv</p><div class=\"facit-matte\">\\[a=\\sqrt{1{,}44}=1{,}2\\]</div><p>1,2 = 1 + 0,2, alltså 20 % ökning per år.</p></li><li><p class=\"facit-rubrik\">Kontroll år för år</p><div class=\"facit-matte\">\\[500\\cdot1{,}2=600\\]</div><div class=\"facit-matte\">\\[600\\cdot1{,}2=720\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Förändringsfaktorn är 1,2, alltså en ökning med 20 % per år.</p></div>",
     "familj": "Förändringsfaktorn i exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -57669,13 +57688,14 @@ window.BANKMA1 = [
       "förändringsfaktor",
       "ökning per år"
     ],
-    "ledtrad": "<p>Skriv \\(500a^2=720\\). När a är bestämd får du procentsatsen genom att jämföra a med 1.</p>",
+    "ledtrad": "<p>Skriv \\(500a^2=720\\). Jämför sedan \\(a\\) med 1 för att få procentsatsen.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Tolka förändringsfaktor i exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.250",
@@ -57864,7 +57884,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Grafen visar en exponentialfunktion. Vilket av alternativen passar bäst?</p><span class=\"fig\"><svg width=\"430\" height=\"290\" viewBox=\"0 0 430 290\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stigande exponentialkurva i ett koordinatsystem med rutnät\"><rect x=\"1\" y=\"1\" width=\"428\" height=\"288\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clip239\"><rect x=\"55\" y=\"30\" width=\"350\" height=\"210\"/></clipPath></defs><g class=\"grid\" stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"240\"/><line x1=\"105\" y1=\"30\" x2=\"105\" y2=\"240\"/><line x1=\"155\" y1=\"30\" x2=\"155\" y2=\"240\"/><line x1=\"205\" y1=\"30\" x2=\"205\" y2=\"240\"/><line x1=\"255\" y1=\"30\" x2=\"255\" y2=\"240\"/><line x1=\"305\" y1=\"30\" x2=\"305\" y2=\"240\"/><line x1=\"355\" y1=\"30\" x2=\"355\" y2=\"240\"/><line x1=\"405\" y1=\"30\" x2=\"405\" y2=\"240\"/><line x1=\"55\" y1=\"240\" x2=\"405\" y2=\"240\"/><line x1=\"55\" y1=\"226\" x2=\"405\" y2=\"226\"/><line x1=\"55\" y1=\"212\" x2=\"405\" y2=\"212\"/><line x1=\"55\" y1=\"198\" x2=\"405\" y2=\"198\"/><line x1=\"55\" y1=\"184\" x2=\"405\" y2=\"184\"/><line x1=\"55\" y1=\"170\" x2=\"405\" y2=\"170\"/><line x1=\"55\" y1=\"156\" x2=\"405\" y2=\"156\"/><line x1=\"55\" y1=\"142\" x2=\"405\" y2=\"142\"/><line x1=\"55\" y1=\"128\" x2=\"405\" y2=\"128\"/><line x1=\"55\" y1=\"114\" x2=\"405\" y2=\"114\"/><line x1=\"55\" y1=\"100\" x2=\"405\" y2=\"100\"/><line x1=\"55\" y1=\"86\" x2=\"405\" y2=\"86\"/><line x1=\"55\" y1=\"72\" x2=\"405\" y2=\"72\"/><line x1=\"55\" y1=\"58\" x2=\"405\" y2=\"58\"/><line x1=\"55\" y1=\"44\" x2=\"405\" y2=\"44\"/><line x1=\"55\" y1=\"30\" x2=\"405\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"240\" x2=\"412\" y2=\"240\"/><line x1=\"55\" y1=\"248\" x2=\"55\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text x=\"55\" y=\"262\" text-anchor=\"middle\">0</text><text x=\"105\" y=\"262\" text-anchor=\"middle\">1</text><text x=\"155\" y=\"262\" text-anchor=\"middle\">2</text><text x=\"205\" y=\"262\" text-anchor=\"middle\">3</text><text x=\"255\" y=\"262\" text-anchor=\"middle\">4</text><text x=\"305\" y=\"262\" text-anchor=\"middle\">5</text><text x=\"355\" y=\"262\" text-anchor=\"middle\">6</text><text x=\"405\" y=\"262\" text-anchor=\"middle\">7</text><text x=\"46\" y=\"230\" text-anchor=\"end\">1</text><text x=\"46\" y=\"216\" text-anchor=\"end\">2</text><text x=\"46\" y=\"202\" text-anchor=\"end\">3</text><text x=\"46\" y=\"188\" text-anchor=\"end\">4</text><text x=\"46\" y=\"174\" text-anchor=\"end\">5</text><text x=\"46\" y=\"160\" text-anchor=\"end\">6</text><text x=\"46\" y=\"146\" text-anchor=\"end\">7</text><text x=\"46\" y=\"132\" text-anchor=\"end\">8</text><text x=\"46\" y=\"118\" text-anchor=\"end\">9</text><text x=\"46\" y=\"104\" text-anchor=\"end\">10</text><text x=\"46\" y=\"90\" text-anchor=\"end\">11</text><text x=\"46\" y=\"76\" text-anchor=\"end\">12</text><text x=\"46\" y=\"62\" text-anchor=\"end\">13</text><text x=\"46\" y=\"48\" text-anchor=\"end\">14</text><text x=\"46\" y=\"34\" text-anchor=\"end\">15</text></g><g clip-path=\"url(#clip239)\"><polyline points=\"55,198 65,196.08 75,194.08 85,191.98 95,189.79 105,187.5 115,185.1 125,182.6 135,179.98 145,177.24 155,174.38 165,171.38 175,168.25 185,164.97 195,161.55 205,157.97 215,154.22 225,150.31 235,146.22 245,141.94 255,137.46 265,132.78 275,127.89 285,122.77 295,117.42 305,111.83 315,105.98 325,99.86 335,93.46 345,86.78 355,79.78 365,72.47 375,64.82 385,56.83 395,48.47 405,39.73\" fill=\"none\" stroke=\"#315F91\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/></g><text x=\"350\" y=\"70.6\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">y</text><text x=\"415\" y=\"233\" font-family=\"sans-serif\" font-size=\"12\">x</text><text x=\"63\" y=\"20\" font-family=\"sans-serif\" font-size=\"12\">y</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialfunktion: \\(y=C\\cdot a^x\\), där \\(C\\) är startvärdet och \\(a\\) förändringsfaktorn</p><p>Läs av startvärdet 3 där grafen skär y-axeln. Grafen växer, så förändringsfaktorn är större än 1.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\cdot1{,}25^x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Grafen skär \\(y\\)-axeln vid 3</p><p>Alternativet \\(y=3\\cdot1{,}25^x\\) har startvärdet 3.</p></li><li><p class=\"facit-rubrik\">Grafen är böjd och blir brantare åt höger</p><p>Det passar en exponentialfunktion med förändringsfaktor större än 1. \\(y=2x+3\\) är en rät linje och kan inte vara böjd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\cdot1{,}25^x\\)</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -57875,14 +57895,25 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>En exponentialgraf har inte konstant lutning. Jämför dessutom startvärdet i grafen med alternativens värde vid x=0.</p>",
+    "ledtrad": "<p>En exponentialgraf har inte konstant lutning. Jämför dessutom startvärdet i grafen med alternativens värde vid \\(x=0\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
     ],
-    "alternativ": [{"txt": "\\(y=2x+3\\)", "ratt": false, "kommentar": "y = 2x + 3 är en rät linje, men grafen är böjd."}, {"txt": "\\(y=3\\cdot1{,}25^x\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(y=2x+3\\)",
+        "ratt": false,
+        "kommentar": "y = 2x + 3 är en rät linje, men grafen är böjd."
+      },
+      {
+        "txt": "\\(y=3\\cdot1{,}25^x\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.254",
@@ -58334,7 +58365,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett konto beskrivs av \\(K(x)=15\\,000\\cdot1{,}035^x\\).</p><p>a) Vilken årlig ränta motsvarar modellen?<br>b) Bestäm \\(K(4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Förändringsfaktor: \\(a=1+\\text{ökning}\\) eller \\(a=1-\\text{minskning}\\) i decimalform</p><div class=\"facit-matte\">\\[1{,}035=1+0{,}035\\]</div></li><li><p class=\"facit-rubrik\">b) Exponentialfunktion: \\(y=C\\cdot a^x\\), där \\(C\\) är startvärdet och \\(a\\) förändringsfaktorn</p><div class=\"facit-matte\">\\[K(4)=15\\,000\\cdot1{,}035^4\\approx17\\,213\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 3,5 % b) cirka 17 213 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,035 betyder 103,5 % av förra årets belopp</p><div class=\"facit-matte\">\\[1{,}035=1+0{,}035\\]</div><p>0,035 = 3,5 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 %</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[K(4)=15\\,000\\cdot1{,}035^4\\]</div><div class=\"facit-matte\">\\[K(4)\\approx15\\,000\\cdot1{,}1475\\approx17\\,213\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 17 213 kr</p></div></div></div></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -58354,27 +58385,28 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett konto beskrivs av \\(K(x)=15\\,000\\cdot1{,}035^x\\).</p><div class=\"spel-en-del\">Vilken årlig ränta motsvarar modellen?</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(a=1+\\text{ökning}\\) eller \\(a=1-\\text{minskning}\\) i decimalform</p><div class=\"facit-matte\">\\[1{,}035=1+0{,}035\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 %</p></div>",
-        "ledtrad": "<p>Jämför med formen för en exponentialfunktion på formelbladet, \\(y=Ca^x\\). \\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,035 betyder 103,5 % av förra årets belopp</p><div class=\"facit-matte\">\\[1{,}035=1+0{,}035\\]</div><p>0,035 = 3,5 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,5 %</p></div>",
+        "ledtrad": "<p>Skriv 1,035 som 1 plus ett decimaltal. Hur många procent är decimaltalet?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Ett konto beskrivs av \\(K(x)=15\\,000\\cdot1{,}035^x\\).</p><div class=\"spel-en-del\">Bestäm \\(K(4)\\).</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Exponentialfunktion: \\(y=C\\cdot a^x\\), där \\(C\\) är startvärdet och \\(a\\) förändringsfaktorn</p><div class=\"facit-matte\">\\[K(4)=15\\,000\\cdot1{,}035^4\\approx17\\,213\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> cirka 17 213 kr</p></div>",
-        "ledtrad": "<p>Jämför med formen för en exponentialfunktion på formelbladet, \\(y=Ca^x\\). \\(C\\) är startvärdet och \\(a\\) beskriver den faktor som värdet multipliceras med för varje steg.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\)</p><div class=\"facit-matte\">\\[K(4)=15\\,000\\cdot1{,}035^4\\]</div><div class=\"facit-matte\">\\[K(4)\\approx15\\,000\\cdot1{,}1475\\approx17\\,213\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Cirka 17 213 kr</p></div>",
+        "ledtrad": "<p>Räkna ut \\(1{,}035^4\\) och multiplicera med 15 000.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Faktorn 1,035 ger räntan direkt. I b sätter du x=4 i samma modell.</p>",
+    "ledtrad": "<p><strong>a)</strong> Skriv 1,035 som 1 plus ett decimaltal. Hur många procent är decimaltalet?</p><p><strong>b)</strong> Räkna ut \\(1{,}035^4\\) och multiplicera med 15 000.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.265",
@@ -62607,7 +62639,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En storhet beskrivs av \\(f(x)=850\\cdot1{,}04^x\\). Hur stor är den procentuella ökningen per steg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(a=1+\\text{ökning}\\) eller \\(a=1-\\text{minskning}\\) i decimalform</p><div class=\"facit-matte\">\\[1{,}04=1+0{,}04\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 1,04 betyder 104 % av föregående värde</p><div class=\"facit-matte\">\\[1{,}04=1+0{,}04\\]</div><p>Ökningen är 0,04 = 4 % per steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4 %</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -62625,7 +62657,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.367",
@@ -62639,7 +62672,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En storhet beskrivs av \\(g(t)=1200\\cdot0{,}92^t\\). Hur stor är den procentuella minskningen per tidsenhet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(a=1+\\text{ökning}\\) eller \\(a=1-\\text{minskning}\\) i decimalform</p><div class=\"facit-matte\">\\[0{,}92=1-0{,}08\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 0,92 betyder att 92 % finns kvar</p><div class=\"facit-matte\">\\[0{,}92=1-0{,}08\\]</div><p>Minskningen är 0,08 = 8 % per tidsenhet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8 %</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -62657,7 +62690,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.368",
@@ -62671,7 +62705,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I modellen \\(N(t)=35\\cdot1{,}18^t\\), vad betyder talet 35?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När \\(t=0\\) är \\(1{,}18^0=1\\), så \\(N(0)=35\\).</p></li><li><p>Alltså är 35 startvärdet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Startvärdet.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(t=0\\)</p><div class=\"facit-matte\">\\[N(0)=35\\cdot1{,}18^0=35\\cdot1=35\\]</div><p>35 är alltså värdet från början, startvärdet. Ökningen i procent syns i faktorn 1,18, inte i 35.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Startvärdet</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -62682,14 +62716,30 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Sätt t=0. Då blir potensfaktorn 1 och du ser vilken roll talet 35 har.</p>",
+    "ledtrad": "<p>Sätt \\(t=0\\). Då blir potensfaktorn 1 och du ser vilken roll talet 35 har.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
     ],
-    "alternativ": [{"txt": "Värdet efter 35 tidsenheter", "ratt": false, "kommentar": "35 är värdet när t = 0, inte efter 35 tidsenheter."}, {"txt": "Ökningen i procent", "ratt": false, "kommentar": "Ökningen är 18 %, vilket syns i faktorn 1,18."}, {"txt": "Startvärdet", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Värdet efter 35 tidsenheter",
+        "ratt": false,
+        "kommentar": "35 är värdet när t = 0, inte efter 35 tidsenheter."
+      },
+      {
+        "txt": "Ökningen i procent",
+        "ratt": false,
+        "kommentar": "Ökningen är 18 %, vilket syns i faktorn 1,18."
+      },
+      {
+        "txt": "Startvärdet",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.369",
@@ -62703,7 +62753,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två modeller är \\(A(t)=500\\cdot1{,}03^t\\) och \\(B(t)=500\\cdot1{,}07^t\\). Vilken växer snabbast?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modellerna har samma startvärde.</p></li><li><p>Den större förändringsfaktorn, 1,07, ger snabbare exponentiell tillväxt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda modellerna har startvärdet 500</p><p>Då avgör förändringsfaktorn vilken som växer snabbast.</p></li><li><p class=\"facit-rubrik\">1,07 är större än 1,03</p><p>B ökar med 7 % per tidsenhet och A med 3 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> B</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -62721,7 +62771,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
     ],
-    "alternativ": [{"txt": "A", "ratt": false, "kommentar": "A växer med 3 % per tidsenhet och B med 7 %."}, {"txt": "B", "ratt": true}, {"txt": "De växer lika snabbt", "ratt": false, "kommentar": "Faktorerna är olika, 1,03 och 1,07."}]
+    "alternativ": [
+      {
+        "txt": "A",
+        "ratt": false,
+        "kommentar": "A växer med 3 % per tidsenhet och B med 7 %."
+      },
+      {
+        "txt": "B",
+        "ratt": true
+      },
+      {
+        "txt": "De växer lika snabbt",
+        "ratt": false,
+        "kommentar": "Faktorerna är olika, 1,03 och 1,07."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.370",
@@ -62735,7 +62801,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En modell \\(M(t)=2400\\cdot0{,}85^t\\) används för en mängd som minskar. Hur stor andel av föregående års mängd återstår varje år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktor: \\(a=1+\\text{ökning}\\) eller \\(a=1-\\text{minskning}\\) i decimalform</p><div class=\"facit-matte\">\\[0{,}85=85\\ \\%\\ \\text{återstår}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 85 %</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn 0,85 är andelen som finns kvar</p><div class=\"facit-matte\">\\[0{,}85=85\\ \\%\\]</div><p>Varje år finns 85 % av förra årets mängd kvar. Mängden minskar alltså med 15 %.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 85 %</p></div>",
     "familj": "Exponentialfunktioner i graf och formel",
     "geogebra": false,
     "miniräknare": true,
@@ -62753,7 +62819,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Tolka exponentialfunktioner från graf och formel"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.371",
@@ -62767,7 +62834,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En mängd är 300 från början och ökar med 5 % per år. Vilken funktion beskriver mängden efter \\(t\\) år?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Exponentiell förändring skrivs startvärde gånger förändringsfaktor upphöjd till tiden.</p></li><li><p>Här är startvärdet 300 och förändringsfaktorn 1,05.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(300\\cdot1{,}05^t\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet 300 står framför: \\(y=C\\cdot a^t\\)</p><div class=\"facit-matte\">\\[C=300\\]</div></li><li><p class=\"facit-rubrik\">Ökning med 5 % ger förändringsfaktorn 1,05</p><div class=\"facit-matte\">\\[y=300\\cdot1{,}05^t\\]</div><p>\\(300+0{,}05t\\) ökar bara med 0,05 per år, och i \\(1{,}05\\cdot300^t\\) har startvärdet och faktorn bytt plats.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(300\\cdot1{,}05^t\\)</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62786,7 +62853,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
     ],
-    "alternativ": [{"txt": "\\(300+0{,}05t\\)", "ratt": false, "kommentar": "En ökning med 5 % per år ger faktorn 1,05 för varje år, inte 0,05 kr per år."}, {"txt": "\\(1{,}05\\cdot300^t\\)", "ratt": false, "kommentar": "300 är startvärdet och ska stå framför. Det är 1,05 som upphöjs till t."}, {"txt": "\\(300\\cdot1{,}05^t\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(300+0{,}05t\\)",
+        "ratt": false,
+        "kommentar": "En ökning med 5 % per år ger faktorn 1,05 för varje år, inte 0,05 kr per år."
+      },
+      {
+        "txt": "\\(1{,}05\\cdot300^t\\)",
+        "ratt": false,
+        "kommentar": "300 är startvärdet och ska stå framför. Det är 1,05 som upphöjs till t."
+      },
+      {
+        "txt": "\\(300\\cdot1{,}05^t\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.372",
@@ -62799,8 +62882,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En maskin är värd 80 000 kr och värdet minskar med 12 % per år. Vilken funktion beskriver värdet \\(V(t)\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter en minskning med 12 % återstår 88 %, alltså förändringsfaktorn 0,88.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(80000\\cdot0{,}88^t\\).</p></div></div>",
+    "t": "<p>En maskin är värd 80 000 kr och värdet minskar med 12 % per år. Vilken funktion beskriver värdet \\(V(t)\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minskning med 12 % ger förändringsfaktorn 0,88</p><div class=\"facit-matte\">\\[1-0{,}12=0{,}88\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet 80 000 kr står framför</p><div class=\"facit-matte\">\\[V(t)=80\\,000\\cdot0{,}88^t\\]</div><p>Faktorn 1,12 skulle betyda en ökning, och \\(80\\,000-0{,}12t\\) minskar bara med 0,12 kr per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(80\\,000\\cdot0{,}88^t\\)</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62819,7 +62902,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
     ],
-    "alternativ": [{"txt": "\\(80000\\cdot0{,}88^t\\)", "ratt": true}, {"txt": "\\(80000\\cdot1{,}12^t\\)", "ratt": false, "kommentar": "Faktorn 1,12 betyder en ökning med 12 %."}, {"txt": "\\(80000-0{,}12t\\)", "ratt": false, "kommentar": "En minskning med 12 % per år ger faktorn 0,88 varje år, inte 0,12 kr per år."}]
+    "alternativ": [
+      {
+        "txt": "\\(80000\\cdot0{,}88^t\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(80000\\cdot1{,}12^t\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 1,12 betyder en ökning med 12 %."
+      },
+      {
+        "txt": "\\(80000-0{,}12t\\)",
+        "ratt": false,
+        "kommentar": "En minskning med 12 % per år ger faktorn 0,88 varje år, inte 0,12 kr per år."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.373",
@@ -62833,7 +62932,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>En population är 500 när \\(t=0\\) och 550 när \\(t=1\\). Antag exponentiell utveckling. Bestäm förändringsfaktorn.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är kvoten mellan två på varandra följande värden</p><div class=\"facit-matte\">\\[\\frac{550}{500}=1{,}10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,10</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förändringsfaktorn är det nya värdet delat med det gamla</p><div class=\"facit-matte\">\\[\\dfrac{550}{500}=1{,}10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med startvärdet</p><div class=\"facit-matte\">\\[500\\cdot1{,}10=550\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,10</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": false,
@@ -62851,7 +62950,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.374",
@@ -62864,8 +62964,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/1/0",
-    "t": "<p>En mängd är 200 vid \\(t=0\\) och 288 vid \\(t=2\\). Utvecklingen är exponentiell.</p><p>Nils säger: ”Mängden har ökat 44 % på två steg, alltså är ökningen 22 % per steg.” Förklara varför han har fel och bestäm den rätta procentuella ökningen per steg.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid exponentiell förändring multipliceras samma faktor varje steg; procenttal över flera steg kan därför inte delas med antalet steg.</p></li><li><p>Om faktorn är a gäller \\(200a^2=288\\), alltså \\(a^2=1{,}44\\) och \\(a=1{,}20\\).</p></li></ol><p class=\"facit-svar\"><strong>Den korrekta ökningen är 20 % per steg.</strong></p></div>",
+    "t": "<p>En mängd är 200 vid \\(t=0\\) och 288 vid \\(t=2\\). Utvecklingen är exponentiell.</p><p>Nils säger: ”Mängden har ökat 44 % på två steg, alltså är ökningen 22 % per steg.” Förklara varför Nils har fel och bestäm den rätta procentuella ökningen per steg.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Procent över flera steg kan inte delas med antalet steg</p><p>Vid exponentiell förändring multipliceras värdet med samma faktor varje steg. 22 % två gånger blir inte 44 %:</p><div class=\"facit-matte\">\\[1{,}22\\cdot1{,}22\\approx1{,}49\\]</div></li><li><p class=\"facit-rubrik\">Två steg med faktorn \\(a\\)</p><div class=\"facit-matte\">\\[200\\cdot a^2=288\\]</div><div class=\"facit-matte\">\\[a^2=1{,}44\\]</div><div class=\"facit-matte\">\\[a=1{,}2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll steg för steg</p><div class=\"facit-matte\">\\[200\\cdot1{,}2=240\\]</div><div class=\"facit-matte\">\\[240\\cdot1{,}2=288\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nils har fel. Ökningen är 20 % per steg.</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62885,7 +62985,8 @@ window.BANKMA1 = [
     "manuellKomplettering": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.375",
@@ -62899,7 +63000,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En kultur har 640 bakterier och ökar med 25 % per timme. Hur många bakterier ger modellen efter 3 timmar?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modellen är \\(640\\cdot1{,}25^t\\).</p></li><li><div class=\"facit-berakning\"><p>Efter 3 timmar:</p><div class=\"facit-matte\">\\[640\\cdot1{,}25^3=1250\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>1 250</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ökning med 25 % ger förändringsfaktorn 1,25</p><div class=\"facit-matte\">\\[y=640\\cdot1{,}25^t\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(t=3\\)</p><div class=\"facit-matte\">\\[640\\cdot1{,}25^3=640\\cdot1{,}953125\\]</div><div class=\"facit-matte\">\\[640\\cdot1{,}953125=1\\,250\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1 250 bakterier</p></div>",
     "familj": "Bestämma och använda exponentialfunktioner",
     "geogebra": false,
     "miniräknare": true,
@@ -62917,7 +63018,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Bestämma och använda exponentialfunktion"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.376",

@@ -54285,8 +54285,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Linjerna \\(y=-3x+4\\) och \\(y=kx+m\\) skär varandra i exakt en punkt. Skärningspunkten ligger på y-axeln. Bestäm \\(m\\) och ange vilka värden \\(k\\) kan ha.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> På y-axeln är</p><div class=\"facit-matte\">\\[x=0\\].</div></div></li><li><p>Den första linjen har då \\(y=4\\), alltså måste \\(m=4\\).</p></li><li><p>För att linjerna ska ha exakt en skärningspunkt får de inte ha samma lutning.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(m=4\\) och \\(k\\ne-3\\).</strong></p></div>",
+    "t": "<p>Linjerna \\(y=-3x+4\\) och \\(y=kx+m\\) skär varandra i exakt en punkt. Skärningspunkten ligger på \\(y\\)-axeln. Bestäm \\(m\\) och ange vilka värden \\(k\\) kan ha.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En skärningspunkt på \\(y\\)-axeln har \\(x=0\\)</p><div class=\"facit-matte\">\\[y=-3\\cdot0+4=4\\]</div><p>Punkten \\((0,4)\\) ska ligga på båda linjerna. På \\(y=kx+m\\) ger \\(x=0\\) att \\(y=m\\).</p><div class=\"facit-matte\">\\[m=4\\]</div></li><li><p class=\"facit-rubrik\">Exakt en skärningspunkt: linjerna får inte ha samma lutning</p><p>Med \\(k=-3\\) blir linjerna samma linje \\(y=-3x+4\\). Alla andra värden på \\(k\\) ger exakt en skärningspunkt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=4\\) och \\(k\\neq-3\\)</p></div>",
     "familj": "Linje genom punkt med givet k-värde",
     "geogebra": false,
     "miniräknare": true,
@@ -54297,14 +54297,15 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>En skärningspunkt på y-axeln har \\(x=0\\). Vad måste då \\(m\\) vara? Tänk sedan på vilket enda \\(k\\)-värde som skulle göra linjerna parallella i stället för skärande.</p>",
+    "ledtrad": "<p>En skärningspunkt på \\(y\\)-axeln har \\(x=0\\). Vad måste då \\(m\\) vara? Tänk sedan på vilket enda \\(k\\)-värde som skulle göra linjerna parallella i stället för skärande.</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "spel": true,
     "manuellKomplettering": true,
     "familjTidigare": [
       "Bestämma linjens ekvation från punkt och k-värde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.177",
@@ -54317,7 +54318,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Grafen visar linjen \\(L\\).</p><span class=\"fig\"><svg width=\"455\" height=\"320\" viewBox=\"0 0 455 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rät linje i koordinatsystem med rutnät\"><rect x=\"1\" y=\"1\" width=\"453\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clip2178\"><rect x=\"55\" y=\"30\" width=\"375\" height=\"240\"/></clipPath></defs><g class=\"grid\" stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"270\"/><line x1=\"101.88\" y1=\"30\" x2=\"101.88\" y2=\"270\"/><line x1=\"148.75\" y1=\"30\" x2=\"148.75\" y2=\"270\"/><line x1=\"195.63\" y1=\"30\" x2=\"195.63\" y2=\"270\"/><line x1=\"242.5\" y1=\"30\" x2=\"242.5\" y2=\"270\"/><line x1=\"289.38\" y1=\"30\" x2=\"289.38\" y2=\"270\"/><line x1=\"336.25\" y1=\"30\" x2=\"336.25\" y2=\"270\"/><line x1=\"383.13\" y1=\"30\" x2=\"383.13\" y2=\"270\"/><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"235.71\" x2=\"430\" y2=\"235.71\"/><line x1=\"55\" y1=\"201.43\" x2=\"430\" y2=\"201.43\"/><line x1=\"55\" y1=\"167.14\" x2=\"430\" y2=\"167.14\"/><line x1=\"55\" y1=\"132.86\" x2=\"430\" y2=\"132.86\"/><line x1=\"55\" y1=\"98.57\" x2=\"430\" y2=\"98.57\"/><line x1=\"55\" y1=\"64.29\" x2=\"430\" y2=\"64.29\"/><line x1=\"55\" y1=\"30\" x2=\"430\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"167.14\" x2=\"437\" y2=\"167.14\"/><line x1=\"242.5\" y1=\"278\" x2=\"242.5\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.93\"><text x=\"55\" y=\"292\" text-anchor=\"middle\">-4</text><text x=\"101.88\" y=\"292\" text-anchor=\"middle\">-3</text><text x=\"148.75\" y=\"292\" text-anchor=\"middle\">-2</text><text x=\"195.63\" y=\"292\" text-anchor=\"middle\">-1</text><text x=\"242.5\" y=\"292\" text-anchor=\"middle\">0</text><text x=\"289.38\" y=\"292\" text-anchor=\"middle\">1</text><text x=\"336.25\" y=\"292\" text-anchor=\"middle\">2</text><text x=\"383.13\" y=\"292\" text-anchor=\"middle\">3</text><text x=\"430\" y=\"292\" text-anchor=\"middle\">4</text><text x=\"46\" y=\"274\" text-anchor=\"end\">-3</text><text x=\"46\" y=\"239.71\" text-anchor=\"end\">-2</text><text x=\"46\" y=\"205.43\" text-anchor=\"end\">-1</text><text x=\"46\" y=\"136.86\" text-anchor=\"end\">1</text><text x=\"46\" y=\"102.57\" text-anchor=\"end\">2</text><text x=\"46\" y=\"68.29\" text-anchor=\"end\">3</text><text x=\"46\" y=\"34\" text-anchor=\"end\">4</text></g><g clip-path=\"url(#clip2178)\"><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"132.86\" stroke=\"#3F7FB8\" stroke-width=\"3\"/></g><text x=\"369.06\" y=\"143.14\" fill=\"#3F7FB8\" font-family=\"sans-serif\" font-size=\"18.49\" font-weight=\"600\">L</text><text x=\"440\" y=\"160.14\" font-family=\"sans-serif\" font-size=\"17.06\">x</text><text x=\"250.5\" y=\"20\" font-family=\"sans-serif\" font-size=\"17.06\">y</text></svg></span><p>Avläs \\(k\\) och \\(m\\) och bestäm linjens ekvation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Linjen skär y-axeln vid −1, alltså är</p><div class=\"facit-matte\">\\[m=-1\\].</div></div></li><li><p>Mellan punkterna \\((0,-1)\\) och \\((2,0)\\) är</p></li><li><p>\\[k=\\frac{0-(-1)}{2-0}=\\frac12=0{,}5.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(y=0{,}5x-1\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjen skär \\(y\\)-axeln i \\((0,-1)\\)</p><div class=\"facit-matte\">\\[m=-1\\]</div></li><li><p class=\"facit-rubrik\">Från \\((0,-1)\\) till \\((2,0)\\): två steg åt höger och ett steg uppåt</p><p>Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{0-(-1)}{2-0}=\\dfrac12=0{,}5\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k\\) och \\(m\\) i \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=0{,}5x-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5\\), \\(m=-1\\) och \\(y=0{,}5x-1\\)</p></div>",
     "familj": "Bestämma räta linjens ekvation",
     "geogebra": false,
     "miniräknare": true,
@@ -54339,10 +54340,11 @@ window.BANKMA1 = [
       "Linjens ekvation"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Läs av y-axelskärningen för \\(m\\). Använd sedan två tydliga punkter på linjen för att beräkna \\(k=\\Delta y/\\Delta x\\).</p>",
+    "ledtrad": "<p>Läs av var linjen skär \\(y\\)-axeln. Följ sedan linjen till nästa punkt där den går genom ett rutkryss.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.178",
@@ -54355,7 +54357,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Två linjer är \\(y=2x-5\\) och \\(y=-x+7\\).</p><p>Bestäm deras skärningspunkt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt uttrycken för y lika</p><div class=\"facit-matte\">\\[2x-5=-x+7\\quad\\Rightarrow\\quad3x=12\\quad\\Rightarrow\\quad x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in x</p><div class=\"facit-matte\">\\[y=2\\cdot4-5=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I skärningspunkten är \\(y\\)-värdena lika</p><div class=\"facit-matte\">\\[2x-5=-x+7\\]</div><div class=\"facit-matte\">\\[3x=12\\]</div><div class=\"facit-matte\">\\[x=4\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i \\(y=2x-5\\)</p><div class=\"facit-matte\">\\[y=2\\cdot4-5=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i \\(y=-x+7\\)</p><div class=\"facit-matte\">\\[y=-4+7=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((4,3)\\)</p></div>",
     "familj": "Linje genom punkt med givet k-värde",
     "geogebra": false,
     "miniräknare": false,
@@ -54367,13 +54369,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "punkt",
-    "ledtrad": "<p>I skärningspunkten har linjerna samma y-värde. Sätt därför \\(2x-5=-x+7\\) och bestäm sedan y.</p>",
+    "ledtrad": "<p>I skärningspunkten har linjerna samma \\(y\\)-värde. Vilken ekvation ger det?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
     "familjTidigare": [
       "Bestämma linjens ekvation från punkt och k-värde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.179",
@@ -54386,7 +54389,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Ange \\(k\\) och \\(m\\).</p><p>a) \\(y=3x-5\\)<br>b) \\(y=-2x+7\\)<br>c) \\(y=0{,}5x-4\\)</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><div class=\"facit-matte\">\\[y=3x-5:\\quad k=3,\\ m=-5\\]</div></li><li><p class=\"facit-rubrik\">b) Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><div class=\"facit-matte\">\\[y=-2x+7:\\quad k=-2,\\ m=7\\]</div></li><li><p class=\"facit-rubrik\">c) Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><div class=\"facit-matte\">\\[y=0{,}5x-4:\\quad k=0{,}5,\\ m=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(k=3,\\ m=-5\\) b) \\(k=-2,\\ m=7\\) c) \\(k=0{,}5,\\ m=-4\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför \\(y=3x-5\\) med \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[k=3\\]</div><div class=\"facit-matte\">\\[m=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\) och \\(m=-5\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(-2\\) står framför \\(x\\) och 7 står för sig</p><div class=\"facit-matte\">\\[k=-2\\]</div><div class=\"facit-matte\">\\[m=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\) och \\(m=7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Decimaltalet står framför \\(x\\), och \\(-4\\) står för sig</p><div class=\"facit-matte\">\\[k=0{,}5\\]</div><div class=\"facit-matte\">\\[m=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5\\) och \\(m=-4\\)</p></div></div></div></div>",
     "familj": "Bestämma räta linjens ekvation",
     "geogebra": false,
     "miniräknare": true,
@@ -54426,38 +54429,48 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ange \\(k\\) och \\(m\\).</p><div class=\"spel-en-del\">\\(y=3x-5\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><div class=\"facit-matte\">\\[y=3x-5:\\quad k=3,\\ m=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3,\\ m=-5\\)</p></div>",
-        "ledtrad": "<p>Utgå från räta linjens ekvation \\(y=kx+m\\), som finns på formelbladet. \\(k\\) är riktningskoefficienten och \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför \\(y=3x-5\\) med \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[k=3\\]</div><div class=\"facit-matte\">\\[m=-5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\) och \\(m=-5\\)</p></div>",
+        "ledtrad": "<p>Minustecknet framför 5 hör till \\(m\\).</p>",
         "niva": "E",
         "poang": "1/0/0",
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["k", "m"]
+        "svarEtiketter": [
+          "k",
+          "m"
+        ]
       },
       {
         "etikett": "b",
         "t": "<p>Ange \\(k\\) och \\(m\\).</p><div class=\"spel-en-del\">\\(y=-2x+7\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><div class=\"facit-matte\">\\[y=-2x+7:\\quad k=-2,\\ m=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2,\\ m=7\\)</p></div>",
-        "ledtrad": "<p>Utgå från räta linjens ekvation \\(y=kx+m\\), som finns på formelbladet. \\(k\\) är riktningskoefficienten och \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(-2\\) står framför \\(x\\) och 7 står för sig</p><div class=\"facit-matte\">\\[k=-2\\]</div><div class=\"facit-matte\">\\[m=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\) och \\(m=7\\)</p></div>",
+        "ledtrad": "<p>Vilket tecken har talet framför \\(x\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["k", "m"]
+        "svarEtiketter": [
+          "k",
+          "m"
+        ]
       },
       {
         "etikett": "c",
         "t": "<p>Ange \\(k\\) och \\(m\\).</p><div class=\"spel-en-del\">\\(y=0{,}5x-4\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><div class=\"facit-matte\">\\[y=0{,}5x-4:\\quad k=0{,}5,\\ m=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5,\\ m=-4\\)</p></div>",
-        "ledtrad": "<p>Utgå från räta linjens ekvation \\(y=kx+m\\), som finns på formelbladet. \\(k\\) är riktningskoefficienten och \\(m\\) är \\(y\\)-värdet där linjen skär \\(y\\)-axeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Decimaltalet står framför \\(x\\), och \\(-4\\) står för sig</p><div class=\"facit-matte\">\\[k=0{,}5\\]</div><div class=\"facit-matte\">\\[m=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5\\) och \\(m=-4\\)</p></div>",
+        "ledtrad": "<p>\\(k\\) kan vara ett decimaltal. Vilket tal står utan \\(x\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["k", "m"]
+        "svarEtiketter": [
+          "k",
+          "m"
+        ]
       }
     ],
-    "ledtrad": "<p>Skriv varje ekvation i formen \\(y=kx+m\\). Talet framför \\(x\\) är \\(k\\) och konstanttermen är \\(m\\).</p>",
+    "ledtrad": "<p><strong>a)</strong> Minustecknet framför 5 hör till \\(m\\).</p><p><strong>b)</strong> Vilket tecken har talet framför \\(x\\)?</p><p><strong>c)</strong> \\(k\\) kan vara ett decimaltal. Vilket tal står utan \\(x\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.180",
@@ -54470,7 +54483,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>En linje har ekvationen \\(3x-2y=6\\).</p><p>a) Bestäm linjens riktningskoefficient.<br>b) Bestäm riktningskoefficienten för en linje som är vinkelrät mot den.<br>c) Skriv en allmän ekvation på formen \\(y=kx+m\\) för alla linjer som är parallella med den givna linjen men inte samma linje.</p>",
-    "s": "<div class=\"facit-v2\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv y ensamt för att läsa av lutningen</p><div class=\"facit-matte\">\\[3x-2y=6\\]</div><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\frac32x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac32\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs den givna linjens lutning</p><div class=\"facit-matte\">\\[3x-2y=6\\]</div><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\frac32x-3\\]</div></li><li><p class=\"facit-rubrik\">Vinkelräta linjers lutningar har produkten −1</p><div class=\"facit-matte\">\\[\\frac32\\,k_2=-1\\quad\\Rightarrow\\quad k_2=-\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k_2=-\\frac23\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta den lutning som alla parallella linjer ska ha</p><div class=\"facit-matte\">\\[3x-2y=6\\]</div><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\frac32x-3\\]</div></li><li><p class=\"facit-rubrik\">Behåll lutningen men uteslut den ursprungliga linjen</p><p>Alla sökta linjer har \\(k=\\frac32\\). Talet \\(m\\) får vara vilket reellt tal som helst utom −3; annars får vi tillbaka den givna linjen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac32x+m,\\quad m\\ne-3\\).</p></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(y\\) ur \\(3x-2y=6\\)</p><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\dfrac32x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac32\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den givna linjen på formen \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\dfrac32x-3\\]</div></li><li><p class=\"facit-rubrik\">Vinkelräta linjer: \\(k_1\\cdot k_2=-1\\)</p><div class=\"facit-matte\">\\[\\dfrac32\\cdot k_2=-1\\]</div><div class=\"facit-matte\">\\[k_2=-\\dfrac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k_2=-\\frac23\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den givna linjen på formen \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\dfrac32x-3\\]</div></li><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient</p><div class=\"facit-matte\">\\[y=\\dfrac32x+m\\]</div></li><li><p class=\"facit-rubrik\">\\(m=-3\\) ger tillbaka den givna linjen</p><p>Därför får \\(m\\) vara vilket tal som helst utom \\(-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac32x+m\\), där \\(m\\neq-3\\)</p></div></div></div></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -54501,8 +54514,8 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>En linje har ekvationen \\(3x-2y=6\\).</p><div class=\"spel-en-del\">Bestäm linjens riktningskoefficient.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv y ensamt för att läsa av lutningen</p><div class=\"facit-matte\">\\[3x-2y=6\\]</div><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\frac32x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac32\\).</p></div>",
-        "ledtrad": "<p>Skriv y ensamt. Vilket tal står då framför x?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(y\\) ur \\(3x-2y=6\\)</p><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\dfrac32x-3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=\\frac32\\)</p></div>",
+        "ledtrad": "<p>Lös ut \\(y\\). Vilket tal står då framför \\(x\\)?</p>",
         "niva": "E",
         "traningsniva": 2,
         "poang": "1/0/0"
@@ -54510,8 +54523,8 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>En linje har ekvationen \\(3x-2y=6\\).</p><div class=\"spel-en-del\">Bestäm riktningskoefficienten för en linje som är vinkelrät mot den.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs den givna linjens lutning</p><div class=\"facit-matte\">\\[3x-2y=6\\]</div><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\frac32x-3\\]</div></li><li><p class=\"facit-rubrik\">Vinkelräta linjers lutningar har produkten −1</p><div class=\"facit-matte\">\\[\\frac32\\,k_2=-1\\quad\\Rightarrow\\quad k_2=-\\frac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k_2=-\\frac23\\).</p></div>",
-        "ledtrad": "<p>Skriv först linjen på formen y=kx+m. Vilket samband gäller mellan lutningarna hos vinkelräta linjer?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den givna linjen på formen \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\dfrac32x-3\\]</div></li><li><p class=\"facit-rubrik\">Vinkelräta linjer: \\(k_1\\cdot k_2=-1\\)</p><div class=\"facit-matte\">\\[\\dfrac32\\cdot k_2=-1\\]</div><div class=\"facit-matte\">\\[k_2=-\\dfrac23\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k_2=-\\frac23\\)</p></div>",
+        "ledtrad": "<p>Vilket samband gäller mellan riktningskoefficienterna för två vinkelräta linjer?</p>",
         "niva": "C",
         "traningsniva": 3,
         "poang": "0/1/0"
@@ -54519,18 +54532,19 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>En linje har ekvationen \\(3x-2y=6\\).</p><div class=\"spel-en-del\">Skriv en allmän ekvation på formen \\(y=kx+m\\) för alla linjer som är parallella med den givna linjen men inte samma linje.</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hitta den lutning som alla parallella linjer ska ha</p><div class=\"facit-matte\">\\[3x-2y=6\\]</div><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\frac32x-3\\]</div></li><li><p class=\"facit-rubrik\">Behåll lutningen men uteslut den ursprungliga linjen</p><p>Alla sökta linjer har \\(k=\\frac32\\). Talet \\(m\\) får vara vilket reellt tal som helst utom −3; annars får vi tillbaka den givna linjen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac32x+m,\\quad m\\ne-3\\).</p></div>",
-        "ledtrad": "<p>Vad ska vara lika för parallella linjer, och vilket m-värde skulle ge precis den ursprungliga linjen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den givna linjen på formen \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[2y=3x-6\\]</div><div class=\"facit-matte\">\\[y=\\dfrac32x-3\\]</div></li><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient</p><div class=\"facit-matte\">\\[y=\\dfrac32x+m\\]</div></li><li><p class=\"facit-rubrik\">\\(m=-3\\) ger tillbaka den givna linjen</p><p>Därför får \\(m\\) vara vilket tal som helst utom \\(-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=\\frac32x+m\\), där \\(m\\neq-3\\)</p></div>",
+        "ledtrad": "<p>Vilket \\(m\\)-värde skulle ge precis den givna linjen?</p>",
         "niva": "C",
         "traningsniva": 3,
         "självrättning": false,
         "poang": "0/1/0"
       }
     ],
-    "ledtrad": "<p>Skriv först om den givna linjen som \\(y=kx+m\\). För c) ska \\(k\\) vara samma som för originallinjen medan \\(m\\) får variera — men ett värde måste uteslutas.</p>",
+    "ledtrad": "<p><strong>a)</strong> Lös ut \\(y\\). Vilket tal står då framför \\(x\\)?</p><p><strong>b)</strong> Vilket samband gäller mellan riktningskoefficienterna för två vinkelräta linjer?</p><p><strong>c)</strong> Vilket \\(m\\)-värde skulle ge precis den givna linjen?</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.181",
@@ -54542,8 +54556,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En linje är parallell med \\(y=3x-1\\) och skär y-axeln vid 5.</p><p>Bestäm linjens ekvation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Parallella linjer har samma riktningskoefficient, alltså</p><div class=\"facit-matte\">\\[k=3\\].</div></div></li><li><div class=\"facit-berakning\"><p>Skärningen på y-axeln ger</p><div class=\"facit-matte\">\\[m=5\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(y=3x+5\\)</strong></p></div>",
+    "t": "<p>En linje är parallell med \\(y=3x-1\\) och skär \\(y\\)-axeln vid 5.</p><p>Bestäm linjens ekvation.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient</p><div class=\"facit-matte\">\\[k=3\\]</div></li><li><p class=\"facit-rubrik\">Linjen skär \\(y\\)-axeln vid 5</p><div class=\"facit-matte\">\\[m=5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x+5\\)</p></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -54554,10 +54568,11 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>En parallell linje ska ha samma \\(k\\). Den angivna y-axelskärningen ger det nya \\(m\\)-värdet.</p>",
+    "ledtrad": "<p>En parallell linje ska ha samma \\(k\\). Den angivna \\(y\\)-axelskärningen ger det nya \\(m\\)-värdet.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.182",
@@ -54570,7 +54585,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>En familj av linjer ges av</p><p>\\[y=ax+a+1,\\]</p><p>där \\(a\\) kan vara vilket reellt tal som helst.</p><p>a) Visa att alla linjer i familjen går genom samma punkt.<br>b) Visa att varje icke-vertikal linje genom denna punkt kan skrivas på den givna formen.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt</p><div class=\"facit-matte\">\\[x=-1\\]:</div></div></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y=a(-1)+a+1=1\\].</div></li><li><p>Alla linjer går alltså genom <strong>\\((-1,1)\\)</strong>.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En valfri icke-vertikal linje genom \\((-1,1)\\) med riktningskoefficient \\(k\\) kan skrivas</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[y-1=k(x+1)\\].</div></li><li><p>Utveckling ger</p></li><li><div class=\"facit-matte\">\\[y=kx+k+1\\].</div></li><li><div class=\"facit-berakning\"><p>Detta är exakt den givna formen med</p><div class=\"facit-matte\">\\[a=k\\].</div></div></li><li><p>Därmed ingår varje icke-vertikal linje genom punkten i familjen.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(a\\) ur termerna som innehåller \\(a\\)</p><div class=\"facit-matte\">\\[y=ax+a+1\\]</div><div class=\"facit-matte\">\\[y=a(x+1)+1\\]</div></li><li><p class=\"facit-rubrik\">Med \\(x=-1\\) försvinner termen med \\(a\\)</p><div class=\"facit-matte\">\\[y=a\\cdot0+1=1\\]</div><p>Alla linjer i familjen går alltså genom \\((-1,1)\\), vilket värde \\(a\\) än har.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Alla linjer går genom \\((-1,1)\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En icke-vertikal linje genom \\((-1,1)\\) kan skrivas \\(y=kx+m\\)</p><p>Punkten \\((-1,1)\\) ska ligga på linjen:</p><div class=\"facit-matte\">\\[1=k\\cdot(-1)+m\\]</div><div class=\"facit-matte\">\\[m=k+1\\]</div></li><li><p class=\"facit-rubrik\">Jämför med familjens form</p><div class=\"facit-matte\">\\[y=kx+k+1\\]</div><p>Det är formen \\(y=ax+a+1\\) med \\(a=k\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Varje icke-vertikal linje genom \\((-1,1)\\) kan skrivas \\(y=kx+k+1\\), alltså med \\(a=k\\).</p></div></div></div></div>",
     "familj": "Linje genom punkt med givet k-värde",
     "geogebra": false,
     "miniräknare": true,
@@ -54581,14 +54596,15 @@ window.BANKMA1 = [
     "formaga": [
       "resonemang"
     ],
-    "ledtrad": "<p>Samla uttrycket som \\(y=a(x+1)+1\\). Finns det ett x-värde som gör termen med \\(a\\) lika med 0 oavsett vilket \\(a\\) är?</p>",
+    "ledtrad": "<p>Samla uttrycket som \\(y=a(x+1)+1\\). Finns det ett \\(x\\)-värde som gör termen med \\(a\\) lika med 0 oavsett vilket \\(a\\) är?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
     "manuellKomplettering": true,
     "familjTidigare": [
       "Bestämma linjens ekvation från punkt och k-värde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.183",
@@ -54600,8 +54616,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "2/0/0",
-    "t": "<p>En rät linje skär y-axeln vid \\(-4\\). När \\(x\\) ökar med 2 ökar \\(y\\) med 6. Bestäm linjens ekvation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Riktningskoefficienten är förändringen i y delad med förändringen i x:</p><div class=\"facit-matte\">\\[k=6/2=3\\].</div></div></li><li><div class=\"facit-berakning\"><p>Skärningen med y-axeln ger</p><div class=\"facit-matte\">\\[m=-4\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x-4\\).</p></div></div>",
+    "t": "<p>En rät linje skär \\(y\\)-axeln vid \\(-4\\). När \\(x\\) ökar med 2 ökar \\(y\\) med 6. Bestäm linjens ekvation.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y\\) ökar med 6 när \\(x\\) ökar med 2: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac62=3\\]</div></li><li><p class=\"facit-rubrik\">Linjen skär \\(y\\)-axeln vid \\(-4\\)</p><div class=\"facit-matte\">\\[m=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3x-4\\)</p></div>",
     "familj": "Bestämma räta linjens ekvation",
     "geogebra": false,
     "miniräknare": true,
@@ -54613,10 +54629,11 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Beräkna först \\(k=\\Delta y/\\Delta x\\). Y-axelskärningen ger sedan \\(m\\) utan mer beräkning.</p>",
+    "ledtrad": "<p>Beräkna först \\(k=\\dfrac{\\Delta y}{\\Delta x}\\). Skärningen med \\(y\\)-axeln ger sedan \\(m\\) direkt.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.184",
@@ -54629,7 +54646,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En linje är parallell med \\(6x+3y=12\\) och går genom origo.</p><p>Bestäm linjens ekvation på formen \\(y=kx+m\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Skriv om den givna linjen:</p><div class=\"facit-matte\">\\[3y=12-6x\\Rightarrow y=-2x+4\\].</div></li><li><div class=\"facit-berakning\"><p>En parallell linje har därför</p><div class=\"facit-matte\">\\[k=-2\\].</div></div></li><li><div class=\"facit-berakning\"><p>Eftersom den går genom origo är</p><div class=\"facit-matte\">\\[m=0\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(y=-2x\\)</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(y\\) ur \\(6x+3y=12\\)</p><div class=\"facit-matte\">\\[3y=-6x+12\\]</div><div class=\"facit-matte\">\\[y=-2x+4\\]</div></li><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient</p><div class=\"facit-matte\">\\[k=-2\\]</div></li><li><p class=\"facit-rubrik\">Linjen går genom origo</p><div class=\"facit-matte\">\\[m=0\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x\\)</p></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -54643,7 +54660,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Skriv om \\(6x+3y=12\\) till formen \\(y=kx+m\\) och läs av \\(k\\). Den sökta linjen har samma \\(k\\) och går genom origo.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.185",
@@ -54655,8 +54673,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>Grafen visar linjen \\(L\\).</p><span class=\"fig\"><svg width=\"455\" height=\"320\" viewBox=\"0 0 455 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rät linje i koordinatsystem med rutnät\"><rect x=\"1\" y=\"1\" width=\"453\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clip2184\"><rect x=\"55\" y=\"30\" width=\"375\" height=\"240\"/></clipPath></defs><g class=\"grid\" stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"270\"/><line x1=\"101.88\" y1=\"30\" x2=\"101.88\" y2=\"270\"/><line x1=\"148.75\" y1=\"30\" x2=\"148.75\" y2=\"270\"/><line x1=\"195.63\" y1=\"30\" x2=\"195.63\" y2=\"270\"/><line x1=\"242.5\" y1=\"30\" x2=\"242.5\" y2=\"270\"/><line x1=\"289.38\" y1=\"30\" x2=\"289.38\" y2=\"270\"/><line x1=\"336.25\" y1=\"30\" x2=\"336.25\" y2=\"270\"/><line x1=\"383.13\" y1=\"30\" x2=\"383.13\" y2=\"270\"/><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"235.71\" x2=\"430\" y2=\"235.71\"/><line x1=\"55\" y1=\"201.43\" x2=\"430\" y2=\"201.43\"/><line x1=\"55\" y1=\"167.14\" x2=\"430\" y2=\"167.14\"/><line x1=\"55\" y1=\"132.86\" x2=\"430\" y2=\"132.86\"/><line x1=\"55\" y1=\"98.57\" x2=\"430\" y2=\"98.57\"/><line x1=\"55\" y1=\"64.29\" x2=\"430\" y2=\"64.29\"/><line x1=\"55\" y1=\"30\" x2=\"430\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"167.14\" x2=\"437\" y2=\"167.14\"/><line x1=\"242.5\" y1=\"278\" x2=\"242.5\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.72\"><text font-size=\"14.93\" x=\"55\" y=\"292\" text-anchor=\"middle\">-4</text><text font-size=\"14.93\" x=\"101.88\" y=\"292\" text-anchor=\"middle\">-3</text><text font-size=\"14.93\" x=\"148.75\" y=\"292\" text-anchor=\"middle\">-2</text><text font-size=\"14.93\" x=\"195.63\" y=\"292\" text-anchor=\"middle\">-1</text><text font-size=\"14.93\" x=\"242.5\" y=\"292\" text-anchor=\"middle\">0</text><text font-size=\"14.93\" x=\"289.38\" y=\"292\" text-anchor=\"middle\">1</text><text font-size=\"14.93\" x=\"336.25\" y=\"292\" text-anchor=\"middle\">2</text><text font-size=\"14.93\" x=\"383.13\" y=\"292\" text-anchor=\"middle\">3</text><text font-size=\"14.93\" x=\"430\" y=\"292\" text-anchor=\"middle\">4</text><text font-size=\"14.93\" x=\"46\" y=\"274\" text-anchor=\"end\">-3</text><text font-size=\"14.93\" x=\"46\" y=\"239.71\" text-anchor=\"end\">-2</text><text font-size=\"14.93\" x=\"46\" y=\"205.43\" text-anchor=\"end\">-1</text><text font-size=\"14.93\" x=\"46\" y=\"136.86\" text-anchor=\"end\">1</text><text font-size=\"14.93\" x=\"46\" y=\"102.57\" text-anchor=\"end\">2</text><text font-size=\"14.93\" x=\"46\" y=\"68.29\" text-anchor=\"end\">3</text><text font-size=\"14.93\" x=\"46\" y=\"34\" text-anchor=\"end\">4</text></g><g clip-path=\"url(#clip2184)\"><line x1=\"55\" y1=\"-38.57\" x2=\"430\" y2=\"235.71\" stroke=\"#3F7FB8\" stroke-width=\"3\"/></g><text x=\"115.94\" y=\"45.43\" fill=\"#3F7FB8\" font-family=\"sans-serif\" font-size=\"15.74\" font-weight=\"600\">L</text><text font-size=\"17.05\" x=\"440\" y=\"160.14\" font-family=\"sans-serif\">x</text><text font-size=\"17.05\" x=\"250.5\" y=\"20\" font-family=\"sans-serif\">y</text></svg></span><p>En annan linje beror på talet \\(a\\) och har ekvationen</p><p>\\[M_a:\\quad y=(a-1)x+3-2a.\\]</p><p>Bestäm alla värden på \\(a\\) som gör att skärningspunkten mellan \\(L\\) och \\(M_a\\) ligger på x-axeln. Motivera även om något fall ger parallella linjer.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Av grafen avläses</p><div class=\"facit-matte\">\\[L:y=-x+2\\].</div></div></li><li><p>Linjen \\(L\\) skär x-axeln endast i \\((2,0)\\).</p></li><li><p>Om linjernas skärningspunkt ska ligga på x-axeln måste därför även \\(M_a\\) gå genom \\((2,0)\\).</p></li><li><p>Men</p></li><li><p>\\[M_a(2)=2(a-1)+3-2a=1\\]</p></li><li><p>för alla \\(a\\).</p></li><li><p>Punkten \\((2,0)\\) ligger alltså aldrig på \\(M_a\\).</p></li><li><p>När \\(a=0\\) får \\(M_a\\) riktningskoefficienten −1 och är parallell med \\(L\\), men linjerna sammanfaller inte eftersom \\(M_0:y=-x+3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Det finns inget värde på \\(a\\).</strong></p></div>",
+    "t": "<p>Grafen visar linjen \\(L\\).</p><span class=\"fig\"><svg width=\"455\" height=\"320\" viewBox=\"0 0 455 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rät linje i koordinatsystem med rutnät\"><rect x=\"1\" y=\"1\" width=\"453\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clip2184\"><rect x=\"55\" y=\"30\" width=\"375\" height=\"240\"/></clipPath></defs><g class=\"grid\" stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"270\"/><line x1=\"101.88\" y1=\"30\" x2=\"101.88\" y2=\"270\"/><line x1=\"148.75\" y1=\"30\" x2=\"148.75\" y2=\"270\"/><line x1=\"195.63\" y1=\"30\" x2=\"195.63\" y2=\"270\"/><line x1=\"242.5\" y1=\"30\" x2=\"242.5\" y2=\"270\"/><line x1=\"289.38\" y1=\"30\" x2=\"289.38\" y2=\"270\"/><line x1=\"336.25\" y1=\"30\" x2=\"336.25\" y2=\"270\"/><line x1=\"383.13\" y1=\"30\" x2=\"383.13\" y2=\"270\"/><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"235.71\" x2=\"430\" y2=\"235.71\"/><line x1=\"55\" y1=\"201.43\" x2=\"430\" y2=\"201.43\"/><line x1=\"55\" y1=\"167.14\" x2=\"430\" y2=\"167.14\"/><line x1=\"55\" y1=\"132.86\" x2=\"430\" y2=\"132.86\"/><line x1=\"55\" y1=\"98.57\" x2=\"430\" y2=\"98.57\"/><line x1=\"55\" y1=\"64.29\" x2=\"430\" y2=\"64.29\"/><line x1=\"55\" y1=\"30\" x2=\"430\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"167.14\" x2=\"437\" y2=\"167.14\"/><line x1=\"242.5\" y1=\"278\" x2=\"242.5\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.72\"><text font-size=\"14.93\" x=\"55\" y=\"292\" text-anchor=\"middle\">-4</text><text font-size=\"14.93\" x=\"101.88\" y=\"292\" text-anchor=\"middle\">-3</text><text font-size=\"14.93\" x=\"148.75\" y=\"292\" text-anchor=\"middle\">-2</text><text font-size=\"14.93\" x=\"195.63\" y=\"292\" text-anchor=\"middle\">-1</text><text font-size=\"14.93\" x=\"242.5\" y=\"292\" text-anchor=\"middle\">0</text><text font-size=\"14.93\" x=\"289.38\" y=\"292\" text-anchor=\"middle\">1</text><text font-size=\"14.93\" x=\"336.25\" y=\"292\" text-anchor=\"middle\">2</text><text font-size=\"14.93\" x=\"383.13\" y=\"292\" text-anchor=\"middle\">3</text><text font-size=\"14.93\" x=\"430\" y=\"292\" text-anchor=\"middle\">4</text><text font-size=\"14.93\" x=\"46\" y=\"274\" text-anchor=\"end\">-3</text><text font-size=\"14.93\" x=\"46\" y=\"239.71\" text-anchor=\"end\">-2</text><text font-size=\"14.93\" x=\"46\" y=\"205.43\" text-anchor=\"end\">-1</text><text font-size=\"14.93\" x=\"46\" y=\"136.86\" text-anchor=\"end\">1</text><text font-size=\"14.93\" x=\"46\" y=\"102.57\" text-anchor=\"end\">2</text><text font-size=\"14.93\" x=\"46\" y=\"68.29\" text-anchor=\"end\">3</text><text font-size=\"14.93\" x=\"46\" y=\"34\" text-anchor=\"end\">4</text></g><g clip-path=\"url(#clip2184)\"><line x1=\"55\" y1=\"-38.57\" x2=\"430\" y2=\"235.71\" stroke=\"#3F7FB8\" stroke-width=\"3\"/></g><text x=\"115.94\" y=\"45.43\" fill=\"#3F7FB8\" font-family=\"sans-serif\" font-size=\"15.74\" font-weight=\"600\">L</text><text font-size=\"17.05\" x=\"440\" y=\"160.14\" font-family=\"sans-serif\">x</text><text font-size=\"17.05\" x=\"250.5\" y=\"20\" font-family=\"sans-serif\">y</text></svg></span><p>En annan linje beror på talet \\(a\\) och har ekvationen</p><p>\\[M_a:\\quad y=(a-1)x+3-2a.\\]</p><p>Bestäm alla värden på \\(a\\) som gör att skärningspunkten mellan \\(L\\) och \\(M_a\\) ligger på \\(x\\)-axeln. Motivera även om något fall ger parallella linjer.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Läs av \\(L\\): den skär \\(y\\)-axeln i \\((0,2)\\) och \\(x\\)-axeln i \\((2,0)\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{0-2}{2-0}=-1\\]</div><div class=\"facit-matte\">\\[y=-x+2\\]</div></li><li><p class=\"facit-rubrik\">Skärningen ska ligga på \\(x\\)-axeln</p><p>\\(L\\) skär \\(x\\)-axeln bara i \\((2,0)\\). Därför måste också \\(M_a\\) gå genom \\((2,0)\\).</p></li><li><p class=\"facit-rubrik\">Sätt in \\(x=2\\) i \\(M_a\\)</p><div class=\"facit-matte\">\\[y=(a-1)\\cdot2+3-2a\\]</div><div class=\"facit-matte\">\\[y=2a-2+3-2a=1\\]</div><p>\\(M_a\\) har alltid \\(y=1\\) när \\(x=2\\), så \\((2,0)\\) ligger aldrig på \\(M_a\\).</p></li><li><p class=\"facit-rubrik\">Parallella linjer när \\(a-1=-1\\)</p><p>Med \\(a=0\\) blir \\(M_0\\) linjen \\(y=-x+3\\). Den är parallell med \\(L\\) och skär den inte alls.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det finns inget sådant värde på \\(a\\). När \\(a=0\\) är linjerna parallella.</p></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -54669,11 +54687,12 @@ window.BANKMA1 = [
       "begrepp",
       "resonemang"
     ],
-    "ledtrad": "<p>Om skärningspunkten ska ligga på x-axeln måste den vara samma punkt där \\(L\\) skär x-axeln. Undersök om \\(M_a\\) någonsin går genom den punkten, och kontrollera separat när linjerna blir parallella.</p>",
+    "ledtrad": "<p>Om skärningspunkten ska ligga på \\(x\\)-axeln måste den vara samma punkt där \\(L\\) skär \\(x\\)-axeln. Undersök om \\(M_a\\) någonsin går genom den punkten, och kontrollera separat när linjerna blir parallella.</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
-    "manuellKomplettering": true
+    "manuellKomplettering": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.186",
@@ -55740,7 +55759,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Grafen visar linjen \\(L\\).</p><span class=\"fig\"><svg width=\"455\" height=\"320\" viewBox=\"0 0 455 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rät linje i koordinatsystem med rutnät\"><rect x=\"1\" y=\"1\" width=\"453\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clip2177\"><rect x=\"55\" y=\"30\" width=\"375\" height=\"240\"/></clipPath></defs><g class=\"grid\" stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"270\"/><line x1=\"101.88\" y1=\"30\" x2=\"101.88\" y2=\"270\"/><line x1=\"148.75\" y1=\"30\" x2=\"148.75\" y2=\"270\"/><line x1=\"195.63\" y1=\"30\" x2=\"195.63\" y2=\"270\"/><line x1=\"242.5\" y1=\"30\" x2=\"242.5\" y2=\"270\"/><line x1=\"289.38\" y1=\"30\" x2=\"289.38\" y2=\"270\"/><line x1=\"336.25\" y1=\"30\" x2=\"336.25\" y2=\"270\"/><line x1=\"383.13\" y1=\"30\" x2=\"383.13\" y2=\"270\"/><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"235.71\" x2=\"430\" y2=\"235.71\"/><line x1=\"55\" y1=\"201.43\" x2=\"430\" y2=\"201.43\"/><line x1=\"55\" y1=\"167.14\" x2=\"430\" y2=\"167.14\"/><line x1=\"55\" y1=\"132.86\" x2=\"430\" y2=\"132.86\"/><line x1=\"55\" y1=\"98.57\" x2=\"430\" y2=\"98.57\"/><line x1=\"55\" y1=\"64.29\" x2=\"430\" y2=\"64.29\"/><line x1=\"55\" y1=\"30\" x2=\"430\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"167.14\" x2=\"437\" y2=\"167.14\"/><line x1=\"242.5\" y1=\"278\" x2=\"242.5\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"12.72\"><text font-size=\"14.93\" x=\"55\" y=\"292\" text-anchor=\"middle\">-4</text><text font-size=\"14.93\" x=\"101.88\" y=\"292\" text-anchor=\"middle\">-3</text><text font-size=\"14.93\" x=\"148.75\" y=\"292\" text-anchor=\"middle\">-2</text><text font-size=\"14.93\" x=\"195.63\" y=\"292\" text-anchor=\"middle\">-1</text><text font-size=\"14.93\" x=\"242.5\" y=\"292\" text-anchor=\"middle\">0</text><text font-size=\"14.93\" x=\"289.38\" y=\"292\" text-anchor=\"middle\">1</text><text font-size=\"14.93\" x=\"336.25\" y=\"292\" text-anchor=\"middle\">2</text><text font-size=\"14.93\" x=\"383.13\" y=\"292\" text-anchor=\"middle\">3</text><text font-size=\"14.93\" x=\"430\" y=\"292\" text-anchor=\"middle\">4</text><text font-size=\"14.93\" x=\"46\" y=\"274\" text-anchor=\"end\">-3</text><text font-size=\"14.93\" x=\"46\" y=\"239.71\" text-anchor=\"end\">-2</text><text font-size=\"14.93\" x=\"46\" y=\"205.43\" text-anchor=\"end\">-1</text><text font-size=\"14.93\" x=\"46\" y=\"136.86\" text-anchor=\"end\">1</text><text font-size=\"14.93\" x=\"46\" y=\"102.57\" text-anchor=\"end\">2</text><text font-size=\"14.93\" x=\"46\" y=\"68.29\" text-anchor=\"end\">3</text><text font-size=\"14.93\" x=\"46\" y=\"34\" text-anchor=\"end\">4</text></g><g clip-path=\"url(#clip2177)\"><line x1=\"55\" y1=\"-38.57\" x2=\"430\" y2=\"235.71\" stroke=\"#3F7FB8\" stroke-width=\"3\"/></g><text x=\"115.94\" y=\"45.43\" fill=\"#3F7FB8\" font-family=\"sans-serif\" font-size=\"15.74\" font-weight=\"600\">L</text><text font-size=\"17.05\" x=\"440\" y=\"160.14\" font-family=\"sans-serif\">x</text><text font-size=\"17.05\" x=\"250.5\" y=\"20\" font-family=\"sans-serif\">y</text></svg></span><p>Avläs \\(k\\) och \\(m\\) och bestäm linjens ekvation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Linjen skär y-axeln vid 2, så</p><div class=\"facit-matte\">\\[m=2\\].</div></div></li><li><p>När \\(x\\) ökar med 1 minskar \\(y\\) med 1, så \\(k=-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(y=-x+2\\)</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjen skär \\(y\\)-axeln i \\((0,2)\\)</p><div class=\"facit-matte\">\\[m=2\\]</div></li><li><p class=\"facit-rubrik\">Från \\((0,2)\\) till \\((2,0)\\): två steg åt höger och två steg nedåt</p><p>Riktningskoefficienten: \\(k=\\dfrac{\\Delta y}{\\Delta x}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-2}{2}=-1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k\\) och \\(m\\) i \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=-1x+2\\]</div><div class=\"facit-matte\">\\[y=-x+2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-1\\), \\(m=2\\) och \\(y=-x+2\\)</p></div>",
     "familj": "Bestämma räta linjens ekvation",
     "geogebra": false,
     "miniräknare": true,
@@ -55762,10 +55781,11 @@ window.BANKMA1 = [
       "Linjens ekvation"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Läs av \\(m\\) vid y-axeln och välj sedan två rutnäts­punkter på linjen för att bestämma \\(k\\).</p>",
+    "ledtrad": "<p>Läs av \\(m\\) där linjen skär \\(y\\)-axeln. Var skär linjen \\(x\\)-axeln? Använd de två punkterna för \\(k\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.207",
@@ -55778,7 +55798,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Bestäm ekvationen för den linje som är parallell med \\(4x-2y=8\\) och går genom punkten \\((3,7)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Skriv först om den givna linjen:</p><div class=\"facit-matte\">\\[-2y=8-4x\\Rightarrow y=2x-4\\].</div></li><li><div class=\"facit-berakning\"><p>En parallell linje har därför</p><div class=\"facit-matte\">\\[k=2\\].</div></div></li><li><p>Skriv \\(y=2x+m\\) och sätt in \\((3,7)\\):</p><div class=\"facit-matte\">\\[7=2\\cdot3+m\\Rightarrow m=1\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(y=2x+1\\)</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(y\\) ur \\(4x-2y=8\\)</p><div class=\"facit-matte\">\\[-2y=-4x+8\\]</div><div class=\"facit-matte\">\\[y=2x-4\\]</div></li><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient</p><div class=\"facit-matte\">\\[y=2x+m\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((3,7)\\)</p><div class=\"facit-matte\">\\[7=2\\cdot3+m\\]</div><div class=\"facit-matte\">\\[m=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=2x+1\\)</p></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -55792,7 +55812,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Skriv först om den givna linjen till \\(y=kx+m\\). Behåll samma \\(k\\) för den parallella linjen och använd punkten för att hitta det nya \\(m\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.208",
@@ -55804,8 +55825,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>För varje tal \\(a\\) ges två linjer</p><p>\\(L_a:y=ax+4\\)<br>\\(M_a:y=(a-2)x+10\\).</p><p>a) Visa att x-koordinaten för deras skärningspunkt är densamma för alla \\(a\\).<br>b) Bestäm denna x-koordinat.<br>c) Bestäm \\(a\\) så att skärningspunkten dessutom ligger på linjen \\(y=5x-2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Sätt linjerna lika:</p><div class=\"facit-matte\">\\[ax+4=(a-2)x+10\\].</div></div></li><li><p>Termerna \\(ax\\) tar ut varandra och \\(4=-2x+10\\), så <strong>\\(x=3\\)</strong>, oberoende av \\(a\\).</p></li><li><p>Vid \\(x=3\\) är y-värdet på \\(L_a\\): \\(y=3a+4\\).</p></li><li><p>På \\(y=5x-2\\) är y-värdet vid \\(x=3\\) lika med 13.</p></li><li><p>Då \\(3a+4=13\\Rightarrow\\)<strong>\\(a=3\\)</strong>.</p></li></ol></div></div>",
+    "t": "<p>För varje tal \\(a\\) ges två linjer</p><p>\\(L_a:y=ax+4\\)<br>\\(M_a:y=(a-2)x+10\\).</p><p>a) Visa att \\(x\\)-koordinaten för deras skärningspunkt är densamma för alla \\(a\\).<br>b) Bestäm denna \\(x\\)-koordinat.<br>c) Bestäm \\(a\\) så att skärningspunkten dessutom ligger på linjen \\(y=5x-2\\).</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I skärningspunkten är \\(y\\)-värdena lika</p><div class=\"facit-matte\">\\[ax+4=(a-2)x+10\\]</div><div class=\"facit-matte\">\\[ax+4=ax-2x+10\\]</div></li><li><p class=\"facit-rubrik\">Termerna \\(ax\\) tar ut varandra</p><div class=\"facit-matte\">\\[4=-2x+10\\]</div><p>Ekvationen innehåller inte längre \\(a\\), så \\(x\\) blir detsamma för alla \\(a\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\)-koordinaten beror inte på \\(a\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös \\(4=-2x+10\\)</p><div class=\"facit-matte\">\\[2x=6\\]</div><div class=\"facit-matte\">\\[x=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=3\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På \\(L_a\\) är \\(y=3a+4\\) när \\(x=3\\)</p><div class=\"facit-matte\">\\[y=a\\cdot3+4=3a+4\\]</div></li><li><p class=\"facit-rubrik\">På \\(y=5x-2\\) är \\(y=13\\) när \\(x=3\\)</p><div class=\"facit-matte\">\\[y=5\\cdot3-2=13\\]</div></li><li><p class=\"facit-rubrik\">Sätt \\(y\\)-värdena lika</p><div class=\"facit-matte\">\\[3a+4=13\\]</div><div class=\"facit-matte\">\\[3a=9\\]</div><div class=\"facit-matte\">\\[a=3\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(M_3\\) ger samma punkt</p><div class=\"facit-matte\">\\[y=(3-2)\\cdot3+10=13\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=3\\)</p></div></div></div></div>",
     "familj": "Linje genom punkt med givet k-värde",
     "geogebra": false,
     "miniräknare": true,
@@ -55817,14 +55838,15 @@ window.BANKMA1 = [
       "procedur",
       "resonemang"
     ],
-    "ledtrad": "<p>Sätt linjernas uttryck lika. Lägg märke till vad som händer med termerna som innehåller \\(a\\) när du samlar dem.</p>",
+    "ledtrad": "<p>Sätt linjernas uttryck lika. Vad händer med termerna som innehåller \\(a\\) när du samlar dem?</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": false,
     "manuellKomplettering": true,
     "familjTidigare": [
       "Bestämma linjens ekvation från punkt och k-värde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.209",
@@ -55837,7 +55859,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Graferna visar linjerna \\(A\\) och \\(B\\).</p><span class=\"fig\"><svg width=\"455\" height=\"320\" viewBox=\"0 0 455 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två parallella räta linjer i koordinatsystem med rutnät\"><rect x=\"1\" y=\"1\" width=\"453\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clip2180\"><rect x=\"55\" y=\"30\" width=\"375\" height=\"240\"/></clipPath></defs><g class=\"grid\" stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"270\"/><line x1=\"101.88\" y1=\"30\" x2=\"101.88\" y2=\"270\"/><line x1=\"148.75\" y1=\"30\" x2=\"148.75\" y2=\"270\"/><line x1=\"195.63\" y1=\"30\" x2=\"195.63\" y2=\"270\"/><line x1=\"242.5\" y1=\"30\" x2=\"242.5\" y2=\"270\"/><line x1=\"289.38\" y1=\"30\" x2=\"289.38\" y2=\"270\"/><line x1=\"336.25\" y1=\"30\" x2=\"336.25\" y2=\"270\"/><line x1=\"383.13\" y1=\"30\" x2=\"383.13\" y2=\"270\"/><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"235.71\" x2=\"430\" y2=\"235.71\"/><line x1=\"55\" y1=\"201.43\" x2=\"430\" y2=\"201.43\"/><line x1=\"55\" y1=\"167.14\" x2=\"430\" y2=\"167.14\"/><line x1=\"55\" y1=\"132.86\" x2=\"430\" y2=\"132.86\"/><line x1=\"55\" y1=\"98.57\" x2=\"430\" y2=\"98.57\"/><line x1=\"55\" y1=\"64.29\" x2=\"430\" y2=\"64.29\"/><line x1=\"55\" y1=\"30\" x2=\"430\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"167.14\" x2=\"437\" y2=\"167.14\"/><line x1=\"242.5\" y1=\"278\" x2=\"242.5\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.93\"><text x=\"55\" y=\"292\" text-anchor=\"middle\">-4</text><text x=\"101.88\" y=\"292\" text-anchor=\"middle\">-3</text><text x=\"148.75\" y=\"292\" text-anchor=\"middle\">-2</text><text x=\"195.63\" y=\"292\" text-anchor=\"middle\">-1</text><text x=\"242.5\" y=\"292\" text-anchor=\"middle\">0</text><text x=\"289.38\" y=\"292\" text-anchor=\"middle\">1</text><text x=\"336.25\" y=\"292\" text-anchor=\"middle\">2</text><text x=\"383.13\" y=\"292\" text-anchor=\"middle\">3</text><text x=\"430\" y=\"292\" text-anchor=\"middle\">4</text><text x=\"46\" y=\"274\" text-anchor=\"end\">-3</text><text x=\"46\" y=\"239.71\" text-anchor=\"end\">-2</text><text x=\"46\" y=\"205.43\" text-anchor=\"end\">-1</text><text x=\"46\" y=\"136.86\" text-anchor=\"end\">1</text><text x=\"46\" y=\"102.57\" text-anchor=\"end\">2</text><text x=\"46\" y=\"68.29\" text-anchor=\"end\">3</text><text x=\"46\" y=\"34\" text-anchor=\"end\">4</text></g><g clip-path=\"url(#clip2180)\"><line x1=\"55\" y1=\"235.71\" x2=\"430\" y2=\"-38.57\" stroke=\"#3F7FB8\" stroke-width=\"3\"/></g><g clip-path=\"url(#clip2180)\"><line x1=\"55\" y1=\"372.86\" x2=\"430\" y2=\"98.57\" stroke=\"#315F91\" stroke-width=\"3\"/></g><text x=\"298.75\" y=\"48.86\" fill=\"#3F7FB8\" font-family=\"sans-serif\" font-size=\"18.49\" font-weight=\"600\">A</text><text x=\"369.06\" y=\"131.14\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"18.49\" font-weight=\"600\">B</text><text x=\"440\" y=\"160.14\" font-family=\"sans-serif\" font-size=\"17.06\">x</text><text x=\"250.5\" y=\"20\" font-family=\"sans-serif\" font-size=\"17.06\">y</text></svg></span><p>Bestäm \\(k\\), \\(m\\) och ekvationen för båda linjerna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Steg 1:</strong> Båda linjerna ökar 1 steg i y-led när x ökar med 1, så båda har</p><div class=\"facit-matte\">\\[k=1\\].</div></div></li><li><p>Linje A skär y-axeln vid 2 och linje B vid −2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(A:y=x+2\\) och \\(B:y=x-2\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda linjerna stiger en ruta för varje steg åt höger</p><div class=\"facit-matte\">\\[k=1\\]</div><p>Linjerna är parallella.</p></li><li><p class=\"facit-rubrik\">\\(A\\) skär \\(y\\)-axeln i \\((0,2)\\)</p><div class=\"facit-matte\">\\[y=x+2\\]</div></li><li><p class=\"facit-rubrik\">\\(B\\) skär \\(y\\)-axeln i \\((0,-2)\\)</p><div class=\"facit-matte\">\\[y=x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\): \\(k=1\\), \\(m=2\\) och \\(y=x+2\\). \\(B\\): \\(k=1\\), \\(m=-2\\) och \\(y=x-2\\).</p></div>",
     "familj": "Bestämma räta linjens ekvation",
     "geogebra": false,
     "miniräknare": true,
@@ -55864,10 +55886,11 @@ window.BANKMA1 = [
       "B: ekvation"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>Behandla linjerna en i taget: läs av y-axelskärningen och använd två tydliga punkter för att hitta lutningen.</p>",
+    "ledtrad": "<p>Behandla linjerna en i taget: läs av \\(y\\)-axelskärningen och använd två tydliga punkter för att hitta lutningen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.210",
@@ -55880,7 +55903,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>Graferna visar linjerna \\(A\\) och \\(B\\).</p><span class=\"fig\"><svg width=\"455\" height=\"320\" viewBox=\"0 0 455 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två räta linjer som skär varandra i koordinatsystem med rutnät\"><rect x=\"1\" y=\"1\" width=\"453\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clip2181\"><rect x=\"55\" y=\"30\" width=\"375\" height=\"240\"/></clipPath></defs><g class=\"grid\" stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"270\"/><line x1=\"101.88\" y1=\"30\" x2=\"101.88\" y2=\"270\"/><line x1=\"148.75\" y1=\"30\" x2=\"148.75\" y2=\"270\"/><line x1=\"195.63\" y1=\"30\" x2=\"195.63\" y2=\"270\"/><line x1=\"242.5\" y1=\"30\" x2=\"242.5\" y2=\"270\"/><line x1=\"289.38\" y1=\"30\" x2=\"289.38\" y2=\"270\"/><line x1=\"336.25\" y1=\"30\" x2=\"336.25\" y2=\"270\"/><line x1=\"383.13\" y1=\"30\" x2=\"383.13\" y2=\"270\"/><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"235.71\" x2=\"430\" y2=\"235.71\"/><line x1=\"55\" y1=\"201.43\" x2=\"430\" y2=\"201.43\"/><line x1=\"55\" y1=\"167.14\" x2=\"430\" y2=\"167.14\"/><line x1=\"55\" y1=\"132.86\" x2=\"430\" y2=\"132.86\"/><line x1=\"55\" y1=\"98.57\" x2=\"430\" y2=\"98.57\"/><line x1=\"55\" y1=\"64.29\" x2=\"430\" y2=\"64.29\"/><line x1=\"55\" y1=\"30\" x2=\"430\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"167.14\" x2=\"437\" y2=\"167.14\"/><line x1=\"242.5\" y1=\"278\" x2=\"242.5\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.93\"><text x=\"55\" y=\"292\" text-anchor=\"middle\">-4</text><text x=\"101.88\" y=\"292\" text-anchor=\"middle\">-3</text><text x=\"148.75\" y=\"292\" text-anchor=\"middle\">-2</text><text x=\"195.63\" y=\"292\" text-anchor=\"middle\">-1</text><text x=\"242.5\" y=\"292\" text-anchor=\"middle\">0</text><text x=\"289.38\" y=\"292\" text-anchor=\"middle\">1</text><text x=\"336.25\" y=\"292\" text-anchor=\"middle\">2</text><text x=\"383.13\" y=\"292\" text-anchor=\"middle\">3</text><text x=\"430\" y=\"292\" text-anchor=\"middle\">4</text><text x=\"46\" y=\"274\" text-anchor=\"end\">-3</text><text x=\"46\" y=\"239.71\" text-anchor=\"end\">-2</text><text x=\"46\" y=\"205.43\" text-anchor=\"end\">-1</text><text x=\"46\" y=\"136.86\" text-anchor=\"end\">1</text><text x=\"46\" y=\"102.57\" text-anchor=\"end\">2</text><text x=\"46\" y=\"68.29\" text-anchor=\"end\">3</text><text x=\"46\" y=\"34\" text-anchor=\"end\">4</text></g><g clip-path=\"url(#clip2181)\"><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"-4.29\" stroke=\"#3F7FB8\" stroke-width=\"3\"/></g><g clip-path=\"url(#clip2181)\"><line x1=\"55\" y1=\"-244.29\" x2=\"430\" y2=\"304.29\" stroke=\"#315F91\" stroke-width=\"3\"/></g><text x=\"347.97\" y=\"45.43\" fill=\"#3F7FB8\" font-family=\"sans-serif\" font-size=\"18.49\" font-weight=\"600\">A</text><text x=\"362.03\" y=\"194.57\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"18.49\" font-weight=\"600\">B</text><text x=\"440\" y=\"160.14\" font-family=\"sans-serif\" font-size=\"17.06\">x</text><text x=\"250.5\" y=\"20\" font-family=\"sans-serif\" font-size=\"17.06\">y</text></svg></span><p>a) Bestäm linjernas ekvationer.<br>b) Bestäm skärningspunkten algebraiskt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Av grafen får man \\(A:y=x+1\\) och \\(B:y=-2x+4\\).</p></li><li><p>I skärningspunkten gäller</p></li><li><div class=\"facit-matte\">\\[x+1=-2x+4\\Rightarrow3x=3\\Rightarrow x=1\\].</div></li><li><div class=\"facit-berakning\"><p>Då är</p><div class=\"facit-matte\">\\[y=1+1=2\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Skärningspunkten är \\((1,2)\\).</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(A\\) skär \\(y\\)-axeln i \\((0,1)\\) och stiger en ruta per steg</p><div class=\"facit-matte\">\\[y=x+1\\]</div></li><li><p class=\"facit-rubrik\">\\(B\\) skär \\(y\\)-axeln i \\((0,4)\\) och \\(x\\)-axeln i \\((2,0)\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{0-4}{2-0}=-2\\]</div><div class=\"facit-matte\">\\[y=-2x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\): \\(y=x+1\\) och \\(B\\): \\(y=-2x+4\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I skärningspunkten är \\(y\\)-värdena lika</p><div class=\"facit-matte\">\\[x+1=-2x+4\\]</div><div class=\"facit-matte\">\\[3x=3\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\) i \\(y=x+1\\)</p><div class=\"facit-matte\">\\[y=1+1=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i grafen: linjerna korsar varandra i \\((1,2)\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((1,2)\\)</p></div></div></div></div>",
     "familj": "Bestämma räta linjens ekvation",
     "geogebra": false,
     "miniräknare": true,
@@ -55912,7 +55935,7 @@ window.BANKMA1 = [
       ],
       "b) skärningspunkt"
     ],
-    "ledtrad": "<p>Bestäm först båda ekvationerna från grafen. För den algebraiska skärningspunkten sätter du sedan linjernas y-uttryck lika.</p>",
+    "ledtrad": "<p><strong>a)</strong> Läs av var varje linje skär \\(y\\)-axeln och hur mycket den ändras per steg åt höger.</p><p><strong>b)</strong> Sätt linjernas \\(y\\)-uttryck lika och lös ut \\(x\\).</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -55921,26 +55944,30 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Graferna visar linjerna \\(A\\) och \\(B\\).</p><span class=\"fig\"><svg width=\"455\" height=\"320\" viewBox=\"0 0 455 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två räta linjer som skär varandra i koordinatsystem med rutnät\"><rect x=\"1\" y=\"1\" width=\"453\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clip2181\"><rect x=\"55\" y=\"30\" width=\"375\" height=\"240\"/></clipPath></defs><g class=\"grid\" stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"270\"/><line x1=\"101.88\" y1=\"30\" x2=\"101.88\" y2=\"270\"/><line x1=\"148.75\" y1=\"30\" x2=\"148.75\" y2=\"270\"/><line x1=\"195.63\" y1=\"30\" x2=\"195.63\" y2=\"270\"/><line x1=\"242.5\" y1=\"30\" x2=\"242.5\" y2=\"270\"/><line x1=\"289.38\" y1=\"30\" x2=\"289.38\" y2=\"270\"/><line x1=\"336.25\" y1=\"30\" x2=\"336.25\" y2=\"270\"/><line x1=\"383.13\" y1=\"30\" x2=\"383.13\" y2=\"270\"/><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"235.71\" x2=\"430\" y2=\"235.71\"/><line x1=\"55\" y1=\"201.43\" x2=\"430\" y2=\"201.43\"/><line x1=\"55\" y1=\"167.14\" x2=\"430\" y2=\"167.14\"/><line x1=\"55\" y1=\"132.86\" x2=\"430\" y2=\"132.86\"/><line x1=\"55\" y1=\"98.57\" x2=\"430\" y2=\"98.57\"/><line x1=\"55\" y1=\"64.29\" x2=\"430\" y2=\"64.29\"/><line x1=\"55\" y1=\"30\" x2=\"430\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"167.14\" x2=\"437\" y2=\"167.14\"/><line x1=\"242.5\" y1=\"278\" x2=\"242.5\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.93\"><text x=\"55\" y=\"292\" text-anchor=\"middle\">-4</text><text x=\"101.88\" y=\"292\" text-anchor=\"middle\">-3</text><text x=\"148.75\" y=\"292\" text-anchor=\"middle\">-2</text><text x=\"195.63\" y=\"292\" text-anchor=\"middle\">-1</text><text x=\"242.5\" y=\"292\" text-anchor=\"middle\">0</text><text x=\"289.38\" y=\"292\" text-anchor=\"middle\">1</text><text x=\"336.25\" y=\"292\" text-anchor=\"middle\">2</text><text x=\"383.13\" y=\"292\" text-anchor=\"middle\">3</text><text x=\"430\" y=\"292\" text-anchor=\"middle\">4</text><text x=\"46\" y=\"274\" text-anchor=\"end\">-3</text><text x=\"46\" y=\"239.71\" text-anchor=\"end\">-2</text><text x=\"46\" y=\"205.43\" text-anchor=\"end\">-1</text><text x=\"46\" y=\"136.86\" text-anchor=\"end\">1</text><text x=\"46\" y=\"102.57\" text-anchor=\"end\">2</text><text x=\"46\" y=\"68.29\" text-anchor=\"end\">3</text><text x=\"46\" y=\"34\" text-anchor=\"end\">4</text></g><g clip-path=\"url(#clip2181)\"><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"-4.29\" stroke=\"#3F7FB8\" stroke-width=\"3\"/></g><g clip-path=\"url(#clip2181)\"><line x1=\"55\" y1=\"-244.29\" x2=\"430\" y2=\"304.29\" stroke=\"#315F91\" stroke-width=\"3\"/></g><text x=\"347.97\" y=\"45.43\" fill=\"#3F7FB8\" font-family=\"sans-serif\" font-size=\"18.49\" font-weight=\"600\">A</text><text x=\"362.03\" y=\"194.57\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"18.49\" font-weight=\"600\">B</text><text x=\"440\" y=\"160.14\" font-family=\"sans-serif\" font-size=\"17.06\">x</text><text x=\"250.5\" y=\"20\" font-family=\"sans-serif\" font-size=\"17.06\">y</text></svg></span><p>Bestäm linjernas ekvationer.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Av grafen avläses riktningskoefficient och skärning med y-axeln.</p></li><li><p>Linje A är \\(y=x+1\\) och linje B är \\(y=-2x+4\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(A\\) skär \\(y\\)-axeln i \\((0,1)\\) och stiger en ruta per steg</p><div class=\"facit-matte\">\\[y=x+1\\]</div></li><li><p class=\"facit-rubrik\">\\(B\\) skär \\(y\\)-axeln i \\((0,4)\\) och \\(x\\)-axeln i \\((2,0)\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{0-4}{2-0}=-2\\]</div><div class=\"facit-matte\">\\[y=-2x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(A\\): \\(y=x+1\\) och \\(B\\): \\(y=-2x+4\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Bestäm först båda ekvationerna från grafen. För den algebraiska skärningspunkten sätter du sedan linjernas y-uttryck lika.</p>",
+        "ledtrad": "<p>Läs av var varje linje skär \\(y\\)-axeln och hur mycket den ändras per steg åt höger.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2,
         "svarsstruktur": "ordnad",
-        "svarEtiketter": ["Linje A", "Linje B"]
+        "svarEtiketter": [
+          "Linje A",
+          "Linje B"
+        ]
       },
       {
         "etikett": "b",
         "t": "<p>Graferna visar linjerna \\(A\\) och \\(B\\).</p><span class=\"fig\"><svg width=\"455\" height=\"320\" viewBox=\"0 0 455 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Två räta linjer som skär varandra i koordinatsystem med rutnät\"><rect x=\"1\" y=\"1\" width=\"453\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clip2181\"><rect x=\"55\" y=\"30\" width=\"375\" height=\"240\"/></clipPath></defs><g class=\"grid\" stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"270\"/><line x1=\"101.88\" y1=\"30\" x2=\"101.88\" y2=\"270\"/><line x1=\"148.75\" y1=\"30\" x2=\"148.75\" y2=\"270\"/><line x1=\"195.63\" y1=\"30\" x2=\"195.63\" y2=\"270\"/><line x1=\"242.5\" y1=\"30\" x2=\"242.5\" y2=\"270\"/><line x1=\"289.38\" y1=\"30\" x2=\"289.38\" y2=\"270\"/><line x1=\"336.25\" y1=\"30\" x2=\"336.25\" y2=\"270\"/><line x1=\"383.13\" y1=\"30\" x2=\"383.13\" y2=\"270\"/><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"235.71\" x2=\"430\" y2=\"235.71\"/><line x1=\"55\" y1=\"201.43\" x2=\"430\" y2=\"201.43\"/><line x1=\"55\" y1=\"167.14\" x2=\"430\" y2=\"167.14\"/><line x1=\"55\" y1=\"132.86\" x2=\"430\" y2=\"132.86\"/><line x1=\"55\" y1=\"98.57\" x2=\"430\" y2=\"98.57\"/><line x1=\"55\" y1=\"64.29\" x2=\"430\" y2=\"64.29\"/><line x1=\"55\" y1=\"30\" x2=\"430\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"167.14\" x2=\"437\" y2=\"167.14\"/><line x1=\"242.5\" y1=\"278\" x2=\"242.5\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14.93\"><text x=\"55\" y=\"292\" text-anchor=\"middle\">-4</text><text x=\"101.88\" y=\"292\" text-anchor=\"middle\">-3</text><text x=\"148.75\" y=\"292\" text-anchor=\"middle\">-2</text><text x=\"195.63\" y=\"292\" text-anchor=\"middle\">-1</text><text x=\"242.5\" y=\"292\" text-anchor=\"middle\">0</text><text x=\"289.38\" y=\"292\" text-anchor=\"middle\">1</text><text x=\"336.25\" y=\"292\" text-anchor=\"middle\">2</text><text x=\"383.13\" y=\"292\" text-anchor=\"middle\">3</text><text x=\"430\" y=\"292\" text-anchor=\"middle\">4</text><text x=\"46\" y=\"274\" text-anchor=\"end\">-3</text><text x=\"46\" y=\"239.71\" text-anchor=\"end\">-2</text><text x=\"46\" y=\"205.43\" text-anchor=\"end\">-1</text><text x=\"46\" y=\"136.86\" text-anchor=\"end\">1</text><text x=\"46\" y=\"102.57\" text-anchor=\"end\">2</text><text x=\"46\" y=\"68.29\" text-anchor=\"end\">3</text><text x=\"46\" y=\"34\" text-anchor=\"end\">4</text></g><g clip-path=\"url(#clip2181)\"><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"-4.29\" stroke=\"#3F7FB8\" stroke-width=\"3\"/></g><g clip-path=\"url(#clip2181)\"><line x1=\"55\" y1=\"-244.29\" x2=\"430\" y2=\"304.29\" stroke=\"#315F91\" stroke-width=\"3\"/></g><text x=\"347.97\" y=\"45.43\" fill=\"#3F7FB8\" font-family=\"sans-serif\" font-size=\"18.49\" font-weight=\"600\">A</text><text x=\"362.03\" y=\"194.57\" fill=\"#315F91\" font-family=\"sans-serif\" font-size=\"18.49\" font-weight=\"600\">B</text><text x=\"440\" y=\"160.14\" font-family=\"sans-serif\" font-size=\"17.06\">x</text><text x=\"250.5\" y=\"20\" font-family=\"sans-serif\" font-size=\"17.06\">y</text></svg></span><p>Bestäm skärningspunkten algebraiskt.</p><p><em>Du kan använda linjerna \\(A:y=x+1\\) och \\(B:y=-2x+4\\).</em></p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Sätt linjernas uttryck lika:</p><div class=\"facit-matte\">\\[x+1=-2x+4\\].</div></div></li><li><p>\\(3x=3\\Rightarrow x=1\\), och då \\(y=2\\).</p></li><li><p>Skärningspunkten är \\((1,2)\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I skärningspunkten är \\(y\\)-värdena lika</p><div class=\"facit-matte\">\\[x+1=-2x+4\\]</div><div class=\"facit-matte\">\\[3x=3\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x=1\\) i \\(y=x+1\\)</p><div class=\"facit-matte\">\\[y=1+1=2\\]</div></li><li><p class=\"facit-rubrik\">Kontroll i grafen: linjerna korsar varandra i \\((1,2)\\)</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\((1,2)\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Bestäm först båda ekvationerna från grafen. För den algebraiska skärningspunkten sätter du sedan linjernas y-uttryck lika.</p>",
+        "ledtrad": "<p>Sätt linjernas \\(y\\)-uttryck lika och lös ut \\(x\\).</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.211",
@@ -55953,7 +55980,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Grafen visar linjen \\(L\\).</p><span class=\"fig\"><svg width=\"455\" height=\"320\" viewBox=\"0 0 455 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rät linje i koordinatsystem med rutnät\"><rect x=\"1\" y=\"1\" width=\"453\" height=\"318\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/><defs><clipPath id=\"clip2179\"><rect x=\"55\" y=\"30\" width=\"375\" height=\"240\"/></clipPath></defs><g class=\"grid\" stroke=\"#ECE9E5\" stroke-width=\"1\"><line x1=\"55\" y1=\"30\" x2=\"55\" y2=\"270\"/><line x1=\"101.88\" y1=\"30\" x2=\"101.88\" y2=\"270\"/><line x1=\"148.75\" y1=\"30\" x2=\"148.75\" y2=\"270\"/><line x1=\"195.63\" y1=\"30\" x2=\"195.63\" y2=\"270\"/><line x1=\"242.5\" y1=\"30\" x2=\"242.5\" y2=\"270\"/><line x1=\"289.38\" y1=\"30\" x2=\"289.38\" y2=\"270\"/><line x1=\"336.25\" y1=\"30\" x2=\"336.25\" y2=\"270\"/><line x1=\"383.13\" y1=\"30\" x2=\"383.13\" y2=\"270\"/><line x1=\"430\" y1=\"30\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"270\" x2=\"430\" y2=\"270\"/><line x1=\"55\" y1=\"235.71\" x2=\"430\" y2=\"235.71\"/><line x1=\"55\" y1=\"201.43\" x2=\"430\" y2=\"201.43\"/><line x1=\"55\" y1=\"167.14\" x2=\"430\" y2=\"167.14\"/><line x1=\"55\" y1=\"132.86\" x2=\"430\" y2=\"132.86\"/><line x1=\"55\" y1=\"98.57\" x2=\"430\" y2=\"98.57\"/><line x1=\"55\" y1=\"64.29\" x2=\"430\" y2=\"64.29\"/><line x1=\"55\" y1=\"30\" x2=\"430\" y2=\"30\"/></g><g stroke=\"#2B2527\" stroke-width=\"1.8\"><line x1=\"47\" y1=\"167.14\" x2=\"437\" y2=\"167.14\"/><line x1=\"242.5\" y1=\"278\" x2=\"242.5\" y2=\"22\"/></g><g fill=\"#50494B\" font-family=\"IBM Plex Mono,monospace\" font-size=\"10.5\"><text font-size=\"14.93\" x=\"55\" y=\"292\" text-anchor=\"middle\">-4</text><text font-size=\"14.93\" x=\"101.88\" y=\"292\" text-anchor=\"middle\">-3</text><text font-size=\"14.93\" x=\"148.75\" y=\"292\" text-anchor=\"middle\">-2</text><text font-size=\"14.93\" x=\"195.63\" y=\"292\" text-anchor=\"middle\">-1</text><text font-size=\"14.93\" x=\"242.5\" y=\"292\" text-anchor=\"middle\">0</text><text font-size=\"14.93\" x=\"289.38\" y=\"292\" text-anchor=\"middle\">1</text><text font-size=\"14.93\" x=\"336.25\" y=\"292\" text-anchor=\"middle\">2</text><text font-size=\"14.93\" x=\"383.13\" y=\"292\" text-anchor=\"middle\">3</text><text font-size=\"14.93\" x=\"430\" y=\"292\" text-anchor=\"middle\">4</text><text font-size=\"14.93\" x=\"46\" y=\"274\" text-anchor=\"end\">-3</text><text font-size=\"14.93\" x=\"46\" y=\"239.71\" text-anchor=\"end\">-2</text><text font-size=\"14.93\" x=\"46\" y=\"205.43\" text-anchor=\"end\">-1</text><text font-size=\"14.93\" x=\"46\" y=\"136.86\" text-anchor=\"end\">1</text><text font-size=\"14.93\" x=\"46\" y=\"102.57\" text-anchor=\"end\">2</text><text font-size=\"14.93\" x=\"46\" y=\"68.29\" text-anchor=\"end\">3</text><text font-size=\"14.93\" x=\"46\" y=\"34\" text-anchor=\"end\">4</text></g><g clip-path=\"url(#clip2179)\"><line x1=\"55\" y1=\"64.29\" x2=\"430\" y2=\"64.29\" stroke=\"#3F7FB8\" stroke-width=\"3\"/></g><text x=\"373.75\" y=\"55.71\" fill=\"#3F7FB8\" font-family=\"sans-serif\" font-size=\"13\" font-weight=\"600\">L</text><text font-size=\"17.06\" x=\"440\" y=\"160.14\" font-family=\"sans-serif\">x</text><text font-size=\"17.06\" x=\"250.5\" y=\"20\" font-family=\"sans-serif\">y</text></svg></span><p>Bestäm \\(k\\), \\(m\\) och linjens ekvation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En vågrät linje har k = 0</p><div class=\"facit-matte\">\\[k=0\\]</div></li><li><p class=\"facit-rubrik\">Räta linjens ekvation: \\(y=kx+m\\), där \\(m\\) är skärningen med y-axeln</p><div class=\"facit-matte\">\\[m=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0,\\ m=3,\\ y=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Linjen är vågrät: \\(y\\) ändras inte när \\(x\\) ändras</p><div class=\"facit-matte\">\\[k=0\\]</div></li><li><p class=\"facit-rubrik\">Linjen skär \\(y\\)-axeln i \\((0,3)\\)</p><div class=\"facit-matte\">\\[m=3\\]</div></li><li><p class=\"facit-rubrik\">\\(y=0\\cdot x+3\\) förenklas</p><div class=\"facit-matte\">\\[y=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0\\), \\(m=3\\) och \\(y=3\\)</p></div>",
     "familj": "Bestämma räta linjens ekvation",
     "geogebra": false,
     "miniräknare": true,
@@ -55975,10 +56002,11 @@ window.BANKMA1 = [
       "Linjens ekvation"
     ],
     "svarsstruktur": "ordnad",
-    "ledtrad": "<p>En horisontell linje har ingen förändring i y när x ändras. Vad innebär det för \\(k\\)?</p>",
+    "ledtrad": "<p>En horisontell linje har ingen förändring i \\(y\\) när \\(x\\) ändras. Vad innebär det för \\(k\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.212",
@@ -55991,9 +56019,9 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Linjen \\(L_a\\) har ekvationen</p><p>\\[y=(a-2)x+2a.\\]</p><p>Linjen skär de positiva koordinataxlarna så att en rätvinklig triangel bildas mellan linjen och axlarna. Triangelns area är 2 areaenheter.</p><p>Bestäm \\(a\\) och linjens ekvation.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skärningen med y-axeln är \\(2a\\), så den är positiv bara om \\(a&gt;0\\).</p></li><li><p>För att även x-axelskärningen ska vara positiv måste lutningen \\(a-2\\) vara negativ, alltså \\(a&lt;2\\).</p></li><li><p>Sätt \\(y=0\\): \\[(a-2)x+2a=0\\Rightarrow x=\\frac{2a}{2-a}.\\]</p></li><li><p>Triangelns area är då</p></li><li><p>\\[\\frac12\\cdot 2a\\cdot\\frac{2a}{2-a}=\\frac{2a^2}{2-a}.\\]</p></li><li><p>Villkoret \\(A=2\\) ger \\(a^2+a-2=0\\), alltså \\(a=-2\\) eller \\(a=1\\).</p></li><li><p>Endast \\(a=1\\) uppfyller \\(0&lt;a&lt;2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\) och \\(y=-x+2\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skärningen med \\(y\\)-axeln är \\(2a\\)</p><p>Den är positiv om \\(a\\gt0\\).</p></li><li><p class=\"facit-rubrik\">Skärningen med \\(x\\)-axeln: sätt \\(y=0\\)</p><div class=\"facit-matte\">\\[(a-2)x+2a=0\\]</div><div class=\"facit-matte\">\\[x=\\dfrac{2a}{2-a}\\]</div><p>Den är positiv om dessutom \\(a\\lt2\\). Alltså krävs \\(0\\lt a\\lt2\\).</p></li><li><p class=\"facit-rubrik\">Triangelns area: \\(A=\\dfrac{b\\cdot h}{2}\\)</p><div class=\"facit-matte\">\\[A=\\dfrac12\\cdot\\dfrac{2a}{2-a}\\cdot2a=\\dfrac{2a^2}{2-a}\\]</div></li><li><p class=\"facit-rubrik\">Sätt arean lika med 2</p><div class=\"facit-matte\">\\[\\dfrac{2a^2}{2-a}=2\\]</div><div class=\"facit-matte\">\\[2a^2=4-2a\\]</div><div class=\"facit-matte\">\\[a^2+a-2=0\\]</div></li><li><p class=\"facit-rubrik\">Lös \\(a^2+a-2=0\\) grafiskt</p><span class=\"fig\"><span class=\"fig\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 420 320\" width=\"420\" height=\"320\" role=\"img\" aria-label=\"Grafen till y = a² + a − 2 skär a-axeln där a = −2 och a = 1\" style=\"max-width:100%;height:auto\"><title>Grafen till y = a² + a − 2 skär a-axeln där a = −2 och a = 1</title><rect width=\"420\" height=\"320\" fill=\"#fff\"/><line x1=\"46.0\" y1=\"280.0\" x2=\"46.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"117.2\" y1=\"280.0\" x2=\"117.2\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"188.4\" y1=\"280.0\" x2=\"188.4\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"259.6\" y1=\"280.0\" x2=\"259.6\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"330.8\" y1=\"280.0\" x2=\"330.8\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"402.0\" y1=\"280.0\" x2=\"402.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"247.2\" x2=\"402.0\" y2=\"247.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"214.5\" x2=\"402.0\" y2=\"214.5\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"181.8\" x2=\"402.0\" y2=\"181.8\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"149.0\" x2=\"402.0\" y2=\"149.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"116.2\" x2=\"402.0\" y2=\"116.2\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"83.5\" x2=\"402.0\" y2=\"83.5\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"50.8\" x2=\"402.0\" y2=\"50.8\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"18.0\" x2=\"402.0\" y2=\"18.0\" stroke=\"#d7e0e7\" stroke-width=\"1\"/><line x1=\"46.0\" y1=\"181.8\" x2=\"403.0\" y2=\"181.8\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"412.0,181.8 403.0,185.8 403.0,177.7\" fill=\"#203746\"/><line x1=\"259.6\" y1=\"280.0\" x2=\"259.6\" y2=\"17.0\" stroke=\"#203746\" stroke-width=\"1.6\"/><polygon points=\"259.6,8.0 263.7,17.0 255.6,17.0\" fill=\"#203746\"/><line x1=\"46.0\" y1=\"177.8\" x2=\"46.0\" y2=\"185.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"46.0\" y=\"199.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−3</text><line x1=\"117.2\" y1=\"177.8\" x2=\"117.2\" y2=\"185.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"117.2\" y=\"199.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"188.4\" y1=\"177.8\" x2=\"188.4\" y2=\"185.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"188.4\" y=\"199.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"259.6\" y1=\"177.8\" x2=\"259.6\" y2=\"185.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"330.8\" y1=\"177.8\" x2=\"330.8\" y2=\"185.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"330.8\" y=\"199.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"402.0\" y1=\"177.8\" x2=\"402.0\" y2=\"185.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"402.0\" y=\"199.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"middle\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"255.6\" y1=\"247.2\" x2=\"263.6\" y2=\"247.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"251.6\" y=\"251.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−2</text><line x1=\"255.6\" y1=\"214.5\" x2=\"263.6\" y2=\"214.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"251.6\" y=\"219.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">−1</text><line x1=\"255.6\" y1=\"181.8\" x2=\"263.6\" y2=\"181.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><line x1=\"255.6\" y1=\"149.0\" x2=\"263.6\" y2=\"149.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"251.6\" y=\"153.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">1</text><line x1=\"255.6\" y1=\"116.2\" x2=\"263.6\" y2=\"116.2\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"251.6\" y=\"120.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">2</text><line x1=\"255.6\" y1=\"83.5\" x2=\"263.6\" y2=\"83.5\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"251.6\" y=\"88.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">3</text><line x1=\"255.6\" y1=\"50.8\" x2=\"263.6\" y2=\"50.8\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"251.6\" y=\"55.2\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">4</text><line x1=\"255.6\" y1=\"18.0\" x2=\"263.6\" y2=\"18.0\" stroke=\"#203746\" stroke-width=\"1.4\"/><text x=\"251.6\" y=\"22.5\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"13\" text-anchor=\"end\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">5</text><text x=\"410.0\" y=\"172.8\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-style=\"italic\">a</text><text x=\"268.6\" y=\"16.0\" fill=\"#203746\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-style=\"italic\">y</text><polyline points=\"46.0,50.8 47.5,54.1 49.0,57.5 50.5,60.9 51.9,64.2 53.4,67.5 54.9,70.7 56.4,73.9 57.9,77.1 59.4,80.3 60.8,83.4 62.3,86.6 63.8,89.6 65.3,92.7 66.8,95.7 68.2,98.7 69.7,101.7 71.2,104.6 72.7,107.6 74.2,110.4 75.7,113.3 77.2,116.1 78.6,118.9 80.1,121.7 81.6,124.4 83.1,127.2 84.6,129.8 86.1,132.5 87.5,135.1 89.0,137.7 90.5,140.3 92.0,142.8 93.5,145.4 95.0,147.8 96.4,150.3 97.9,152.7 99.4,155.1 100.9,157.5 102.4,159.9 103.8,162.2 105.3,164.5 106.8,166.7 108.3,169.0 109.8,171.2 111.3,173.3 112.8,175.5 114.2,177.6 115.7,179.7 117.2,181.8 118.7,183.8 120.2,185.8 121.6,187.8 123.1,189.7 124.6,191.6 126.1,193.5 127.6,195.4 129.1,197.2 130.6,199.0 132.0,200.8 133.5,202.5 135.0,204.3 136.5,206.0 138.0,207.6 139.4,209.3 140.9,210.9 142.4,212.4 143.9,214.0 145.4,215.5 146.9,217.0 148.3,218.5 149.8,219.9 151.3,221.3 152.8,222.7 154.3,224.0 155.8,225.4 157.2,226.7 158.7,227.9 160.2,229.2 161.7,230.4 163.2,231.5 164.7,232.7 166.2,233.8 167.6,234.9 169.1,236.0 170.6,237.0 172.1,238.0 173.6,239.0 175.0,240.0 176.5,240.9 178.0,241.8 179.5,242.6 181.0,243.5 182.5,244.3 184.0,245.1 185.4,245.8 186.9,246.6 188.4,247.2 189.9,247.9 191.4,248.6 192.8,249.2 194.3,249.8 195.8,250.3 197.3,250.8 198.8,251.3 200.3,251.8 201.8,252.2 203.2,252.7 204.7,253.0 206.2,253.4 207.7,253.7 209.2,254.0 210.7,254.3 212.1,254.5 213.6,254.7 215.1,254.9 216.6,255.1 218.1,255.2 219.5,255.3 221.0,255.4 222.5,255.4 224.0,255.4 225.5,255.4 227.0,255.4 228.4,255.3 229.9,255.2 231.4,255.1 232.9,254.9 234.4,254.7 235.9,254.5 237.3,254.3 238.8,254.0 240.3,253.7 241.8,253.4 243.3,253.0 244.8,252.7 246.2,252.2 247.7,251.8 249.2,251.3 250.7,250.8 252.2,250.3 253.7,249.8 255.2,249.2 256.6,248.6 258.1,247.9 259.6,247.2 261.1,246.6 262.6,245.8 264.1,245.1 265.5,244.3 267.0,243.5 268.5,242.6 270.0,241.8 271.5,240.9 272.9,240.0 274.4,239.0 275.9,238.0 277.4,237.0 278.9,236.0 280.4,234.9 281.9,233.8 283.3,232.7 284.8,231.5 286.3,230.4 287.8,229.2 289.3,227.9 290.8,226.7 292.2,225.4 293.7,224.0 295.2,222.7 296.7,221.3 298.2,219.9 299.6,218.5 301.1,217.0 302.6,215.5 304.1,214.0 305.6,212.4 307.1,210.9 308.6,209.3 310.0,207.6 311.5,206.0 313.0,204.3 314.5,202.5 316.0,200.8 317.4,199.0 318.9,197.2 320.4,195.4 321.9,193.5 323.4,191.6 324.9,189.7 326.3,187.8 327.8,185.8 329.3,183.8 330.8,181.8 332.3,179.7 333.8,177.6 335.2,175.5 336.7,173.3 338.2,171.2 339.7,169.0 341.2,166.7 342.7,164.5 344.2,162.2 345.6,159.9 347.1,157.5 348.6,155.1 350.1,152.7 351.6,150.3 353.1,147.8 354.5,145.4 356.0,142.8 357.5,140.3 359.0,137.7 360.5,135.1 361.9,132.5 363.4,129.8 364.9,127.2 366.4,124.4 367.9,121.7 369.4,118.9 370.8,116.1 372.3,113.3 373.8,110.4 375.3,107.6 376.8,104.6 378.3,101.7 379.8,98.7 381.2,95.7 382.7,92.7 384.2,89.6 385.7,86.6 387.2,83.4 388.7,80.3 390.1,77.1 391.6,73.9 393.1,70.7 394.6,67.5 396.1,64.2 397.6,60.9 399.0,57.5 400.5,54.1 402.0,50.8\" fill=\"none\" stroke=\"#0b6fa4\" stroke-width=\"2.6\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"117.2\" cy=\"181.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"125.2\" y=\"169.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"start\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(−2, 0)</text><circle cx=\"330.8\" cy=\"181.8\" r=\"5\" fill=\"#b25c17\" stroke=\"#fff\" stroke-width=\"1.5\"/><text x=\"322.8\" y=\"169.8\" fill=\"#b25c17\" font-family=\"Arial,sans-serif\" font-size=\"14\" text-anchor=\"end\" font-weight=\"bold\" stroke=\"#fff\" stroke-width=\"4\" paint-order=\"stroke\" stroke-linejoin=\"round\">(1, 0)</text></svg></span></span><p>Grafen till \\(y=a^2+a-2\\) skär den vågräta axeln där \\(a=-2\\) och \\(a=1\\).</p></li><li><p class=\"facit-rubrik\">Alternativ: pq-formeln \\(a=-\\dfrac p2\\pm\\sqrt{\\left(\\dfrac p2\\right)^2-q}\\)</p><div class=\"facit-matte\">\\[a=-\\dfrac12\\pm\\sqrt{\\dfrac14+2}=-\\dfrac12\\pm\\dfrac32\\]</div><p>\\(a=1\\) eller \\(a=-2\\).</p></li><li><p class=\"facit-rubrik\">Bara \\(a=1\\) uppfyller \\(0\\lt a\\lt2\\)</p><div class=\"facit-matte\">\\[y=(1-2)x+2\\cdot1\\]</div><div class=\"facit-matte\">\\[y=-x+2\\]</div><p>Kontroll: skärningarna är \\((2,0)\\) och \\((0,2)\\), och arean är \\(\\dfrac{2\\cdot2}{2}=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=1\\) och \\(y=-x+2\\)</p></div>",
     "familj": "Bestämma räta linjens ekvation",
-    "geogebra": false,
+    "geogebra": true,
     "miniräknare": true,
     "svarstyp": "flera_delar",
     "rättSvar": [
@@ -56015,10 +56043,11 @@ window.BANKMA1 = [
       "numeriskt",
       "uttryck"
     ],
-    "ledtrad": "<p>Bestäm linjens skärningar med x- och y-axeln i termer av \\(a\\). Använd sedan \\(A=\\frac12\\cdot\\text{bas}\\cdot\\text{höjd}\\), och kontrollera villkoret att båda skärningarna ska vara positiva.</p>",
+    "ledtrad": "<p>Bestäm linjens skärningar med axlarna med hjälp av \\(a\\). Använd sedan \\(A=\\dfrac{b\\cdot h}{2}\\), och kontrollera att båda skärningarna är positiva.</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.213",
@@ -56030,8 +56059,8 @@ window.BANKMA1 = [
     ],
     "niva": "C",
     "poang": "0/2/0",
-    "t": "<p>Linjen \\(L\\) är parallell med \\(y=-2x+5\\) och går genom punkten \\((3,-4)\\).</p><p>a) Bestäm ekvationen för \\(L\\).<br>b) Bestäm var \\(L\\) skär x-axeln.<br>c) Jämför linjernas skärningar med y-axeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Samma riktningskoefficient:</p><div class=\"facit-matte\">\\[k=-2\\].</div></div></li><li><div class=\"facit-matte\">\\[-4=-2\\cdot3+m\\Rightarrow m=2\\].</div></li><li><p><strong>\\(L:y=-2x+2\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(0=-2x+2\\Rightarrow\\)<strong>\\(x=1\\)</strong>.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ursprungslinjen har skärningen med y-axeln 5 och L har 2.</p></li></ol><p class=\"facit-svar\"><strong>L skär y-axeln 3 enheter längre ned.</strong></p></div></div></div></div>",
+    "t": "<p>Linjen \\(L\\) är parallell med \\(y=-2x+5\\) och går genom punkten \\((3,-4)\\).</p><p>a) Bestäm ekvationen för \\(L\\).<br>b) Bestäm var \\(L\\) skär \\(x\\)-axeln.<br>c) Jämför linjernas skärningar med \\(y\\)-axeln.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient</p><div class=\"facit-matte\">\\[y=-2x+m\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((3,-4)\\)</p><div class=\"facit-matte\">\\[-4=-2\\cdot3+m\\]</div><div class=\"facit-matte\">\\[-4=-6+m\\]</div><div class=\"facit-matte\">\\[m=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x+2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(L\\) har ekvationen \\(y=-2x+2\\)</p><p>Samma lutning som \\(y=-2x+5\\) och genom \\((3,-4)\\).</p></li><li><p class=\"facit-rubrik\">På \\(x\\)-axeln är \\(y=0\\)</p><div class=\"facit-matte\">\\[0=-2x+2\\]</div><div class=\"facit-matte\">\\[2x=2\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L\\) skär \\(x\\)-axeln i \\((1,0)\\).</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y=-2x+5\\) skär \\(y\\)-axeln i \\((0,5)\\)</p></li><li><p class=\"facit-rubrik\">\\(L\\colon y=-2x+2\\) skär \\(y\\)-axeln i \\((0,2)\\)</p><div class=\"facit-matte\">\\[5-2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L\\) skär \\(y\\)-axeln 3 enheter längre ned än \\(y=-2x+5\\).</p></div></div></div></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -56061,7 +56090,7 @@ window.BANKMA1 = [
       "numeriskt",
       null
     ],
-    "ledtrad": "<p>Parallelliteten ger \\(k\\) direkt. Använd punkten för \\(m\\), och sätt därefter \\(y=0\\) för x-axelskärningen.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilket \\(k\\) har en linje som är parallell med \\(y=-2x+5\\)?</p><p><strong>b)</strong> Sätt \\(y=0\\) i ekvationen för \\(L\\).</p><p><strong>c)</strong> Jämför \\(m\\)-värdena för de två linjerna.</p>",
     "traningsniva": 3,
     "arbetsinsats": 2,
     "spel": true,
@@ -56070,34 +56099,35 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Linjen \\(L\\) är parallell med \\(y=-2x+5\\) och går genom punkten \\((3,-4)\\).</p><p>Bestäm ekvationen för \\(L\\).</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Samma riktningskoefficient:</p><div class=\"facit-matte\">\\[k=-2\\].</div></div></li><li><div class=\"facit-matte\">\\[-4=-2\\cdot3+m\\Rightarrow m=2\\].</div></li><li><p><strong>\\(L:y=-2x+2\\)</strong>.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient</p><div class=\"facit-matte\">\\[y=-2x+m\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((3,-4)\\)</p><div class=\"facit-matte\">\\[-4=-2\\cdot3+m\\]</div><div class=\"facit-matte\">\\[-4=-6+m\\]</div><div class=\"facit-matte\">\\[m=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x+2\\)</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Parallelliteten ger \\(k\\) direkt. Använd punkten för \\(m\\), och sätt därefter \\(y=0\\) för x-axelskärningen.</p>",
+        "ledtrad": "<p>Vilket \\(k\\) har en linje som är parallell med \\(y=-2x+5\\)?</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
-        "t": "<p>Linjen \\(L\\) är parallell med \\(y=-2x+5\\) och går genom punkten \\((3,-4)\\).</p><p>Bestäm var \\(L\\) skär x-axeln.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(0=-2x+2\\Rightarrow\\)<strong>\\(x=1\\)</strong>.</p></li></ol></div>",
+        "t": "<p>Linjen \\(L\\) är parallell med \\(y=-2x+5\\) och går genom punkten \\((3,-4)\\).</p><p>Bestäm var \\(L\\) skär \\(x\\)-axeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(L\\) har ekvationen \\(y=-2x+2\\)</p><p>Samma lutning som \\(y=-2x+5\\) och genom \\((3,-4)\\).</p></li><li><p class=\"facit-rubrik\">På \\(x\\)-axeln är \\(y=0\\)</p><div class=\"facit-matte\">\\[0=-2x+2\\]</div><div class=\"facit-matte\">\\[2x=2\\]</div><div class=\"facit-matte\">\\[x=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L\\) skär \\(x\\)-axeln i \\((1,0)\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Parallelliteten ger \\(k\\) direkt. Använd punkten för \\(m\\), och sätt därefter \\(y=0\\) för x-axelskärningen.</p>",
+        "ledtrad": "<p>Sätt \\(y=0\\) i ekvationen för \\(L\\).</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
-        "t": "<p>Linjen \\(L\\) är parallell med \\(y=-2x+5\\) och går genom punkten \\((3,-4)\\).</p><p>Jämför linjernas skärningar med y-axeln.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ursprungslinjen har skärningen med y-axeln 5 och L har 2.</p></li></ol><p class=\"facit-svar\"><strong>L skär y-axeln 3 enheter längre ned.</strong></p></div>",
+        "t": "<p>Linjen \\(L\\) är parallell med \\(y=-2x+5\\) och går genom punkten \\((3,-4)\\).</p><p>Jämför linjernas skärningar med \\(y\\)-axeln.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(y=-2x+5\\) skär \\(y\\)-axeln i \\((0,5)\\)</p></li><li><p class=\"facit-rubrik\">\\(L\\colon y=-2x+2\\) skär \\(y\\)-axeln i \\((0,2)\\)</p><div class=\"facit-matte\">\\[5-2=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(L\\) skär \\(y\\)-axeln 3 enheter längre ned än \\(y=-2x+5\\).</p></div>",
         "niva": "C",
         "poang": "0/1/0",
-        "ledtrad": "<p>Parallelliteten ger \\(k\\) direkt. Använd punkten för \\(m\\), och sätt därefter \\(y=0\\) för x-axelskärningen.</p>",
+        "ledtrad": "<p>Jämför \\(m\\)-värdena för de två linjerna.</p>",
         "traningsniva": 3,
         "arbetsinsats": 2
       }
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.214",
@@ -56109,8 +56139,8 @@ window.BANKMA1 = [
     ],
     "niva": "A",
     "poang": "0/1/2",
-    "t": "<p>De två linjerna</p><p>\\[L_a:\\quad y=(a+1)x-2\\qquad M_a:\\quad y=(3-a)x-10\\]</p><p>beror på talet \\(a\\).</p><p>Bestäm alla värden på \\(a\\) som gör att linjernas skärningspunkt ligger i första kvadranten och inte på någon av axlarna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> I skärningspunkten gäller</p></li><li><p>\\[(a+1)x-2=(3-a)x-10.\\]</p></li><li><p>Det ger \\(2(a-1)x=-8\\), alltså</p></li><li><p>\\[x=\\frac{4}{1-a}.\\]</p></li><li><p>För \\(x&gt;0\\) krävs \\(a&lt;1\\).</p></li><li><p>När \\(a=1\\) är linjerna parallella och skär inte varandra.</p></li><li><p>Sätt x-uttrycket i \\(L_a\\):</p></li><li><p>\\[y=(a+1)\\frac{4}{1-a}-2=\\frac{6a+2}{1-a}.\\]</p></li><li><p>När \\(a&lt;1\\) är nämnaren positiv.</p></li><li><p>Då är \\(y&gt;0\\) precis när \\(6a+2&gt;0\\), alltså när \\(a&gt;-\\frac13\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(-\\frac13&lt;a&lt;1\\)</strong></p></div></div>",
+    "t": "<p>De två linjerna</p><p>\\[L_a\\colon\\ y=(a+1)x-2\\]</p><p>\\[M_a\\colon\\ y=(3-a)x-10\\]</p><p>beror på talet \\(a\\).</p><p>Bestäm alla värden på \\(a\\) som gör att linjernas skärningspunkt ligger i första kvadranten och inte på någon av axlarna.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I skärningspunkten är \\(y\\)-värdena lika</p><div class=\"facit-matte\">\\[(a+1)x-2=(3-a)x-10\\]</div><div class=\"facit-matte\">\\[(a+1)x-(3-a)x=-8\\]</div><div class=\"facit-matte\">\\[(2a-2)x=-8\\]</div><div class=\"facit-matte\">\\[x=\\dfrac{-8}{2a-2}=\\dfrac{4}{1-a}\\]</div></li><li><p class=\"facit-rubrik\">\\(a=1\\) ger parallella linjer</p><p>Då har båda linjerna riktningskoefficienten 2 och skär inte varandra.</p></li><li><p class=\"facit-rubrik\">\\(x\\gt0\\) kräver att nämnaren är positiv</p><div class=\"facit-matte\">\\[1-a\\gt0\\]</div><div class=\"facit-matte\">\\[a\\lt1\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(x\\) i \\(L_a\\)</p><div class=\"facit-matte\">\\[y=(a+1)\\cdot\\dfrac{4}{1-a}-2\\]</div><div class=\"facit-matte\">\\[y=\\dfrac{4(a+1)-2(1-a)}{1-a}\\]</div><div class=\"facit-matte\">\\[y=\\dfrac{6a+2}{1-a}\\]</div></li><li><p class=\"facit-rubrik\">\\(y\\gt0\\) när nämnaren är positiv</p><div class=\"facit-matte\">\\[6a+2\\gt0\\]</div><div class=\"facit-matte\">\\[a\\gt-\\dfrac13\\]</div></li><li><p class=\"facit-rubrik\">Kontroll med \\(a=0\\)</p><p>Linjerna \\(y=x-2\\) och \\(y=3x-10\\) skär varandra i \\((4,2)\\), i första kvadranten.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-\\frac13\\lt a\\lt1\\)</p></div>",
     "familj": "Linje genom punkt med givet k-värde",
     "geogebra": false,
     "miniräknare": true,
@@ -56122,7 +56152,7 @@ window.BANKMA1 = [
       "procedur",
       "problemlösning"
     ],
-    "ledtrad": "<p>Bestäm skärningspunktens x- och y-koordinat i termer av \\(a\\). “I första kvadranten och inte på axlarna” betyder att båda ska vara större än 0; behandla även fallet då linjerna är parallella.</p>",
+    "ledtrad": "<p>Bestäm skärningspunktens \\(x\\)- och \\(y\\)-koordinat med hjälp av \\(a\\). Båda ska vara större än 0. Undersök också när linjerna är parallella.</p>",
     "traningsniva": 5,
     "arbetsinsats": 3,
     "spel": true,
@@ -56130,7 +56160,8 @@ window.BANKMA1 = [
     "svarFormat": "intervall",
     "familjTidigare": [
       "Bestämma linjens ekvation från punkt och k-värde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.215",
@@ -56143,7 +56174,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Linjen \\(y=5x+m\\) går genom punkten \\((2,17)\\). Bestäm \\(m\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in en punkt i \\(y=kx+m\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[17=5\\cdot2+m\\quad\\Rightarrow\\quad m=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=7\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\((2,17)\\) i \\(y=5x+m\\)</p><div class=\"facit-matte\">\\[17=5\\cdot2+m\\]</div><div class=\"facit-matte\">\\[17=10+m\\]</div><div class=\"facit-matte\">\\[m=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=7\\)</p></div>",
     "familj": "Bestämma räta linjens ekvation",
     "geogebra": false,
     "miniräknare": false,
@@ -56154,10 +56185,11 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Punkten ligger på linjen, så dess x- och y-koordinat måste uppfylla ekvationen.</p>",
+    "ledtrad": "<p>Punkten ligger på linjen, så dess \\(x\\)- och \\(y\\)-koordinat måste uppfylla ekvationen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.216",
@@ -64048,7 +64080,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Linjen \\(l\\) har riktningskoefficienten \\(k=2\\). En annan linje ska vara vinkelrät mot \\(l\\).</p><p>Bestäm den andra linjens riktningskoefficient.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Parallella linjer har samma riktningskoefficient.</p></li><li><div class=\"facit-berakning\"><p>För vinkelräta linjer gäller</p><div class=\"facit-matte\">\\[k_1k_2=-1\\].</div></div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}5\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vinkelräta linjer: \\(k_1\\cdot k_2=-1\\)</p><div class=\"facit-matte\">\\[2\\cdot k_2=-1\\]</div><div class=\"facit-matte\">\\[k_2=-\\dfrac12=-0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-0{,}5\\)</p></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -64060,10 +64092,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>För vinkelräta icke-vertikala linjer gäller \\(k_1k_2=-1\\). Vilket tal multiplicerat med 2 ger -1?</p>",
+    "ledtrad": "<p>För vinkelräta linjer gäller \\(k_1\\cdot k_2=-1\\). Vilket tal gånger 2 ger \\(-1\\)?</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.422",
@@ -64075,7 +64108,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Linjen \\(l\\) har ekvationen \\(x+2y=6\\). En annan linje ska vara vinkelrät mot \\(l\\). Bestäm den andra linjens riktningskoefficient.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv om \\(x+2y=6\\): \\(2y=-x+6\\), alltså \\(y=-0{,}5x+3\\).</p></li><li><div class=\"facit-berakning\"><p>Den givna linjen har</p><div class=\"facit-matte\">\\[k=-0{,}5\\].</div></div></li><li><p>En vinkelrät linje har då \\(k=2\\), eftersom \\((-0,5)\\cdot2=-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(y\\) ur \\(x+2y=6\\)</p><div class=\"facit-matte\">\\[2y=-x+6\\]</div><div class=\"facit-matte\">\\[y=-0{,}5x+3\\]</div></li><li><p class=\"facit-rubrik\">Vinkelräta linjer: \\(k_1\\cdot k_2=-1\\)</p><div class=\"facit-matte\">\\[-0{,}5\\cdot k_2=-1\\]</div><div class=\"facit-matte\">\\[k_2=\\dfrac{-1}{-0{,}5}=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -64091,7 +64124,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Skriv först den givna linjen på formen \\(y=kx+m\\). Använd sedan sambandet \\(k_1k_2=-1\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.423",
@@ -64103,7 +64137,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Linjen \\(l\\) har riktningskoefficienten \\(k=3\\). En annan linje ska vara parallell med \\(l\\).</p><p>Bestäm den andra linjens riktningskoefficient.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient</p><p>De lutar lika mycket, så \\(k\\) är detsamma.</p><div class=\"facit-matte\">\\[k=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=3\\)</p></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -64115,10 +64149,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Parallella linjer har samma riktningskoefficient.</p>",
+    "ledtrad": "<p>Vad har två parallella linjer gemensamt?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.424",
@@ -64130,7 +64165,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Linjen \\(l\\) har ekvationen \\(4x+y=9\\). En annan linje ska vara parallell med \\(l\\). Bestäm den andra linjens riktningskoefficient.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Skriv om den givna linjen:</p><div class=\"facit-matte\">\\[y=-4x+9\\].</div></div></li><li><p>Riktningskoefficienten är alltså \\(-4\\).</p></li><li><p>En parallell linje har samma riktningskoefficient.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lös ut \\(y\\) ur \\(4x+y=9\\)</p><div class=\"facit-matte\">\\[y=-4x+9\\]</div><p>Den givna linjen har \\(k=-4\\).</p></li><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient</p><div class=\"facit-matte\">\\[k=-4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-4\\)</p></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -64146,7 +64181,8 @@ window.BANKMA1 = [
     "ledtrad": "<p>Isolera \\(y\\) först. När linjen står på formen \\(y=kx+m\\) kan du läsa av lutningen.</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.430",
@@ -64915,7 +64951,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>En graf är en rät linje som går genom \\((0,-2)\\) och lutar så att \\(y\\) ökar med 4 när \\(x\\) ökar med 1.</p><p>Beskriv linjen med en formel och ange var den skär \\(x\\)-axeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Texten ger \\(m\\) och \\(k\\) direkt.</p></li><li><p>Skärningen med \\(x\\)-axeln sker där \\(y=0\\).</p></li><li><p><strong>Steg 1:</strong> \\(m=-2\\) och \\(k=4\\), alltså \\(y=4x-2\\).</p></li><li><p><strong>Steg 2:</strong> \\(4x-2=0\\) ger \\(x=0{,}5\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x-2\\), och linjen skär \\(x\\)-axeln i \\((0{,}5\\,,\\,0)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Punkten \\((0,-2)\\) ligger på \\(y\\)-axeln</p><div class=\"facit-matte\">\\[m=-2\\]</div></li><li><p class=\"facit-rubrik\">\\(y\\) ökar med 4 när \\(x\\) ökar med 1</p><div class=\"facit-matte\">\\[k=4\\]</div><div class=\"facit-matte\">\\[y=4x-2\\]</div></li><li><p class=\"facit-rubrik\">Skärningen med \\(x\\)-axeln: sätt \\(y=0\\)</p><div class=\"facit-matte\">\\[4x-2=0\\]</div><div class=\"facit-matte\">\\[4x=2\\]</div><div class=\"facit-matte\">\\[x=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=4x-2\\). Linjen skär \\(x\\)-axeln i \\((0{,}5;\\,0)\\).</p></div>",
     "familj": "Linje genom punkt med givet k-värde",
     "geogebra": false,
     "miniräknare": true,
@@ -64930,7 +64966,7 @@ window.BANKMA1 = [
       "begrepp",
       "procedur"
     ],
-    "ledtrad": "<p>Punkten \\((0,-2)\\) ger konstanttermen. Skärningen med x-axeln hittar du genom att sätta y=0.</p>",
+    "ledtrad": "<p>Punkten \\((0,-2)\\) ger konstanttermen. Sätt sedan \\(y=0\\) för att hitta skärningen med \\(x\\)-axeln.</p>",
     "svarFormat": [
       "uttryck",
       "numeriskt"
@@ -64945,7 +64981,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Växla mellan text, graf och andra representationer"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.448",
@@ -65225,7 +65262,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bestäm ekvationen för den linje som är parallell med \\(y=-2x+7\\) och går genom punkten \\((3,4)\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Nyckelidé:</strong> Parallella linjer har samma \\(k\\)-värde.</p></li><li><p>Bara \\(m\\) behöver bestämmas.</p></li><li><p><strong>Steg 1:</strong> \\(k=-2\\), så linjen har formen \\(y=-2x+m\\).</p></li><li><p><strong>Steg 2:</strong> Sätt in \\((3,4)\\): \\(4=-2\\cdot3+m=-6+m\\).</p></li><li><div class=\"facit-berakning\"><p><strong>Steg 3:</strong></p><div class=\"facit-matte\">\\[m=10\\].</div></div></li><li><div class=\"facit-berakning\"><p><strong>Kontroll:</strong></p><div class=\"facit-matte\">\\[-2\\cdot3+10=4\\].</div></div></li><li><p>Stämmer, och linjen har samma lutning som den givna.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x+10\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Parallella linjer har samma riktningskoefficient</p><div class=\"facit-matte\">\\[y=-2x+m\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\((3,4)\\)</p><div class=\"facit-matte\">\\[4=-2\\cdot3+m\\]</div><div class=\"facit-matte\">\\[4=-6+m\\]</div><div class=\"facit-matte\">\\[m=10\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\((3,4)\\) ligger på linjen</p><div class=\"facit-matte\">\\[-2\\cdot3+10=4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-2x+10\\)</p></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -65240,7 +65277,8 @@ window.BANKMA1 = [
     "svarFormat": "uttryck",
     "traningsniva": 2,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.457",
@@ -65253,7 +65291,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En linje \\(L\\) har ekvationen \\(y=\\frac34x-2\\).</p><p>Bestäm ekvationen för den linje som är vinkelrät mot \\(L\\) och skär \\(L\\) på \\(y\\)-axeln.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p><strong>Nyckelidé:</strong> För vinkelräta linjer gäller</p><div class=\"facit-matte\">\\[k_1k_2=-1\\].</div></div></li><li><p>Att linjerna möts på \\(y\\)-axeln betyder att de har samma \\(m\\).</p></li><li><p><strong>Steg 1:</strong> \\(L\\) skär \\(y\\)-axeln i \\((0,-2)\\), så den sökta linjen har \\(m=-2\\).</p></li><li><p><strong>Steg 2:</strong> \\(\\frac34\\cdot k_2=-1\\) ger \\(k_2=-\\frac43\\).</p></li><li><div class=\"facit-berakning\"><p><strong>Steg 3:</strong></p><div class=\"facit-matte\">\\[y=-\\frac43x-2\\].</div></div></li><li><div class=\"facit-berakning\"><p><strong>Kontroll:</strong></p><div class=\"facit-matte\">\\[\\frac34\\cdot\\left(-\\frac43\\right)=-1\\].</div></div></li><li><p>Stämmer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-\\dfrac43x-2\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(L\\) skär \\(y\\)-axeln i \\((0,-2)\\)</p><p>Den sökta linjen ska skära \\(L\\) där, så den har också \\(m=-2\\).</p></li><li><p class=\"facit-rubrik\">Vinkelräta linjer: \\(k_1\\cdot k_2=-1\\)</p><div class=\"facit-matte\">\\[\\dfrac34\\cdot k_2=-1\\]</div><div class=\"facit-matte\">\\[k_2=-\\dfrac43\\]</div></li><li><p class=\"facit-rubrik\">Sätt in \\(k\\) och \\(m\\) i \\(y=kx+m\\)</p><div class=\"facit-matte\">\\[y=-\\dfrac43x-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=-\\frac43x-2\\)</p></div>",
     "familj": "Parallella och vinkelräta linjer",
     "geogebra": false,
     "miniräknare": true,
@@ -65265,11 +65303,12 @@ window.BANKMA1 = [
       "procedur",
       "begrepp"
     ],
-    "ledtrad": "<p>Den sökta linjen ska skära \\(L\\) på y-axeln, så skärningspunkten kan läsas direkt ur \\(L\\):s \\(m\\)-värde. Bestäm därefter den vinkelräta lutningen.</p>",
+    "ledtrad": "<p>Den sökta linjen ska skära \\(L\\) på \\(y\\)-axeln, så skärningspunkten kan läsas direkt ur \\(L\\):s \\(m\\)-värde. Bestäm därefter den vinkelräta lutningen.</p>",
     "svarFormat": "uttryck",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.458",
@@ -66109,8 +66148,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rät linje går genom punkterna (1, 3) och (4, 9). Bestäm linjens k-värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{9-3}{4-1}=\\frac63=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></div>",
+    "t": "<p>En rät linje går genom punkterna \\((1,3)\\) och \\((4,9)\\). Bestäm linjens \\(k\\)-värde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\((1,3)\\) till \\((4,9)\\): \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{9-3}{4-1}=\\dfrac63=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=2\\)</p></div>",
     "familj": "Bestämma räta linjens ekvation",
     "geogebra": false,
     "miniräknare": false,
@@ -66122,10 +66161,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur mycket ändras y och hur mycket ändras x mellan punkterna?</p>",
+    "ledtrad": "<p>Hur mycket ökar \\(y\\) från \\((1,3)\\) till \\((4,9)\\), och hur mycket ökar \\(x\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.481",
@@ -66137,8 +66177,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rät linje går genom punkterna (−2, 5) och (2, −3). Bestäm linjens k-värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{-3-5}{2-(-2)}=\\frac{-8}{4}=-2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\)</p></div>",
+    "t": "<p>En rät linje går genom punkterna \\((-2,5)\\) och \\((2,-3)\\). Bestäm linjens \\(k\\)-värde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\((-2,5)\\) till \\((2,-3)\\): \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{-3-5}{2-(-2)}=\\dfrac{-8}{4}=-2\\]</div><p>Linjen lutar nedåt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=-2\\)</p></div>",
     "familj": "Bestämma räta linjens ekvation",
     "geogebra": false,
     "miniräknare": false,
@@ -66150,10 +66190,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur mycket ändras y och hur mycket ändras x mellan punkterna?</p>",
+    "ledtrad": "<p>\\(y\\) minskar mellan punkterna. Vilket tecken får \\(k\\)?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.482",
@@ -66165,8 +66206,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rät linje går genom punkterna (0, −1) och (6, 2). Bestäm linjens k-värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Riktningskoefficienten: \\(k=\\frac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\frac{2-(-1)}{6-0}=\\frac36=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5\\)</p></div>",
+    "t": "<p>En rät linje går genom punkterna \\((0,-1)\\) och \\((6,2)\\). Bestäm linjens \\(k\\)-värde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Från \\((0,-1)\\) till \\((6,2)\\): \\(k=\\dfrac{y_2-y_1}{x_2-x_1}\\)</p><div class=\"facit-matte\">\\[k=\\dfrac{2-(-1)}{6-0}=\\dfrac36=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=0{,}5\\)</p></div>",
     "familj": "Bestämma räta linjens ekvation",
     "geogebra": false,
     "miniräknare": false,
@@ -66178,10 +66219,11 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Hur mycket ändras y och hur mycket ändras x mellan punkterna?</p>",
+    "ledtrad": "<p>Tänk på att \\(2-(-1)=3\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.483",
@@ -66193,8 +66235,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rät linje har k-värdet 3 och går genom punkten (2, 5). Bestäm linjens m-värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in en punkt i \\(y=kx+m\\) och lös ut \\(m\\)</p><div class=\"facit-matte\">\\[5=3\\cdot2+m\\quad\\Rightarrow\\quad m=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=-1\\)</p></div>",
+    "t": "<p>En rät linje har \\(k\\)-värdet 3 och går genom punkten \\((2,5)\\). Bestäm linjens \\(m\\)-värde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\((2,5)\\) i \\(y=3x+m\\)</p><div class=\"facit-matte\">\\[5=3\\cdot2+m\\]</div><div class=\"facit-matte\">\\[5=6+m\\]</div><div class=\"facit-matte\">\\[m=-1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=-1\\)</p></div>",
     "familj": "Linje genom punkt med givet k-värde",
     "geogebra": false,
     "miniräknare": false,
@@ -66206,13 +66248,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in punktens koordinater och det kända k-värdet i y = kx + m.</p>",
+    "ledtrad": "<p>Sätt in \\(k=3\\), \\(x=2\\) och \\(y=5\\) i \\(y=kx+m\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma linjens ekvation från punkt och k-värde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.484",
@@ -66224,8 +66267,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rät linje har k-värdet −2 och går genom punkten (1, 4). Bestäm linjens m-värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt in punkten i \\(y=-2x+m\\): \\(4=-2\\cdot1+m\\).</p></li><li><p>\\(4=-2+m\\), alltså \\(m=6\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(m=6\\)</strong></p></div></div>",
+    "t": "<p>En rät linje har \\(k\\)-värdet −2 och går genom punkten \\((1,4)\\). Bestäm linjens \\(m\\)-värde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\((1,4)\\) i \\(y=-2x+m\\)</p><div class=\"facit-matte\">\\[4=-2\\cdot1+m\\]</div><div class=\"facit-matte\">\\[4=-2+m\\]</div><div class=\"facit-matte\">\\[m=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=6\\)</p></div>",
     "familj": "Linje genom punkt med givet k-värde",
     "geogebra": false,
     "miniräknare": false,
@@ -66237,13 +66280,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in punktens koordinater och det kända k-värdet i y = kx + m.</p>",
+    "ledtrad": "<p>Vad blir \\(-2\\cdot1\\)? Lös sedan ut \\(m\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma linjens ekvation från punkt och k-värde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.485",
@@ -66255,8 +66299,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En rät linje har k-värdet 0,5 och går genom punkten (4, 1). Bestäm linjens m-värde.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt in punkten i \\(y=0{,}5x+m\\): \\(1=0{,}5\\cdot4+m\\).</p></li><li><p>\\(1=2+m\\), alltså \\(m=-1\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>\\(m=-1\\)</strong></p></div></div>",
+    "t": "<p>En rät linje har \\(k\\)-värdet 0,5 och går genom punkten \\((4,1)\\). Bestäm linjens \\(m\\)-värde.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\((4,1)\\) i \\(y=0{,}5x+m\\)</p><div class=\"facit-matte\">\\[1=0{,}5\\cdot4+m\\]</div><div class=\"facit-matte\">\\[1=2+m\\]</div><div class=\"facit-matte\">\\[m=-1\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\((4,1)\\) ligger på \\(y=0{,}5x-1\\)</p><div class=\"facit-matte\">\\[0{,}5\\cdot4-1=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(m=-1\\)</p></div>",
     "familj": "Linje genom punkt med givet k-värde",
     "geogebra": false,
     "miniräknare": false,
@@ -66268,13 +66312,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Sätt in punktens koordinater och det kända k-värdet i y = kx + m.</p>",
+    "ledtrad": "<p>Vad blir \\(0{,}5\\cdot4\\)? Vilket \\(m\\) gör då att \\(y\\) blir 1?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Bestämma linjens ekvation från punkt och k-värde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.486",

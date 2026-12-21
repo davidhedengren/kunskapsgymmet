@@ -26221,7 +26221,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(12x^2+18x\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\qquad 18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6x\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{2}}{6x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{18x}{6x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6x\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{2}+18x=6x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6x(2x+3)=12x^{2}+18x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x(2x+3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6x\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{2}}{6x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{18x}{6x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6x\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{2}+18x=6x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6x\\)</p><div class=\"facit-matte\">\\[6x(2x+3)=12x^{2}+18x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x(2x+3)\\)</p></div>",
     "ledtrad": "<p>Undersök talfaktorer och bokstavsfaktorer var för sig.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -26237,7 +26237,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.04",
@@ -27158,7 +27159,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(27x^3+18x^2\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 27 och 18 är 9</p><div class=\"facit-matte\">\\[27=9\\cdot 3\\qquad 18=9\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(9x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{27x^{3}}{9x^{2}}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{18x^{2}}{9x^{2}}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(9x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[27x^{3}+18x^{2}=9x^{2}(3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(9x^{2}\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[9x^{2}(3x+2)=27x^{3}+18x^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9x^{2}(3x+2)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 27 och 18 är 9</p><div class=\"facit-matte\">\\[27=9\\cdot 3\\]</div><div class=\"facit-matte\">\\[18=9\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(9x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{27x^{3}}{9x^{2}}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{18x^{2}}{9x^{2}}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(9x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[27x^{3}+18x^{2}=9x^{2}(3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(9x^{2}\\)</p><div class=\"facit-matte\">\\[9x^{2}(3x+2)=27x^{3}+18x^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9x^{2}(3x+2)\\)</p></div>",
     "ledtrad": "<p>Vilken är den lägsta x-potensen i termerna?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27174,7 +27175,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.25",
@@ -27190,7 +27192,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(8x+32\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 32 är 8</p><div class=\"facit-matte\">\\[8=8\\cdot 1\\qquad 32=8\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8\\)</p><div class=\"facit-matte\">\\[\\frac{8x}{8}=x\\]</div><div class=\"facit-matte\">\\[\\frac{32}{8}=4\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8\\) gånger parentesen</p><div class=\"facit-matte\">\\[8x+32=8(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[8(x+4)=8x+32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8(x+4)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 32 är 8</p><div class=\"facit-matte\">\\[8=8\\cdot 1\\]</div><div class=\"facit-matte\">\\[32=8\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8\\)</p><div class=\"facit-matte\">\\[\\frac{8x}{8}=x\\]</div><div class=\"facit-matte\">\\[\\frac{32}{8}=4\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8\\) gånger parentesen</p><div class=\"facit-matte\">\\[8x+32=8(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8\\)</p><div class=\"facit-matte\">\\[8(x+4)=8x+32\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8(x+4)\\)</p></div>",
     "ledtrad": "<p>Vilket heltal delar både 8 och 32?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27206,7 +27208,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.26",
@@ -27221,7 +27224,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Antag att x &gt; −4. Rektangeln har arean \\(6x+24\\) cm² och ena sidan är 6 cm. Skriv ett förenklat uttryck för den andra sidan.</p><span class=\"fig smal\"><svg width=\"370\" height=\"185\" viewBox=\"0 0 370 185\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\">\n<rect x=\"1\" y=\"1\" width=\"368\" height=\"183\" rx=\"10\" fill=\"#fff\" stroke=\"#E4E3E6\"/>\n\n<rect x=\"86\" y=\"48\" width=\"190\" height=\"92\" fill=\"#F4F5F7\" stroke=\"#2B2527\" stroke-width=\"2\"/>\n<text x=\"181\" y=\"38\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14\" fill=\"#2B2527\">?</text>\n<text x=\"291\" y=\"98\" font-family=\"IBM Plex Mono,monospace\" font-size=\"14\" fill=\"#2B2527\">6</text>\n<text x=\"181\" y=\"99\" text-anchor=\"middle\" font-family=\"IBM Plex Mono,monospace\" font-size=\"13\" fill=\"#B43123\">area = 6x + 24</text>\n\n</svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[6 x+24=6 \\left(x+4\\right)\\]</div></div></li><li><p>Arean är ena sidan gånger den andra, så den andra sidan är x + 4 cm.</p></li><li><p>För en rektangel med positiva sidor behövs x &gt; −4.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 6 ur arean: \\(24=6\\cdot4\\)</p><div class=\"facit-matte\">\\[6x+24=6(x+4)\\]</div></li><li><p class=\"facit-rubrik\">Arean är ena sidan gånger den andra</p><p>Den ena sidan är 6 cm, så den andra är \\(x+4\\) cm. Den är positiv när \\(x\\gt-4\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+4\\) cm</p></div>",
     "ledtrad": "<p>Vilket uttryck multiplicerat med 6 ger den angivna arean?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27239,7 +27242,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.27",
@@ -27255,7 +27259,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut 3x ur 12x² − 9x.</p>",
     "kgInstruktion": "Skriv bara det som står i parentesen.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">12x² = 3x · 4x och</p><div class=\"facit-matte\">\\[-9 x=3 x\\cdot \\left(-3\\right)\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Därför är</p><div class=\"facit-matte\">\\[12 x^{2}-9 x=3 x \\left(4 x-3\\right)\\]</div></div></li><li><p>Innehållet är 4x − 3.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dividera varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[\\frac{12x^2}{3x}=4x\\]</div><div class=\"facit-matte\">\\[\\frac{-9x}{3x}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv som produkt och kontrollera</p><div class=\"facit-matte\">\\[12x^2-9x=3x(4x-3)\\]</div><p>I parentesen står \\(4x-3\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x-3\\)</p></div>",
     "ledtrad": "<p>Vilka två termer ger rätt produkter när de multipliceras med 3x?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27272,7 +27276,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.28",
@@ -27287,7 +27292,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>Uttrycken är \\(A=30x^2-45x\\) och \\(B=20x^2-30x\\).</p>\n<p>a) Faktorisera båda så långt som möjligt.<br>b) Visa med de faktoriserade formerna att kvoten \\(A/B\\) är konstant där den är definierad.<br>c) Ange för vilka \\(x\\) kvoten \\(A/B\\) inte är definierad.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">A = 15x(2x − 3) och</p><div class=\"facit-matte\">\\[B=10 x \\left(2 x-3\\right)\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">När nämnaren inte är noll kan de gemensamma faktorerna förkortas, så</p><div class=\"facit-matte\">\\[\\frac{A}{B}=\\frac{15}{10}=\\frac{3}{2}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Nämnaren är noll för x = 0 och</p><div class=\"facit-matte\">\\[x=\\frac{3}{2}\\]</div></div></li><li><p>Kvoten är alltså konstant för alla övriga reella x, men saknar värde i dessa två punkter.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(15x\\) ur \\(A\\) och \\(10x\\) ur \\(B\\)</p><div class=\"facit-matte\">\\[A=15x(2x-3)\\]</div><div class=\"facit-matte\">\\[B=10x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Förkorta med de gemensamma faktorerna \\(5x\\) och \\((2x-3)\\)</p><div class=\"facit-matte\">\\[\\frac AB=\\frac{15x(2x-3)}{10x(2x-3)}=\\frac32\\]</div></li><li><p class=\"facit-rubrik\">Kvoten är inte definierad där nämnaren är noll</p><div class=\"facit-matte\">\\[10x(2x-3)=0\\]</div><div class=\"facit-matte\">\\[x=0\\ \\text{eller}\\ x=\\frac32\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) \\(A=15x(2x-3)\\), \\(B=10x(2x-3)\\) b) \\(\\frac AB=\\frac32\\) c) \\(x=0\\) och \\(x=\\frac32\\)</p></div>",
     "ledtrad": "<p>Vilka faktorer är gemensamma, och när är nämnaren noll?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -27305,7 +27310,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.29",
@@ -27321,7 +27327,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(20a^2-15a\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 20 och 15 är 5</p><div class=\"facit-matte\">\\[20=5\\cdot 4\\qquad 15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5a\\)</p><div class=\"facit-matte\">\\[\\frac{20a^{2}}{5a}=4a\\]</div><div class=\"facit-matte\">\\[\\frac{-15a}{5a}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5a\\) gånger parentesen</p><div class=\"facit-matte\">\\[20a^{2}-15a=5a(4a-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5a\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5a(4a-3)=20a^{2}-15a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5a(4a-3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 20 och 15 är 5</p><div class=\"facit-matte\">\\[20=5\\cdot 4\\]</div><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5a\\)</p><div class=\"facit-matte\">\\[\\frac{20a^{2}}{5a}=4a\\]</div><div class=\"facit-matte\">\\[\\frac{-15a}{5a}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5a\\) gånger parentesen</p><div class=\"facit-matte\">\\[20a^{2}-15a=5a(4a-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5a\\)</p><div class=\"facit-matte\">\\[5a(4a-3)=20a^{2}-15a\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5a(4a-3)\\)</p></div>",
     "ledtrad": "<p>Vilken faktor finns i båda termerna?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27337,7 +27343,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.30",
@@ -27353,7 +27360,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(12a^2b+18ab^2\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\qquad 18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6ab\\)</p><div class=\"facit-matte\">\\[\\frac{12a^{2}b}{6ab}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{18ab^{2}}{6ab}=3b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[12a^{2}b+18ab^{2}=6ab(2a+3b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6ab\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6ab(2a+3b)=12a^{2}b+18ab^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6ab(2a+3b)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6ab\\)</p><div class=\"facit-matte\">\\[\\frac{12a^{2}b}{6ab}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{18ab^{2}}{6ab}=3b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[12a^{2}b+18ab^{2}=6ab(2a+3b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6ab\\)</p><div class=\"facit-matte\">\\[6ab(2a+3b)=12a^{2}b+18ab^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6ab(2a+3b)\\)</p></div>",
     "ledtrad": "<p>Hur många a och b finns minst i varje term?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -27370,7 +27377,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.31",
@@ -27386,7 +27394,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(18x+24\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 18 och 24 är 6</p><div class=\"facit-matte\">\\[18=6\\cdot 3\\qquad 24=6\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{18x}{6}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{24}{6}=4\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[18x+24=6(3x+4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6(3x+4)=18x+24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(3x+4)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 18 och 24 är 6</p><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div><div class=\"facit-matte\">\\[24=6\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{18x}{6}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{24}{6}=4\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[18x+24=6(3x+4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\)</p><div class=\"facit-matte\">\\[6(3x+4)=18x+24\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(3x+4)\\)</p></div>",
     "ledtrad": "<p>Kan x vara en gemensam faktor när ena termen är konstant?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -27402,7 +27410,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.32",
@@ -29460,7 +29469,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>I likheten \\(18x^2+6x=6x(3x+1)\\), vad är den utbrutna faktorn?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(6x\\). Faktorn utanför parentesen är 6x. Både taldelen 6 och bokstaven x har brutits ut.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Den utbrutna faktorn står framför parentesen</p><div class=\"facit-matte\">\\[6x(3x+1)\\]</div><p>Både talet 6 och bokstaven \\(x\\) har brutits ut.</p></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in</p><div class=\"facit-matte\">\\[6x\\cdot3x+6x\\cdot1=18x^2+6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x\\)</p></div>",
     "ledtrad": "<p>Leta efter faktorn som multiplicerar hela parentesen.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -29477,7 +29486,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "\\(x\\)", "ratt": false, "kommentar": "Även 6 går att bryta ut ur båda termerna."}, {"txt": "\\(6\\)", "ratt": false, "kommentar": "Även x går att bryta ut ur båda termerna."}, {"txt": "\\(6x\\)", "ratt": true}, {"txt": "\\(3x+1\\)", "ratt": false, "kommentar": "3x + 1 är det som står kvar i parentesen, inte faktorn som brutits ut."}]
+    "alternativ": [
+      {
+        "txt": "\\(x\\)",
+        "ratt": false,
+        "kommentar": "Även 6 går att bryta ut ur båda termerna."
+      },
+      {
+        "txt": "\\(6\\)",
+        "ratt": false,
+        "kommentar": "Även x går att bryta ut ur båda termerna."
+      },
+      {
+        "txt": "\\(6x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(3x+1\\)",
+        "ratt": false,
+        "kommentar": "3x + 1 är det som står kvar i parentesen, inte faktorn som brutits ut."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.89",
@@ -29492,7 +29522,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Leila skriver</p><p>\\(24x^2y+18xy^2=6xy(4x+3y).\\)</p><p>Är faktoriseringen rätt, och är uttrycket faktoriserat så långt som möjligt? Motivera ditt svar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplikation ger 6xy · 4x = 24x²y och 6xy · 3y = 18xy², så likheten är korrekt.</p></li><li><p>Koefficienterna 4 och 3 har ingen gemensam heltalsfaktor större än 1, och termerna 4x och 3y har ingen gemensam variabel.</p></li><li><p>Alltså går ingen ytterligare gemensam monomfaktor att bryta ut.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in \\(6xy\\)</p><div class=\"facit-matte\">\\[6xy\\cdot4x=24x^2y\\]</div><div class=\"facit-matte\">\\[6xy\\cdot3y=18xy^2\\]</div><p>Likheten stämmer.</p></li><li><p class=\"facit-rubrik\">Finns det någon gemensam faktor kvar i parentesen?</p><p>4 och 3 har ingen gemensam faktor större än 1, och \\(4x\\) och \\(3y\\) har ingen gemensam bokstav. Uttrycket är faktoriserat så långt som möjligt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja, faktoriseringen är rätt och kan inte drivas längre.</p></div>",
     "ledtrad": "<p>Kontrollera både produkterna och vilka faktorer som finns kvar i parentesen.</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -29510,7 +29540,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.90",
@@ -29526,7 +29557,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(-12x+18\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\qquad 18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{-12x}{6}=-2x\\]</div><div class=\"facit-matte\">\\[\\frac{18}{6}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[-12x+18=6(-2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6(-2x+3)=-12x+18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(-2x+3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{-12x}{6}=-2x\\]</div><div class=\"facit-matte\">\\[\\frac{18}{6}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[-12x+18=6(-2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\)</p><div class=\"facit-matte\">\\[6(-2x+3)=-12x+18\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(-2x+3)\\)</p></div>",
     "ledtrad": "<p>Vilka tecken ska finnas kvar om faktorn är positiv?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -29542,7 +29573,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.91",
@@ -29557,7 +29589,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>En rektangel har arean 15x + 25 cm² och ena sidan 5 cm. Bestäm ett förenklat uttryck för omkretsen när x &gt; 0.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Andra sidan är</p><div class=\"facit-matte\">\\[\\frac{\\left(15 x+25\\right)}{5}=3 x+5\\, \\mathrm{cm}\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Omkretsen är</p><div class=\"facit-matte\">\\[2\\cdot 5+2 \\left(3 x+5\\right)=6 x+20\\, \\mathrm{cm}\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 5 ur arean: den andra sidan är det som står i parentesen</p><div class=\"facit-matte\">\\[15x+25=5(3x+5)\\]</div><p>Den andra sidan är \\(3x+5\\) cm.</p></li><li><p class=\"facit-rubrik\">Omkretsen är två gånger varje sida</p><div class=\"facit-matte\">\\[2\\cdot5+2(3x+5)\\]</div><div class=\"facit-matte\">\\[=10+6x+10=6x+20\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x+20\\) cm</p></div>",
     "ledtrad": "<p>Hur kan arean hjälpa dig att hitta den saknade sidan?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -29575,7 +29607,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.92",
@@ -29590,7 +29623,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Uttrycket 18x + 24 kan skrivas som d(ax + b), där d är ett positivt heltal och a och b ska vara heltal. Identiteten ska gälla för alla reella x. Hur många olika värden på d är möjliga?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>d måste dela både 18 och 24.</p></li><li><p>Gemensamma positiva delare är 1, 2, 3 och 6.</p></li><li><p>Alltså finns 4 möjliga d.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">För d = 6 blir exempelvis a = 3 och</p><div class=\"facit-matte\">\\[b=4\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">\\(d\\) måste dela både 18 och 24</p><p>Delare till 18: 1, 2, 3, 6, 9, 18. Delare till 24: 1, 2, 3, 4, 6, 8, 12, 24.</p></li><li><p class=\"facit-rubrik\">Gemensamma delare</p><p>1, 2, 3 och 6. Till exempel ger \\(d=6\\) uttrycket \\(6(3x+4)\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "ledtrad": "<p>Vilket villkor måste d uppfylla för båda koefficienterna?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -29608,7 +29641,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.93",
@@ -29623,7 +29657,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>Visa att uttrycket</p><p>\\(n^3+3n^2+2n\\)</p>\n<p>är delbart med 6 för varje heltal \\(n\\).</p>\n<p>Du ska först faktorisera uttrycket och därefter motivera delbarheten utan att testa enskilda värden.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Bryt ut n:</p><div class=\"facit-matte\">\\[n^{3}+3 n^{2}+2 n=n \\left(n^{2}+3 n+2\\right)=n \\left(n+1\\right) \\left(n+2\\right)\\]</div></div></li><li><p>Bland tre följande heltal är minst ett jämnt och ett delbart med 3.</p></li><li><p>Produkten är därför delbar med både 2 och 3 och därmed med 6.</p></li><li><p>Resonemanget gäller även negativa n; om produkten är noll är den också delbar med 6.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Förklarar du varför faktorerna alltid ger både en faktor 2 och en faktor 3, även för negativa heltal?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(n\\)</p><div class=\"facit-matte\">\\[n^3+3n^2+2n=n(n^2+3n+2)\\]</div></li><li><p class=\"facit-rubrik\">Faktorisera parentesen: \\(1\\cdot2=2\\) och \\(1+2=3\\)</p><div class=\"facit-matte\">\\[n(n+1)(n+2)\\]</div></li><li><p class=\"facit-rubrik\">Tre heltal i följd</p><p>Bland tre tal som följer efter varandra är minst ett jämnt och precis ett delbart med 3. Produkten är därför delbar med både 2 och 3, alltså med 6. Det gäller även för negativa tal och noll.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n(n+1)(n+2)\\) är en produkt av tre heltal i följd och därför delbar med 6.</p></div>",
     "ledtrad": "<p>Kan faktorerna beskriva tal som följer efter varandra?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -29641,7 +29675,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.94",
@@ -29657,7 +29692,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(14x-35\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 14 och 35 är 7</p><div class=\"facit-matte\">\\[14=7\\cdot 2\\qquad 35=7\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7\\)</p><div class=\"facit-matte\">\\[\\frac{14x}{7}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-35}{7}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7\\) gånger parentesen</p><div class=\"facit-matte\">\\[14x-35=7(2x-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[7(2x-5)=14x-35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7(2x-5)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 14 och 35 är 7</p><div class=\"facit-matte\">\\[14=7\\cdot 2\\]</div><div class=\"facit-matte\">\\[35=7\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7\\)</p><div class=\"facit-matte\">\\[\\frac{14x}{7}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-35}{7}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7\\) gånger parentesen</p><div class=\"facit-matte\">\\[14x-35=7(2x-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7\\)</p><div class=\"facit-matte\">\\[7(2x-5)=14x-35\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7(2x-5)\\)</p></div>",
     "ledtrad": "<p>Kontrollera även konstantens tecken.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -29673,7 +29708,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.95",
@@ -29688,7 +29724,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>Bestäm alla heltal \\(n\\) som samtidigt uppfyller följande två villkor:</p>\n<p>• \\(12n+18\\) är delbart med 30.<br>• \\(14n+7\\) är delbart med 21.</p>\n<p>Använd faktorisering och skriv svaret som en generell formel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första villkoret: 12n + 18 = 6(2n + 3), så 2n + 3 ska vara delbart med 5.</p></li><li><p>Eftersom 2n + 3 = 2(n − 1) + 5 och 2 saknar gemensam faktor med 5 innebär detta att n − 1 är delbart med 5.</p></li><li><p>Andra villkoret: 14n + 7 = 7(2n + 1), så 2n + 1 = 2(n − 1) + 3 ska vara delbart med 3.</p></li><li><p>Då är n − 1 delbart med 3.</p></li><li><p>Båda gäller precis när n − 1 är delbart med 15.</p></li></ol><p class=\"facit-svar\">Svaret är n = 15k + 1, där k är ett valfritt heltal.</p><ol class=\"facit-steglista\" role=\"list\"><li><p>Insättning ger 30(6k + 1) respektive 21(10k + 1), så alla dessa n fungerar.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Har du både visat att alla dina n fungerar och att inga andra heltal kan uppfylla båda villkoren?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Första villkoret: bryt ut 6</p><div class=\"facit-matte\">\\[12n+18=6(2n+3)\\]</div><p>Produkten är delbar med 30 när \\(2n+3\\) är delbart med 5. Eftersom \\(2n+3=2(n-1)+5\\) gäller det när \\(n-1\\) är delbart med 5.</p></li><li><p class=\"facit-rubrik\">Andra villkoret: bryt ut 7</p><div class=\"facit-matte\">\\[14n+7=7(2n+1)\\]</div><p>Produkten är delbar med 21 när \\(2n+1=2(n-1)+3\\) är delbart med 3, alltså när \\(n-1\\) är delbart med 3.</p></li><li><p class=\"facit-rubrik\">Båda villkoren: \\(n-1\\) delbart med 15</p><div class=\"facit-matte\">\\[n=15k+1,\\ k\\ \\text{heltal}\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><div class=\"facit-matte\">\\[12(15k+1)+18=30(6k+1)\\]</div><div class=\"facit-matte\">\\[14(15k+1)+7=21(10k+1)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=15k+1\\), där \\(k\\) är ett heltal.</p></div>",
     "ledtrad": "<p>Bryt först ut de gemensamma talfaktorerna. Vilka delbarhetsvillkor återstår?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -29706,7 +29742,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.96",
@@ -29721,7 +29758,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>I vilket alternativ är uttrycket \\(16x^2+12x\\) korrekt faktoriserat så långt som möjligt?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Alla tre uttrycken utvecklas till 16x² + 12x.</p></li><li><p>Endast formen 4x(4x + 3) har både den största heltalsfaktorn 4 och den gemensamma variabeln x utbrutna.</p></li><li><p>Där återstår 4x + 3, som saknar gemensam faktor.</p></li></ol><p class=\"facit-svar\">Svar: \\(4x(4x+3)\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn: 4 och \\(x\\)</p><div class=\"facit-matte\">\\[16x^2+12x=4x(4x+3)\\]</div></li><li><p class=\"facit-rubrik\">Ingen gemensam faktor kvar i \\(4x+3\\)</p><p>De andra alternativen ger också rätt produkt, men har en gemensam faktor kvar i parentesen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x(4x+3)\\)</p></div>",
     "ledtrad": "<p>Är likheten korrekt, och finns det dessutom någon gemensam faktor kvar i parentesen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -29739,7 +29776,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "\\(4x(4x+3)\\)", "ratt": true}, {"txt": "\\(4(4x^2+3x)\\)", "ratt": false, "kommentar": "Även x går att bryta ut ur 4x² + 3x."}, {"txt": "\\(x(16x+12)\\)", "ratt": false, "kommentar": "Även 4 går att bryta ut ur 16x + 12."}]
+    "alternativ": [
+      {
+        "txt": "\\(4x(4x+3)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(4(4x^2+3x)\\)",
+        "ratt": false,
+        "kommentar": "Även x går att bryta ut ur 4x² + 3x."
+      },
+      {
+        "txt": "\\(x(16x+12)\\)",
+        "ratt": false,
+        "kommentar": "Även 4 går att bryta ut ur 16x + 12."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.97",
@@ -31984,7 +32037,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Vilken beräkning visar att 3x(3x + 2) är lika med 9x² + 6x för alla x?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(3x(3x+2)=3x\\cdot3x+3x\\cdot2=9x^2+6x\\). Distributiva lagen gör att 3x multipliceras med båda termerna. Produkten x · x ger x².</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera \\(3x\\) med båda termerna</p><div class=\"facit-matte\">\\[3x\\cdot3x+3x\\cdot2\\]</div></li><li><p class=\"facit-rubrik\">\\(x\\cdot x=x^2\\)</p><div class=\"facit-matte\">\\[9x^2+6x\\]</div><p>Beräkningen gäller för alla \\(x\\), inte bara för ett prövat värde.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(3x+2)=3x\\cdot3x+3x\\cdot2=9x^2+6x\\)</p></div>",
     "ledtrad": "<p>Vilken regel ska fungera oavsett vilket tal x står för?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -32002,7 +32055,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "\\(3x(3x+2)=3x\\cdot3x+2=9x^2+2\\)", "ratt": false, "kommentar": "Även 2 ska multipliceras med 3x."}, {"txt": "\\(3x(3x+2)=3x\\cdot3x+3x\\cdot2=9x^2+6x\\)", "ratt": true}, {"txt": "\\(3x(3x+2)=3x+3x+2=6x+2\\)", "ratt": false, "kommentar": "3x ska multipliceras med parentesen, inte adderas."}, {"txt": "\\(3x(3x+2)=3x\\cdot3+3x\\cdot2=15x\\)", "ratt": false, "kommentar": "3x · 3x = 9x², och 9x² och 6x kan inte läggas ihop."}]
+    "alternativ": [
+      {
+        "txt": "\\(3x(3x+2)=3x\\cdot3x+2=9x^2+2\\)",
+        "ratt": false,
+        "kommentar": "Även 2 ska multipliceras med 3x."
+      },
+      {
+        "txt": "\\(3x(3x+2)=3x\\cdot3x+3x\\cdot2=9x^2+6x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(3x(3x+2)=3x+3x+2=6x+2\\)",
+        "ratt": false,
+        "kommentar": "3x ska multipliceras med parentesen, inte adderas."
+      },
+      {
+        "txt": "\\(3x(3x+2)=3x\\cdot3+3x\\cdot2=15x\\)",
+        "ratt": false,
+        "kommentar": "3x · 3x = 9x², och 9x² och 6x kan inte läggas ihop."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.158",
@@ -32017,7 +32091,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Vilket alternativ är en korrekt faktorisering av \\(6x+18\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">6x = 6 · x och 18 = 6 · 3, så</p><div class=\"facit-matte\">\\[6 x+18=6 \\left(x+3\\right)\\]</div></div></li></ol><p class=\"facit-svar\">Svar: \\(6(x+3)\\).</p><ol class=\"facit-steglista\" role=\"list\"><li><p>De andra uttrycken ger 6x + 54 respektive 6x + 108.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna innehåller 6: \\(18=6\\cdot3\\)</p><div class=\"facit-matte\">\\[6x+18=6(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera alternativen genom att multiplicera in</p><p>De andra alternativen ger \\(6x+54\\) och \\(6x+108\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(x+3)\\)</p></div>",
     "ledtrad": "<p>Multiplicera tillbaka varje alternativ och jämför konstanten.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -32035,7 +32109,23 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "\\(6(x+3)\\)", "ratt": true}, {"txt": "\\(3(2x+18)\\)", "ratt": false, "kommentar": "3 · 18 = 54, inte 18."}, {"txt": "\\(6(x+18)\\)", "ratt": false, "kommentar": "6 · 18 = 108, inte 18."}]
+    "alternativ": [
+      {
+        "txt": "\\(6(x+3)\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(3(2x+18)\\)",
+        "ratt": false,
+        "kommentar": "3 · 18 = 54, inte 18."
+      },
+      {
+        "txt": "\\(6(x+18)\\)",
+        "ratt": false,
+        "kommentar": "6 · 18 = 108, inte 18."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.159",
@@ -32050,7 +32140,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Sam skriver 12x + 8 = 4(3x + 8). Vilken förklaring rättar felet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Åttan ska delas med 4, så parentesen blir 3x + 2. Utbrytning måste ge tillbaka båda ursprungstermerna: 4 · 2 = 8. Därför är rätt faktorisering 4(3x + 2).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in för att hitta felet</p><div class=\"facit-matte\">\\[4(3x+8)=12x+32\\]</div></li><li><p class=\"facit-rubrik\">Konstanten ska delas med 4: \\(8\\div4=2\\)</p><div class=\"facit-matte\">\\[12x+8=4(3x+2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Åttan ska delas med 4, så parentesen blir 3x + 2.</p></div>",
     "ledtrad": "<p>Vad blir konstanten när Sams parentes multipliceras med 4?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -32068,7 +32158,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "Åttan ska stå kvar, så parentesen blir 3x + 8.", "ratt": false, "kommentar": "4 · 8 = 32, så parentesen ger inte 8."}, {"txt": "Åttan ska multipliceras med 4, så parentesen blir 3x + 32.", "ratt": false, "kommentar": "Då blir det 4 · 32 = 128."}, {"txt": "Fyran ska dras från åttan, så parentesen blir 3x + 4.", "ratt": false, "kommentar": "Faktorn ska delas ut, inte dras bort."}, {"txt": "Åttan ska delas med 4, så parentesen blir 3x + 2.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Åttan ska stå kvar, så parentesen blir 3x + 8.",
+        "ratt": false,
+        "kommentar": "4 · 8 = 32, så parentesen ger inte 8."
+      },
+      {
+        "txt": "Åttan ska multipliceras med 4, så parentesen blir 3x + 32.",
+        "ratt": false,
+        "kommentar": "Då blir det 4 · 32 = 128."
+      },
+      {
+        "txt": "Fyran ska dras från åttan, så parentesen blir 3x + 4.",
+        "ratt": false,
+        "kommentar": "Faktorn ska delas ut, inte dras bort."
+      },
+      {
+        "txt": "Åttan ska delas med 4, så parentesen blir 3x + 2.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.160",
@@ -32084,7 +32195,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(-21x-14\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 21 och 14 är 7</p><div class=\"facit-matte\">\\[21=7\\cdot 3\\qquad 14=7\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7\\)</p><div class=\"facit-matte\">\\[\\frac{-21x}{7}=-3x\\]</div><div class=\"facit-matte\">\\[\\frac{-14}{7}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7\\) gånger parentesen</p><div class=\"facit-matte\">\\[-21x-14=7(-3x-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[7(-3x-2)=-21x-14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7(-3x-2)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 21 och 14 är 7</p><div class=\"facit-matte\">\\[21=7\\cdot 3\\]</div><div class=\"facit-matte\">\\[14=7\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7\\)</p><div class=\"facit-matte\">\\[\\frac{-21x}{7}=-3x\\]</div><div class=\"facit-matte\">\\[\\frac{-14}{7}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7\\) gånger parentesen</p><div class=\"facit-matte\">\\[-21x-14=7(-3x-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7\\)</p><div class=\"facit-matte\">\\[7(-3x-2)=-21x-14\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7(-3x-2)\\)</p></div>",
     "ledtrad": "<p>Vilka tal återstår efter att båda koefficienterna delats med 7?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -32100,7 +32211,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.161",
@@ -32115,7 +32227,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>En rektangel har arean 18x + 30 cm², där x &gt; 0. Ena sidan ska vara d cm, där d är ett heltal större än 1. Den andra ska kunna skrivas ax + b cm med heltalskoefficienter a och b, och uttrycket ska fungera för alla x &gt; 0. Bestäm alla möjliga d och tillhörande siduttryck. Visa att det inte finns fler.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför areans koefficienter</p><p>Om sidorna är d cm och \\(ax+b\\) cm, ska följande gälla för alla positiva x:</p><div class=\"facit-matte\">\\[d(ax+b)=18x+30.\\]</div><div class=\"facit-matte\">\\[da=18,\\qquad db=30.\\]</div></li><li><p class=\"facit-rubrik\">Använd kravet på heltalskoefficienter</p><p>Eftersom a och b ska vara heltal måste d dela både 18 och 30. De gemensamma positiva delarna är 1, 2, 3 och 6. Kravet d &gt; 1 utesluter 1.</p></li><li><p class=\"facit-rubrik\">Ange alla sidpar</p><div class=\"facit-matte\">\\[18x+30=2(9x+15)=3(6x+10)=6(3x+5).\\]</div><p>Sidparen i cm är därför 2 och \\(9x+15\\), 3 och \\(6x+10\\), samt 6 och \\(3x+5\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera positivitet och fullständighet</p><p>Alla dessa sidlängder är positiva för x &gt; 0 och ger rätt area. Inget annat heltal d &gt; 1 delar både 18 och 30, så inga fler sidpar med heltalskoefficienter finns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d=2,3,6\\), med den andra sidan \\(9x+15\\), \\(6x+10\\) respektive \\(3x+5\\) cm.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför areans koefficienter</p><p>Om sidorna är d cm och \\(ax+b\\) cm, ska följande gälla för alla positiva x:</p><div class=\"facit-matte\">\\[d(ax+b)=18x+30.\\]</div><div class=\"facit-matte\">\\[da=18,\\]</div><div class=\"facit-matte\">\\[db=30.\\]</div></li><li><p class=\"facit-rubrik\">Använd kravet på heltalskoefficienter</p><p>Eftersom a och b ska vara heltal måste d dela både 18 och 30. De gemensamma positiva delarna är 1, 2, 3 och 6. Kravet d &gt; 1 utesluter 1.</p></li><li><p class=\"facit-rubrik\">Ange alla sidpar</p><div class=\"facit-matte\">\\[18x+30=2(9x+15)=3(6x+10)=6(3x+5).\\]</div><p>Sidparen i cm är därför 2 och \\(9x+15\\), 3 och \\(6x+10\\), samt 6 och \\(3x+5\\).</p></li><li><p class=\"facit-rubrik\">Kontrollera positivitet och fullständighet</p><p>Alla dessa sidlängder är positiva för x &gt; 0 och ger rätt area. Inget annat heltal d &gt; 1 delar både 18 och 30, så inga fler sidpar med heltalskoefficienter finns.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(d=2,3,6\\), med den andra sidan \\(9x+15\\), \\(6x+10\\) respektive \\(3x+5\\) cm.</p></div>",
     "ledtrad": "<p>Vilka villkor på d följer av att båda koefficienterna ska vara heltal?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -32133,7 +32245,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.162",
@@ -32149,7 +32262,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(24xy+16x^2\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 24 och 16 är 8</p><div class=\"facit-matte\">\\[24=8\\cdot 3\\qquad 16=8\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8x\\)</p><div class=\"facit-matte\">\\[\\frac{24xy}{8x}=3y\\]</div><div class=\"facit-matte\">\\[\\frac{16x^{2}}{8x}=2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8x\\) gånger parentesen</p><div class=\"facit-matte\">\\[24xy+16x^{2}=8x(3y+2x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[8x(3y+2x)=24xy+16x^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x(3y+2x)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 24 och 16 är 8</p><div class=\"facit-matte\">\\[24=8\\cdot 3\\]</div><div class=\"facit-matte\">\\[16=8\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8x\\)</p><div class=\"facit-matte\">\\[\\frac{24xy}{8x}=3y\\]</div><div class=\"facit-matte\">\\[\\frac{16x^{2}}{8x}=2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8x\\) gånger parentesen</p><div class=\"facit-matte\">\\[24xy+16x^{2}=8x(3y+2x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8x\\)</p><div class=\"facit-matte\">\\[8x(3y+2x)=24xy+16x^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x(3y+2x)\\)</p></div>",
     "ledtrad": "<p>Finns y i båda termerna?</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -32166,7 +32279,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.163",
@@ -32181,7 +32295,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>Visa att produkten</p><p>\\((n^2-n)(n^2+n)\\)</p><p>är delbar med 12 för varje heltal \\(n\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Produkten faktoriseras som</p><div class=\"facit-matte\">\\[n \\left(n-1\\right)\\cdot n \\left(n+1\\right)=n^{2} \\left(n-1\\right) \\left(n+1\\right)\\]</div></div></li><li><p>En av n − 1, n och n + 1 är delbar med 3, så produkten är delbar med 3.</p></li><li><p>Om n är jämnt är n² delbart med 4.</p></li><li><p>Om n är udda är n − 1 och n + 1 båda jämna, så deras produkt är delbar med 4.</p></li><li><p>Alltså är produkten alltid delbar med både 3 och 4 och därmed med 12.</p></li><li><p>Även noll och negativa heltal omfattas.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Visar du delbarhet med 4 i båda paritetsfallen och förklarar du varför även en faktor 3 alltid finns?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(n\\) ur båda parenteserna</p><div class=\"facit-matte\">\\[n(n-1)\\cdot n(n+1)=n^2(n-1)(n+1)\\]</div></li><li><p class=\"facit-rubrik\">Faktorn 3: \\(n-1\\), \\(n\\) och \\(n+1\\) är tre heltal i följd</p><p>Ett av dem är delbart med 3.</p></li><li><p class=\"facit-rubrik\">Faktorn 4: dela upp i jämna och udda n</p><p>Om \\(n\\) är jämnt är \\(n^2\\) delbart med 4. Om \\(n\\) är udda är både \\(n-1\\) och \\(n+1\\) jämna, så deras produkt är delbar med 4.</p></li><li><p class=\"facit-rubrik\">Slutsats</p><p>Produkten är delbar med både 3 och 4 och därför med 12, även för noll och negativa heltal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Produkten är delbar med 12 för varje heltal n.</p></div>",
     "ledtrad": "<p>Undersök faktorn 3 och faktorn 4 var för sig. För 4 kan jämna och udda n behöva skiljas åt.</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -32199,7 +32313,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.165",
@@ -32215,7 +32330,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(24x-16\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 24 och 16 är 8</p><div class=\"facit-matte\">\\[24=8\\cdot 3\\qquad 16=8\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8\\)</p><div class=\"facit-matte\">\\[\\frac{24x}{8}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-16}{8}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8\\) gånger parentesen</p><div class=\"facit-matte\">\\[24x-16=8(3x-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[8(3x-2)=24x-16\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8(3x-2)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 24 och 16 är 8</p><div class=\"facit-matte\">\\[24=8\\cdot 3\\]</div><div class=\"facit-matte\">\\[16=8\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8\\)</p><div class=\"facit-matte\">\\[\\frac{24x}{8}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-16}{8}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8\\) gånger parentesen</p><div class=\"facit-matte\">\\[24x-16=8(3x-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8\\)</p><div class=\"facit-matte\">\\[8(3x-2)=24x-16\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8(3x-2)\\)</p></div>",
     "ledtrad": "<p>Vilket är det största heltal som delar båda koefficienterna?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -32231,7 +32346,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.166",
@@ -32247,7 +32363,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>För heltal \\(n\\) är \\(E_n=18n+30\\).</p>\n<p>Faktorisera uttrycket och bestäm sedan alla heltal \\(n\\) för vilka \\(E_n\\) är delbart med 12.</p>",
     "kgInstruktion": "Skriv svaret som en generell formel.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[18 n+30=6 \\left(3 n+5\\right)\\]</div></div></li><li><p>För delbarhet med 12 måste 3n + 5 vara jämnt.</p></li><li><p>Eftersom 3n har samma paritet som n och 5 är udda sker detta precis när n är udda.</p></li></ol><p class=\"facit-svar\">Svaret är n = 2k + 1 för valfritt heltal k.</p><ol class=\"facit-steglista\" role=\"list\"><li><p>Insättning ger 18(2k + 1) + 30 = 12(3k + 4), vilket bekräftar alla lösningar.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 6</p><div class=\"facit-matte\">\\[18n+30=6(3n+5)\\]</div></li><li><p class=\"facit-rubrik\">Delbart med 12 när \\(3n+5\\) är jämnt</p><p>\\(3n\\) är udda när \\(n\\) är udda, och udda plus 5 är jämnt. När \\(n\\) är jämnt är \\(3n+5\\) udda.</p></li><li><p class=\"facit-rubrik\">Svaret: alla udda \\(n\\)</p><div class=\"facit-matte\">\\[n=2k+1\\]</div><div class=\"facit-matte\">\\[18(2k+1)+30=36k+48=12(3k+4)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(n=2k+1\\), där \\(k\\) är ett heltal.</p></div>",
     "ledtrad": "<p>När är den faktor som blir kvar efter utbrytning jämn?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -32265,7 +32381,8 @@ window.BANKMA1 = [
     "traningsniva": 4,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.167",
@@ -33260,7 +33377,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(9a+21\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 21 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\qquad 21=3\\cdot 7\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{9a}{3}=3a\\]</div><div class=\"facit-matte\">\\[\\frac{21}{3}=7\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[9a+21=3(3a+7)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3(3a+7)=9a+21\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(3a+7)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 21 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div><div class=\"facit-matte\">\\[21=3\\cdot 7\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{9a}{3}=3a\\]</div><div class=\"facit-matte\">\\[\\frac{21}{3}=7\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[9a+21=3(3a+7)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\)</p><div class=\"facit-matte\">\\[3(3a+7)=9a+21\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(3a+7)\\)</p></div>",
     "ledtrad": "<p>Vilka gemensamma delare har 9 och 21?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -33276,7 +33393,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.196",
@@ -34054,7 +34172,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(18x+30\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 18 och 30 är 6</p><div class=\"facit-matte\">\\[18=6\\cdot 3\\qquad 30=6\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{18x}{6}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{30}{6}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[18x+30=6(3x+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6(3x+5)=18x+30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(3x+5)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 18 och 30 är 6</p><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div><div class=\"facit-matte\">\\[30=6\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{18x}{6}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{30}{6}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[18x+30=6(3x+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\)</p><div class=\"facit-matte\">\\[6(3x+5)=18x+30\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(3x+5)\\)</p></div>",
     "ledtrad": "<p>Undersök talen 18 och 30.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -34070,7 +34188,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.218",
@@ -35428,7 +35547,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Sixten bryter ut 3 ur 18x + 30 och får 3(6x + 10). Är svaret rätt? Har han brutit ut den största gemensamma faktorn? Förklara skillnaden mellan de två frågorna.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Likheten är korrekt eftersom</p><div class=\"facit-matte\">\\[3 \\left(6 x+10\\right)=18 x+30\\]</div></div></li><li><p>Men 6x + 10 har fortfarande gemensamma heltalsfaktorn 2.</p></li><li><p>Därför är största gemensamma faktorn 6, och formen med denna utbruten är 6(3x + 5).</p></li><li><p>Ett uttryck kan alltså vara korrekt faktoriserat utan att största faktorn är utbruten.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Är svaret rätt? Multiplicera in</p><div class=\"facit-matte\">\\[3(6x+10)=18x+30\\]</div><p>Likheten stämmer.</p></li><li><p class=\"facit-rubrik\">Är det den största faktorn? Titta i parentesen</p><p>\\(6x+10\\) har den gemensamma faktorn 2 kvar, så den största gemensamma faktorn är \\(3\\cdot2=6\\).</p><div class=\"facit-matte\">\\[18x+30=6(3x+5)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är rätt men inte fullständigt. Den största gemensamma faktorn är 6: \\(6(3x+5)\\).</p></div>",
     "ledtrad": "<p>Finns någon gemensam talfaktor kvar i parentesen?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -35446,7 +35565,8 @@ window.BANKMA1 = [
     "traningsniva": 3,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.259",
@@ -35462,7 +35582,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(24a^2-36a\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 24 och 36 är 12</p><div class=\"facit-matte\">\\[24=12\\cdot 2\\qquad 36=12\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(12a\\)</p><div class=\"facit-matte\">\\[\\frac{24a^{2}}{12a}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{-36a}{12a}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(12a\\) gånger parentesen</p><div class=\"facit-matte\">\\[24a^{2}-36a=12a(2a-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(12a\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[12a(2a-3)=24a^{2}-36a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12a(2a-3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 24 och 36 är 12</p><div class=\"facit-matte\">\\[24=12\\cdot 2\\]</div><div class=\"facit-matte\">\\[36=12\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(12a\\)</p><div class=\"facit-matte\">\\[\\frac{24a^{2}}{12a}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{-36a}{12a}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(12a\\) gånger parentesen</p><div class=\"facit-matte\">\\[24a^{2}-36a=12a(2a-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(12a\\)</p><div class=\"facit-matte\">\\[12a(2a-3)=24a^{2}-36a\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12a(2a-3)\\)</p></div>",
     "ledtrad": "<p>Vad återstår av a² när en faktor a bryts ut?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35478,7 +35598,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.260",
@@ -35494,7 +35615,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(15xy+25x\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5x\\)</p><div class=\"facit-matte\">\\[\\frac{15xy}{5x}=3y\\]</div><div class=\"facit-matte\">\\[\\frac{25x}{5x}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5x\\) gånger parentesen</p><div class=\"facit-matte\">\\[15xy+25x=5x(3y+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5x(3y+5)=15xy+25x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x(3y+5)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div><div class=\"facit-matte\">\\[25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5x\\)</p><div class=\"facit-matte\">\\[\\frac{15xy}{5x}=3y\\]</div><div class=\"facit-matte\">\\[\\frac{25x}{5x}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5x\\) gånger parentesen</p><div class=\"facit-matte\">\\[15xy+25x=5x(3y+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5x\\)</p><div class=\"facit-matte\">\\[5x(3y+5)=15xy+25x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x(3y+5)\\)</p></div>",
     "ledtrad": "<p>Vilka faktorer är gemensamma trots att bara första termen innehåller y?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35510,7 +35631,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.261",
@@ -35526,7 +35648,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut en faktor ur −14x² + 21x så att den första termen i parentesen blir 2x.</p>",
     "kgInstruktion": "Skriv faktorn och det som står i parentesen i var sitt fält.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För att produkten med 2x ska bli −14x² måste faktorn vara −7x.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Konstanten i parentesen blir −3 eftersom</p><div class=\"facit-matte\">\\[\\left(-7 x\\right) \\left(-3\\right)=21 x\\]</div></div></li><li><p>Alltså −7x(2x − 3).</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Vilken faktor gånger \\(2x\\) ger \\(-14x^2\\)?</p><div class=\"facit-matte\">\\[-7x\\cdot2x=-14x^2\\]</div></li><li><p class=\"facit-rubrik\">Andra termen: \\(-7x\\) gånger vad ger \\(21x\\)?</p><div class=\"facit-matte\">\\[-7x\\cdot(-3)=21x\\]</div></li><li><p class=\"facit-rubrik\">Skriv som produkt</p><div class=\"facit-matte\">\\[-14x^2+21x=-7x(2x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-7x(2x-3)\\)</p></div>",
     "ledtrad": "<p>Vilken faktor multiplicerad med 2x ger första termen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35554,7 +35676,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.262",
@@ -35570,7 +35693,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(36a^2b-24ab^2+12ab\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 36, 24 och 12 är 12</p><div class=\"facit-matte\">\\[36=12\\cdot 3\\]</div><div class=\"facit-matte\">\\[24=12\\cdot 2\\]</div><div class=\"facit-matte\">\\[12=12\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(12ab\\)</p><div class=\"facit-matte\">\\[\\frac{36a^{2}b}{12ab}=3a\\]</div><div class=\"facit-matte\">\\[\\frac{-24ab^{2}}{12ab}=-2b\\]</div><div class=\"facit-matte\">\\[\\frac{12ab}{12ab}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(12ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[36a^{2}b-24ab^{2}+12ab\\]</div><div class=\"facit-matte\">\\[=12ab(3a-2b+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(12ab\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[12ab(3a-2b+1)\\]</div><div class=\"facit-matte\">\\[=36a^{2}b-24ab^{2}+12ab\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12ab(3a-2b+1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 36, 24 och 12 är 12</p><div class=\"facit-matte\">\\[36=12\\cdot 3\\]</div><div class=\"facit-matte\">\\[24=12\\cdot 2\\]</div><div class=\"facit-matte\">\\[12=12\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(12ab\\)</p><div class=\"facit-matte\">\\[\\frac{36a^{2}b}{12ab}=3a\\]</div><div class=\"facit-matte\">\\[\\frac{-24ab^{2}}{12ab}=-2b\\]</div><div class=\"facit-matte\">\\[\\frac{12ab}{12ab}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(12ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[36a^{2}b-24ab^{2}+12ab\\]</div><div class=\"facit-matte\">\\[=12ab(3a-2b+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(12ab\\)</p><div class=\"facit-matte\">\\[12ab(3a-2b+1)\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p><div class=\"facit-matte\">\\[=36a^{2}b-24ab^{2}+12ab\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(12ab(3a-2b+1)\\)</p></div>",
     "ledtrad": "<p>Glöm inte vad som återstår när hela sista termen bryts ut.</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -35587,7 +35710,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.263",
@@ -35602,7 +35726,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>I identiteten 12x + 18 = 6(ax + b) ska a och b vara tal. Bestäm a och b.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[6(ax+b)=6ax+6b\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(12x+18\\)</p><div class=\"facit-matte\">\\[6a=12\\Rightarrow a=2,\\qquad6b=18\\Rightarrow b=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2,\\ b=3\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in faktorn i varje term i parentesen</p><div class=\"facit-matte\">\\[6(ax+b)=6ax+6b\\]</div></li><li><p class=\"facit-rubrik\">Jämför med \\(12x+18\\)</p><div class=\"facit-matte\">\\[6a=12\\Rightarrow a=2,\\]</div><div class=\"facit-matte\">\\[6b=18\\Rightarrow b=3\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(a=2,\\ b=3\\)</p></div>",
     "ledtrad": "<p>Vilka två produkter måste ge 12x respektive 18?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35630,7 +35754,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.264",
@@ -35678,7 +35803,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Vilken kontroll visar att 15a − 25 = 5(3a − 5) är en identitet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: \\(5(3a-5)=15a-25\\). Femman multiplicerar både 3a och −5, vilket ger tillbaka båda ursprungstermerna.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in femman i båda termerna</p><div class=\"facit-matte\">\\[5\\cdot3a+5\\cdot(-5)=15a-25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(3a-5)=15a-25\\)</p></div>",
     "ledtrad": "<p>Vad betyder femman framför parentesen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35696,7 +35821,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "\\(5(3a-5)=15a-5\\)", "ratt": false, "kommentar": "5 · (−5) = −25, inte −5."}, {"txt": "\\(5(3a-5)=15a+25\\)", "ratt": false, "kommentar": "5 · (−5) = −25, inte +25."}, {"txt": "\\(5(3a-5)=3a-25\\)", "ratt": false, "kommentar": "Även 3a ska multipliceras med 5."}, {"txt": "\\(5(3a-5)=15a-25\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(5(3a-5)=15a-5\\)",
+        "ratt": false,
+        "kommentar": "5 · (−5) = −25, inte −5."
+      },
+      {
+        "txt": "\\(5(3a-5)=15a+25\\)",
+        "ratt": false,
+        "kommentar": "5 · (−5) = −25, inte +25."
+      },
+      {
+        "txt": "\\(5(3a-5)=3a-25\\)",
+        "ratt": false,
+        "kommentar": "Även 3a ska multipliceras med 5."
+      },
+      {
+        "txt": "\\(5(3a-5)=15a-25\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.266",
@@ -35743,7 +35889,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Varför är 18n + 30 delbart med 6 för varje heltal n?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\">Svar: Det är 6(3n + 5), där 3n + 5 alltid är ett heltal. Identiteten 18n + 30 = 6(3n + 5) skriver uttrycket som sex gånger ett heltal. Det räcker för delbarhet med 6.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 6</p><div class=\"facit-matte\">\\[18n+30=6(3n+5)\\]</div></li><li><p class=\"facit-rubrik\">\\(3n+5\\) är ett heltal</p><p>Talet är sex gånger ett heltal och därför delbart med 6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Det är 6(3n + 5), där 3n + 5 alltid är ett heltal.</p></div>",
     "ledtrad": "<p>Vilken form visar direkt att talet är sex gånger ett heltal?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -35761,7 +35907,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "Det är 6(3n + 30), där 3n + 30 alltid är ett heltal.", "ratt": false, "kommentar": "6(3n + 30) = 18n + 180, inte 18n + 30."}, {"txt": "Det är 3(6n + 10), där 6n + 10 alltid är udda.", "ratt": false, "kommentar": "6n + 10 är alltid jämnt. Dessutom visar det bara delbarhet med 3."}, {"txt": "Det är 2(9n + 15), där 9n + 15 alltid är jämnt.", "ratt": false, "kommentar": "9n + 15 är udda när n är jämnt. Dessutom visar det bara delbarhet med 2."}, {"txt": "Det är 6(3n + 5), där 3n + 5 alltid är ett heltal.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Det är 6(3n + 30), där 3n + 30 alltid är ett heltal.",
+        "ratt": false,
+        "kommentar": "6(3n + 30) = 18n + 180, inte 18n + 30."
+      },
+      {
+        "txt": "Det är 3(6n + 10), där 6n + 10 alltid är udda.",
+        "ratt": false,
+        "kommentar": "6n + 10 är alltid jämnt. Dessutom visar det bara delbarhet med 3."
+      },
+      {
+        "txt": "Det är 2(9n + 15), där 9n + 15 alltid är jämnt.",
+        "ratt": false,
+        "kommentar": "9n + 15 är udda när n är jämnt. Dessutom visar det bara delbarhet med 2."
+      },
+      {
+        "txt": "Det är 6(3n + 5), där 3n + 5 alltid är ett heltal.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.268",
@@ -36568,7 +36735,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Två uttryck är A = 12x + 18 och B = 2x + 3. För x ≠ −1,5 ska A vara k gånger B. Bestäm k.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Faktorisering ger</p><div class=\"facit-matte\">\\[A=6 \\left(2 x+3\\right)=6 B\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Eftersom B ≠ 0 är förhållandet A/B = 6 och</p><div class=\"facit-matte\">\\[k=6\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut 6 ur \\(A\\)</p><div class=\"facit-matte\">\\[A=6(2x+3)=6B\\]</div></li><li><p class=\"facit-rubrik\">\\(B\\neq0\\) när \\(x\\neq-1{,}5\\)</p><div class=\"facit-matte\">\\[\\frac AB=6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(k=6\\)</p></div>",
     "ledtrad": "<p>Vilken faktor binder samman de två uttrycken?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36585,7 +36752,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.406",
@@ -36601,7 +36769,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(15a^2b+20ab^2\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 20 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 20=5\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5ab\\)</p><div class=\"facit-matte\">\\[\\frac{15a^{2}b}{5ab}=3a\\]</div><div class=\"facit-matte\">\\[\\frac{20ab^{2}}{5ab}=4b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[15a^{2}b+20ab^{2}=5ab(3a+4b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5ab\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5ab(3a+4b)=15a^{2}b+20ab^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5ab(3a+4b)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 20 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div><div class=\"facit-matte\">\\[20=5\\cdot 4\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5ab\\)</p><div class=\"facit-matte\">\\[\\frac{15a^{2}b}{5ab}=3a\\]</div><div class=\"facit-matte\">\\[\\frac{20ab^{2}}{5ab}=4b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[15a^{2}b+20ab^{2}=5ab(3a+4b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5ab\\)</p><div class=\"facit-matte\">\\[5ab(3a+4b)=15a^{2}b+20ab^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5ab(3a+4b)\\)</p></div>",
     "ledtrad": "<p>Jämför exponenterna för samma bokstav i båda termerna.</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -36618,7 +36786,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.407",
@@ -36634,7 +36803,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(14x^2-21x\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 14 och 21 är 7</p><div class=\"facit-matte\">\\[14=7\\cdot 2\\qquad 21=7\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7x\\)</p><div class=\"facit-matte\">\\[\\frac{14x^{2}}{7x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-21x}{7x}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7x\\) gånger parentesen</p><div class=\"facit-matte\">\\[14x^{2}-21x=7x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[7x(2x-3)=14x^{2}-21x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x(2x-3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 14 och 21 är 7</p><div class=\"facit-matte\">\\[14=7\\cdot 2\\]</div><div class=\"facit-matte\">\\[21=7\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7x\\)</p><div class=\"facit-matte\">\\[\\frac{14x^{2}}{7x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-21x}{7x}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7x\\) gånger parentesen</p><div class=\"facit-matte\">\\[14x^{2}-21x=7x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7x\\)</p><div class=\"facit-matte\">\\[7x(2x-3)=14x^{2}-21x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x(2x-3)\\)</p></div>",
     "ledtrad": "<p>Vilket tecken får konstanten i parentesen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36650,7 +36819,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.408",
@@ -36876,7 +37046,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(12x^3+18x^2\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\qquad 18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{3}}{6x^{2}}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{18x^{2}}{6x^{2}}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{3}+18x^{2}=6x^{2}(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6x^{2}\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6x^{2}(2x+3)=12x^{3}+18x^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x^{2}(2x+3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{3}}{6x^{2}}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{18x^{2}}{6x^{2}}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{3}+18x^{2}=6x^{2}(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6x^{2}\\)</p><div class=\"facit-matte\">\\[6x^{2}(2x+3)=12x^{3}+18x^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6x^{2}(2x+3)\\)</p></div>",
     "ledtrad": "<p>Kan x³ brytas ut ur båda termerna utan negativa exponenter?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36892,7 +37062,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.415",
@@ -36908,7 +37079,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(15a^2b-25ab^2\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5ab\\)</p><div class=\"facit-matte\">\\[\\frac{15a^{2}b}{5ab}=3a\\]</div><div class=\"facit-matte\">\\[\\frac{-25ab^{2}}{5ab}=-5b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[15a^{2}b-25ab^{2}=5ab(3a-5b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5ab\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5ab(3a-5b)=15a^{2}b-25ab^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5ab(3a-5b)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div><div class=\"facit-matte\">\\[25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5ab\\)</p><div class=\"facit-matte\">\\[\\frac{15a^{2}b}{5ab}=3a\\]</div><div class=\"facit-matte\">\\[\\frac{-25ab^{2}}{5ab}=-5b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[15a^{2}b-25ab^{2}=5ab(3a-5b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5ab\\)</p><div class=\"facit-matte\">\\[5ab(3a-5b)=15a^{2}b-25ab^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5ab(3a-5b)\\)</p></div>",
     "ledtrad": "<p>Se till att minuset följer den andra termen.</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -36925,7 +37096,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.416",
@@ -36941,7 +37113,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(28y^4-14y^2\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 28 och 14 är 14</p><div class=\"facit-matte\">\\[28=14\\cdot 2\\qquad 14=14\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(y^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(14y^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{28y^{4}}{14y^{2}}=2y^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-14y^{2}}{14y^{2}}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(14y^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[28y^{4}-14y^{2}=14y^{2}(2y^{2}-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(14y^{2}\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[14y^{2}(2y^{2}-1)=28y^{4}-14y^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14y^{2}(2y^{2}-1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 28 och 14 är 14</p><div class=\"facit-matte\">\\[28=14\\cdot 2\\]</div><div class=\"facit-matte\">\\[14=14\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(y^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(14y^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{28y^{4}}{14y^{2}}=2y^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-14y^{2}}{14y^{2}}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(14y^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[28y^{4}-14y^{2}=14y^{2}(2y^{2}-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(14y^{2}\\)</p><div class=\"facit-matte\">\\[14y^{2}(2y^{2}-1)=28y^{4}-14y^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14y^{2}(2y^{2}-1)\\)</p></div>",
     "ledtrad": "<p>Hur många y-faktorer finns i båda termerna?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -36957,7 +37129,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.417",
@@ -36973,7 +37146,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(18m^3n+24m^2n^2-30mn\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 18, 24 och 30 är 6</p><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div><div class=\"facit-matte\">\\[24=6\\cdot 4\\]</div><div class=\"facit-matte\">\\[30=6\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(m\\) och \\(n\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6mn\\)</p><div class=\"facit-matte\">\\[\\frac{18m^{3}n}{6mn}=3m^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{24m^{2}n^{2}}{6mn}=4mn\\]</div><div class=\"facit-matte\">\\[\\frac{-30mn}{6mn}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6mn\\) gånger parentesen</p><div class=\"facit-matte\">\\[18m^{3}n+24m^{2}n^{2}-30mn\\]</div><div class=\"facit-matte\">\\[=6mn(3m^{2}+4mn-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6mn\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6mn(3m^{2}+4mn-5)\\]</div><div class=\"facit-matte\">\\[=18m^{3}n+24m^{2}n^{2}-30mn\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6mn(3m^{2}+4mn-5)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 18, 24 och 30 är 6</p><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div><div class=\"facit-matte\">\\[24=6\\cdot 4\\]</div><div class=\"facit-matte\">\\[30=6\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(m\\) och \\(n\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6mn\\)</p><div class=\"facit-matte\">\\[\\frac{18m^{3}n}{6mn}=3m^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{24m^{2}n^{2}}{6mn}=4mn\\]</div><div class=\"facit-matte\">\\[\\frac{-30mn}{6mn}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6mn\\) gånger parentesen</p><div class=\"facit-matte\">\\[18m^{3}n+24m^{2}n^{2}-30mn\\]</div><div class=\"facit-matte\">\\[=6mn(3m^{2}+4mn-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6mn\\)</p><div class=\"facit-matte\">\\[6mn(3m^{2}+4mn-5)\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p><div class=\"facit-matte\">\\[=18m^{3}n+24m^{2}n^{2}-30mn\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6mn(3m^{2}+4mn-5)\\)</p></div>",
     "ledtrad": "<p>Kontrollera den tredje termen innan du väljer gemensam bokstavsfaktor.</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -36990,7 +37163,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.418",
@@ -37274,7 +37448,7 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "t": "<p>Bryt ut största möjliga faktor ur \\(12x^2y-18xy^2\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\qquad 18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6xy\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{2}y}{6xy}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-18xy^{2}}{6xy}=-3y\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{2}y-18xy^{2}=6xy(2x-3y)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6xy\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6xy(2x-3y)=12x^{2}y-18xy^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6xy(2x-3y)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6xy\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{2}y}{6xy}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-18xy^{2}}{6xy}=-3y\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{2}y-18xy^{2}=6xy(2x-3y)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6xy\\)</p><div class=\"facit-matte\">\\[6xy(2x-3y)=12x^{2}y-18xy^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6xy(2x-3y)\\)</p></div>",
     "ledtrad": "<p>Jämför taldelen och bokstavsdelen separat.</p>",
     "niva": "C",
     "poang": "0/1/0",
@@ -37291,7 +37465,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.435",
@@ -37306,7 +37481,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 2,
     "t": "<p>Det gäller att 5a(x − 2) + 3(x − 2) = 0. Bestäm alla reella x som uppfyller likheten när a = 1.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Bryt ut x − 2:</p><div class=\"facit-matte\">\\[\\left(x-2\\right) \\left(5 a+3\\right)=0\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">För a = 1 är den andra faktorn 8, så x − 2 = 0 och</p><div class=\"facit-matte\">\\[x=2\\]</div></div></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut den gemensamma faktorn \\(x-2\\)</p><div class=\"facit-matte\">\\[(x-2)(5a+3)=0\\]</div></li><li><p class=\"facit-rubrik\">Med \\(a=1\\) är den andra faktorn 8</p><div class=\"facit-matte\">\\[8(x-2)=0\\]</div><div class=\"facit-matte\">\\[x=2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x=2\\)</p></div>",
     "ledtrad": "<p>Vilken faktor är gemensam i vänsterledet?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -37323,7 +37498,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.436",
@@ -37338,7 +37514,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 3,
     "t": "<p>Faktorisera 2x³ − 8x fullständigt med heltalskoefficienter. Använd sedan faktoriseringen för att förklara varför uttrycket byter tecken vid x = 0 men inte alltid är positivt för positiva x.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Först bryts 2x ut: 2x(x² − 4).</p></li><li><p>Konjugatregeln ger 2x(x − 2)(x + 2).</p></li><li><p>För −2 &lt; x &lt; 0 är tecknen −, −, + och produkten positiv.</p></li><li><p>För 0 &lt; x &lt; 2 är tecknen +, −, + och produkten negativ.</p></li><li><p>Därför sker teckenbyte vid 0.</p></li><li><p>För x &gt; 2 är alla faktorer positiva.</p></li><li><p>Positiva x ger alltså negativa värden mellan 0 och 2, noll vid 2 och positiva värden över 2.</p></li><li><p><strong>Kontrollera ditt resonemang:</strong> Har du fullständig faktorisering och rätt tecken på alla efterfrågade intervall, med nollställena behandlade separat?</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Bryt ut \\(2x\\)</p><div class=\"facit-matte\">\\[2x^3-8x=2x(x^2-4)\\]</div></li><li><p class=\"facit-rubrik\">Konjugatregeln: \\(x^2-4=(x-2)(x+2)\\)</p><div class=\"facit-matte\">\\[2x(x-2)(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Tecken nära noll</p><p>För \\(-2\\lt x\\lt0\\) har faktorerna tecknen −, − och +, så produkten är positiv. För \\(0\\lt x\\lt2\\) är tecknen +, − och +, så produkten är negativ. Uttrycket byter tecken vid 0.</p></li><li><p class=\"facit-rubrik\">Positiva x</p><p>Uttrycket är negativt för \\(0\\lt x\\lt2\\), noll vid \\(x=2\\) och positivt för \\(x\\gt2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x(x-2)(x+2)\\). Uttrycket byter tecken vid 0 och är negativt för \\(0\\lt x\\lt2\\).</p></div>",
     "ledtrad": "<p>Vilka faktorer får du, och vilket tecken har varje faktor nära noll?</p>",
     "niva": "A",
     "poang": "0/0/3",
@@ -37356,7 +37532,8 @@ window.BANKMA1 = [
     "traningsniva": 5,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.437",
@@ -37372,7 +37549,7 @@ window.BANKMA1 = [
     "arbetsinsats": 3,
     "t": "<p>Lös ekvationen 6x² = 9x genom att först bryta ut den största gemensamma faktorn ur 6x² − 9x.</p>",
     "kgInstruktion": "Skriv faktorn med positiv talfaktor, sedan det som står i parentesen och sist lösningarna, den minsta först.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[6 x^{2}-9 x=3 x \\left(2 x-3\\right)\\]</div></div></li><li><p>En produkt är noll om någon faktor är noll.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Det ger x = 0 eller</p><div class=\"facit-matte\">\\[x=1{,}5\\]</div></div></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">Båda stämmer i ursprungsekvationen: 0 = 0 respektive</p><div class=\"facit-matte\">\\[13{,}5=13{,}5\\]</div></div></li><li><p>Att direkt dividera med x skulle tappa lösningen 0.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Samla allt i vänsterledet och bryt ut \\(3x\\)</p><div class=\"facit-matte\">\\[6x^2-9x=0\\]</div><div class=\"facit-matte\">\\[3x(2x-3)=0\\]</div></li><li><p class=\"facit-rubrik\">En produkt är noll när någon faktor är noll</p><div class=\"facit-matte\">\\[3x=0\\ \\Rightarrow\\ x=0\\]</div><div class=\"facit-matte\">\\[2x-3=0\\ \\Rightarrow\\ x=1{,}5\\]</div></li><li><p class=\"facit-rubrik\">Kontroll</p><p>\\(x=0\\) ger \\(0=0\\) och \\(x=1{,}5\\) ger \\(13{,}5=13{,}5\\). Att dividera med \\(x\\) direkt skulle tappa lösningen 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(2x-3)\\), \\(x=0\\) och \\(x=1{,}5\\)</p></div>",
     "ledtrad": "<p>Samla allt i ett led. Vad betyder det att en produkt är noll?</p>",
     "niva": "C",
     "poang": "0/2/0",
@@ -37406,7 +37583,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.438",
@@ -39273,7 +39451,7 @@ window.BANKMA1 = [
     "miniräknare": false,
     "arbetsinsats": 1,
     "t": "<p>Vilket är det största tal som både 6 och 9 är jämnt delbara med?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>De positiva delarna till 6 är 1, 2, 3 och 6; till 9 är de 1, 3 och 9.</p></li><li><p>De gemensamma är 1 och 3.</p></li><li><p>Störst är 3.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delarna till 6 och 9</p><p>6: 1, 2, 3, 6. 9: 1, 3, 9.</p></li><li><p class=\"facit-rubrik\">Den största gemensamma delaren</p><p>De gemensamma är 1 och 3.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3</p></div>",
     "ledtrad": "<p>Vilka positiva heltal går jämnt upp i båda talen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -39290,7 +39468,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.911",
@@ -39306,7 +39485,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(2x+4\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 2 och 4 är 2</p><div class=\"facit-matte\">\\[2=2\\cdot 1\\qquad 4=2\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2\\)</p><div class=\"facit-matte\">\\[\\frac{2x}{2}=x\\]</div><div class=\"facit-matte\">\\[\\frac{4}{2}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2\\) gånger parentesen</p><div class=\"facit-matte\">\\[2x+4=2(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[2(x+2)=2x+4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x+2)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 2 och 4 är 2</p><div class=\"facit-matte\">\\[2=2\\cdot 1\\]</div><div class=\"facit-matte\">\\[4=2\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2\\)</p><div class=\"facit-matte\">\\[\\frac{2x}{2}=x\\]</div><div class=\"facit-matte\">\\[\\frac{4}{2}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2\\) gånger parentesen</p><div class=\"facit-matte\">\\[2x+4=2(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2\\)</p><div class=\"facit-matte\">\\[2(x+2)=2x+4\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x+2)\\)</p></div>",
     "ledtrad": "<p>Vilket tal finns som faktor i båda termerna?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -39322,7 +39501,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.912",
@@ -39338,7 +39518,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(5x+5\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 5 och 5 är 5</p><div class=\"facit-matte\">\\[5=5\\cdot 1\\qquad 5=5\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{5x}{5}=x\\]</div><div class=\"facit-matte\">\\[\\frac{5}{5}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[5x+5=5(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5(x+1)=5x+5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(x+1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 5 och 5 är 5</p><div class=\"facit-matte\">\\[5=5\\cdot 1\\]</div><div class=\"facit-matte\">\\[5=5\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{5x}{5}=x\\]</div><div class=\"facit-matte\">\\[\\frac{5}{5}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[5x+5=5(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\)</p><div class=\"facit-matte\">\\[5(x+1)=5x+5\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(x+1)\\)</p></div>",
     "ledtrad": "<p>Vad återstår av 5 när faktorn 5 bryts ut?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -39354,7 +39534,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.913",
@@ -39370,7 +39551,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(3x-9\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 3 och 9 är 3</p><div class=\"facit-matte\">\\[3=3\\cdot 1\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{3x}{3}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-9}{3}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x-9=3(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3(x-3)=3x-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(x-3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 3 och 9 är 3</p><div class=\"facit-matte\">\\[3=3\\cdot 1\\]</div><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{3x}{3}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-9}{3}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x-9=3(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\)</p><div class=\"facit-matte\">\\[3(x-3)=3x-9\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(x-3)\\)</p></div>",
     "ledtrad": "<p>Kontrollera genom att multiplicera tillbaka.</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -39386,7 +39567,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.914",
@@ -39433,7 +39615,7 @@ window.BANKMA1 = [
     "miniräknare": true,
     "arbetsinsats": 1,
     "t": "<p>Vilken faktor kan brytas ut ur både x² och x om det som återstår ska ha heltalskoefficienter och inga negativa exponenter?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera faktorn x</p><div class=\"facit-matte\">\\[x^2=x\\cdot x,\\qquad x=x\\cdot1.\\]</div><p>Det som återstår har heltalskoefficienter och inga negativa exponenter.</p></li><li><p class=\"facit-rubrik\">Kontrollera de andra alternativen</p><p>Om x² eller x³ bryts ut ur termen x behövs negativa exponenter. Om 2x bryts ut blir koefficienterna 1/2. Dessa alternativ uppfyller därför inte båda kraven.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\).</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kontrollera faktorn x</p><div class=\"facit-matte\">\\[x^2=x\\cdot x,\\]</div><div class=\"facit-matte\">\\[x=x\\cdot1.\\]</div><p>Det som återstår har heltalskoefficienter och inga negativa exponenter.</p></li><li><p class=\"facit-rubrik\">Kontrollera de andra alternativen</p><p>Om x² eller x³ bryts ut ur termen x behövs negativa exponenter. Om 2x bryts ut blir koefficienterna 1/2. Dessa alternativ uppfyller därför inte båda kraven.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x\\).</p></div>",
     "ledtrad": "<p>Hur många x-faktorer har den term som innehåller minst antal x?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -39450,7 +39632,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Algebraiska uttryck"
     ],
-    "alternativ": [{"txt": "\\(x\\)", "ratt": true}, {"txt": "\\(x^2\\)", "ratt": false, "kommentar": "x² kan inte brytas ut ur x utan att det blir en negativ exponent."}, {"txt": "\\(2x\\)", "ratt": false, "kommentar": "2 är inte en faktor i x² och x, så det blir bråk kvar."}, {"txt": "\\(x^3\\)", "ratt": false, "kommentar": "x³ är större än båda termerna, så det blir negativa exponenter kvar."}]
+    "alternativ": [
+      {
+        "txt": "\\(x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(x^2\\)",
+        "ratt": false,
+        "kommentar": "x² kan inte brytas ut ur x utan att det blir en negativ exponent."
+      },
+      {
+        "txt": "\\(2x\\)",
+        "ratt": false,
+        "kommentar": "2 är inte en faktor i x² och x, så det blir bråk kvar."
+      },
+      {
+        "txt": "\\(x^3\\)",
+        "ratt": false,
+        "kommentar": "x³ är större än båda termerna, så det blir negativa exponenter kvar."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.916",
@@ -39466,7 +39669,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(x^2+x\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 1 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x^{2}}{x}=x\\]</div><div class=\"facit-matte\">\\[\\frac{x}{x}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{2}+x=x(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[x(x+1)=x^{2}+x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x+1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 1 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x^{2}}{x}=x\\]</div><div class=\"facit-matte\">\\[\\frac{x}{x}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{2}+x=x(x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\)</p><div class=\"facit-matte\">\\[x(x+1)=x^{2}+x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x+1)\\)</p></div>",
     "ledtrad": "<p>Vilket innehåll i parentesen ger tillbaka den andra termen?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -39482,7 +39685,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.917",
@@ -39498,7 +39702,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(4x^2-x\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 4 och 1 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{4x^{2}}{x}=4x\\]</div><div class=\"facit-matte\">\\[\\frac{-x}{x}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[4x^{2}-x=x(4x-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[x(4x-1)=4x^{2}-x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(4x-1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 4 och 1 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{4x^{2}}{x}=4x\\]</div><div class=\"facit-matte\">\\[\\frac{-x}{x}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[4x^{2}-x=x(4x-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\)</p><div class=\"facit-matte\">\\[x(4x-1)=4x^{2}-x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(4x-1)\\)</p></div>",
     "ledtrad": "<p>Hur skrivs −x som x gånger något?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -39514,7 +39718,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.918",
@@ -39530,7 +39735,7 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "t": "<p>Bryt ut största möjliga faktor ur \\(10x+15\\).</p>",
     "kgInstruktion": "Den faktor du bryter ut ska vara positiv.",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10 och 15 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\qquad 15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{10x}{5}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{15}{5}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[10x+15=5(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5(2x+3)=10x+15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(2x+3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10 och 15 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{10x}{5}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{15}{5}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[10x+15=5(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\)</p><div class=\"facit-matte\">\\[5(2x+3)=10x+15\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(2x+3)\\)</p></div>",
     "ledtrad": "<p>Vilket heltal delar både 10 och 15?</p>",
     "niva": "E",
     "poang": "1/0/0",
@@ -39546,7 +39751,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.919",
@@ -43914,7 +44120,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(6x+18\\) genom att bryta ut den största gemensamma faktorn med positiv koefficient.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 18 är 6</p><div class=\"facit-matte\">\\[6=6\\cdot 1\\qquad 18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{6x}{6}=x\\]</div><div class=\"facit-matte\">\\[\\frac{18}{6}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x+18=6(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6(x+3)=6x+18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(x+3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 18 är 6</p><div class=\"facit-matte\">\\[6=6\\cdot 1\\]</div><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{6x}{6}=x\\]</div><div class=\"facit-matte\">\\[\\frac{18}{6}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x+18=6(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\)</p><div class=\"facit-matte\">\\[6(x+3)=6x+18\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(x+3)\\)</p></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -43925,13 +44131,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "största_faktor",
-    "ledtrad": "<p>Vad delar alla termerna? Tänk både på talet och på variabeln.</p>",
+    "ledtrad": "<p>Går 18 att dela med 6?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1045",
@@ -43945,7 +44152,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(8a-12\\) genom att bryta ut den största gemensamma faktorn med positiv koefficient.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 12 är 4</p><div class=\"facit-matte\">\\[8=4\\cdot 2\\qquad 12=4\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4\\)</p><div class=\"facit-matte\">\\[\\frac{8a}{4}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{-12}{4}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4\\) gånger parentesen</p><div class=\"facit-matte\">\\[8a-12=4(2a-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[4(2a-3)=8a-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(2a-3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 12 är 4</p><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div><div class=\"facit-matte\">\\[12=4\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4\\)</p><div class=\"facit-matte\">\\[\\frac{8a}{4}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{-12}{4}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4\\) gånger parentesen</p><div class=\"facit-matte\">\\[8a-12=4(2a-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4\\)</p><div class=\"facit-matte\">\\[4(2a-3)=8a-12\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(2a-3)\\)</p></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -43956,13 +44163,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "största_faktor",
-    "ledtrad": "<p>Vad delar alla termerna? Tänk både på talet och på variabeln.</p>",
+    "ledtrad": "<p>Vilket är det största tal som både 8 och 12 är delbara med?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1046",
@@ -43976,7 +44184,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(x^2+7x\\) genom att bryta ut den största gemensamma faktorn med positiv koefficient.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 7 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x^{2}}{x}=x\\]</div><div class=\"facit-matte\">\\[\\frac{7x}{x}=7\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{2}+7x=x(x+7)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[x(x+7)=x^{2}+7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x+7)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 7 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x^{2}}{x}=x\\]</div><div class=\"facit-matte\">\\[\\frac{7x}{x}=7\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{2}+7x=x(x+7)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\)</p><div class=\"facit-matte\">\\[x(x+7)=x^{2}+7x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x+7)\\)</p></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -43987,13 +44195,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "största_faktor",
-    "ledtrad": "<p>Vad delar alla termerna? Tänk både på talet och på variabeln.</p>",
+    "ledtrad": "<p>Talen 1 och 7 har ingen gemensam faktor. Vilken bokstav finns i båda termerna, och i vilken potens?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1047",
@@ -44007,7 +44216,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(15y+10\\) genom att bryta ut den största gemensamma faktorn med positiv koefficient.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 10 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 10=5\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{15y}{5}=3y\\]</div><div class=\"facit-matte\">\\[\\frac{10}{5}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[15y+10=5(3y+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5(3y+2)=15y+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(3y+2)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 10 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{15y}{5}=3y\\]</div><div class=\"facit-matte\">\\[\\frac{10}{5}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[15y+10=5(3y+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\)</p><div class=\"facit-matte\">\\[5(3y+2)=15y+10\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(3y+2)\\)</p></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -44018,13 +44227,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "största_faktor",
-    "ledtrad": "<p>Vad delar alla termerna? Tänk både på talet och på variabeln.</p>",
+    "ledtrad": "<p>Vilket är det största tal som både 15 och 10 är delbara med?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1048",
@@ -44038,7 +44248,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(12x^2-4x\\) genom att bryta ut den största gemensamma faktorn med positiv koefficient.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 4 är 4</p><div class=\"facit-matte\">\\[12=4\\cdot 3\\qquad 4=4\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4x\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{2}}{4x}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-4x}{4x}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4x\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{2}-4x=4x(3x-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[4x(3x-1)=12x^{2}-4x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x(3x-1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 4 är 4</p><div class=\"facit-matte\">\\[12=4\\cdot 3\\]</div><div class=\"facit-matte\">\\[4=4\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4x\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{2}}{4x}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-4x}{4x}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4x\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{2}-4x=4x(3x-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4x\\)</p><div class=\"facit-matte\">\\[4x(3x-1)=12x^{2}-4x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x(3x-1)\\)</p></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -44049,13 +44259,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "största_faktor",
-    "ledtrad": "<p>Vad delar alla termerna? Tänk både på talet och på variabeln.</p>",
+    "ledtrad": "<p>Vilket tal delar både 12 och 4, och vilken bokstav finns i båda termerna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1049",
@@ -44069,7 +44280,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(9b-9\\) genom att bryta ut den största gemensamma faktorn med positiv koefficient.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 9 är 9</p><div class=\"facit-matte\">\\[9=9\\cdot 1\\qquad 9=9\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(9\\)</p><div class=\"facit-matte\">\\[\\frac{9b}{9}=b\\]</div><div class=\"facit-matte\">\\[\\frac{-9}{9}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(9\\) gånger parentesen</p><div class=\"facit-matte\">\\[9b-9=9(b-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(9\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[9(b-1)=9b-9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9(b-1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 9 är 9</p><div class=\"facit-matte\">\\[9=9\\cdot 1\\]</div><div class=\"facit-matte\">\\[9=9\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(9\\)</p><div class=\"facit-matte\">\\[\\frac{9b}{9}=b\\]</div><div class=\"facit-matte\">\\[\\frac{-9}{9}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(9\\) gånger parentesen</p><div class=\"facit-matte\">\\[9b-9=9(b-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(9\\)</p><div class=\"facit-matte\">\\[9(b-1)=9b-9\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9(b-1)\\)</p></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": true,
@@ -44080,13 +44291,14 @@ window.BANKMA1 = [
       "procedur"
     ],
     "svarFormat": "största_faktor",
-    "ledtrad": "<p>Vad delar alla termerna? Tänk både på talet och på variabeln.</p>",
+    "ledtrad": "<p>Båda termerna innehåller 9. Vad blir kvar av \\(-9\\) när du delar med 9?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Algebraiska uttryck"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1050",
@@ -194115,7 +194327,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "4/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(5x+15\\)</div><div>b) \\(6x+9\\)</div><div>c) \\(8x^{2}-12x\\)</div><div>d) \\(15x^{3}+10x^{2}\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 5 och 15 är 5</p><div class=\"facit-matte\">\\[5=5\\cdot 1\\qquad 15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{5x}{5}=x\\]</div><div class=\"facit-matte\">\\[\\frac{15}{5}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[5x+15=5(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5(x+3)=5x+15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(x+3)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{6x}{3}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{9}{3}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x+9=3(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3(2x+3)=6x+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(2x+3)\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 12 är 4</p><div class=\"facit-matte\">\\[8=4\\cdot 2\\qquad 12=4\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4x\\)</p><div class=\"facit-matte\">\\[\\frac{8x^{2}}{4x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-12x}{4x}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4x\\) gånger parentesen</p><div class=\"facit-matte\">\\[8x^{2}-12x=4x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[4x(2x-3)=8x^{2}-12x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x(2x-3)\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 10 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 10=5\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{15x^{3}}{5x^{2}}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{10x^{2}}{5x^{2}}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x^{3}+10x^{2}=5x^{2}(3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5x^{2}\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5x^{2}(3x+2)=15x^{3}+10x^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x^{2}(3x+2)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 5 och 15 är 5</p><div class=\"facit-matte\">\\[5=5\\cdot 1\\]</div><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{5x}{5}=x\\]</div><div class=\"facit-matte\">\\[\\frac{15}{5}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[5x+15=5(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\)</p><div class=\"facit-matte\">\\[5(x+3)=5x+15\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(x+3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{6x}{3}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{9}{3}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x+9=3(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\)</p><div class=\"facit-matte\">\\[3(2x+3)=6x+9\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(2x+3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 12 är 4</p><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div><div class=\"facit-matte\">\\[12=4\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4x\\)</p><div class=\"facit-matte\">\\[\\frac{8x^{2}}{4x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-12x}{4x}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4x\\) gånger parentesen</p><div class=\"facit-matte\">\\[8x^{2}-12x=4x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4x\\)</p><div class=\"facit-matte\">\\[4x(2x-3)=8x^{2}-12x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x(2x-3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 10 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{15x^{3}}{5x^{2}}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{10x^{2}}{5x^{2}}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x^{3}+10x^{2}=5x^{2}(3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5x^{2}\\)</p><div class=\"facit-matte\">\\[5x^{2}(3x+2)=15x^{3}+10x^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x^{2}(3x+2)\\)</p></div></div></div></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194144,7 +194356,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(5x+15\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 5 och 15 är 5</p><div class=\"facit-matte\">\\[5=5\\cdot 1\\qquad 15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{5x}{5}=x\\]</div><div class=\"facit-matte\">\\[\\frac{15}{5}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[5x+15=5(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5(x+3)=5x+15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(x+3)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 5 och 15 är 5</p><div class=\"facit-matte\">\\[5=5\\cdot 1\\]</div><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{5x}{5}=x\\]</div><div class=\"facit-matte\">\\[\\frac{15}{5}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[5x+15=5(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\)</p><div class=\"facit-matte\">\\[5(x+3)=5x+15\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(x+3)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 5 och 15 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194153,7 +194365,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(6x+9\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{6x}{3}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{9}{3}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x+9=3(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3(2x+3)=6x+9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(2x+3)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{6x}{3}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{9}{3}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x+9=3(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\)</p><div class=\"facit-matte\">\\[3(2x+3)=6x+9\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(2x+3)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 6 och 9 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194162,7 +194374,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(8x^{2}-12x\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 12 är 4</p><div class=\"facit-matte\">\\[8=4\\cdot 2\\qquad 12=4\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4x\\)</p><div class=\"facit-matte\">\\[\\frac{8x^{2}}{4x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-12x}{4x}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4x\\) gånger parentesen</p><div class=\"facit-matte\">\\[8x^{2}-12x=4x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[4x(2x-3)=8x^{2}-12x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x(2x-3)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 12 är 4</p><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div><div class=\"facit-matte\">\\[12=4\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4x\\)</p><div class=\"facit-matte\">\\[\\frac{8x^{2}}{4x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-12x}{4x}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4x\\) gånger parentesen</p><div class=\"facit-matte\">\\[8x^{2}-12x=4x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4x\\)</p><div class=\"facit-matte\">\\[4x(2x-3)=8x^{2}-12x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4x(2x-3)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 8 och 12 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194171,7 +194383,7 @@ window.BANKMA1 = [
       {
         "etikett": "d",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(15x^{3}+10x^{2}\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 10 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 10=5\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{15x^{3}}{5x^{2}}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{10x^{2}}{5x^{2}}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x^{3}+10x^{2}=5x^{2}(3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5x^{2}\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5x^{2}(3x+2)=15x^{3}+10x^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x^{2}(3x+2)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 10 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{15x^{3}}{5x^{2}}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{10x^{2}}{5x^{2}}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x^{3}+10x^{2}=5x^{2}(3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5x^{2}\\)</p><div class=\"facit-matte\">\\[5x^{2}(3x+2)=15x^{3}+10x^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x^{2}(3x+2)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 15 och 10 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194180,7 +194392,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 5 och 15 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Vilket är det största tal som både 6 och 9 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>c)</strong> Vilket är det största tal som både 8 och 12 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>d)</strong> Vilket är det största tal som både 15 och 10 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1686",
@@ -194194,7 +194407,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(4x-12\\)</div><div>b) \\(10x-15\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 12 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\qquad 12=4\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4\\)</p><div class=\"facit-matte\">\\[\\frac{4x}{4}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-12}{4}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4\\) gånger parentesen</p><div class=\"facit-matte\">\\[4x-12=4(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[4(x-3)=4x-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(x-3)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10 och 15 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\qquad 15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{10x}{5}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-15}{5}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[10x-15=5(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5(2x-3)=10x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(2x-3)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 12 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\]</div><div class=\"facit-matte\">\\[12=4\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4\\)</p><div class=\"facit-matte\">\\[\\frac{4x}{4}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-12}{4}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4\\) gånger parentesen</p><div class=\"facit-matte\">\\[4x-12=4(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4\\)</p><div class=\"facit-matte\">\\[4(x-3)=4x-12\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(x-3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10 och 15 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{10x}{5}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-15}{5}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[10x-15=5(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\)</p><div class=\"facit-matte\">\\[5(2x-3)=10x-15\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(2x-3)\\)</p></div></div></div></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194219,7 +194432,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(4x-12\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 12 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\qquad 12=4\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4\\)</p><div class=\"facit-matte\">\\[\\frac{4x}{4}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-12}{4}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4\\) gånger parentesen</p><div class=\"facit-matte\">\\[4x-12=4(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[4(x-3)=4x-12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(x-3)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 12 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\]</div><div class=\"facit-matte\">\\[12=4\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4\\)</p><div class=\"facit-matte\">\\[\\frac{4x}{4}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-12}{4}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4\\) gånger parentesen</p><div class=\"facit-matte\">\\[4x-12=4(x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4\\)</p><div class=\"facit-matte\">\\[4(x-3)=4x-12\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(x-3)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 4 och 12 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194228,7 +194441,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(10x-15\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10 och 15 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\qquad 15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{10x}{5}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-15}{5}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[10x-15=5(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5(2x-3)=10x-15\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(2x-3)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10 och 15 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{10x}{5}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-15}{5}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[10x-15=5(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\)</p><div class=\"facit-matte\">\\[5(2x-3)=10x-15\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(2x-3)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 10 och 15 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194237,7 +194450,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 4 och 12 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Vilket är det största tal som både 10 och 15 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1687",
@@ -194251,7 +194465,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bryt ut största möjliga faktor ur \\(12x+18\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\qquad 18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{12x}{6}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{18}{6}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x+18=6(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6(2x+3)=12x+18\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(2x+3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{12x}{6}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{18}{6}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x+18=6(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\)</p><div class=\"facit-matte\">\\[6(2x+3)=12x+18\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(2x+3)\\)</p></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194266,7 +194480,8 @@ window.BANKMA1 = [
     "svarFormat": "största_faktor",
     "ledtrad": "<p>Vilket är det största tal som både 12 och 18 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1688",
@@ -194280,7 +194495,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(7x+14\\)</div><div>b) \\(x^{2}+5x\\)</div><div>c) \\(6x^{2}+9x\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 7 och 14 är 7</p><div class=\"facit-matte\">\\[7=7\\cdot 1\\qquad 14=7\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7\\)</p><div class=\"facit-matte\">\\[\\frac{7x}{7}=x\\]</div><div class=\"facit-matte\">\\[\\frac{14}{7}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7\\) gånger parentesen</p><div class=\"facit-matte\">\\[7x+14=7(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[7(x+2)=7x+14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7(x+2)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 5 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x^{2}}{x}=x\\]</div><div class=\"facit-matte\">\\[\\frac{5x}{x}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{2}+5x=x(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[x(x+5)=x^{2}+5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x+5)\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[\\frac{6x^{2}}{3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{9x}{3x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x^{2}+9x=3x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3x(2x+3)=6x^{2}+9x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(2x+3)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 7 och 14 är 7</p><div class=\"facit-matte\">\\[7=7\\cdot 1\\]</div><div class=\"facit-matte\">\\[14=7\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7\\)</p><div class=\"facit-matte\">\\[\\frac{7x}{7}=x\\]</div><div class=\"facit-matte\">\\[\\frac{14}{7}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7\\) gånger parentesen</p><div class=\"facit-matte\">\\[7x+14=7(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7\\)</p><div class=\"facit-matte\">\\[7(x+2)=7x+14\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7(x+2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 5 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x^{2}}{x}=x\\]</div><div class=\"facit-matte\">\\[\\frac{5x}{x}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{2}+5x=x(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\)</p><div class=\"facit-matte\">\\[x(x+5)=x^{2}+5x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x+5)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[\\frac{6x^{2}}{3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{9x}{3x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x^{2}+9x=3x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3x\\)</p><div class=\"facit-matte\">\\[3x(2x+3)=6x^{2}+9x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(2x+3)\\)</p></div></div></div></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194307,7 +194522,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(7x+14\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 7 och 14 är 7</p><div class=\"facit-matte\">\\[7=7\\cdot 1\\qquad 14=7\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7\\)</p><div class=\"facit-matte\">\\[\\frac{7x}{7}=x\\]</div><div class=\"facit-matte\">\\[\\frac{14}{7}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7\\) gånger parentesen</p><div class=\"facit-matte\">\\[7x+14=7(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[7(x+2)=7x+14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7(x+2)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 7 och 14 är 7</p><div class=\"facit-matte\">\\[7=7\\cdot 1\\]</div><div class=\"facit-matte\">\\[14=7\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7\\)</p><div class=\"facit-matte\">\\[\\frac{7x}{7}=x\\]</div><div class=\"facit-matte\">\\[\\frac{14}{7}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7\\) gånger parentesen</p><div class=\"facit-matte\">\\[7x+14=7(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7\\)</p><div class=\"facit-matte\">\\[7(x+2)=7x+14\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7(x+2)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 7 och 14 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194316,8 +194531,8 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(x^{2}+5x\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 5 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x^{2}}{x}=x\\]</div><div class=\"facit-matte\">\\[\\frac{5x}{x}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{2}+5x=x(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[x(x+5)=x^{2}+5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x+5)\\)</p></div>",
-        "ledtrad": "<p>Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 5 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x^{2}}{x}=x\\]</div><div class=\"facit-matte\">\\[\\frac{5x}{x}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{2}+5x=x(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\)</p><div class=\"facit-matte\">\\[x(x+5)=x^{2}+5x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x+5)\\)</p></div>",
+        "ledtrad": "<p>Talen 1 och 5 har ingen gemensam faktor. Vilken bokstav finns i båda termerna, och i vilken potens?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -194325,16 +194540,17 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(6x^{2}+9x\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[\\frac{6x^{2}}{3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{9x}{3x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x^{2}+9x=3x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3x(2x+3)=6x^{2}+9x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(2x+3)\\)</p></div>",
-        "ledtrad": "<p>Vilket är det största tal som både 6 och 9 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[\\frac{6x^{2}}{3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{9x}{3x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x^{2}+9x=3x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3x\\)</p><div class=\"facit-matte\">\\[3x(2x+3)=6x^{2}+9x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(2x+3)\\)</p></div>",
+        "ledtrad": "<p>Vilket är det största tal som både 6 och 9 är delbara med? Vilken potens av \\(x\\) finns i båda termerna?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 7 och 14 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>c)</strong> Vilket är det största tal som både 6 och 9 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 7 och 14 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Talen 1 och 5 har ingen gemensam faktor. Vilken bokstav finns i båda termerna, och i vilken potens?</p><p><strong>c)</strong> Vilket är det största tal som både 6 och 9 är delbara med? Vilken potens av \\(x\\) finns i båda termerna?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1689",
@@ -194348,7 +194564,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "4/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(9x-6\\)</div><div>b) \\(12-8x\\)</div><div>c) \\(14x^{2}-21x\\)</div><div>d) \\(4x^{3}-6x^{2}+2x\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 6 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\qquad 6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{9x}{3}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-6}{3}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[9x-6=3(3x-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3(3x-2)=9x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(3x-2)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 8 är 4</p><div class=\"facit-matte\">\\[12=4\\cdot 3\\qquad 8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4\\)</p><div class=\"facit-matte\">\\[\\frac{12}{4}=3\\]</div><div class=\"facit-matte\">\\[\\frac{-8x}{4}=-2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4\\) gånger parentesen</p><div class=\"facit-matte\">\\[12-8x=4(3-2x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[4(3-2x)=12-8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(3-2x)\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 14 och 21 är 7</p><div class=\"facit-matte\">\\[14=7\\cdot 2\\qquad 21=7\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7x\\)</p><div class=\"facit-matte\">\\[\\frac{14x^{2}}{7x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-21x}{7x}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7x\\) gånger parentesen</p><div class=\"facit-matte\">\\[14x^{2}-21x=7x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[7x(2x-3)=14x^{2}-21x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x(2x-3)\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4, 6 och 2 är 2</p><div class=\"facit-matte\">\\[4=2\\cdot 2\\]</div><div class=\"facit-matte\">\\[6=2\\cdot 3\\]</div><div class=\"facit-matte\">\\[2=2\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2x\\)</p><div class=\"facit-matte\">\\[\\frac{4x^{3}}{2x}=2x^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-6x^{2}}{2x}=-3x\\]</div><div class=\"facit-matte\">\\[\\frac{2x}{2x}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2x\\) gånger parentesen</p><div class=\"facit-matte\">\\[4x^{3}-6x^{2}+2x\\]</div><div class=\"facit-matte\">\\[=2x(2x^{2}-3x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[2x(2x^{2}-3x+1)\\]</div><div class=\"facit-matte\">\\[=4x^{3}-6x^{2}+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x(2x^{2}-3x+1)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 6 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{9x}{3}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-6}{3}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[9x-6=3(3x-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\)</p><div class=\"facit-matte\">\\[3(3x-2)=9x-6\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(3x-2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 8 är 4</p><div class=\"facit-matte\">\\[12=4\\cdot 3\\]</div><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4\\)</p><div class=\"facit-matte\">\\[\\frac{12}{4}=3\\]</div><div class=\"facit-matte\">\\[\\frac{-8x}{4}=-2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4\\) gånger parentesen</p><div class=\"facit-matte\">\\[12-8x=4(3-2x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4\\)</p><div class=\"facit-matte\">\\[4(3-2x)=12-8x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(3-2x)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 14 och 21 är 7</p><div class=\"facit-matte\">\\[14=7\\cdot 2\\]</div><div class=\"facit-matte\">\\[21=7\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7x\\)</p><div class=\"facit-matte\">\\[\\frac{14x^{2}}{7x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-21x}{7x}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7x\\) gånger parentesen</p><div class=\"facit-matte\">\\[14x^{2}-21x=7x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7x\\)</p><div class=\"facit-matte\">\\[7x(2x-3)=14x^{2}-21x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x(2x-3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4, 6 och 2 är 2</p><div class=\"facit-matte\">\\[4=2\\cdot 2\\]</div><div class=\"facit-matte\">\\[6=2\\cdot 3\\]</div><div class=\"facit-matte\">\\[2=2\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2x\\)</p><div class=\"facit-matte\">\\[\\frac{4x^{3}}{2x}=2x^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-6x^{2}}{2x}=-3x\\]</div><div class=\"facit-matte\">\\[\\frac{2x}{2x}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2x\\) gånger parentesen</p><div class=\"facit-matte\">\\[4x^{3}-6x^{2}+2x\\]</div><div class=\"facit-matte\">\\[=2x(2x^{2}-3x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2x\\)</p><div class=\"facit-matte\">\\[2x(2x^{2}-3x+1)\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p><div class=\"facit-matte\">\\[=4x^{3}-6x^{2}+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x(2x^{2}-3x+1)\\)</p></div></div></div></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194377,7 +194593,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(9x-6\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 6 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\qquad 6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{9x}{3}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-6}{3}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[9x-6=3(3x-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3(3x-2)=9x-6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(3x-2)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 6 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{9x}{3}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-6}{3}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[9x-6=3(3x-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\)</p><div class=\"facit-matte\">\\[3(3x-2)=9x-6\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(3x-2)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 9 och 6 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194386,7 +194602,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(12-8x\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 8 är 4</p><div class=\"facit-matte\">\\[12=4\\cdot 3\\qquad 8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4\\)</p><div class=\"facit-matte\">\\[\\frac{12}{4}=3\\]</div><div class=\"facit-matte\">\\[\\frac{-8x}{4}=-2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4\\) gånger parentesen</p><div class=\"facit-matte\">\\[12-8x=4(3-2x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[4(3-2x)=12-8x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(3-2x)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 8 är 4</p><div class=\"facit-matte\">\\[12=4\\cdot 3\\]</div><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4\\)</p><div class=\"facit-matte\">\\[\\frac{12}{4}=3\\]</div><div class=\"facit-matte\">\\[\\frac{-8x}{4}=-2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4\\) gånger parentesen</p><div class=\"facit-matte\">\\[12-8x=4(3-2x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4\\)</p><div class=\"facit-matte\">\\[4(3-2x)=12-8x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(3-2x)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 12 och 8 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194395,7 +194611,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(14x^{2}-21x\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 14 och 21 är 7</p><div class=\"facit-matte\">\\[14=7\\cdot 2\\qquad 21=7\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7x\\)</p><div class=\"facit-matte\">\\[\\frac{14x^{2}}{7x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-21x}{7x}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7x\\) gånger parentesen</p><div class=\"facit-matte\">\\[14x^{2}-21x=7x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[7x(2x-3)=14x^{2}-21x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x(2x-3)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 14 och 21 är 7</p><div class=\"facit-matte\">\\[14=7\\cdot 2\\]</div><div class=\"facit-matte\">\\[21=7\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7x\\)</p><div class=\"facit-matte\">\\[\\frac{14x^{2}}{7x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-21x}{7x}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7x\\) gånger parentesen</p><div class=\"facit-matte\">\\[14x^{2}-21x=7x(2x-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7x\\)</p><div class=\"facit-matte\">\\[7x(2x-3)=14x^{2}-21x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7x(2x-3)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 14 och 21 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194404,7 +194620,7 @@ window.BANKMA1 = [
       {
         "etikett": "d",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(4x^{3}-6x^{2}+2x\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4, 6 och 2 är 2</p><div class=\"facit-matte\">\\[4=2\\cdot 2\\]</div><div class=\"facit-matte\">\\[6=2\\cdot 3\\]</div><div class=\"facit-matte\">\\[2=2\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2x\\)</p><div class=\"facit-matte\">\\[\\frac{4x^{3}}{2x}=2x^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-6x^{2}}{2x}=-3x\\]</div><div class=\"facit-matte\">\\[\\frac{2x}{2x}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2x\\) gånger parentesen</p><div class=\"facit-matte\">\\[4x^{3}-6x^{2}+2x\\]</div><div class=\"facit-matte\">\\[=2x(2x^{2}-3x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[2x(2x^{2}-3x+1)\\]</div><div class=\"facit-matte\">\\[=4x^{3}-6x^{2}+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x(2x^{2}-3x+1)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4, 6 och 2 är 2</p><div class=\"facit-matte\">\\[4=2\\cdot 2\\]</div><div class=\"facit-matte\">\\[6=2\\cdot 3\\]</div><div class=\"facit-matte\">\\[2=2\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2x\\)</p><div class=\"facit-matte\">\\[\\frac{4x^{3}}{2x}=2x^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-6x^{2}}{2x}=-3x\\]</div><div class=\"facit-matte\">\\[\\frac{2x}{2x}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2x\\) gånger parentesen</p><div class=\"facit-matte\">\\[4x^{3}-6x^{2}+2x\\]</div><div class=\"facit-matte\">\\[=2x(2x^{2}-3x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2x\\)</p><div class=\"facit-matte\">\\[2x(2x^{2}-3x+1)\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p><div class=\"facit-matte\">\\[=4x^{3}-6x^{2}+2x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2x(2x^{2}-3x+1)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som 4, 6 och 2 alla är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194413,7 +194629,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 9 och 6 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Vilket är det största tal som både 12 och 8 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>c)</strong> Vilket är det största tal som både 14 och 21 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>d)</strong> Vilket är det största tal som 4, 6 och 2 alla är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1690",
@@ -194427,7 +194644,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bryt ut största möjliga faktor ur \\(3x^{2}-x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 3 och 1 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{3x^{2}}{x}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-x}{x}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x^{2}-x=x(3x-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[x(3x-1)=3x^{2}-x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(3x-1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 3 och 1 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{3x^{2}}{x}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-x}{x}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x^{2}-x=x(3x-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\)</p><div class=\"facit-matte\">\\[x(3x-1)=3x^{2}-x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(3x-1)\\)</p></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194440,9 +194657,10 @@ window.BANKMA1 = [
     "rättSvar": "x(3x-1)",
     "tolerans": 1e-09,
     "svarFormat": "största_faktor",
-    "ledtrad": "<p>Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
+    "ledtrad": "<p>Vilken bokstav finns i båda termerna? Vad blir kvar av \\(-x\\) när du bryter ut den?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1691",
@@ -194456,7 +194674,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(20x+30\\)</div><div>b) \\(-4x-8\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 20 och 30 är 10</p><div class=\"facit-matte\">\\[20=10\\cdot 2\\qquad 30=10\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(10\\)</p><div class=\"facit-matte\">\\[\\frac{20x}{10}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{30}{10}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(10\\) gånger parentesen</p><div class=\"facit-matte\">\\[20x+30=10(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(10\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[10(2x+3)=20x+30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10(2x+3)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 8 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\qquad 8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer är negativa. Bryt ut \\(-4\\), så att termerna i parentesen blir positiva</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(-4\\)</p><div class=\"facit-matte\">\\[\\frac{-4x}{-4}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-8}{-4}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(-4\\) gånger parentesen</p><div class=\"facit-matte\">\\[-4x-8=-4(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(-4\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[-4(x+2)=-4x-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4(x+2)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 20 och 30 är 10</p><div class=\"facit-matte\">\\[20=10\\cdot 2\\]</div><div class=\"facit-matte\">\\[30=10\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(10\\)</p><div class=\"facit-matte\">\\[\\frac{20x}{10}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{30}{10}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(10\\) gånger parentesen</p><div class=\"facit-matte\">\\[20x+30=10(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(10\\)</p><div class=\"facit-matte\">\\[10(2x+3)=20x+30\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10(2x+3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 8 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\]</div><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer är negativa. Bryt ut \\(-4\\), så att termerna i parentesen blir positiva</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(-4\\)</p><div class=\"facit-matte\">\\[\\frac{-4x}{-4}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-8}{-4}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(-4\\) gånger parentesen</p><div class=\"facit-matte\">\\[-4x-8=-4(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(-4\\)</p><div class=\"facit-matte\">\\[-4(x+2)=-4x-8\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4(x+2)\\)</p></div></div></div></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194481,7 +194699,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(20x+30\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 20 och 30 är 10</p><div class=\"facit-matte\">\\[20=10\\cdot 2\\qquad 30=10\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(10\\)</p><div class=\"facit-matte\">\\[\\frac{20x}{10}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{30}{10}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(10\\) gånger parentesen</p><div class=\"facit-matte\">\\[20x+30=10(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(10\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[10(2x+3)=20x+30\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10(2x+3)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 20 och 30 är 10</p><div class=\"facit-matte\">\\[20=10\\cdot 2\\]</div><div class=\"facit-matte\">\\[30=10\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(10\\)</p><div class=\"facit-matte\">\\[\\frac{20x}{10}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{30}{10}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(10\\) gånger parentesen</p><div class=\"facit-matte\">\\[20x+30=10(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(10\\)</p><div class=\"facit-matte\">\\[10(2x+3)=20x+30\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10(2x+3)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 20 och 30 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194490,7 +194708,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(-4x-8\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 8 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\qquad 8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer är negativa. Bryt ut \\(-4\\), så att termerna i parentesen blir positiva</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(-4\\)</p><div class=\"facit-matte\">\\[\\frac{-4x}{-4}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-8}{-4}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(-4\\) gånger parentesen</p><div class=\"facit-matte\">\\[-4x-8=-4(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(-4\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[-4(x+2)=-4x-8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4(x+2)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 8 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\]</div><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer är negativa. Bryt ut \\(-4\\), så att termerna i parentesen blir positiva</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(-4\\)</p><div class=\"facit-matte\">\\[\\frac{-4x}{-4}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-8}{-4}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(-4\\) gånger parentesen</p><div class=\"facit-matte\">\\[-4x-8=-4(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(-4\\)</p><div class=\"facit-matte\">\\[-4(x+2)=-4x-8\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-4(x+2)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 4 och 8 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194499,7 +194717,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 20 och 30 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Vilket är det största tal som både 4 och 8 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1692",
@@ -194513,7 +194732,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bryt ut största möjliga faktor ur \\(16x^{2}+24x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 16 och 24 är 8</p><div class=\"facit-matte\">\\[16=8\\cdot 2\\qquad 24=8\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8x\\)</p><div class=\"facit-matte\">\\[\\frac{16x^{2}}{8x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{24x}{8x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8x\\) gånger parentesen</p><div class=\"facit-matte\">\\[16x^{2}+24x=8x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[8x(2x+3)=16x^{2}+24x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x(2x+3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 16 och 24 är 8</p><div class=\"facit-matte\">\\[16=8\\cdot 2\\]</div><div class=\"facit-matte\">\\[24=8\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8x\\)</p><div class=\"facit-matte\">\\[\\frac{16x^{2}}{8x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{24x}{8x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8x\\) gånger parentesen</p><div class=\"facit-matte\">\\[16x^{2}+24x=8x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8x\\)</p><div class=\"facit-matte\">\\[8x(2x+3)=16x^{2}+24x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x(2x+3)\\)</p></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194528,7 +194747,8 @@ window.BANKMA1 = [
     "svarFormat": "största_faktor",
     "ledtrad": "<p>Vilket är det största tal som både 16 och 24 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1693",
@@ -194542,7 +194762,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(2x+10\\)</div><div>b) \\(x^{3}-4x^{2}\\)</div><div>c) \\(18x^{2}-12x+6\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 2 och 10 är 2</p><div class=\"facit-matte\">\\[2=2\\cdot 1\\qquad 10=2\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2\\)</p><div class=\"facit-matte\">\\[\\frac{2x}{2}=x\\]</div><div class=\"facit-matte\">\\[\\frac{10}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2\\) gånger parentesen</p><div class=\"facit-matte\">\\[2x+10=2(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[2(x+5)=2x+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x+5)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 4 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{x^{3}}{x^{2}}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-4x^{2}}{x^{2}}=-4\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{3}-4x^{2}=x^{2}(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x^{2}\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[x^{2}(x-4)=x^{3}-4x^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{2}(x-4)\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 18, 12 och 6 är 6</p><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[6=6\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{18x^{2}}{6}=3x^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-12x}{6}=-2x\\]</div><div class=\"facit-matte\">\\[\\frac{6}{6}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[18x^{2}-12x+6\\]</div><div class=\"facit-matte\">\\[=6(3x^{2}-2x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6(3x^{2}-2x+1)\\]</div><div class=\"facit-matte\">\\[=18x^{2}-12x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(3x^{2}-2x+1)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 2 och 10 är 2</p><div class=\"facit-matte\">\\[2=2\\cdot 1\\]</div><div class=\"facit-matte\">\\[10=2\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2\\)</p><div class=\"facit-matte\">\\[\\frac{2x}{2}=x\\]</div><div class=\"facit-matte\">\\[\\frac{10}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2\\) gånger parentesen</p><div class=\"facit-matte\">\\[2x+10=2(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2\\)</p><div class=\"facit-matte\">\\[2(x+5)=2x+10\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x+5)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 4 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{x^{3}}{x^{2}}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-4x^{2}}{x^{2}}=-4\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{3}-4x^{2}=x^{2}(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x^{2}\\)</p><div class=\"facit-matte\">\\[x^{2}(x-4)=x^{3}-4x^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{2}(x-4)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 18, 12 och 6 är 6</p><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[6=6\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{18x^{2}}{6}=3x^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-12x}{6}=-2x\\]</div><div class=\"facit-matte\">\\[\\frac{6}{6}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[18x^{2}-12x+6\\]</div><div class=\"facit-matte\">\\[=6(3x^{2}-2x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\)</p><div class=\"facit-matte\">\\[6(3x^{2}-2x+1)\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p><div class=\"facit-matte\">\\[=18x^{2}-12x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(3x^{2}-2x+1)\\)</p></div></div></div></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194569,7 +194789,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(2x+10\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 2 och 10 är 2</p><div class=\"facit-matte\">\\[2=2\\cdot 1\\qquad 10=2\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2\\)</p><div class=\"facit-matte\">\\[\\frac{2x}{2}=x\\]</div><div class=\"facit-matte\">\\[\\frac{10}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2\\) gånger parentesen</p><div class=\"facit-matte\">\\[2x+10=2(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[2(x+5)=2x+10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x+5)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 2 och 10 är 2</p><div class=\"facit-matte\">\\[2=2\\cdot 1\\]</div><div class=\"facit-matte\">\\[10=2\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2\\)</p><div class=\"facit-matte\">\\[\\frac{2x}{2}=x\\]</div><div class=\"facit-matte\">\\[\\frac{10}{2}=5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2\\) gånger parentesen</p><div class=\"facit-matte\">\\[2x+10=2(x+5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2\\)</p><div class=\"facit-matte\">\\[2(x+5)=2x+10\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x+5)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 2 och 10 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194578,8 +194798,8 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(x^{3}-4x^{2}\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 4 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{x^{3}}{x^{2}}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-4x^{2}}{x^{2}}=-4\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{3}-4x^{2}=x^{2}(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x^{2}\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[x^{2}(x-4)=x^{3}-4x^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{2}(x-4)\\)</p></div>",
-        "ledtrad": "<p>Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 4 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{x^{3}}{x^{2}}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-4x^{2}}{x^{2}}=-4\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{3}-4x^{2}=x^{2}(x-4)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x^{2}\\)</p><div class=\"facit-matte\">\\[x^{2}(x-4)=x^{3}-4x^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x^{2}(x-4)\\)</p></div>",
+        "ledtrad": "<p>Vilken bokstav finns i båda termerna, och vilken är dess lägsta potens där?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -194587,16 +194807,17 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(18x^{2}-12x+6\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 18, 12 och 6 är 6</p><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[6=6\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{18x^{2}}{6}=3x^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-12x}{6}=-2x\\]</div><div class=\"facit-matte\">\\[\\frac{6}{6}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[18x^{2}-12x+6\\]</div><div class=\"facit-matte\">\\[=6(3x^{2}-2x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6(3x^{2}-2x+1)\\]</div><div class=\"facit-matte\">\\[=18x^{2}-12x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(3x^{2}-2x+1)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 18, 12 och 6 är 6</p><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[6=6\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6\\)</p><div class=\"facit-matte\">\\[\\frac{18x^{2}}{6}=3x^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-12x}{6}=-2x\\]</div><div class=\"facit-matte\">\\[\\frac{6}{6}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6\\) gånger parentesen</p><div class=\"facit-matte\">\\[18x^{2}-12x+6\\]</div><div class=\"facit-matte\">\\[=6(3x^{2}-2x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6\\)</p><div class=\"facit-matte\">\\[6(3x^{2}-2x+1)\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p><div class=\"facit-matte\">\\[=18x^{2}-12x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6(3x^{2}-2x+1)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som 18, 12 och 6 alla är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 2 och 10 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>c)</strong> Vilket är det största tal som 18, 12 och 6 alla är delbara med? Finns det någon bokstav som står i alla termer?</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 2 och 10 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Vilken bokstav finns i båda termerna, och vilken är dess lägsta potens där?</p><p><strong>c)</strong> Vilket är det största tal som 18, 12 och 6 alla är delbara med? Finns det någon bokstav som står i alla termer?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1694",
@@ -194610,7 +194831,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "4/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(6ab+9a\\)</div><div>b) \\(4xy-8x^{2}y\\)</div><div>c) \\(10a^{2}b+15ab^{2}\\)</div><div>d) \\(12x^{2}y^{3}-18xy^{2}\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3a\\)</p><div class=\"facit-matte\">\\[\\frac{6ab}{3a}=2b\\]</div><div class=\"facit-matte\">\\[\\frac{9a}{3a}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3a\\) gånger parentesen</p><div class=\"facit-matte\">\\[6ab+9a=3a(2b+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3a\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3a(2b+3)=6ab+9a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a(2b+3)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 8 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\qquad 8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4xy\\)</p><div class=\"facit-matte\">\\[\\frac{4xy}{4xy}=1\\]</div><div class=\"facit-matte\">\\[\\frac{-8x^{2}y}{4xy}=-2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[4xy-8x^{2}y=4xy(1-2x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4xy\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[4xy(1-2x)=4xy-8x^{2}y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4xy(1-2x)\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10 och 15 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\qquad 15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5ab\\)</p><div class=\"facit-matte\">\\[\\frac{10a^{2}b}{5ab}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{15ab^{2}}{5ab}=3b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[10a^{2}b+15ab^{2}=5ab(2a+3b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5ab\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5ab(2a+3b)=10a^{2}b+15ab^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5ab(2a+3b)\\)</p></div><p><strong>d)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\qquad 18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6xy^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{2}y^{3}}{6xy^{2}}=2xy\\]</div><div class=\"facit-matte\">\\[\\frac{-18xy^{2}}{6xy^{2}}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6xy^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{2}y^{3}-18xy^{2}=6xy^{2}(2xy-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6xy^{2}\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6xy^{2}(2xy-3)=12x^{2}y^{3}-18xy^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6xy^{2}(2xy-3)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3a\\)</p><div class=\"facit-matte\">\\[\\frac{6ab}{3a}=2b\\]</div><div class=\"facit-matte\">\\[\\frac{9a}{3a}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3a\\) gånger parentesen</p><div class=\"facit-matte\">\\[6ab+9a=3a(2b+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3a\\)</p><div class=\"facit-matte\">\\[3a(2b+3)=6ab+9a\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a(2b+3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 8 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\]</div><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4xy\\)</p><div class=\"facit-matte\">\\[\\frac{4xy}{4xy}=1\\]</div><div class=\"facit-matte\">\\[\\frac{-8x^{2}y}{4xy}=-2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[4xy-8x^{2}y=4xy(1-2x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4xy\\)</p><div class=\"facit-matte\">\\[4xy(1-2x)=4xy-8x^{2}y\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4xy(1-2x)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10 och 15 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5ab\\)</p><div class=\"facit-matte\">\\[\\frac{10a^{2}b}{5ab}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{15ab^{2}}{5ab}=3b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[10a^{2}b+15ab^{2}=5ab(2a+3b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5ab\\)</p><div class=\"facit-matte\">\\[5ab(2a+3b)=10a^{2}b+15ab^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5ab(2a+3b)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">d)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6xy^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{2}y^{3}}{6xy^{2}}=2xy\\]</div><div class=\"facit-matte\">\\[\\frac{-18xy^{2}}{6xy^{2}}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6xy^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{2}y^{3}-18xy^{2}=6xy^{2}(2xy-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6xy^{2}\\)</p><div class=\"facit-matte\">\\[6xy^{2}(2xy-3)=12x^{2}y^{3}-18xy^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6xy^{2}(2xy-3)\\)</p></div></div></div></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": false,
@@ -194639,8 +194860,8 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(6ab+9a\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3a\\)</p><div class=\"facit-matte\">\\[\\frac{6ab}{3a}=2b\\]</div><div class=\"facit-matte\">\\[\\frac{9a}{3a}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3a\\) gånger parentesen</p><div class=\"facit-matte\">\\[6ab+9a=3a(2b+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3a\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3a(2b+3)=6ab+9a\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a(2b+3)\\)</p></div>",
-        "ledtrad": "<p>Vilket är det största tal som både 6 och 9 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3a\\)</p><div class=\"facit-matte\">\\[\\frac{6ab}{3a}=2b\\]</div><div class=\"facit-matte\">\\[\\frac{9a}{3a}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3a\\) gånger parentesen</p><div class=\"facit-matte\">\\[6ab+9a=3a(2b+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3a\\)</p><div class=\"facit-matte\">\\[3a(2b+3)=6ab+9a\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a(2b+3)\\)</p></div>",
+        "ledtrad": "<p>Vilket är det största tal som både 6 och 9 är delbara med? Finns \\(b\\) i båda termerna?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -194648,7 +194869,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(4xy-8x^{2}y\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 8 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\qquad 8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4xy\\)</p><div class=\"facit-matte\">\\[\\frac{4xy}{4xy}=1\\]</div><div class=\"facit-matte\">\\[\\frac{-8x^{2}y}{4xy}=-2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[4xy-8x^{2}y=4xy(1-2x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4xy\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[4xy(1-2x)=4xy-8x^{2}y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4xy(1-2x)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 4 och 8 är 4</p><div class=\"facit-matte\">\\[4=4\\cdot 1\\]</div><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4xy\\)</p><div class=\"facit-matte\">\\[\\frac{4xy}{4xy}=1\\]</div><div class=\"facit-matte\">\\[\\frac{-8x^{2}y}{4xy}=-2x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[4xy-8x^{2}y=4xy(1-2x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4xy\\)</p><div class=\"facit-matte\">\\[4xy(1-2x)=4xy-8x^{2}y\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4xy(1-2x)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 4 och 8 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194657,7 +194878,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(10a^{2}b+15ab^{2}\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10 och 15 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\qquad 15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5ab\\)</p><div class=\"facit-matte\">\\[\\frac{10a^{2}b}{5ab}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{15ab^{2}}{5ab}=3b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[10a^{2}b+15ab^{2}=5ab(2a+3b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5ab\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5ab(2a+3b)=10a^{2}b+15ab^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5ab(2a+3b)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10 och 15 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5ab\\)</p><div class=\"facit-matte\">\\[\\frac{10a^{2}b}{5ab}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{15ab^{2}}{5ab}=3b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[10a^{2}b+15ab^{2}=5ab(2a+3b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5ab\\)</p><div class=\"facit-matte\">\\[5ab(2a+3b)=10a^{2}b+15ab^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5ab(2a+3b)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 10 och 15 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194666,16 +194887,17 @@ window.BANKMA1 = [
       {
         "etikett": "d",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(12x^{2}y^{3}-18xy^{2}\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\qquad 18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6xy^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{2}y^{3}}{6xy^{2}}=2xy\\]</div><div class=\"facit-matte\">\\[\\frac{-18xy^{2}}{6xy^{2}}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6xy^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{2}y^{3}-18xy^{2}=6xy^{2}(2xy-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6xy^{2}\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[6xy^{2}(2xy-3)=12x^{2}y^{3}-18xy^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6xy^{2}(2xy-3)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 12 och 18 är 6</p><div class=\"facit-matte\">\\[12=6\\cdot 2\\]</div><div class=\"facit-matte\">\\[18=6\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y^{2}\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(6xy^{2}\\)</p><div class=\"facit-matte\">\\[\\frac{12x^{2}y^{3}}{6xy^{2}}=2xy\\]</div><div class=\"facit-matte\">\\[\\frac{-18xy^{2}}{6xy^{2}}=-3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(6xy^{2}\\) gånger parentesen</p><div class=\"facit-matte\">\\[12x^{2}y^{3}-18xy^{2}=6xy^{2}(2xy-3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(6xy^{2}\\)</p><div class=\"facit-matte\">\\[6xy^{2}(2xy-3)=12x^{2}y^{3}-18xy^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6xy^{2}(2xy-3)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 12 och 18 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 6 och 9 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>b)</strong> Vilket är det största tal som både 4 och 8 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>c)</strong> Vilket är det största tal som både 10 och 15 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>d)</strong> Vilket är det största tal som både 12 och 18 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 6 och 9 är delbara med? Finns \\(b\\) i båda termerna?</p><p><strong>b)</strong> Vilket är det största tal som både 4 och 8 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>c)</strong> Vilket är det största tal som både 10 och 15 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>d)</strong> Vilket är det största tal som både 12 och 18 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1695",
@@ -194689,7 +194911,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(5ab+10b\\)</div><div>b) \\(3x^{2}y+6xy\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 5 och 10 är 5</p><div class=\"facit-matte\">\\[5=5\\cdot 1\\qquad 10=5\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5b\\)</p><div class=\"facit-matte\">\\[\\frac{5ab}{5b}=a\\]</div><div class=\"facit-matte\">\\[\\frac{10b}{5b}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5b\\) gånger parentesen</p><div class=\"facit-matte\">\\[5ab+10b=5b(a+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5b\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5b(a+2)=5ab+10b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5b(a+2)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 3 och 6 är 3</p><div class=\"facit-matte\">\\[3=3\\cdot 1\\qquad 6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3xy\\)</p><div class=\"facit-matte\">\\[\\frac{3x^{2}y}{3xy}=x\\]</div><div class=\"facit-matte\">\\[\\frac{6xy}{3xy}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x^{2}y+6xy=3xy(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3xy\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3xy(x+2)=3x^{2}y+6xy\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3xy(x+2)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 5 och 10 är 5</p><div class=\"facit-matte\">\\[5=5\\cdot 1\\]</div><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5b\\)</p><div class=\"facit-matte\">\\[\\frac{5ab}{5b}=a\\]</div><div class=\"facit-matte\">\\[\\frac{10b}{5b}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5b\\) gånger parentesen</p><div class=\"facit-matte\">\\[5ab+10b=5b(a+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5b\\)</p><div class=\"facit-matte\">\\[5b(a+2)=5ab+10b\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5b(a+2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 3 och 6 är 3</p><div class=\"facit-matte\">\\[3=3\\cdot 1\\]</div><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3xy\\)</p><div class=\"facit-matte\">\\[\\frac{3x^{2}y}{3xy}=x\\]</div><div class=\"facit-matte\">\\[\\frac{6xy}{3xy}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x^{2}y+6xy=3xy(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3xy\\)</p><div class=\"facit-matte\">\\[3xy(x+2)=3x^{2}y+6xy\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3xy(x+2)\\)</p></div></div></div></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": false,
@@ -194714,7 +194936,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(5ab+10b\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 5 och 10 är 5</p><div class=\"facit-matte\">\\[5=5\\cdot 1\\qquad 10=5\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5b\\)</p><div class=\"facit-matte\">\\[\\frac{5ab}{5b}=a\\]</div><div class=\"facit-matte\">\\[\\frac{10b}{5b}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5b\\) gånger parentesen</p><div class=\"facit-matte\">\\[5ab+10b=5b(a+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5b\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5b(a+2)=5ab+10b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5b(a+2)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 5 och 10 är 5</p><div class=\"facit-matte\">\\[5=5\\cdot 1\\]</div><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5b\\)</p><div class=\"facit-matte\">\\[\\frac{5ab}{5b}=a\\]</div><div class=\"facit-matte\">\\[\\frac{10b}{5b}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5b\\) gånger parentesen</p><div class=\"facit-matte\">\\[5ab+10b=5b(a+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5b\\)</p><div class=\"facit-matte\">\\[5b(a+2)=5ab+10b\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5b(a+2)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 5 och 10 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194723,7 +194945,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(3x^{2}y+6xy\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 3 och 6 är 3</p><div class=\"facit-matte\">\\[3=3\\cdot 1\\qquad 6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3xy\\)</p><div class=\"facit-matte\">\\[\\frac{3x^{2}y}{3xy}=x\\]</div><div class=\"facit-matte\">\\[\\frac{6xy}{3xy}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x^{2}y+6xy=3xy(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3xy\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3xy(x+2)=3x^{2}y+6xy\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3xy(x+2)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 3 och 6 är 3</p><div class=\"facit-matte\">\\[3=3\\cdot 1\\]</div><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3xy\\)</p><div class=\"facit-matte\">\\[\\frac{3x^{2}y}{3xy}=x\\]</div><div class=\"facit-matte\">\\[\\frac{6xy}{3xy}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x^{2}y+6xy=3xy(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3xy\\)</p><div class=\"facit-matte\">\\[3xy(x+2)=3x^{2}y+6xy\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3xy(x+2)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 3 och 6 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194732,7 +194954,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 5 och 10 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>b)</strong> Vilket är det största tal som både 3 och 6 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1696",
@@ -194746,7 +194969,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bryt ut största möjliga faktor ur \\(8a^{2}-4ab\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 4 är 4</p><div class=\"facit-matte\">\\[8=4\\cdot 2\\qquad 4=4\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4a\\)</p><div class=\"facit-matte\">\\[\\frac{8a^{2}}{4a}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{-4ab}{4a}=-b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4a\\) gånger parentesen</p><div class=\"facit-matte\">\\[8a^{2}-4ab=4a(2a-b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4a\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[4a(2a-b)=8a^{2}-4ab\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4a(2a-b)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 4 är 4</p><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div><div class=\"facit-matte\">\\[4=4\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(4a\\)</p><div class=\"facit-matte\">\\[\\frac{8a^{2}}{4a}=2a\\]</div><div class=\"facit-matte\">\\[\\frac{-4ab}{4a}=-b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(4a\\) gånger parentesen</p><div class=\"facit-matte\">\\[8a^{2}-4ab=4a(2a-b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(4a\\)</p><div class=\"facit-matte\">\\[4a(2a-b)=8a^{2}-4ab\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4a(2a-b)\\)</p></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": false,
@@ -194761,7 +194984,8 @@ window.BANKMA1 = [
     "svarFormat": "största_faktor",
     "ledtrad": "<p>Vilket är det största tal som både 8 och 4 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1697",
@@ -194775,7 +194999,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(7xy+21y\\)</div><div>b) \\(9a^{3}b^{2}-6a^{2}b\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 7 och 21 är 7</p><div class=\"facit-matte\">\\[7=7\\cdot 1\\qquad 21=7\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7y\\)</p><div class=\"facit-matte\">\\[\\frac{7xy}{7y}=x\\]</div><div class=\"facit-matte\">\\[\\frac{21y}{7y}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7y\\) gånger parentesen</p><div class=\"facit-matte\">\\[7xy+21y=7y(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7y\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[7y(x+3)=7xy+21y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7y(x+3)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 6 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\qquad 6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a^{2}\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3a^{2}b\\)</p><div class=\"facit-matte\">\\[\\frac{9a^{3}b^{2}}{3a^{2}b}=3ab\\]</div><div class=\"facit-matte\">\\[\\frac{-6a^{2}b}{3a^{2}b}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3a^{2}b\\) gånger parentesen</p><div class=\"facit-matte\">\\[9a^{3}b^{2}-6a^{2}b=3a^{2}b(3ab-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3a^{2}b\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3a^{2}b(3ab-2)=9a^{3}b^{2}-6a^{2}b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^{2}b(3ab-2)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 7 och 21 är 7</p><div class=\"facit-matte\">\\[7=7\\cdot 1\\]</div><div class=\"facit-matte\">\\[21=7\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7y\\)</p><div class=\"facit-matte\">\\[\\frac{7xy}{7y}=x\\]</div><div class=\"facit-matte\">\\[\\frac{21y}{7y}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7y\\) gånger parentesen</p><div class=\"facit-matte\">\\[7xy+21y=7y(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7y\\)</p><div class=\"facit-matte\">\\[7y(x+3)=7xy+21y\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7y(x+3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 6 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a^{2}\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3a^{2}b\\)</p><div class=\"facit-matte\">\\[\\frac{9a^{3}b^{2}}{3a^{2}b}=3ab\\]</div><div class=\"facit-matte\">\\[\\frac{-6a^{2}b}{3a^{2}b}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3a^{2}b\\) gånger parentesen</p><div class=\"facit-matte\">\\[9a^{3}b^{2}-6a^{2}b=3a^{2}b(3ab-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3a^{2}b\\)</p><div class=\"facit-matte\">\\[3a^{2}b(3ab-2)=9a^{3}b^{2}-6a^{2}b\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^{2}b(3ab-2)\\)</p></div></div></div></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": false,
@@ -194800,7 +195024,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(7xy+21y\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 7 och 21 är 7</p><div class=\"facit-matte\">\\[7=7\\cdot 1\\qquad 21=7\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7y\\)</p><div class=\"facit-matte\">\\[\\frac{7xy}{7y}=x\\]</div><div class=\"facit-matte\">\\[\\frac{21y}{7y}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7y\\) gånger parentesen</p><div class=\"facit-matte\">\\[7xy+21y=7y(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7y\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[7y(x+3)=7xy+21y\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7y(x+3)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 7 och 21 är 7</p><div class=\"facit-matte\">\\[7=7\\cdot 1\\]</div><div class=\"facit-matte\">\\[21=7\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(7y\\)</p><div class=\"facit-matte\">\\[\\frac{7xy}{7y}=x\\]</div><div class=\"facit-matte\">\\[\\frac{21y}{7y}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(7y\\) gånger parentesen</p><div class=\"facit-matte\">\\[7xy+21y=7y(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(7y\\)</p><div class=\"facit-matte\">\\[7y(x+3)=7xy+21y\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7y(x+3)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 7 och 21 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194809,7 +195033,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(9a^{3}b^{2}-6a^{2}b\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 6 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\qquad 6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a^{2}\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3a^{2}b\\)</p><div class=\"facit-matte\">\\[\\frac{9a^{3}b^{2}}{3a^{2}b}=3ab\\]</div><div class=\"facit-matte\">\\[\\frac{-6a^{2}b}{3a^{2}b}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3a^{2}b\\) gånger parentesen</p><div class=\"facit-matte\">\\[9a^{3}b^{2}-6a^{2}b=3a^{2}b(3ab-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3a^{2}b\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3a^{2}b(3ab-2)=9a^{3}b^{2}-6a^{2}b\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^{2}b(3ab-2)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 9 och 6 är 3</p><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a^{2}\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3a^{2}b\\)</p><div class=\"facit-matte\">\\[\\frac{9a^{3}b^{2}}{3a^{2}b}=3ab\\]</div><div class=\"facit-matte\">\\[\\frac{-6a^{2}b}{3a^{2}b}=-2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3a^{2}b\\) gånger parentesen</p><div class=\"facit-matte\">\\[9a^{3}b^{2}-6a^{2}b=3a^{2}b(3ab-2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3a^{2}b\\)</p><div class=\"facit-matte\">\\[3a^{2}b(3ab-2)=9a^{3}b^{2}-6a^{2}b\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3a^{2}b(3ab-2)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 9 och 6 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194818,7 +195042,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 7 och 21 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>b)</strong> Vilket är det största tal som både 9 och 6 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1698",
@@ -194832,7 +195057,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(3x+6\\)</div><div>b) \\(15x-25\\)</div><div>c) \\(6x^{2}-15x\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 3 och 6 är 3</p><div class=\"facit-matte\">\\[3=3\\cdot 1\\qquad 6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{3x}{3}=x\\]</div><div class=\"facit-matte\">\\[\\frac{6}{3}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x+6=3(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3(x+2)=3x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(x+2)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{15x}{5}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-25}{5}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x-25=5(3x-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5(3x-5)=15x-25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(3x-5)\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 15 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\qquad 15=3\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[\\frac{6x^{2}}{3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-15x}{3x}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x^{2}-15x=3x(2x-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3x(2x-5)=6x^{2}-15x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(2x-5)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 3 och 6 är 3</p><div class=\"facit-matte\">\\[3=3\\cdot 1\\]</div><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{3x}{3}=x\\]</div><div class=\"facit-matte\">\\[\\frac{6}{3}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x+6=3(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\)</p><div class=\"facit-matte\">\\[3(x+2)=3x+6\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(x+2)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div><div class=\"facit-matte\">\\[25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{15x}{5}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-25}{5}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x-25=5(3x-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\)</p><div class=\"facit-matte\">\\[5(3x-5)=15x-25\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(3x-5)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 15 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div><div class=\"facit-matte\">\\[15=3\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[\\frac{6x^{2}}{3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-15x}{3x}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x^{2}-15x=3x(2x-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3x\\)</p><div class=\"facit-matte\">\\[3x(2x-5)=6x^{2}-15x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(2x-5)\\)</p></div></div></div></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194859,7 +195084,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(3x+6\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 3 och 6 är 3</p><div class=\"facit-matte\">\\[3=3\\cdot 1\\qquad 6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{3x}{3}=x\\]</div><div class=\"facit-matte\">\\[\\frac{6}{3}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x+6=3(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3(x+2)=3x+6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(x+2)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 3 och 6 är 3</p><div class=\"facit-matte\">\\[3=3\\cdot 1\\]</div><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3\\)</p><div class=\"facit-matte\">\\[\\frac{3x}{3}=x\\]</div><div class=\"facit-matte\">\\[\\frac{6}{3}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3\\) gånger parentesen</p><div class=\"facit-matte\">\\[3x+6=3(x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3\\)</p><div class=\"facit-matte\">\\[3(x+2)=3x+6\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(x+2)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 3 och 6 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194868,7 +195093,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(15x-25\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{15x}{5}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-25}{5}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x-25=5(3x-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5(3x-5)=15x-25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(3x-5)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 25 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div><div class=\"facit-matte\">\\[25=5\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5\\)</p><div class=\"facit-matte\">\\[\\frac{15x}{5}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-25}{5}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x-25=5(3x-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5\\)</p><div class=\"facit-matte\">\\[5(3x-5)=15x-25\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5(3x-5)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 15 och 25 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194877,7 +195102,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(6x^{2}-15x\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 15 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\qquad 15=3\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[\\frac{6x^{2}}{3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-15x}{3x}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x^{2}-15x=3x(2x-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[3x(2x-5)=6x^{2}-15x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(2x-5)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 15 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div><div class=\"facit-matte\">\\[15=3\\cdot 5\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[\\frac{6x^{2}}{3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-15x}{3x}=-5\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[6x^{2}-15x=3x(2x-5)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(3x\\)</p><div class=\"facit-matte\">\\[3x(2x-5)=6x^{2}-15x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x(2x-5)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 6 och 15 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194886,7 +195111,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 3 och 6 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Vilket är det största tal som både 15 och 25 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>c)</strong> Vilket är det största tal som både 6 och 15 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1699",
@@ -194900,7 +195126,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bryt ut största möjliga faktor ur \\(x^{2}-7x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 7 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x^{2}}{x}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-7x}{x}=-7\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{2}-7x=x(x-7)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[x(x-7)=x^{2}-7x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x-7)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 7 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(x\\)</p><div class=\"facit-matte\">\\[\\frac{x^{2}}{x}=x\\]</div><div class=\"facit-matte\">\\[\\frac{-7x}{x}=-7\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(x\\) gånger parentesen</p><div class=\"facit-matte\">\\[x^{2}-7x=x(x-7)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(x\\)</p><div class=\"facit-matte\">\\[x(x-7)=x^{2}-7x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x(x-7)\\)</p></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194913,9 +195139,10 @@ window.BANKMA1 = [
     "rättSvar": "x(x-7)",
     "tolerans": 1e-09,
     "svarFormat": "största_faktor",
-    "ledtrad": "<p>Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
+    "ledtrad": "<p>Vilken bokstav finns i båda termerna, och vad blir kvar av \\(-7x\\) när du bryter ut den?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1700",
@@ -194929,7 +195156,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(11x+33\\)</div><div>b) \\(24x^{2}+16x\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 11 och 33 är 11</p><div class=\"facit-matte\">\\[11=11\\cdot 1\\qquad 33=11\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(11\\)</p><div class=\"facit-matte\">\\[\\frac{11x}{11}=x\\]</div><div class=\"facit-matte\">\\[\\frac{33}{11}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(11\\) gånger parentesen</p><div class=\"facit-matte\">\\[11x+33=11(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(11\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[11(x+3)=11x+33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11(x+3)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 24 och 16 är 8</p><div class=\"facit-matte\">\\[24=8\\cdot 3\\qquad 16=8\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8x\\)</p><div class=\"facit-matte\">\\[\\frac{24x^{2}}{8x}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{16x}{8x}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8x\\) gånger parentesen</p><div class=\"facit-matte\">\\[24x^{2}+16x=8x(3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[8x(3x+2)=24x^{2}+16x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x(3x+2)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 11 och 33 är 11</p><div class=\"facit-matte\">\\[11=11\\cdot 1\\]</div><div class=\"facit-matte\">\\[33=11\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(11\\)</p><div class=\"facit-matte\">\\[\\frac{11x}{11}=x\\]</div><div class=\"facit-matte\">\\[\\frac{33}{11}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(11\\) gånger parentesen</p><div class=\"facit-matte\">\\[11x+33=11(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(11\\)</p><div class=\"facit-matte\">\\[11(x+3)=11x+33\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11(x+3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 24 och 16 är 8</p><div class=\"facit-matte\">\\[24=8\\cdot 3\\]</div><div class=\"facit-matte\">\\[16=8\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8x\\)</p><div class=\"facit-matte\">\\[\\frac{24x^{2}}{8x}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{16x}{8x}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8x\\) gånger parentesen</p><div class=\"facit-matte\">\\[24x^{2}+16x=8x(3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8x\\)</p><div class=\"facit-matte\">\\[8x(3x+2)=24x^{2}+16x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x(3x+2)\\)</p></div></div></div></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -194954,7 +195181,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(11x+33\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 11 och 33 är 11</p><div class=\"facit-matte\">\\[11=11\\cdot 1\\qquad 33=11\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(11\\)</p><div class=\"facit-matte\">\\[\\frac{11x}{11}=x\\]</div><div class=\"facit-matte\">\\[\\frac{33}{11}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(11\\) gånger parentesen</p><div class=\"facit-matte\">\\[11x+33=11(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(11\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[11(x+3)=11x+33\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11(x+3)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 11 och 33 är 11</p><div class=\"facit-matte\">\\[11=11\\cdot 1\\]</div><div class=\"facit-matte\">\\[33=11\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(11\\)</p><div class=\"facit-matte\">\\[\\frac{11x}{11}=x\\]</div><div class=\"facit-matte\">\\[\\frac{33}{11}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(11\\) gånger parentesen</p><div class=\"facit-matte\">\\[11x+33=11(x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(11\\)</p><div class=\"facit-matte\">\\[11(x+3)=11x+33\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(11(x+3)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 11 och 33 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194963,7 +195190,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(24x^{2}+16x\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 24 och 16 är 8</p><div class=\"facit-matte\">\\[24=8\\cdot 3\\qquad 16=8\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8x\\)</p><div class=\"facit-matte\">\\[\\frac{24x^{2}}{8x}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{16x}{8x}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8x\\) gånger parentesen</p><div class=\"facit-matte\">\\[24x^{2}+16x=8x(3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[8x(3x+2)=24x^{2}+16x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x(3x+2)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 24 och 16 är 8</p><div class=\"facit-matte\">\\[24=8\\cdot 3\\]</div><div class=\"facit-matte\">\\[16=8\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(8x\\)</p><div class=\"facit-matte\">\\[\\frac{24x^{2}}{8x}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{16x}{8x}=2\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(8x\\) gånger parentesen</p><div class=\"facit-matte\">\\[24x^{2}+16x=8x(3x+2)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(8x\\)</p><div class=\"facit-matte\">\\[8x(3x+2)=24x^{2}+16x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8x(3x+2)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 24 och 16 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -194972,7 +195199,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 11 och 33 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Vilket är det största tal som både 24 och 16 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1701",
@@ -194986,7 +195214,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bryt ut största möjliga faktor ur \\(10x^{3}-25x^{2}+5x\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10, 25 och 5 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div><div class=\"facit-matte\">\\[25=5\\cdot 5\\]</div><div class=\"facit-matte\">\\[5=5\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5x\\)</p><div class=\"facit-matte\">\\[\\frac{10x^{3}}{5x}=2x^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-25x^{2}}{5x}=-5x\\]</div><div class=\"facit-matte\">\\[\\frac{5x}{5x}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5x\\) gånger parentesen</p><div class=\"facit-matte\">\\[10x^{3}-25x^{2}+5x\\]</div><div class=\"facit-matte\">\\[=5x(2x^{2}-5x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5x(2x^{2}-5x+1)\\]</div><div class=\"facit-matte\">\\[=10x^{3}-25x^{2}+5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x(2x^{2}-5x+1)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 10, 25 och 5 är 5</p><div class=\"facit-matte\">\\[10=5\\cdot 2\\]</div><div class=\"facit-matte\">\\[25=5\\cdot 5\\]</div><div class=\"facit-matte\">\\[5=5\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5x\\)</p><div class=\"facit-matte\">\\[\\frac{10x^{3}}{5x}=2x^{2}\\]</div><div class=\"facit-matte\">\\[\\frac{-25x^{2}}{5x}=-5x\\]</div><div class=\"facit-matte\">\\[\\frac{5x}{5x}=1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5x\\) gånger parentesen</p><div class=\"facit-matte\">\\[10x^{3}-25x^{2}+5x\\]</div><div class=\"facit-matte\">\\[=5x(2x^{2}-5x+1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5x\\)</p><div class=\"facit-matte\">\\[5x(2x^{2}-5x+1)\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p><div class=\"facit-matte\">\\[=10x^{3}-25x^{2}+5x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5x(2x^{2}-5x+1)\\)</p></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -195001,7 +195229,8 @@ window.BANKMA1 = [
     "svarFormat": "största_faktor",
     "ledtrad": "<p>Vilket är det största tal som 10, 25 och 5 alla är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 4,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1702",
@@ -195015,7 +195244,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(8+6x\\)</div><div>b) \\(-6x^{2}-9x\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 6 är 2</p><div class=\"facit-matte\">\\[8=2\\cdot 4\\qquad 6=2\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2\\)</p><div class=\"facit-matte\">\\[\\frac{8}{2}=4\\]</div><div class=\"facit-matte\">\\[\\frac{6x}{2}=3x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2\\) gånger parentesen</p><div class=\"facit-matte\">\\[8+6x=2(4+3x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[2(4+3x)=8+6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(4+3x)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Alla termer är negativa. Bryt ut \\(-3x\\), så att termerna i parentesen blir positiva</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(-3x\\)</p><div class=\"facit-matte\">\\[\\frac{-6x^{2}}{-3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-9x}{-3x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(-3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[-6x^{2}-9x=-3x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(-3x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[-3x(2x+3)=-6x^{2}-9x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3x(2x+3)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 6 är 2</p><div class=\"facit-matte\">\\[8=2\\cdot 4\\]</div><div class=\"facit-matte\">\\[6=2\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2\\)</p><div class=\"facit-matte\">\\[\\frac{8}{2}=4\\]</div><div class=\"facit-matte\">\\[\\frac{6x}{2}=3x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2\\) gånger parentesen</p><div class=\"facit-matte\">\\[8+6x=2(4+3x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2\\)</p><div class=\"facit-matte\">\\[2(4+3x)=8+6x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(4+3x)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Alla termer är negativa. Bryt ut \\(-3x\\), så att termerna i parentesen blir positiva</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(-3x\\)</p><div class=\"facit-matte\">\\[\\frac{-6x^{2}}{-3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-9x}{-3x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(-3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[-6x^{2}-9x=-3x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(-3x\\)</p><div class=\"facit-matte\">\\[-3x(2x+3)=-6x^{2}-9x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3x(2x+3)\\)</p></div></div></div></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -195040,7 +195269,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(8+6x\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 6 är 2</p><div class=\"facit-matte\">\\[8=2\\cdot 4\\qquad 6=2\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2\\)</p><div class=\"facit-matte\">\\[\\frac{8}{2}=4\\]</div><div class=\"facit-matte\">\\[\\frac{6x}{2}=3x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2\\) gånger parentesen</p><div class=\"facit-matte\">\\[8+6x=2(4+3x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[2(4+3x)=8+6x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(4+3x)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 8 och 6 är 2</p><div class=\"facit-matte\">\\[8=2\\cdot 4\\]</div><div class=\"facit-matte\">\\[6=2\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2\\)</p><div class=\"facit-matte\">\\[\\frac{8}{2}=4\\]</div><div class=\"facit-matte\">\\[\\frac{6x}{2}=3x\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2\\) gånger parentesen</p><div class=\"facit-matte\">\\[8+6x=2(4+3x)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2\\)</p><div class=\"facit-matte\">\\[2(4+3x)=8+6x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(4+3x)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 8 och 6 är delbara med? Finns det någon bokstav som står i alla termer?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -195049,16 +195278,17 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(-6x^{2}-9x\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Alla termer är negativa. Bryt ut \\(-3x\\), så att termerna i parentesen blir positiva</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(-3x\\)</p><div class=\"facit-matte\">\\[\\frac{-6x^{2}}{-3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-9x}{-3x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(-3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[-6x^{2}-9x=-3x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(-3x\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[-3x(2x+3)=-6x^{2}-9x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3x(2x+3)\\)</p></div>",
-        "ledtrad": "<p>Vilket är det största tal som både 6 och 9 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 6 och 9 är 3</p><div class=\"facit-matte\">\\[6=3\\cdot 2\\]</div><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Alla termer är negativa. Bryt ut \\(-3x\\), så att termerna i parentesen blir positiva</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(-3x\\)</p><div class=\"facit-matte\">\\[\\frac{-6x^{2}}{-3x}=2x\\]</div><div class=\"facit-matte\">\\[\\frac{-9x}{-3x}=3\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(-3x\\) gånger parentesen</p><div class=\"facit-matte\">\\[-6x^{2}-9x=-3x(2x+3)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(-3x\\)</p><div class=\"facit-matte\">\\[-3x(2x+3)=-6x^{2}-9x\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-3x(2x+3)\\)</p></div>",
+        "ledtrad": "<p>Vilket är det största tal som 6 och 9 är delbara med? Båda termerna är negativa, så bryt ut en negativ faktor.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 8 och 6 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Vilket är det största tal som både 6 och 9 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 8 och 6 är delbara med? Finns det någon bokstav som står i alla termer?</p><p><strong>b)</strong> Vilket är det största tal som 6 och 9 är delbara med? Båda termerna är negativa, så bryt ut en negativ faktor.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1703",
@@ -195072,7 +195302,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(2ab+6b^{2}\\)</div><div>b) \\(15x^{2}y-5xy\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 2 och 6 är 2</p><div class=\"facit-matte\">\\[2=2\\cdot 1\\qquad 6=2\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2b\\)</p><div class=\"facit-matte\">\\[\\frac{2ab}{2b}=a\\]</div><div class=\"facit-matte\">\\[\\frac{6b^{2}}{2b}=3b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2b\\) gånger parentesen</p><div class=\"facit-matte\">\\[2ab+6b^{2}=2b(a+3b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2b\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[2b(a+3b)=2ab+6b^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2b(a+3b)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 5 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 5=5\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5xy\\)</p><div class=\"facit-matte\">\\[\\frac{15x^{2}y}{5xy}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-5xy}{5xy}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x^{2}y-5xy=5xy(3x-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5xy\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5xy(3x-1)=15x^{2}y-5xy\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5xy(3x-1)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 2 och 6 är 2</p><div class=\"facit-matte\">\\[2=2\\cdot 1\\]</div><div class=\"facit-matte\">\\[6=2\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2b\\)</p><div class=\"facit-matte\">\\[\\frac{2ab}{2b}=a\\]</div><div class=\"facit-matte\">\\[\\frac{6b^{2}}{2b}=3b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2b\\) gånger parentesen</p><div class=\"facit-matte\">\\[2ab+6b^{2}=2b(a+3b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2b\\)</p><div class=\"facit-matte\">\\[2b(a+3b)=2ab+6b^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2b(a+3b)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 5 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div><div class=\"facit-matte\">\\[5=5\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5xy\\)</p><div class=\"facit-matte\">\\[\\frac{15x^{2}y}{5xy}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-5xy}{5xy}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x^{2}y-5xy=5xy(3x-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5xy\\)</p><div class=\"facit-matte\">\\[5xy(3x-1)=15x^{2}y-5xy\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5xy(3x-1)\\)</p></div></div></div></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": false,
@@ -195097,7 +195327,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(2ab+6b^{2}\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 2 och 6 är 2</p><div class=\"facit-matte\">\\[2=2\\cdot 1\\qquad 6=2\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2b\\)</p><div class=\"facit-matte\">\\[\\frac{2ab}{2b}=a\\]</div><div class=\"facit-matte\">\\[\\frac{6b^{2}}{2b}=3b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2b\\) gånger parentesen</p><div class=\"facit-matte\">\\[2ab+6b^{2}=2b(a+3b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2b\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[2b(a+3b)=2ab+6b^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2b(a+3b)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 2 och 6 är 2</p><div class=\"facit-matte\">\\[2=2\\cdot 1\\]</div><div class=\"facit-matte\">\\[6=2\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(2b\\)</p><div class=\"facit-matte\">\\[\\frac{2ab}{2b}=a\\]</div><div class=\"facit-matte\">\\[\\frac{6b^{2}}{2b}=3b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(2b\\) gånger parentesen</p><div class=\"facit-matte\">\\[2ab+6b^{2}=2b(a+3b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(2b\\)</p><div class=\"facit-matte\">\\[2b(a+3b)=2ab+6b^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2b(a+3b)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 2 och 6 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -195106,7 +195336,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"spel-en-del\">\\(15x^{2}y-5xy\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 5 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\qquad 5=5\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5xy\\)</p><div class=\"facit-matte\">\\[\\frac{15x^{2}y}{5xy}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-5xy}{5xy}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x^{2}y-5xy=5xy(3x-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5xy\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[5xy(3x-1)=15x^{2}y-5xy\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5xy(3x-1)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktorn till talen 15 och 5 är 5</p><div class=\"facit-matte\">\\[15=5\\cdot 3\\]</div><div class=\"facit-matte\">\\[5=5\\cdot 1\\]</div></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(x\\) och \\(y\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(5xy\\)</p><div class=\"facit-matte\">\\[\\frac{15x^{2}y}{5xy}=3x\\]</div><div class=\"facit-matte\">\\[\\frac{-5xy}{5xy}=-1\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(5xy\\) gånger parentesen</p><div class=\"facit-matte\">\\[15x^{2}y-5xy=5xy(3x-1)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(5xy\\)</p><div class=\"facit-matte\">\\[5xy(3x-1)=15x^{2}y-5xy\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5xy(3x-1)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som både 15 och 5 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -195115,7 +195345,8 @@ window.BANKMA1 = [
     ],
     "ledtrad": "<p><strong>a)</strong> Vilket är det största tal som både 2 och 6 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p><p><strong>b)</strong> Vilket är det största tal som både 15 och 5 är delbara med? Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1704",
@@ -195129,7 +195360,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Bryt ut största möjliga faktor ur \\(ab+ab^{2}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 1 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(ab\\)</p><div class=\"facit-matte\">\\[\\frac{ab}{ab}=1\\]</div><div class=\"facit-matte\">\\[\\frac{ab^{2}}{ab}=b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[ab+ab^{2}=ab(1+b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(ab\\). Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut</p><div class=\"facit-matte\">\\[ab(1+b)=ab+ab^{2}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(ab(1+b)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talen 1 och 1 har ingen gemensam faktor större än 1</p></li><li><p class=\"facit-rubrik\">Alla termer innehåller \\(a\\) och \\(b\\). Den lägsta potensen som finns i alla termer bryts ut</p></li><li><p class=\"facit-rubrik\">Dividera varje term med \\(ab\\)</p><div class=\"facit-matte\">\\[\\frac{ab}{ab}=1\\]</div><div class=\"facit-matte\">\\[\\frac{ab^{2}}{ab}=b\\]</div></li><li><p class=\"facit-rubrik\">Skriv uttrycket som \\(ab\\) gånger parentesen</p><div class=\"facit-matte\">\\[ab+ab^{2}=ab(1+b)\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: multiplicera in \\(ab\\)</p><div class=\"facit-matte\">\\[ab(1+b)=ab+ab^{2}\\]</div><p>Termerna i parentesen har ingen gemensam faktor kvar, så det finns inget mer att bryta ut.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(ab(1+b)\\)</p></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": false,
@@ -195142,9 +195373,10 @@ window.BANKMA1 = [
     "rättSvar": "ab(1+b)",
     "tolerans": 1e-09,
     "svarFormat": "största_faktor",
-    "ledtrad": "<p>Finns samma bokstav i alla termer? Bryt i så fall ut den lägsta potensen av den.</p>",
+    "ledtrad": "<p>Varje bokstav finns i båda termerna. Vilken är den lägsta potensen av \\(b\\)?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1705",
@@ -199470,7 +199702,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera uttrycket \\(2x+6\\) genom att bryta ut en faktor.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Både \\(2x\\) och 6 är delbara med 2</p><div class=\"facit-matte\">\\[2x=2\\cdot x\\qquad 6=2\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 2</p><div class=\"facit-matte\">\\[2x+6=2(x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x+3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Både \\(2x\\) och 6 är delbara med 2</p><div class=\"facit-matte\">\\[2x=2\\cdot x\\]</div><div class=\"facit-matte\">\\[6=2\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 2</p><div class=\"facit-matte\">\\[2x+6=2(x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2(x+3)\\)</p></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -199490,7 +199722,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Faktorisering",
       "uppgift": 1
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1806",
@@ -199502,7 +199735,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(10y+y^2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna innehåller \\(y\\)</p><div class=\"facit-matte\">\\[10y=y\\cdot 10\\qquad y^2=y\\cdot y\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(y\\)</p><div class=\"facit-matte\">\\[10y+y^2=y(10+y)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(10+y)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Båda termerna innehåller \\(y\\)</p><div class=\"facit-matte\">\\[10y=y\\cdot 10\\]</div><div class=\"facit-matte\">\\[y^2=y\\cdot y\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(y\\)</p><div class=\"facit-matte\">\\[10y+y^2=y(10+y)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y(10+y)\\)</p></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": false,
@@ -199522,7 +199755,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Faktorisering",
       "uppgift": 2
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1807",
@@ -199566,7 +199800,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bryt ut största möjliga faktor.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(6x+9\\)</div><div>b) \\(12a-8\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 6 och 9 är 3</p><div class=\"facit-matte\">\\[6x=3\\cdot 2x\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 3</p><div class=\"facit-matte\">\\[6x+9=3(2x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(2x+3)\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 12 och 8 är 4</p><div class=\"facit-matte\">\\[12a=4\\cdot 3a\\qquad 8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 4</p><div class=\"facit-matte\">\\[12a-8=4(3a-2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(3a-2)\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 6 och 9 är 3</p><div class=\"facit-matte\">\\[6x=3\\cdot 2x\\]</div><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 3</p><div class=\"facit-matte\">\\[6x+9=3(2x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(2x+3)\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 12 och 8 är 4</p><div class=\"facit-matte\">\\[12a=4\\cdot 3a\\]</div><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 4</p><div class=\"facit-matte\">\\[12a-8=4(3a-2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(3a-2)\\)</p></div></div></div></div>",
     "familj": "Bryt ut största gemensamma faktor",
     "geogebra": false,
     "miniräknare": false,
@@ -199596,7 +199830,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Bryt ut största möjliga faktor.</p><p>\\(6x+9\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 6 och 9 är 3</p><div class=\"facit-matte\">\\[6x=3\\cdot 2x\\qquad 9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 3</p><div class=\"facit-matte\">\\[6x+9=3(2x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(2x+3)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 6 och 9 är 3</p><div class=\"facit-matte\">\\[6x=3\\cdot 2x\\]</div><div class=\"facit-matte\">\\[9=3\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 3</p><div class=\"facit-matte\">\\[6x+9=3(2x+3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3(2x+3)\\)</p></div>",
         "ledtrad": "<p>Vilket är det största tal som delar både 6 och 9?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -199605,7 +199839,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Bryt ut största möjliga faktor.</p><p>\\(12a-8\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 12 och 8 är 4</p><div class=\"facit-matte\">\\[12a=4\\cdot 3a\\qquad 8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 4</p><div class=\"facit-matte\">\\[12a-8=4(3a-2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(3a-2)\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Största gemensamma faktor till 12 och 8 är 4</p><div class=\"facit-matte\">\\[12a=4\\cdot 3a\\]</div><div class=\"facit-matte\">\\[8=4\\cdot 2\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut 4</p><div class=\"facit-matte\">\\[12a-8=4(3a-2)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4(3a-2)\\)</p></div>",
         "ledtrad": "<p>Både 2 och 4 delar 12 och 8. Vilken är störst?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -199620,7 +199854,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Faktorisering",
       "uppgift": 4
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1809",
@@ -199632,7 +199867,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Vilket uttryck ska stå i rutan?</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(6x+12=6(\\square)\\)</div><div>b) \\(5a+\\square=5(a+4)\\)</div><div>c) \\(9x^2-3x=3x(\\square)\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p><strong>a)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med 6</p><div class=\"facit-matte\">\\[6x:6=x\\qquad 12:6=2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in 6</p><div class=\"facit-matte\">\\[6(x+2)=6x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div><p><strong>b)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 5 i högerledet</p><div class=\"facit-matte\">\\[5(a+4)=5a+20\\]</div></li><li><p class=\"facit-rubrik\">Jämför med vänsterledet</p><p>Rutan ska vara 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\)</p></div><p><strong>c)</strong></p><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[9x^2:3x=3x\\qquad 3x:3x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in \\(3x\\)</p><div class=\"facit-matte\">\\[3x(3x-1)=9x^2-3x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x-1\\)</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med 6</p><div class=\"facit-matte\">\\[6x:6=x\\]</div><div class=\"facit-matte\">\\[12:6=2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in 6</p><div class=\"facit-matte\">\\[6(x+2)=6x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera in 5 i högerledet</p><div class=\"facit-matte\">\\[5(a+4)=5a+20\\]</div></li><li><p class=\"facit-rubrik\">Jämför med vänsterledet</p><p>Rutan ska vara 20.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(20\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[9x^2:3x=3x\\]</div><div class=\"facit-matte\">\\[3x:3x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in \\(3x\\)</p><div class=\"facit-matte\">\\[3x(3x-1)=9x^2-3x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x-1\\)</p></div></div></div></div>",
     "familj": "Faktorisering i resonemang och problem",
     "geogebra": false,
     "miniräknare": false,
@@ -199666,7 +199901,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Vilket uttryck ska stå i rutan?</p><p>\\(6x+12=6(\\square)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med 6</p><div class=\"facit-matte\">\\[6x:6=x\\qquad 12:6=2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in 6</p><div class=\"facit-matte\">\\[6(x+2)=6x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med 6</p><div class=\"facit-matte\">\\[6x:6=x\\]</div><div class=\"facit-matte\">\\[12:6=2\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in 6</p><div class=\"facit-matte\">\\[6(x+2)=6x+12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(x+2\\)</p></div>",
         "ledtrad": "<p>Vad ska 6 multipliceras med för att bli \\(6x\\) och 12?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -199684,7 +199919,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Vilket uttryck ska stå i rutan?</p><p>\\(9x^2-3x=3x(\\square)\\)</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[9x^2:3x=3x\\qquad 3x:3x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in \\(3x\\)</p><div class=\"facit-matte\">\\[3x(3x-1)=9x^2-3x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x-1\\)</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela varje term med \\(3x\\)</p><div class=\"facit-matte\">\\[9x^2:3x=3x\\]</div><div class=\"facit-matte\">\\[3x:3x=1\\]</div></li><li><p class=\"facit-rubrik\">Kontrollera genom att multiplicera in \\(3x\\)</p><div class=\"facit-matte\">\\[3x(3x-1)=9x^2-3x\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3x-1\\)</p></div>",
         "ledtrad": "<p>Vad ska \\(3x\\) multipliceras med för att bli \\(9x^2\\)? Och för att bli \\(3x\\)?</p>",
         "niva": "E",
         "poang": "1/0/0",
@@ -199699,7 +199934,8 @@ window.BANKMA1 = [
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Faktorisering",
       "uppgift": 5
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1810",
@@ -199841,7 +200077,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Faktorisera \\(3x^2y-9xy\\) så långt som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensamma faktorer: talet 3, ett \\(x\\) och ett \\(y\\)</p><div class=\"facit-matte\">\\[3x^2y=3xy\\cdot x\\qquad 9xy=3xy\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(3xy\\)</p><div class=\"facit-matte\">\\[3x^2y-9xy=3xy(x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3xy(x-3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensamma faktorer: talet 3, ett \\(x\\) och ett \\(y\\)</p><div class=\"facit-matte\">\\[3x^2y=3xy\\cdot x\\]</div><div class=\"facit-matte\">\\[9xy=3xy\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(3xy\\)</p><div class=\"facit-matte\">\\[3x^2y-9xy=3xy(x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3xy(x-3)\\)</p></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": false,
@@ -199854,14 +200090,15 @@ window.BANKMA1 = [
     "rättSvar": "3xy(x-3)",
     "tolerans": 1e-09,
     "spel": true,
-    "ledtrad": "<p>Leta efter det största tal och de variabler som finns i båda termerna.</p>",
+    "ledtrad": "<p>Vilket är det största tal som 3 och 9 är delbara med? Vilka bokstäver finns i båda termerna?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "kallaBlad": {
       "prov": "Repetition algebra VVS & ventilation – grund",
       "blad": "Faktorisering",
       "uppgift": 9
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1814",
@@ -202105,7 +202342,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Faktorisera \\(6x^2y-9xy\\) så långt som möjligt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensamma faktorer: talet 3, ett \\(x\\) och ett \\(y\\)</p><div class=\"facit-matte\">\\[6x^2y=3xy\\cdot 2x\\qquad 9xy=3xy\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(3xy\\)</p><div class=\"facit-matte\">\\[6x^2y-9xy=3xy(2x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3xy(2x-3)\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gemensamma faktorer: talet 3, ett \\(x\\) och ett \\(y\\)</p><div class=\"facit-matte\">\\[6x^2y=3xy\\cdot 2x\\]</div><div class=\"facit-matte\">\\[9xy=3xy\\cdot 3\\]</div></li><li><p class=\"facit-rubrik\">Bryt ut \\(3xy\\)</p><div class=\"facit-matte\">\\[6x^2y-9xy=3xy(2x-3)\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(3xy(2x-3)\\)</p></div>",
     "familj": "Faktorisera uttryck med potenser och flera variabler",
     "geogebra": false,
     "miniräknare": false,
@@ -202118,14 +202355,15 @@ window.BANKMA1 = [
     "rättSvar": "3xy(2x-3)",
     "tolerans": 1e-09,
     "spel": true,
-    "ledtrad": "<p>Leta efter det största tal och de variabler som finns i båda termerna.</p>",
+    "ledtrad": "<p>Börja med det största tal som 6 och 9 är delbara med. Vilken bokstav finns sedan i båda termerna?</p>",
     "traningsniva": 4,
     "arbetsinsats": 2,
     "kallaBlad": {
       "prov": "Repetition algebra VVS & ventilation – C–A",
       "blad": "Blad 2 – Parenteser och faktorisering",
       "uppgift": 10
-    }
+    },
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "1.1860",

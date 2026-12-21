@@ -68502,9 +68502,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I modellerna är x antalet år. Vilken av modellerna beskriver en ökning med lika många enheter varje år?</p>",
+    "t": "<p>I modellerna är \\(x\\) antalet år. Vilken av modellerna beskriver en ökning med lika många enheter varje år?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En linjär modell ökar med lika mycket varje år</p><p>Här är ökningen 30 per år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=200+30x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika många enheter varje år: \\(x\\) står bara i första graden</p><div class=\"facit-matte\">\\[y=200+30x\\]</div><p>Värdet ökar med 30 för varje år.</p></li><li><p class=\"facit-rubrik\">Därför passar inte de andra</p><p>\\(200\\cdot1{,}3^x\\) ökar med 30 % per år, \\(200\\cdot0{,}7^x\\) minskar, och \\(30x^2\\) ökar olika mycket varje år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=200+30x\\)</p></div>",
     "familj": "Känna igen linjära, exponentiella och potensmodeller",
     "geogebra": false,
     "miniräknare": true,
@@ -68515,14 +68515,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Ökar värdet med ett fast antal (linjärt) eller med en fast faktor (exponentiellt)?</p>",
+    "ledtrad": "<p>Vilken modell ökar med samma tal när \\(x\\) ökar med 1?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "\\(y=200+30x\\)", "ratt": true}, {"txt": "\\(y=200\\cdot1{,}3^x\\)", "ratt": false, "kommentar": "Faktorn 1,3 innebär en ökning med samma procenttal, inte samma antal, varje år."}, {"txt": "\\(y=30x^2\\)", "ratt": false, "kommentar": "När x ökar lika mycket förändras x² inte med samma antal varje gång."}, {"txt": "\\(y=200\\cdot0{,}7^x\\)", "ratt": false, "kommentar": "Faktorn 0,7 ger en minskning, inte en ökning."}]
+    "alternativ": [
+      {
+        "txt": "\\(y=200+30x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=200\\cdot1{,}3^x\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 1,3 innebär en ökning med samma procenttal, inte samma antal, varje år."
+      },
+      {
+        "txt": "\\(y=30x^2\\)",
+        "ratt": false,
+        "kommentar": "När x ökar lika mycket förändras x² inte med samma antal varje gång."
+      },
+      {
+        "txt": "\\(y=200\\cdot0{,}7^x\\)",
+        "ratt": false,
+        "kommentar": "Faktorn 0,7 ger en minskning, inte en ökning."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.533",
@@ -68535,9 +68556,9 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>I modellerna är x antalet år. Vilken av modellerna beskriver en ökning med lika många procent varje år?</p>",
+    "t": "<p>I modellerna är \\(x\\) antalet år. Vilken av modellerna beskriver en ökning med lika många procent varje år?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en exponentiell modell multipliceras värdet med samma faktor, här 1,08, varje år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=500\\cdot1{,}08^x\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika många procent varje år: samma förändringsfaktor</p><div class=\"facit-matte\">\\[y=500\\cdot1{,}08^x\\]</div><p>Värdet multipliceras med 1,08 varje år, alltså en ökning med 8 %.</p></li><li><p class=\"facit-rubrik\">Därför passar inte de andra</p><p>\\(500+8x\\) och \\(8x+500x\\) ökar med lika många enheter varje år, och \\(500-8x\\) minskar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=500\\cdot1{,}08^x\\)</p></div>",
     "familj": "Känna igen linjära, exponentiella och potensmodeller",
     "geogebra": false,
     "miniräknare": true,
@@ -68548,14 +68569,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Ökar värdet med ett fast antal (linjärt) eller med en fast faktor (exponentiellt)?</p>",
+    "ledtrad": "<p>Leta efter en modell där värdet multipliceras med samma tal varje år.</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "\\(y=500-8x\\)", "ratt": false, "kommentar": "Modellen minskar med 8 enheter per år i stället för att öka med en fast procent."}, {"txt": "\\(y=8x+500x\\)", "ratt": false, "kommentar": "Uttrycket är linjärt och motsvarar inte en positiv startmängd som ökar med en fast faktor."}, {"txt": "\\(y=500\\cdot1{,}08^x\\)", "ratt": true}, {"txt": "\\(y=500+8x\\)", "ratt": false, "kommentar": "Modellen ökar med 8 enheter per år, inte med samma procenttal."}]
+    "alternativ": [
+      {
+        "txt": "\\(y=500-8x\\)",
+        "ratt": false,
+        "kommentar": "Modellen minskar med 8 enheter per år i stället för att öka med en fast procent."
+      },
+      {
+        "txt": "\\(y=8x+500x\\)",
+        "ratt": false,
+        "kommentar": "Uttrycket är linjärt och motsvarar inte en positiv startmängd som ökar med en fast faktor."
+      },
+      {
+        "txt": "\\(y=500\\cdot1{,}08^x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=500+8x\\)",
+        "ratt": false,
+        "kommentar": "Modellen ökar med 8 enheter per år, inte med samma procenttal."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.534",
@@ -68569,7 +68611,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett värde ökar med 50 kr varje månad. Vilken typ av modell passar bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika stor ökning per tidsenhet ger en linjär modell</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjär</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Lika stor ökning varje månad ger en linjär modell</p><p>Värdet ökar med 50 kr varje månad.</p></li><li><p class=\"facit-rubrik\">Inte exponentiell och inte en potensfunktion</p><p>En exponentiell modell ökar med samma procent, och en modell med \\(x^2\\) ökar olika mycket varje gång.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Linjär</p></div>",
     "familj": "Känna igen linjära, exponentiella och potensmodeller",
     "geogebra": false,
     "miniräknare": true,
@@ -68581,14 +68623,35 @@ window.BANKMA1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Ökar värdet med ett fast antal (linjärt) eller med en fast faktor (exponentiellt)?</p>",
+    "ledtrad": "<p>Ökar värdet med lika många kronor eller med lika många procent varje månad?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "Exponentiell", "ratt": false, "kommentar": "Exponentiell ökning är samma procent varje gång. Här ökar värdet med samma antal kronor."}, {"txt": "Linjär", "ratt": true}, {"txt": "Ingen av dem", "ratt": false, "kommentar": "En linjär modell passar, eftersom ökningen är lika stor varje månad."}, {"txt": "Potensfunktion med exponent 2", "ratt": false, "kommentar": "En x²-modell ökar olika mycket varje gång. Här är ökningen lika stor varje månad."}]
+    "alternativ": [
+      {
+        "txt": "Exponentiell",
+        "ratt": false,
+        "kommentar": "Exponentiell ökning är samma procent varje gång. Här ökar värdet med samma antal kronor."
+      },
+      {
+        "txt": "Linjär",
+        "ratt": true
+      },
+      {
+        "txt": "Ingen av dem",
+        "ratt": false,
+        "kommentar": "En linjär modell passar, eftersom ökningen är lika stor varje månad."
+      },
+      {
+        "txt": "Potensfunktion med exponent 2",
+        "ratt": false,
+        "kommentar": "En x²-modell ökar olika mycket varje gång. Här är ökningen lika stor varje månad."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.535",
@@ -68602,7 +68665,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett värde halveras varje vecka. Vilken typ av modell passar bäst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halvering betyder att värdet multipliceras med 0,5 varje vecka</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentiell</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Halvering betyder att värdet multipliceras med 0,5 varje vecka</p><p>Samma faktor varje vecka ger en exponentiell modell.</p></li><li><p class=\"facit-rubrik\">Inte linjär</p><p>En linjär modell minskar med lika mycket varje vecka. Vid halvering blir minskningen mindre och mindre.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Exponentiell</p></div>",
     "familj": "Känna igen linjära, exponentiella och potensmodeller",
     "geogebra": false,
     "miniräknare": true,
@@ -68614,14 +68677,35 @@ window.BANKMA1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Ökar värdet med ett fast antal (linjärt) eller med en fast faktor (exponentiellt)?</p>",
+    "ledtrad": "<p>Vilket tal multipliceras värdet med varje vecka?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "Konstant", "ratt": false, "kommentar": "Ett konstant värde ändras inte alls."}, {"txt": "Linjär", "ratt": false, "kommentar": "En linjär modell minskar lika mycket varje gång. En halvering är samma faktor varje gång."}, {"txt": "Exponentiell", "ratt": true}, {"txt": "Potensfunktion med exponent 2", "ratt": false, "kommentar": "En halvering är samma faktor varje gång. Det är exponentiellt, inte en x²-modell."}]
+    "alternativ": [
+      {
+        "txt": "Konstant",
+        "ratt": false,
+        "kommentar": "Ett konstant värde ändras inte alls."
+      },
+      {
+        "txt": "Linjär",
+        "ratt": false,
+        "kommentar": "En linjär modell minskar lika mycket varje gång. En halvering är samma faktor varje gång."
+      },
+      {
+        "txt": "Exponentiell",
+        "ratt": true
+      },
+      {
+        "txt": "Potensfunktion med exponent 2",
+        "ratt": false,
+        "kommentar": "En halvering är samma faktor varje gång. Det är exponentiellt, inte en x²-modell."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.536",
@@ -68635,7 +68719,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tabellen visar hur \\(y\\) beror på \\(x\\) . Vilken modell stämmer med alla värden i tabellen?</p><table><tbody><tr><th scope=\"row\">\\(x\\)</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">\\(y\\)</th><td>3</td><td>6</td><td>12</td><td>24</td></tr></tbody></table>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje värde är dubbelt så stort som det föregående, alltså faktorn 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\cdot2^x\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Kvoten mellan intilliggande värden är densamma</p><div class=\"facit-matte\">\\[\\dfrac{6}{3}=\\dfrac{12}{6}=\\dfrac{24}{12}=2\\]</div><p>Startvärdet är 3 och förändringsfaktorn 2, alltså \\(y=3\\cdot2^x\\).</p></li><li><p class=\"facit-rubrik\">Pröva de andra i \\(x=2\\)</p><p>\\(3\\cdot2+3=9\\), \\(3+2\\cdot2=7\\) och \\(6\\cdot2=12\\), men \\(6\\cdot0=0\\) stämmer inte med 3 vid \\(x=0\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=3\\cdot2^x\\)</p></div>",
     "familj": "Känna igen linjära, exponentiella och potensmodeller",
     "geogebra": false,
     "miniräknare": true,
@@ -68646,14 +68730,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Ökar värdet med ett fast antal (linjärt) eller med en fast faktor (exponentiellt)?</p>",
+    "ledtrad": "<p>Dela varje värde med värdet före. Blir kvoten densamma?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "\\(y=3x+3\\)", "ratt": false, "kommentar": "Pröva x = 2: 3 · 2 + 3 = 9, men tabellen visar 12."}, {"txt": "\\(y=3+2x\\)", "ratt": false, "kommentar": "Pröva x = 2: 3 + 2 · 2 = 7, men tabellen visar 12."}, {"txt": "\\(y=6x\\)", "ratt": false, "kommentar": "Pröva x = 0: 6 · 0 = 0, men tabellen visar 3."}, {"txt": "\\(y=3\\cdot2^x\\)", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "\\(y=3x+3\\)",
+        "ratt": false,
+        "kommentar": "Pröva x = 2: 3 · 2 + 3 = 9, men tabellen visar 12."
+      },
+      {
+        "txt": "\\(y=3+2x\\)",
+        "ratt": false,
+        "kommentar": "Pröva x = 2: 3 + 2 · 2 = 7, men tabellen visar 12."
+      },
+      {
+        "txt": "\\(y=6x\\)",
+        "ratt": false,
+        "kommentar": "Pröva x = 0: 6 · 0 = 0, men tabellen visar 3."
+      },
+      {
+        "txt": "\\(y=3\\cdot2^x\\)",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.537",
@@ -68667,7 +68772,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Tabellen visar hur \\(y\\) beror på \\(x\\) . Vilken modell stämmer med alla värden i tabellen?</p><table><tbody><tr><th scope=\"row\">\\(x\\)</th><td>0</td><td>1</td><td>2</td><td>3</td></tr><tr><th scope=\"row\">\\(y\\)</th><td>10</td><td>16</td><td>22</td><td>28</td></tr></tbody></table>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Konstant skillnad mellan värdena ger en linjär modell</p><p>Värdet ökar med 6 i varje steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10+6x\\)</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skillnaden mellan intilliggande värden är densamma</p><div class=\"facit-matte\">\\[16-10=22-16=28-22=6\\]</div><p>Startvärdet är 10 och ökningen 6 per steg, alltså \\(y=10+6x\\).</p></li><li><p class=\"facit-rubrik\">Pröva de andra</p><p>\\(10\\cdot6^x\\) ger 60 vid \\(x=1\\), \\(16x\\) ger 0 vid \\(x=0\\), och \\(10\\cdot1{,}6^x\\) ger 25,6 vid \\(x=2\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(y=10+6x\\)</p></div>",
     "familj": "Känna igen linjära, exponentiella och potensmodeller",
     "geogebra": false,
     "miniräknare": true,
@@ -68678,14 +68783,35 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Ökar värdet med ett fast antal (linjärt) eller med en fast faktor (exponentiellt)?</p>",
+    "ledtrad": "<p>Räkna ut skillnaden mellan värdena i tabellen. Är den densamma hela tiden?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "\\(y=10+6x\\)", "ratt": true}, {"txt": "\\(y=10\\cdot6^x\\)", "ratt": false, "kommentar": "Pröva x = 1: 10 · 6 = 60, men tabellen visar 16."}, {"txt": "\\(y=16x\\)", "ratt": false, "kommentar": "Pröva x = 0: 16 · 0 = 0, men tabellen visar 10."}, {"txt": "\\(y=10\\cdot1{,}6^x\\)", "ratt": false, "kommentar": "Pröva x = 2: 10 · 1,6² = 25,6, men tabellen visar 22."}]
+    "alternativ": [
+      {
+        "txt": "\\(y=10+6x\\)",
+        "ratt": true
+      },
+      {
+        "txt": "\\(y=10\\cdot6^x\\)",
+        "ratt": false,
+        "kommentar": "Pröva x = 1: 10 · 6 = 60, men tabellen visar 16."
+      },
+      {
+        "txt": "\\(y=16x\\)",
+        "ratt": false,
+        "kommentar": "Pröva x = 0: 16 · 0 = 0, men tabellen visar 10."
+      },
+      {
+        "txt": "\\(y=10\\cdot1{,}6^x\\)",
+        "ratt": false,
+        "kommentar": "Pröva x = 2: 10 · 1,6² = 25,6, men tabellen visar 22."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.538",
@@ -68699,7 +68825,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två sparplaner startar med 1000 kr. Plan A ökar med 50 kr per år. Plan B ökar med 8 % per år.</p><p>Beräkna värdet av varje plan efter 3 år.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">A:</p><div class=\"facit-matte\">\\[1000+50\\cdot 3=1150 k r\\]</div></div></li><li><p>B: 1000 · 1,08<sup>3</sup> ≈ 1260 kr.</p></li><li><p>Plan B är värd mest efter 3 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 1150 kr, B: 1260 kr</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plan A ökar med 50 kr per år</p><div class=\"facit-matte\">\\[1\\,000+50\\cdot3=1\\,150\\]</div></li><li><p class=\"facit-rubrik\">Plan B ökar med 8 % per år</p><div class=\"facit-matte\">\\[1\\,000\\cdot1{,}08^3\\approx1\\,260\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Redan efter 3 år är plan B värd mest, eftersom 8 % av 1 000 kr är mer än 50 kr.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 1 150 kr, B: cirka 1 260 kr</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -68726,13 +68852,14 @@ window.BANKMA1 = [
       "plan A (kr)",
       "plan B (kr)"
     ],
-    "ledtrad": "<p>Plan A är en linjär modell och plan B en exponentiell modell. Skriv upp en formel för varje plan.</p>",
+    "ledtrad": "<p>Hur mycket är 8 % av 1 000 kr jämfört med 50 kr?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.539",
@@ -68746,7 +68873,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två sparplaner startar med 5000 kr. Plan A ökar med 400 kr per år. Plan B ökar med 6 % per år.</p><p>Beräkna värdet av varje plan efter 5 år.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">A:</p><div class=\"facit-matte\">\\[5000+400\\cdot 5=7000 k r\\]</div></div></li><li><p>B: 5000 · 1,06<sup>5</sup> ≈ 6691 kr.</p></li><li><p>Plan A är värd mest efter 5 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 7000 kr, B: 6691 kr</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plan A ökar med 400 kr per år</p><div class=\"facit-matte\">\\[5\\,000+400\\cdot5=7\\,000\\]</div></li><li><p class=\"facit-rubrik\">Plan B ökar med 6 % per år</p><div class=\"facit-matte\">\\[5\\,000\\cdot1{,}06^5\\approx6\\,691\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>6 % av 5 000 kr är 300 kr, mindre än 400 kr. Efter 5 år har B inte hunnit ikapp A.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 7 000 kr, B: cirka 6 691 kr</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -68773,13 +68900,14 @@ window.BANKMA1 = [
       "plan A (kr)",
       "plan B (kr)"
     ],
-    "ledtrad": "<p>Plan A är en linjär modell och plan B en exponentiell modell. Skriv upp en formel för varje plan.</p>",
+    "ledtrad": "<p>Skriv plan B som \\(5\\,000\\cdot1{,}06^x\\) och sätt in \\(x=5\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.540",
@@ -68793,7 +68921,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Två sparplaner startar med 2000 kr. Plan A ökar med 150 kr per år. Plan B ökar med 5 % per år.</p><p>Beräkna värdet av varje plan efter 10 år.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p class=\"facit-metod\">A:</p><div class=\"facit-matte\">\\[2000+150\\cdot 10=3500 k r\\]</div></div></li><li><p>B: 2000 · 1,05<sup>10</sup> ≈ 3258 kr.</p></li><li><p>Plan A är värd mest efter 10 år.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 3500 kr, B: 3258 kr</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Plan A ökar med 150 kr per år</p><div class=\"facit-matte\">\\[2\\,000+150\\cdot10=3\\,500\\]</div></li><li><p class=\"facit-rubrik\">Plan B ökar med 5 % per år</p><div class=\"facit-matte\">\\[2\\,000\\cdot1{,}05^{10}\\approx3\\,258\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>5 % av 2 000 kr är 100 kr, så B börjar långsammare. Efter 10 år ligger A fortfarande före.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A: 3 500 kr, B: cirka 3 258 kr</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -68820,13 +68948,14 @@ window.BANKMA1 = [
       "plan A (kr)",
       "plan B (kr)"
     ],
-    "ledtrad": "<p>Plan A är en linjär modell och plan B en exponentiell modell. Skriv upp en formel för varje plan.</p>",
+    "ledtrad": "<p>Räkna ut båda planerna för 10 år. Plan B multipliceras med 1,05 varje år.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.541",
@@ -68839,8 +68968,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Modell A: \\(y=800+60x\\). Modell B: \\(y=800\\cdot1{,}07^x\\).</p><p>Vilken modell ger störst värde när x = 4?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna båda modellerna</p><div class=\"facit-matte\">\\[A:\\ 800+60\\cdot4=1\\,040,\\qquad B:\\ 800\\cdot1{,}07^4\\approx1\\,048{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modell B</p></div>",
+    "t": "<p>Modell A: \\(y=800+60x\\). Modell B: \\(y=800\\cdot1{,}07^x\\).</p><p>Vilken modell ger störst värde när \\(x=4\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i båda modellerna</p><div class=\"facit-matte\">\\[A:\\ 800+60\\cdot4=1\\,040\\]</div><div class=\"facit-matte\">\\[B:\\ 800\\cdot1{,}07^4\\approx1\\,048{,}6\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>B ger lite mer, eftersom 7 % av 800 är 56 och ökningen sedan växer.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modell B</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -68851,14 +68980,25 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Beräkna y i båda modellerna för det givna x-värdet och jämför.</p>",
+    "ledtrad": "<p>Räkna ut \\(1{,}07^4\\) och jämför \\(800\\cdot1{,}07^4\\) med \\(800+240\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "Modell A", "ratt": false, "kommentar": "B(4) = 800 · 1,07⁴ ≈ 1 049, som är lite mer än A(4) = 800 + 240 = 1 040."}, {"txt": "Modell B", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Modell A",
+        "ratt": false,
+        "kommentar": "B(4) = 800 · 1,07⁴ ≈ 1 049, som är lite mer än A(4) = 800 + 240 = 1 040."
+      },
+      {
+        "txt": "Modell B",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.542",
@@ -68871,8 +69011,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Modell A: \\(y=1500-100x\\). Modell B: \\(y=1500\\cdot0{,}93^x\\).</p><p>Vilken modell ger störst värde när x = 6?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna båda modellerna</p><div class=\"facit-matte\">\\[A:\\ 1\\,500-100\\cdot6=900,\\qquad B:\\ 1\\,500\\cdot0{,}93^6\\approx970{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modell B</p></div>",
+    "t": "<p>Modell A: \\(y=1500-100x\\). Modell B: \\(y=1500\\cdot0{,}93^x\\).</p><p>Vilken modell ger störst värde när \\(x=6\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=6\\) i båda modellerna</p><div class=\"facit-matte\">\\[A:\\ 1\\,500-100\\cdot6=900\\]</div><div class=\"facit-matte\">\\[B:\\ 1\\,500\\cdot0{,}93^6\\approx970{,}5\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>B minskar med 7 % av ett värde som blir mindre, så B tappar mindre och mindre för varje steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modell B</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -68883,14 +69023,25 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Beräkna y i båda modellerna för det givna x-värdet och jämför.</p>",
+    "ledtrad": "<p>Hur mycket har A minskat efter 6 steg? Räkna sedan ut \\(0{,}93^6\\) för B.</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "Modell A", "ratt": false, "kommentar": "A(6) = 1 500 − 600 = 900, men B(6) = 1 500 · 0,93⁶ ≈ 970."}, {"txt": "Modell B", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Modell A",
+        "ratt": false,
+        "kommentar": "A(6) = 1 500 − 600 = 900, men B(6) = 1 500 · 0,93⁶ ≈ 970."
+      },
+      {
+        "txt": "Modell B",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.543",
@@ -68903,8 +69054,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Modell A: \\(y=300+45x\\). Modell B: \\(y=300\\cdot1{,}12^x\\).</p><p>Vilken modell ger störst värde när x = 4?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Beräkna båda modellerna</p><div class=\"facit-matte\">\\[A:\\ 300+45\\cdot4=480,\\qquad B:\\ 300\\cdot1{,}12^4\\approx472{,}1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modell A</p></div>",
+    "t": "<p>Modell A: \\(y=300+45x\\). Modell B: \\(y=300\\cdot1{,}12^x\\).</p><p>Vilken modell ger störst värde när \\(x=4\\)?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt in \\(x=4\\) i båda modellerna</p><div class=\"facit-matte\">\\[A:\\ 300+45\\cdot4=480\\]</div><div class=\"facit-matte\">\\[B:\\ 300\\cdot1{,}12^4\\approx472{,}1\\]</div></li><li><p class=\"facit-rubrik\">Jämför</p><p>Efter 4 steg ligger A fortfarande lite före, men B ökar mer för varje steg.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Modell A</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -68915,14 +69066,25 @@ window.BANKMA1 = [
     "formaga": [
       "procedur"
     ],
-    "ledtrad": "<p>Beräkna y i båda modellerna för det givna x-värdet och jämför.</p>",
+    "ledtrad": "<p>Räkna ut \\(300+45\\cdot4\\) och \\(300\\cdot1{,}12^4\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "Modell A", "ratt": true}, {"txt": "Modell B", "ratt": false, "kommentar": "B(4) = 300 · 1,12⁴ ≈ 472, som är lite mindre än A(4) = 300 + 180 = 480."}]
+    "alternativ": [
+      {
+        "txt": "Modell A",
+        "ratt": true
+      },
+      {
+        "txt": "Modell B",
+        "ratt": false,
+        "kommentar": "B(4) = 300 · 1,12⁴ ≈ 472, som är lite mindre än A(4) = 300 + 180 = 480."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "2.544",
@@ -68935,8 +69097,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Leila använder modellen y = 200 + 15x för hur ett skogsbestånd växer. Vad betyder talet 15?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I en linjär modell är k-värdet ökningen per tidsenhet.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Beståndet växer med 15 enheter per år.</p></div></div>",
+    "t": "<p>Leila använder modellen \\(y=200+15x\\) för hur ett skogsbestånd växer. Vad betyder talet 15?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Talet framför \\(x\\) är ökningen per år</p><p>När \\(x\\) ökar med 1 ökar \\(y\\) med 15. 200 är beståndet från början.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Beståndet växer med 15 enheter per år.</p></div>",
     "familj": "Jämföra linjär och exponentiell tillväxt",
     "geogebra": false,
     "miniräknare": true,
@@ -68948,14 +69110,35 @@ window.BANKMA1 = [
       "begrepp",
       "modellering"
     ],
-    "ledtrad": "<p>Vad står k-värdet för i en linjär modell?</p>",
+    "ledtrad": "<p>Vad händer med \\(y\\) när \\(x\\) ökar med 1?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Välja och jämföra matematiska modeller"
     ],
-    "alternativ": [{"txt": "Beståndet växer med 15 % per år", "ratt": false, "kommentar": "En ökning med 15 % hade skrivits med faktorn 1,15. Här läggs 15 till för varje år."}, {"txt": "Beståndet är 15 år gammalt", "ratt": false, "kommentar": "x är antalet år. Talet 15 är ökningen per år."}, {"txt": "Beståndet är 15 enheter från början", "ratt": false, "kommentar": "Startvärdet är 200, alltså värdet när x = 0."}, {"txt": "Beståndet växer med 15 enheter per år", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Beståndet växer med 15 % per år",
+        "ratt": false,
+        "kommentar": "En ökning med 15 % hade skrivits med faktorn 1,15. Här läggs 15 till för varje år."
+      },
+      {
+        "txt": "Beståndet är 15 år gammalt",
+        "ratt": false,
+        "kommentar": "x är antalet år. Talet 15 är ökningen per år."
+      },
+      {
+        "txt": "Beståndet är 15 enheter från början",
+        "ratt": false,
+        "kommentar": "Startvärdet är 200, alltså värdet när x = 0."
+      },
+      {
+        "txt": "Beståndet växer med 15 enheter per år",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "3.01",
@@ -121823,7 +122006,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett badkar innehåller 30 liter och fylls med 12 liter per minut. Skriv en formel för vattenvolymen \\(V(t)\\) i liter efter \\(t\\) minuter.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid \\(t=0\\) finns 30 liter, vilket är startvärdet.</p></li><li><p>Varje minut tillkommer 12 liter, så förändringen är \\(+12t\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=30+12t\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet är vattnet som finns vid \\(t=0\\)</p><div class=\"facit-matte\">\\[V(0)=30\\]</div></li><li><p class=\"facit-rubrik\">12 liter till varje minut, \\(12t\\) liter på \\(t\\) minuter</p><div class=\"facit-matte\">\\[V(t)=30+12t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=30+12t\\)</p></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -121841,7 +122024,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.07",
@@ -121855,7 +122039,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/2/0",
     "t": "<p>En behållare innehåller 240 liter. Modellen \\(V(t)=240-12t\\) används bara tills 24 liter återstår. Bestäm en rimlig definitionsmängd och värdemängd.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Modellen används från start tills 24 liter återstår.</p></li><li><p>\\(240-12t=24\\) ger \\(t=18\\).</p></li><li><p>En rimlig definitionsmängd är därför \\(0\\le t\\le18\\) minuter och värdemängden \\(24\\le V\\le240\\) liter.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen gäller tills 24 liter återstår</p><div class=\"facit-matte\">\\[240-12t=24\\]</div><div class=\"facit-matte\">\\[12t=216\\]</div><div class=\"facit-matte\">\\[t=18\\]</div></li><li><p class=\"facit-rubrik\">Definitionsmängd: tiderna \\(t\\) som modellen används för</p><div class=\"facit-matte\">\\[0\\le t\\le18\\]</div><p>Tiden räknas i minuter från start.</p></li><li><p class=\"facit-rubrik\">Värdemängd: volymerna \\(V\\) som modellen ger</p><div class=\"facit-matte\">\\[24\\le V\\le240\\]</div><p>Volymen minskar från 240 liter till 24 liter.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Definitionsmängd \\(0\\le t\\le18\\) minuter och värdemängd \\(24\\le V\\le240\\) liter.</p></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -121875,7 +122059,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellers_begransningar",
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.08",
@@ -122790,7 +122975,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "1/2/0",
     "t": "<p>Ett kar innehåller 300 liter vatten. När proppen dras ur rinner det ut 25 liter per minut.</p><p>a) Skriv en modell \\(V(t)\\) för vattenmängden efter \\(t\\) minuter.<br>b) Bestäm modellens definitionsmängd och förklara varför den inte kan gälla för alla \\(t\\).<br>c) Jonas använder modellen och får \\(V(20)=-200\\) liter. Förklara vad som har gått fel.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[V(t)=300-25t\\].</div></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Karet blir tomt när \\(300-25t=0\\), alltså vid \\(t=12\\).</p></li><li><p>En rimlig definitionsmängd är därför \\(0\\le t\\le12\\) minuter.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Insättningen \\(t=20\\) görs utanför modellens giltighetsområde.</p></li><li><p>Karet är redan tomt efter 12 minuter; den negativa volymen är ett tecken på att modellen inte längre beskriver situationen.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet 300 liter minskar med 25 liter varje minut</p><div class=\"facit-matte\">\\[V(t)=300-25t\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(t)=300-25t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Karet är tomt när modellen ger 0 liter</p><div class=\"facit-matte\">\\[300-25t=0\\]</div><div class=\"facit-matte\">\\[t=12\\]</div></li><li><p class=\"facit-rubrik\">Modellen gäller från start tills karet är tomt</p><div class=\"facit-matte\">\\[0\\le t\\le12\\]</div><p>Efter 12 minuter rinner inget mer ut, men modellen skulle fortsätta minska.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0\\le t\\le12\\) minuter. Efter 12 minuter är karet tomt.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">20 minuter ligger utanför definitionsmängden</p><p>Karet är tomt redan efter 12 minuter. \\(V(20)=-200\\) liter är ingen verklig vattenmängd, så Jonas har använt modellen där den inte gäller.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Jonas har satt in en tid efter att karet redan är tomt.</p></div></div></div></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -122826,7 +123011,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.26",
@@ -122839,8 +123025,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>En maskin är värd 8 500 kr och tappar 7 % av sitt värde varje år. Skriv en modell för maskinens värde \\(V(n)\\) i kronor efter \\(n\\) år.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En värdeminskning med 7 % innebär att 93 % finns kvar varje år.</p></li><li><p>Förändringsfaktorn är därför \\(0{,}93\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(n)=8500\\cdot0{,}93^n\\).</p></div></div>",
+    "t": "<p>En maskin är värd 8 500 kr och tappar 7 % av sitt värde varje år. Skriv en modell för maskinens värde \\(V(n)\\) i kronor efter \\(n\\) år.</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En minskning med 7 % lämnar 93 % kvar varje år</p><div class=\"facit-matte\">\\[1-0{,}07=0{,}93\\]</div></li><li><p class=\"facit-rubrik\">Startvärdet 8 500 kr multipliceras med 0,93 en gång per år</p><div class=\"facit-matte\">\\[V(n)=8\\,500\\cdot0{,}93^n\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(V(n)=8\\,500\\cdot0{,}93^n\\)</p></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -122858,7 +123044,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.27",
@@ -122872,7 +123059,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett träd modelleras med \\(H(t)=1{,}2+0{,}35t\\), där \\(H\\) är höjden i meter och \\(t\\) antal år.</p><p>Ge en tydlig anledning till att modellen inte kan gälla för alla \\(t\\ge0\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En linjär modell kan vara rimlig under en begränsad period men blir orimlig om den extrapoleras till obegränsad biologisk tillväxt.</p></li></ol><p class=\"facit-svar\"><strong>Svar: Träd kan inte fortsätta öka exakt 0,35 m per år hur länge som helst; biologisk tillväxt förändras och begränsas.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Modellen säger att trädet växer 0,35 m varje år, hur länge som helst</p><div class=\"facit-matte\">\\[H(100)=1{,}2+0{,}35\\cdot100=36{,}2\\]</div><div class=\"facit-matte\">\\[H(300)=1{,}2+0{,}35\\cdot300=106{,}2\\]</div><p>Ett träd som är över 100 meter högt är inte rimligt. Träd växer långsammare när de blir äldre.</p></li><li><p class=\"facit-rubrik\">Därför passar inte de andra alternativen</p><p>Lutningen 0,35 är positiv, så modellen ger aldrig minskande höjd. Linjära modeller kan fungera för höjd under en begränsad tid, och 1,2 m är en rimlig starthöjd.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Träd kan inte fortsätta öka exakt 0,35 m per år hur länge som helst; biologisk tillväxt förändras och begränsas.</p></div>",
     "familj": "Modellers egenskaper och begränsningar",
     "geogebra": false,
     "miniräknare": true,
@@ -122883,7 +123070,7 @@ window.BANKMA1 = [
     "formaga": [
       "modellering"
     ],
-    "ledtrad": "<p>Fundera på vad modellen förutsäger efter mycket lång tid.</p>",
+    "ledtrad": "<p>Vad säger modellen om trädets höjd efter 100 år?</p>",
     "traningsniva": 2,
     "arbetsinsats": 1,
     "spel": true,
@@ -122891,7 +123078,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Modellers begränsningar och giltighetsområde"
     ],
-    "alternativ": [{"txt": "Träd kan inte fortsätta öka exakt 0,35 m per år hur länge som helst; biologisk tillväxt förändras och begränsas.", "ratt": true}, {"txt": "Trädet kan växa negativt efter tillräckligt lång tid.", "ratt": false, "kommentar": "Lutningen 0,35 är positiv, så modellen ger aldrig minskande höjd."}, {"txt": "Linjära modeller får aldrig användas för höjd.", "ratt": false, "kommentar": "Linjära modeller kan fungera bra för höjd under en begränsad tid."}, {"txt": "Modellen är ogiltig redan vid \\(t=0\\) eftersom startvärdet är positivt.", "ratt": false, "kommentar": "H(0) = 1,2 m är en rimlig starthöjd för ett ungt träd."}]
+    "alternativ": [
+      {
+        "txt": "Träd kan inte fortsätta öka exakt 0,35 m per år hur länge som helst; biologisk tillväxt förändras och begränsas.",
+        "ratt": true
+      },
+      {
+        "txt": "Trädet kan växa negativt efter tillräckligt lång tid.",
+        "ratt": false,
+        "kommentar": "Lutningen 0,35 är positiv, så modellen ger aldrig minskande höjd."
+      },
+      {
+        "txt": "Linjära modeller får aldrig användas för höjd.",
+        "ratt": false,
+        "kommentar": "Linjära modeller kan fungera bra för höjd under en begränsad tid."
+      },
+      {
+        "txt": "Modellen är ogiltig redan vid \\(t=0\\) eftersom startvärdet är positivt.",
+        "ratt": false,
+        "kommentar": "H(0) = 1,2 m är en rimlig starthöjd för ett ungt träd."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.28",
@@ -123454,7 +123662,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ett batteri har 100 % laddning och tappar ungefär 8 procentenheter per timme.</p><p>a) Skriv en linjär modell \\(B(t)\\) för laddningen efter \\(t\\) timmar.<br>b) När förutsäger modellen 0 % laddning?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Startvärdet är 100 och laddningen minskar med 8 procentenheter per timme:</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[B(t)=100-8t\\].</div></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt \\(B(t)=0\\): \\(100-8t=0\\Rightarrow t=12{,}5\\).</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> \\(B(t)=100-8t\\), och modellen når 0 % efter 12,5 timmar.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet 100 minskar med 8 procentenheter varje timme</p><div class=\"facit-matte\">\\[B(t)=100-8t\\]</div><p>Procentenheter är en fast mängd, så modellen är linjär.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B(t)=100-8t\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt laddningen till 0</p><div class=\"facit-matte\">\\[100-8t=0\\]</div><div class=\"facit-matte\">\\[8t=100\\]</div><div class=\"facit-matte\">\\[t=12{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 12,5 timmar</p></div></div></div></div>",
     "familj": "Använda och formulera modeller",
     "geogebra": false,
     "miniräknare": true,
@@ -123472,7 +123680,7 @@ window.BANKMA1 = [
       "modellering",
       "procedur"
     ],
-    "ledtrad": "<p>”8 procentenheter per timme” ger en konstant minskning, alltså en linjär modell.</p>",
+    "ledtrad": "<p><strong>a)</strong> Vad är laddningen från början, och hur mycket försvinner varje timme?</p><p><strong>b)</strong> Lös \\(100-8t=0\\).</p>",
     "traningsniva": 2,
     "arbetsinsats": 2,
     "spel": true,
@@ -123490,20 +123698,20 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Ett batteri har 100 % laddning och tappar ungefär 8 procentenheter per timme.</p><p>Skriv en linjär modell \\(B(t)\\) för laddningen efter \\(t\\) timmar.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Startvärdet är 100 och laddningen minskar med 8 procentenheter per timme:</p><div class=\"facit-matte\">\\[B(t)=100-8t\\].</div></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Startvärdet 100 minskar med 8 procentenheter varje timme</p><div class=\"facit-matte\">\\[B(t)=100-8t\\]</div><p>Procentenheter är en fast mängd, så modellen är linjär.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(B(t)=100-8t\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>”8 procentenheter per timme” ger en konstant minskning, alltså en linjär modell.</p>",
+        "ledtrad": "<p>Vad är laddningen från början, och hur mycket försvinner varje timme?</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Ett batteri har 100 % laddning och tappar ungefär 8 procentenheter per timme.</p><p>När förutsäger modellen 0 % laddning?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Sätt \\(B(t)=0\\): \\(100-8t=0\\Rightarrow t=12{,}5\\).</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Sätt laddningen till 0</p><div class=\"facit-matte\">\\[100-8t=0\\]</div><div class=\"facit-matte\">\\[8t=100\\]</div><div class=\"facit-matte\">\\[t=12{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Efter 12,5 timmar</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>”8 procentenheter per timme” ger en konstant minskning, alltså en linjär modell.</p>",
+        "ledtrad": "<p>Lös \\(100-8t=0\\).</p>",
         "traningsniva": 2,
         "arbetsinsats": 2
       }
@@ -123511,7 +123719,8 @@ window.BANKMA1 = [
     "omrTidigare": "modellering",
     "familjTidigare": [
       "Skapa och använda matematiska modeller"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "6.42",

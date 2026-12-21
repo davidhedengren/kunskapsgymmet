@@ -12,7 +12,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sätt ut talet <strong>0,7</strong> på tallinjen.</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,0</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">1,0</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,7 betyder <strong>7 tiondelar</strong>.</p></li><li><p>Gå därför sju tiondelar åt höger från 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ska sättas på <strong>den sjunde markeringen efter 0</strong>, alltså vid <strong>0,7</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mellan 0 och 1 finns 10 lika stora steg, så ett steg är 0,1</p><div class=\"facit-matte\">\\[\\frac{1}{10}=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">0,7 är sju tiondelar</p><p>Gå sju steg åt höger från 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten sätts vid det sjunde delstrecket efter 0.</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -30,7 +30,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.02",
@@ -166,7 +167,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sätt ut talet <strong>0,28</strong> på tallinjen.</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,20</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,30</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tallinjen går från 0,20 till 0,30.</p></li><li><p>Skillnaden är 0,10.</p></li><li><p>Det finns 10 lika stora mellanrum, så varje delstreck motsvarar 0,01.</p></li><li><p>0,28 ligger alltså åtta hundradelar efter 0,20.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tio steg på 0,20–0,30, så ett steg är 0,01</p><div class=\"facit-matte\">\\[\\frac{0{,}30-0{,}20}{10}=0{,}01\\]</div></li><li><p class=\"facit-rubrik\">0,28 ligger 8 hundradelar efter 0,20</p><div class=\"facit-matte\">\\[0{,}20+8\\cdot0{,}01=0{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten sätts vid det åttonde delstrecket efter 0,20.</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -184,7 +185,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.05",
@@ -280,7 +282,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sätt ut talet <strong>0,63</strong> på tallinjen.</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,60</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,70</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje liten markering är en hundradel.</p></li><li><p>Talet 0,63 ligger tre hundradelar efter 0,60.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ska sättas på <strong>tredje lilla markeringen efter 0,60</strong>, alltså vid <strong>0,63</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tio steg på 0,60–0,70, så ett steg är 0,01</p><div class=\"facit-matte\">\\[\\frac{0{,}70-0{,}60}{10}=0{,}01\\]</div></li><li><p class=\"facit-rubrik\">0,63 ligger 3 hundradelar efter 0,60</p><div class=\"facit-matte\">\\[0{,}60+3\\cdot0{,}01=0{,}63\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten sätts vid det tredje delstrecket efter 0,60.</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -298,7 +300,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.08",
@@ -411,7 +414,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sätt ut talet <strong>1,04</strong> på tallinjen.</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">1,00</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">1,10</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1,04 är en hel och fyra hundradelar.</p></li><li><p>Det är fyra små steg efter 1,00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten ska sättas vid <strong>1,04</strong>, alltså på <strong>fjärde lilla markeringen efter 1,00</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tio steg på 1,00–1,10, så ett steg är 0,01</p><div class=\"facit-matte\">\\[\\frac{1{,}10-1{,}00}{10}=0{,}01\\]</div></li><li><p class=\"facit-rubrik\">1,04 ligger 4 hundradelar efter 1,00</p><div class=\"facit-matte\">\\[1{,}00+4\\cdot0{,}01=1{,}04\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten sätts vid det fjärde delstrecket efter 1,00.</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -429,7 +432,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.11",
@@ -543,7 +547,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Sätt ut talet <strong>-0,4</strong> på tallinjen.</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">-1,0</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">1,0</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tallinjen går från -1,0 till 1,0.</p></li><li><p>Skillnaden är 2,0.</p></li><li><p>Det finns 10 lika stora mellanrum, så varje delstreck motsvarar 0,2.</p></li><li><p>-0,4 ligger två delstreck till vänster om 0.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tallinjen går från −1,0 till 1,0 med 10 steg, så ett steg är 0,2</p><div class=\"facit-matte\">\\[\\frac{1{,}0-(-1{,}0)}{10}=\\frac{2{,}0}{10}=0{,}2\\]</div></li><li><p class=\"facit-rubrik\">−0,4 ligger två steg till vänster om 0</p><div class=\"facit-matte\">\\[0-2\\cdot0{,}2=-0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Punkten sätts vid det andra delstrecket till vänster om 0.</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -561,7 +565,8 @@ window.BANKMA1 = [
     "arbetsinsats": 1,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.14",
@@ -673,7 +678,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket tal visar den markerade punkten <strong>A</strong>?</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,30</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,40</text><line x1=\"337.00\" y1=\"50\" x2=\"337.00\" y2=\"94\" stroke=\"#315F91\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"337.00\" y=\"42\" text-anchor=\"middle\" font-family=\"Instrument Sans, Arial, sans-serif\" font-size=\"21\" font-weight=\"700\" fill=\"#315F91\">A</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje liten markering är en hundradel.</p></li><li><p>Räkna från 0,30 fram till punkt A.</p></li><li><p>Punkt A ligger sex hundradelar efter 0,30.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>A = 0,36</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tio steg på 0,30–0,40, så ett steg är 0,01</p><div class=\"facit-matte\">\\[\\frac{0{,}40-0{,}30}{10}=0{,}01\\]</div></li><li><p class=\"facit-rubrik\">A ligger 6 steg efter 0,30</p><div class=\"facit-matte\">\\[0{,}30+6\\cdot0{,}01=0{,}36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,36</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -691,7 +696,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.17",
@@ -803,7 +809,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket tal visar den markerade punkten <strong>P</strong>?</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">2,40</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">2,50</text><line x1=\"384.00\" y1=\"50\" x2=\"384.00\" y2=\"94\" stroke=\"#315F91\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"384.00\" y=\"42\" text-anchor=\"middle\" font-family=\"Instrument Sans, Arial, sans-serif\" font-size=\"21\" font-weight=\"700\" fill=\"#315F91\">P</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Titta först vilket intervall tallinjen visar.</p></li><li><p>Sedan räknar du hundradelar från 2,40.</p></li><li><p>P ligger sju hundradelar efter 2,40.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>P = 2,47</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tallinjen visar 2,40–2,50, så ett steg är 0,01</p><div class=\"facit-matte\">\\[\\frac{2{,}50-2{,}40}{10}=0{,}01\\]</div></li><li><p class=\"facit-rubrik\">P ligger 7 steg efter 2,40</p><div class=\"facit-matte\">\\[2{,}40+7\\cdot0{,}01=2{,}47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,47</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -821,7 +827,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.20",
@@ -934,7 +941,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket tal visar den markerade punkten <strong>B</strong>?</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">-1,5</text><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">-1,0</text><line x1=\"337.00\" y1=\"50\" x2=\"337.00\" y2=\"94\" stroke=\"#315F91\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"337.00\" y=\"42\" text-anchor=\"middle\" font-family=\"Instrument Sans, Arial, sans-serif\" font-size=\"21\" font-weight=\"700\" fill=\"#315F91\">B</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Vid negativa tal blir värdet större när man går åt höger.</p></li><li><p>Punkt B ligger tre tiondelar till höger om -1,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>B = -1,2</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fem steg från −1,5 till −1,0, så ett steg är 0,1</p><div class=\"facit-matte\">\\[\\frac{-1{,}0-(-1{,}5)}{5}=\\frac{0{,}5}{5}=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Åt höger blir talen större, även under noll</p><p>B ligger tre steg till höger om −1,5.</p><div class=\"facit-matte\">\\[-1{,}5+3\\cdot0{,}1=-1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −1,2</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -952,7 +959,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.23",
@@ -1065,7 +1073,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Sätt ut talen <strong>-0,2</strong>, <strong>0,3</strong> och <strong>0,7</strong> på tallinjen.</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">-0,3</text><line x1=\"97.73\" y1=\"65.0\" x2=\"97.73\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"140.45\" y1=\"65.0\" x2=\"140.45\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"183.18\" y1=\"65.0\" x2=\"183.18\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"225.91\" y1=\"65.0\" x2=\"225.91\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"268.64\" y1=\"65.0\" x2=\"268.64\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"311.36\" y1=\"65.0\" x2=\"311.36\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"354.09\" y1=\"65.0\" x2=\"354.09\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"396.82\" y1=\"65.0\" x2=\"396.82\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"439.55\" y1=\"65.0\" x2=\"439.55\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"482.27\" y1=\"65.0\" x2=\"482.27\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,8</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje steg är 0,1.</p></li><li><p>Från vänstra ändpunkten −0,3 ligger −0,2 ett steg åt höger, 0,3 sex steg åt höger och 0,7 tio steg åt höger.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Elva steg från −0,3 till 0,8, så ett steg är 0,1</p><div class=\"facit-matte\">\\[\\frac{0{,}8-(-0{,}3)}{11}=\\frac{1{,}1}{11}=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">Noll ligger tre steg till höger om −0,3</p><p>Räkna sedan från noll.</p></li><li><p class=\"facit-rubrik\">−0,2 till vänster om noll, 0,3 och 0,7 till höger</p><p>−0,2 ligger två steg till vänster om 0, 0,3 tre steg till höger och 0,7 sju steg till höger.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −0,2 sätts två delstreck till vänster om 0. 0,3 och 0,7 sätts tre respektive sju delstreck till höger om 0.</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -1083,7 +1091,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.26",
@@ -1198,7 +1207,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Bestäm vilka tal punkterna <strong>A</strong>, <strong>B</strong> och <strong>C</strong> visar.</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"15.75\" fill=\"#2B2527\">0,40</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"15.75\" fill=\"#2B2527\">0,50</text><line x1=\"149.00\" y1=\"50\" x2=\"149.00\" y2=\"94\" stroke=\"#315F91\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"149.00\" y=\"42\" text-anchor=\"middle\" font-family=\"Instrument Sans, Arial, sans-serif\" font-size=\"18.38\" font-weight=\"700\" fill=\"#315F91\">A</text><line x1=\"384.00\" y1=\"50\" x2=\"384.00\" y2=\"94\" stroke=\"#315F91\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"384.00\" y=\"42\" text-anchor=\"middle\" font-family=\"Instrument Sans, Arial, sans-serif\" font-size=\"18.38\" font-weight=\"700\" fill=\"#315F91\">B</text><line x1=\"525.00\" y1=\"50\" x2=\"525.00\" y2=\"94\" stroke=\"#315F91\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"525.00\" y=\"42\" text-anchor=\"middle\" font-family=\"Instrument Sans, Arial, sans-serif\" font-size=\"18.38\" font-weight=\"700\" fill=\"#315F91\">C</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> A ligger två hundradelar efter 0,40, alltså 0,42.</p></li><li><p>B ligger sju hundradelar efter 0,40, alltså 0,47.</p></li><li><p>C ligger vid slutpunkten 0,50.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>A = 0,42</strong>, <strong>B = 0,47</strong>, <strong>C = 0,50</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tio steg på 0,40–0,50, så ett steg är 0,01</p><div class=\"facit-matte\">\\[\\frac{0{,}50-0{,}40}{10}=0{,}01\\]</div></li><li><p class=\"facit-rubrik\">A ligger 2 steg efter 0,40</p><div class=\"facit-matte\">\\[0{,}40+2\\cdot0{,}01=0{,}42\\]</div></li><li><p class=\"facit-rubrik\">B ligger 7 steg efter 0,40</p><div class=\"facit-matte\">\\[0{,}40+7\\cdot0{,}01=0{,}47\\]</div></li><li><p class=\"facit-rubrik\">C står på slutstrecket 0,50</p><p>0,50 är samma tal som 0,5.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> A = 0,42, B = 0,47 och C = 0,50</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -1230,7 +1239,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.29",
@@ -1358,7 +1368,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>a) Sätt ut <strong>0,208</strong> på den första tallinjen.</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,200</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,210</text></svg></span><p>b) Sätt ut <strong>0,28</strong> på den andra tallinjen.</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,20</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,30</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,208 ligger åtta tusendelar efter 0,200.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,28 ligger åtta hundradelar efter 0,20.</p></li></ol></div></div><p class=\"facit-svar\"><strong>Svar:</strong> a) Punkten ska sättas vid <strong>0,208</strong>. b) Punkten ska sättas vid <strong>0,28</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På den första tallinjen är ett steg 0,001</p><div class=\"facit-matte\">\\[\\frac{0{,}210-0{,}200}{10}=0{,}001\\]</div></li><li><p class=\"facit-rubrik\">0,208 ligger 8 tusendelar efter 0,200</p><div class=\"facit-matte\">\\[0{,}200+8\\cdot0{,}001=0{,}208\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid det åttonde delstrecket efter 0,200.</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">På den andra tallinjen är ett steg 0,01</p><div class=\"facit-matte\">\\[\\frac{0{,}30-0{,}20}{10}=0{,}01\\]</div></li><li><p class=\"facit-rubrik\">0,28 ligger 8 hundradelar efter 0,20</p><div class=\"facit-matte\">\\[0{,}20+8\\cdot0{,}01=0{,}28\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Vid det åttonde delstrecket efter 0,20.</p></div></div></div></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -1376,7 +1386,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.32",
@@ -1488,7 +1499,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Sätt ut talen <strong>1,4</strong>, <strong>1,04</strong> och <strong>1,14</strong> på tallinjen. Skriv sedan talen i storleksordning, från minst till störst.</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">1,00</text><line x1=\"73.80\" y1=\"65.0\" x2=\"73.80\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"92.60\" y1=\"65.0\" x2=\"92.60\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"111.40\" y1=\"65.0\" x2=\"111.40\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"130.20\" y1=\"65.0\" x2=\"130.20\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"167.80\" y1=\"65.0\" x2=\"167.80\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"186.60\" y1=\"65.0\" x2=\"186.60\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"205.40\" y1=\"65.0\" x2=\"205.40\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"224.20\" y1=\"65.0\" x2=\"224.20\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"261.80\" y1=\"65.0\" x2=\"261.80\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"280.60\" y1=\"65.0\" x2=\"280.60\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"299.40\" y1=\"65.0\" x2=\"299.40\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"318.20\" y1=\"65.0\" x2=\"318.20\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"355.80\" y1=\"65.0\" x2=\"355.80\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"374.60\" y1=\"65.0\" x2=\"374.60\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"393.40\" y1=\"65.0\" x2=\"393.40\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"412.20\" y1=\"65.0\" x2=\"412.20\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"449.80\" y1=\"65.0\" x2=\"449.80\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"468.60\" y1=\"65.0\" x2=\"468.60\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"487.40\" y1=\"65.0\" x2=\"487.40\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"506.20\" y1=\"65.0\" x2=\"506.20\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">1,50</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tallinjen har 25 lika stora mellanrum på intervallet 1,00–1,50.</p></li><li><p>Varje steg är alltså 0,02.</p></li><li><p>Talen 1,04, 1,14 och 1,40 ligger två, sju respektive tjugo steg efter 1,00.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,04 &lt; 1,14 &lt; 1,4.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">25 steg från 1,00 till 1,50, så ett steg är 0,02</p><div class=\"facit-matte\">\\[\\frac{1{,}50-1{,}00}{25}=\\frac{0{,}50}{25}=0{,}02\\]</div></li><li><p class=\"facit-rubrik\">Skriv 1,4 som 1,40 och räkna steg från 1,00</p><div class=\"facit-matte\">\\[0{,}04\\div0{,}02=2\\]</div><div class=\"facit-matte\">\\[0{,}14\\div0{,}02=7\\]</div><div class=\"facit-matte\">\\[0{,}40\\div0{,}02=20\\]</div><p>1,04, 1,14 och 1,40 ligger 2, 7 och 20 steg efter 1,00.</p></li><li><p class=\"facit-rubrik\">Storleksordning</p><div class=\"facit-matte\">\\[1{,}04\\lt1{,}14\\lt1{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Delstreck 2, 7 och 20 efter 1,00. Ordningen är \\(1{,}04\\lt1{,}14\\lt1{,}4\\).</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -1506,7 +1517,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.35",
@@ -1618,7 +1630,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>På vilken tallinje sammanfaller <strong>0,305</strong> med ett delstreck? Förklara också var talet ligger på den andra tallinjen.</p><p><strong>Tallinje A</strong></p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,300</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,310</text></svg></span><p><strong>Tallinje B</strong></p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,30</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,40</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>På A är steglängden 0,001, så 0,305 ligger på femte delstrecket efter 0,300.</p></li><li><p>På B är steglängden 0,01, så 0,305 ligger mitt emellan 0,30 och 0,31.</p></li><li><p>Talet har alltså en exakt plats på båda tallinjerna, men sammanfaller med ett delstreck bara på A.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tallinje A: ett steg är 0,001</p><div class=\"facit-matte\">\\[\\frac{0{,}310-0{,}300}{10}=0{,}001\\]</div><p>0,305 ligger på det femte delstrecket efter 0,300.</p></li><li><p class=\"facit-rubrik\">Tallinje B: ett steg är 0,01</p><div class=\"facit-matte\">\\[\\frac{0{,}40-0{,}30}{10}=0{,}01\\]</div><p>0,305 ligger mitt emellan delstrecken för 0,30 och 0,31.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> På tallinje A. På tallinje B ligger 0,305 mitt emellan delstrecken för 0,30 och 0,31.</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -1637,7 +1649,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.38",
@@ -1710,7 +1723,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket tal visar punkten <strong>M</strong>?</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">-0,30</text><line x1=\"78.50\" y1=\"65.0\" x2=\"78.50\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"125.50\" y1=\"65.0\" x2=\"125.50\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"172.50\" y1=\"65.0\" x2=\"172.50\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"219.50\" y1=\"65.0\" x2=\"219.50\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"266.50\" y1=\"65.0\" x2=\"266.50\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"313.50\" y1=\"65.0\" x2=\"313.50\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"360.50\" y1=\"65.0\" x2=\"360.50\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"407.50\" y1=\"65.0\" x2=\"407.50\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"454.50\" y1=\"65.0\" x2=\"454.50\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"501.50\" y1=\"65.0\" x2=\"501.50\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">-0,20</text><line x1=\"313.50\" y1=\"50\" x2=\"313.50\" y2=\"94\" stroke=\"#315F91\" stroke-width=\"4\" stroke-linecap=\"round\"/><text x=\"313.50\" y=\"42\" text-anchor=\"middle\" font-family=\"Instrument Sans, Arial, sans-serif\" font-size=\"21\" font-weight=\"700\" fill=\"#315F91\">M</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Punkt M ligger elva små steg till höger om -0,30:</p><div class=\"facit-matte\">\\[-0{,}30 + 11\\cdot 0{,}005 = -0{,}30 + 0{,}055 = -0{,}245\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>M = -0,245</strong>.</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">20 steg från −0,30 till −0,20, så ett steg är 0,005</p><div class=\"facit-matte\">\\[\\frac{-0{,}20-(-0{,}30)}{20}=\\frac{0{,}10}{20}=0{,}005\\]</div></li><li><p class=\"facit-rubrik\">M ligger 11 steg till höger om −0,30</p><div class=\"facit-matte\">\\[-0{,}30+11\\cdot0{,}005\\]</div><div class=\"facit-matte\">\\[=-0{,}30+0{,}055=-0{,}245\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −0,245</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -1728,7 +1741,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.41",
@@ -1841,7 +1855,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Sätt ut talen <strong>-0,3</strong>, <strong>0,3</strong> och <strong>0,30</strong> på tallinjen. Vad upptäcker du?</p><span class=\"fig\"><svg width=\"560\" height=\"150\" viewBox=\"0 0 560 150\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"tallinje\"><rect x=\"1\" y=\"1\" width=\"558\" height=\"148\" rx=\"12\" fill=\"#fff\" stroke=\"#E4E3E6\"/><line x1=\"55\" y1=\"72\" x2=\"511\" y2=\"72\" stroke=\"#6AA56A\" stroke-width=\"4\" stroke-linecap=\"round\"/><polygon points=\"511,62 525,72 511,82\" fill=\"#6AA56A\"/><line x1=\"55.00\" y1=\"60.0\" x2=\"55.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"55.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">-0,5</text><line x1=\"102.00\" y1=\"65.0\" x2=\"102.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"149.00\" y1=\"65.0\" x2=\"149.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"196.00\" y1=\"65.0\" x2=\"196.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"243.00\" y1=\"65.0\" x2=\"243.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"290.00\" y1=\"65.0\" x2=\"290.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"337.00\" y1=\"65.0\" x2=\"337.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"384.00\" y1=\"65.0\" x2=\"384.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"431.00\" y1=\"65.0\" x2=\"431.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"478.00\" y1=\"65.0\" x2=\"478.00\" y2=\"79.0\" stroke=\"#5C8C5C\" stroke-width=\"1.6\"/><line x1=\"525.00\" y1=\"60.0\" x2=\"525.00\" y2=\"84.0\" stroke=\"#5C8C5C\" stroke-width=\"3\"/><text x=\"525.00\" y=\"108\" text-anchor=\"middle\" font-family=\"IBM Plex Mono, monospace\" font-size=\"18\" fill=\"#2B2527\">0,5</text></svg></span>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Talet -0,3 placeras tre tiondelar till vänster om 0.</p></li><li><p>Talen 0,3 och 0,30 placeras på samma punkt.</p></li><li><p><strong>Upptäckt:</strong> 0,3 och 0,30 är lika stora tal, medan -0,3 ligger på motsatt sida om 0.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tio steg från −0,5 till 0,5, så ett steg är 0,1</p><div class=\"facit-matte\">\\[\\frac{0{,}5-(-0{,}5)}{10}=0{,}1\\]</div></li><li><p class=\"facit-rubrik\">−0,3 ligger tre steg till vänster om 0</p><div class=\"facit-matte\">\\[0-3\\cdot0{,}1=-0{,}3\\]</div></li><li><p class=\"facit-rubrik\">0,3 och 0,30 hamnar på samma punkt</p><p>0,30 är tre tiondelar och noll hundradelar, alltså samma tal som 0,3. Punkten ligger tre steg till höger om 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,3 och 0,30 är samma tal och hamnar på samma punkt. −0,3 ligger lika långt från 0 på andra sidan.</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -1859,7 +1873,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Avläsa och placera decimaltal på tallinjen"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.44",
@@ -1972,7 +1987,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Vilket värde har siffran <strong>7</strong> i vart och ett av talen?</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 47,3</div><div>b) 5,72</div><div>c) 0,071</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Titta på vilken position siffran 7 står på.</p></li></ol><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 7 ental</div><div>b) 7 tiondelar = 0,7</div><div>c) 7 hundradelar = 0,07</div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7 står på entalsplatsen i 47,3</p><div class=\"facit-matte\">\\[7\\cdot1=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7 står på tiondelsplatsen i 5,72</p><div class=\"facit-matte\">\\[7\\cdot0{,}1=0{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,7</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7 står på hundradelsplatsen i 0,071</p><div class=\"facit-matte\">\\[7\\cdot0{,}01=0{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,07</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -1998,7 +2013,7 @@ window.BANKMA1 = [
       "b)",
       "c)"
     ],
-    "ledtrad": "<p>Vad betyder positionen där 7 står? Svara med sju gånger det positionsvärdet.</p>",
+    "ledtrad": "<p><strong>a)</strong> Står 7 på entalsplatsen eller tiotalsplatsen i 47,3?</p><p><strong>b)</strong> Står 7 före eller efter decimaltecknet i 5,72?</p><p><strong>c)</strong> Räkna platserna efter decimaltecknet i 0,071. Nollan räknas också.</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
     "spel": true,
@@ -2007,37 +2022,38 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Vilket värde har siffran <strong>7</strong> i talet 47,3?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>7 ental</p></li></ol><div></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7 står på entalsplatsen i 47,3</p><div class=\"facit-matte\">\\[7\\cdot1=7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad betyder positionen där 7 står? Svara med sju gånger det positionsvärdet.</p>",
+        "ledtrad": "<p>Står 7 på entalsplatsen eller tiotalsplatsen i 47,3?</p>",
         "traningsniva": 1,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Vilket värde har siffran <strong>7</strong> i talet 5,72?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>7 tiondelar = 0,7</p></li></ol><div></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7 står på tiondelsplatsen i 5,72</p><div class=\"facit-matte\">\\[7\\cdot0{,}1=0{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,7</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad betyder positionen där 7 står? Svara med sju gånger det positionsvärdet.</p>",
+        "ledtrad": "<p>Står 7 före eller efter decimaltecknet i 5,72?</p>",
         "traningsniva": 1,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Vilket värde har siffran <strong>7</strong> i talet 0,071?</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>7 hundradelar = 0,07</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">7 står på hundradelsplatsen i 0,071</p><div class=\"facit-matte\">\\[7\\cdot0{,}01=0{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,07</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Vad betyder positionen där 7 står? Svara med sju gånger det positionsvärdet.</p>",
+        "ledtrad": "<p>Räkna platserna efter decimaltecknet i 0,071. Nollan räknas också.</p>",
         "traningsniva": 1,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.47",
@@ -2117,8 +2133,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Vilket värde har den understrukna siffran? Svara i decimalform eller bråkform.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 3,<u><strong>4</strong></u>8</div><div>b) 12,0<u><strong>6</strong></u>5</div><div>c) 0,00<u><strong>9</strong></u></div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Första decimalen är tiondelar, andra hundradelar och tredje tusendelar.</p></li></ol><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 0,4</div><div>b) 0,06</div><div>c) 0,009</div></div></div></div>",
+    "t": "<p>Vilket värde har den understrukna siffran?</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 3,<u><strong>4</strong></u>8</div><div>b) 12,0<u><strong>6</strong></u>5</div><div>c) 0,00<u><strong>9</strong></u></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">4 står på tiondelsplatsen</p><div class=\"facit-matte\">\\[4\\cdot0{,}1=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,4 (\\(\\frac{4}{10}\\))</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 står på hundradelsplatsen</p><div class=\"facit-matte\">\\[6\\cdot0{,}01=0{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,06 (\\(\\frac{6}{100}\\))</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">9 står på tusendelsplatsen</p><div class=\"facit-matte\">\\[9\\cdot0{,}001=0{,}009\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,009 (\\(\\frac{9}{1000}\\))</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -2138,27 +2154,30 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Vilket värde har den understrukna siffran? Svara i decimalform eller bråkform.</p><div class=\"spel-en-del\">3,<u><strong>4</strong></u>8</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Första decimalen är tiondelar, andra hundradelar och tredje tusendelar.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 0,4</p></div></div>",
+        "t": "<p>Vilket värde har den understrukna siffran?</p><div class=\"spel-en-del\">3,<u><strong>4</strong></u>8</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">4 står på tiondelsplatsen</p><div class=\"facit-matte\">\\[4\\cdot0{,}1=0{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,4 (\\(\\frac{4}{10}\\))</p></div>",
         "ledtrad": "<p>Vad är en tiondel av en hel? Vilken position har den markerade siffran?</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "kgInstruktion": "Svara i decimalform eller bråkform."
       },
       {
         "etikett": "b",
-        "t": "<p>Vilket värde har den understrukna siffran? Svara i decimalform eller bråkform.</p><div class=\"spel-en-del\">12,0<u><strong>6</strong></u>5</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Första decimalen är tiondelar, andra hundradelar och tredje tusendelar.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 0,06</p></div></div>",
+        "t": "<p>Vilket värde har den understrukna siffran?</p><div class=\"spel-en-del\">12,0<u><strong>6</strong></u>5</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 står på hundradelsplatsen</p><div class=\"facit-matte\">\\[6\\cdot0{,}01=0{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,06 (\\(\\frac{6}{100}\\))</p></div>",
         "ledtrad": "<p>Räkna decimalplatserna från decimaltecknet.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "kgInstruktion": "Svara i decimalform eller bråkform."
       },
       {
         "etikett": "c",
-        "t": "<p>Vilket värde har den understrukna siffran? Svara i decimalform eller bråkform.</p><div class=\"spel-en-del\">0,00<u><strong>9</strong></u></div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Första decimalen är tiondelar, andra hundradelar och tredje tusendelar.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 0,009</p></div></div>",
+        "t": "<p>Vilket värde har den understrukna siffran?</p><div class=\"spel-en-del\">0,00<u><strong>9</strong></u></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">9 står på tusendelsplatsen</p><div class=\"facit-matte\">\\[9\\cdot0{,}001=0{,}009\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,009 (\\(\\frac{9}{1000}\\))</p></div>",
         "ledtrad": "<p>Vad är värdet av en enda tusendel?</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "kgInstruktion": "Svara i decimalform eller bråkform."
       }
     ],
     "ledtrad": "<p>Håll isär själva siffran och det värde som siffran bidrar med till talet.</p>",
@@ -2172,7 +2191,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.50",
@@ -2248,7 +2268,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Vilken siffra står på hundradelsplatsen?</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 4,37</div><div>b) 0,508</div><div>c) 12,946</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Hundradelsplatsen är den andra siffran efter decimaltecknet</p><div class=\"facit-matte\">\\[4{,}3\\underline{7}\\]</div></li><li><p class=\"facit-rubrik\">b) Hundradelsplatsen är den andra siffran efter decimaltecknet</p><div class=\"facit-matte\">\\[0{,}5\\underline{0}8\\]</div></li><li><p class=\"facit-rubrik\">c) Hundradelsplatsen är den andra siffran efter decimaltecknet</p><div class=\"facit-matte\">\\[12{,}9\\underline{4}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 7 b) 0 c) 4</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra siffran efter decimaltecknet i 4,37</p><p>3 är tiondelssiffran och 7 hundradelssiffran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra siffran efter decimaltecknet i 0,508</p><p>5 är tiondelssiffran, 0 hundradelssiffran och 8 tusendelssiffran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra siffran efter decimaltecknet i 12,946</p><p>9 är tiondelssiffran, 4 hundradelssiffran och 6 tusendelssiffran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -2269,29 +2289,29 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Vilken siffra står på hundradelsplatsen?</p><div class=\"spel-en-del\">4,37</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundradelsplatsen är den andra siffran efter decimaltecknet</p><div class=\"facit-matte\">\\[4{,}3\\underline{7}\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
-        "ledtrad": "<p>Vilken decimalplats kommer efter tiondelarna?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra siffran efter decimaltecknet i 4,37</p><p>3 är tiondelssiffran och 7 hundradelssiffran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
+        "ledtrad": "<p>Tiondelarna står först efter decimaltecknet. Vilken plats kommer sedan?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Vilken siffra står på hundradelsplatsen?</p><div class=\"spel-en-del\">0,508</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundradelsplatsen är den andra siffran efter decimaltecknet</p><div class=\"facit-matte\">\\[0{,}5\\underline{0}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
-        "ledtrad": "<p>Vilken decimalplats kommer efter tiondelarna?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra siffran efter decimaltecknet i 0,508</p><p>5 är tiondelssiffran, 0 hundradelssiffran och 8 tusendelssiffran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
+        "ledtrad": "<p>En nolla kan också stå på en decimalplats.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Vilken siffra står på hundradelsplatsen?</p><div class=\"spel-en-del\">12,946</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundradelsplatsen är den andra siffran efter decimaltecknet</p><div class=\"facit-matte\">\\[12{,}9\\underline{4}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
-        "ledtrad": "<p>Vilken decimalplats kommer efter tiondelarna?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Andra siffran efter decimaltecknet i 12,946</p><p>9 är tiondelssiffran, 4 hundradelssiffran och 6 tusendelssiffran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+        "ledtrad": "<p>Bry dig inte om heltalsdelen 12. Räkna bara platserna efter decimaltecknet.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Vilken decimalplats kommer efter tiondelarna?</p>",
+    "ledtrad": "<p><strong>a)</strong> Tiondelarna står först efter decimaltecknet. Vilken plats kommer sedan?</p><p><strong>b)</strong> En nolla kan också stå på en decimalplats.</p><p><strong>c)</strong> Bry dig inte om heltalsdelen 12. Räkna bara platserna efter decimaltecknet.</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -2302,7 +2322,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.53",
@@ -2420,7 +2441,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilken beskrivning av siffran 7 i talet 0,073 stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: Den står på hundradelsplatsen och bidrar med 0,07.</strong> Decimalplatserna är tiondelar, hundradelar och tusendelar. I 0,073 är 0 tiondelssiffran, 7 hundradelssiffran och 3 tusendelssiffran.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Decimalplatserna i 0,073</p><p>Efter decimaltecknet kommer tiondelar, hundradelar och tusendelar. I 0,073 är tiondelssiffran 0, hundradelssiffran 7 och tusendelssiffran 3.</p></li><li><p class=\"facit-rubrik\">Siffran 7 är värd 7 hundradelar</p><div class=\"facit-matte\">\\[7\\cdot0{,}01=0{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Den står på hundradelsplatsen och bidrar med 0,07.</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -2438,7 +2459,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Positionsvärde i decimaltal"
     ],
-    "alternativ": [{"txt": "Den står på tiondelsplatsen och bidrar med 0,7.", "ratt": false, "kommentar": "Tiondelssiffran i 0,073 är 0. Siffran 7 bidrar med 0,07."}, {"txt": "Den står på entalsplatsen och bidrar med 7.", "ratt": false, "kommentar": "Entalssiffran är 0. Siffran 7 står två platser efter kommatecknet."}, {"txt": "Den står på tusendelsplatsen och bidrar med 0,007.", "ratt": false, "kommentar": "Tusendelssiffran är 3. Siffran 7 står på hundradelsplatsen."}, {"txt": "Den står på hundradelsplatsen och bidrar med 0,07.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Den står på tiondelsplatsen och bidrar med 0,7.",
+        "ratt": false,
+        "kommentar": "Tiondelssiffran i 0,073 är 0. Siffran 7 bidrar med 0,07."
+      },
+      {
+        "txt": "Den står på entalsplatsen och bidrar med 7.",
+        "ratt": false,
+        "kommentar": "Entalssiffran är 0. Siffran 7 står två platser efter kommatecknet."
+      },
+      {
+        "txt": "Den står på tusendelsplatsen och bidrar med 0,007.",
+        "ratt": false,
+        "kommentar": "Tusendelssiffran är 3. Siffran 7 står på hundradelsplatsen."
+      },
+      {
+        "txt": "Den står på hundradelsplatsen och bidrar med 0,07.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.56",
@@ -2515,7 +2557,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tal består av 14 hundradelar och 8 tusendelar. Skriv talet i decimalform.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0{,}14+0{,}008=0{,}148\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,148</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">14 hundradelar är 0,14</p><div class=\"facit-matte\">\\[14\\cdot0{,}01=0{,}14\\]</div></li><li><p class=\"facit-rubrik\">8 tusendelar är 0,008</p><div class=\"facit-matte\">\\[8\\cdot0{,}001=0{,}008\\]</div></li><li><p class=\"facit-rubrik\">Lägg ihop delarna</p><div class=\"facit-matte\">\\[0{,}14+0{,}008=0{,}148\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,148</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -2533,7 +2575,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.59",
@@ -2608,8 +2651,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Vilket värde bidrar siffran <strong>5</strong> med i talet? Svara med ett tal.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 52,8</div><div>b) 3,51</div><div>c) 0,005</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[52{,}8:\\ 5\\ \\text{står på tiotalsplatsen}\\ \\Rightarrow\\ 50\\]</div></li><li><p class=\"facit-rubrik\">b) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[3{,}51:\\ 5\\ \\text{står på tiondelsplatsen}\\ \\Rightarrow\\ 0{,}5\\]</div></li><li><p class=\"facit-rubrik\">c) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0{,}005:\\ 5\\ \\text{står på tusendelsplatsen}\\ \\Rightarrow\\ 0{,}005\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 50 b) 0,5 c) 0,005</p></div>",
+    "t": "<p>Vilket värde bidrar siffran <strong>5</strong> med i talet?</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 52,8</div><div>b) 3,51</div><div>c) 0,005</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 står på tiotalsplatsen i 52,8</p><div class=\"facit-matte\">\\[5\\cdot10=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 står på tiondelsplatsen i 3,51</p><div class=\"facit-matte\">\\[5\\cdot0{,}1=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 står på tusendelsplatsen i 0,005</p><div class=\"facit-matte\">\\[5\\cdot0{,}001=0{,}005\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -2629,27 +2672,30 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Vilket värde bidrar siffran <strong>5</strong> med i talet? Svara med ett tal.</p><div class=\"spel-en-del\">52,8</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[52{,}8:\\ 5\\ \\text{står på tiotalsplatsen}\\ \\Rightarrow\\ 50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50</p></div>",
+        "t": "<p>Vilket värde bidrar siffran <strong>5</strong> med i talet?</p><div class=\"spel-en-del\">52,8</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 står på tiotalsplatsen i 52,8</p><div class=\"facit-matte\">\\[5\\cdot10=50\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 50</p></div>",
         "ledtrad": "<p>Vad är värdet av positionen till vänster om entalen?</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "kgInstruktion": "Svara med ett tal."
       },
       {
         "etikett": "b",
-        "t": "<p>Vilket värde bidrar siffran <strong>5</strong> med i talet? Svara med ett tal.</p><div class=\"spel-en-del\">3,51</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[3{,}51:\\ 5\\ \\text{står på tiondelsplatsen}\\ \\Rightarrow\\ 0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5</p></div>",
+        "t": "<p>Vilket värde bidrar siffran <strong>5</strong> med i talet?</p><div class=\"spel-en-del\">3,51</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 står på tiondelsplatsen i 3,51</p><div class=\"facit-matte\">\\[5\\cdot0{,}1=0{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,5</p></div>",
         "ledtrad": "<p>Vilken position kommer direkt efter decimaltecknet?</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "kgInstruktion": "Svara med ett tal."
       },
       {
         "etikett": "c",
-        "t": "<p>Vilket värde bidrar siffran <strong>5</strong> med i talet? Svara med ett tal.</p><div class=\"spel-en-del\">0,005</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0{,}005:\\ 5\\ \\text{står på tusendelsplatsen}\\ \\Rightarrow\\ 0{,}005\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005</p></div>",
+        "t": "<p>Vilket värde bidrar siffran <strong>5</strong> med i talet?</p><div class=\"spel-en-del\">0,005</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 står på tusendelsplatsen i 0,005</p><div class=\"facit-matte\">\\[5\\cdot0{,}001=0{,}005\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,005</p></div>",
         "ledtrad": "<p>Räkna decimalplatserna, även dem som innehåller noll.</p>",
         "niva": "E",
-        "poang": "1/0/0"
+        "poang": "1/0/0",
+        "kgInstruktion": "Svara med ett tal."
       }
     ],
     "ledtrad": "<p>Börja med att namnge positionen där 5 står. Vad blir fem gånger positionens värde?</p>",
@@ -2663,7 +2709,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.62",
@@ -2763,7 +2810,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Skriv med siffror:</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) tre hela och fyra tiondelar</div><div>b) två hela och sju hundradelar</div><div>c) nio hundradelar</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tiondelar skrivs på första decimalplatsen och hundradelar på den andra.</p></li></ol><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 3,4</div><div>b) 2,07</div><div>c) 0,09</div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra tiondelar skrivs på första decimalplatsen</p><div class=\"facit-matte\">\\[3+0{,}4=3{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,4</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga tiondelar: en nolla håller platsen</p><div class=\"facit-matte\">\\[2+0{,}07=2{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,07</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga hela och inga tiondelar</p><div class=\"facit-matte\">\\[9\\cdot0{,}01=0{,}09\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,09</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -2784,7 +2831,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Skriv med siffror:</p><div class=\"spel-en-del\">tre hela och fyra tiondelar</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Tiondelar skrivs på första decimalplatsen och hundradelar på den andra.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 3,4</p></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyra tiondelar skrivs på första decimalplatsen</p><div class=\"facit-matte\">\\[3+0{,}4=3{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,4</p></div>",
         "ledtrad": "<p>Vilken decimalplats används för tiondelar?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -2792,7 +2839,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Skriv med siffror:</p><div class=\"spel-en-del\">två hela och sju hundradelar</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Tiondelar skrivs på första decimalplatsen och hundradelar på den andra.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 2,07</p></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga tiondelar: en nolla håller platsen</p><div class=\"facit-matte\">\\[2+0{,}07=2{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,07</p></div>",
         "ledtrad": "<p>Hur visar du att talet saknar tiondelar?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -2800,7 +2847,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Skriv med siffror:</p><div class=\"spel-en-del\">nio hundradelar</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Tiondelar skrivs på första decimalplatsen och hundradelar på den andra.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 0,09</p></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga hela och inga tiondelar</p><div class=\"facit-matte\">\\[9\\cdot0{,}01=0{,}09\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,09</p></div>",
         "ledtrad": "<p>Skriv ett tal som är mindre än en tiondel men innehåller nio hundradelar.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -2817,7 +2864,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.65",
@@ -2895,7 +2943,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Skriv med siffror:</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) fem hela och tolv hundradelar</div><div>b) åtta hela och tre tusendelar</div><div>c) fyrtiofem hundradelar</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[5+0{,}12=5{,}12\\]</div></li><li><p class=\"facit-rubrik\">b) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[8+0{,}003=8{,}003\\]</div></li><li><p class=\"facit-rubrik\">c) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><p>Fyrtiofem hundradelar.</p><div class=\"facit-matte\">\\[0{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 5,12 b) 8,003 c) 0,45</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolv hundradelar är en tiondel och två hundradelar</p><div class=\"facit-matte\">\\[12\\cdot0{,}01=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Lägg till de fem hela</p><div class=\"facit-matte\">\\[5+0{,}12=5{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,12</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre tusendelar står på tredje decimalplatsen</p><div class=\"facit-matte\">\\[3\\cdot0{,}001=0{,}003\\]</div></li><li><p class=\"facit-rubrik\">Lägg till de åtta hela</p><div class=\"facit-matte\">\\[8+0{,}003=8{,}003\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,003</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyrtiofem hundradelar är fyra tiondelar och fem hundradelar</p><div class=\"facit-matte\">\\[45\\cdot0{,}01=0{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,45</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -2916,7 +2964,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Skriv med siffror:</p><div class=\"spel-en-del\">fem hela och tolv hundradelar</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[5+0{,}12=5{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,12</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tolv hundradelar är en tiondel och två hundradelar</p><div class=\"facit-matte\">\\[12\\cdot0{,}01=0{,}12\\]</div></li><li><p class=\"facit-rubrik\">Lägg till de fem hela</p><div class=\"facit-matte\">\\[5+0{,}12=5{,}12\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,12</p></div>",
         "ledtrad": "<p>Tolv hundradelar kan delas upp i tiondelar och hundradelar.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -2924,7 +2972,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Skriv med siffror:</p><div class=\"spel-en-del\">åtta hela och tre tusendelar</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[8+0{,}003=8{,}003\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,003</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tre tusendelar står på tredje decimalplatsen</p><div class=\"facit-matte\">\\[3\\cdot0{,}001=0{,}003\\]</div></li><li><p class=\"facit-rubrik\">Lägg till de åtta hela</p><div class=\"facit-matte\">\\[8+0{,}003=8{,}003\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8,003</p></div>",
         "ledtrad": "<p>Vilka positioner måste fyllas med noll före tusendelssiffran?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -2932,7 +2980,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Skriv med siffror:</p><div class=\"spel-en-del\">fyrtiofem hundradelar</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><p>Fyrtiofem hundradelar.</p><div class=\"facit-matte\">\\[0{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,45</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyrtiofem hundradelar är fyra tiondelar och fem hundradelar</p><div class=\"facit-matte\">\\[45\\cdot0{,}01=0{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,45</p></div>",
         "ledtrad": "<p>Hundra hundradelar är en hel. Hur skriver du fyrtiofem av dem?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -2949,7 +2997,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.68",
@@ -3063,7 +3112,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Skriv talen som en summa av platsvärden.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 4,37</div><div>b) 12,504</div><div>c) 0,086</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Varje term ska visa bidraget från en position.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>4 + 0,3 + 0,07<br>b) 10 + 2 + 0,5 + 0,004<br>c) 0,08 + 0,006</p></li></ol></div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Termer med värdet noll får tas med.</p></li><li><p>Termernas ordning spelar ingen roll.</p></li><li><p>Att bara skriva ursprungstalet visar däremot inte uppdelningen.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">4 ental, 3 tiondelar och 7 hundradelar</p><div class=\"facit-matte\">\\[4{,}37=4+0{,}3+0{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4+0{,}3+0{,}07\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">1 tiotal, 2 ental, 5 tiondelar och 4 tusendelar</p><div class=\"facit-matte\">\\[12{,}504=10+2+0{,}5+0{,}004\\]</div><p>Hundradelssiffran är 0. Termen 0,00 behöver inte skrivas, men den får stå med.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(10+2+0{,}5+0{,}004\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">8 hundradelar och 6 tusendelar</p><div class=\"facit-matte\">\\[0{,}086=0{,}08+0{,}006\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}08+0{,}006\\)</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -3081,7 +3130,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.71",
@@ -3156,7 +3206,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Skriv som ett decimaltal.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(6+0{,}2+0{,}04\\)</div><div>b) \\(3+0{,}08+0{,}001\\)</div><div>c) \\(0{,}5+0{,}07+0{,}009\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[6+0{,}2+0{,}04=6{,}24\\]</div></li><li><p class=\"facit-rubrik\">b) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[3+0{,}08+0{,}001=3{,}081\\]</div></li><li><p class=\"facit-rubrik\">c) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0{,}5+0{,}07+0{,}009=0{,}579\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 6,24 b) 3,081 c) 0,579</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 ental, 2 tiondelar och 4 hundradelar</p><div class=\"facit-matte\">\\[6+0{,}2+0{,}04=6{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,24</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 ental, 0 tiondelar, 8 hundradelar och 1 tusendel</p><div class=\"facit-matte\">\\[3+0{,}08+0{,}001=3{,}081\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,081</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 tiondelar, 7 hundradelar och 9 tusendelar</p><div class=\"facit-matte\">\\[0{,}5+0{,}07+0{,}009=0{,}579\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,579</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -3177,29 +3227,29 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Skriv som ett decimaltal.</p><div class=\"spel-en-del\">\\(6+0{,}2+0{,}04\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[6+0{,}2+0{,}04=6{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,24</p></div>",
-        "ledtrad": "<p>Vilken decimalplats bidrar varje term till?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">6 ental, 2 tiondelar och 4 hundradelar</p><div class=\"facit-matte\">\\[6+0{,}2+0{,}04=6{,}24\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,24</p></div>",
+        "ledtrad": "<p>Vilken decimalplats hamnar 0,04 på?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Skriv som ett decimaltal.</p><div class=\"spel-en-del\">\\(3+0{,}08+0{,}001\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[3+0{,}08+0{,}001=3{,}081\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,081</p></div>",
-        "ledtrad": "<p>Vilken decimalplats bidrar varje term till?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3 ental, 0 tiondelar, 8 hundradelar och 1 tusendel</p><div class=\"facit-matte\">\\[3+0{,}08+0{,}001=3{,}081\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,081</p></div>",
+        "ledtrad": "<p>Ingen term ger tiondelar. Vilken siffra står då på tiondelsplatsen?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Skriv som ett decimaltal.</p><div class=\"spel-en-del\">\\(0{,}5+0{,}07+0{,}009\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0{,}5+0{,}07+0{,}009=0{,}579\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,579</p></div>",
-        "ledtrad": "<p>Vilken decimalplats bidrar varje term till?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">5 tiondelar, 7 hundradelar och 9 tusendelar</p><div class=\"facit-matte\">\\[0{,}5+0{,}07+0{,}009=0{,}579\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,579</p></div>",
+        "ledtrad": "<p>Talet har inga hela. Vad står före decimaltecknet?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Vilken decimalplats bidrar varje term till?</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilken decimalplats hamnar 0,04 på?</p><p><strong>b)</strong> Ingen term ger tiondelar. Vilken siffra står då på tiondelsplatsen?</p><p><strong>c)</strong> Talet har inga hela. Vad står före decimaltecknet?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -3210,7 +3260,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.74",
@@ -3287,7 +3338,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/1/2",
     "t": "<p>Mira säger: ”Mellan 0,4 och 0,41 finns inget decimaltal.” Ge ett motexempel. Beskriv sedan en metod som ger ett tal <strong>mellan</strong> vilka två olika positiva decimaltal som helst och förklara varför metoden fungerar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Till exempel ligger 0,405 mellan 0,4 och 0,41.</p></li><li><p>För två tal a &lt; b kan man välja medelvärdet (a + b)/2.</p></li><li><p>Avståndet från a till medelvärdet och från medelvärdet till b är i båda fallen (b − a)/2, vilket är positivt.</p></li><li><p>Därför ligger talet mellan a och b.</p></li><li><p>Samma metod kan upprepas i ett av de nya intervallen.</p></li><li><p>En förklaring med lika stora avstånd och egna beteckningar är också fullgod.</p></li><li><p>Om de två ursprungliga talen har ändliga decimalutvecklingar får även deras medelvärde en ändlig decimalutveckling: summan är ändlig och division med 2 kan högst kräva en extra decimalplats.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Motexempel: 0,405</p><div class=\"facit-matte\">\\[0{,}400\\lt0{,}405\\lt0{,}410\\]</div></li><li><p class=\"facit-rubrik\">Metod: medelvärdet av två tal \\(a\\lt b\\)</p><div class=\"facit-matte\">\\[m=\\frac{a+b}{2}\\]</div></li><li><p class=\"facit-rubrik\">\\(m\\) ligger lika långt från \\(a\\) som från \\(b\\)</p><div class=\"facit-matte\">\\[m-a=\\frac{b-a}{2}\\gt0\\]</div><div class=\"facit-matte\">\\[b-m=\\frac{b-a}{2}\\gt0\\]</div><p>Båda avstånden är positiva, så \\(m\\) ligger mellan \\(a\\) och \\(b\\) och är inte lika med något av dem.</p></li><li><p class=\"facit-rubrik\">\\(m\\) är också ett decimaltal</p><p>Summan \\(a+b\\) har ändligt många decimaler, och division med 2 lägger till högst en decimal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Till exempel ligger 0,405 mellan 0,4 och 0,41. Medelvärdet \\(\\frac{a+b}{2}\\) ligger alltid mellan två olika tal \\(a\\) och \\(b\\).</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -3307,7 +3358,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.77",
@@ -3401,7 +3453,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Sätt in rätt tecken \\(&lt;\\), \\(&gt;\\) eller \\(=\\).</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 0,4 \\(\\square\\) 0,04</div><div>b) 1,20 \\(\\square\\) 1,2</div><div>c) 0,305 \\(\\square\\) 0,35</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämför ental först, sedan tiondelar, hundradelar och tusendelar.</p></li></ol><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 0,4 &gt; 0,04</div><div>b) 1,20 = 1,2</div><div>c) 0,305 &lt; 0,35</div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv med två decimaler: 0,40 och 0,04</p><p>4 tiondelar är mer än 0 tiondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}4\\gt0{,}04\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En nolla sist ändrar inte värdet</p><div class=\"facit-matte\">\\[1{,}20=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}20=1{,}2\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,35 som 0,350</p><p>Tiondelarna är lika. 0 hundradelar är mindre än 5 hundradelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}305\\lt0{,}35\\)</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -3427,7 +3479,7 @@ window.BANKMA1 = [
       "b)",
       "c)"
     ],
-    "ledtrad": "<p>Skriv talen med lika många decimaler utan att ändra deras värden.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många tiondelar har 0,4 och 0,04?</p><p><strong>b)</strong> Hur många hundradelar är 1,2?</p><p><strong>c)</strong> Skriv 0,35 med tre decimaler och jämför.</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
     "spel": true,
@@ -3436,37 +3488,38 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Sätt in rätt tecken \\(&lt;\\), \\(&gt;\\) eller \\(=\\).</p><p>0,4 \\(\\square\\) 0,04</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,4 &gt; 0,04</p></li></ol><div></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv med två decimaler: 0,40 och 0,04</p><p>4 tiondelar är mer än 0 tiondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}4\\gt0{,}04\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Skriv talen med lika många decimaler utan att ändra deras värden.</p>",
+        "ledtrad": "<p>Hur många tiondelar har 0,4 och 0,04?</p>",
         "traningsniva": 1,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Sätt in rätt tecken \\(&lt;\\), \\(&gt;\\) eller \\(=\\).</p><p>1,20 \\(\\square\\) 1,2</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[1{,}20=1{,}2\\]</div></div></li></ol><div></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En nolla sist ändrar inte värdet</p><div class=\"facit-matte\">\\[1{,}20=1{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}20=1{,}2\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Skriv talen med lika många decimaler utan att ändra deras värden.</p>",
+        "ledtrad": "<p>Hur många hundradelar är 1,2?</p>",
         "traningsniva": 1,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Sätt in rätt tecken \\(&lt;\\), \\(&gt;\\) eller \\(=\\).</p><p>0,305 \\(\\square\\) 0,35</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,305 &lt; 0,35</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,35 som 0,350</p><p>Tiondelarna är lika. 0 hundradelar är mindre än 5 hundradelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}305\\lt0{,}35\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Skriv talen med lika många decimaler utan att ändra deras värden.</p>",
+        "ledtrad": "<p>Skriv 0,35 med tre decimaler och jämför.</p>",
         "traningsniva": 1,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.80",
@@ -3566,7 +3619,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Sätt in rätt tecken \\(&lt;\\), \\(&gt;\\) eller \\(=\\).</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 2,08 \\(\\square\\) 2,8</div><div>b) 0,70 \\(\\square\\) 0,7</div><div>c) 5,099 \\(\\square\\) 5,101</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Fyll vid behov på med nollor till höger så att talen får lika många decimaler.</p></li></ol><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 2,08 &lt; 2,8</div><div>b) 0,70 = 0,7</div><div>c) 5,099 &lt; 5,101</div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2,8 som 2,80</p><p>De hela är lika. 0 tiondelar är mindre än 8 tiondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}08\\lt2{,}8\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollan sist i 0,70 ändrar inte värdet</p><div class=\"facit-matte\">\\[0{,}70=0{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}70=0{,}7\\)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför 5,099 och 5,101 från vänster</p><p>De hela är lika. 0 tiondelar är mindre än 1 tiondel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}099\\lt5{,}101\\)</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -3592,7 +3645,7 @@ window.BANKMA1 = [
       "b)",
       "c)"
     ],
-    "ledtrad": "<p>Jämför först heltalsdelarna och sedan en decimalplats i taget.</p>",
+    "ledtrad": "<p><strong>a)</strong> Jämför tiondelarna i 2,08 och 2,8.</p><p><strong>b)</strong> Vad betyder nollan sist i 0,70?</p><p><strong>c)</strong> Många nior gör inte talet störst. Jämför tiondelarna först.</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
     "spel": true,
@@ -3601,37 +3654,38 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Sätt in rätt tecken \\(&lt;\\), \\(&gt;\\) eller \\(=\\).</p><p>2,08 \\(\\square\\) 2,8</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>2,08 &lt; 2,8</p></li></ol><div></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2,8 som 2,80</p><p>De hela är lika. 0 tiondelar är mindre än 8 tiondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}08\\lt2{,}8\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför först heltalsdelarna och sedan en decimalplats i taget.</p>",
+        "ledtrad": "<p>Jämför tiondelarna i 2,08 och 2,8.</p>",
         "traningsniva": 1,
         "arbetsinsats": 2
       },
       {
         "etikett": "b",
         "t": "<p>Sätt in rätt tecken \\(&lt;\\), \\(&gt;\\) eller \\(=\\).</p><p>0,70 \\(\\square\\) 0,7</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><div class=\"facit-matte\">\\[0{,}70=0{,}7\\]</div></div></li></ol><div></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollan sist i 0,70 ändrar inte värdet</p><div class=\"facit-matte\">\\[0{,}70=0{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}70=0{,}7\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför först heltalsdelarna och sedan en decimalplats i taget.</p>",
+        "ledtrad": "<p>Vad betyder nollan sist i 0,70?</p>",
         "traningsniva": 1,
         "arbetsinsats": 2
       },
       {
         "etikett": "c",
         "t": "<p>Sätt in rätt tecken \\(&lt;\\), \\(&gt;\\) eller \\(=\\).</p><p>5,099 \\(\\square\\) 5,101</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>5,099 &lt; 5,101</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför 5,099 och 5,101 från vänster</p><p>De hela är lika. 0 tiondelar är mindre än 1 tiondel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}099\\lt5{,}101\\)</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför först heltalsdelarna och sedan en decimalplats i taget.</p>",
+        "ledtrad": "<p>Många nior gör inte talet störst. Jämför tiondelarna först.</p>",
         "traningsniva": 1,
         "arbetsinsats": 2
       }
     ],
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.83",
@@ -3731,7 +3785,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Sätt talen i storleksordning från minst till störst:</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 0,5; 0,05; 0,55; 0,505</div><div>b) 1,09; 1,9; 1,099; 1,009</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Jämför plats för plats från vänster.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,05 &lt; 0,5 &lt; 0,505 &lt; 0,55</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>1,009 &lt; 1,09 &lt; 1,099 &lt; 1,9</p></li></ol></div></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen med tre decimaler</p><div class=\"facit-matte\">\\[0{,}500,\\ 0{,}050,\\ 0{,}550,\\ 0{,}505\\]</div></li><li><p class=\"facit-rubrik\">0,050 har inga tiondelar och är minst</p><div class=\"facit-matte\">\\[0{,}050\\lt0{,}500\\lt0{,}505\\lt0{,}550\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,05; 0,5; 0,505; 0,55</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen med tre decimaler</p><div class=\"facit-matte\">\\[1{,}090,\\ 1{,}900,\\ 1{,}099,\\ 1{,}009\\]</div></li><li><p class=\"facit-rubrik\">1,900 har flest tiondelar och är störst</p><div class=\"facit-matte\">\\[1{,}009\\lt1{,}090\\lt1{,}099\\lt1{,}900\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,009; 1,09; 1,099; 1,9</p></div></div></div></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -3749,7 +3803,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.86",
@@ -3851,7 +3906,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Sätt talen i storleksordning från störst till minst:</p><p>2,4; 2,04; 2,404; 2,44; 2,004</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför siffra för siffra från vänster; fyll på med nollor så att talen har lika många decimaler</p><div class=\"facit-matte\">\\[2{,}440>2{,}404>2{,}400>2{,}040>2{,}004\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,44; 2,404; 2,4; 2,04; 2,004</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv alla tal med tre decimaler</p><div class=\"facit-matte\">\\[2{,}400,\\ 2{,}040,\\ 2{,}404\\]</div><div class=\"facit-matte\">\\[2{,}440,\\ 2{,}004\\]</div></li><li><p class=\"facit-rubrik\">Fyra tiondelar: 2,440, 2,404 och 2,400</p><p>2,440 har flest hundradelar, och 2,404 är större än 2,400.</p></li><li><p class=\"facit-rubrik\">Noll tiondelar: 2,040 och 2,004</p><p>2,040 har 4 hundradelar och 2,004 har 0.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,44; 2,404; 2,4; 2,04; 2,004</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -3889,7 +3944,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.89",
@@ -4006,7 +4062,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Vilket tal är störst?</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 0,89 eller 0,9</div><div>b) 4,07 eller 4,7</div><div>c) 2,109 eller 2,11</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Jämför siffra för siffra från vänster; fyll på med nollor så att talen har lika många decimaler</p><div class=\"facit-matte\">\\[0{,}89<0{,}90\\]</div></li><li><p class=\"facit-rubrik\">b) Jämför siffra för siffra från vänster; fyll på med nollor så att talen har lika många decimaler</p><div class=\"facit-matte\">\\[4{,}07<4{,}70\\]</div></li><li><p class=\"facit-rubrik\">c) Jämför siffra för siffra från vänster; fyll på med nollor så att talen har lika många decimaler</p><div class=\"facit-matte\">\\[2{,}109<2{,}110\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 0,9 b) 4,7 c) 2,11</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,9 som 0,90</p><p>90 hundradelar är mer än 89 hundradelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 4,7 som 4,70</p><p>7 tiondelar är mer än 0 tiondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,7</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2,11 som 2,110</p><p>110 tusendelar är mer än 109 tusendelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,11</p></div></div></div></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -4027,29 +4083,29 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Vilket tal är störst?</p><div class=\"spel-en-del\">0,89 eller 0,9</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför siffra för siffra från vänster; fyll på med nollor så att talen har lika många decimaler</p><div class=\"facit-matte\">\\[0{,}89<0{,}90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9</p></div>",
-        "ledtrad": "<p>Vad händer med värdet om du skriver en extra nolla sist i decimaldelen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,9 som 0,90</p><p>90 hundradelar är mer än 89 hundradelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9</p></div>",
+        "ledtrad": "<p>Hur många hundradelar är 0,9?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Vilket tal är störst?</p><div class=\"spel-en-del\">4,07 eller 4,7</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför siffra för siffra från vänster; fyll på med nollor så att talen har lika många decimaler</p><div class=\"facit-matte\">\\[4{,}07<4{,}70\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,7</p></div>",
-        "ledtrad": "<p>Vad händer med värdet om du skriver en extra nolla sist i decimaldelen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 4,7 som 4,70</p><p>7 tiondelar är mer än 0 tiondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,7</p></div>",
+        "ledtrad": "<p>Jämför tiondelarna i 4,07 och 4,7.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Vilket tal är störst?</p><div class=\"spel-en-del\">2,109 eller 2,11</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför siffra för siffra från vänster; fyll på med nollor så att talen har lika många decimaler</p><div class=\"facit-matte\">\\[2{,}109<2{,}110\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,11</p></div>",
-        "ledtrad": "<p>Vad händer med värdet om du skriver en extra nolla sist i decimaldelen?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2,11 som 2,110</p><p>110 tusendelar är mer än 109 tusendelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,11</p></div>",
+        "ledtrad": "<p>Skriv 2,11 med tre decimaler.</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Vad händer med värdet om du skriver en extra nolla sist i decimaldelen?</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många hundradelar är 0,9?</p><p><strong>b)</strong> Jämför tiondelarna i 4,07 och 4,7.</p><p><strong>c)</strong> Skriv 2,11 med tre decimaler.</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -4060,7 +4116,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.92",
@@ -4161,7 +4218,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Vilket tal är minst? Om talen är lika stora, skriv ”lika stora”.</p><div class=\"deluppgifter\"><p>a) 0,18 eller 0,108</p><p>b) 3,5 eller 3,05</p><p>c) 7,070 eller 7,07</p></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,108 är minst: 0,108 &lt; 0,180.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>3,05 är minst: 3,05 &lt; 3,50.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lika stora: en nolla sist i decimaldelen ändrar inte värdet.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,18 som 0,180</p><p>Tiondelarna är lika. 0,108 har 0 hundradelar och 0,180 har 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,108</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 3,5 som 3,50</p><p>0 tiondelar är mindre än 5 tiondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,05</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En nolla sist ändrar inte värdet</p><div class=\"facit-matte\">\\[7{,}070=7{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lika stora</p></div></div></div></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -4176,7 +4233,7 @@ window.BANKMA1 = [
     "formaga": [
       "begrepp"
     ],
-    "ledtrad": "<p>Kontrollera om talen skiljer sig i värde. Jämför dem med lika många decimaler.</p>",
+    "ledtrad": "<p><strong>a)</strong> Skriv 0,18 med tre decimaler.</p><p><strong>b)</strong> Jämför tiondelarna först.</p><p><strong>c)</strong> Ändrar en nolla sist i decimaldelen värdet?</p>",
     "svarsstruktur": "ordnad",
     "svarFormat": [
       "numeriskt",
@@ -4193,15 +4250,15 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Vilket tal är minst? Om talen är lika stora, skriv ”lika stora”.</p><p>0,18 eller 0,108</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>0,108 är minst: 0,108 &lt; 0,180.</p></li></ol></div>",
-        "ledtrad": "<p>Skriv båda talen med tre decimaler.</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,18 som 0,180</p><p>Tiondelarna är lika. 0,108 har 0 hundradelar och 0,180 har 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,108</p></div>",
+        "ledtrad": "<p>Skriv 0,18 med tre decimaler.</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Vilket tal är minst? Om talen är lika stora, skriv ”lika stora”.</p><p>3,5 eller 3,05</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>3,05 är minst: 3,05 &lt; 3,50.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 3,5 som 3,50</p><p>0 tiondelar är mindre än 5 tiondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,05</p></div>",
         "ledtrad": "<p>Jämför tiondelarna först.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4209,7 +4266,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Vilket tal är minst? Om talen är lika stora, skriv ”lika stora”.</p><p>7,070 eller 7,07</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Lika stora: en nolla sist i decimaldelen ändrar inte värdet.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En nolla sist ändrar inte värdet</p><div class=\"facit-matte\">\\[7{,}070=7{,}07\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Lika stora</p></div>",
         "ledtrad": "<p>Ändrar en nolla sist i decimaldelen värdet?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4220,7 +4277,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.95",
@@ -4297,7 +4355,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna:</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(3{,}7\\cdot10\\)</div><div>b) \\(0{,}46\\cdot100\\)</div><div>c) \\(0{,}008\\cdot1000\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>När ett tal multipliceras med 10, 100 eller 1 000 blir varje siffra värd 10, 100 respektive 1 000 gånger så mycket.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(3{,}7\\cdot10=37\\)<br>b) \\(0{,}46\\cdot100=46\\)<br>c) \\(0{,}008\\cdot1000=8\\)</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger 10: varje siffra blir värd tio gånger så mycket</p><div class=\"facit-matte\">\\[3{,}7\\cdot10=37\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger 100: 4 tiondelar blir 4 tiotal och 6 hundradelar 6 ental</p><div class=\"facit-matte\">\\[0{,}46\\cdot100=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 46</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger 1 000: 8 tusendelar blir 8 ental</p><div class=\"facit-matte\">\\[0{,}008\\cdot1000=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -4319,7 +4377,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna:</p><div class=\"spel-en-del\">\\(3{,}7\\cdot10\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> När ett decimaltal multipliceras med 10, 100 eller 1000 flyttas siffrorna en, två eller tre platser mot större platsvärden.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 37</p></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger 10: varje siffra blir värd tio gånger så mycket</p><div class=\"facit-matte\">\\[3{,}7\\cdot10=37\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 37</p></div>",
         "ledtrad": "<p>Hur ändras värdet när talet blir tio gånger så stort?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4327,7 +4385,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna:</p><div class=\"spel-en-del\">\\(0{,}46\\cdot100\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> När ett decimaltal multipliceras med 10, 100 eller 1000 flyttas siffrorna en, två eller tre platser mot större platsvärden.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 46</p></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger 100: 4 tiondelar blir 4 tiotal och 6 hundradelar 6 ental</p><div class=\"facit-matte\">\\[0{,}46\\cdot100=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 46</p></div>",
         "ledtrad": "<p>Tänk på hundra som tio gånger tio.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4335,7 +4393,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Beräkna:</p><div class=\"spel-en-del\">\\(0{,}008\\cdot1000\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> När ett decimaltal multipliceras med 10, 100 eller 1000 flyttas siffrorna en, två eller tre platser mot större platsvärden.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger 1 000: 8 tusendelar blir 8 ental</p><div class=\"facit-matte\">\\[0{,}008\\cdot1000=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
         "ledtrad": "<p>Hur många tusendelar är en hel?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4352,7 +4410,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.98",
@@ -4486,7 +4545,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Beräkna:</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(\\frac{48}{10}\\)</div><div>b) \\(\\frac{7{,}2}{100}\\)</div><div>c) \\(\\frac{305}{1000}\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Division med 10, 100 eller 1 000 gör varje siffra värd en tiondel, en hundradel respektive en tusendel så mycket.</p></li></ol><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>\\(48/10=4{,}8\\)<br>b) \\(7{,}2/100=0{,}072\\)<br>c) \\(305/1000=0{,}305\\)</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delat med 10: 48 ental blir 48 tiondelar</p><div class=\"facit-matte\">\\[\\frac{48}{10}=4{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,8</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delat med 100: varje siffra blir värd en hundradel så mycket</p><div class=\"facit-matte\">\\[\\frac{7{,}2}{100}=0{,}072\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,072</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delat med 1 000: 305 ental blir 305 tusendelar</p><div class=\"facit-matte\">\\[\\frac{305}{1000}=0{,}305\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,305</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -4508,7 +4567,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Beräkna:</p><div class=\"spel-en-del\">\\(\\frac{48}{10}\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Vid division med 10, 100 eller 1000 flyttas siffrorna mot mindre platsvärden.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 4,8</p></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delat med 10: 48 ental blir 48 tiondelar</p><div class=\"facit-matte\">\\[\\frac{48}{10}=4{,}8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,8</p></div>",
         "ledtrad": "<p>Tio lika stora delar ska tillsammans bli 48.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4516,7 +4575,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Beräkna:</p><div class=\"spel-en-del\">\\(\\frac{7{,}2}{100}\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Vid division med 10, 100 eller 1000 flyttas siffrorna mot mindre platsvärden.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 0,072</p></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delat med 100: varje siffra blir värd en hundradel så mycket</p><div class=\"facit-matte\">\\[\\frac{7{,}2}{100}=0{,}072\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,072</p></div>",
         "ledtrad": "<p>Ska svaret vara större eller mindre än en tiondel?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4524,7 +4583,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Beräkna:</p><div class=\"spel-en-del\">\\(\\frac{305}{1000}\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Metod:</strong> Vid division med 10, 100 eller 1000 flyttas siffrorna mot mindre platsvärden.</p></li></ol><div class=\"spel-en-del\"><p class=\"facit-svar\"><strong>Svar:</strong> 0,305</p></div></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Delat med 1 000: 305 ental blir 305 tusendelar</p><div class=\"facit-matte\">\\[\\frac{305}{1000}=0{,}305\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,305</p></div>",
         "ledtrad": "<p>Hur många tusendelar motsvarar täljaren?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4541,7 +4600,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.101",
@@ -4653,8 +4713,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Fyll i talet som saknas.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(0{,}37\\cdot\\square=3,7\\)</div><div>b) \\(\\frac{5{,}2}{\\square}=0{,}052\\)</div><div>c) \\(\\square\\cdot1000=46\\)</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Multiplikation med 10, 100, 1 000 flyttar kommat lika många steg åt höger</p><div class=\"facit-matte\">\\[0{,}37\\to3{,}7:\\ \\text{ett steg åt höger}\\ \\Rightarrow\\ \\cdot10\\]</div></li><li><p class=\"facit-rubrik\">b) Multiplikation med 10, 100, 1 000 flyttar kommat lika många steg åt höger</p><div class=\"facit-matte\">\\[5{,}2\\to0{,}052:\\ \\text{två steg åt vänster}\\ \\Rightarrow\\ \\div100\\]</div></li><li><p class=\"facit-rubrik\">c) Multiplikation med 10, 100, 1 000 flyttar kommat lika många steg åt höger</p><div class=\"facit-matte\">\\[\\square=\\frac{46}{1\\,000}=0{,}046\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 10 b) 100 c) 0,046</p></div>",
+    "t": "<p>Fyll i talet som saknas.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) \\(0{,}37\\cdot\\square=3{,}7\\)</div><div>b) \\(\\frac{5{,}2}{\\square}=0{,}052\\)</div><div>c) \\(\\square\\cdot1000=46\\)</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3,7 är tio gånger så stort som 0,37</p><div class=\"facit-matte\">\\[0{,}37\\cdot10=3{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,052 är hundra gånger så litet som 5,2</p><div class=\"facit-matte\">\\[\\frac{5{,}2}{100}=0{,}052\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela 46 med 1 000</p><div class=\"facit-matte\">\\[46\\div1000=0{,}046\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(0{,}046\\cdot1000\\)</p><div class=\"facit-matte\">\\[0{,}046\\cdot1000=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,046</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -4675,8 +4735,8 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Fyll i talet som saknas.</p><div class=\"spel-en-del\">\\(0{,}37\\cdot\\square=3,7\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med 10, 100, 1 000 flyttar kommat lika många steg åt höger</p><div class=\"facit-matte\">\\[0{,}37\\to3{,}7:\\ \\text{ett steg åt höger}\\ \\Rightarrow\\ \\cdot10\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
+        "t": "<p>Fyll i talet som saknas.</p><div class=\"spel-en-del\">\\(0{,}37\\cdot\\square=3{,}7\\)</div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">3,7 är tio gånger så stort som 0,37</p><div class=\"facit-matte\">\\[0{,}37\\cdot10=3{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10</p></div>",
         "ledtrad": "<p>Vilken faktor gör 0,37 lika med 3,7?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4684,7 +4744,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Fyll i talet som saknas.</p><div class=\"spel-en-del\">\\(\\frac{5{,}2}{\\square}=0{,}052\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med 10, 100, 1 000 flyttar kommat lika många steg åt höger</p><div class=\"facit-matte\">\\[5{,}2\\to0{,}052:\\ \\text{två steg åt vänster}\\ \\Rightarrow\\ \\div100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,052 är hundra gånger så litet som 5,2</p><div class=\"facit-matte\">\\[\\frac{5{,}2}{100}=0{,}052\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div>",
         "ledtrad": "<p>Hur många gånger mindre är 0,052 än 5,2?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4692,7 +4752,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Fyll i talet som saknas.</p><div class=\"spel-en-del\">\\(\\square\\cdot1000=46\\)</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplikation med 10, 100, 1 000 flyttar kommat lika många steg åt höger</p><div class=\"facit-matte\">\\[\\square=\\frac{46}{1\\,000}=0{,}046\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,046</p></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Dela 46 med 1 000</p><div class=\"facit-matte\">\\[46\\div1000=0{,}046\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(0{,}046\\cdot1000\\)</p><div class=\"facit-matte\">\\[0{,}046\\cdot1000=46\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,046</p></div>",
         "ledtrad": "<p>Vilken motsatt operation upphäver multiplikation med 1 000?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -4709,7 +4769,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.104",
@@ -4848,7 +4909,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Nora skriver 0,46 · 100 = 0,4600. Vilken förklaring stämmer?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p class=\"facit-svar\"><strong>Svar: Svaret är 46 eftersom varje siffras värde ska bli hundra gånger så stort.</strong> Att skriva nollor sist i decimaldelen ändrar inte värdet. 0,4600 är fortfarande 0,46. Hundra gånger 46 hundradelar är 46 hela.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger 100 gör talet hundra gånger så stort</p><div class=\"facit-matte\">\\[0{,}46\\cdot100=46\\]</div></li><li><p class=\"facit-rubrik\">Noras nollor ändrar inte värdet</p><div class=\"facit-matte\">\\[0{,}4600=0{,}46\\]</div><p>Nora har bara skrivit samma tal med fler decimaler.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Svaret är 46 eftersom varje siffras värde ska bli hundra gånger så stort.</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -4867,7 +4928,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Positionsvärde i decimaltal"
     ],
-    "alternativ": [{"txt": "Svaret är 0,4600 eftersom varje siffras värde ska vara oförändrat.", "ratt": false, "kommentar": "Att multiplicera med 100 gör varje siffra hundra gånger så stor. Fler nollor sist ändrar inget."}, {"txt": "Svaret är 4,6 eftersom varje siffras värde ska bli tio gånger så stort.", "ratt": false, "kommentar": "Varje siffra ska bli hundra gånger så stor, inte tio gånger."}, {"txt": "Svaret är 0,0046 eftersom varje siffras värde ska bli hundra gånger så litet.", "ratt": false, "kommentar": "Att multiplicera med 100 ger ett större tal, inte ett mindre."}, {"txt": "Svaret är 46 eftersom varje siffras värde ska bli hundra gånger så stort.", "ratt": true}]
+    "alternativ": [
+      {
+        "txt": "Svaret är 0,4600 eftersom varje siffras värde ska vara oförändrat.",
+        "ratt": false,
+        "kommentar": "Att multiplicera med 100 gör varje siffra hundra gånger så stor. Fler nollor sist ändrar inget."
+      },
+      {
+        "txt": "Svaret är 4,6 eftersom varje siffras värde ska bli tio gånger så stort.",
+        "ratt": false,
+        "kommentar": "Varje siffra ska bli hundra gånger så stor, inte tio gånger."
+      },
+      {
+        "txt": "Svaret är 0,0046 eftersom varje siffras värde ska bli hundra gånger så litet.",
+        "ratt": false,
+        "kommentar": "Att multiplicera med 100 ger ett större tal, inte ett mindre."
+      },
+      {
+        "txt": "Svaret är 46 eftersom varje siffras värde ska bli hundra gånger så stort.",
+        "ratt": true
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.107",
@@ -4982,8 +5064,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "3/0/0",
-    "t": "<p>Är talen i varje par lika stora? Svara ja eller nej.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 0,6 och 0,60</div><div>b) 2,05 och 2,050</div><div>c) 0,4 och 0,040</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nollor längst till höger efter decimalerna ändrar inte talets värde.</p></li></ol><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) lika stora</div><div>b) lika stora</div><div>c) inte lika stora</div></div></div></div>",
+    "t": "<p>Är talen i varje par lika stora?</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 0,6 och 0,60</div><div>b) 2,05 och 2,050</div><div>c) 0,4 och 0,040</div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollan sist i 0,60 ändrar inte värdet</p><div class=\"facit-matte\">\\[0{,}60=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollan sist i 2,050 ändrar inte värdet</p><div class=\"facit-matte\">\\[2{,}050=2{,}05\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollan direkt efter decimaltecknet flyttar fyran</p><div class=\"facit-matte\">\\[0{,}040=0{,}04\\]</div><div class=\"facit-matte\">\\[0{,}4=0{,}40\\]</div><p>4 hundradelar är inte samma sak som 4 tiondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -5009,7 +5091,7 @@ window.BANKMA1 = [
       "b) lika stora?",
       "c) lika stora?"
     ],
-    "ledtrad": "<p>Jämför nollor sist i decimaldelen med nollor direkt efter decimaltecknet.</p>",
+    "ledtrad": "<p><strong>a)</strong> Hur många tiondelar är 0,60?</p><p><strong>b)</strong> Skriv 2,05 med tre decimaler.</p><p><strong>c)</strong> Var står fyran i 0,4 och i 0,040?</p>",
     "traningsniva": 1,
     "arbetsinsats": 2,
     "spel": true,
@@ -5017,38 +5099,42 @@ window.BANKMA1 = [
     "spelDelar": [
       {
         "etikett": "a",
-        "t": "<p>Är talen 0,6 och 0,60 lika stora? Svara ja eller nej.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ja.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">En nolla sist i decimaldelen ändrar inte värdet:</p><div class=\"facit-matte\">\\[0{,}60=0{,}6\\]</div></div></li></ol></div>",
+        "t": "<p>Är talen 0,6 och 0,60 lika stora?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollan sist i 0,60 ändrar inte värdet</p><div class=\"facit-matte\">\\[0{,}60=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför nollor sist i decimaldelen med nollor direkt efter decimaltecknet.</p>",
+        "ledtrad": "<p>Hur många tiondelar är 0,60?</p>",
         "traningsniva": 1,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Svara ja eller nej."
       },
       {
         "etikett": "b",
-        "t": "<p>Är talen 2,05 och 2,050 lika stora? Svara ja eller nej.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ja.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">En nolla sist i decimaldelen ändrar inte värdet:</p><div class=\"facit-matte\">\\[2{,}050=2{,}05\\]</div></div></li></ol></div>",
+        "t": "<p>Är talen 2,05 och 2,050 lika stora?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollan sist i 2,050 ändrar inte värdet</p><div class=\"facit-matte\">\\[2{,}050=2{,}05\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ja</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför nollor sist i decimaldelen med nollor direkt efter decimaltecknet.</p>",
+        "ledtrad": "<p>Skriv 2,05 med tre decimaler.</p>",
         "traningsniva": 1,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Svara ja eller nej."
       },
       {
         "etikett": "c",
-        "t": "<p>Är talen 0,4 och 0,040 lika stora? Svara ja eller nej.</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Nej.</p></li><li><div class=\"facit-berakning\"><p class=\"facit-metod\">0,040 = 0,04, men</p><div class=\"facit-matte\">\\[0{,}4=0{,}40\\]</div></div></li><li><p>Nollan direkt efter decimaltecknet flyttar fyran en plats.</p></li></ol></div>",
+        "t": "<p>Är talen 0,4 och 0,040 lika stora?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Nollan direkt efter decimaltecknet flyttar fyran</p><div class=\"facit-matte\">\\[0{,}040=0{,}04\\]</div><div class=\"facit-matte\">\\[0{,}4=0{,}40\\]</div><p>4 hundradelar är inte samma sak som 4 tiondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Nej</p></div>",
         "niva": "E",
         "poang": "1/0/0",
-        "ledtrad": "<p>Jämför nollor sist i decimaldelen med nollor direkt efter decimaltecknet.</p>",
+        "ledtrad": "<p>Var står fyran i 0,4 och i 0,040?</p>",
         "traningsniva": 1,
-        "arbetsinsats": 2
+        "arbetsinsats": 2,
+        "kgInstruktion": "Svara ja eller nej."
       }
     ],
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.110",
@@ -5127,7 +5213,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Fyll i den minsta siffran som gör olikheten sann.</p><div class=\"deluppgifter\"><p>a) 0,4□ &gt; 0,45</p><p>b) 2,□7 &lt; 2,37</p><p>c) 1,20□ &gt; 1,205</p></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffrorna 6, 7, 8 och 9 fungerar.</p></li><li><p>Den minsta är 6.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffrorna 0, 1 och 2 fungerar.</p></li><li><p>Den minsta är 0.</p></li></ol></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffrorna 6, 7, 8 och 9 fungerar.</p></li><li><p>Den minsta är 6.</p></li></ol></div></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundradelssiffran måste vara större än 5</p><p>Med 5 blir talen lika. Med 6, 7, 8 eller 9 blir talet större, och den minsta är 6: \\(0{,}46\\gt0{,}45\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiondelssiffran 0, 1 eller 2 ger ett mindre tal</p><p>Med 3 blir talen lika. Den minsta siffran är 0: \\(2{,}07\\lt2{,}37\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tusendelssiffran måste vara större än 5</p><p>Den minsta är 6: \\(1{,}206\\gt1{,}205\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -5159,7 +5245,7 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Fyll i den minsta siffran som gör olikheten sann.</p><p>0,4□ &gt; 0,45</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffrorna 6, 7, 8 och 9 fungerar.</p></li><li><p>Den minsta är 6.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundradelssiffran måste vara större än 5</p><p>Med 5 blir talen lika. Med 6, 7, 8 eller 9 blir talet större, och den minsta är 6: \\(0{,}46\\gt0{,}45\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
         "ledtrad": "<p>Vilken hundradelssiffra måste du överträffa?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -5167,7 +5253,7 @@ window.BANKMA1 = [
       {
         "etikett": "b",
         "t": "<p>Fyll i den minsta siffran som gör olikheten sann.</p><p>2,□7 &lt; 2,37</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffrorna 0, 1 och 2 fungerar.</p></li><li><p>Den minsta är 0.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiondelssiffran 0, 1 eller 2 ger ett mindre tal</p><p>Med 3 blir talen lika. Den minsta siffran är 0: \\(2{,}07\\lt2{,}37\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0</p></div>",
         "ledtrad": "<p>Noll är också en siffra. Pröva från den minsta.</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -5175,7 +5261,7 @@ window.BANKMA1 = [
       {
         "etikett": "c",
         "t": "<p>Fyll i den minsta siffran som gör olikheten sann.</p><p>1,20□ &gt; 1,205</p>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Siffrorna 6, 7, 8 och 9 fungerar.</p></li><li><p>Den minsta är 6.</p></li></ol></div>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tusendelssiffran måste vara större än 5</p><p>Den minsta är 6: \\(1{,}206\\gt1{,}205\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
         "ledtrad": "<p>Vilken tusendelssiffra ger först ett större tal?</p>",
         "niva": "E",
         "poang": "1/0/0"
@@ -5186,7 +5272,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.113",
@@ -5301,7 +5388,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Fyll i den saknade siffran.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 3,□5 = 3 + 0,4 + 0,05</div><div>b) 0,7□2 = 0,7 + 0,08 + 0,002</div><div>c) 12,0□ = 12 + 0,06</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">a) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0{,}4\\ \\text{är fyra tiondelar}\\ \\Rightarrow\\ 3{,}45\\]</div></li><li><p class=\"facit-rubrik\">b) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0{,}08\\ \\text{är åtta hundradelar}\\ \\Rightarrow\\ 0{,}782\\]</div></li><li><p class=\"facit-rubrik\">c) Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0{,}06\\ \\text{är sex hundradelar}\\ \\Rightarrow\\ 12{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> a) 4 b) 8 c) 6</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rutan står på tiondelsplatsen, och 0,4 är 4 tiondelar</p><div class=\"facit-matte\">\\[3+0{,}4+0{,}05=3{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rutan står på hundradelsplatsen, och 0,08 är 8 hundradelar</p><div class=\"facit-matte\">\\[0{,}7+0{,}08+0{,}002=0{,}782\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,06 är 6 hundradelar</p><div class=\"facit-matte\">\\[12+0{,}06=12{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -5322,29 +5409,29 @@ window.BANKMA1 = [
       {
         "etikett": "a",
         "t": "<p>Fyll i den saknade siffran.</p><div class=\"spel-en-del\">3,□5 = 3 + 0,4 + 0,05</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0{,}4\\ \\text{är fyra tiondelar}\\ \\Rightarrow\\ 3{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
-        "ledtrad": "<p>Vilken term i högerledet hör till rutan i vänsterledet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rutan står på tiondelsplatsen, och 0,4 är 4 tiondelar</p><div class=\"facit-matte\">\\[3+0{,}4+0{,}05=3{,}45\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
+        "ledtrad": "<p>Vilken plats har rutan i 3,□5?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "b",
         "t": "<p>Fyll i den saknade siffran.</p><div class=\"spel-en-del\">0,7□2 = 0,7 + 0,08 + 0,002</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0{,}08\\ \\text{är åtta hundradelar}\\ \\Rightarrow\\ 0{,}782\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
-        "ledtrad": "<p>Vilken term i högerledet hör till rutan i vänsterledet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Rutan står på hundradelsplatsen, och 0,08 är 8 hundradelar</p><div class=\"facit-matte\">\\[0{,}7+0{,}08+0{,}002=0{,}782\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
+        "ledtrad": "<p>Rutan står på andra decimalplatsen. Vilken term är hundradelar?</p>",
         "niva": "E",
         "poang": "1/0/0"
       },
       {
         "etikett": "c",
         "t": "<p>Fyll i den saknade siffran.</p><div class=\"spel-en-del\">12,0□ = 12 + 0,06</div>",
-        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0{,}06\\ \\text{är sex hundradelar}\\ \\Rightarrow\\ 12{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
-        "ledtrad": "<p>Vilken term i högerledet hör till rutan i vänsterledet?</p>",
+        "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,06 är 6 hundradelar</p><div class=\"facit-matte\">\\[12+0{,}06=12{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
+        "ledtrad": "<p>Tiondelssiffran är 0. Vilken term ger hundradelarna?</p>",
         "niva": "E",
         "poang": "1/0/0"
       }
     ],
-    "ledtrad": "<p>Vilken term i högerledet hör till rutan i vänsterledet?</p>",
+    "ledtrad": "<p><strong>a)</strong> Vilken plats har rutan i 3,□5?</p><p><strong>b)</strong> Rutan står på andra decimalplatsen. Vilken term är hundradelar?</p><p><strong>c)</strong> Tiondelssiffran är 0. Vilken term ger hundradelarna?</p>",
     "svarFormat": [
       "numeriskt",
       "numeriskt",
@@ -5355,7 +5442,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.116",
@@ -5436,7 +5524,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många olika siffror kan stå i rutan så att \\(2{,}3\\square7 &lt; 2{,}347\\)?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ental och tiondelar är lika.</p></li><li><p>Hundradelssiffran måste vara mindre än 4; siffran 4 skulle ge likhet.</p></li><li><p>Siffrorna 0, 1, 2 och 3 fungerar, alltså <strong>4 siffror</strong>.</p></li></ol></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ental och tiondelar är lika: 2,3</p><p>Talen skiljer sig först vid hundradelarna.</p></li><li><p class=\"facit-rubrik\">Hundradelssiffran måste vara mindre än 4</p><p>Med 4 i rutan blir talen lika: 2,347 = 2,347.</p></li><li><p class=\"facit-rubrik\">Siffrorna 0, 1, 2 och 3 fungerar</p><p>Det är fyra siffror.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -5454,7 +5542,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.119",
@@ -5532,7 +5621,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett positivt tal är mindre än 10 och skrivs med exakt tre decimaler. Det har 6 på entalsplatsen, 4 på hundradelsplatsen och 9 på tusendelsplatsen. Tiondelssiffran är hälften av entalssiffran.</p><p>Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Entalssiffran är 6.</p></li><li><p>Hälften av 6 är 3, alltså är tiondelssiffran 3.</p></li><li><p>Hundradelssiffran är 4 och tusendelssiffran 9.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Talet är 6,349.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiondelssiffran är hälften av entalssiffran 6</p><div class=\"facit-matte\">\\[6\\div2=3\\]</div></li><li><p class=\"facit-rubrik\">6 ental, 3 tiondelar, 4 hundradelar och 9 tusendelar</p><div class=\"facit-matte\">\\[6+0{,}3+0{,}04+0{,}009=6{,}349\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6,349</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -5550,7 +5639,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.122",
@@ -5628,7 +5718,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Här är tre tal:</p><p><strong>0,0425    0,425    4,25</strong></p><p>Hur många gånger så stort är det största talet som det minsta?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p><strong>Steg 1:</strong> Det motsvarar multiplikation med 100:</p><div class=\"facit-matte\">\\[0{,}0425\\cdot100=4{,}25\\].</div></li></ol><p class=\"facit-svar\"><strong>Svar: Det största talet är 100 gånger så stort som det minsta.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Minst är 0,0425 och störst 4,25</p><p>Siffrorna 425 är desamma, men kommat står på olika platser.</p></li><li><p class=\"facit-rubrik\">Kommat flyttas två steg, alltså gånger 100</p><div class=\"facit-matte\">\\[0{,}0425\\cdot100=4{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 gånger</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -5647,7 +5737,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.125",
@@ -5735,7 +5826,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "3/0/0",
     "t": "<p>Sätt in ett decimaltal mellan varje par. Talet får inte vara lika med något av talen.</p><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 0,4 och 0,41</div><div>b) 2,08 och 2,09</div><div>c) 5,099 och 5,10</div></div>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv talen med fler decimaler om det behövs.</p></li><li><p>Exempel:</p></li></ol><div class=\"deluppgifter\" style=\"display:grid;gap:0.85rem;margin:0.8rem 0;\"><div>a) 0,405</div><div>b) 2,085</div><div>c) 5,0995</div></div><ol class=\"facit-steglista\" role=\"list\"><li><p>Flera svar är möjliga.</p></li></ol></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-del\"><span class=\"facit-mark\">a)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen med tre decimaler: 0,400 och 0,410</p><p>Till exempel ligger 0,405 emellan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,405 (flera svar är möjliga)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">b)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen med tre decimaler: 2,080 och 2,090</p><p>Till exempel ligger 2,085 emellan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,085 (flera svar är möjliga)</p></div></div></div><div class=\"facit-del\"><span class=\"facit-mark\">c)</span><div class=\"facit-arbete\"><div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen med fyra decimaler: 5,0990 och 5,1000</p><p>Till exempel ligger 5,0995 emellan.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,0995 (flera svar är möjliga)</p></div></div></div></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -5753,7 +5844,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.128",
@@ -5870,7 +5962,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Ali säger: ”0,307 är större än 0,32 eftersom 307 är större än 32.”</p><p>Förklara varför resonemanget är fel och jämför talen korrekt.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Decimaler jämförs efter platsvärde, inte genom att läsa decimaldelen som ett heltal.</p></li><li><p>0,307 har 3 tiondelar.</p></li><li><p>0,32 har också 3 tiondelar, men 0,32 har 2 hundradelar medan 0,307 har 0 hundradelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Alltså är 0,307 &lt; 0,32.</strong></p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Decimaler jämförs plats för plats, inte som heltal</p><p>307 och 32 betyder olika saker här: 307 tusendelar och 32 hundradelar.</p></li><li><p class=\"facit-rubrik\">Skriv båda talen med tre decimaler</p><div class=\"facit-matte\">\\[0{,}307\\ \\text{och}\\ 0{,}320\\]</div></li><li><p class=\"facit-rubrik\">Tiondelarna är lika, så hundradelarna avgör</p><p>0,307 har 0 hundradelar och 0,320 har 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> Ali jämför decimaldelarna som om de vore heltal. Rätt är \\(0{,}307\\lt0{,}32\\).</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -5889,7 +5981,8 @@ window.BANKMA1 = [
     "arbetsinsats": 2,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.131",
@@ -5990,7 +6083,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tal ligger mellan 3,4 och 3,5. Det har exakt tre decimaler. Hundradelssiffran är 7 och tusendelssiffran är 2.</p><p>Bestäm talet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Eftersom talet ligger mellan 3,4 och 3,5 måste tiondelssiffran vara 4.</p></li><li><p>Hundradelssiffran är 7 och tusendelssiffran 2.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>Talet är 3,472.</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mellan 3,4 och 3,5 är tiondelssiffran 4</p><p>Talet börjar alltså med 3,4.</p></li><li><p class=\"facit-rubrik\">Hundradelssiffran 7 och tusendelssiffran 2</p><div class=\"facit-matte\">\\[3+0{,}4+0{,}07+0{,}002=3{,}472\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 3,472</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -6008,7 +6101,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.134",
@@ -13143,58 +13237,59 @@ window.BANKMA1 = [
   ]
 },
   {
-  "id": "0.403",
-  "kap": 0,
-  "omr": "decimaltal_positionssystem",
-  "kurs": [
-    "1a",
-    "1b",
-    "1c"
-  ],
-  "niva": "E",
-  "poang": "1/0/0",
-  "t": "<p>Vilket av talen ligger mellan 2,49 och 2,50?</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför med samma antal decimaler</p><p>Skriv gränserna som 2,490 och 2,500. Endast det första alternativet ligger mellan dem.</p><div class=\"facit-matte\">\\[2{,}490\\lt2{,}495\\lt2{,}500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,495.</p></div>",
-  "familj": "Jämföra decimaltal och tallinjen",
-  "geogebra": false,
-  "miniräknare": false,
-  "svarstyp": "alternativ",
-  "rättSvar": null,
-  "tolerans": null,
-  "självrättning": true,
-  "formaga": [
-    "begrepp"
-  ],
-  "ledtrad": "<p>Skriv även intervallets ändpunkter med tre decimaler.</p>",
-  "traningsniva": 1,
-  "arbetsinsats": 1,
-  "spel": true,
-  "familjTidigare": [
-    "Jämföra och ordna decimaltal"
-  ],
-  "alternativ": [
-    {
-      "txt": "2,495",
-      "ratt": true
-    },
-    {
-      "txt": "2,405",
-      "ratt": false,
-      "kommentar": "2,405 är mindre än 2,490."
-    },
-    {
-      "txt": "2,505",
-      "ratt": false,
-      "kommentar": "2,505 är större än 2,500."
-    },
-    {
-      "txt": "2,59",
-      "ratt": false,
-      "kommentar": "2,59 är större än 2,50."
-    }
-  ],
-  "visaAlternativ": true
-},
+    "id": "0.403",
+    "kap": 0,
+    "omr": "decimaltal_positionssystem",
+    "kurs": [
+      "1a",
+      "1b",
+      "1c"
+    ],
+    "niva": "E",
+    "poang": "1/0/0",
+    "t": "<p>Vilket av talen ligger mellan 2,49 och 2,50?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gränserna som 2,490 och 2,500</p><p>Skriv gränserna som 2,490 och 2,500. Endast det första alternativet ligger mellan dem.</p><div class=\"facit-matte\">\\[2{,}490\\lt2{,}495\\lt2{,}500\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,495.</p></div>",
+    "familj": "Jämföra decimaltal och tallinjen",
+    "geogebra": false,
+    "miniräknare": false,
+    "svarstyp": "alternativ",
+    "rättSvar": null,
+    "tolerans": null,
+    "självrättning": true,
+    "formaga": [
+      "begrepp"
+    ],
+    "ledtrad": "<p>Skriv även intervallets ändpunkter med tre decimaler.</p>",
+    "traningsniva": 1,
+    "arbetsinsats": 1,
+    "spel": true,
+    "familjTidigare": [
+      "Jämföra och ordna decimaltal"
+    ],
+    "alternativ": [
+      {
+        "txt": "2,495",
+        "ratt": true
+      },
+      {
+        "txt": "2,405",
+        "ratt": false,
+        "kommentar": "2,405 är mindre än 2,490."
+      },
+      {
+        "txt": "2,505",
+        "ratt": false,
+        "kommentar": "2,505 är större än 2,500."
+      },
+      {
+        "txt": "2,59",
+        "ratt": false,
+        "kommentar": "2,59 är större än 2,50."
+      }
+    ],
+    "visaAlternativ": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
+  },
   {
     "id": "0.404",
     "kap": 0,
@@ -13208,7 +13303,7 @@ window.BANKMA1 = [
     "poang": "1/0/0",
     "t": "<p>Vilket påstående stämmer?</p>",
     "visaAlternativ": true,
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Jämför siffra för siffra från vänster; fyll på med nollor så att talen har lika många decimaler</p><div class=\"facit-matte\">\\[1{,}10=1{,}100>1{,}099\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,099 < 1,10</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen i varje påstående med lika många decimaler</p><div class=\"facit-matte\">\\[1{,}10=1{,}100>1{,}099\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,099 < 1,10</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -13226,7 +13321,28 @@ window.BANKMA1 = [
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
     ],
-    "alternativ": [{"txt": "0,7 &lt; 0,65", "ratt": false, "kommentar": "Skriv 0,7 som 0,70: det är större än 0,65."}, {"txt": "0,305 &gt; 0,35", "ratt": false, "kommentar": "Skriv 0,35 som 0,350: 0,305 är mindre."}, {"txt": "1,099 &lt; 1,10", "ratt": true}, {"txt": "2,08 &gt; 2,8", "ratt": false, "kommentar": "Skriv 2,8 som 2,80: 2,08 är mindre."}]
+    "alternativ": [
+      {
+        "txt": "0,7 &lt; 0,65",
+        "ratt": false,
+        "kommentar": "Skriv 0,7 som 0,70: det är större än 0,65."
+      },
+      {
+        "txt": "0,305 &gt; 0,35",
+        "ratt": false,
+        "kommentar": "Skriv 0,35 som 0,350: 0,305 är mindre."
+      },
+      {
+        "txt": "1,099 &lt; 1,10",
+        "ratt": true
+      },
+      {
+        "txt": "2,08 &gt; 2,8",
+        "ratt": false,
+        "kommentar": "Skriv 2,8 som 2,80: 2,08 är mindre."
+      }
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.405",
@@ -13715,8 +13831,8 @@ window.BANKMA1 = [
     ],
     "niva": "E",
     "poang": "1/0/0",
-    "t": "<p>Vilket tal hamnar i mitten om du ordnar <strong>0,58; 0,605; 0,6</strong> från minst till störst? Svara med talet i mitten.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv talen med lika många decimaler: \\(0{,}580\\),</p></li><li><p>\\(0{,}605\\) och \\(0{,}600\\).</p></li><li><p>Då blir ordningen</p></li><li><div class=\"facit-matte\">\\[0{,}580\\lt0{,}600\\lt0{,}605.\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}6\\).</p></div>",
+    "t": "<p>Vilket tal hamnar i mitten om du ordnar <strong>0,58; 0,605; 0,6</strong> från minst till störst?</p>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,58 och 0,6 med tre decimaler</p><div class=\"facit-matte\">\\[0{,}580,\\ 0{,}605,\\ 0{,}600\\]</div></li><li><p class=\"facit-rubrik\">Ordna från minst till störst</p><div class=\"facit-matte\">\\[0{,}580\\lt0{,}600\\lt0{,}605\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,6</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -13734,7 +13850,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.420",
@@ -13748,7 +13865,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket av talen <strong>2,04; 2,4; 2,004</strong> är störst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv med tre decimaler: \\(2{,}040,\\ 2{,}400,\\ 2{,}004\\).</p></li><li><p>Jämför från vänster; \\(2{,}400\\) är störst.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}4\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 2,04 och 2,4 med tre decimaler</p><div class=\"facit-matte\">\\[2{,}040,\\ 2{,}400,\\ 2{,}004\\]</div></li><li><p class=\"facit-rubrik\">Bara 2,400 har tiondelar</p><p>De andra talen har 0 tiondelar.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,4</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -13766,7 +13883,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.421",
@@ -13780,7 +13898,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket av talen \\(-0{,}8\\), \\(-0{,}75\\) och \\(-0{,}805\\) är minst?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>För negativa tal ligger det minsta talet längst till vänster på tallinjen.</p></li><li><p>Av \\(-0{,}800,\\ -0{,}750,\\ -0{,}805\\) är \\(-0{,}805\\) mest negativt.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(-0{,}805\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv −0,8 och −0,75 med tre decimaler</p><div class=\"facit-matte\">\\[-0{,}800,\\ -0{,}750,\\ -0{,}805\\]</div></li><li><p class=\"facit-rubrik\">Längst från noll åt vänster är minst</p><p>−0,805 ligger 0,805 från noll, längre än de andra.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> −0,805</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -13798,7 +13916,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.422",
@@ -13812,7 +13931,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "2/0/0",
     "t": "<p>Bland talen 1,009, 1,09 och 1,019: bestäm skillnaden mellan det största och det minsta talet.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv talen med tre decimaler: \\(1{,}009,\\ 1{,}090,\\ 1{,}019\\).</p></li><li><p>Störst är \\(1{,}090\\) och minst \\(1{,}009\\).</p></li><li><p>\\[1{,}090-1{,}009=0{,}081.\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}081\\).</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1,09 med tre decimaler</p><div class=\"facit-matte\">\\[1{,}009,\\ 1{,}090,\\ 1{,}019\\]</div></li><li><p class=\"facit-rubrik\">Störst är 1,090 och minst 1,009</p><p>Hundradelssiffrorna är 0, 9 och 1.</p></li><li><p class=\"facit-rubrik\">Subtrahera: 1,090 − 1,009</p><div class=\"facit-matte\">\\[1{,}090-1{,}009=0{,}081\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,081</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -13831,7 +13950,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.500",
@@ -20409,7 +20529,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken siffra står på hundradelsplatsen i talet 3,472?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter decimalkommat kommer tiondelar, sedan hundradelar och sedan tusendelar.</p></li><li><p>I 3,472 står siffran 7 på hundradelsplatsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>7</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Hundradelarna står på andra platsen efter kommat</p><p>I 3,472 är 4 tiondelssiffran och 7 hundradelssiffran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 7</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -20421,13 +20541,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna platserna efter decimalkommat: tiondelar, hundradelar, tusendelar.</p>",
+    "ledtrad": "<p>Hundradelarna kommer efter tiondelarna. Vilken plats efter kommat är det?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.694",
@@ -20441,7 +20562,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken siffra står på tusendelsplatsen i talet 15,038?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter decimalkommat kommer tiondelar, sedan hundradelar och sedan tusendelar.</p></li><li><p>I 15,038 står siffran 8 på tusendelsplatsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>8</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tusendelarna står på tredje platsen efter kommat</p><p>I 15,038 är 0 tiondelssiffran, 3 hundradelssiffran och 8 tusendelssiffran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -20453,13 +20574,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna platserna efter decimalkommat: tiondelar, hundradelar, tusendelar.</p>",
+    "ledtrad": "<p>Hur många platser efter kommat står tusendelarna?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.695",
@@ -20473,7 +20595,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilken siffra står på tiondelsplatsen i talet 0,625?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Efter decimalkommat kommer tiondelar, sedan hundradelar och sedan tusendelar.</p></li><li><p>I 0,625 står siffran 6 på tiondelsplatsen.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> <strong>6</strong></p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiondelarna står närmast efter kommat</p><p>I 0,625 är 6 tiondelssiffran.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 6</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -20485,13 +20607,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Räkna platserna efter decimalkommat: tiondelar, hundradelar, tusendelar.</p>",
+    "ledtrad": "<p>Vilken plats står närmast decimalkommat?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.696",
@@ -20505,7 +20628,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv talet som består av 4 ental, 0 tiondelar och 6 hundradelar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[4+0+0{,}06=4{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,06</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0 tiondelar ger en nolla på första decimalplatsen</p><div class=\"facit-matte\">\\[4+0{,}06=4{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 4,06</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -20517,13 +20640,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tiondelar skrivs direkt efter decimalkommat och hundradelar på platsen efter.</p>",
+    "ledtrad": "<p>Vilken siffra ska stå på tiondelsplatsen när det inte finns några tiondelar?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.697",
@@ -20537,7 +20661,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv talet som består av 0 ental, 3 tiondelar och 9 hundradelar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[0+0{,}3+0{,}09=0{,}39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,39</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Inga ental: talet börjar med 0,</p><div class=\"facit-matte\">\\[0{,}3+0{,}09=0{,}39\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,39</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -20549,13 +20673,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tiondelar skrivs direkt efter decimalkommat och hundradelar på platsen efter.</p>",
+    "ledtrad": "<p>Vad skriver du före kommat när talet har 0 ental?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.698",
@@ -20569,7 +20694,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv talet som består av 12 ental, 5 tiondelar och 0 hundradelar.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Positionssystemet: ental, tiondelar (0,1), hundradelar (0,01), tusendelar (0,001)</p><div class=\"facit-matte\">\\[12+0{,}5+0=12{,}5\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0 hundradelar behöver inte skrivas ut</p><div class=\"facit-matte\">\\[12+0{,}5=12{,}5\\]</div><p>12,50 är samma tal.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 12,5</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -20581,13 +20706,14 @@ window.BANKMA1 = [
       "begrepp"
     ],
     "svarFormat": "numeriskt",
-    "ledtrad": "<p>Tiondelar skrivs direkt efter decimalkommat och hundradelar på platsen efter.</p>",
+    "ledtrad": "<p>Behövs nollan sist, eller ändrar den inte värdet?</p>",
     "traningsniva": 1,
     "arbetsinsats": 1,
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.699",
@@ -143664,7 +143790,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många hundradelar är 0,4?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>En tiondel är tio hundradelar.</p></li><li><p>Fyra tiondelar är alltså</p></li><li><p>\\[0{,}4=0{,}40=40\\ \\text{hundradelar}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">En tiondel är tio hundradelar</p><div class=\"facit-matte\">\\[0{,}1=0{,}10\\]</div></li><li><p class=\"facit-rubrik\">Fyra tiondelar är fyrtio hundradelar</p><div class=\"facit-matte\">\\[0{,}4=0{,}40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 40</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -143682,7 +143808,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.885",
@@ -143696,7 +143823,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Fyra löpare sprang 100 m på tiderna 10,19 s, 10,9 s, 10,09 s och 10,1 s. Vilken var den snabbaste tiden?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Den snabbaste tiden är den kortaste.</p></li><li><p>Skriv alla tider med två decimaler: 10,19, 10,90, 10,09 och 10,10.</p></li><li><p>Den minsta är 10,09.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,09 s</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Snabbast betyder kortast tid</p><p>Den minsta tiden söks.</p></li><li><p class=\"facit-rubrik\">Skriv tiderna med två decimaler</p><div class=\"facit-matte\">\\[10{,}19,\\ 10{,}90\\]</div><div class=\"facit-matte\">\\[10{,}09,\\ 10{,}10\\]</div></li><li><p class=\"facit-rubrik\">10,09 har 0 tiondelar och är minst</p><p>De andra tiderna har minst 1 tiondel.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 10,09 s</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -143715,7 +143842,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.886",
@@ -143729,7 +143857,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Skriv sju tusendelar som ett decimaltal.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Tusendelarna står på tredje platsen efter decimalkommat:</p></li><li><p>\\[\\frac{7}{1\\,000}=0{,}007\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,007</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tusendelar står på tredje decimalplatsen</p><div class=\"facit-matte\">\\[\\frac{7}{1000}=0{,}007\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,007</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -143747,7 +143875,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Skriva och tolka decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.887",
@@ -143761,7 +143890,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(0{,}3\\cdot0{,}2\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-matte\">\\[3\\cdot2=6\\].</div></li><li><p>Faktorerna har tillsammans två decimaler, så produkten har också två decimaler:</p></li><li><p>\\[0{,}3\\cdot0{,}2=0{,}06\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,06</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna utan decimaltecken: \\(3\\cdot2\\)</p><div class=\"facit-matte\">\\[3\\cdot2=6\\]</div></li><li><p class=\"facit-rubrik\">Faktorerna har tillsammans två decimaler</p><div class=\"facit-matte\">\\[0{,}3\\cdot0{,}2=0{,}06\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,06</p></div>",
     "familj": "Räkna med decimaltal",
     "geogebra": false,
     "miniräknare": false,
@@ -143776,7 +143905,8 @@ window.BANKMA1 = [
     "svarFormat": "decimalform",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.888",
@@ -143790,7 +143920,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Beräkna \\(4{,}5\\div0{,}05\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Multiplicera både täljare och nämnare med 100, så att nämnaren blir ett heltal:</p></li><li><p>\\[\\frac{4{,}5}{0{,}05}=\\frac{450}{5}=90\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Multiplicera båda talen med 100</p><div class=\"facit-matte\">\\[\\frac{4{,}5}{0{,}05}=\\frac{450}{5}\\]</div></li><li><p class=\"facit-rubrik\">Dela med heltalet 5</p><div class=\"facit-matte\">\\[\\frac{450}{5}=90\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 90</p></div>",
     "familj": "Räkna med decimaltal",
     "geogebra": false,
     "miniräknare": false,
@@ -143805,7 +143935,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 2,
     "arbetsinsats": 1,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.889",
@@ -143881,7 +144012,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket tal ligger mitt emellan 2,7 och 2,8?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv talen med två decimaler: 2,70 och 2,80.</p></li><li><p>Mitt emellan ligger 2,75.</p></li><li><p>\\[\\frac{2{,}7+2{,}8}{2}=\\frac{5{,}5}{2}=2{,}75\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,75</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv talen som 2,70 och 2,80</p><p>Mellan dem ligger 2,71, 2,72, …, 2,79.</p></li><li><p class=\"facit-rubrik\">Medelvärdet ligger mitt emellan</p><div class=\"facit-matte\">\\[\\frac{2{,}7+2{,}8}{2}=\\frac{5{,}5}{2}=2{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 2,75</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -143899,7 +144030,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.892",
@@ -143913,7 +144045,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>I en längdhoppstävling mättes hoppen till 5,8 m, 5,08 m, 5,79 m och 5,807 m. Hur många centimeter längre var det längsta hoppet än det kortaste?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv alla längder med tre decimaler: 5,800, 5,080, 5,790 och 5,807.</p></li><li><p>Längst är 5,807 m och kortast 5,080 m.</p></li><li><p>\\[5{,}807-5{,}080=0{,}727\\ \\text{m}=72{,}7\\ \\text{cm}\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72,7 cm</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv längderna med tre decimaler</p><div class=\"facit-matte\">\\[5{,}800,\\ 5{,}080\\]</div><div class=\"facit-matte\">\\[5{,}790,\\ 5{,}807\\]</div></li><li><p class=\"facit-rubrik\">Längst 5,807 m och kortast 5,080 m</p><div class=\"facit-matte\">\\[5{,}807-5{,}080=0{,}727\\]</div></li><li><p class=\"facit-rubrik\">0,727 m i centimeter: 1 m = 100 cm</p><div class=\"facit-matte\">\\[0{,}727\\cdot100=72{,}7\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 72,7 cm</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": true,
@@ -143932,7 +144064,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.893",
@@ -143946,7 +144079,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Hur många gånger större är värdet av siffran 3 i talet 43,1 än i talet 1,43?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>I 43,1 står 3 på entalsplatsen och har värdet 3.</p></li><li><p>I 1,43 står den på hundradelsplatsen och har värdet 0,03.</p></li><li><p>\\[\\frac{3}{0{,}03}=100\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">I 43,1 står 3 på entalsplatsen</p><div class=\"facit-matte\">\\[3\\cdot1=3\\]</div></li><li><p class=\"facit-rubrik\">I 1,43 står 3 på hundradelsplatsen</p><div class=\"facit-matte\">\\[3\\cdot0{,}01=0{,}03\\]</div></li><li><p class=\"facit-rubrik\">Jämför värdena</p><div class=\"facit-matte\">\\[\\frac{3}{0{,}03}=100\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 100 gånger</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -143964,7 +144097,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.894",
@@ -143978,7 +144112,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tal multipliceras med 0,1, och resultatet blir 0,56. Vilket var talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Att multiplicera med 0,1 är samma sak som att dela med 10.</p></li><li><p>Talet var alltså tio gånger så stort:</p></li><li><p>\\[0{,}56\\cdot10=5{,}6\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,6</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Gånger 0,1 är samma sak som delat med 10</p><p>Talet blev tio gånger så litet.</p></li><li><p class=\"facit-rubrik\">Gör tvärtom: multiplicera 0,56 med 10</p><div class=\"facit-matte\">\\[0{,}56\\cdot10=5{,}6\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: \\(5{,}6\\cdot0{,}1\\)</p><div class=\"facit-matte\">\\[5{,}6\\cdot0{,}1=0{,}56\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,6</p></div>",
     "familj": "Räkna med decimaltal",
     "geogebra": false,
     "miniräknare": false,
@@ -143994,7 +144128,8 @@ window.BANKMA1 = [
     "svarFormat": "decimalform",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.895",
@@ -144008,7 +144143,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Ett tyg kostar 2,40 kr per decimeter. Vad kostar 1,5 m tyg?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 km = 1 000 m, 1 kg = 1 000 g, 1 h = 60 min, 1 l = 1 000 ml, 1 m³ = 1 000 l</p><div class=\"facit-matte\">\\[1{,}5\\ \\mathrm m=15\\ \\mathrm{dm}\\]</div></li><li><p class=\"facit-rubrik\">Pris gånger antal decimeter</p><div class=\"facit-matte\">\\[15\\cdot2{,}40=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 kr</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Enhetsbyte: 1 m = 10 dm</p><div class=\"facit-matte\">\\[1{,}5\\ \\mathrm m=15\\ \\mathrm{dm}\\]</div></li><li><p class=\"facit-rubrik\">Pris gånger antal decimeter</p><div class=\"facit-matte\">\\[15\\cdot2{,}40=36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 36 kr</p></div>",
     "familj": "Räkna med decimaltal",
     "geogebra": false,
     "miniräknare": true,
@@ -144024,7 +144159,8 @@ window.BANKMA1 = [
     "svarEnhet": "kr",
     "traningsniva": 3,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.896",
@@ -144038,7 +144174,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Siffrorna 0, 3, 5 och 7 ska placeras i rutorna så att talet \\(\\square,\\square\\square\\square\\) kommer så nära 5 som möjligt. Varje siffra används en gång. Vilket tal blir det?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Heltalsdelen bör vara 5, eftersom 3 och 7 ger tal som ligger minst 1,7 från 5.</p></li><li><p>Decimalerna ska då vara så små som möjligt: 0, 3 och 7 i storleksordning.</p></li><li><p>\\[5{,}037\\]</p></li><li><p>Avståndet till 5 är bara 0,037.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,037</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Heltalssiffran ska vara 5</p><p>Med 3 före kommat blir talet högst 3,750, alltså minst 1,25 från 5. Med 7 blir det minst 7,035 och med 0 mindre än 1.</p></li><li><p class=\"facit-rubrik\">Decimalerna i storleksordning: 0, 3 och 7</p><p>Då blir decimaldelen så liten som möjligt.</p><div class=\"facit-matte\">\\[5{,}037\\]</div></li><li><p class=\"facit-rubrik\">Avståndet till 5</p><div class=\"facit-matte\">\\[5{,}037-5=0{,}037\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 5,037</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -144057,7 +144193,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.897",
@@ -144071,7 +144208,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Hur många tal med exakt två decimaler ligger mellan 1,5 och 1,6? Talen 1,5 och 1,6 räknas inte med.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Talen är 1,51, 1,52, …, 1,59.</p></li><li><p>Tal som 1,50 och 1,60 räknas inte, eftersom de är lika med 1,5 och 1,6.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gränserna som 1,50 och 1,60</p><p>De räknas inte med.</p></li><li><p class=\"facit-rubrik\">Talen emellan är 1,51, 1,52, …, 1,59</p><div class=\"facit-matte\">\\[59-51+1=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 9</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -144089,7 +144226,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.898",
@@ -144103,7 +144241,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Beräkna \\(\\dfrac{1}{0{,}2}+\\dfrac{1}{0{,}25}+\\dfrac{1}{0{,}5}\\).</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Hur många gånger får varje tal plats i 1?</p></li><li><p>\\[\\frac{1}{0{,}2}=5,\\qquad\\frac{1}{0{,}25}=4,\\qquad\\frac{1}{0{,}5}=2\\]</p></li><li><p>\\[5+4+2=11\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">0,2 ryms fem gånger i 1</p><div class=\"facit-matte\">\\[\\frac{1}{0{,}2}=5\\]</div></li><li><p class=\"facit-rubrik\">0,25 ryms fyra gånger och 0,5 två gånger</p><div class=\"facit-matte\">\\[\\frac{1}{0{,}25}=4\\]</div><div class=\"facit-matte\">\\[\\frac{1}{0{,}5}=2\\]</div></li><li><p class=\"facit-rubrik\">Addera: 5 + 4 + 2</p><div class=\"facit-matte\">\\[5+4+2=11\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 11</p></div>",
     "familj": "Räkna med decimaltal",
     "geogebra": false,
     "miniräknare": false,
@@ -144119,7 +144257,8 @@ window.BANKMA1 = [
     "svarFormat": "heltal",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.899",
@@ -144133,7 +144272,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Vilket är det minsta positiva talet med tre decimaler (till exempel 0,375) som blir ett heltal när man multiplicerar det med 8?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Ett tal med tre decimaler kan skrivas \\(\\frac{k}{1\\,000}\\).</p></li><li><p>Produkten \\(\\frac{8k}{1\\,000}\\) ska vara ett heltal, alltså måste \\(8k\\) vara delbart med 1 000.</p></li><li><p>\\(1\\,000=8\\cdot125\\), så \\(k\\) måste vara delbart med 125.</p></li><li><p>Det minsta \\(k\\) är 125:</p></li><li><p>\\[0{,}125\\cdot8=1\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,125</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Ett tal med tre decimaler är \\(k\\) tusendelar</p><div class=\"facit-matte\">\\[x=\\frac{k}{1000}\\]</div></li><li><p class=\"facit-rubrik\">\\(8x\\) ska vara ett heltal</p><div class=\"facit-matte\">\\[8x=\\frac{8k}{1000}\\]</div><p>1 000 ska alltså gå jämnt upp i \\(8k\\).</p></li><li><p class=\"facit-rubrik\">\\(1000=8\\cdot125\\), så \\(k\\) måste vara delbart med 125</p><div class=\"facit-matte\">\\[\\frac{8k}{1000}=\\frac{k}{125}\\]</div></li><li><p class=\"facit-rubrik\">Minsta \\(k\\) är 125</p><div class=\"facit-matte\">\\[0{,}125\\cdot8=1\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,125</p></div>",
     "familj": "Räkna med decimaltal",
     "geogebra": false,
     "miniräknare": false,
@@ -144149,7 +144288,8 @@ window.BANKMA1 = [
     "svarFormat": "decimalform",
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.900",
@@ -148943,7 +149083,7 @@ window.BANKMA1 = [
     "niva": "E",
     "poang": "1/0/0",
     "t": "<p>Vilket av talen nedan är näst störst?</p>\\[0{,}7\\qquad 0{,}07\\qquad 0{,}707\\qquad 0{,}77\\]",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv talen med lika många decimaler. Extra nollor på slutet ändrar inte talens värde:</p>\\[0{,}700\\qquad 0{,}070\\qquad 0{,}707\\qquad 0{,}770\\]<p>Jämför från vänster. \\(0{,}070\\) är minst eftersom det har noll tiondelar. De andra talen har sju tiondelar. Av dem är \\(0{,}770\\) störst eftersom det har flest hundradelar. \\(0{,}707\\) är större än \\(0{,}700\\) eftersom det har sju tusendelar.</p><p>Ordningen är alltså</p>\\[0{,}770\\gt0{,}707\\gt0{,}700\\gt0{,}070.\\]<p class=\"facit-svar\"><strong>Svar:</strong> 0,707.</p></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,7, 0,07 och 0,77 med tre decimaler</p><div class=\"facit-matte\">\\[0{,}700,\\ 0{,}070\\]</div><div class=\"facit-matte\">\\[0{,}707,\\ 0{,}770\\]</div></li><li><p class=\"facit-rubrik\">0,070 har inga tiondelar och är minst</p><p>De andra talen har sju tiondelar.</p></li><li><p class=\"facit-rubrik\">Hundradelar och tusendelar avgör resten</p><div class=\"facit-matte\">\\[0{,}770\\gt0{,}707\\gt0{,}700\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,707</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -148961,7 +149101,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1048",
@@ -149036,7 +149177,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Hur många tal med exakt tre decimaler ligger mellan 1,2 och 1,23? Talen 1,2 och 1,23 räknas inte med.</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Skriv gränserna med tre decimaler: 1,200 och 1,230.</p></li><li><p>Emellan ligger 1,201, 1,202, …, 1,229.</p></li><li><p>\\[229-201+1=29\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv gränserna som 1,200 och 1,230</p><p>De räknas inte med.</p></li><li><p class=\"facit-rubrik\">Talen emellan är 1,201, 1,202, …, 1,229</p><div class=\"facit-matte\">\\[229-201+1=29\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 29</p></div>",
     "familj": "Jämföra decimaltal och tallinjen",
     "geogebra": false,
     "miniräknare": false,
@@ -149055,7 +149196,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Jämföra och ordna decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1051",
@@ -149069,7 +149211,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett tal fördubblas, och sedan dras 0,35 bort. Resultatet blir 1,05. Vilket var talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Räkna baklänges: lägg tillbaka 0,35 och halvera.</p></li><li><p>\\[\\frac{1{,}05+0{,}35}{2}=\\frac{1{,}4}{2}=0{,}7\\]</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,7</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Baklänges: lägg först tillbaka 0,35</p><div class=\"facit-matte\">\\[1{,}05+0{,}35=1{,}4\\]</div></li><li><p class=\"facit-rubrik\">Halvera sedan</p><div class=\"facit-matte\">\\[1{,}4\\div2=0{,}7\\]</div></li><li><p class=\"facit-rubrik\">Kontroll: fördubbla 0,7 och dra bort 0,35</p><div class=\"facit-matte\">\\[2\\cdot0{,}7-0{,}35=1{,}05\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,7</p></div>",
     "familj": "Räkna med decimaltal",
     "geogebra": false,
     "miniräknare": false,
@@ -149084,7 +149226,8 @@ window.BANKMA1 = [
     "svarFormat": "decimalform",
     "traningsniva": 4,
     "arbetsinsats": 2,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1052",
@@ -149098,7 +149241,7 @@ window.BANKMA1 = [
     "niva": "C",
     "poang": "0/1/0",
     "t": "<p>Ett tal mellan 0 och 1 har två decimaler. Hundradelssiffran är 3 större än tiondelssiffran, och summan av de två siffrorna är 11. Vilket är talet?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Kalla tiondelssiffran \\(t\\).</p></li><li><p>Då är hundradelssiffran \\(t+3\\):</p></li><li><p>\\[t+(t+3)=11\\quad\\Longrightarrow\\quad t=4\\]</p></li><li><p>Hundradelssiffran är 7, och talet är 0,47.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,47</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tiondelssiffran \\(t\\) och hundradelssiffran \\(t+3\\) har summan 11</p><div class=\"facit-matte\">\\[t+(t+3)=11\\]</div></li><li><p class=\"facit-rubrik\">Dra bort 3 och dela med 2</p><div class=\"facit-matte\">\\[2t=8\\]</div><div class=\"facit-matte\">\\[t=4\\]</div></li><li><p class=\"facit-rubrik\">Hundradelssiffran är 4 + 3 = 7</p><div class=\"facit-matte\">\\[0{,}47\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,47</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -149116,7 +149259,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1053",
@@ -149130,7 +149274,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>När man beräknar \\(1\\div7\\) får man 0,142857142857…, där siffrorna 142857 upprepas om och om igen. Vilken siffra står på den hundrade decimalplatsen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><p>Mönstret har sex siffror.</p></li><li><p>\\(100=16\\cdot6+4\\), så efter 16 hela varv kommer man till den fjärde siffran i mönstret.</p></li><li><p>Den fjärde siffran i 142857 är 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Mönstret 142857 har sex siffror</p><p>Var sjätte decimal börjar mönstret om.</p></li><li><p class=\"facit-rubrik\">\\(100=16\\cdot6+4\\)</p><p>Efter 16 hela varv återstår fyra decimaler.</p></li><li><p class=\"facit-rubrik\">Den fjärde siffran i 142857 är 8</p><p>Den hundrade decimalen är alltså 8.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 8</p></div>",
     "familj": "Positionsvärde och decimalform",
     "geogebra": false,
     "miniräknare": false,
@@ -149149,7 +149293,8 @@ window.BANKMA1 = [
     "spel": true,
     "familjTidigare": [
       "Positionsvärde i decimaltal"
-    ]
+    ],
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1054",
@@ -149163,7 +149308,7 @@ window.BANKMA1 = [
     "niva": "A",
     "poang": "0/0/1",
     "t": "<p>Två tal med en decimal vardera har summan 1,3 och produkten 0,36. Vilket är det största av talen?</p>",
-    "s": "<div class=\"facit-v2 facit-stegvis\"><div class=\"facit-arbete\"><ol class=\"facit-steglista\" role=\"list\"><li><div class=\"facit-berakning\"><p>Pröva tal med en decimal vars summa är 1,3: 0,4 och 0,9 ger</p><div class=\"facit-matte\">\\[0{,}4\\cdot0{,}9=0{,}36\\].</div></div></li><li><p>Andra par ger fel produkt, till exempel \\(0{,}5\\cdot0{,}8=0{,}40\\) och \\(0{,}3\\cdot1{,}0=0{,}30\\).</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9</p></div></div>",
+    "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Tänk i tiondelar: summan 13 och produkten 36</p><p>Två heltal med summan 13 och produkten 36 söks.</p></li><li><p class=\"facit-rubrik\">4 och 9 passar</p><div class=\"facit-matte\">\\[4+9=13\\]</div><div class=\"facit-matte\">\\[4\\cdot9=36\\]</div></li><li><p class=\"facit-rubrik\">Tillbaka till tiondelar: 0,4 och 0,9</p><div class=\"facit-matte\">\\[0{,}4+0{,}9=1{,}3\\]</div><div class=\"facit-matte\">\\[0{,}4\\cdot0{,}9=0{,}36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,9</p></div>",
     "familj": "Räkna med decimaltal",
     "geogebra": false,
     "miniräknare": false,
@@ -149178,7 +149323,8 @@ window.BANKMA1 = [
     "svarFormat": "decimalform",
     "traningsniva": 5,
     "arbetsinsats": 3,
-    "spel": true
+    "spel": true,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1055",
@@ -150425,7 +150571,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Skriv talen i storleksordning. Börja med det minsta.</p>\\[0{,}7\\qquad0{,}07\\qquad0{,}707\\qquad0{,}77\\]",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv talen med tre decimaler och jämför från vänster:</p>\\[0{,}070\\lt0{,}700\\lt0{,}707\\lt0{,}770\\]<p class=\"facit-svar\"><strong>Svar:</strong> 0,07, 0,7, 0,707, 0,77</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,7, 0,07 och 0,77 med tre decimaler</p><div class=\"facit-matte\">\\[0{,}700,\\ 0{,}070,\\ 0{,}707,\\ 0{,}770\\]</div></li><li><p class=\"facit-rubrik\">0,070 har inga tiondelar och är minst</p><div class=\"facit-matte\">\\[0{,}070\\lt0{,}700\\lt0{,}707\\lt0{,}770\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,07; 0,7; 0,707; 0,77</p></div>",
   "familj": "Jämföra decimaltal",
   "formaga": [
     "begrepp"
@@ -150447,7 +150593,7 @@ window.BANKMA1 = [
     "decimalform",
     "decimalform"
   ],
-  "ledtrad": "<p>Skriv talen med lika många decimaler utan att ändra deras värden.</p>",
+  "ledtrad": "<p>Hur många tiondelar har 0,07?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -150462,7 +150608,8 @@ window.BANKMA1 = [
     "Näst minst",
     "Näst störst",
     "Störst"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1089",
@@ -150476,7 +150623,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Skriv talen i storleksordning. Börja med det minsta.</p>\\[0{,}4\\qquad0{,}04\\qquad0{,}404\\qquad0{,}44\\]",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv talen med tre decimaler och jämför från vänster:</p>\\[0{,}040\\lt0{,}400\\lt0{,}404\\lt0{,}440\\]<p class=\"facit-svar\"><strong>Svar:</strong> 0,04, 0,4, 0,404, 0,44</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 0,4, 0,04 och 0,44 med tre decimaler</p><div class=\"facit-matte\">\\[0{,}400,\\ 0{,}040,\\ 0{,}404,\\ 0{,}440\\]</div></li><li><p class=\"facit-rubrik\">0,440 har flest hundradelar och är störst</p><div class=\"facit-matte\">\\[0{,}040\\lt0{,}400\\lt0{,}404\\lt0{,}440\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 0,04; 0,4; 0,404; 0,44</p></div>",
   "familj": "Jämföra decimaltal",
   "formaga": [
     "begrepp"
@@ -150498,7 +150645,7 @@ window.BANKMA1 = [
     "decimalform",
     "decimalform"
   ],
-  "ledtrad": "<p>Skriv talen med lika många decimaler utan att ändra deras värden.</p>",
+  "ledtrad": "<p>Vilket av talen har ingen fyra på tiondelsplatsen?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -150513,7 +150660,8 @@ window.BANKMA1 = [
     "Näst minst",
     "Näst störst",
     "Störst"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1090",
@@ -150527,7 +150675,7 @@ window.BANKMA1 = [
   "niva": "E",
   "poang": "1/0/0",
   "t": "<p>Skriv talen i storleksordning. Börja med det minsta.</p>\\[1{,}2\\qquad1{,}02\\qquad1{,}202\\qquad1{,}22\\]",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Skriv talen med tre decimaler och jämför från vänster:</p>\\[1{,}020\\lt1{,}200\\lt1{,}202\\lt1{,}220\\]<p class=\"facit-svar\"><strong>Svar:</strong> 1,02, 1,2, 1,202, 1,22</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Skriv 1,2, 1,02 och 1,22 med tre decimaler</p><div class=\"facit-matte\">\\[1{,}200,\\ 1{,}020,\\ 1{,}202,\\ 1{,}220\\]</div></li><li><p class=\"facit-rubrik\">1,202 är större än 1,200 tack vare 2 tusendelar</p><div class=\"facit-matte\">\\[1{,}020\\lt1{,}200\\lt1{,}202\\lt1{,}220\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> 1,02; 1,2; 1,202; 1,22</p></div>",
   "familj": "Jämföra decimaltal",
   "formaga": [
     "begrepp"
@@ -150549,7 +150697,7 @@ window.BANKMA1 = [
     "decimalform",
     "decimalform"
   ],
-  "ledtrad": "<p>Skriv talen med lika många decimaler utan att ändra deras värden.</p>",
+  "ledtrad": "<p>Alla tal har en hel. Jämför decimalerna plats för plats.</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -150564,7 +150712,8 @@ window.BANKMA1 = [
     "Näst minst",
     "Näst störst",
     "Störst"
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1091",
@@ -152204,7 +152353,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Vilket alternativ visar rätt storleksordning och förklaring? Börja med det minsta. Räkna inte ut värdena.</p><p>\\(0{,}98\\cdot45\\), \\(45\\), \\(\\frac{45}{0{,}98}\\)</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Faktorn är mindre än 1. Multiplikation gör talet mindre och division gör det större.</p><p>Därför är ordningen \\(0{,}98\\cdot45\\) &lt; \\(45\\) &lt; \\(\\frac{45}{0{,}98}\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}98\\cdot45\\) &lt; \\(45\\) &lt; \\(\\frac{45}{0{,}98}\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 0,98 är mindre än 1</p><p>\\(0{,}98\\cdot45\\) är lite mindre än hela 45.</p></li><li><p class=\"facit-rubrik\">Division med 0,98 ger mer än 45</p><p>0,98 ryms fler gånger än 1 gör, så kvoten blir större än 45.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}98\\cdot45\\) &lt; \\(45\\) &lt; \\(\\frac{45}{0{,}98}\\). Faktorn är mindre än 1. Multiplikation gör talet mindre och division gör det större.</p></div>",
   "familj": "Jämföra decimaltal",
   "formaga": [
     "resonemang"
@@ -152216,7 +152365,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "kort_text",
-  "ledtrad": "<p>Jämför faktorn med 1. Vad händer med värdet vid multiplikation respektive division?</p>",
+  "ledtrad": "<p>Är 0,98 större eller mindre än 1? Vad händer då med 45?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152241,7 +152390,8 @@ window.BANKMA1 = [
       "ratt": false,
       "kommentar": "Jämför faktorn med 1. Det är inte alltid multiplikation som gör talet större."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1128",
@@ -152255,7 +152405,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Vilket alternativ visar rätt storleksordning och förklaring? Börja med det minsta. Räkna inte ut värdena.</p><p>\\(1{,}02\\cdot60\\), \\(60\\), \\(\\frac{60}{1{,}02}\\)</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Faktorn är större än 1. Division gör talet mindre och multiplikation gör det större.</p><p>Därför är ordningen \\(\\frac{60}{1{,}02}\\) &lt; \\(60\\) &lt; \\(1{,}02\\cdot60\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{60}{1{,}02}\\) &lt; \\(60\\) &lt; \\(1{,}02\\cdot60\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 1,02 är större än 1</p><p>\\(1{,}02\\cdot60\\) är lite mer än 60.</p></li><li><p class=\"facit-rubrik\">Division med 1,02 ger mindre än 60</p><p>1,02 ryms färre gånger än 1 gör, så kvoten blir mindre än 60.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(\\frac{60}{1{,}02}\\) &lt; \\(60\\) &lt; \\(1{,}02\\cdot60\\). Faktorn är större än 1. Division gör talet mindre och multiplikation gör det större.</p></div>",
   "familj": "Jämföra decimaltal",
   "formaga": [
     "resonemang"
@@ -152267,7 +152417,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "kort_text",
-  "ledtrad": "<p>Jämför faktorn med 1. Vad händer med värdet vid multiplikation respektive division?</p>",
+  "ledtrad": "<p>Blir 1,02 · 60 lite mer eller lite mindre än 60?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152292,7 +152442,8 @@ window.BANKMA1 = [
       "ratt": false,
       "kommentar": "Jämför faktorn med 1. Det är inte alltid multiplikation som gör talet större."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
   "id": "0.1129",
@@ -152306,7 +152457,7 @@ window.BANKMA1 = [
   "niva": "C",
   "poang": "0/2/0",
   "t": "<p>Vilket alternativ visar rätt storleksordning och förklaring? Börja med det minsta. Räkna inte ut värdena.</p><p>\\(0{,}75\\cdot80\\), \\(80\\), \\(\\frac{80}{0{,}75}\\)</p>",
-  "s": "<div class=\"facit-v2 facit-stegvis\"><p>Faktorn är mindre än 1. Multiplikation gör talet mindre och division gör det större.</p><p>Därför är ordningen \\(0{,}75\\cdot80\\) &lt; \\(80\\) &lt; \\(\\frac{80}{0{,}75}\\).</p><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}75\\cdot80\\) &lt; \\(80\\) &lt; \\(\\frac{80}{0{,}75}\\)</p></div>",
+  "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Faktorn 0,75 är tre fjärdedelar</p><p>\\(0{,}75\\cdot80\\) är tre fjärdedelar av 80, alltså mindre än 80.</p></li><li><p class=\"facit-rubrik\">Division med 0,75 ger mer än 80</p><p>0,75 ryms fler gånger än 1 gör, så kvoten blir större än 80.</p></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}75\\cdot80\\) &lt; \\(80\\) &lt; \\(\\frac{80}{0{,}75}\\). Faktorn är mindre än 1. Multiplikation gör talet mindre och division gör det större.</p></div>",
   "familj": "Jämföra decimaltal",
   "formaga": [
     "resonemang"
@@ -152318,7 +152469,7 @@ window.BANKMA1 = [
   "tolerans": 1e-09,
   "självrättning": true,
   "svarFormat": "kort_text",
-  "ledtrad": "<p>Jämför faktorn med 1. Vad händer med värdet vid multiplikation respektive division?</p>",
+  "ledtrad": "<p>Tänk på 0,75 som tre fjärdedelar. Är tre fjärdedelar av 80 mer eller mindre än 80?</p>",
   "traningsniva": 2,
   "arbetsinsats": 2,
   "spel": true,
@@ -152343,7 +152494,8 @@ window.BANKMA1 = [
       "ratt": false,
       "kommentar": "Jämför faktorn med 1. Det är inte alltid multiplikation som gör talet större."
     }
-  ]
+  ],
+  "ändrad": "kvalitetslyft fas 5 2026-12-16"
 },
 {
     "id": "0.1130",
@@ -185117,7 +185269,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(3{,}4+2{,}5\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Addera \\(3{,}4\\) och \\(2{,}5\\) med decimaltecknen under varandra</p><div class=\"facit-matte\">\\[3{,}4+2{,}5=5{,}9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}9\\)</p></div>",
-        "ledtrad": "<p>Ställ upp talen så att decimaltecknen hamnar under varandra.</p>",
+        "ledtrad": "<p>Lägg ihop tiondelarna för sig och de hela för sig.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -185126,7 +185278,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(7{,}2-4{,}8\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Subtrahera \\(7{,}2\\) och \\(4{,}8\\) med decimaltecknen under varandra</p><div class=\"facit-matte\">\\[7{,}2-4{,}8=2{,}4\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(2{,}4\\)</p></div>",
-        "ledtrad": "<p>Ställ upp talen så att decimaltecknen hamnar under varandra.</p>",
+        "ledtrad": "<p>2 tiondelar räcker inte för att dra bort 8 tiondelar. Växla en hel till tiondelar.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -185135,7 +185287,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(12{,}6+3{,}75\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyll på med nollor så att båda talen har 2 decimaler</p><div class=\"facit-matte\">\\[12{,}60+3{,}75\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(12{,}6\\) och \\(3{,}75\\) med decimaltecknen under varandra</p><div class=\"facit-matte\">\\[12{,}6+3{,}75=16{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(16{,}35\\)</p></div>",
-        "ledtrad": "<p>Ställ upp talen så att decimaltecknen hamnar under varandra.</p>",
+        "ledtrad": "<p>Skriv 12,6 som 12,60 så att båda talen har två decimaler.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -185144,15 +185296,16 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(10-3{,}46\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyll på med nollor så att båda talen har 2 decimaler</p><div class=\"facit-matte\">\\[10{,}00-3{,}46\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(10\\) och \\(3{,}46\\) med decimaltecknen under varandra</p><div class=\"facit-matte\">\\[10-3{,}46=6{,}54\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}54\\)</p></div>",
-        "ledtrad": "<p>Ställ upp talen så att decimaltecknen hamnar under varandra.</p>",
+        "ledtrad": "<p>Skriv 10 som 10,00 innan du subtraherar.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Ställ upp talen så att decimaltecknen hamnar under varandra.</p>",
+    "ledtrad": "<p><strong>a)</strong> Lägg ihop tiondelarna för sig och de hela för sig.</p><p><strong>b)</strong> 2 tiondelar räcker inte för att dra bort 8 tiondelar. Växla en hel till tiondelar.</p><p><strong>c)</strong> Skriv 12,6 som 12,60 så att båda talen har två decimaler.</p><p><strong>d)</strong> Skriv 10 som 10,00 innan du subtraherar.</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1344",
@@ -185251,7 +185404,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(2{,}4\\cdot 3\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först utan decimaltecken: \\(24\\cdot 3\\)</p><div class=\"facit-matte\">\\[24\\cdot 3=72\\]</div></li><li><p class=\"facit-rubrik\">Faktorerna har tillsammans 1 decimal, så svaret får 1 decimal</p><div class=\"facit-matte\">\\[2{,}4\\cdot 3=7{,}2\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(7{,}2\\)</p></div>",
-        "ledtrad": "<p>Räkna som om det inte fanns några decimaltecken. Hur många decimaler har faktorerna tillsammans?</p>",
+        "ledtrad": "<p>Räkna 24 · 3. Hur många decimaler har 2,4?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -185260,7 +185413,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(1{,}5\\cdot 0{,}4\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först utan decimaltecken: \\(15\\cdot 4\\)</p><div class=\"facit-matte\">\\[15\\cdot 4=60\\]</div></li><li><p class=\"facit-rubrik\">Faktorerna har tillsammans 2 decimaler, så svaret får 2 decimaler</p><div class=\"facit-matte\">\\[1{,}5\\cdot 0{,}4=0{,}60=0{,}6\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}6\\)</p></div>",
-        "ledtrad": "<p>Räkna som om det inte fanns några decimaltecken. Hur många decimaler har faktorerna tillsammans?</p>",
+        "ledtrad": "<p>Räkna 15 · 4. Hur många decimaler har 1,5 och 0,4 tillsammans?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -185269,15 +185422,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(0{,}3\\cdot 0{,}07\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först utan decimaltecken: \\(3\\cdot 7\\)</p><div class=\"facit-matte\">\\[3\\cdot 7=21\\]</div></li><li><p class=\"facit-rubrik\">Faktorerna har tillsammans 3 decimaler, så svaret får 3 decimaler</p><div class=\"facit-matte\">\\[0{,}3\\cdot 0{,}07=0{,}021\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}021\\)</p></div>",
-        "ledtrad": "<p>Räkna som om det inte fanns några decimaltecken. Hur många decimaler har faktorerna tillsammans?</p>",
+        "ledtrad": "<p>Räkna 3 · 7. Hur många decimaler har 0,3 och 0,07 tillsammans?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p>Räkna som om det inte fanns några decimaltecken. Hur många decimaler har faktorerna tillsammans?</p>",
+    "ledtrad": "<p><strong>a)</strong> Räkna 24 · 3. Hur många decimaler har 2,4?</p><p><strong>b)</strong> Räkna 15 · 4. Hur många decimaler har 1,5 och 0,4 tillsammans?</p><p><strong>c)</strong> Räkna 3 · 7. Hur många decimaler har 0,3 och 0,07 tillsammans?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1346",
@@ -185328,7 +185482,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(4{,}8\\div 0{,}6\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med 10 så att nämnaren blir ett heltal</p><div class=\"facit-matte\">\\[\\frac{4{,}8}{0{,}6}=\\frac{48}{6}\\]</div></li><li><p class=\"facit-rubrik\">Nu delar vi med heltalet 6</p><div class=\"facit-matte\">\\[48\\div 6=8\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(8\\)</p></div>",
-        "ledtrad": "<p>Multiplicera båda talen med 10. Då ändras inte kvoten, men du delar med ett heltal.</p>",
+        "ledtrad": "<p>Hur många gånger ryms 6 tiondelar i 48 tiondelar?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -185337,15 +185491,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(0{,}36\\div 0{,}04\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med 100 så att nämnaren blir ett heltal</p><div class=\"facit-matte\">\\[\\frac{0{,}36}{0{,}04}=\\frac{36}{4}\\]</div></li><li><p class=\"facit-rubrik\">Nu delar vi med heltalet 4</p><div class=\"facit-matte\">\\[36\\div 4=9\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(9\\)</p></div>",
-        "ledtrad": "<p>Multiplicera båda talen med 100. Då ändras inte kvoten, men du delar med ett heltal.</p>",
+        "ledtrad": "<p>Räkna i hundradelar: hur många gånger ryms 4 i 36?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Dela som om det vore heltal. Var hamnar decimaltecknet?</p><p><strong>b)</strong> Multiplicera båda talen med 10. Då ändras inte kvoten, men du delar med ett heltal.</p><p><strong>c)</strong> Multiplicera båda talen med 100. Då ändras inte kvoten, men du delar med ett heltal.</p>",
+    "ledtrad": "<p><strong>a)</strong> Dela som om det vore heltal. Var hamnar decimaltecknet?</p><p><strong>b)</strong> Hur många gånger ryms 6 tiondelar i 48 tiondelar?</p><p><strong>c)</strong> Räkna i hundradelar: hur många gånger ryms 4 i 36?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1347",
@@ -185372,9 +185527,10 @@ window.BANKMA1 = [
     "rättSvar": 2.26,
     "tolerans": 1e-09,
     "svarFormat": "decimalform",
-    "ledtrad": "<p>Ställ upp talen så att decimaltecknen hamnar under varandra.</p>",
+    "ledtrad": "<p>Skriv 2,8 som 2,80 och ställ upp talen.</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1348",
@@ -185401,9 +185557,10 @@ window.BANKMA1 = [
     "rättSvar": 4.8,
     "tolerans": 1e-09,
     "svarFormat": "decimalform",
-    "ledtrad": "<p>Räkna som om det inte fanns några decimaltecken. Hur många decimaler har faktorerna tillsammans?</p>",
+    "ledtrad": "<p>Räkna 32 · 15 först. Hur många decimaler har faktorerna tillsammans?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1349",
@@ -185447,7 +185604,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(0{,}7+0{,}65\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyll på med nollor så att båda talen har 2 decimaler</p><div class=\"facit-matte\">\\[0{,}70+0{,}65\\]</div></li><li><p class=\"facit-rubrik\">Addera \\(0{,}7\\) och \\(0{,}65\\) med decimaltecknen under varandra</p><div class=\"facit-matte\">\\[0{,}7+0{,}65=1{,}35\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(1{,}35\\)</p></div>",
-        "ledtrad": "<p>Ställ upp talen så att decimaltecknen hamnar under varandra.</p>",
+        "ledtrad": "<p>Skriv 0,7 som 0,70.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 1
@@ -185456,7 +185613,7 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(6-0{,}25\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyll på med nollor så att båda talen har 2 decimaler</p><div class=\"facit-matte\">\\[6{,}00-0{,}25\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(6\\) och \\(0{,}25\\) med decimaltecknen under varandra</p><div class=\"facit-matte\">\\[6-0{,}25=5{,}75\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(5{,}75\\)</p></div>",
-        "ledtrad": "<p>Ställ upp talen så att decimaltecknen hamnar under varandra.</p>",
+        "ledtrad": "<p>Skriv 6 som 6,00.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -185465,7 +185622,7 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(2{,}5\\cdot 2{,}5\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först utan decimaltecken: \\(25\\cdot 25\\)</p><div class=\"facit-matte\">\\[25\\cdot 25=625\\]</div></li><li><p class=\"facit-rubrik\">Faktorerna har tillsammans 2 decimaler, så svaret får 2 decimaler</p><div class=\"facit-matte\">\\[2{,}5\\cdot 2{,}5=6{,}25\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(6{,}25\\)</p></div>",
-        "ledtrad": "<p>Räkna som om det inte fanns några decimaltecken. Hur många decimaler har faktorerna tillsammans?</p>",
+        "ledtrad": "<p>Räkna 25 · 25 först.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 3
@@ -185474,15 +185631,16 @@ window.BANKMA1 = [
         "etikett": "d",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(1{,}2\\div 0{,}03\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med 100 så att nämnaren blir ett heltal</p><div class=\"facit-matte\">\\[\\frac{1{,}2}{0{,}03}=\\frac{120}{3}\\]</div></li><li><p class=\"facit-rubrik\">Nu delar vi med heltalet 3</p><div class=\"facit-matte\">\\[120\\div 3=40\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(40\\)</p></div>",
-        "ledtrad": "<p>Multiplicera båda talen med 100. Då ändras inte kvoten, men du delar med ett heltal.</p>",
+        "ledtrad": "<p>Multiplicera båda talen med 100, så att du delar med 3.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 4
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Ställ upp talen så att decimaltecknen hamnar under varandra.</p><p><strong>b)</strong> Ställ upp talen så att decimaltecknen hamnar under varandra.</p><p><strong>c)</strong> Räkna som om det inte fanns några decimaltecken. Hur många decimaler har faktorerna tillsammans?</p><p><strong>d)</strong> Multiplicera båda talen med 100. Då ändras inte kvoten, men du delar med ett heltal.</p>",
+    "ledtrad": "<p><strong>a)</strong> Skriv 0,7 som 0,70.</p><p><strong>b)</strong> Skriv 6 som 6,00.</p><p><strong>c)</strong> Räkna 25 · 25 först.</p><p><strong>d)</strong> Multiplicera båda talen med 100, så att du delar med 3.</p>",
     "traningsniva": 4,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1350",
@@ -185542,15 +185700,16 @@ window.BANKMA1 = [
         "etikett": "c",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(7\\div 0{,}5\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Förläng med 10 så att nämnaren blir ett heltal</p><div class=\"facit-matte\">\\[\\frac{7}{0{,}5}=\\frac{70}{5}\\]</div></li><li><p class=\"facit-rubrik\">Nu delar vi med heltalet 5</p><div class=\"facit-matte\">\\[70\\div 5=14\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(14\\)</p></div>",
-        "ledtrad": "<p>Multiplicera båda talen med 10. Då ändras inte kvoten, men du delar med ett heltal.</p>",
+        "ledtrad": "<p>Hur många halvor finns det i 7?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Åt vilket håll flyttas decimaltecknet när du multiplicerar med 1000?</p><p><strong>b)</strong> Åt vilket håll flyttas decimaltecknet när du dividerar med 100?</p><p><strong>c)</strong> Multiplicera båda talen med 10. Då ändras inte kvoten, men du delar med ett heltal.</p>",
+    "ledtrad": "<p><strong>a)</strong> Åt vilket håll flyttas decimaltecknet när du multiplicerar med 1000?</p><p><strong>b)</strong> Åt vilket håll flyttas decimaltecknet när du dividerar med 100?</p><p><strong>c)</strong> Hur många halvor finns det i 7?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1351",
@@ -185577,9 +185736,10 @@ window.BANKMA1 = [
     "rättSvar": 12,
     "tolerans": 1e-09,
     "svarFormat": "decimalform",
-    "ledtrad": "<p>Multiplicera båda talen med 10. Då ändras inte kvoten, men du delar med ett heltal.</p>",
+    "ledtrad": "<p>Hur många gånger ryms 8 tiondelar i 96 tiondelar?</p>",
     "traningsniva": 3,
-    "arbetsinsats": 1
+    "arbetsinsats": 1,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1352",
@@ -185619,7 +185779,7 @@ window.BANKMA1 = [
         "etikett": "a",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(14{,}3-9{,}75\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Fyll på med nollor så att båda talen har 2 decimaler</p><div class=\"facit-matte\">\\[14{,}30-9{,}75\\]</div></li><li><p class=\"facit-rubrik\">Subtrahera \\(14{,}3\\) och \\(9{,}75\\) med decimaltecknen under varandra</p><div class=\"facit-matte\">\\[14{,}3-9{,}75=4{,}55\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(4{,}55\\)</p></div>",
-        "ledtrad": "<p>Ställ upp talen så att decimaltecknen hamnar under varandra.</p>",
+        "ledtrad": "<p>Skriv 14,3 som 14,30 innan du subtraherar.</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
@@ -185628,15 +185788,16 @@ window.BANKMA1 = [
         "etikett": "b",
         "t": "<p>Beräkna utan räknare.</p><div class=\"spel-en-del\">\\(0{,}6\\cdot 0{,}6\\)</div>",
         "s": "<div class=\"facit-v2 facit-stegvis\"><ol class=\"facit-steglista\" role=\"list\"><li><p class=\"facit-rubrik\">Räkna först utan decimaltecken: \\(6\\cdot 6\\)</p><div class=\"facit-matte\">\\[6\\cdot 6=36\\]</div></li><li><p class=\"facit-rubrik\">Faktorerna har tillsammans 2 decimaler, så svaret får 2 decimaler</p><div class=\"facit-matte\">\\[0{,}6\\cdot 0{,}6=0{,}36\\]</div></li></ol><p class=\"facit-svar\"><strong>Svar:</strong> \\(0{,}36\\)</p></div>",
-        "ledtrad": "<p>Räkna som om det inte fanns några decimaltecken. Hur många decimaler har faktorerna tillsammans?</p>",
+        "ledtrad": "<p>Räkna 6 · 6. Hur många decimaler får svaret?</p>",
         "niva": "E",
         "poang": "1/0/0",
         "traningsniva": 2
       }
     ],
-    "ledtrad": "<p><strong>a)</strong> Ställ upp talen så att decimaltecknen hamnar under varandra.</p><p><strong>b)</strong> Räkna som om det inte fanns några decimaltecken. Hur många decimaler har faktorerna tillsammans?</p>",
+    "ledtrad": "<p><strong>a)</strong> Skriv 14,3 som 14,30 innan du subtraherar.</p><p><strong>b)</strong> Räkna 6 · 6. Hur många decimaler får svaret?</p>",
     "traningsniva": 2,
-    "arbetsinsats": 2
+    "arbetsinsats": 2,
+    "ändrad": "kvalitetslyft fas 5 2026-12-16"
   },
   {
     "id": "0.1353",
